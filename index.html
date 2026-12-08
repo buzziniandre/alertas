@@ -30,12 +30,27 @@
   .l { font-size: 12px; color: var(--link); word-break: break-all; }
   .dia { margin: 16px 0 6px; font-size: 13px; color: var(--dia); text-transform: uppercase; letter-spacing: .04em; }
   #aviso { background: var(--aviso); padding: 8px 14px; display: none; }
+  /* modo compacto (estilo terminal de notícias): uma linha por alerta, hora | nota | jornal | título */
+  .compacto main { max-width: 1200px; padding: 6px 12px; }
+  .lin { display: grid; grid-template-columns: 44px 26px 92px 1fr 26px; gap: 8px; align-items: baseline;
+         padding: 4px 6px; border-bottom: 1px solid var(--botao-borda); font-size: 14px; }
+  .lin:hover { background: var(--cartao); }
+  .lin.novo { background: var(--cartao); box-shadow: inset 3px 0 0 var(--link); }
+  .lin .h { font-variant-numeric: tabular-nums; color: var(--dia); }
+  .lin .n { font-weight: 700; text-align: center; border-radius: 3px; color: #fff; background: var(--borda); font-size: 12px; }
+  .lin .n8 { background: #d9822b; } .lin .n9, .lin .n10 { background: #c23030; }
+  .lin .f { color: var(--dia); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .lin a { color: var(--texto); text-decoration: none; } .lin a:hover { text-decoration: underline; }
+  .lin button { padding: 0 4px; font-size: 12px; border: none; background: none; opacity: .5; }
+  .lin button:hover { opacity: 1; }
+  .compacto .dia { margin: 10px 0 2px; }
 </style>
 </head>
 <body>
 <header>
   <h1>Notícias que mexem preço</h1>
   <small id="atual">carregando…</small>
+  <button id="modo" title="Alternar entre só títulos e detalhado">Detalhado</button>
   <button id="tema" title="Alternar modo claro/escuro">🌙</button>
   <button id="notif">Ativar avisos</button>
 </header>
@@ -44,7 +59,7 @@
 <script>
 // Lê alertas.json (gravado pelo robô a cada ciclo) a cada 60 s e avisa pelo navegador quando chega alerta novo.
 const vistos = new Set(JSON.parse(localStorage.getItem("vistos") || "[]"));
-let primeira = true;
+let primeira = true, ultimo = null;
 const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
 
 function texto(a) {  // mesmo formato do Telegram, para copiar para WhatsApp/Bloomberg
@@ -56,9 +71,23 @@ function desenhar(d) {
   const lista = document.getElementById("lista");
   lista.replaceChildren();
   let dia = "";
+  const compacto = raiz.classList.contains("compacto");
   for (const a of d.alertas) {
     if (a.hora.slice(0, 5) !== dia) { dia = a.hora.slice(0, 5); lista.append(el("div", "dia", dia)); }
-    const c = el("div", `a n${a.nota}` + (!primeira && !vistos.has(a.id) ? " novo" : ""));
+    const novo = !primeira && !vistos.has(a.id) ? " novo" : "";
+    if (compacto) {  // só o título; o subtítulo aparece ao passar o mouse
+      const c = el("div", "lin" + novo);
+      c.title = a.sub || "";
+      const t = el("a", "", a.titulo);
+      t.href = a.link; t.target = "_blank"; t.rel = "noopener";
+      const b = el("button", "", "⧉");
+      b.title = "copiar no formato do Telegram";
+      b.onclick = () => navigator.clipboard.writeText(texto(a)).then(() => { b.textContent = "✓"; });
+      c.append(el("span", "h", a.hora.slice(6)), el("span", `n n${a.nota}`, a.nota), el("span", "f", a.fonte), t, b);
+      lista.append(c);
+      continue;
+    }
+    const c = el("div", `a n${a.nota}` + novo);
     const t = el("div", "t");
     const link = el("a", "", `${a.nota} - ${a.hora.slice(6)} - ${a.fonte} - ${a.titulo}`);
     link.href = a.link; link.target = "_blank"; link.rel = "noopener";
@@ -79,6 +108,7 @@ async function carregar() {
     const r = await fetch("alertas.json?t=" + Date.now(), { cache: "no-store" });
     const d = await r.json();
     const novos = d.alertas.filter(a => !vistos.has(a.id));
+    ultimo = d;
     desenhar(d);
     if (!primeira && novos.length && Notification.permission === "granted") {
       for (const a of novos.slice(0, 5)) {
@@ -104,6 +134,16 @@ function aplicarTema(escuro) { raiz.classList.toggle("escuro", escuro); btTema.t
 const salvo = localStorage.getItem("tema");
 aplicarTema(salvo ? salvo === "escuro" : matchMedia("(prefers-color-scheme: dark)").matches);
 btTema.onclick = () => { const e = !raiz.classList.contains("escuro"); aplicarTema(e); localStorage.setItem("tema", e ? "escuro" : "claro"); };
+
+// modo: só títulos (padrão) ou detalhado; o botão mostra para onde vai
+const btModo = document.getElementById("modo");
+function aplicarModo(c) { raiz.classList.toggle("compacto", c); btModo.textContent = c ? "Detalhado" : "Só títulos"; }
+aplicarModo(localStorage.getItem("modo") !== "detalhado");
+btModo.onclick = () => {
+  const c = !raiz.classList.contains("compacto");
+  aplicarModo(c); localStorage.setItem("modo", c ? "compacto" : "detalhado");
+  if (ultimo) desenhar(ultimo);
+};
 
 const bt = document.getElementById("notif");
 if (!("Notification" in window) || Notification.permission === "granted") bt.style.display = "none";
