@@ -1,6 +1,24 @@
 {
-"atualizado": "08/12 11:14",
+"atualizado": "08/12 11:35",
 "alertas": [
+{
+"id": 561,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Projeto de ajuste fiscal permite a bancos quitar tributos com créditos",
+"link": "https://c-level.folha.uol.com.br/negocios/2026/12/projeto-de-ajuste-fiscal-permite-a-bancos-quitar-tributos-com-creditos.shtml",
+"sub": "O projeto de lei do novo pacote de ajuste fiscal , apresentado nesta terça-feira (8), prevê uma solução para o estoque de créditos tributários das instituições financeiras decorrentes de perdas com inadimplência que ainda estão em seus balanços. Leia mais (12/08/2026 - 11h19)",
+"hora": "08/12 11:19"
+},
+{
+"id": 560,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Rui Costa deve ser o próximo nome confirmado no Lula 4; presidente vai acelerar negociações com Centrão",
+"link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/08/rui-costa-deve-ser-o-proximo-nome-confirmado-no-lula-4-presidente-vai-acelerar-negociacoes-com-centrao.ghtml",
+"sub": "Senador eleito Rui Costa (PT-BA) Maina Diniz/Divulgação O senador eleito Rui Costa (PT-BA) deve ser o próximo ministro a ser confirmado na equipe do presidente Luiz Inácio Lula da Silva (PT) em seu quarto mandato. Além disso, Lula vai acelerar negociações com o Centrão e Frente Ampla para garantir a",
+"hora": "08/12 11:15"
+},
 {
 "id": 559,
 "nota": 7,
