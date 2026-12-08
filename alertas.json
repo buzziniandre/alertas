@@ -1,6 +1,24 @@
 {
-"atualizado": "08/12 18:05",
+"atualizado": "08/12 18:11",
 "alertas": [
+{
+"id": 656,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "PT articula nome de Márcio Macêdo para o Meio Ambiente",
+"link": "https://www.poder360.com.br/poder-governo/pt-articula-nome-de-marcio-macedo-para-o-meio-ambiente/",
+"sub": "Marina Silva quer chefiar estrutura voltada à prevenção de desastres climáticos",
+"hora": "08/12 18:05"
+},
+{
+"id": 655,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Equipe econômica e Trabuco se reúnem com relatores de pautas econômicas no Senado",
+"link": "https://valor.globo.com/politica/noticia/2026/12/08/equipe-economica-e-trabuco-se-reunem-com-relatores-de-pautas-economicas-no-senado.ghtml",
+"sub": "O ministro da Fazenda, Dario Durigan, o ministro da pasta no quarto mandato de Luiz Inácio Lula da Silva (PT), Luiz Carlos Trabuco, o ministro do Planejamento e Orçamento do Brasil, Bruno Moretti, e o secretário da Receita Federal, Robinson Barreirinhas, estão reunidos de maneira reservada com senad",
+"hora": "08/12 18:03"
+},
 {
 "id": 653,
 "nota": 7,
@@ -3168,15 +3186,6 @@
 "link": "https://www1.folha.uol.com.br/poder/2026/12/alcolumbre-pauta-projeto-para-punir-discriminacao-de-bancos-contra-politicos.shtml",
 "sub": "O presidente do Senado , Davi Alcolumbre (União-AP), pautou para esta terça-feira (8) a votação do projeto que criminaliza a discriminação de instituições financeiras a pessoas politicamente expostas. A proposta foi aprovada pela Câmara em junho de 2023, mas seguiu engavetada. Leia mais (12/06/2026",
 "hora": "06/12 18:48"
-},
-{
-"id": 284,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Lula diz que Brasil trabalha para zerar apostas on-line",
-"link": "https://tnonline.uol.com.br/noticias/parana/lula-diz-que-brasil-trabalha-para-zerar-apostas-on-line-1179696",
-"sub": "presidente Luiz Inácio Lula da Silva afirmou neste domingo (6) que o governo vai zerar as apostas on-line no Brasil, as chamadas bets. Segundo ele, a polícia federal tem trabalhado para impedir novo...",
-"hora": "06/12 17:53"
 }
 ]
 }
