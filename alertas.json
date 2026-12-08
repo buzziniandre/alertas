@@ -1,14 +1,50 @@
 {
-"atualizado": "08/12 17:19",
+"atualizado": "08/12 17:32",
 "alertas": [
 {
-"id": 636,
+"id": 640,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "PEC do ajuste fiscal abre margem para adiar pagamento de precatórios e empodera União",
+"link": "https://www.estadao.com.br/politica/coluna-do-estadao/pec-do-ajuste-fiscal-e-cnj-ampliam-poder-da-uniao-sobre-precatorios/",
+"sub": "Manchete atualizada (antes: “PEC do ajuste fiscal e CNJ ampliam poder da União sobre precatórios”).",
+"hora": "08/12 17:25"
+},
+{
+"id": 641,
 "nota": 7,
 "fonte": "Metrópoles",
-"titulo": "Aliados dizem que Márcio França deve comandar o Sebrae",
+"titulo": "Aliados dizem que Márcio França é cotado para assumir o Sebrae",
 "link": "https://www.metropoles.com/colunas/gustavo-zucchi/aliados-dizem-que-marcio-franca-deve-comandar-o-sebrae",
-"sub": "Apesar da vontade do ex-ministro de comandar a ApexBrasil, aliados dizem que ele deve ser indicado para comandar o Sebrae no governo Lula",
-"hora": "08/12 17:09"
+"sub": "Manchete atualizada (antes: “Aliados dizem que Márcio França deve comandar o Sebrae”). Apesar da vontade do ex-ministro de comandar a ApexBrasil, aliados dizem que ele deve ser indicado para comandar o Sebrae no governo Lula",
+"hora": "08/12 17:25"
+},
+{
+"id": 639,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Motta diz que ajuste pode ser votado na quarta na Câmara, aceita reduzir emendas e cobra demais Poderes",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/motta-diz-que-ajuste-pode-ser-votado-na-quarta-na-camara-aceita-reduzir-emendas-e-cobra-demais-poderes.shtml",
+"sub": "O presidente da Câmara, deputado Hugo Motta (Republicanos-PB), afirmou nesta terça-feira (8) que o projeto de lei do novo ajuste fiscal enviado pelo governo do presidente Luiz Inácio Lula da Silva (PT) poderá ser votado pela Casa já na quarta (9). Ele anunciou que o deputado Claudio Cajado (PP-BA) s",
+"hora": "08/12 17:21"
+},
+{
+"id": 638,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Febraban diz ver com preocupação proposta de aumento da CSLL dos bancos",
+"link": "https://valor.globo.com/financas/noticia/2026/12/08/febraban-diz-ver-com-preocupao-proposta-de-aumento-da-csll-dos-bancos.ghtml",
+"sub": "A Federação Brasileira de Bancos (Febraban) afirmou, em nota, que vê com preocupação a proposta de aumento da alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos de 20% para 25%. Segundo a entidade, a elevação da carga tributária em um cenário de juros já elevados tende a encarec",
+"hora": "08/12 17:20"
+},
+{
+"id": 637,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Senado pode fazer duas mudanças que reduzem alíquota da CBS, diz assessor da Fazenda",
+"link": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/senado-pode-fazer-duas-mudancas-que-reduzem-aliquota-da-cbs-diz-assessor-da-fazenda.shtml",
+"sub": "O Senado deve reduzir o percentual de 11,3% estimado pelo TCU (Tribunal de Contas da União) para a CBS (Contribuição sobre Bens e Serviços) em 2027, segundo o assessor especial do ministro da Fazenda João Pedro Nobre. Leia mais (12/08/2026 - 17h18)",
+"hora": "08/12 17:18"
 },
 {
 "id": 635,
@@ -288,15 +324,6 @@
 "link": "https://g1.globo.com/politica/noticia/2026/12/08/motta-define-relator-de-projeto-de-ajuste-fiscal-votacao-do-texto-deve-ocorrer-na-quarta.ghtml",
 "sub": "Presidente da Câmara dos Deputados, Hugo Motta (REPUBLICANOS - PB) Kayo Magalhães / Câmara dos Deputados O presidente da Câmara, Hugo Motta (Republicanos-PB), disse nesta terça-feira (8) que o deputado Cláudio Cajado (PP-BA) será o relator do projeto de lei com as medidas de arrecadação apresentadas",
 "hora": "08/12 15:26"
-},
-{
-"id": 602,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "PEC do ajuste fiscal e CNJ ampliam poder da União sobre precatórios",
-"link": "https://www.estadao.com.br/politica/coluna-do-estadao/pec-do-ajuste-fiscal-e-cnj-ampliam-poder-da-uniao-sobre-precatorios/",
-"sub": "Coluna aponta que PEC do ajuste e CNJ ampliam poder da Uniao sobre precatorios, gerando impacto fiscal.",
-"hora": "08/12 15:16"
 },
 {
 "id": 601,
@@ -3042,15 +3069,6 @@
 "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/06/lula-sobre-ajuste-fiscal-nao-cortaremos-de-educacao-saude-nem-beneficios.htm",
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste domingo, 6, que não permitirá que sejam realizados cortes no orçamento público para saúde, educação ou benefícios sociais no processo de ajuste fiscal para seu quarto mandato, mas que haverá fiscalização mais \"rígida\" para evitar e retirar o",
 "hora": "06/12 17:32"
-},
-{
-"id": 282,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Banco Central do Japão planeja elevar juros a 1,5% ao ano",
-"link": "https://sbtnews.sbt.com.br/noticia/economia/banco-central-do-japao-planeja-elevar-juros-a-1-5-ao-ano",
-"sub": "Alta dos juros japoneses pode provocar a saída de capital estrangeiro do Brasil, pressionando o dólar e a Bolsa de Valores",
-"hora": "06/12 17:13"
 }
 ]
 }
