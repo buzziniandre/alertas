@@ -1,6 +1,33 @@
 {
-"atualizado": "08/12 10:19",
+"atualizado": "08/12 10:26",
 "alertas": [
+{
+"id": 546,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Tarciana Medeiros vai deixar a presidência do Banco do Brasil",
+"link": "https://www.metropoles.com/colunas/matheus-leitao/tarciana-medeiros-vai-deixar-a-presidencia-do-banco-do-brasil",
+"sub": "Executiva mantém a agenda normalmente, mas não seguirá no comando do banco no Lula 4. A previsão é que o sucessor seja anunciado em breve",
+"hora": "08/12 10:22"
+},
+{
+"id": 545,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Lula escolhe o economista Rossano Maranhão para presidir o Banco do Brasil",
+"link": "https://www.metropoles.com/brasil/lula-escolhe-o-economista-rossano-maranhao-para-presidir-o-banco-do-brasil",
+"sub": "Executivo, que presidiu a instituição no primeiro governo petista, substituirá Tarciana Medeiros",
+"hora": "08/12 10:21"
+},
+{
+"id": 544,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "A pedido da Fazenda, Braga adia nova proposta de alíquota da CBS",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/08/braga-adia-para-quarta-apresentacao-da-nova-aliquota-da-cbs-para-2027.htm",
+"sub": "O senador Eduardo Braga (MDB-AM) adiou para quarta-feira (9) a apresentação do relatório sobre a alíquota da Contribuição sobre Bens e Serviços (CBS) para 2027. A expectativa é que o relator apresentasse nesta terça uma nova proposta de alíquota, mas ele adiou por um dia, a pedido do Ministério da F",
+"hora": "08/12 10:17"
+},
 {
 "id": 542,
 "nota": 7,
