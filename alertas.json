@@ -1,6 +1,33 @@
 {
-"atualizado": "08/12 09:12",
+"atualizado": "08/12 09:20",
 "alertas": [
+{
+"id": 535,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "PSB espera que Lula anuncie João Campos como ministro nesta semana",
+"link": "https://valor.globo.com/politica/noticia/2026/12/08/psb-espera-que-campos-seja-anunciado-nesta-semana.ghtml",
+"sub": "Manchete atualizada (antes: “PSB espera que Campos seja anunciado nesta semana”). João Campos: presidente nacional do PSB é cotado para ministro e negocia mais espaço para a legenda no governo Lula Gabriela Biló/Folhapress O comando do PSB tem a expectativa de o presidente nacional do partido, ex-pr",
+"hora": "08/12 09:19"
+},
+{
+"id": 534,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Brasil vai emitir até R$ 4,2 bi em títulos da dívida pública na China",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/brasil-vai-emitir-ate-r-4-2-bi-em-titulos-da-divida-publica-na-china",
+"sub": "Operação inédita busca reduzir a dependência do dólar na fonte de financiamento internacional",
+"hora": "08/12 09:09"
+},
+{
+"id": 533,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Brasil anuncia emissão no mercado chinês com títulos de 3 a 5 anos",
+"link": "https://www.estadao.com.br/economia/brasil-anuncia-emissao-mercado-chines-titulos/",
+"sub": "Brasil detalha prazos de 3 a 5 anos para emissão inédita de títulos no mercado chinês.",
+"hora": "08/12 09:05"
+},
 {
 "id": 532,
 "nota": 7,
@@ -31,11 +58,11 @@
 {
 "id": 529,
 "nota": 7,
-"fonte": "Valor",
-"titulo": "Pacote fiscal segue no radar na véspera das decisões do Copom e do Fed",
-"link": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml",
-"sub": "Manchete atualizada (antes: “Dólar e juros futuros fecham em queda, mas longe das mínimas, após anúncio de medidas fiscais; Ibovespa recua”). Pacote fiscal segue no radar na véspera das decisões do Copom e do Fed os ganhos estimados ainda são incertos e há dúvidas sobre a capacidade das medidas de e",
-"hora": "08/12 08:29"
+"fonte": "UOL",
+"titulo": "Petistas resistem a ajuste fiscal e temem impacto sobre políticas sociais",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/08/petistas-resistem-a-ajuste-fiscal-e-temem-impacto-sobre-politicas-sociais.ghtm",
+"sub": "novo pacote de ajuste fiscal apresentado pelo governo Lula voltou a enfrentar resistências entre deputados do próprio PT na Câmara dos Deputados. A avaliação de parte dos parlamentares da legenda é ...",
+"hora": "08/12 08:58"
 },
 {
 "id": 528,
@@ -205,15 +232,6 @@
 "fonte": "Valor",
 "titulo": "PEC fiscal decepciona e ativos locais devolvem ganhos",
 "link": "https://valor.globo.com/financas/noticia/2026/12/08/pec-fiscal-decepciona-e-ativos-locais-devolvem-ganhos.ghtml",
-"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "08/12 05:00"
-},
-{
-"id": 509,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "PSB espera que Campos seja anunciado nesta semana",
-"link": "https://valor.globo.com/politica/noticia/2026/12/08/psb-espera-que-campos-seja-anunciado-nesta-semana.ghtml",
 "sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
 "hora": "08/12 05:00"
 },
