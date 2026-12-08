@@ -1,5 +1,5 @@
 {
-"atualizado": "08/12 10:12",
+"atualizado": "08/12 10:19",
 "alertas": [
 {
 "id": 542,
@@ -9,6 +9,15 @@
 "link": "https://www.cnnbrasil.com.br/blogs/larissa-rodrigues/politica/ajuste-fiscal-congresso-busca-meio-termo-em-corte-de-emenda-parlamentar/",
 "sub": "Congresso busca meio-termo em corte de emendas parlamentares do pacote fiscal.",
 "hora": "08/12 10:11"
+},
+{
+"id": 543,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "PEC do ajuste incorpora prorrogação do IPI por um mês até cobrança do ‘Imposto do Pecado’",
+"link": "https://www.estadao.com.br/economia/pec-do-ajuste-incorpora-prorrogacao-do-ipi-por-um-mes-ate-cobranca-do-imposto-do-pecado/",
+"sub": "PEC fiscal incorpora prorrogação do IPI, alterando cronograma de arrecadação e impacto fiscal esperado.",
+"hora": "08/12 10:03"
 },
 {
 "id": 541,
