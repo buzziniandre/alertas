@@ -1,6 +1,33 @@
 {
-"atualizado": "08/12 14:01",
+"atualizado": "08/12 14:47",
 "alertas": [
+{
+"id": 595,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Advogados pedem a Lula coordenador do Prerrogativas no Ministério da Justiça",
+"link": "https://www.estadao.com.br/politica/coluna-do-estadao/advogados-pedem-a-lula-coordenador-do-prerrogativas-no-ministerio-da-justica/",
+"sub": "Prerrogativas cotado para Justiça em bastidor.",
+"hora": "08/12 14:42"
+},
+{
+"id": 593,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Márcio Macêdo é sondado para Ministério do Meio Ambiente, e Marina é cotada à Autoridade Climática",
+"link": "https://valor.globo.com/politica/noticia/2026/12/08/marcio-macedo-e-sondado-para-ministerio-do-meio-ambiente-e-marina-e-cotada-a-autoridade-climatica.ghtml",
+"sub": "O ex-ministro Márcio Macêdo foi sondado para assumir o Ministério do Meio Ambiente (MMA) no quarto mandato do presidente Luiz Inácio Lula da Silva. Já a ex-ministra Marina Silva (Rede) é cotada para assumir a futura Autoridade Nacional de Segurança Climática. Leia mais: Segundo fontes ouvidas pelo V",
+"hora": "08/12 14:39"
+},
+{
+"id": 594,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Ajuste fiscal: relator do Orçamento vê dificuldade para governo reunir votos a favor do corte nas emendas",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/08/ajuste-fiscal-relator-do-orcamento-ve-dificuldade-para-governo-reunir-votos-a-favor-do-corte-nas-emendas.ghtml",
+"sub": "O relator do Orçamento de 2027, senador Eduardo Braga (MDB-AM), afirmou nesta terça-feira que o governo do presidente Luiz Inácio Lula da Silva (PT) terá dificuldades para reunir os votos necessários à aprovação do corte nas emendas parlamentares previsto na segunda rodada do ajuste fiscal. O parlam",
+"hora": "08/12 14:33"
+},
 {
 "id": 592,
 "nota": 7,
