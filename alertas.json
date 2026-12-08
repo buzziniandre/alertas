@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 18:11",
+"atualizado": "08/12 18:19",
 "alertas": [
+{
+"id": 657,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Motta fala em 'cortar na própria carne' na discussão do ajuste fiscal; propostas podem ser votadas na quarta",
+"link": "https://g1.globo.com/politica/noticia/2026/12/08/motta-define-relator-de-projeto-de-ajuste-fiscal-votacao-do-texto-deve-ocorrer-na-quarta.ghtml",
+"sub": "Manchete atualizada (antes: “Motta define relator de projeto de ajuste fiscal; votação do texto deve ocorrer na quarta”). O presidente da Câmara, Hugo Motta (Republicanos-PB), disse nesta terça-feira (8) que o Congresso Nacional não se furtará de \"cortar na própria carne\" na discussão do novo pacote",
+"hora": "08/12 18:17"
+},
 {
 "id": 656,
 "nota": 7,
@@ -450,15 +459,6 @@
 "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/08/ira-ficara-sem-vender-petroleo-com-bloqueio-dos-eua-diz-secretario.ghtm",
 "sub": "O secretário do Tesouro dos EUA Estados Unidos, Scott Bessent, afirmou nesta terça-feira (8) que sanções e um bloqueio naval impedirão o Irã de vender petróleo, informou o New York Post.",
 "hora": "08/12 15:33"
-},
-{
-"id": 604,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Motta define relator de projeto de ajuste fiscal; votação do texto deve ocorrer na quarta",
-"link": "https://g1.globo.com/politica/noticia/2026/12/08/motta-define-relator-de-projeto-de-ajuste-fiscal-votacao-do-texto-deve-ocorrer-na-quarta.ghtml",
-"sub": "Presidente da Câmara dos Deputados, Hugo Motta (REPUBLICANOS - PB) Kayo Magalhães / Câmara dos Deputados O presidente da Câmara, Hugo Motta (Republicanos-PB), disse nesta terça-feira (8) que o deputado Cláudio Cajado (PP-BA) será o relator do projeto de lei com as medidas de arrecadação apresentadas",
-"hora": "08/12 15:26"
 },
 {
 "id": 601,
