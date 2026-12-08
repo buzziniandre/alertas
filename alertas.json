@@ -1,14 +1,23 @@
 {
-"atualizado": "08/12 17:09",
+"atualizado": "08/12 17:19",
 "alertas": [
 {
-"id": 633,
+"id": 636,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Aliados dizem que Márcio França deve comandar o Sebrae",
+"link": "https://www.metropoles.com/colunas/gustavo-zucchi/aliados-dizem-que-marcio-franca-deve-comandar-o-sebrae",
+"sub": "Apesar da vontade do ex-ministro de comandar a ApexBrasil, aliados dizem que ele deve ser indicado para comandar o Sebrae no governo Lula",
+"hora": "08/12 17:09"
+},
+{
+"id": 635,
 "nota": 7,
 "fonte": "Folha",
-"titulo": "Dólar sobe a até R$ 5,80, e Bolsa cai após frustração com pacote fiscal",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-alta-com-frustracao-com-pacote-fiscal-e-avanco-da-moeda-no-exterior.shtml",
-"sub": "Manchete atualizada (antes: “Dólar sobe e fecha a R$ 5,72 após frustração com pacote fiscal; Bolsa recua”). O dólar sobe forte nesta terça-feira (8), em meio à decepção de analistas com o ajuste fiscal anunciado pelo governo e à desconfiança em relação à trajetória da dívida pública brasileira. Para",
-"hora": "08/12 17:06"
+"titulo": "Bancada do agro chama pacote de Lula de 'tarifaço fiscal' e tenta mobilizar oposição",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/bancada-do-agro-chama-pacote-de-lula-de-tarifaco-fiscal-e-tenta-mobilizar-oposicao.shtml",
+"sub": "A bancada do agronegócio no Congresso Nacional quer mobilizar frentes parlamentares de oposição ao governo de Luiz Inácio Lula da Silva (PT) para barrar o pacote fiscal preparado pela equipe econômica. Leia mais (12/08/2026 - 17h09)",
+"hora": "08/12 17:09"
 },
 {
 "id": 632,
@@ -36,6 +45,15 @@
 "link": "https://www.cnnbrasil.com.br/politica/centrao-negocia-ministerios-com-porteira-fechada/",
 "sub": "Centrão negocia ministérios com porteira fechada na montagem do governo Lula 4, elevando atrito político.",
 "hora": "08/12 16:51"
+},
+{
+"id": 634,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Crédito tributário para bancos no pacote fiscal deve ficar restrito a calotes do agro",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/08/credito-tributario-para-bancos-no-pacote-fiscal-vai-ficar-restrito-a-calotes-do-agro.ghtml",
+"sub": "O trecho do projeto de lei do pacote fiscal que permite aos bancos transformar em crédito tributário as perdas com calotes ainda não abatidas do lucro vai ficar restrito às dívidas do agronegócio, segundo interlocutores do governo. No texto enviado ao Congresso, a medida valia para as perdas com tod",
+"hora": "08/12 16:49"
 },
 {
 "id": 629,
