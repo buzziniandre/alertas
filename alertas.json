@@ -1,6 +1,24 @@
 {
-"atualizado": "08/12 10:51",
+"atualizado": "08/12 10:57",
 "alertas": [
+{
+"id": 557,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Composição ministerial do Lula 4 tem insatisfação no MDB e no PP",
+"link": "https://www.cnnbrasil.com.br/politica/composicao-ministerial-do-lula-4-tem-insatisfacao-no-mdb-e-no-pp/",
+"sub": "Insatisfação do MDB e PP com a montagem ministerial eleva incerteza sobre base governista no Congresso.",
+"hora": "08/12 10:56"
+},
+{
+"id": 556,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Lula sanciona renegociação do agro com veto a dívida comum",
+"link": "https://c-level.folha.uol.com.br/agro/2026/12/lula-sanciona-renegociacao-do-agro-com-veto-a-divida-comum.shtml",
+"sub": "O presidente Luiz Inácio Lula da Silva ( PT ) sancionou nesta terça-feira (8) o projeto de lei sobre dívidas rurais, com veto a um dispositivo que permitia renegociar títulos de dívida comum, as CCB (Cédula de Crédito Bancário). Leia mais (12/08/2026 - 10h50)",
+"hora": "08/12 10:50"
+},
 {
 "id": 555,
 "nota": 7,
