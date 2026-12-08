@@ -1,6 +1,24 @@
 {
-"atualizado": "08/12 11:35",
+"atualizado": "08/12 11:41",
 "alertas": [
+{
+"id": 563,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Aneel aprova teto para limitar subsídios pagos na conta de luz",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/08/aneel-aprova-teto-para-limitar-subsidios-pagos-na-conta-de-luz.ghtm",
+"sub": "A Aneel (Agência Nacional de Energia Elétrica) aprovou a criação de um teto para limitar os subsídios pagos pelos consumidores na conta de luz.",
+"hora": "08/12 11:36"
+},
+{
+"id": 562,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Líderes procuram Lula para tentar barrar nome do Centrão no Planalto",
+"link": "https://www.metropoles.com/colunas/milena-teixeira/lideres-procuram-lula-para-tentar-barrar-nome-do-centrao-no-planalto",
+"sub": "Lideranças do governo tentam convencer Lula a barrar Isnaldo Bulhões na articulação política do governo",
+"hora": "08/12 11:33"
+},
 {
 "id": 561,
 "nota": 7,
