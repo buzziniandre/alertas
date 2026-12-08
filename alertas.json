@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 11:02",
+"atualizado": "08/12 11:14",
 "alertas": [
+{
+"id": 559,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Governo crê em tramitação célere do pacote fiscal antes do recesso parlamentar",
+"link": "https://veja.abril.com.br/economia/governo-cre-em-tramitacao-celere-do-pacote-fiscal-antes-do-recesso-parlamentar/",
+"sub": "Propostas enfrentam resistência em pontos como o corte de emendas parlamentares e a tributação de títulos",
+"hora": "08/12 11:13"
+},
 {
 "id": 558,
 "nota": 7,
