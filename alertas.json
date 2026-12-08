@@ -1,5 +1,5 @@
 {
-"atualizado": "08/12 11:47",
+"atualizado": "08/12 11:58",
 "alertas": [
 {
 "id": 566,
@@ -9,6 +9,15 @@
 "link": "https://www.cnnbrasil.com.br/politica/lula-deve-escolher-rossano-maranhao-para-o-banco-do-brasil-dizem-aliados/",
 "sub": "Aliados confirmam que Lula deve escolher Rossano Maranhão para o Banco do Brasil.",
 "hora": "08/12 11:46"
+},
+{
+"id": 567,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Rossano Maranhão deve ser presidente do Banco do Brasil: saiba quem é o executivo",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/08/rossano-maranhao-deve-ser-presidente-do-banco-do-brasil-saiba-quem-e-o-executivo.ghtml",
+"sub": "O ex-presidente do Banco do Brasil (BB) Rossano Maranhão foi escolhido para substituir Tarciana Medeiros, que ocupa o cargo desde o início de 2023, como antecipou o colunista do GLOBO Lauro Jardim. Segundo interlocutores do Palácio do Planalto, o nome foi levado ao presidente Lula pelo futuro minist",
+"hora": "08/12 11:41"
 },
 {
 "id": 565,
