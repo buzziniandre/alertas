@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 10:57",
+"atualizado": "08/12 11:02",
 "alertas": [
+{
+"id": 558,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Comissão do Senado adia análise da CBS para quarta (9)",
+"link": "https://www.cnnbrasil.com.br/politica/comissao-do-senado-adia-analise-da-cbs-para-quarta-9/",
+"sub": "Comissão do Senado adia análise da CBS para quarta-feira, postergando decisão fiscal e tributária importante.",
+"hora": "08/12 11:02"
+},
 {
 "id": 557,
 "nota": 7,
