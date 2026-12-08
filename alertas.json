@@ -1,6 +1,24 @@
 {
-"atualizado": "08/12 09:20",
+"atualizado": "08/12 09:32",
 "alertas": [
+{
+"id": 537,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Secretários de Educação reagem a PEC do ajuste fiscal e pedem mudanças",
+"link": "https://www.cnnbrasil.com.br/politica/secretarios-de-educacao-preparam-reacao-contra-pec-do-ajuste-fiscal/",
+"sub": "Manchete atualizada (antes: “Secretários de Educação preparam reação contra PEC do ajuste fiscal”).",
+"hora": "08/12 09:31"
+},
+{
+"id": 536,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Tesouro do Brasil anuncia emissão de até R$ 4,2 bi em títulos de dívida na China",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/08/tesouro-do-brasil-anuncia-emissao-de-ate-r-42-bi-em-titulos-de-divida-na-china.ghtml",
+"sub": "O Tesouro Nacional anunciou nesta terça-feira que fará emissão de títulos da dívida no mercado chinês. A primeira operação será feita no dia 10 de dezembro, e o plano é captar até 5 bilhões yuans, o que corresponde a cerca de R$ 4,2 bilhões em pandas bonds. Essa será a primeira emissão de um país su",
+"hora": "08/12 09:14"
+},
 {
 "id": 535,
 "nota": 7,
