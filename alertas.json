@@ -1,6 +1,33 @@
 {
-"atualizado": "08/12 15:30",
+"atualizado": "08/12 15:36",
 "alertas": [
+{
+"id": 605,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Irã não conseguirá vender petróleo sob bloqueio dos EUA, diz secretário",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/08/ira-ficara-sem-vender-petroleo-com-bloqueio-dos-eua-diz-secretario.ghtm",
+"sub": "O secretário do Tesouro dos EUA Estados Unidos, Scott Bessent, afirmou nesta terça-feira (8) que sanções e um bloqueio naval impedirão o Irã de vender petróleo, informou o New York Post.",
+"hora": "08/12 15:33"
+},
+{
+"id": 604,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Motta define relator de projeto de ajuste fiscal; votação do texto deve ocorrer na quarta",
+"link": "https://g1.globo.com/politica/noticia/2026/12/08/motta-define-relator-de-projeto-de-ajuste-fiscal-votacao-do-texto-deve-ocorrer-na-quarta.ghtml",
+"sub": "Presidente da Câmara dos Deputados, Hugo Motta (REPUBLICANOS - PB) Kayo Magalhães / Câmara dos Deputados O presidente da Câmara, Hugo Motta (Republicanos-PB), disse nesta terça-feira (8) que o deputado Cláudio Cajado (PP-BA) será o relator do projeto de lei com as medidas de arrecadação apresentadas",
+"hora": "08/12 15:26"
+},
+{
+"id": 603,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Motta anuncia relatores do pacote fiscal na Câmara",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/08/motta-anuncia-relatores-do-pacote-fiscal-na-camara.ghtml",
+"sub": "O presidente da Câmara, Hugo Motta (Republicanos-PB), anunciou nesta terça-feira que o deputado Cláudio Cajado (PP-BA) será o relator do projeto de lei do pacote fiscal que aumenta impostos de bancos, do agronegócio e das big techs. A relatoria da proposta de emenda à Constituição (PEC) do pacote fi",
+"hora": "08/12 15:25"
+},
 {
 "id": 602,
 "nota": 7,
