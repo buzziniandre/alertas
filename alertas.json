@@ -1,6 +1,33 @@
 {
-"atualizado": "08/12 13:42",
+"atualizado": "08/12 13:55",
 "alertas": [
+{
+"id": 591,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Segunda rodada do ajuste cria conselho fiscal composto por Três Poderes",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/segunda-rodada-do-ajuste-cria-conselho-fiscal-composto-por-tres-poderes/",
+"sub": "Segunda rodada do ajuste cria conselho fiscal composto pelos Três Poderes.",
+"hora": "08/12 13:54"
+},
+{
+"id": 589,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Projeto de lei do ajuste fiscal inclui mudança em regra de ativos diferidos para bancos",
+"link": "https://valor.globo.com/financas/noticia/2026/12/08/projeto-de-lei-do-ajuste-fiscal-inclui-mudana-em-regra-de-ativos-diferidos-para-bancos.ghtml",
+"sub": "O pacote de ajuste fiscal anunciado ontem pelo governo será implementado, entre outras medidas, por meio do projeto de lei 6.155, do deputado Paulo Pimenta (PT). O projeto, em seus artigos 14º e 15º, traz mudanças nos ativos fiscais diferidos (DTA, na sigla em inglês) dos bancos. Conforme o Valor mo",
+"hora": "08/12 13:46"
+},
+{
+"id": 590,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Ministro do Planejamento diz que limitador de 1,8% para despesa gera economia média de R$ 19 bi por ano",
+"link": "https://oglobo.globo.com/economia/fabio-graner/post/2026/12/ministro-do-planejamento-diz-que-limitador-de-18percent-para-despesa-gera-economia-media-de-r-19-bi-por-ano.ghtml",
+"sub": "O ministro do Planejamento, Bruno Moretti, afirmou que a regra que prevê a despesa sujeita ao teto de gastos crescendo abaixo de 1,8% ao ano em termos reais deve ser olhada como um \"redutor\" e não modifica a base de cálculo do arcabouço fiscal. Segundo ele, ao final do período de ativação dos gatilh",
+"hora": "08/12 13:44"
+},
 {
 "id": 586,
 "nota": 7,
@@ -27,6 +54,15 @@
 "link": "https://valor.globo.com/politica/noticia/2026/12/08/braga-diz-que-corte-em-emendas-deve-dificultar-aprovao-do-pacote-de-ajuste-fiscal.ghtml",
 "sub": "O líder do MDB no Senado, Eduardo Braga (AM), afirmou nesta terça-feira (8) que o corte de emendas parlamentares proposto pelo Executivo federal no novo pacote de ajuste fiscal deve dificultar a aprovação no Congresso. O objetivo do Planalto é votar a proposta de emenda à Constituição com novas medi",
 "hora": "08/12 13:35"
+},
+{
+"id": 588,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Tarciana Medeiros cancela ida a evento do BB em NY em meio à possível troca no comando do banco",
+"link": "https://www.estadao.com.br/economia/tarciana-medeiros-cancela-ida-evento-bb-ny-possivel-troca-comando/",
+"sub": "Tarciana Medeiros cancela ida a evento em NY em meio à possível troca no comando do Banco do Brasil.",
+"hora": "08/12 13:34"
 },
 {
 "id": 584,
@@ -2736,303 +2772,6 @@
 "link": "https://oglobo.globo.com/politica/noticia/2026/12/06/dino-vota-para-validar-lei-da-dosimetria-mas-faz-ressalva-de-que-tema-pode-ser-revisitado-no-supremo.ghtml",
 "sub": "O ministro do Supremo Tribunal Federal (STF) Flávio Dino votou neste domingo a favor de validar a Lei da Dosimetria, que foi promulgada pelo Congresso Nacional com o objetivo de beneficiar os condenados pelos atos golpistas de 8 de janeiro de 2023, incluindo o ex-presidente Jair Bolsonaro. Dino, no",
 "hora": "06/12 13:48"
-},
-{
-"id": 240,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "Trabuco “defende as causas do governo”, diz Lula sobre escolha para Fazenda",
-"link": "https://www.cnnbrasil.com.br/politica/trabuco-defende-as-causas-do-governo-diz-lula-sobre-escolha-para-fazenda/",
-"sub": "Lula endossa Trabuco para a Fazenda afirmando que ele defende as causas do governo.",
-"hora": "06/12 13:47"
-},
-{
-"id": 241,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "Lula diz que montará governo na próxima semana após conversar com partidos",
-"link": "https://www.cnnbrasil.com.br/politica/lula-diz-que-montara-governo-na-proxima-semana-apos-conversar-com-partidos/",
-"sub": "Lula confirma que montará o governo na próxima semana após conversas com partidos.",
-"hora": "06/12 13:47"
-},
-{
-"id": 269,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Ministério da Segurança precisará de dinheirinho extra da Fazenda, diz Lula",
-"link": "https://www.cnnbrasil.com.br/politica/ministerio-da-seguranca-precisara-de-dinheirinho-extra-da-fazenda-diz-lula/",
-"sub": "Lula indica que Ministério da Segurança precisará de recursos extras da Fazenda, gerando impacto fiscal.",
-"hora": "06/12 13:47"
-},
-{
-"id": 239,
-"nota": 8,
-"fonte": "SBT News",
-"titulo": "Lula promete anunciar novos ministros nesta semana",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/lula-promete-anunciar-novos-ministros-apos-sentar-com-centrao",
-"sub": "Presidente disse que retomará conversas com legendas do Centrão para definir a composição do próximo governo",
-"hora": "06/12 13:29"
-},
-{
-"id": 268,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Lula: 'Não haverá corte na saúde ou na educação, ou em benefícios'",
-"link": "https://valor.globo.com/politica/noticia/2026/12/06/lula-nao-havera-corte-na-saude-ou-na-educacao-ou-em-beneficios.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste domingo (6) que não haverá cortes orçamentários nas áreas da saúde, da educação e de benefícios sociais. A declaração foi proferida durante live com André Janones, às vésperas do anúncio de novas medidas de ajuste fiscal pelo Planalto. \"Nós v",
-"hora": "06/12 13:19"
-},
-{
-"id": 267,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Lula diz que Ministério da Segurança vai precisar de “dinheirinho extra”",
-"link": "https://www.metropoles.com/brasil/lula-diz-que-ministerio-da-seguranca-vai-precisar-de-dinheirinho-extra",
-"sub": "Em live, presidente sinalizou necessidade de recursos adicionais para a pasta que será comandada por Alckmin, mas não detalhou valores",
-"hora": "06/12 13:12"
-},
-{
-"id": 266,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Lula diz que começará a montar novo governo e anunciará mais ministros a partir desta semana",
-"link": "https://www.estadao.com.br/politica/lula-diz-que-comecara-a-montar-novo-governo-e-anunciara-mais-ministros-a-partir-desta-semana/",
-"sub": "Lula diz que começará a montar novo governo e anunciará ministros nesta semana.",
-"hora": "06/12 12:59"
-},
-{
-"id": 265,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Lula diz que vai anunciar mais nomes do novo governo a partir da próxima semana",
-"link": "https://valor.globo.com/politica/noticia/2026/12/06/lula-diz-que-vai-anunciar-mais-nomes-do-novo-governo-a-partir-da-proxima-semana.ghtml",
-"sub": "Lula em live com André Janones após operação nas pálpebras Reprodução O presidente Luiz Inácio Lula da Silva (PT) disse neste domingo (6) que, na próxima semana, anunciará mais nomes que irão compor o primeiro escalão do seu quatro mandato na chefia do Executivo federal. Em live com André Janones, L",
-"hora": "06/12 12:56"
-},
-{
-"id": 264,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "Lula diz que começará a anunciar novos ministros nesta semana",
-"link": "https://cbn.globo.com/politica/noticia/2026/12/06/lula-diz-que-comecara-a-anunciar-novos-ministros-nesta-semana.ghtml",
-"sub": "O presidente Lula afirmou, em live nas redes sociais, que começará a anunciar, a partir desta semana, os novos ministros do próximo mandato. Segundo ele, também serão iniciadas as conversas com os partidos que vão integrar a base governista no Congresso Nacional, além de integrantes do próprio PT. L",
-"hora": "06/12 12:53"
-},
-{
-"id": 263,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Lula diz que anunciará novos ministros nesta semana e conversará com partidos aliados",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/06/lula-diz-que-anunciara-novos-ministros-nesta-semana-e-conversara-com-partidos-aliados.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste domingo que anunciará nesta semana o nome dos novos ministros que vão integrar seu quarto mandato. O petista disse que pretende conversar com os partidos que farão parte da base aliada e com o próprio PT antes de definir a composição da Espla",
-"hora": "06/12 12:46"
-},
-{
-"id": 262,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Lula diz que novo ministério da Segurança precisará de dinheiro extra",
-"link": "https://www.poder360.com.br/poder-governo/lula-diz-que-novo-ministerio-da-seguranca-precisara-de-dinheiro-extra/",
-"sub": "Ao explicar escolha de Geraldo Alckmin para comandar a estrutura, presidente afirmou que Fazenda precisa \"se preparar\"",
-"hora": "06/12 12:38"
-},
-{
-"id": 261,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Lula diz que conversará com partidos aliados nesta semana para formar governo",
-"link": "https://g1.globo.com/politica/noticia/2026/12/06/lula-diz-que-conversara-com-partidos-aliados-nesta-semana-para-formar-governo.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva afirmou neste domingo (6) que intensificará nesta semana conversas com partidos aliados para avançar na formação da Esplanada dos Ministérios de seu quarto mandato. A fala aconteceu em live realizada ao lado do deputado reeleito André Janones (Rede-MG) em São P",
-"hora": "06/12 12:32"
-},
-{
-"id": 260,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Ao vivo: Lula faz live com André Janones",
-"link": "https://www.poder360.com.br/poder-governo/ao-vivo-lula-faz-live-com-andre-janones/",
-"sub": "Presidente deve aproveitar conversa para antecipar nomes da equipe",
-"hora": "06/12 11:59"
-},
-{
-"id": 259,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "STF forma maioria para validar Lei da Dosimetria",
-"link": "https://www.poder360.com.br/poder-justica/stf-forma-maioria-para-validar-lei-da-dosimetria/",
-"sub": "Toffoli, Gilmar, Zanin, Nunes Marques e Flávio Dino acompanharam o relator Alexandre de Moraes; regras podem beneficiar Jair Bolsonaro",
-"hora": "06/12 11:42"
-},
-{
-"id": 258,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Saiba quanto pena de Bolsonaro pode cair com julgamento do STF que formou maioria para validar Lei da Dosimetria",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/06/saiba-quanto-pena-de-bolsonaro-pode-cair-com-julgamento-do-stf-que-formou-maioria-para-validar-lei-da-dosimetria.ghtml",
-"sub": "A maioria formada no Supremo Tribunal Federal (STF) neste domingo para validar a Lei da Dosimetria abre caminho para que a pena do ex-presidente Jair Bolsonaro (PL), condenado a 27 anos e três meses de prisão por liderar a trama golpista, seja reduzida para 22 anos e um mês, segundo estimativas apre",
-"hora": "06/12 11:32"
-},
-{
-"id": 257,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "STF tem maioria para validar Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
-"link": "https://valor.globo.com/politica/noticia/2026/12/06/stf-tem-maioria-para-validar-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro.ghtml",
-"sub": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), votou neste domingo (6) pela validação da lei que diminui as penas dos condenados pelos atos golpistas do 8 de janeiro, mas apresentou ressalvas em relação ao voto do relator, Alexandre de Moraes. Com a manifestação, a Corte formou maioria p",
-"hora": "06/12 11:32"
-},
-{
-"id": 256,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "STF tem maioria para validar lei de dosimetria que pode reduzir pena de Bolsonaro",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/stf-tem-maioria-para-validar-lei-de-dosimetria-que-pode-reduzir-pena-de-bolsonaro.shtml",
-"sub": "O plenário do STF (Supremo Tribunal Federal) formou maioria para validar a Lei da Dosimetria, que permite reduzir a pena de condenados pelos ataques de 8 de Janeiro de 2023 e pela trama golpista e deve beneficiar o ex-presidente Jair Bolsonaro (PL) . Leia mais (12/06/2026 - 11h26)",
-"hora": "06/12 11:26"
-},
-{
-"id": 255,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "STF forma maioria para manter Lei da Dosimetria, que pode beneficiar Bolsonaro",
-"link": "https://veja.abril.com.br/brasil/stf-forma-maioria-para-manter-lei-da-dosimetria-que-pode-beneficiar-bolsonaro/",
-"sub": "Placar chegou a 6 a 0 com o voto de Flávio Dino, que acompanhou o relator com ressalvas",
-"hora": "06/12 11:19"
-},
-{
-"id": 254,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "STF forma maioria para validar Lei da Dosimetria, que beneficia Bolsonaro, após voto de Flávio Dino",
-"link": "https://www.estadao.com.br/politica/stf-forma-maioria-para-validar-lei-da-dosimetria-que-beneficia-bolsonaro-apos-voto-de-flavio-dino/",
-"sub": "STF forma maioria para validar Lei da Dosimetria.",
-"hora": "06/12 11:12"
-},
-{
-"id": 253,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "STF forma maioria para manter Lei da Dosimetria; veja os votos",
-"link": "https://cbn.globo.com/politica/noticia/2026/12/06/stf-forma-maioria-para-manter-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro.ghtml",
-"sub": "Com o voto do ministro Flávio Dino, o Supremo Tribunal Federal (STF) formou maioria para manter em vigor a Lei da Dosimetria. Lei da Dosimetria: quem pode ser beneficiado com a mudança nas penas? Sete municípios realizam eleições suplementares para prefeito neste domingo (6) A decisão abre caminho p",
-"hora": "06/12 11:12"
-},
-{
-"id": 252,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Gilmar propõe mudança no regimento do STF que pode levar caso Master ao plenário",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/06/gilmar-prope-nova-regra-no-stf-que-abre-caminho-para-levar-caso-master-ao-plenrio.ghtml",
-"sub": "Decano do Supremo Tribunal Federal (STF), o ministro Gilmar Mendes encaminhou uma proposta de mudança no regimento interno da Corte que pode tirar o caso Master da Segunda Turma e levar para o plenário. O texto, encaminhado ao presidente do STF, Edson Fachin, sugere que inquéritos e ações penais dev",
-"hora": "06/12 11:11"
-},
-{
-"id": 251,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Ministro impedido: Gilmar propõe julgamento em plenário",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/ministro-impedido-gilmar-propoe-julgamento-em-plenario",
-"sub": "Mudança no regimento interno prevê transferência de processos criminais quando dois ou mais integrantes estiverem impedidos ou suspeitos",
-"hora": "06/12 11:04"
-},
-{
-"id": 250,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Com voto de Dino, STF forma maioria para validar a Lei da Dosimetria",
-"link": "https://www.metropoles.com/colunas/manoela-alcantara/com-voto-de-dino-stf-forma-maioria-para-validar-a-lei-da-dosimetria",
-"sub": "Lei da Dosimetria altera o cálculo das penas e as regras de progressão de regime. Julgamento no plenário virtual termina no próximo dia 15",
-"hora": "06/12 11:01"
-},
-{
-"id": 249,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "STF forma maioria pela validade da Lei da Dosimetria que pode reduzir pena de Bolsonaro",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/06/stf-forma-maioria-pela-validade-da-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro.ghtml",
-"sub": "O Supremo Tribunal Federal (STF) formou maioria neste domingo para validar a Lei da Dosimetria, que foi promulgada pelo Congresso Nacional com o objetivo de beneficiar os condenados pelos atos golpistas de 8 de janeiro de 2023, incluindo o ex-presidente Jair Bolsonaro. O julgamento em sessão virtual",
-"hora": "06/12 11:01"
-},
-{
-"id": 248,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "STF tem maioria para validar lei que reduz pena de Bolsonaro",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/stf-valida-lei-da-dosimetria",
-"sub": "Lei da Dosimetria altera regras de punição aos condenados pela trama golpista e pelo 8 de Janeiro; Bolsonaro pode ir para o semiaberto em 2028",
-"hora": "06/12 10:58"
-},
-{
-"id": 247,
-"nota": 7,
-"fonte": "G1",
-"titulo": "STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
-"link": "https://g1.globo.com/politica/noticia/2026/12/06/stf-maioria-lei-dosimetria.ghtml",
-"sub": "Supremo Tribunal Federal (STF) Antonio Augusto/STF O Supremo Tribunal Federal formou maioria de votos para validar a Lei da Dosimetria, que abre caminho para reduzir as penas do ex-presidente Jair Bolsonaro e outros 454 condenados por atos golpistas. Neste domingo, o ministro Flávio Dino também voto",
-"hora": "06/12 10:45"
-},
-{
-"id": 246,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Gilmar propõe alteração no regimento do STF que pode levar caso Master ao plenário da Corte",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/06/gilmar-propoe-alteracao-no-regimento-do-stf-que-pode-levar-caso-master-ao-plenario-da-corte.ghtml",
-"sub": "O ministro e decano do Supremo Tribunal Federal (STF), Gilmar Mendes fez uma proposta para alterar o regimento da Corte em relação a inquéritos e ações penais que estejam sendo analisados por uma Turma, com dois ou mais ministros declarados impedidos. Quando isso acontecer, Gilmar defendeu que o cas",
-"hora": "06/12 10:32"
-},
-{
-"id": 245,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Um estranho no ninho de petistas no Planalto",
-"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/um-estranho-no-ninho-de-petistas-no-planalto.ghtml",
-"sub": "O deputado federal Isnaldo Bulhões (MDB-AL) já é tratado por aliados de Lula como o futuro ministro da Secretaria de Relações Institucionais (SRI). Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "06/12 10:20"
-},
-{
-"id": 238,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Gilmar propõe nova regra no STF que abre caminho para levar caso Master ao plenário",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/gilmar-propoe-nova-regra-no-stf-que-abre-caminho-para-levar-caso-master-ao-plenario.shtml",
-"sub": "O ministro Gilmar Mendes , do STF (Supremo Tribunal Federal), apresentou uma proposta para levar ao plenário completo os inquéritos e ações penais que estiverem nas turmas mas tiverem dois ou mais ministros impedidos de participar dos julgamentos. Leia mais (12/06/2026 - 09h52)",
-"hora": "06/12 09:52"
-},
-{
-"id": 237,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Gilmar propõe mudança no regimento que pode levar Caso Master ao plenário do STF",
-"link": "https://g1.globo.com/politica/noticia/2026/12/06/gilmar-propoe-mudanca-no-regimento-que-pode-levar-caso-master-ao-plenario-do-stf.ghtml",
-"sub": "O ministro Gilmar Mendes propôs uma mudança no regimento do Supremo Tribunal Federal que pode levar inquéritos e eventuais ações penais do caso Master para julgamento no plenário da Corte, tirando casos da investigação da Operação Compliance Zero da Segunda Turma. A proposta prevê que, quando dois m",
-"hora": "06/12 09:09"
-},
-{
-"id": 244,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "O espaço do PT nos governos Lula 3 e 4",
-"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-espaco-do-pt-nos-governos-lula-3-e-4.ghtml",
-"sub": "A montagem do governo Lula 4 ainda está nos primeiros passos, mas lideranças petistas projetam que o partido terá até dez ministros, o mesmo número do atual mandato, apesar de perder a SRI. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "06/12 09:00"
-},
-{
-"id": 243,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "Lei da Dosimetria: quem pode ser beneficiado com a mudança nas penas?",
-"link": "https://cbn.globo.com/programas/jornal-da-cbn/entrevista/2026/12/06/lei-da-dosimetria-quem-pode-ser-beneficiado-com-a-mudanca-nas-penas.ghtml",
-"sub": "O Supremo Tribunal Federal (STF) está a um voto de formar maioria para validar a Lei da Dosimetria, aprovada pelo Congresso Nacional. A norma altera os critérios de cálculo e de cumprimento de penas para crimes contra o Estado Democrático de Direito e pode beneficiar parte dos condenados pelos atos",
-"hora": "06/12 08:12"
-},
-{
-"id": 242,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Trabuco reacende discussão sobre grau de investimento, mas desafios são relevantes",
-"link": "https://valor.globo.com/financas/intraday/post/2026/12/trabuco-reacende-discussao-sobre-grau-de-investimento-mas-desafios-sao-relevantes.ghtml",
-"sub": "A chegada de Luiz Trabuco ao Ministério da Fazenda voltou a despertar expectativas entre autoridades públicas e agentes privados de que o Brasil possa retomar a condição de grau de investimento - o selo de “bom pagador” de um país. Economistas consultados pela reportagem, no entanto, trabalham com p",
-"hora": "06/12 08:00"
 }
 ]
 }
