@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 12:56",
+"atualizado": "08/12 13:02",
 "alertas": [
+{
+"id": 581,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula assina lei que destina mais R$ 13,5 bi a exportadores afetados por tarifas",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/08/lei-amplia-credito-a-exportadores-afetados-por-tarifas-e-conflitos.ghtm",
+"sub": "O presidente Lula sancionou hoje uma lei que acrescenta até R$ 13,5 bilhões ao Plano Brasil Soberano para financiar exportadores, informa a Agência Senado.",
+"hora": "08/12 12:58"
+},
 {
 "id": 579,
 "nota": 7,
@@ -9,6 +18,15 @@
 "link": "https://veja.abril.com.br/politica/a-dor-de-cabeca-de-lula-nos-proximos-passos-da-montagem-da-esplanada/",
 "sub": "Petista enfrentará resistência para a escalação de ministro responsável por articulação política do Planalto no Congresso",
 "hora": "08/12 12:52"
+},
+{
+"id": 580,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Novo pacote fiscal propõe tributação alternativa para perdas de bancos com inadimplência",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/08/novo-pacote-fiscal-propoe-tributacao-alternativa-para-perdas-de-bancos-com-inadimplencia.htm",
+"sub": "BRASÍLIA/SÃO PAULO, 8 Dez (Reuters) - O governo propôs um tratamento tributário alternativo para as perdas dos bancos com empréstimos inadimplentes como parte do pacote fiscal apresentado na ?segunda-feira, permitindo que as instituições financeiras convertam em créditos ?tributários ativos fiscais",
+"hora": "08/12 12:51"
 },
 {
 "id": 578,
