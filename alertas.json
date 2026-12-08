@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 15:24",
+"atualizado": "08/12 15:30",
 "alertas": [
+{
+"id": 602,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "PEC do ajuste fiscal e CNJ ampliam poder da União sobre precatórios",
+"link": "https://www.estadao.com.br/politica/coluna-do-estadao/pec-do-ajuste-fiscal-e-cnj-ampliam-poder-da-uniao-sobre-precatorios/",
+"sub": "Coluna aponta que PEC do ajuste e CNJ ampliam poder da Uniao sobre precatorios, gerando impacto fiscal.",
+"hora": "08/12 15:16"
+},
 {
 "id": 601,
 "nota": 8,
