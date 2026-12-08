@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 14:54",
+"atualizado": "08/12 15:00",
 "alertas": [
+{
+"id": 599,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Novos nomes definirão se governo Lula caminha ao centro",
+"link": "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/novos-nomes-definirao-se-governo-lula-caminha-ao-centro.shtml",
+"sub": "No dizer do presidente Luiz Inácio da Silva ( PT ), começa agora a ser feita a composição do governo \"de verdade\" , com o anúncio de \"quem entra e quem sai\" da equipe no próximo mandato. Leia mais (12/08/2026 - 14h51)",
+"hora": "08/12 14:51"
+},
 {
 "id": 597,
 "nota": 8,
