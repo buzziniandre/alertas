@@ -1,6 +1,24 @@
 {
-"atualizado": "08/12 14:47",
+"atualizado": "08/12 14:54",
 "alertas": [
+{
+"id": 597,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Dada como certa, indicação de Rui Costa para o MME entra em stand by",
+"link": "https://www.poder360.com.br/poder-governo/dada-como-certa-indicacao-de-rui-costa-para-o-mme-entra-em-stand-by/",
+"sub": "Ex-ministro da Casa Civil perdeu força na disputa pelo Ministério de Minas e Energia depois de representantes dos setores de mineração e energia se mobilizarem pela permanência de Alexandre Silveira",
+"hora": "08/12 14:50"
+},
+{
+"id": 596,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Lula deve se reunir hoje com Kassab para selar espaço do PSD no próximo governo",
+"link": "https://valor.globo.com/politica/noticia/2026/12/08/lula-deve-se-reunir-hoje-com-kassab-para-selar-espao-do-psd-no-prximo-governo.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva reservou esta terça-feira (8) e a quarta-feira (9) para finalizar as conversas com presidentes de partidos e lideranças sobre a composição da Esplanada a partir de janeiro de 2027. Uma das reuniões previstas para hoje seria com o presidente nacional do PSD, Gil",
+"hora": "08/12 14:45"
+},
 {
 "id": 595,
 "nota": 7,
@@ -9,6 +27,15 @@
 "link": "https://www.estadao.com.br/politica/coluna-do-estadao/advogados-pedem-a-lula-coordenador-do-prerrogativas-no-ministerio-da-justica/",
 "sub": "Prerrogativas cotado para Justiça em bastidor.",
 "hora": "08/12 14:42"
+},
+{
+"id": 598,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Pacote fiscal mexe pouco no tamanho do gasto e abre espaço para governo acomodar promessas eleitorais de Lula",
+"link": "https://oglobo.globo.com/economia/manoel-ventura/post/2026/12/pacote-fiscal-mexe-pouco-no-tamanho-do-gasto.ghtml",
+"sub": "O governo apresentou o novo pacote fiscal como um ajuste de R$ 100,4 bilhões em 2027: R$ 78,4 bilhões em despesas e R$ 22 bilhões em receitas. O número impressiona, mas o efeito sobre o tamanho do gasto é bem menor. No arcabouço fiscal, quem define quanto a União pode gastar é o limite de despesas.",
+"hora": "08/12 14:41"
 },
 {
 "id": 593,
@@ -2763,51 +2790,6 @@
 "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/06/milei-acusa-lula-de-prejudicar-mercosul-e-critica-encontro-com-lider-iraniano.ghtm",
 "sub": "O presidente argentino Javier Milei criticou o presidente Lula por sua política para o Mercosul e pelo encontro com o presidente do Irã.",
 "hora": "06/12 14:59"
-},
-{
-"id": 272,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Lula diz que não haverá cortes na Saúde e na Educação às vésperas de novo ajuste fiscal",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/06/lula-diz-que-nao-havera-cortes-na-saude-e-na-educacao-as-vesperas-de-novo-ajuste-fiscal.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva afirmou neste domingo que não haverá cortes na saúde e na educação nem mudanças nos benefícios sociais durante seu governo. A declaração foi feita na véspera da apresentação prevista da nova proposta da ajuste fiscal, com a qual o governo pretende conter o cres",
-"hora": "06/12 14:31"
-},
-{
-"id": 274,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "STF forma maioria a favor da Dosimetria; entenda as ressalvas no voto de Dino",
-"link": "https://mais.uol.com.br/v/17431441",
-"sub": "STF formou maioria a favor da constitucionalidade da lei da dosimetria, que pode reduzir a pena do ex-presidente Jair Bolsonaro e de outros condenados pela trama golpista. O ministro Flávio Dino deu...",
-"hora": "06/12 14:29"
-},
-{
-"id": 271,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Lula: 'Fazenda que vá se preparando porque vamos precisar de dinheiro na Segurança Pública'",
-"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/06/lula-fazenda-que-va-se-preparando-porque-vamos-precisar-de-dinheiro-na-seguranca-publica.htm",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) afirmou hoje (6) que o Ministério da Fazenda, que será chefiado por Luiz Carlos Trabuco no seu quarto mandato como presidente, precisará se preparar para destinar recurso suficiente no Orçamento para as secretarias do Ministério da Segurança Pública para q",
-"hora": "06/12 13:52"
-},
-{
-"id": 270,
-"nota": 8,
-"fonte": "Poder360",
-"titulo": "Lula anuncia novos ministros a partir da próxima semana",
-"link": "https://www.poder360.com.br/poder-governo/lula-anuncia-novos-ministros-a-partir-da-proxima-semana/",
-"sub": "Presidente afirma que conversará com os partidos antes de definir a composição; objetivo é concluir mudanças em dezembro",
-"hora": "06/12 13:50"
-},
-{
-"id": 273,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Dino vota para validar Lei da Dosimetria, mas faz ressalva de que tema pode ser revisitado no Supremo",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/06/dino-vota-para-validar-lei-da-dosimetria-mas-faz-ressalva-de-que-tema-pode-ser-revisitado-no-supremo.ghtml",
-"sub": "O ministro do Supremo Tribunal Federal (STF) Flávio Dino votou neste domingo a favor de validar a Lei da Dosimetria, que foi promulgada pelo Congresso Nacional com o objetivo de beneficiar os condenados pelos atos golpistas de 8 de janeiro de 2023, incluindo o ex-presidente Jair Bolsonaro. Dino, no",
-"hora": "06/12 13:48"
 }
 ]
 }
