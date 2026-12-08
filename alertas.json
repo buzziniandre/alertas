@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 16:26",
+"atualizado": "08/12 16:33",
 "alertas": [
+{
+"id": 626,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Líder do partido de Motta cobra cortes do Judiciário no pacote fiscal",
+"link": "https://www.metropoles.com/brasil/lider-de-partido-de-motta-cobra-cortes-do-judiciario-no-pacote-fiscal",
+"sub": "Augusto Coutinho (PE) cobra que os três Poderes sejam incluídos no esforço de ajuste fiscal e aponta ausência de medidas para o Judiciário",
+"hora": "08/12 16:28"
+},
 {
 "id": 624,
 "nota": 7,
@@ -9,6 +18,15 @@
 "link": "https://www.poder360.com.br/poder-congresso/motta-diz-que-congresso-aceita-cortar-emendas-no-ajuste-fiscal/",
 "sub": "Presidente da Câmara diz que Congresso concorda em “cortar na própria carne” para permitir queda da taxa de juros no país",
 "hora": "08/12 16:24"
+},
+{
+"id": 625,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Faep repudia cobrança de IOF sobre LCAs e de Imposto sobre renda rural",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/08/faep-repudia-cobranca-de-iof-sobre-lcas-e-de-imposto-sobre-renda-rural.htm",
+"sub": "ão Paulo, 8 - A Federação da Agricultura do Estado do Paraná (Faep) afirmou, em nota, que repudia as medidas do pacote de ajuste fiscal apresentado nesta segunda-feira, 7, pelo governo federal. As no...",
+"hora": "08/12 16:22"
 },
 {
 "id": 623,
