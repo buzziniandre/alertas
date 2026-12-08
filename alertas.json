@@ -1,6 +1,24 @@
 {
-"atualizado": "08/12 12:10",
+"atualizado": "08/12 12:23",
 "alertas": [
+{
+"id": 573,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Citi: PEC deixa dúvidas sobre ajuste fiscal em cenário global mais adverso",
+"link": "https://www.cnnbrasil.com.br/blogs/lucinda-pinto/economia/money/macroeconomia/citi-pec-deixa-duvidas-sobre-ajuste-fiscal-em-cenario-global-mais-adverso/",
+"sub": "Citi aponta que PEC do ajuste fiscal deixa dúvidas em cenário adverso.",
+"hora": "08/12 12:22"
+},
+{
+"id": 572,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Governo Lula propôs trava mais dura para gastos após cobrança do Congresso por sacrifício maior",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-propos-trava-mais-dura-para-gastos-apos-cobranca-do-congresso-por-sacrificio-maior.shtml",
+"sub": "O governo de Luiz Inácio Lula da Silva (PT) reduziu de 2% para 1,8% o limite de expansão real de gastos que valerá em caso de alta da dívida pública após uma cobrança do Congresso Nacional por um sacrifício maior do Poder Executivo. Foi uma mudança de última hora no pacote, anunciado na tarde desta",
+"hora": "08/12 12:14"
+},
 {
 "id": 571,
 "nota": 7,
