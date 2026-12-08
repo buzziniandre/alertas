@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 18:25",
+"atualizado": "08/12 18:32",
 "alertas": [
+{
+"id": 661,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Governo e Alcolumbre articulam votação de PEC do ajuste direto em plenário",
+"link": "https://www.cnnbrasil.com.br/politica/governo-e-alcolumbre-articulam-votacao-de-pec-do-ajuste-direto-em-plenario/",
+"sub": "Governo e Alcolumbre articulam votação da PEC do ajuste direto em plenário, acelerando cronograma fiscal.",
+"hora": "08/12 18:31"
+},
 {
 "id": 657,
 "nota": 7,
@@ -9,6 +18,24 @@
 "link": "https://g1.globo.com/politica/noticia/2026/12/08/motta-define-relator-de-projeto-de-ajuste-fiscal-votacao-do-texto-deve-ocorrer-na-quarta.ghtml",
 "sub": "Manchete atualizada (antes: “Motta define relator de projeto de ajuste fiscal; votação do texto deve ocorrer na quarta”). O presidente da Câmara, Hugo Motta (Republicanos-PB), disse nesta terça-feira (8) que o Congresso Nacional não se furtará de \"cortar na própria carne\" na discussão do novo pacote",
 "hora": "08/12 18:17"
+},
+{
+"id": 659,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Câmara deve votar projeto de ajuste fiscal nesta quarta-feira e depois PEC, dizem Motta e relator",
+"link": "https://www.estadao.com.br/economia/camara-deve-votar-projeto-do-ajuste-fiscal-nesta-quarta-feira-e-depois-pec-dizem-motta-e-relator/",
+"sub": "Motta e relator cravam votação do projeto de ajuste fiscal nesta quarta e da PEC em seguida.",
+"hora": "08/12 18:15"
+},
+{
+"id": 660,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Lula condiciona passaporte para ministérios a votos no Congresso e Centrão promete ‘trabucar’",
+"link": "https://www.estadao.com.br/politica/vera-rosa/lula-condiciona-passaporte-para-ministerios-a-votos-no-congresso-e-centrao-promete-trabucar/",
+"sub": "Lula condiciona cargos a votos no Congresso e Centrão reage, elevando tensão na articulação do pacote.",
+"hora": "08/12 18:14"
 },
 {
 "id": 658,
