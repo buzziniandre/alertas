@@ -1,6 +1,60 @@
 {
-"atualizado": "08/12 17:32",
+"atualizado": "08/12 17:49",
 "alertas": [
+{
+"id": 642,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Rui Costa cotado para Minas e Energia abre crise no Lula 4",
+"link": "https://www.cnnbrasil.com.br/blogs/pedro-venceslau/politica/rui-costa-cotado-para-minas-e-energia-abre-crise-no-lula-4/",
+"sub": "Rui Costa cotado para Minas e Energia abre crise na montagem do governo Lula 4.",
+"hora": "08/12 17:37"
+},
+{
+"id": 646,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Dólar sobe a R$ 5,72 com frustração sobre pacote fiscal e expectativa pela Superquarta; Ibovespa cai",
+"link": "https://g1.globo.com/economia/noticia/2026/12/08/dolar-ibovespa.ghtml",
+"sub": "Manchete atualizada (antes: “Dólar opera em alta e bate R$ 5,77, com foco em pacote fiscal e à espera da Superquarta; Ibovespa cai”). Corte de emendas, freio nos gastos e aumento de impostos: entenda o novo pacote fiscal do governo O dólar fechou em alta de 0,57% nesta terça-feira (8), cotado a R$ 5",
+"hora": "08/12 17:37"
+},
+{
+"id": 647,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Pacote fiscal deve prejudicar 55% de produtores rurais do Brasil, prevê CNA",
+"link": "https://www.cnnbrasil.com.br/agro/pacote-fiscal-deve-prejudicar-55-de-produtores-rurais-do-brasil-preve-cna/",
+"sub": "CNA aponta que pacote fiscal deve prejudicar maioria dos produtores rurais.",
+"hora": "08/12 17:37"
+},
+{
+"id": 645,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Líder do governo na Câmara quer votar pacote fiscal esta semana; Alcolumbre fala em cronograma",
+"link": "https://www.estadao.com.br/economia/lider-do-governo-na-camara-quer-votar-pacote-fiscal-esta-semana-alcolumbre-fala-em-cronograma/",
+"sub": "Líder do governo busca votar pacote fiscal nesta semana com cronograma definido.",
+"hora": "08/12 17:35"
+},
+{
+"id": 644,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Juros futuros têm alta firme com má recepção a novo pacote fiscal",
+"link": "https://valor.globo.com/financas/noticia/2026/12/08/juros-futuros-tem-alta-firme-com-ma-recepcao-a-novo-pacote-fiscal.ghtml",
+"sub": "Os juros futuros se ajustaram em alta firme hoje, pressionados pela má recepção dos investidores às medidas de ajuste fiscal contidas na Proposta de Emenda à Constituição (PEC) apresentada ontem pelos ministros da Fazenda, Dario Durigan, e do Planejamento e Orçamento, Bruno Moretti. As taxas até se",
+"hora": "08/12 17:30"
+},
+{
+"id": 643,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Mercado reage mal a pacote de Lula: Bolsa cai e dólar vai a R$ 5,72",
+"link": "https://www.poder360.com.br/poder-economia/mercado-reage-mal-a-pacote-de-lula-bolsa-cai-e-dolar-vai-a-r-572/",
+"sub": "Investidores estão céticos sobre estimativas do governo; mercado também aguarda decisões de juros no Brasil e nos EUA",
+"hora": "08/12 17:29"
+},
 {
 "id": 640,
 "nota": 7,
