@@ -1,0 +1,2552 @@
+{
+"atualizado": "08/12 09:12",
+"alertas": [
+{
+"id": 532,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Petróleo sobe com novos ataques a embarcações no Golfo Pérsico e maior importação da China",
+"link": "https://valor.globo.com/financas/noticia/2026/12/08/petrleo-sobe-com-novos-ataques-a-embarcaes-no-golfo-prsico-e-maior-importao-da-china.ghtml",
+"sub": "Os preços do petróleo sobem, após três sessões consecutivas de queda, à medida que uma nova onda de ataques a embarcações no Golfo Pérsico amplia as preocupações com interrupções no fornecimento da commodity. As importações de petróleo da China, que superaram os níveis anteriores à guerra em novembr",
+"hora": "08/12 08:49"
+},
+{
+"id": 531,
+"nota": 7,
+"fonte": "G1",
+"titulo": "'Panda Bonds': Brasil anuncia primeira emissão de títulos da dívida pública na China; entenda",
+"link": "https://g1.globo.com/economia/noticia/2026/12/08/panda-bonds-brasil-anuncia-primeira-emissao-de-titulos-da-divida-publica-na-china-entenda.ghtml",
+"sub": "O Tesouro Nacional anunciou nesta terça-feira (8) a primeira emissão de títulos da dívida pública brasileira no mercado financeiro da China. A operação prevê a captação de até 5 bilhões de iuanes, a moeda chinesa (cerca de R$ 4,27 bilhões). Na prática, o governo brasileiro vai pegar dinheiro emprest",
+"hora": "08/12 08:34"
+},
+{
+"id": 530,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Os questionamentos da Faria Lima com a viabilidade do pacote fiscal",
+"link": "https://veja.abril.com.br/brasil/os-questionamentos-da-faria-lima-com-a-viabilidade-do-pacote-fiscal/",
+"sub": "Abertura de mercado: Investidores argumentam que as mudanças não são estruturais o bastante",
+"hora": "08/12 08:36"
+},
+{
+"id": 529,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Pacote fiscal segue no radar na véspera das decisões do Copom e do Fed",
+"link": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml",
+"sub": "Manchete atualizada (antes: “Dólar e juros futuros fecham em queda, mas longe das mínimas, após anúncio de medidas fiscais; Ibovespa recua”). Pacote fiscal segue no radar na véspera das decisões do Copom e do Fed os ganhos estimados ainda são incertos e há dúvidas sobre a capacidade das medidas de e",
+"hora": "08/12 08:29"
+},
+{
+"id": 528,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula testa fidelidade do centrão",
+"link": "https://noticias.uol.com.br/colunas/josias-de-souza/2026/12/08/lula-testa-fidelidade-do-centrao.htm",
+"sub": "Demorou, mas Lula aprendeu uma lição no terceiro mandato: a lealdade política do centrão é uma virtude facultativa. Em meio à composição do ministério do seu quarto governo, o presidente converteu a votação da segunda rodada do ajuste fiscal num teste de fidelidade. Espera aprovar o novo pacote no S",
+"hora": "08/12 08:03"
+},
+{
+"id": 527,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Com Trabuco no cofre e Alckmin na segurança, Lula arma seu jogo",
+"link": "https://www.metropoles.com/blog-do-noblat/com-trabuco-no-cofre-e-alckmin-na-seguranca-lula-arma-seu-jogo",
+"sub": "Como a aposta em cortes feitos aos poucos busca acalmar os investidores e encerrar boatos internos no governo",
+"hora": "08/12 08:00"
+},
+{
+"id": 526,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Márcio Macêdo é cotado para comandar Meio Ambiente e Marina deve ir para Autoridade Climática",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/08/marcio-macedo-e-cotado-para-comandar-meio-ambiente-e-marina-deve-ir-para-autoridade-climatica.htm",
+"sub": "A ex-ministra do Meio Ambiente Marina Silva (Rede-SP) deverá presidir a Autoridade de Segurança Climática, a ser criada no quarto mandato do presidente Luiz Inácio Lula da Silva. Para comandar o Meio Ambiente, o nome mais cotado é o do ex-ministro da Secretaria-Geral da Presidência Márcio Macêdo, qu",
+"hora": "08/12 08:22"
+},
+{
+"id": 525,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Brasil anuncia emissão de US$ 750 milhões em 'panda bonds'",
+"link": "https://valor.globo.com/financas/noticia/2026/12/08/brasil-anuncia-emissao-de-titulos-no-mercado-domestico-chines-de-ate-us-750-milhoes.ghtml",
+"sub": "O Tesouro Nacional anunciou na manhã desta terça-feira (08) a emissão de título no mercado doméstico chinês de até 5 bilhões de renminbi (US$ 750 milhões), marcando participação inaugural no mercado chinês de Panda Bonds. Os novos títulos serão ofertados em duas tranches, com vencimentos em três ano",
+"hora": "08/12 08:09"
+},
+{
+"id": 524,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Brasil vai captar US$ 750 milhões em panda bonds, títulos emitidos na China",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/08/brasil-faz-na-quinta-emissao-de-panda-bonds-de-ate-5-bi-de-iuanes.ghtm",
+"sub": "O Brasil fará nessa próxima quinta-feira o processo de bookbuilding para emitir até 5 bilhões de iuanes (US$ 750 milhões) em panda bonds no mercado interbancário chinês.",
+"hora": "08/12 07:56"
+},
+{
+"id": 523,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Congresso deve resistir a corte de emendas e aumento de impostos, mas governo aposta na montagem da Esplanada para aprovar pacote fiscal",
+"link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/08/congresso-deve-resistir-a-corte-de-emendas-e-aumento-de-impostos-mas-governo-aposta-na-montagem-da-esplanada-para-aprovar-pacote-fiscal.ghtml",
+"sub": "Centrão mira ministérios de obras e pode assumir a articulação de Lula com o Congresso O Congresso deve resistir ao corte de emendas parlamentares e aumento de impostos, principalmente sobre o agronegócio. O governo aposta, porém, na montagem dos ministérios em negociações com a Frente Ampla e o Cen",
+"hora": "08/12 07:51"
+},
+{
+"id": 522,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Lula sanciona lei que amplia crédito do Plano Brasil Soberano 3",
+"link": "https://www.poder360.com.br/poder-governo/lula-sanciona-lei-que-amplia-credito-do-plano-brasil-soberano-3/",
+"sub": "Medida publicada no \"DOU\" libera até R$ 13,5 bilhões para empresas brasileiras afetadas pelo tarifaço imposto pelos EUA",
+"hora": "08/12 06:40"
+},
+{
+"id": 521,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Tesouro do Brasil vai emitir até R$ 4,2 bi em títulos de dívida na China",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/tesouro-do-brasil-vai-emitir-ate-r-42-bi-em-titulos-de-divida-na-china.shtml",
+"sub": "O Tesouro do Brasil fará no dia 10 de dezembro a primeira emissão de títulos da dívida no mercado chinês. O plano é captar 5 bilhões de yuans, cerca de R$ 4,2 bilhões em panda bonds.",
+"hora": "08/12 06:36"
+},
+{
+"id": 520,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Copom inicia última discussão do ano para decidir se mantém ou altera taxa básica de juros",
+"link": "https://cbn.globo.com/economia/noticia/2026/12/08/copom-inicia-ultima-discussao-do-ano-para-decidir-se-mantem-ou-altera-taxa-basica-de-juros.ghtml",
+"sub": "O Comitê de Política Monetária do Banco Central inicia nesta terça-feira (8) a última reunião do ano para decidir se mantém ou altera a taxa básica de juros. O anúncio será feito nesta quarta-feira (9) e a expectativa do mercado é que a Selic seja mantida em 13,75% ao ano. Nos Estados Unidos, o Fede",
+"hora": "08/12 06:24"
+},
+{
+"id": 519,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Com necessidade de dar sinal fiscal e fechar o Orçamento, governo deve priorizar aprovação de PEC dos gastos",
+"link": "https://oglobo.globo.com/economia/fabio-graner/post/2026/12/com-necessidade-de-dar-sinal-fiscal-e-fechar-o-orcamento-governo-deve-priorizar-aprovacao-de-pec-dos-gastos.ghtml",
+"sub": "Com pouco tempo para aprovar todas as medidas do pacote fiscal anunciado na segunda-feira, o governo deve gastar mais energia política para avançar com a proposta de emenda Constitucional (PEC) que reduz para 1,8% ao ano (acima da inflação) o ritmo de crescimento do teto de gastos, entre uma série d",
+"hora": "08/12 06:00"
+},
+{
+"id": 518,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Saiba quais ministros já foram definidos por Lula para o 4º mandato",
+"link": "https://www.poder360.com.br/poder-governo/saiba-quais-ministros-ja-foram-definidos-por-lula-para-o-4o-mandato-2/",
+"sub": "Geraldo Alckmin e Luiz Carlos Trabuco são os primeiros nomes anunciados; Camilo Santana e Rui Costa devem ser os próximos",
+"hora": "08/12 06:00"
+},
+{
+"id": 517,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "O novo presidente do Banco do Brasil",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-novo-presidente-do-banco-do-brasil.ghtml",
+"sub": "Lula bateu o martelo: Rossano Maranhão será o novo presidente do Banco do Brasil. O anúncio oficial será feito provavelmente ainda nesta semana. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "08/12 05:28"
+},
+{
+"id": 516,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Relator vai propor nesta terça que alíquota da CBS fique abaixo de 11%",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/08/relator-vai-propor-nesta-terca-que-aliquota-da-cbs-fique-abaixo-de-11.htm",
+"sub": "O senador Eduardo Braga (MDB-AM) vai propor nesta terça-feira (8) uma redução na alíquota de 11,3% da Contribuição sobre Bens e Serviços (CBS) para 2027, calculada pelo Tribunal de Contas da União (TCU). A expectativa, segundo interlocutores, é que a alíquota fique entre 10,1% e 10,9%.",
+"hora": "08/12 05:30"
+},
+{
+"id": 515,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "O que fez o governo anunciar uma contenção maior no ritmo de crescimento da despesa previsto no pacote fiscal",
+"link": "https://oglobo.globo.com/economia/fabio-graner/post/2026/12/o-que-fez-o-governo-anunciar-uma-contencao-maior-no-ritmo-de-crescimento-da-despesa-previsto-no-pacote-fiscal.ghtml",
+"sub": "A decisão de reduzir de 2% para 1,8% acima da inflação o ritmo de crescimento dos gastos a ser apresentado na proposta de emenda constitucional (PEC) da nova rodada de medidas fiscais foi tomada de última hora pelos ministros da área econômica em um acerto com os presidentes da Câmara, Hugo Motta, e",
+"hora": "08/12 05:00"
+},
+{
+"id": 514,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Escolha de Felipe Salto gera receio de continuidade na política fiscal",
+"link": "https://www.cnnbrasil.com.br/blogs/lucinda-pinto/economia/money/macroeconomia/escolha-de-felipe-salto-gera-receio-de-continuidade-na-politica-fiscal/",
+"sub": "Receio do mercado com a escolha de Felipe Salto e continuidade da política fiscal.",
+"hora": "08/12 05:14"
+},
+{
+"id": 513,
+"nota": 7,
+"fonte": "G1",
+"titulo": "ENTREVISTA: UE adota 'tratamento discriminatório' contra o Brasil e usa pauta ambiental como protecionismo, diz secretário",
+"link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/entrevista-ue-adota-tratamento-discriminatorio-contra-o-brasil-e-usa-pauta-ambiental-como-protecionismo-diz-secretario.ghtml",
+"sub": "Secretário de Comércio e Relações Internacionais do Ministério da Agricultura e Pecuária (Mapa), Augusto Billi. Reprodução/Redes sociais Duas decisões da União Europeia neste mês vão afetar as exportações brasileiras para o bloco. A partir desta terça-feira (8), a UE vai analisar se o Brasil pode vo",
+"hora": "08/12 05:00"
+},
+{
+"id": 512,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Cotado para equipe econômica, Felipe Salto diz que país não vive crise fiscal",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/08/cotado-para-equipe-economica-felipe-salto-diz-que-pais-nao-vive-crise-fiscal.ghtml",
+"sub": "Cotado para integrar a equipe econômica do futuro ministro da Fazenda, Luiz Carlos Trabuco, o economista-chefe da Warren Investimentos, Felipe Salto, afirmou nesta segunda-feira (7) que o Brasil não enfrenta uma crise fiscal. Durante cerimônia em comemoração aos 34 anos da Secretaria de Política Eco",
+"hora": "08/12 05:00"
+},
+{
+"id": 511,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Curtas",
+"link": "https://valor.globo.com/mundo/noticia/2026/12/08/8e9a68f2-curtas.ghtml",
+"sub": "Irã relata explosões Três petroleiros explodiram e pegaram fogo após atingirem minas navais enquanto navegavam por “canais não autorizados” no Estreito de Ormuz, informou ontem o Irã. Mais cedo, a Marinha iraniana havia relatado que outro petroleiro havia pegado fogo após atingir uma mina naval na p",
+"hora": "08/12 05:00"
+},
+{
+"id": 510,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "PEC fiscal decepciona e ativos locais devolvem ganhos",
+"link": "https://valor.globo.com/financas/noticia/2026/12/08/pec-fiscal-decepciona-e-ativos-locais-devolvem-ganhos.ghtml",
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "08/12 05:00"
+},
+{
+"id": 509,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "PSB espera que Campos seja anunciado nesta semana",
+"link": "https://valor.globo.com/politica/noticia/2026/12/08/psb-espera-que-campos-seja-anunciado-nesta-semana.ghtml",
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "08/12 05:00"
+},
+{
+"id": 508,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Setor financeiro critica nova alta da CSLL",
+"link": "https://valor.globo.com/financas/noticia/2026/12/08/setor-financeiro-critica-nova-alta-da-csll.ghtml",
+"sub": "Nem mesmo a chegada de Luiz Carlos Trabuco, que ainda é presidente do conselho de administração do Bradesco, à equipe econômica foi capaz de impedir um aumento da tributação sobre o setor bancário. No novo pacote apresentado nesta segunda-feira, a alíquota da Contribuição Social sobre o Lucro Líquid",
+"hora": "08/12 05:00"
+},
+{
+"id": 507,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Projeto para as contas públicas será aprovado rapidamente, aposta governo",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/08/projeto-para-as-contas-publicas-sera-aprovado-rapidamente-aposta-governo.ghtml",
+"sub": "O governo do presidente Luiz Inácio Lula da Silva (PT) tem a expectativa de que o novo pacote fiscal de ajuste fiscal apresentado nesta segunda-feira (7) tenha uma tramitação célere no Congresso, com a proposta de emenda à Constituição (PEC) apreciada pelo Senado Federal ainda nesta semana. A ideia",
+"hora": "08/12 05:00"
+},
+{
+"id": 506,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "PEC: ajuste fiscal é o 1º teste de fogo para Trabuco antes mesmo do Lula 4",
+"link": "https://www.metropoles.com/brasil/pec-ajuste-fiscal-e-o-1o-teste-de-fogo-para-trabuco-antes-mesmo-do-lula-4",
+"sub": "Futuro ministro da Fazenda assumirá o cargo em meio a propostas de ajuste fiscal do governo e cenário econômico desafiador",
+"hora": "08/12 04:30"
+},
+{
+"id": 505,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Governo quer usar economia do ajuste fiscal para bancar promessas de Lula",
+"link": "https://www.metropoles.com/brasil/governo-quer-usar-economia-do-ajuste-fiscal-para-bancar-promessas-de-lula",
+"sub": "Equipe econômica prevê destinar parte dos recursos a compromissos do 4º mandato, como reajuste do Bolsa Família e ampliação do Pé-de-Meia",
+"hora": "08/12 04:00"
+},
+{
+"id": 504,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Novo pacote fiscal deve limitar crescimento de despesas do governo durante todo o quarto mandato de Lula",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/08/novo-pacote-fiscal-deve-limitar-crescimento-de-despesas-do-governo-durante-todo-o-quarto-mandato-de-lula.ghtml",
+"sub": "Os gatilhos de contenção de despesas previstos na proposta de emenda à Constituição (PEC) de ajuste fiscal apresentada pelo governo nesta segunda-feira poderão ficar acionados durante todo o quarto mandato do presidente Luiz Inácio Lula da Silva. Segundo projeções do Tesouro Nacional, a dívida públi",
+"hora": "08/12 04:00"
+},
+{
+"id": 503,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Restrição à compensação de créditos tributários preocupa empresas: oito das maiores do país acumulam R$ 93 bi",
+"link": "https://oglobo.globo.com/economia/negocios/noticia/2026/12/08/restricao-a-compensacao-de-creditos-tributarios-preocupa-empresas-oito-das-maiores-do-pais-acumulam-r-93-bi.ghtml",
+"sub": "A restrição ao uso de créditos tributários pelas empresas voltou ao centro das preocupações do setor privado com o pacote de ajuste fiscal anunciado pelo governo federal ontem. A nova proposta prevê, quando acionado o gatilho de crescimento da dívida pública, a vedação de compensações cruzadas de cr",
+"hora": "08/12 04:00"
+},
+{
+"id": 502,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Mercado imobiliário projeta perda de empregos e mais dificuldade para financiamento com medida do ajuste fiscal",
+"link": "https://c-level.folha.uol.com.br/financas/2026/12/mercado-imobiliario-projeta-perda-de-empregos-e-mais-dificuldade-para-financiamento-com-medida-do-ajuste-fiscal.shtml",
+"sub": "O pacote fiscal do governo Lula (PT) prevê um decreto presidencial para cobrar IOF (Imposto sobre Operações Financeiras) sobre novas aplicações em títulos incentivados, hoje isentos de imposto de renda para pessoas físicas, como CRI (Certificados de Recebíveis Imobiliários), CRA (Certificados de Rec",
+"hora": "08/12 04:00"
+},
+{
+"id": 501,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Governo Lula propõe imposto de 5% sobre a receita de big techs que atuam no Brasil",
+"link": "https://g1.globo.com/politica/noticia/2026/12/08/governo-lula-propoe-imposto-de-5percent-sobre-a-receita-de-big-techs-que-atuam-no-brasil.ghtml",
+"sub": "Da esquerda para a direita: o líder do governo Lula na Câmara, Paulo Pimenta, o ministro do Planejamento, Bruno Moretti, e o ministro da Fazenda, Dario Durigan. Gabriela Pires/MPO O líder do governo na Câmara, Paulo Pimenta (PT-RS), apresentou nesta segunda-feira (7) o projeto para taxar big techs q",
+"hora": "08/12 02:00"
+},
+{
+"id": 500,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Congresso conseguirá aprovar o novo pacote fiscal ainda neste ano? Presidente de comissão do Senado responde",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/08/congresso-conseguira-aprovar-o-novo-pacote-fiscal-ainda-neste-ano-presidente-de-comissao-do-senado-responde.ghtml",
+"sub": "O presidente da Comissão de Constituição e Justiça (CCJ) do Senado, Otto Alencar (PSD-BA), avalia que o Congresso terá dificuldades para aprovar a íntegra do novo pacote de ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva (PT) antes do recesso parlamentar, que começa no próximo dia 2",
+"hora": "08/12 00:01"
+},
+{
+"id": 499,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Pacote fiscal: além das emendas, corte de 30% nos fundos partidário e eleitoral gera resistências entre políticos",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/08/pacote-fiscal-alem-das-emendas-corte-de-30percent-nos-fundos-partidario-e-eleitoral-gera-resistencias-entre-politicos.ghtml",
+"sub": "Além da insatisfação de deputados e senadores com a previsão de corte nas emendas parlamentares, o novo pacote de ajuste fiscal apresentado nesta segunda-feira pelo governo do presidente Luiz Inácio Lula da Silva (PT) encontrou resistência nas cúpulas das legendas. A proposta prevê a redução de 30%",
+"hora": "08/12 00:00"
+},
+{
+"id": 498,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Pacote fiscal: relator do Orçamento se reúne com Alcolumbre em meio à expectativa sobre reação do Congresso; governo tem pressa",
+"link": "https://g1.globo.com/politica/noticia/2026/12/08/pacote-fiscal-relator-do-orcamento-se-reune-com-alcolumbre-em-meio-a-expectativa-sobre-reacao-do-congresso-governo-tem-pressa.ghtml",
+"sub": "senador Eduardo Braga (MDB-AM). Ton Molina/Agência Senado O relator do Orçamento 2027, senador Eduardo Braga (MDB-AM), se encontra nesta terça-feira (8) com o presidente do Senado, Davi Alcolumbre (União-AP). Na segunda-feira (7), o governo apresentou um conjunto de medidas para tentar reequilibrar",
+"hora": "08/12 00:00"
+},
+{
+"id": 497,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Ajuste fiscal abre nova frente de atrito entre Lula e bancada ruralista. Entenda por quê",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/08/ajuste-fiscal-abre-nova-frente-de-atrito-entre-lula-e-bancada-ruralista-entenda-por-que.ghtml",
+"sub": "A decisão do governo do presidente Lula de incluir medidas que atingem o agronegócio na segunda rodada do ajuste fiscal abriu uma nova frente de atrito entre o petista e a bancada ruralista no Congresso. A previsão de cobrança do Imposto sobre Operações Financeiras (IOF) sobre as Letras de Crédito d",
+"hora": "08/12 00:00"
+},
+{
+"id": 496,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Reforma Tributária: comissão do Senado pode votar terça-feira alíquota da CBS; relator contesta os 11,3% do TCU",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/08/reforma-tributaria-comissao-do-senado-pode-votar-terca-feira-aliquota-da-cbs-relator-contesta-os-113percent-do-tcu.ghtml",
+"sub": "A Comissão de Assuntos Econômicos (CAE) do Senado discute nesta terça-feira, e pode votar, a alíquota de referência da Contribuição sobre Bens e Serviços (CBS), o tributo federal criado pela Reforma Tributária que substitui o PIS e a Cofins a partir de 1º de janeiro. O tema abre a pauta da reunião,",
+"hora": "08/12 00:00"
+},
+{
+"id": 495,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Nova fase do ajuste fiscal com corte de emendas e taxação do agro testa fidelidade do Centrão enquanto Lula define ministério",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/08/nova-fase-do-ajuste-fiscal-com-corte-de-emendas-e-taxacao-do-agro-testa-fidelidade-do-centrao-enquanto-lula-define-ministerio.ghtml",
+"sub": "A segunda etapa do ajuste fiscal proposto pelo governo de Luiz Inácio Lula da Silva servirá como um teste de fidelidade dos partidos do chamado Centrão em meio à definição do novo Ministério do petista. Nesta segunda, o governo detalhou as medidas que devem ter impacto de cerca de R$ 100 bilhões nas",
+"hora": "08/12 00:00"
+},
+{
+"id": 494,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Governo apresenta PL que taxa big techs e eleva tributo dos bancos",
+"link": "https://www.poder360.com.br/poder-congresso/governo-apresenta-pl-que-taxa-big-techs-e-eleva-tributo-dos-bancos/",
+"sub": "Arrecadação vai para saúde mental e fortalecimento do jornalismo; proposta também aumenta a CSLL dos bancos de 20% para 25%",
+"hora": "07/12 23:54"
+},
+{
+"id": 493,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Agro reage à pacote fiscal: \"inoportuno\" e prejudicial ao crédito no campo",
+"link": "https://www.cnnbrasil.com.br/agro/agro-reage-a-pacote-fiscal-inoportuno-e-prejudicial-ao-credito-no-campo/",
+"sub": "Reação negativa do setor do agronegócio ao pacote fiscal do governo por impacto no crédito.",
+"hora": "07/12 19:22"
+},
+{
+"id": 491,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "A última missão dada a Camilo Santana antes de assumir o coração do governo Lula",
+"link": "https://www.estadao.com.br/politica/coluna-do-estadao/a-ultima-missao-dada-a-camilo-santana-antes-de-assumir-o-coracao-do-governo-lula/",
+"sub": "Coluna do Estadão traz bastidor sobre atribuições de Camilo Santana no governo.",
+"hora": "07/12 19:10"
+},
+{
+"id": 490,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "BC anuncia leilão de linha de até US$ 2 bi nesta terça-feira",
+"link": "https://valor.globo.com/financas/noticia/2026/12/07/bc-anuncia-leilo-de-linha-de-at-us-2-bi-nesta-tera-feira.ghtml",
+"sub": "O Banco Central anunciou que realizará um novo leilão de linha, a venda de dólares com compromisso de recompra, de até US$ 2 bilhões nesta terça-feira, 8 de dezembro. Será a quinta operação de linha de dólar realizada pela autoridade monetária desde 17 de novembro. A linha é um instrumento que irrig",
+"hora": "07/12 19:06"
+},
+{
+"id": 489,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Governo propõe programa permanente para combater fraudes na Previdência",
+"link": "https://g1.globo.com/economia/noticia/2026/12/07/governo-propoe-programa-permanente-para-combater-fraudes-previdenciarias-e-diz-que-vai-manter-bonus-para-servidores.ghtml",
+"sub": "Manchete atualizada (antes: “Governo propõe programa permanente para combater fraudes previdenciárias e diz que vai manter bônus para servidores”). Prédio do Instituto Nacional do Seguro Social (INSS) Rafa Neddermeyer/Agência Brasil A Proposta de Emenda Constitucional (PEC) anunciada pela equipe eco",
+"hora": "07/12 19:29"
+},
+{
+"id": 488,
+"nota": 9,
+"fonte": "CNN Brasil",
+"titulo": "Governo propõe novo ajuste fiscal com impacto de R$ 100,4 bi; veja medidas",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-novo-ajuste-fiscal-com-impacto-de-r-1004-bi-veja-medidas/",
+"sub": "Governo envia novo ajuste fiscal detalhado com impacto de R$ 100,4 bilhões, mexendo com expectativas fiscais.",
+"hora": "07/12 19:11"
+},
+{
+"id": 487,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Centrão vê alto custo político para ajuste fiscal de alcance limitado",
+"link": "https://www.cnnbrasil.com.br/blogs/julliana-lopes/politica/centrao-ve-alto-custo-politico-para-ajuste-fiscal-de-alcance-limitado/",
+"sub": "Centrão aponta custo político para o pacote fiscal, elevando ruído sobre a tramitação.",
+"hora": "07/12 18:53"
+},
+{
+"id": 486,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Seria 'importante' aproveitar a disposição do Congresso para avançar nas indicações ao BC, diz Durigan",
+"link": "https://g1.globo.com/economia/noticia/2026/12/07/seria-importante-aproveitar-a-disposicao-do-congresso-para-avancar-nas-indicacoes-ao-bc-diz-durigan.ghtml",
+"sub": "'Tempos difíceis requerem medidas complexas', diz Trabuco sobre pacote fiscal O ministro da Fazenda, Dario Durigan, afirmou, nesta segunda-feira (07), que seria \"importante\" aproveitar a \"disposição\" do Congresso Nacional para avançar nas indicações para as duas vagas na diretoria do Banco Central,",
+"hora": "07/12 18:06"
+},
+{
+"id": 485,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Trabuco nega que Lula tenha vetado propostas do novo pacote fiscal",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/07/trabuco-nega-que-lula-tenha-vetado-propostas-do-novo-pacote-fiscal.ghtml",
+"sub": "Futuro ministro da Fazenda, Luiz Carlos Trabuco negou que o presidente Luiz Inácio Lula da Silva (PT) tenha vetado qualquer medida do pacote de ajuste fiscal, apresentado pela equipe econômica nesta segunda-feira (7). A declaração contraria informações divulgadas pela imprensa nos últimos dias, como",
+"hora": "07/12 18:14"
+},
+{
+"id": 484,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Moretti diz que aportes a fundo de investimentos dependerão de espaço no limite de 1,8%",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/07/moretti-diz-que-aportes-a-fundo-de-investimentos-dependero-de-espao-no-limite-de-18-pontos-percentuais.ghtml",
+"sub": "O ministro do Planejamento e Orçamento, Bruno Moretti, afirmou, nesta segunda-feira (7), que os aportes ao fundo de investimentos estruturantes previsto na Proposta de Emenda à Constituição (PEC) de ajuste fiscal só poderão ser realizados se as medidas de contenção de gastos forem suficientes para r",
+"hora": "07/12 18:05"
+},
+{
+"id": 483,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Congresso trabalha para aprovar novo ajuste fiscal de Lula ainda nesta semana, mas corte de emendas é dúvida",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/07/congresso-trabalha-para-aprovar-novo-ajuste-fiscal-de-lula-ainda-nesta-semana-mas-corte-de-emendas-e-duvida.ghtml",
+"sub": "A cúpula do Congresso trabalha para aprovar ainda nesta semana parte das medidas que integram a segunda rodada do ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva (PT), apresentada nesta segunda-feira. Apesar da disposição de deputados e senadores para acelerar a tramitação das propo",
+"hora": "07/12 17:54"
+},
+{
+"id": 482,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Trabuco defende autonomia do BC e diz que resultado da política monetária depende do fiscal",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/07/trabuco-defende-autonomia-do-bc-e-diz-que-resultado-da-politica-monetaria-depende-do-fiscal.ghtml",
+"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, defendeu nesta segunda-feira a autonomia do Banco Central (BC) e afirmou que o resultado da política monetária conduzida pela autoridade monetária depende da política fiscal do governo. — A autonomia do Banco Central está bem posta, o mandato dele é",
+"hora": "07/12 17:52"
+},
+{
+"id": 481,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "PEC de Lula corta 30% de emendas e fundo partidário se dívida subir",
+"link": "https://www.poder360.com.br/poder-economia/pec-de-lula-corta-30-de-emendas-e-fundo-partidario-se-divida-subir/",
+"sub": "O governo federal pretende diminuir despesas da União como parte do novo plano de ajuste fiscal, apresentado nesta 2ª feira (7.dez); proposta vai tramitar no Congresso Nacional",
+"hora": "07/12 17:54"
+},
+{
+"id": 480,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Governo Lula apresenta novo pacote para ajuste fiscal de R$100 bilhões",
+"link": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/07/governo-lula-apresenta-novo-pacote-para-ajuste-fiscal-de-r100-bilhoes.htm",
+"sub": "overno Lula apresenta novo pacote para ajuste fiscal de R$100 bilhões - Segunda leva de medidas inclui limite mais apertado para crescimento de gastos, corte de emendas parlamentares e taxação da...",
+"hora": "07/12 17:36"
+},
+{
+"id": 479,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Trabuco cita possível tributação sobre big techs entre temas em discussão na Fazenda",
+"link": "https://veja.abril.com.br/economia/trabuco-cita-possivel-tributacao-sobre-big-techs-entre-temas-em-discussao-na-fazenda/",
+"sub": "Futuro ministro diz que acompanhou elaboração do pacote fiscal como observador e ainda avalia nomes para sua equipe",
+"hora": "07/12 17:40"
+},
+{
+"id": 478,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Trabuco: ‘Tempos difíceis requerem medidas complexas’; futuro ministro antevê controle da dívida",
+"link": "https://www.estadao.com.br/economia/o-que-trabuco-falou-sobre-a-pec-do-ajuste-fiscal/",
+"sub": "Trabuco reforça necessidade de medidas complexas e controle da dívida.",
+"hora": "07/12 17:22"
+},
+{
+"id": 477,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Lula propõe elevar CSLL dos bancos de 20% para 25% com ajuste fiscal",
+"link": "https://www.poder360.com.br/poder-economia/lula-propoe-elevar-csll-dos-bancos-de-20-para-25-com-ajuste-fiscal/",
+"sub": "Governo estima R$ 5 bi extras em 2027 e R$ 21,2 bi até 2030; tributo sobre lucro dos bancos sobe 25% na mesma base de cálculo",
+"hora": "07/12 17:36"
+},
+{
+"id": 476,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Governo propõe novo imposto para big techs que pode render até R$ 7 bi",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/big-techs-e-fundo-eleitoral-entram-no-ajuste-fiscal",
+"sub": "Manchete atualizada (antes: “Big techs e fundo eleitoral entram no ajuste fiscal”). Governo espera arrecadar R$ 29 bilhões até 2030 com imposto sobre as empresas de tecnologia e economizar R$ 5,3 bi com cortes em fundos partidário e eleitoral",
+"hora": "07/12 17:35"
+},
+{
+"id": 475,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Cobrança de IOF sobre títulos isentos pode encarecer crédito, mas reduzir competição com o Tesouro",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/cobranca-de-iof-sobre-titulos-isentos-pode-encarecer-credito-para-empresas-dizem-analistas.shtml",
+"sub": "Manchete atualizada (antes: “Cobrança de IOF sobre títulos isentos pode encarecer crédito para empresas, dizem analistas”). A cobrança de IOF (Imposto sobre Operações Financeiras) sobre os títulos LCIs (Letras de Crédito Imobiliário), LCAs (Letras de Crédito do Agronegócio) e debêntures incentivadas",
+"hora": "07/12 17:35"
+},
+{
+"id": 474,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Alckmin estuda criar secretarias para combate a facções e articulação com estados e municípios",
+"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/alckmin-estuda-criar-secretarias-para-combate-a-faccoes-e-articulacao-com-estados-e-municipios.shtml",
+"sub": "Vice-presidente e futuro ministro da Segurança, Geraldo Alckmin fez uma rodada de conversas com especialistas da área e aliados no último final de semana para definir a estrutura da nova pasta. Leia mais (12/07/2026 - 17h32)",
+"hora": "07/12 17:32"
+},
+{
+"id": 473,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Conjunto de medidas estabiliza a dívida pública em 2030, diz Durigan",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/07/conjunto-de-medidas-estabiliza-a-dvida-pblica-em-2030-diz-durigan.ghtml",
+"sub": "O conjunto de medidas anunciado nesta segunda-feira garante que a dívida pública será estabilizada em 2030, disse o ministro da Fazenda, Dario Durigan. \"A depender da força da aprovação, a estabilização pode ser antecipada\", disse. As medidas dão condições para cumprir a trajetória de resultados fis",
+"hora": "07/12 17:31"
+},
+{
+"id": 472,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Governo quer aproveitar ajuste fiscal para indicar nomes ao Banco Central",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/governo-quer-aproveitar-ajuste-fiscal-para-indicar-nomes-ao-banco-central",
+"sub": "Planalto vê janela de oportunidade no diálogo com o Congresso; Lula poderá indicar até seis novos diretores até 2027",
+"hora": "07/12 17:28"
+},
+{
+"id": 471,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Pacote fiscal vai na direção certa e tributação de títulos isentos corrige ‘disfunção’, avalia IFI",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/07/pacote-fiscal-vai-na-direo-certa-e-tributao-de-ttulos-isentos-corrige-disfuno-avalia-ifi.ghtml",
+"sub": "O novo pacote fiscal apresentado pelo governo vai na direção correta e pode contribuir para recuperar a credibilidade da política econômica, mas representa apenas o início do esforço necessário para estabilizar a dívida pública, avalia Marcus Pestana, diretor-executivo da Instituição Fiscal Independ",
+"hora": "07/12 18:30"
+},
+{
+"id": 470,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Governo mira tributação de big techs e bancos em pacote de ajuste fiscal",
+"link": "https://veja.abril.com.br/economia/governo-mira-tributacao-de-big-techs-e-bancos-em-pacote-de-ajuste-fiscal/",
+"sub": "Medidas incluem elevação de 20% para 25% da alíquota da CSLL dos bancos, além de uma CIDE sobre big techs",
+"hora": "07/12 17:22"
+},
+{
+"id": 469,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Pacote vai permitir estabilizar a dívida pública até 2030, diz Durigan",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/07/pacote-vai-permitir-estabilizar-a-divida-publica-ate-2030-diz-durigan.htm",
+"sub": "O atual ministro da Fazenda, Dario Durigan, afirmou que o pacote fiscal apresentado hoje pelo governo vai permitir estabilizar a dívida pública até 2030, ou talvez até antes.",
+"hora": "07/12 17:21"
+},
+{
+"id": 467,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Governo confirma IOF sobre títulos como LCI e LCA, hoje isentos de IRPF",
+"link": "https://www.metropoles.com/brasil/governo-iof-lci-lca",
+"sub": "Ministro participa de detalhamento dos pontos do pacote fiscal do governo federal para ajuste das contas públicas a partir de 2027",
+"hora": "07/12 17:21"
+},
+{
+"id": 466,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "IOF incidirá sobre todos os títulos hoje isentos e terá efeito equivalente a IR de 5%, diz Durigan",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/07/iof-incidir-sobre-todos-os-ttulos-hoje-isentos-e-ter-efeito-equivalente-a-ir-de-5-pontos-percentuais-diz-durigan.ghtml",
+"sub": "O ministro da Fazenda, Dario Durigan, afirmou nesta segunda-feira (7) que o governo vai editar um decreto para instituir a cobrança do Imposto sobre Operações Financeiras (IOF) sobre títulos hoje isentos, com efeito equivalente ao de uma alíquota de 5% do Imposto de Renda (IR). Ele ressaltou que a m",
+"hora": "07/12 17:17"
+},
+{
+"id": 465,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Durigan afirma que equipe econômica finaliza projeto sobre cobrança de Cide das big techs",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/07/durigan-afirma-que-equipe-economica-finaliza-projeto-sobre-cobranca-de-cide-das-big-techs.ghtml",
+"sub": "O ministro da Fazenda, Dario Durigan, afirmou que a equipe econômica está finalizando um projeto de lei para instituir uma Contribuição de Intervenção no Domínio Econômico (Cide) sobre as big techs. Ele, porém, não detalhou as medidas previstas no texto. Segundo Durigan, a proposta está praticamente",
+"hora": "07/12 17:13"
+},
+{
+"id": 464,
+"nota": 7,
+"fonte": "PlatôBR",
+"titulo": "O recado de Trabuco no anúncio do novo pacote fiscal do governo",
+"link": "https://platobr.com.br/o-recado-de-trabuco-no-anuncio-do-novo-pacote-fiscal-do-governo",
+"sub": "Luiz Carlos Trabuco, indicado pelo presidente Luiz Inácio Lula da Silva (PT) para conduzir a política econômica no quarto mandato do petista, defendeu nesta segunda-feira, 7, o novo pacote de ajuste fiscal do governo, mas fez uma ressalva sobre o alcance das medidas. Segundo o futuro ministro, as pr",
+"hora": "07/12 17:08"
+},
+{
+"id": 463,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Ajuste fiscal: Congresso não deve aceitar corte de 30% em emendas, diz relator do Orçamento",
+"link": "https://www.estadao.com.br/economia/ajuste-fiscal-congresso-nao-deve-aceitar-corte-de-30-em-emendas-diz-relator-do-orcamento/",
+"sub": "Relator do Orçamento aponta resistência do Congresso ao corte de emendas do pacote fiscal.",
+"hora": "07/12 17:07"
+},
+{
+"id": 462,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Lula quer taxar big techs e espera arrecadar R$ 7 bilhões",
+"link": "https://www.poder360.com.br/poder-economia/lula-quer-taxar-big-techs-e-espera-arrecadar-r-7-bilhoes/",
+"sub": "Plano combina cortes de gastos, elevação de impostos com alterações e regras tributárias e limite para despesas públicas",
+"hora": "07/12 17:05"
+},
+{
+"id": 461,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Trabuco defende ajuste fiscal para reduzir juro e estabilizar dívida",
+"link": "https://www.poder360.com.br/poder-economia/trabuco-defende-ajuste-fiscal-para-reduzir-juro-e-estabilizar-divida/",
+"sub": "Futuro ministro diz que pacote fiscal não é \"bala de prata\" e vê condições para queda da Selic caso haja estabilização da dívida",
+"hora": "07/12 17:05"
+},
+{
+"id": 460,
+"nota": 9,
+"fonte": "Folha",
+"titulo": "Novo pacote de ajuste do governo Lula propõe aumento de tributo e trava mais dura para crescimento dos gastos",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-apresenta-pacote-para-economizar-ate-r-78-bi-em-2027-e-preve-alta-de-arrecadacao-de-r-22-bi.shtml",
+"sub": "Manchete atualizada (antes: “Governo Lula apresenta pacote para economizar até R$ 78 bi em 2027 e prevê alta de arrecadação de R$ 22 bi”). O governo de Luiz Inácio Lula da Silva (PT) apresentou nesta segunda-feira (7) uma nova rodada de medidas de ajuste nas contas públicas que inclui uma PEC (propo",
+"hora": "07/12 17:13"
+},
+{
+"id": 459,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "PEC fiscal prevê mecanismos para dar segurança a concessões e PPPs",
+"link": "https://www.cnnbrasil.com.br/infra/pec-fiscal-preve-mecanismos-para-dar-seguranca-a-concessoes-e-ppps/",
+"sub": "PEC fiscal traz mecanismos para dar segurança a concessões e PPPs.",
+"hora": "07/12 16:51"
+},
+{
+"id": 458,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "PEC de ajuste fiscal prevę duas medidas para tentar barrar pautas-bomba",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/07/pec-de-ajuste-fiscal-preve-duas-medidas-para-tentar-barrar-pautas-bomba.htm",
+"sub": "A Proposta de Emenda ŕ Constituiçăo (PEC) de ajuste fiscal apresentada pelo governo hoje prevę duas importantes medidas para garantir que năo haja a aprovaçăo de pautas-bomba, como săo chamados as propostas aprovadas pelo Congresso e outros Poderes que impactam as contas públicas.",
+"hora": "07/12 16:46"
+},
+{
+"id": 457,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "'Consumo das famílias năo será motor do crescimento do PIB', afirma Moretti",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/07/bruno-moretti-fontes-de-crescimento.ghtm",
+"sub": "O ministro do Planejamento, Bruno Moretti, afirmou que o consumo das famílias năo será mais o \"motor\" da economia brasileira e cederá espaço para os investimentos. A manifestaçăo vai contra recentes declaraçőes do presidente reeleito, Luiz Inácio Lula da Silva (PT).",
+"hora": "07/12 16:44"
+},
+{
+"id": 456,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Ibovespa passa a cair com novo pacote fiscal do governo; Dólar também recua",
+"link": "https://cbn.globo.com/economia/noticia/2026/12/07/dolar-cai-e-ibovespa-opera-estavel-com-expectativa-por-novo-pacote-fiscal-do-governo.ghtml",
+"sub": "Manchete atualizada (antes: “Dólar cai e Ibovespa opera estável com expectativa por novo pacote fiscal do governo”). O Ibovespa passou a cair nesta segunda-feira (7), após o anúncio do novo pacote de ajuste fiscal do governo Lula. Por volta das 16h25, o principal índice da bolsa brasileira registrav",
+"hora": "07/12 16:43"
+},
+{
+"id": 455,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Dólar reduz queda e opera a R$ 5,69 após anúncio do novo pacote fiscal; Ibovespa passa a cair",
+"link": "https://g1.globo.com/economia/noticia/2026/12/07/dolar-ibovespa.ghtml",
+"sub": "Manchete atualizada (antes: “Dólar recua a R$ 5,65 com pacote fiscal no radar; Ibovespa tem leve alta”). Dólar fica perto da estabilidade com mercado atento à nova etapa do pacote fiscal O dólar diminuiu o ritmo de queda nesta segunda-feira (7) após o governo iniciar o detalhamento do novo ajuste fi",
+"hora": "07/12 16:43"
+},
+{
+"id": 454,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Bolsa perde força após anúncio de pacote fiscal e mercado reage às falas de Trabuco",
+"link": "https://veja.abril.com.br/economia/bolsa-perde-forca-apos-anuncio-de-pacote-fiscal-e-mercado-reage-as-falas-de-trabuco/",
+"sub": "Ibovespa recua após coletiva sobre medidas de ajuste das contas públicas; investidores avaliam propostas e sinalizações do futuro ministro da Fazenda",
+"hora": "07/12 16:40"
+},
+{
+"id": 453,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Pacote fiscal é ‘grande pacto’ que demanda ‘esforço dos vários Poderes’, dizem ministros",
+"link": "https://veja.abril.com.br/economia/pacote-fiscal-e-grande-pacto-que-demanda-esforco-dos-varios-poderes-dizem-ministros/",
+"sub": "Proposta inclui redução de 30% nas emendas parlamentares e nos fundos Partidário e Eleitoral",
+"hora": "07/12 16:39"
+},
+{
+"id": 452,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "'Compliance de precatórios' deve economizar R$ 15 bilhões, afirma Moretti",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/07/compliance-de-precatorios-deve-economizar-r-15-bilhoes-afirma-moretti.ghtml",
+"sub": "O ministro do Planejamento e Orçamento, Bruno Moretti, afirmou que a proposta de criar uma instância de conformidade para os precatórios, incluída no novo pacote de ajuste fiscal apresentado nesta segunda-feira (7), deve gerar uma economia de R$ 15 bilhões em 2027. Segundo Moretti, a equipe econômic",
+"hora": "07/12 16:38"
+},
+{
+"id": 451,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Trabuco diz que PEC não esgota agenda de ajuste fiscal e que outras medidas poderão ser tomadas",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/07/trabuco-diz-que-pec-no-esgota-agenda-de-ajuste-fiscal-e-que-outras-medidas-podero-ser-tomadas.ghtml",
+"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco Brenno Carvalho/Agência O Globo O futuro ministro da Fazenda, Luiz Carlos Trabuco, afirmou nesta segunda-feira (7) que o conjunto de medidas anunciado pelo governo não representa o esgotamento da agenda de ajuste das contas públicas e que outras prov",
+"hora": "07/12 16:34"
+},
+{
+"id": 450,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Governo prepara decreto para tributar títulos incentivados",
+"link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/governo-prepara-decreto-para-tributar-titulos-incentivados.ghtml",
+"sub": "O pacote anunciado prevê o uso de decreto para tributar títulos incentivados, como LCI e LCA. O governo tentou fazer isso por meio de projeto de lei, mas não conseguiu avançar nesta legislatura. Agora, a medida será adotada por decreto. Matéria exclusiva para assinantes. Para ter acesso completo, ac",
+"hora": "07/12 16:33"
+},
+{
+"id": 449,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "PEC tem teto de despesas de 1,8% acima da inflaçăo caso dívida aumente",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/07/ministros-detalham-nova-rodada-de-medidas-de-ajuste-fiscal.htm",
+"sub": "Manchete atualizada (antes: “Governo apresenta novas medidas de ajuste fiscal com impacto de R$ 78,4 bi”). O governo anunciou agora ŕ tarde o novo pacote de medidas para melhorar a trajetória das contas públicas no novo mandato do presidente Luiz Inácio Lula da Silva. O pacote envolve uma Proposta d",
+"hora": "07/12 16:43"
+},
+{
+"id": 448,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Ações de bancos ampliam perdas com proposta de aumento da CSLL e maior aversão a risco local",
+"link": "https://valor.globo.com/financas/noticia/2026/12/07/aes-de-bancos-ampliam-perdas-com-proposta-de-aumento-da-csll-e-maior-averso-a-risco-local.ghtml",
+"sub": "As ações de bancos estenderam as perdas na tarde desta segunda-feira durante a apresentação da segunda rodada de medidas de ajuste fiscal pelo governo. Assim como foi ventilado anteriormente, o governo confirmou a proposta de aumentar de 20% para 25% a alíquota da CSLL dos bancos. A queda mais inten",
+"hora": "07/12 16:38"
+},
+{
+"id": 447,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Medidas de ajuste não são bala de prata, diz Trabuco em anúncio de pacote",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/tempos-dificeis-requerem-medidas-complexas-diz-trabuco-em-anuncio-de-pacote.shtml",
+"sub": "Manchete atualizada (antes: “Tempos difíceis requerem medidas complexas, diz Trabuco em anúncio de pacote”). O futuro ministro da Fazenda, Luiz Carlos Trabuco , disse nesta segunda-feira (7) as novas medidas apresentadas pela equipe econômica não são uma bala de prata para resolver a questão das con",
+"hora": "07/12 16:34"
+},
+{
+"id": 445,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Dólar fecha em queda, a R$ 5,69, após anúncio de pacote de ajuste fiscal",
+"link": "https://www.metropoles.com/brasil/dolar-fecha-em-queda-a-r-569-apos-anuncio-de-pacote-de-ajuste-fiscal",
+"sub": "Governo Lula apresentou nesta segunda (7/12) um pacote de medidas para melhorar o resultado primário das contas públicas",
+"hora": "07/12 17:15"
+},
+{
+"id": 444,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Saiba quais gastos Lula pretende cortar com ajuste fiscal",
+"link": "https://www.poder360.com.br/poder-economia/saiba-quais-gastos-lula-pretende-cortar-com-ajuste-fiscal/",
+"sub": "Governo federal pretende reduzir despesas da União como parte do novo plano, apresentado nesta 2ª feira (7.dez)",
+"hora": "07/12 16:29"
+},
+{
+"id": 443,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Ibovespa sobe com pacote de Lula, mas recua após detalhes; dólar cai",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/ibovespa-sobe-com-pacote-de-lula-mas-recua-apos-detalhes-dolar-cai",
+"sub": "Governo detallhou na tarde desta segunda, 7, nova etapa do ajuste fiscal; Boletim Focus mostra projeções do mercado às vésperas da decisão do Copom",
+"hora": "07/12 16:28"
+},
+{
+"id": 442,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Bolsa vira para leve baixa; dólar reduz queda com anúncio de PEC",
+"link": "https://www.poder360.com.br/poder-economia/bolsa-vira-para-leve-baixa-dolar-reduz-queda-com-anuncio-de-pec/",
+"sub": "O governo anunciou novas medidas do pacote de ajuste fiscal que podem gerar economia de até R$ 78 bilhões em despesas",
+"hora": "07/12 16:28"
+},
+{
+"id": 441,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Saiba quais impostos Lula pretende aumentar",
+"link": "https://www.poder360.com.br/poder-economia/saiba-quais-impostos-lula-pretende-aumentar/",
+"sub": "Medidas de ampliação das receitas devem render R$ 93,1 bi via novos tributos e decretos, alcançando R$ 348,1 bi no total até 2030",
+"hora": "07/12 16:25"
+},
+{
+"id": 440,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Trabuco: 'Equilíbrio de contas nunca é obra acabada'",
+"link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/trabuco-equilibrio-de-contas-nunca-e-obra-acabada.ghtml",
+"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, disse que as medidas anunciadas hoje não devem ser recebidas como uma bala de prata, mas como um esforço e um legado de medidas planejadas pelas equipes da Fazenda e do Planejamento. Segundo ele, esse é um bom caminho e fortalece o arcabouço fiscal.",
+"hora": "07/12 16:21"
+},
+{
+"id": 439,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Trabuco: 2ª rodada do ajuste é potente e vai deixar dívida mais barata",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-2a-rodada-do-ajuste-e-potente-e-vai-deixar-divida-mais-barata/",
+"sub": "Futuro ministro Trabuco afirma que 2ª rodada do ajuste fiscal é potente e reduzirá o custo da dívida.",
+"hora": "07/12 16:34"
+},
+{
+"id": 438,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Governo quer economizar R$ 16 bi cortando fraudes em benefícios",
+"link": "https://www.poder360.com.br/poder-economia/governo-quer-economizar-r-16-bi-cortando-fraudes-em-beneficios/",
+"sub": "Meta para 2027 está em PEC a ser enviada ao Congresso e afeta programas como Bolsa Família e BPC e até Previdência; até 2030, objetivo é poupar R$ 67,7 bilhões",
+"hora": "07/12 16:31"
+},
+{
+"id": 437,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Pacote fiscal inclui medidas de revisão na concessão de benefícios pela Justiça que podem gerar economia de quase R$ 6 bi",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/07/pacote-fiscal-inclui-medidas-de-revisao-na-concessao-de-beneficios-pela-justica-que-podem-gerar-economia-de-quase-r-6-bi.ghtml",
+"sub": "O novo pacote fiscal apresentado pelo governo nesta segunda-feira inclui mudanças na concessão de benefícios pela Justiça, que podem gerar uma economia de R$ 5,9 bilhões de economia para os cofres públicos em 2027. Segundo o governo, o projeto de emenda à Constituição (PEC) que será apresentado ao C",
+"hora": "07/12 16:23"
+},
+{
+"id": 436,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Governo prevê economia de R$ 21,9 bilhões com fiscalização em benefícios",
+"link": "https://www.metropoles.com/brasil/governo-preve-economia-de-r-219-bilhoes-com-fiscalizacao-em-beneficios",
+"sub": "Plano prevê R$ 16 bilhões com combate a fraudes e outros R$ 5,9 bilhões com maior rigor na concessão judicial de benefícios",
+"hora": "07/12 16:21"
+},
+{
+"id": 435,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Pacote prevê R$ 161,2 bi de ajuste em 2027",
+"link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/pacote-preve-r-1612-bi-de-ajuste-em-2027.ghtml",
+"sub": "O plano apresentado pelo governo na soma de medidas constitucionais e infraconstitucionais prevê um ajuste de R$ 161,2 bilhões em 2027. Ao todo, a projeção para os quatro anos de mandato é de R$ 645,9 bilhões. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e fa",
+"hora": "07/12 16:20"
+},
+{
+"id": 434,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "PEC do ajuste fiscal prevê criação de fundo de investimentos",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/pec-do-ajuste-fiscal-preve-criacao-de-fundo-de-investimentos/",
+"sub": "PEC do ajuste fiscal prevê criação de fundo de investimentos.",
+"hora": "07/12 16:25"
+},
+{
+"id": 433,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Trabuco diz que pacote fiscal não é “bala de prata” para contas públicas",
+"link": "https://veja.abril.com.br/economia/trabuco-diz-que-pacote-fiscal-nao-e-bala-de-prata-para-contas-publicas/",
+"sub": "Futuro ministro da Fazenda defende articulação entre política fiscal e monetária e afirma que medidas podem contribuir para reduzir juros",
+"hora": "07/12 16:23"
+},
+{
+"id": 432,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Veja as medidas previstas na segunda etapa do pacote de ajuste fiscal",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/07/veja-as-medidas-previstas-na-segunda-etapa-do-pacote-de-ajuste-fiscal.ghtml",
+"sub": "Daniel Dan/Pexels O governo apresentou nesta segunda-feira a segunda rodada de medidas de ajuste fiscal destinadas a equacionar a dívida pública e preservar investimentos. Veja o resumo das medidas previstas, ordenadas pela forma de apresentação ao Congresso: Proposta de emenda à Constituição (PEC):",
+"hora": "07/12 16:17"
+},
+{
+"id": 431,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Medidas do novo pacote fiscal săo potentes e robustas, diz Trabuco",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/07/medidas-do-novo-pacote-fiscal-sao-potentes-e-robustas-diz-trabuco.htm",
+"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, afirmou nesta segunda-feira (7) que as medidas anunciadas hoje pelo governo no novo pacote fiscal săo \"potentes e robustas\". Contudo, elas năo se esgotam, disse.",
+"hora": "07/12 16:17"
+},
+{
+"id": 430,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Governo Lula propõe taxar big techs",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/07/governo-lula-propoe-taxar-big-techs.htm",
+"sub": "Governo Lula propõe taxar big techs",
+"hora": "07/12 16:16"
+},
+{
+"id": 429,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Fazenda propõe cortar 30% em emendas e gastos públicos",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/fazenda-propoe-cortar-30-em-emendas-e-gastos-publicos",
+"sub": "Gatilho será acionado em caso de crescimento da dívida pública sobre o PIB; medida faz parte da 2ª fase do ajuste fiscal do governo",
+"hora": "07/12 16:16"
+},
+{
+"id": 428,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Trabuco: \"Tempos difíceis requerem medidas complexas\"",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/trabuco-tempos-dificeis-requerem-medidas-complexas",
+"sub": "Futuro ministro da Fazenda exaltou o novo ajuste fiscal, que, segundo ele, busca a sustentabilidade da dívida pública",
+"hora": "07/12 17:23"
+},
+{
+"id": 427,
+"nota": 7,
+"fonte": "G1",
+"titulo": "'Tempos difíceis requerem medidas complexas', diz Trabuco sobre novo pacote fiscal",
+"link": "https://g1.globo.com/economia/noticia/2026/12/07/tempos-dificeis-requerem-medidas-complexas-diz-trabuco-sobre-novo-pacote-fiscal.ghtml",
+"sub": "O ministro da Fazenda, Dario Durigan, e o futuro ministro da Fazenda, Luiz Carlos Trabuco, no evento do governo de ajuste fiscal GloboNews O novo ministro da Fazenda, Luiz Carlos Trabuco, disse nesta segunda-feira (7) que as medidas anunciadas pelo governo buscam \"a harmonia e a credibilidade de gov",
+"hora": "07/12 16:12"
+},
+{
+"id": 426,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Inclusão de renda agrícola na base do IR deverá aumentar em R$ 6 bilhões a arrecadação em 2027",
+"link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/inclusao-de-renda-agricola-na-base-do-ir-devera-aumentar-em-r-6-bilhoes-a-arrecadacao-em-2027.ghtml",
+"sub": "O governo estima arrecadar R$ 6 bilhões, em 2027, com a inserção da renda agrícola para a base de cálculo do Imposto de Renda. A projeção é que entre 2027 e 2030, essa medida renda R$ 25, 4 bilhões aos cofres públicos. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da mat",
+"hora": "07/12 16:11"
+},
+{
+"id": 425,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Trabuco diz que medidas apresentadas em novo pacote fiscal 'não se esgotam' e nega 'bala de prata'",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/07/trabuco-durante-em-apresentacao-de-pacote-fiscal.ghtml",
+"sub": "Escolhido pelo presidente Luiz Inácio Lula da Silva para comandar o Ministério da Fazenda a partir de 2027, o banqueiro Luiz Trabuco participa da apresentação do novo pacote fiscal nesta segunda-feira. Ele disse que as medidas não se esgotam. Perfil: Trabuco, o ‘filósofo banqueiro’ que agora será mi",
+"hora": "07/12 16:09"
+},
+{
+"id": 424,
+"nota": 8,
+"fonte": "CBN",
+"titulo": "Governo apresenta pacote de R$ 100 bi para limitar gastos e aumentar impostos em 2027",
+"link": "https://cbn.globo.com/economia/noticia/2026/12/07/governo-apresenta-pacote-de-r-100-bilhoes-para-limitar-gastos-e-aumentar-impostos-em-2027.ghtml",
+"sub": "O governo federal anunciou, em entrevista coletiva nesta segunda-feira (7), um conjunto de medidas para tentar reequilibrar as contas públicas. Entre as propostas está a limitação ao crescimento de gastos, corte de emendas parlamentares e aumento de tributos para elevar a arrecadação. No total, o go",
+"hora": "07/12 16:12"
+},
+{
+"id": 423,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Governo anuncia nova rodada de ajuste fiscal com impacto de R$ 100 bilhões",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/07/governo-anuncia-nova-rodada-de-ajuste-fiscal-com-impacto-de-r-100-bilhes.ghtml",
+"sub": "Governo apresenta a nova etapa do plano de equilíbrio das contas públicas e ampliação de investimentos Brenno Carvalho/Agência O Globo O governo estima que a nova etapa do pacote fiscal, anunciada nesta segunda-feira (7), terá impacto de R$ 100,4 bilhões nas contas públicas em 2027. Desse total, R$",
+"hora": "07/12 16:11"
+},
+{
+"id": 422,
+"nota": 9,
+"fonte": "O Globo",
+"titulo": "Governo apresenta novo pacote fiscal, com aumento de receitas, limite de 1,8% para gastos e prevê impacto de R$ 100 bi no ano",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/07/governo-apresenta-novo-pacote-fiscal.ghtml",
+"sub": "Manchete atualizada (antes: “Governo apresenta novo pacote fiscal, com aumento de receitas, corte de emendas e limite de 2% para gastos”). O governo de Luiz Inácio Lula da Silva apresenta nesta segunda-feira mais uma fase do ajuste fiscal concebido após a vitória nas eleições deste ano. Agora, o foc",
+"hora": "07/12 16:25"
+},
+{
+"id": 421,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Nova rodada do ajuste fiscal prevê revisão de benefícios para evitar fraude",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/nova-rodada-do-ajuste-fiscal-preve-revisao-de-beneficios-para-evitar-fraude/",
+"sub": "Nova rodada do ajuste fiscal prevê revisão de benefícios para evitar fraude",
+"hora": "07/12 16:16"
+},
+{
+"id": 420,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Nova rodada do ajuste fiscal prevê cobrar IOF de títulos de LCI e LCA",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/nova-rodada-do-ajuste-fiscal-preve-cobrar-iof-de-titulos-de-lci-e-lca/",
+"sub": "Nova rodada do ajuste fiscal prevê cobrar IOF de LCI e LCA",
+"hora": "07/12 16:16"
+},
+{
+"id": 419,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Camilo Santana será relator de novo ajuste fiscal do governo",
+"link": "https://www.poder360.com.br/poder-congresso/camilo-santana-sera-relator-de-novo-pacote-de-ajuste-fiscal/",
+"sub": "Senador ficará responsável pela PEC antes de assumir a Casa Civil; Executivo estima economizar R$ 17,2 bilhões com corte de emendas parlamentares",
+"hora": "07/12 16:11"
+},
+{
+"id": 418,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Governo propõe conselho para discutir contas públicas entre os Três Poderes",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/governo-propoe-conselho-para-discutir-contas-publicas-entre-os-tres-poderes",
+"sub": "Antecipada pelo SBT News, a medida foi articulada por Luiz Trabuco e tem como objetivo a análise econômica, política e jurídica das propostas de ajuste fiscal",
+"hora": "07/12 16:11"
+},
+{
+"id": 417,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Pacote do governo prevê decreto presidencial para taxar títulos como LCI e LCA com IOF",
+"link": "https://g1.globo.com/economia/noticia/2026/12/07/pacote-do-governo-preve-decreto-presidencial-para-taxar-titulos-como-lci-e-lca-com-iof.ghtml",
+"sub": "O novo pacote do governo para tentar trazer as contas públicas de volta ao azul contempla, também, a taxação dos chamados títulos incentivados, como LCI e LCA, com o Imposto Sobre Operações Financeiras (IOF).",
+"hora": "07/12 16:11"
+},
+{
+"id": 416,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Ajuste fiscal: governo enviará projeto de lei para combater supersalários",
+"link": "https://www.metropoles.com/brasil/ajuste-fiscal-governo-enviara-projeto-de-lei-para-combater-supersalarios",
+"sub": "Texto prevê diferenciar verbas remuneratórias e indenizatórias; PEC exigirá divulgação dos salários de agentes públicos",
+"hora": "07/12 16:06"
+},
+{
+"id": 415,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Nova rodada do ajuste fiscal proíbe criar pisos para novos gastos até 2030",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/nova-rodada-do-ajuste-fiscal-proibe-criar-pisos-para-novos-gastos-ate-2030/",
+"sub": "Nova regra fiscal proíbe criar novos pisos de gastos até 2030, reforçando o ajuste.",
+"hora": "07/12 16:09"
+},
+{
+"id": 414,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Moretti espera que BC possa reduzir taxa de juros com PEC de ajuste fiscal",
+"link": "https://www.metropoles.com/brasil/moretti-espera-que-bc-possa-reduzir-taxa-de-juros-com-pec-de-ajuste-fiscal",
+"sub": "Ministro participa de entrevista coletiva em Brasília para detalhar pontos do pacote fiscal para aperto das contas públicas",
+"hora": "07/12 16:04"
+},
+{
+"id": 413,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Nova rodada do ajuste fiscal propõe mecanismos de controle de precatórios",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/nova-rodada-do-ajuste-fiscal-propoe-mecanismos-de-controle-de-precatorios/",
+"sub": "Medidas do ajuste fiscal incluem novos mecanismos de controle de precatórios.",
+"hora": "07/12 16:01"
+},
+{
+"id": 412,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Pacote fiscal fala em ganho de R$ 161 bi em 2027 e R$ 646 bi até 2030",
+"link": "https://www.poder360.com.br/poder-economia/novo-pacote-fiscal-estima-r-178-bilhoes-em-2027-e-r-298-bilhoes-ate-2030/",
+"sub": "Manchete atualizada (antes: “Nova PEC fala em ganho de R$ 78 bi em 2027 e R$ 298 bi até 2030”). Plano combina cortes de gastos, elevação de impostos com alterações e regras tributárias e limite para despesas públicas.",
+"hora": "07/12 16:01"
+},
+{
+"id": 411,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "PEC fiscal prevê trava de 1,8% para gastos e corte de 30% nas emendas",
+"link": "https://www.metropoles.com/brasil/governo-lula-anuncio-pacote-fiscal-trabuco-durigan",
+"sub": "Manchete atualizada (antes: “Durigan, Trabuco e Moretti detalham novo ajuste fiscal. Acompanhe”). Nova etapa do pacote fiscal contém medidas para conter despesas e ampliar a arrecadação",
+"hora": "07/12 16:01"
+},
+{
+"id": 410,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "PEC prevê limite para crescimento de gastos de 1,8% acima da inflação em caso de alta da dívida",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/07/pec-do-ajuste-fiscal-vai-propor-limite-de-crescimento-real-das-despesas-abaixo-de-18percent.ghtml",
+"sub": "O pacote de medidas de ajuste fiscal anunciado nesta segunda-feira (7) pelo governo prevê a edição de uma Proposta de Emenda Constitucional (PEC) que traz gatilhos a serem acionados se a dívida pública estiver em alta. Na prática, esses gatilhos limitariam o crescimento real das despesas públicas a",
+"hora": "07/12 15:50"
+},
+{
+"id": 409,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Ministro do Planejamento diz que novo pacote é ‘pacto' para estabilizar dívida e afirma que medidas vão permitir cortar juros",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/07/ministro-do-planejamento-diz-que-novo-pacote-e-pacto-para-estabilizar-divida-e-afirma-que-medidas-vao-permitir-cortar-juros.ghtml",
+"sub": "O ministro do Planejamento e Orçamento, Bruno Moretti, afirmou nesta segunda-feira que a nova etapa do ajuste fiscal apresentada pelo governo é um \"pacto\" estabelecido com os Três Poderes e setores da sociedade para estabilizar a dívida pública. Segundo ele, as medidas devem permitir a flexibilizaçã",
+"hora": "07/12 15:49"
+},
+{
+"id": 408,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Ajuste fiscal confirma a intenção de reduzir emendas parlamentares em 30%",
+"link": "https://www.metropoles.com/brasil/ajuste-fiscal-confirma-a-intencao-de-reduzir-emendas-parlamentares-em-30",
+"sub": "Corte atingiria emendas individuais, de bancada e de comissão e seria acionado caso a dívida pública cresça em relação ao PIB",
+"hora": "07/12 15:48"
+},
+{
+"id": 407,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Não há crise fiscal estrita no Brasil, diz Felipe Salto, cotado para equipe de Trabuco na Fazenda",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/nao-ha-crise-fiscal-estrita-no-brasil-diz-felipe-salto-cotado-para-equipe-de-trabuco-na-fazenda.shtml",
+"sub": "Cotado para integrar a equipe econômica do futuro ministro da Fazenda, Luiz Carlos Trabuco , Felipe Salto afirmou nesta segunda-feira (7) que o Brasil não enfrenta \"uma crise fiscal estrita\", e comentou que não haverá bala de prata para solucionar os déficits nas contas públicas . Leia mais (12/07/2",
+"hora": "07/12 15:47"
+},
+{
+"id": 406,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Irã diz que quatro petroleiros atingiram minas e pegaram fogo no Estreito de Ormuz",
+"link": "https://valor.globo.com/mundo/noticia/2026/12/07/ir-diz-que-quatro-petroleiros-atingiram-minas-e-pegaram-fogo-no-estreito-de-ormuz.ghtml",
+"sub": "Três petroleiros explodiram e pegaram fogo após atingirem minas navais enquanto navegavam por “canais não autorizados” no Estreito de Ormuz, informou nesta segunda-feira (7) a Marinha da Guarda Revolucionária do Irã, segundo a imprensa estatal. Os incidentes teriam ocorrido na hora anterior ao anúnc",
+"hora": "07/12 15:49"
+},
+{
+"id": 405,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "PT resiste a entregar articulação ao Centrão",
+"link": "https://www.cnnbrasil.com.br/blogs/taina-falcao/politica/pt-resiste-a-entregar-articulacao-ao-centrao/",
+"sub": "PT resiste a entregar articulação ao Centrão, tensionando a base do governo Lula 4.",
+"hora": "07/12 15:52"
+},
+{
+"id": 404,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Tarcísio cobra liderança política para ajuste fiscal no Brasil",
+"link": "https://www.poder360.com.br/poder-brasil/tarcisio-cobra-lideranca-politica-para-ajuste-fiscal-no-brasil/",
+"sub": "Governador de SP projeta crescimento zero da economia em 2027 e critica pacote de medidas sancionado por Lula",
+"hora": "07/12 15:49"
+},
+{
+"id": 403,
+"nota": 9,
+"fonte": "CNN Brasil",
+"titulo": "Segunda rodada do ajuste fiscal terá impacto de R$ 100,4 bilhões em 2027",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/segunda-rodada-do-ajuste-fiscal-tera-impacto-de-r-1004-bilhoes-em-2027/",
+"sub": "Segunda rodada do ajuste fiscal traz impacto concreto de R$ 100,4 bilhões em 2027.",
+"hora": "07/12 15:52"
+},
+{
+"id": 402,
+"nota": 9,
+"fonte": "O Globo",
+"titulo": "Limite de crescimento das despesas ficou em 1,8%",
+"link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/limite-de-crescimento-das-despesas-ficou-em-18percent.ghtml",
+"sub": "Como antecipei mais cedo, o limite de crescimento real das despesas ficou abaixo do 2%. O ministro Bruno Moretti acaba de anunciar que o teto será de 1,8%. O impacto para 2027 é de cerca de R$ 17 bilhões. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o",
+"hora": "07/12 15:38"
+},
+{
+"id": 401,
+"nota": 9,
+"fonte": "Poder360",
+"titulo": "Governo espera economizar R$ 78 bi em 2027 com PEC",
+"link": "https://www.poder360.com.br/poder-economia/governo-espera-economizar-r-78-bi-em-2027-com-pec/",
+"sub": "Plano inclui trava para gastos, corte de emendas e aumento de tributos; medidas também podem elevar receitas em R$ 22 bi",
+"hora": "07/12 16:09"
+},
+{
+"id": 400,
+"nota": 10,
+"fonte": "Veja",
+"titulo": "Governo apresenta pacote de ajuste fiscal de R$100 bi com gatilhos para limitar despesas",
+"link": "https://veja.abril.com.br/economia/governo-apresenta-pacote-de-ajuste-fiscal-de-r100-bi-com-gatilhos-para-limitar-despesas/",
+"sub": "Pacote prevê redução de 30% nas emendas parlamentares, aumento de tributos sobre bancos e limite para o crescimento das despesas",
+"hora": "07/12 15:51"
+},
+{
+"id": 399,
+"nota": 10,
+"fonte": "O Globo",
+"titulo": "Corte de gastos e aumento de receitas: entenda ponto a ponto o novo pacote fiscal do governo",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/07/corte-de-gastos-e-aumento-de-receitas-entenda-ponto-a-ponto-o-novo-pacote-fiscal-do-governo.ghtml",
+"sub": "O governo apresentou nesta segunda-feira o \"Plano do equilíbrio das contas, crescimento econômico e incentivo ao investimento\", segunda etapa do ajuste fiscal depois da lei aprovada pelo Congresso em novembro. O pacote reúne uma proposta de emenda à Constituição (PEC), projetos de lei e um decreto.",
+"hora": "07/12 15:41"
+},
+{
+"id": 398,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Irã diz que 4 petroleiros atingiram minas e pegaram fogo no Estreito de Ormuz",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/07/ira-diz-que-4-petroleiros-atingiram-minas-e-pegaram-fogo-no-estreito-de-ormuz.htm",
+"sub": "7 Dez (Reuters) - Três petroleiros explodiram e pegaram ?fogo após ?colidirem com minas navais enquanto navegavam por ?canais não autorizados? ?no ?Estreito ?de Ormuz na ?última hora, ?informou a Marinha da Guarda Revolucionária do ?Irã nesta segunda-feira, segundo ?a ?mídia estatal.",
+"hora": "07/12 15:36"
+},
+{
+"id": 397,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Governo anuncia taxação de 25% para bancos e IR para agronegócio",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-anuncia-taxacao-de-25-para-bancos-e-ir-para-agronegocio/",
+"sub": "Governo detalha taxação de 25% para bancos e incidência de IR para o agronegócio.",
+"hora": "07/12 15:46"
+},
+{
+"id": 396,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "PEC do ajuste fiscal propõe redução de 30% nas emendas parlamentares",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/pec-do-ajuste-fiscal-propoe-reducao-de-30-nas-emendas-parlamentares/",
+"sub": "Governo propõe redução de 30% em emendas parlamentares na PEC do ajuste fiscal.",
+"hora": "07/12 15:46"
+},
+{
+"id": 395,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Leia a íntegra da apresentação do ajuste fiscal do Lula 4",
+"link": "https://www.poder360.com.br/poder-integras/leia-a-integra-da-apresentacao-do-ajuste-fiscal-do-lula-4/",
+"sub": "Plano contempla gatilho de contenção de gastos e limitação do crescimento real de despesas; governo mira economia de R$ 297,8 bi",
+"hora": "07/12 15:41"
+},
+{
+"id": 394,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "PEC do ajuste fiscal propõe limitar crescimento dos gastos públicos em 1,8%",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/pec-do-ajuste-fiscal-propoe-limitar-crescimento-dos-gastos-publicos-em-18/",
+"sub": "PEC do ajuste fiscal propõe limitar crescimento dos gastos públicos em 1,8%.",
+"hora": "07/12 15:38"
+},
+{
+"id": 390,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Ajuste prevê impactar R$ 161,2 bilhões em 2027 e R$ 645,9 bilhões até 2030",
+"link": "https://www.metropoles.com/brasil/ajuste-fiscal-impacto-r-6459-bilhoes",
+"sub": "Texto faz parte de um conjunto de iniciativas para conter o crescimento das despesas públicas e melhorar a trajetória da dívida",
+"hora": "07/12 15:41"
+},
+{
+"id": 389,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Novo pacote de ajuste do governo inclui cobrança de IOF sobre títulos como LCA e LCI",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/novo-pacote-de-ajuste-do-governo-inclui-cobranca-de-iof-sobre-titulos-como-lca-e-lci.shtml",
+"sub": "O novo pacote de medidas fiscais do governo do presidente Luiz Inácio Lula da Silva ( PT ) inclui a cobrança de IOF (Imposto sobre Operações Financeiras) de títulos incentivados, como LCAs (Letras de Crédito do Agronegócio) e LCIs (Letras de Crédito Imobiliário). Leia mais (12/07/2026 - 15h24)",
+"hora": "07/12 15:24"
+},
+{
+"id": 388,
+"nota": 9,
+"fonte": "G1",
+"titulo": "Governo apresenta propostas para limitar gastos, cortar emendas e aumentar impostos; entenda",
+"link": "https://g1.globo.com/economia/noticia/2026/12/07/governo-apresenta-propostas-para-limitar-gastos-cortar-emendas-e-aumentar-impostos-entenda.ghtml",
+"sub": "O governo federal anunciou nesta segunda-feira (7) um conjunto de medidas para tentar reequilibrar as contas públicas, que vêm registrando déficits sucessivos nos últimos anos. As propostas incluem limites ao crescimento dos gastos, corte de emendas parlamentares e aumento de tributos para elevar a",
+"hora": "07/12 15:24"
+},
+{
+"id": 387,
+"nota": 9,
+"fonte": "Folha",
+"titulo": "Entenda 2ª fase do ajuste fiscal de Lula, que tem trava mais dura para gastos e corte de emendas",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/entenda-2a-fase-do-ajuste-fiscal-de-lula-que-tem-trava-mais-dura-para-gastos-e-corte-de-emendas.shtml",
+"sub": "O novo pacote de medidas de ajuste do governo de Luiz Inácio Lula da Silva (PT) prevê um conjunto de ações para conter gastos e aumentar a arrecadação, com impacto potencial de R$ 100 bilhões no ano que vem. Leia mais (12/07/2026 - 15h23)",
+"hora": "07/12 15:23"
+},
+{
+"id": 386,
+"nota": 9,
+"fonte": "O Globo",
+"titulo": "Governo propõe taxar big techs, elevar imposto de bancos e incluir renda do agro no IR mínimo em pacote fiscal",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/07/governo-propoe-taxar-big-techs-elevar-imposto-de-bancos-e-incluir-renda-do-agro-no-ir-minimo-em-pacote-fiscal.ghtml",
+"sub": "O novo pacote fiscal do governo de Luiz Inácio Lula da Silva tem medidas para ampliar a arrecadação, repetindo a estratégia adotada desde o início do terceiro mandato do presidente. Entre elas estão o aumento da tributação de bancos, a inclusão da renda agrícola no Imposto de Renda mínimo cobrado da",
+"hora": "07/12 15:22"
+},
+{
+"id": 385,
+"nota": 9,
+"fonte": "O Globo",
+"titulo": "Governo apresenta pacote com impacto de R$ 100 bi e reforça desaceleração das despesas; veja medidas",
+"link": "https://oglobo.globo.com/economia/fabio-graner/post/2026/12/governo-apresenta-pacote-com-impacto-de-r-100-bi-e-reforca-desaceleracao-das-despesas-veja-medidas.ghtml",
+"sub": "O pacote de medidas fiscais que o governo apresenta nesta segunda-feira tem como eixo central a constitucionalização de um ritmo de crescimento da despesa sujeita ao teto de gastos abaixo de 2%, enquanto a dívida pública estiver crescendo em proporção do tamanho da economia. A estratégia, que começa",
+"hora": "07/12 15:22"
+},
+{
+"id": 382,
+"nota": 9,
+"fonte": "Poder360",
+"titulo": "Saiba quem será afetado pelo pacote fiscal de Lula",
+"link": "https://www.poder360.com.br/poder-economia/saiba-quem-sera-afetado-pelo-pacote-fiscal-de-lula/",
+"sub": "Plano combina cortes de gastos, elevação de impostos, alterações nas regras tributárias e limite para despesas públicas",
+"hora": "07/12 16:13"
+},
+{
+"id": 380,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Alcolumbre se reúne com relator da PEC do Ajuste Fiscal e ministros",
+"link": "https://www.metropoles.com/colunas/milena-teixeira/alcolumbre-se-reune-com-relator-da-pec-do-ajuste-fiscal-e-ministros",
+"sub": "Governo quer aprovar PEC do Ajuste Fiscal até 18 de dezembro. Texto prevê gatilhos para conter gastos e revisão de benefícios tributários",
+"hora": "07/12 15:10"
+},
+{
+"id": 379,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Felipe Salto entra para equipe de transição de Trabuco e deve ganhar cargo no Ministério da Fazenda",
+"link": "https://oglobo.globo.com/economia/fabio-graner/post/2026/12/felipe-salto-entra-para-equipe-de-transicao-de-trabuco-e-deve-ganhar-cargo-no-ministerio-da-fazenda.ghtml",
+"sub": "O economista Felipe Salto está participando da equipe de transição de Luiz Carlos Trabuco no Ministério da Fazenda e deve ganhar um cargo na nova gestão, que assumirá a pasta a partir do ano que vem. Segundo interlocutores, o cargo que Salto deverá assumir ainda está em discussão. Também são cotados",
+"hora": "07/12 14:56"
+},
+{
+"id": 378,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Plano fiscal terá fundo de investimento com recursos de novos impostos",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/07/governo-apresenta-plano-fiscal-com-fundo-de-investimento-e-novos-impostos.ghtm",
+"sub": "O plano de ajuste fiscal que o governo federal apresenta ainda hoje vai buscar o equilíbrio das contas públicas com ampliaçăo de investimentos. A proposta é mexer com as faixas de maior renda, preservar pisos da saúde e da educaçăo e viabilizar a elevaçăo do investimento público. O UOL teve acesso a",
+"hora": "07/12 14:46"
+},
+{
+"id": 376,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Trabuco começa a formar sua equipe",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/trabuco-comeca-a-formar-sua-equipe.ghtml",
+"sub": "Felipe Salto, economista-chefe da Warren Investimentos, deve ser mesmo anunciado amanhã oficialmente como o primeiro escolhido para a equipe de Luiz Carlos Trabuco na Fazenda. Vai ocupar a Secretaria do Tesouro. Um nome que agrada ao mercado financeiro. Matéria exclusiva para assinantes. Para ter ac",
+"hora": "07/12 14:19"
+},
+{
+"id": 374,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Cúpula do Congresso deu aval à PEC do ajuste fiscal",
+"link": "https://www.cnnbrasil.com.br/blogs/taina-falcao/politica/cupula-do-congresso-deu-aval-a-pec-do-ajuste-fiscal/",
+"sub": "Cúpula do Congresso dá aval à PEC do ajuste fiscal, avançando a tramitação do pacote.",
+"hora": "07/12 13:58"
+},
+{
+"id": 373,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "De olho em novo ajuste fiscal, governo adia urgência de projeto contra bets",
+"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/de-olho-em-novo-ajuste-fiscal-governo-adia-urgencia-de-projeto-contra-bets.shtml",
+"sub": "De olho em um novo pacote de ajuste fiscal, o governo Lula não retomou o pedido de urgência para aprovar o projeto que criminaliza a exploração de apostas online no país, e o texto pode ficar para 2027. Leia mais (12/07/2026 - 13h54)",
+"hora": "07/12 13:54"
+},
+{
+"id": 372,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Novo pacote fiscal prevê aumento de tributação de bancos e criação de contribuição para big techs",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/novo-pacote-fiscal-do-governo-preve-aumento-da-csll-dos-bancos-e-criacao-de-cide-para-bigs-techs.shtml",
+"sub": "Manchete atualizada (antes: “Novo pacote fiscal do governo prevê aumento da CSLL dos bancos e criação de Cide para bigs techs”). O novo pacote de medidas fiscais do governo Luiz Inácio Lula da Silva (PT) prevê o aumento da CSLL (Contribuição Social sobre o Lucro Líquido) dos bancos e uma taxação sob",
+"hora": "07/12 13:58"
+},
+{
+"id": 371,
+"nota": 9,
+"fonte": "Metrópoles",
+"titulo": "Pacote fiscal deve atingir supersalários e aposentadorias",
+"link": "https://www.metropoles.com/brasil/pacote-fiscal-deve-atingir-supersalarios-e-aposentadorias",
+"sub": "Governo deve discutir mudanças previdenciárias via PEC e deixar a regulamentação dos supersalários para um projeto de lei em separado",
+"hora": "07/12 13:32"
+},
+{
+"id": 370,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Pacote fiscal trará impacto sobre supersalários e aposentadorias",
+"link": "https://www.metropoles.com/brasil/pacote-fiscal-trara-impacto-sobre-supersalarios-e-aposentadorias",
+"sub": "Governo deve discutir mudanças previdenciárias via PEC e deixar a regulamentação dos supersalários para um projeto de lei em separado",
+"hora": "07/12 13:32"
+},
+{
+"id": 369,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "PT reage à ida de Isnaldo Bulhões à SRI e teme impacto nas eleições de 2028",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/07/pt-reage-a-ida-de-isnaldo-bulhoes-a-sri-e-teme-impacto-nas-eleicoes-de-2028.htm",
+"sub": "possibilidade de o líder do MDB na Câmara, Isnaldo Bulhões (AL), assumir a Secretaria de Relações Institucionais (SRI) abriu uma disputa com o PT pelo comando da articulação política do governo Lula...",
+"hora": "07/12 12:55"
+},
+{
+"id": 368,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Lula quer anunciar ministros do centrão em live com Janones no sábado",
+"link": "https://www.metropoles.com/colunas/matheus-leitao/lula-quer-anunciar-ministros-do-centrao-em-live-com-janones-no-sabado",
+"sub": "Camilo Santana já atua como chefe da Casa Civil sem nomeação oficial; até lá, presidente usará a semana para avaliar indicações nome a nome",
+"hora": "07/12 12:48"
+},
+{
+"id": 367,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Lula prioriza deputados na divisão de ministérios e aposta na Câmara para conter Senado bolsonarista",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/lula-prioriza-deputados-na-divisao-de-ministerios-e-aposta-na-camara-para-conter-senado-bolsonarista.shtml",
+"sub": "O presidente Lula ( PT ) tem priorizado deputados nas negociações de ministérios , apostando na construção de uma base sólida na Câmara para conter eventuais derrotas no Senado , que terá perfil mais bolsonarista a partir de 2027. Aliados do petista afirmam que a negociação com senadores se dará num",
+"hora": "07/12 12:33"
+},
+{
+"id": 366,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Ajuste fiscal: governo Lula fará anúncio; Trabuco deve sinalizar que PEC não esgota medidas",
+"link": "https://mais.uol.com.br/v/17431602",
+"sub": "om a presença de Luiz Carlos Trabuco, nome escolhido para assumir o Ministério da Fazenda a partir de 2027, o governo Lula anunciou para a tarde desta segunda-feira (7) o anúncio de medidas ligadas a...",
+"hora": "07/12 10:47"
+},
+{
+"id": 365,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "A articulação de Lula para acelerar o novo ajuste fiscal no Senado",
+"link": "https://veja.abril.com.br/politica/a-articulacao-de-lula-para-acelerar-o-novo-ajuste-fiscal-no-senado/",
+"sub": "Pacote deve combinar restrições a despesas e maior tributação dos bancos; Jaques Wagner e Camilo Santana são apontados como peças centrais",
+"hora": "07/12 12:31"
+},
+{
+"id": 364,
+"nota": 9,
+"fonte": "Poder360",
+"titulo": "Assista ao vivo no Poder360 o anúncio da PEC do ajuste fiscal",
+"link": "https://www.poder360.com.br/poder-economia/ao-vivo-governo-lula-anuncia-novo-pacote-fiscal/",
+"sub": "Bruno Moretti (Planejamento), Dario Durigan (Fazenda) e Luiz Carlos Trabuco (futuro ministro da Fazenda) participam do evento",
+"hora": "07/12 12:32"
+},
+{
+"id": 363,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Trabuco e Durigan foram juntos para reunião com Hugo Motta sobre pacote fiscal",
+"link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/trabuco-e-durigan-foram-juntos-para-reuniao-com-hugo-motta-sobre-pacote-fiscal.ghtml",
+"sub": "Dario Durigan e Luiz Carlos Trabuco saíram no mesmo carro do Palácio Alvorada para a residência oficial do presidente da Câmara, Hugo Motta, onde tratam da tramitação da PEC de ajuste fiscal. Há informações de que o presidente do Senado, Davi Alcolumbre, também deve participar da reunião. Alcolumbre",
+"hora": "07/12 12:16"
+},
+{
+"id": 362,
+"nota": 8,
+"fonte": "SBT News",
+"titulo": "Trabuco convida Salto para time; mercado reage positivamente",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/trabuco-convida-salto-para-time-mercado-reage-positivamente",
+"sub": "Economista-chefe da Warren Investimentos deve assumir Secretaria do Tesouro e já despacha com futuro ministro da Fazenda",
+"hora": "07/12 12:12"
+},
+{
+"id": 361,
+"nota": 8,
+"fonte": "CBN",
+"titulo": "Lula fecha pacote fiscal com foco em despesas obrigatórias e novos impostos",
+"link": "https://cbn.globo.com/economia/noticia/2026/12/07/lula-fecha-pacote-fiscal-com-foco-em-despesas-obrigatorias-e-novos-impostos.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva está reunido, no Palácio da Alvorada, com ministros e integrantes da equipe econômica para fechar a segunda etapa do ajuste fiscal do governo. Batizado de Plano de Equilíbrio das Contas Públicas e Ampliação de Investimentos, o pacote será apresentado nesta segu",
+"hora": "07/12 11:54"
+},
+{
+"id": 360,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Pejotização de alta renda pode custar R$ 200 bi ao ano",
+"link": "https://www.poder360.com.br/poder-justica/pejotizacao-de-alta-renda-pode-custar-r-200-bi-ao-ano/",
+"sub": "Estudo da FGV entregue pela OAB-SP ao STF estima perda se contratos fora da CLT forem liberados para alta renda",
+"hora": "07/12 11:47"
+},
+{
+"id": 359,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Alíquota de 11,35% da CBS pode dar R$ 65 bi a mais ao governo",
+"link": "https://www.poder360.com.br/poder-economia/aliquota-de-1135-da-cbs-pode-dar-r-65-bi-a-mais-ao-governo/",
+"sub": "Estudo da FGV estima meta 0,45 ponto percentual do PIB acima da arrecadação atual; Senado fixa alíquota até 15 de dezembro",
+"hora": "07/12 11:56"
+},
+{
+"id": 358,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Novo pacote fiscal prevê taxação das big techs e aumento de CSLL para bancos",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/07/novo-pacote-fiscal-prev-taxao-das-big-techs-e-aumento-de-csll-para-bancos.ghtml",
+"sub": "A taxação das big techs, o aumento da alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos e a inclusão dos rendimentos da atividade rural da pessoa física na tributação mínima do Imposto de Renda (IR) sobre altas rendas estão entre as medidas da nova etapa do programa de ajuste f",
+"hora": "07/12 11:45"
+},
+{
+"id": 357,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Juros futuros têm forte queda com expectativa em torno de novo pacote fiscal",
+"link": "https://valor.globo.com/financas/noticia/2026/12/07/juros-futuros-se-ajustam-perto-da-estabilidade-em-espera-de-definicao-de-equipe-do-governo.ghtml",
+"sub": "Manchete atualizada (antes: “Juros futuros se ajustam perto da estabilidade em espera de definição de equipe do governo”). Os juros futuros exibem forte queda na tarde desta segunda-feira, em meio a uma queima generalizada de prêmios de risco nos ativos domésticos diante de notícias sobre as novas m",
+"hora": "07/12 13:38"
+},
+{
+"id": 356,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Ibovespa vira e firma alta antes da apresentação da PEC do ajuste fiscal",
+"link": "https://valor.globo.com/financas/noticia/2026/12/07/ibovespa-inicia-estavel-a-espera-de-segundo-pacote-de-ajuste-fiscal-do-governo.ghtml",
+"sub": "Manchete atualizada (antes: “Ibovespa inicia estável à espera de segundo pacote de ajuste fiscal do governo”). Depois de oscilar entre a estabilidade e uma leve queda após a abertura dos negócios, o Ibovespa mudou de direção e se firmou em alta, em meio a notícias sobre o Projeto de Emenda à Constit",
+"hora": "07/12 13:12"
+},
+{
+"id": 354,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Ibovespa passa a subir e dólar amplia baixa com expectativa de limite de 1,5% de gastos na PEC de ajuste fiscal",
+"link": "https://valor.globo.com/financas/noticia/2026/12/07/ibovespa-passa-a-subir-e-dolar-amplia-baixa-com-expectativa-de-limite-de-15percent-de-gastos-na-pec-de-ajuste-fiscal.ghtml",
+"sub": "Os ativos domésticos apresentaram melhora expressiva nesta manhã de segunda-feira, em meio à divulgação de notícias sobre o Projeto de Emenda à Constituição (PEC) sobre ajustes nas contas públicas. Segundo o jornal O Estado de S. Paulo, o governo quer limitar alta real do gasto a até 1,5% com a PEC",
+"hora": "07/12 11:26"
+},
+{
+"id": 353,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Pacote fiscal limitará alta das despesas a menos de 2% sempre que dívida estiver em alta, diz fonte",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/07/pacote-fiscal-limitara-alta-das-despesas-a-menos-de-2-sempre-que-divida-estiver-em-alta-diz-fonte.htm",
+"sub": "Por Marcela Ayres e Lisandra Paraguassu",
+"hora": "07/12 11:33"
+},
+{
+"id": 352,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Felipe Salto integrará equipe de Trabuco, diz fonte",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/07/felipe-salto-integrar-equipe-de-trabuco-diz-fonte.ghtml",
+"sub": "O economista Felipe Salto deverá integrar a equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco, segundo pessoas próximas. A informação foi antecipada pela Folha e confirmada pelo Valor. Especialista em contas públicas, Salto foi diretor-executivo da Instituição Fiscal Independente (IFI) e sec",
+"hora": "07/12 11:13"
+},
+{
+"id": 351,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Segunda rodada do ajuste terá novos limites para compensações tributárias",
+"link": "https://www.cnnbrasil.com.br/blogs/daniel-rittner/economia/money/macroeconomia/segunda-rodada-do-ajuste-tera-novos-limites-para-compensacoes-tributarias/",
+"sub": "Nova rodada do ajuste traz limites para compensações tributárias.",
+"hora": "07/12 11:13"
+},
+{
+"id": 350,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Ex-Coordenador da Fazenda diz que pacote de ajuste fiscal é 'feito meramente a partir do mercado financeiro'",
+"link": "https://cbn.globo.com/programas/jornal-da-cbn/entrevista/2026/12/07/ex-coordenador-da-fazenda-diz-que-pacote-de-ajuste-fiscal-e-feito-meramente-a-partir-do-mercado-financeiro.ghtml",
+"sub": "O governo federal deve apresentar ao Congresso Nacional a segunda etapa do pacote de ajuste fiscal nesta segunda-feira (7). A proposta seria enviada na semana passada, mas foi adiada. O conjunto de medidas de contenção de despesas e aumento da arrecadação tem impacto estimado de até R$ 80 bilhões. N",
+"hora": "07/12 11:22"
+},
+{
+"id": 349,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Indústria do tabaco quer levar ao Imposto Seletivo vantagem tributária obtida na Justiça e reduzir alíquota",
+"link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/industria-do-tabaco-quer-levar-ao-imposto-seletivo-vantagem-tributaria-obtida-na-justica-e-reduzir-aliquota.ghtml",
+"sub": "A indústria de tabaco, uma das atingidas pelo Imposto Seletivo — que entra em vigor em 2027, com a Reforma Tributária —, movimenta-se nos bastidores para que seja fixada a alíquota específica de R$ 2,25 por maço de cigarros, em vez dos R$ 3,50 propostos pelo governo. Detentoras de cerca de 90% do me",
+"hora": "07/12 10:59"
+},
+{
+"id": 348,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "PEC do ajuste fiscal terá gatilho para limitar avanço do gasto a 2%",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/pec-do-ajuste-fiscal-tera-gatilho-para-limitar-avanco-do-gasto-a-2/",
+"sub": "PEC do ajuste fiscal traz gatilho para limitar avanço do gasto a 2%.",
+"hora": "07/12 11:13"
+},
+{
+"id": 347,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Pacote de ajuste fiscal incluirá corte de emendas parlamentares",
+"link": "https://www.metropoles.com/brasil/pacote-de-ajuste-fiscal-incluira-corte-de-emendas-parlamentares",
+"sub": "Governo discute redução de despesas do Congresso, novas regras para gastos públicos e aumento de impostos sobre bancos e produtores rurais",
+"hora": "07/12 11:00"
+},
+{
+"id": 346,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Economista Felipe Salto integrará equipe de transição de Trabuco na Fazenda",
+"link": "https://www.estadao.com.br/economia/economista-felipe-salto-equipe-transicao-trabuco/",
+"sub": "Felipe Salto é confirmado na equipe de transição de Trabuco na Fazenda.",
+"hora": "07/12 10:56"
+},
+{
+"id": 345,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Governo quer alta real do gasto até 1,5% ao ano com PEC e projeto do ajuste fiscal; veja medidas",
+"link": "https://www.estadao.com.br/economia/governo-quer-alta-real-do-gasto-ate-15-ao-ano-com-pec-e-projeto-do-ajuste-fiscal-veja-medidas/",
+"sub": "Governo detalha limite de alta real do gasto em até 1,5% ao ano na PEC de ajuste.",
+"hora": "07/12 10:51"
+},
+{
+"id": 344,
+"nota": 8,
+"fonte": "SBT News",
+"titulo": "Lula recebe Trabuco antes de anúncio de novo ajuste fiscal",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/lula-recebe-trabuco-antes-de-anuncio-de-novo-ajuste-fiscal",
+"sub": "Futuro ministro da Fazenda participa de reunião no Alvorada com integrantes do governo; medidas serão detalhadas nesta tarde",
+"hora": "07/12 10:47"
+},
+{
+"id": 343,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Lula se reúne com Trabuco e equipe econômica para discutir nova etapa do pacote fiscal",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/07/lula-se-reune-com-trabuco-e-equipe-economica-para-discutir-nova-etapa-do-pacote-fiscal.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva está reunido na manhã desta segunda-feira, no Palácio da Alvorada, com ministros e auxiliares para discutir a nova etapa do pacote fiscal do governo, que será anunciada nesta tarde. Míriam Leitão: Regra de crescimento das despesas ficará abaixo de 2% por quatro",
+"hora": "07/12 09:45"
+},
+{
+"id": 342,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Lula se reúne com Trabuco antes de anúncio de novo ajuste fiscal",
+"link": "https://www.poder360.com.br/poder-flash/lula-se-reune-com-trabuco-antes-de-anuncio-de-novo-ajuste-fiscal/",
+"sub": "Bruno Moretti, Camilo Santana e Dario Durigam também participam; divulgação será feita por ministros às 15h",
+"hora": "07/12 09:36"
+},
+{
+"id": 341,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Com Trabuco e Durigan, governo vai apresentar pacote de ajuste fiscal nesta segunda",
+"link": "https://veja.abril.com.br/brasil/com-trabuco-e-durigan-governo-vai-apresentar-pacote-de-ajuste-fiscal-nesta-segunda/",
+"sub": "A expectativa do governo é de um impacto de 70 a 80 bilhões de reais nas contas",
+"hora": "07/12 09:30"
+},
+{
+"id": 340,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Dólar acelera queda com 2ª rodada de pacote fiscal e equipe econômica",
+"link": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/07/dolar-abertura-7-de-dezembro-2026.ghtm",
+"sub": "Manchete atualizada (antes: “Dólar oscila no aguardo da 2ª rodada de pacote fiscal e da 'superquarta'”). pós abrir em ligeira alta, o dólar comercial na venda acelera o ritmo de queda nesta segunda-feira (7), a R$ 5,6821 (-0,46%), por volta das 10h15 (horário de Brasília), de olho na nova rodada do ",
+"hora": "07/12 10:23"
+},
+{
+"id": 339,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Felipe Salto entra na equipe de Trabuco, que começa transição na Fazenda",
+"link": "https://www.cnnbrasil.com.br/blogs/pedro-venceslau/economia/money/macroeconomia/felipe-salto-entra-na-equipe-de-trabuco-que-comeca-transicao-na-fazenda/",
+"sub": "Felipe Salto entra na equipe de Trabuco, que inicia transição na Fazenda.",
+"hora": "07/12 10:01"
+},
+{
+"id": 338,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Estudo do IBPT sugere que Senado fixe a alíquota da CBS em 9,53%, no máximo",
+"link": "https://veja.abril.com.br/economia/estudo-do-ibpt-sugere-que-senado-fixe-a-aliquota-da-cbs-em-953-no-maximo/",
+"sub": "Comissão do casa legislativa marcou para esta terça-feira, 8, a votação da definição da alíquota de referência do novo imposto",
+"hora": "07/12 10:14"
+},
+{
+"id": 337,
+"nota": 9,
+"fonte": "Valor",
+"titulo": "Lula se reúne com equipe econômica para definir novo ajuste fiscal",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/07/durigan-e-moretti-dao-entrevista-as-15h-para-falar-sobre-plano-de-ajuste-fiscal-trabuco-participa.ghtml",
+"sub": "Manchete atualizada (antes: “Durigan e Moretti dão entrevista às 15h para falar sobre plano de ajuste fiscal; Trabuco participa”). O presidente Luiz Inácio Lula da Silva está reunido, na manhã desta segunda-feira (7), no Palácio da Alvorada, com a equipe econômica para definir a nova etapa do plano ",
+"hora": "07/12 10:16"
+},
+{
+"id": 336,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "PEC do ajuste fiscal pode salvar a Lei Rouanet do corte; entenda",
+"link": "https://www.metropoles.com/colunas/matheus-leitao/pec-do-ajuste-fiscal-pode-salvar-a-lei-rouanet-do-corte-entenda",
+"sub": "Texto deixa ao Executivo definir por decreto como aplicar o corte de 20% nas renúncias, o que abre caminho para poupar a cultura",
+"hora": "07/12 09:26"
+},
+{
+"id": 335,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Lula deve receber presidentes de partidos do Centrão e parlamentares para negociar participação no Ministério no quarto mandato",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/07/lula-deve-receber-presidentes-de-partidos-do-centrao-e-parlamentares-para-negociar-participacao-no-ministerio-no-quarto-mandato.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) deve receber no começo da semana dirigentes partidários do Centrão para negociar espaços das legendas na Esplanada de seu próximo governo. A ideia é que os encontros ocorram até terça-feira. Segundo relatos de dois auxiliares, há previsão de reuniões com o",
+"hora": "07/12 09:05"
+},
+{
+"id": 334,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Projeto de lei do ajuste terá imposto maior para bancos e agronegócio",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/projeto-de-lei-do-ajuste-tera-imposto-maior-para-bancos-e-agronegocio/",
+"sub": "Projeto de lei do ajuste fiscal trara imposto maior para bancos e agronegocio.",
+"hora": "07/12 09:51"
+},
+{
+"id": 333,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Projeto de lei do ajuste terá alíquota maior para bancos e agronegócio",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/projeto-de-lei-do-ajuste-tera-aliquota-maior-para-bancos-e-agronegocio/",
+"sub": "Projeto fiscal traz alíquota maior para bancos e agronegócio.",
+"hora": "07/12 09:35"
+},
+{
+"id": 332,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Governo confirma apresentação de plano fiscal na tarde desta segunda (7)",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-confirma-apresentacao-de-plano-fiscal-na-tarde-desta-segunda-7/",
+"sub": "Governo confirma plano fiscal para tarde desta segunda-feira.",
+"hora": "07/12 09:02"
+},
+{
+"id": 331,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Governo reúne Durigan e Trabuco para detalhar plano fiscal nesta segunda",
+"link": "https://www.metropoles.com/brasil/governo-reune-durigan-e-trabuco-para-detalhar-plano-fiscal-nesta-segunda",
+"sub": "Anúncio está marcado para as 15h desta segunda-feira (7/12) no Ministério do Planejamento e Orçamento",
+"hora": "07/12 08:55"
+},
+{
+"id": 330,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Trabuco, Durigan e Moretti anunciam novas medidas de ajuste fiscal hoje",
+"link": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/07/trabuco-durigan-e-moretti-explicam-novas-medidas-de-ajuste-nesta-segunda-feira-as-15h.htm",
+"sub": "Os ministros da Fazenda, Dario Durigan, e do Planejamento e Orçamento, Bruno Moretti, apresentarão as novas medidas de ajuste fiscal do governo em coletiva de imprensa nesta segunda-feira, 7, às 15h. O futuro ministro da Fazenda, Luiz Carlos Trabuco, também participará da entrevista na sede do MPO (",
+"hora": "07/12 08:55"
+},
+{
+"id": 329,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Governo Lula convoca anúncio de novas medidas fiscais para a tarde desta segunda",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-convoca-anuncio-de-novas-medidas-fiscais-para-a-tarde-desta-segunda.shtml",
+"sub": "O governo do presidente Lula ( PT ) anuncia, às 15h desta segunda-feira (7), um novo conjunto de medidas de ajuste fiscal. De acordo com nota publicada pelo governo, participam do anúncio o futuro ministro da Fazenda, Luiz Carlos Trabuco , e os ministros Dario Durigan (atual titular da Fazenda) e Br",
+"hora": "07/12 08:52"
+},
+{
+"id": 327,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Governo confirma anúncio de novo pacote fiscal nesta segunda-feira com participação de Trabuco",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/07/governo-confirma-anuncio-de-novo-pacote-fiscal-nesta-segunda-feira-com-participacao-de-trabuco.ghtml",
+"sub": "O governo do presidente Luiz Inácio Lula da Silva confirmou a apresentação da nova etapa do ajuste fiscal nesta segunda-feira. O futuro ministro da Fazenda, Luiz Carlos Trabuco, participará da entrevista coletiva de anúncio, como mostrou o colunista Fabio Graner. Ele estará ao lado do atual comandan",
+"hora": "07/12 08:48"
+},
+{
+"id": 326,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Governo anunciará às 15h plano de equilíbrio das contas públicas com Moretti, Durigan e Trabuco",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/07/governo-anunciara-as-15h-plano-de-equilibrio-das-contas-publicas-com-moretti-durigan-e-trabuco.htm",
+"sub": "SÃO PAULO, 7 Dez (Reuters) - O governo anunciará às 15h ?desta segunda-feira nova ?etapa do plano de equilíbrio das contas públicas e ampliação de ?investimentos, de ?acordo ?com comunicado do Ministério ?do Planejamento e ?Orçamento.",
+"hora": "07/12 08:41"
+},
+{
+"id": 325,
+"nota": 9,
+"fonte": "Poder360",
+"titulo": "Moretti, Durigan e Trabuco divulgam novo ajuste fiscal nesta 2ª",
+"link": "https://www.poder360.com.br/poder-economia/moretti-durigan-e-trabuco-divulgam-novo-ajuste-fiscal-nesta-2a/",
+"sub": "Pacote reúne ações para conter despesas e aumentar receitas, com impacto estimado de R$ 50 bilhões a R$ 80 bilhões nas contas públicas",
+"hora": "07/12 09:35"
+},
+{
+"id": 324,
+"nota": 9,
+"fonte": "UOL",
+"titulo": "Novo pacote fiscal cria trava de gastos com dívida em alta e preserva saúde e educação",
+"link": "https://www.redetv.uol.com.br/jornalismo/geral/novo-pacote-fiscal-cria-trava-de-gastos-com-divida-em-alta-e-preserva-saude",
+"sub": "Futuro ministro da Fazenda, Luiz Carlos Trabuco deve participar do anúncio nesta segunda (7)",
+"hora": "07/12 09:28"
+},
+{
+"id": 323,
+"nota": 9,
+"fonte": "G1",
+"titulo": "Nova etapa do ajuste fiscal vai limitar aumento real de gastos em 2% e proibir novas vinculações de receitas",
+"link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/07/nova-etapa-do-ajuste-fiscal-vai-limitar-aumento-real-de-gastos-em-2percent-e-proibir-novas-vinculacoes-de-receitas.ghtml",
+"sub": "Governo pode apresentar nova etapa do pacote de ajuste fiscal nesta segunda (7) A nova etapa do ajuste fiscal vai limitar o aumento real dos gastos públicos federais em 2% durante o quarto mandato do presidente Lula, proibir novas vinculações de receitas e propor um corte de 30% nas emendas parlamen",
+"hora": "07/12 09:25"
+},
+{
+"id": 322,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Governo anuncia nesta segunda nova etapa do pacote fiscal para equilibrar contas públicas",
+"link": "https://g1.globo.com/economia/noticia/2026/12/07/governo-anuncia-nesta-segunda-nova-etapa-do-pacote-fiscal-para-equilibrar-contas-publicas.ghtml",
+"sub": "Governo pode apresentar nova etapa do pacote de ajuste fiscal nesta segunda (7) O governo do presidente Luiz Inácio Lula da Silva (PT) anuncia, nesta segunda-feira (7), as medidas que irão compor a próxima etapa do pacote de ajuste fiscal, com medidas para conter o crescimento das despesas públicas",
+"hora": "07/12 08:39"
+},
+{
+"id": 321,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Gilmar propõe regra que pode levar caso Master ao plenário do STF",
+"link": "https://www.poder360.com.br/poder-justica/gilmar-propoe-regra-que-pode-levar-caso-master-ao-plenario-do-stf/",
+"sub": "Ministro sugere que casos criminais passem ao plenário quando dois ministros de uma turma se declarem suspeitos",
+"hora": "07/12 08:29"
+},
+{
+"id": 320,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "O primeiro teste de fogo de Trabuco",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-primeiro-teste-de-fogo-de-trabuco.ghtml",
+"sub": "Luiz Carlos Trabuco terá nesta segunda-feira o seu primeiro teste de fogo desde que foi anunciado como futuro ministro da Fazenda. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "07/12 08:19"
+},
+{
+"id": 319,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Ao dar uma mão aos seus, Congresso estende o braço ao PCC",
+"link": "https://noticias.uol.com.br/colunas/leonardo-sakamoto/2026/12/07/ao-dar-uma-mao-aos-seus-congresso-estende-o-braco-ao-pcc.htm",
+"sub": "Senado deve votar (e aprovar), nesta terça (8), um projeto que transforma em crime a recusa de um banco em abrir conta ou dar crédito a alguém por ele ser pessoa politicamente exposta. Pena de dois ...",
+"hora": "07/12 07:30"
+},
+{
+"id": 318,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Regra de crescimento das despesas ficará abaixo de 2% por quatro anos. Veja outros pontos do pacote de hoje",
+"link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/regra-de-crescimento-das-despesas-ficara-abaixo-de-2percent-por-quatro-anos-veja-outros-pontos-do-pacote-de-hoje.ghtml",
+"sub": "O que eu já apurei hoje cedo sobre o pacote fiscal. O limite de aumento das despesas ficará em 2%, mas não apenas em momentos de crise, será abaixo de 2% pelos próximos quatro anos. Já se sabia que haveria essa redução, mas apenas em momentos de crise, agora, o que eu soube é que será durante todo o",
+"hora": "07/12 07:18"
+},
+{
+"id": 317,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "A 29 dias da posse, Lula definiu 2 ministros; saiba quais",
+"link": "https://www.poder360.com.br/poder-governo/a-29-dias-da-posse-lula-definiu-2-ministros-saiba-quais/",
+"sub": "Geraldo Alckmin e Luiz Carlos Trabuco são os primeiros nomes anunciados; Camilo Santana e Rui Costa devem ser os próximos",
+"hora": "07/12 06:00"
+},
+{
+"id": 316,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Partidos disputam R$ 1,7 trilhão em ministérios sem favoritos",
+"link": "https://www.poder360.com.br/poder-congresso/partidos-disputam-r-17-trilhao-em-ministerios-sem-favoritos/",
+"sub": "Levantamento identificou cotados para 17 pastas, com PT à frente; Educação, Previdência e Combate à Fome seguem sem nomes cotados",
+"hora": "07/12 05:55"
+},
+{
+"id": 315,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Bancos reagem a projeto que dificulta veto a conta de político suspeito",
+"link": "https://noticias.uol.com.br/colunas/daniela-lima/2026/12/07/bancos-reagem-a-projeto-que-dificulta-veto-a-conta-de-politico-suspeito.htm",
+"sub": "Bancos e instituições financeiras preparam uma reação a um projeto de lei que está para ser votado no Senado e pune o veto a contas ou empréstimos a pessoas politicamente expostas, ainda que suspeitas de crimes como corrupção e lavagem de dinheiro, com prisão de dois a quatro anos, além de multa.",
+"hora": "07/12 05:30"
+},
+{
+"id": 314,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Em SP, Alckmin usou métodos atacados pelo PT para conter escalada de crimes",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/07/geraldo-alckmin-seguranca-publica-sao-paulo-ministerio-governo.htm",
+"sub": "Escolhido para estar à frente de um dos mais importantes ministérios do presidente Lula (PT), o vice-presidente Geraldo Alckmin (PSB) tem a seu favor o mérito de ter contido a escalada de violência e o caos na segurança pública que atingiu São Paulo em sua gestão.",
+"hora": "07/12 05:30"
+},
+{
+"id": 313,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Plano de cortar emendas pode prolongar negociação sobre ajuste, avaliam líderes",
+"link": "https://valor.globo.com/politica/noticia/2026/12/07/plano-de-cortar-emendas-pode-prolongar-negociacao-sobre-ajuste-avaliam-lideres.ghtml",
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "07/12 05:00"
+},
+{
+"id": 312,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "CBS pode trazer ganho de receita de até R$ 60 bilhões",
+"link": "https://valor.globo.com/impresso/noticia/2026/12/07/cbs-pode-trazer-ganho-de-receita-de-ate-r-60-bilhoes.ghtml",
+"sub": "O início da cobrança da Contribuição sobre Bens e Serviços (CBS), em janeiro, trará um ganho de arrecadação de R$ 50 bilhões a R$ 60 bilhões, na comparação com 2026, segundo estimativas independentes. A constatação tem alimentado questionamentos sobre a alíquota do tributo, indicada em 11,3% pelo Tr",
+"hora": "07/12 05:00"
+},
+{
+"id": 311,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "PL das baterias pode custar R$ 47 bi a consumidores",
+"link": "https://valor.globo.com/politica/noticia/2026/12/07/pl-das-baterias-pode-custar-r-47-bi-a-consumidores.ghtml",
+"sub": "As mudanças nas regras do setor elétrico em discussão na Câmara dos Deputados podem impor aos usuários de energia elétrica custos adicionais de R$ 47 bilhões até 2030, segundo cálculos da Abrace Energia, associação que representa grandes consumidores. As medidas também colocam em risco a destinação",
+"hora": "07/12 05:00"
+},
+{
+"id": 310,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Caso BMP pode causar problemas em FIDCs",
+"link": "https://valor.globo.com/financas/noticia/2026/12/07/caso-bmp-pode-causar-problemas-em-fidcs.ghtml",
+"sub": "A liquidação da BMP, uma das maiores provedoras de serviços de banking as a service (BaaS) do Brasil, pelo Banco Central, na sexta-feira, pode causar transtornos para a indústria de fundos. A companhia operava como uma “bancarizadora”, formalizando créditos emitidos por boa parte dos seus 450 client",
+"hora": "07/12 05:00"
+},
+{
+"id": 309,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Mexer na quarentena de agências reguladoras é retrocesso grave",
+"link": "https://valor.globo.com/opiniao/coluna/mexer-na-quarentena-de-agencias-reguladoras-e-retrocesso-grave.ghtml",
+"sub": "Depois de dois adiamentos na semana passada, o Senado planeja votar nesta terça-feira (8) o projeto de lei que flexibiliza o prazo para que políticos possam ocupar cargos de direção em agências reguladoras. As versões da proposta em discussão podem reduzir ou mesmo eliminar o período de 36 meses par",
+"hora": "07/12 05:00"
+},
+{
+"id": 308,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Por R$ 80 bi, governo prevê cortar emendas e custeio",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/07/por-r-80-bi-governo-preve-cortar-emendas-e-custeio.ghtml",
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "07/12 05:00"
+},
+{
+"id": 307,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Lula deve manter ao menos um terço de atuais ministros",
+"link": "https://valor.globo.com/politica/noticia/2026/12/07/lula-deve-manter-ao-menos-um-terco-de-atuais-ministros.ghtml",
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "07/12 05:00"
+},
+{
+"id": 306,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Novo ajuste fiscal deve empurrar tarifa zero, bets e regulação de IA para 2027",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/07/novo-ajuste-fiscal-leva-governo-a-rever-prioridades-e-deve-empurrar-tarifa-zero-bets-e-inteligencia-artificial-para-2027.ghtml",
+"sub": "Manchete atualizada (antes: “Novo ajuste fiscal leva governo a rever prioridades e deve empurrar tarifa zero, bets e inteligência artificial para 2027”). A decisão do governo do presidente Luiz Inácio Lula da Silva (PT) de apresentar uma segunda rodada de medidas de ajuste fiscal na reta final do an",
+"hora": "07/12 08:16"
+},
+{
+"id": 305,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "PT monta artilharia para não perder ministério da articulação política de Lula, e parlamentares criticam Edinho",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/07/pt-monta-artilharia-para-nao-perder-ministerio-da-articulacao-politica-de-lula-e-parlamentares-criticam-edinho.ghtml",
+"sub": "Políticos do PT passaram a preparar uma artilharia para impedir a possibilidade de o chamado Centrão indicar um nome para comandar a Secretaria de Relações Institucionais (SRI), responsável pela articulação política entre o Palácio do Planalto e o Congresso. A pasta hoje é chefiada pelo partido de L",
+"hora": "07/12 03:30"
+},
+{
+"id": 304,
+"nota": 7,
+"fonte": "PlatôBR",
+"titulo": "Apetite do PSB por espaço no Lula 4 surpreende o próprio governo",
+"link": "https://platobr.com.br/apetite-do-psb-por-espaco-no-lula-4-surpreende-o-proprio-governo",
+"sub": "A escolha do vice-presidente Geraldo Alckmin para o Ministério da Segurança Pública não foi suficiente para atender às pretensões do PSB na montagem da Esplanada do quarto mandato do presidente Luiz Inácio Lula da Silva (PT). O apetite da legenda por espaço no governo surpreendeu integrantes do próp",
+"hora": "07/12 00:10"
+},
+{
+"id": 303,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Lula terá nova rodada de conversas com centrão antes de definir Esplanada",
+"link": "https://www.cnnbrasil.com.br/politica/lula-tera-nova-rodada-de-conversas-com-centrao-antes-de-definir-esplanada/",
+"sub": "Negociaqões intensas com o Centrão para fechar a Esplanada e montar governo.",
+"hora": "07/12 05:08"
+},
+{
+"id": 302,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Governo quer avançar com nova rodada do pacote fiscal nesta semana",
+"link": "https://www.cnnbrasil.com.br/politica/governo-quer-avancar-com-nova-rodada-do-pacote-fiscal-nesta-semana/",
+"sub": "Esforço do governo para avançar nova rodada do pacote fiscal na semana.",
+"hora": "07/12 05:08"
+},
+{
+"id": 301,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Governo deve enviar PEC do ajuste fiscal ao Congresso nesta segunda (7)",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-deve-enviar-pec-do-ajuste-fiscal-ao-congresso-nesta-segunda-7/",
+"sub": "Envio iminente da PEC do ajuste fiscal ao Congresso nesta segunda-feira.",
+"hora": "07/12 05:08"
+},
+{
+"id": 300,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Gilmar propõe regra que pode levar Master ao plenário",
+"link": "https://valor.globo.com/politica/noticia/2026/12/07/gilmar-propoe-regra-que-pode-levar-master-ao-plenario.ghtml",
+"sub": "Decano do Supremo Tribunal Federal (STF), o ministro Gilmar Mendes encaminhou uma proposta de mudança no regimento interno da Corte que pode tirar o caso Master da Segunda Turma e levá-lo para o plenário. O texto, enviado ao presidente do STF, Edson Fachin, sugere que inquéritos e ações penais devem",
+"hora": "07/12 05:00"
+},
+{
+"id": 299,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Para obter R$ 80 bi em 2027, governo planeja cortes em emendas e custeio",
+"link": "https://valor.globo.com/impresso/noticia/2026/12/07/para-obter-r-80-bi-em-2027-governo-planeja-cortes-em-emendas-e-custeio.ghtml",
+"sub": "O governo deve anunciar hoje a segunda rodada de medidas de ajuste fiscal. A ideia é produzir, por meio de uma proposta de emenda à Constituição (PEC), uma redução de despesas que gere uma economia próxima a R$ 80 bilhões em 2027. Do lado das gastos, haverá gatilhos associados à trajetória da dívida",
+"hora": "07/12 05:00"
+},
+{
+"id": 298,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Pacote inaugura nova fase do arcabouço fiscal, com contenção de ritmo da despesa atrelado à trajetória da dívida",
+"link": "https://oglobo.globo.com/economia/fabio-graner/post/2026/12/pacote-inaugura-nova-fase-do-arcabouco-fiscal-com-contencao-de-ritmo-da-despesa-atrelado-a-trajetoria-da-divida.ghtml",
+"sub": "Previsto para ser anunciado nessa segunda-feira, o pacote de medidas para melhorar a trajetória das contas públicas deve marcar uma importante evolução no arcabouço fiscal, se realmente for adiante no Congresso. O acionamento de gatilhos para contenção de gastos tendo como referência a trajetória da",
+"hora": "07/12 05:00"
+},
+{
+"id": 297,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Governo envia PEC fiscal hoje e quer aprovação ainda em 2026. Veja pontos",
+"link": "https://www.metropoles.com/brasil/governo-envia-pec-fiscal-nesta-2a-e-quer-aprovacao-neste-ano-veja-pontos",
+"sub": "PEC do ajuste fiscal deve prever restrições a emendas e precatórios, mas deixar de fora mudanças em gastos obrigatórios",
+"hora": "07/12 04:30"
+},
+{
+"id": 296,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Para evitar Congresso oposicionista, Lula tenta antecipar agenda econômica",
+"link": "https://www.metropoles.com/brasil/para-evitar-congresso-oposicionista-lula-tenta-antecipar-agenda-economica",
+"sub": "Planalto quer aprovar novo ajuste fiscal e outras medidas econômicas ainda em 2026, enquanto negocia ministérios e cargos com o Centrão",
+"hora": "07/12 04:30"
+},
+{
+"id": 295,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Pacote fiscal deve incluir taxação maior para bancos e para o agronegócio",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/07/pacote-fiscal-deve-incluir-taxacao-maior-para-bancos-e-para-o-agronegocio.ghtml",
+"sub": "Com previsão de anúncio para hoje, a nova etapa do ajuste fiscal do governo também deve incorporar medidas que aumentam a arrecadação, como o aumento da tributação sobre bancos e o agronegócio. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastr",
+"hora": "07/12 04:00"
+},
+{
+"id": 294,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Trabuco deve participar de entrevista que anunciará medidas fiscais",
+"link": "https://oglobo.globo.com/economia/fabio-graner/post/2026/12/trabuco-deve-participar-de-entrevista-que-anunciara-medidas-fiscais.ghtml",
+"sub": "Futuro ministro da Fazenda, Luiz Carlos Trabuco deve participar da entrevista coletiva prevista para a tarde de hoje com os ministros da área econômica sobre as medidas fiscais que serão enviadas ao Congresso Nacional. Trabuco manteve conversas ao longo da semana passada e do fim de semana com o atu",
+"hora": "07/12 04:00"
+},
+{
+"id": 293,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Banco do Japão planeja elevar juros a 1,5%",
+"link": "https://www.poder360.com.br/poder-economia/banco-do-japao-planeja-elevar-juros-a-15/",
+"sub": "Alta de 0,25 ponto percentual é esperada para reunião de 17 e 18 de dezembro; taxa atual está em 1,25%",
+"hora": "07/12 03:27"
+},
+{
+"id": 292,
+"nota": 8,
+"fonte": "PlatôBR",
+"titulo": "O que esperar do novo pacote de ajuste fiscal de Lula",
+"link": "https://platobr.com.br/o-que-esperar-do-novo-pacote-de-ajuste-fiscal-de-lula",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) deve enviar ao Congresso nesta segunda-feira, 7, um novo pacote com medidas de ajuste fiscal. A previsão é de que as propostas, que virão no formato de PEC e de projeto de lei, comecem a tramitar pelo Senado, onde devem ter como relator o senador Camilo Sa",
+"hora": "07/12 00:05"
+},
+{
+"id": 291,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Novo pacote fiscal será apresentado hoje e deve incluir medidas para ampliar investimento público",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/07/novo-pacote-fiscal-sera-apresentado-hoje-e-deve-incluir-medidas-para-ampliar-investimento-publico.ghtml",
+"sub": "A segunda rodada de medidas de ajuste fiscal não mira apenas o reforço das contas públicas. A lógica é que parte da economia obtida com medidas como o corte de emendas parlamentares seja direcionada à ampliação dos investimentos, e a outra parte, ao reforço da poupança do setor público. Ampliar o in",
+"hora": "07/12 00:00"
+},
+{
+"id": 290,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Vai e vem da Esplanada: Lula 4 tem dois ministérios anunciados, oito definidos e 22 em negociação; veja todos os cotados",
+"link": "https://oglobo.globo.com/politica/especial/vai-e-vem-da-esplanada-lula-4-tem-dois-ministerios-anunciados-oito-definidos-e-22-em-negociacao-veja-todos-os-cotados.ghtml",
+"sub": "O novo governo do presidente Luiz Inácio Lula da Silva (PT) já tem dez ministérios. Além das pastas da Fazenda e da Segurança Pública anunciadas, há ainda oito com nomes já definidas (veja a lista abaixo). Outras 22 estão em negociação e há ainda oito sem informações. Abaixo, você vê a situação de c",
+"hora": "07/12 00:00"
+},
+{
+"id": 289,
+"nota": 9,
+"fonte": "O Globo",
+"titulo": "Governo apresenta novo pacote fiscal com impacto de até R$ 80 bi e regra para atrelar gasto à evolução da dívida",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/07/governo-apresenta-novo-pacote-fiscal-com-impacto-de-ate-r-80-bi-e-regra-para-atrelar-gasto-a-evolucao-da-divida.ghtml",
+"sub": "A equipe econômica do presidente Luiz Inácio Lula da Silva apresenta nesta segunda-feira o novo pacote de ajuste fiscal que, segundo técnicos, deve ter um impacto entre R$ 70 bilhões e R$ 80 bilhões. Durante a semana passada, integrantes do governo e do Congresso já haviam sinalizado o plano de cont",
+"hora": "07/12 00:00"
+},
+{
+"id": 288,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Governo deve apresentar até terça segunda etapa do pacote de ajuste fiscal",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/06/governo-deve-apresentar-ate-terca-segunda-etapa-do-pacote-de-ajuste-fiscal.ghtml",
+"sub": "O governo deve apresentar o novo pacote de ajuste fiscal até esta terça-feira. A proposta, que já recebeu aval do presidente Lula, deve ser protocolada no Congresso nesta segunda. Segundo a líder do governo no Senado, Teresa Leitao, à CBN, o autor do texto será o senador Jaques Wagner, e o relator,",
+"hora": "06/12 19:26"
+},
+{
+"id": 287,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Alcolumbre pauta projeto para punir discriminação de bancos contra políticos",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/alcolumbre-pauta-projeto-para-punir-discriminacao-de-bancos-contra-politicos.shtml",
+"sub": "O presidente do Senado , Davi Alcolumbre (União-AP), pautou para esta terça-feira (8) a votação do projeto que criminaliza a discriminação de instituições financeiras a pessoas politicamente expostas. A proposta foi aprovada pela Câmara em junho de 2023, mas seguiu engavetada. Leia mais (12/06/2026",
+"hora": "06/12 18:48"
+},
+{
+"id": 286,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Trabuco prepara time de transição com Felipe Salto e quer procuradora na equipe",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-prepara-time-de-transicao-com-felipe-salto-e-quer-procuradora-na-equipe.shtml",
+"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, terá alguns assessores designados oficialmente para auxiliá-lo durante o período de transição. Depois, eles deverão integrar a equipe do Ministério da Fazenda, a partir de janeiro de 2027. Leia mais (12/06/2026 - 20h26)",
+"hora": "06/12 20:26"
+},
+{
+"id": 285,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Trabuco deve sinalizar que PEC de ajuste não esgota medidas e prepara conselho fiscal",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-deve-sinalizar-que-pec-de-ajuste-nao-esgota-medidas-e-prepara-conselho-fiscal.shtml",
+"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, deve sinalizar nesta segunda-feira (7), no anúncio da PEC (proposta de emenda à Constituição) de ajustes das contas públicas, que as novas medidas têm potência fiscal, mas que não esgotam a busca do equilíbrio da dívida pública. Leia mais (12/06/202",
+"hora": "06/12 19:22"
+},
+{
+"id": 284,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula diz que Brasil trabalha para zerar apostas on-line",
+"link": "https://tnonline.uol.com.br/noticias/parana/lula-diz-que-brasil-trabalha-para-zerar-apostas-on-line-1179696",
+"sub": "presidente Luiz Inácio Lula da Silva afirmou neste domingo (6) que o governo vai zerar as apostas on-line no Brasil, as chamadas bets. Segundo ele, a polícia federal tem trabalhado para impedir novo...",
+"hora": "06/12 17:53"
+},
+{
+"id": 283,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula sobre ajuste fiscal: não cortaremos de educação, saúde nem benefícios",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/06/lula-sobre-ajuste-fiscal-nao-cortaremos-de-educacao-saude-nem-beneficios.htm",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste domingo, 6, que não permitirá que sejam realizados cortes no orçamento público para saúde, educação ou benefícios sociais no processo de ajuste fiscal para seu quarto mandato, mas que haverá fiscalização mais \"rígida\" para evitar e retirar o",
+"hora": "06/12 17:32"
+},
+{
+"id": 282,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Banco Central do Japão planeja elevar juros a 1,5% ao ano",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/banco-central-do-japao-planeja-elevar-juros-a-1-5-ao-ano",
+"sub": "Alta dos juros japoneses pode provocar a saída de capital estrangeiro do Brasil, pressionando o dólar e a Bolsa de Valores",
+"hora": "06/12 17:13"
+},
+{
+"id": 281,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Gilmar propõe regra que pode levar julgamento do caso Master para o plenário",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/06/gilmar-propoe-regra-que-pode-levar-julgamento-do-caso-master-para-o-plenario.htm",
+"sub": "ministro decano do Supremo Tribunal Federal (STF), Gilmar Mendes, apresentou ao presidente da Corte, ministro Edson Fachin, uma proposta de emenda regimental que estabelece a competência do Plenário...",
+"hora": "06/12 16:08"
+},
+{
+"id": 280,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Aliado de Lula desde 1989, PCdoB deve perder seu único ministério",
+"link": "https://oglobo.globo.com/blogs/bernardo-mello-franco/post/2026/12/aliado-de-lula-desde-1989-pcdob-deve-perder-seu-unico-ministerio.ghtml",
+"sub": "Enquanto o Centrão vai às compras, o PCdoB, que apoia Lula desde 1989, caminha para ficar sem ministérios no próximo governo. A pasta da Ciência e Tecnologia, hoje chefiada pelo partido, já está prometida ao PSB.",
+"hora": "06/12 16:00"
+},
+{
+"id": 279,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Gilmar propõe regra que pode tirar julgamento do caso Master da 2ª Turma e levar para o plenário",
+"link": "https://www.estadao.com.br/politica/gilmar-propoe-regra-que-pode-tirar-julgamento-do-caso-master-da-2-turma-e-levar-para-o-plenario/",
+"sub": "Nova regra processual proposta por Gilmar Mendes pode alterar o foro de julgamento do Caso Master no STF.",
+"hora": "06/12 15:37"
+},
+{
+"id": 278,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Gilmar Mendes propõe nova regra no STF que abre caminho para levar caso Master ao plenário",
+"link": "https://mais.uol.com.br/v/17431450",
+"sub": "ministro Gilmar Mendes, do STF (Supremo Tribunal Federal), apresentou uma proposta para levar ao plenário completo os inquéritos e ações penais que estiverem nas turmas mas tiverem dois ou mais mini...",
+"hora": "06/12 15:33"
+},
+{
+"id": 277,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Lula rejeita cortes na saúde e educação às vésperas de enviar ajuste fiscal",
+"link": "https://www.metropoles.com/brasil/lula-rejeita-cortes-na-saude-e-educacao-as-vesperas-de-enviar-ajuste-fiscal",
+"sub": "Presidente também negou mudanças nos benefícios sociais, mas defendeu o reforço da fiscalização para identificar pagamentos indevidos",
+"hora": "06/12 15:42"
+},
+{
+"id": 276,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula diz que começará a anunciar novos ministros ainda nesta semana",
+"link": "https://www.metropoles.com/brasil/lula-diz-que-comecara-a-anunciar-novos-ministros-ainda-nesta-semana",
+"sub": "Em live, presidente afirmou que conversará com partidos aliados e com o PT para definir a composição da Esplanada dos Ministérios",
+"hora": "06/12 15:10"
+},
+{
+"id": 275,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Milei acusa Lula de prejudicar Mercosul e critica encontro com líder iraniano",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/06/milei-acusa-lula-de-prejudicar-mercosul-e-critica-encontro-com-lider-iraniano.ghtm",
+"sub": "O presidente argentino Javier Milei criticou o presidente Lula por sua política para o Mercosul e pelo encontro com o presidente do Irã.",
+"hora": "06/12 14:59"
+},
+{
+"id": 274,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "STF forma maioria a favor da Dosimetria; entenda as ressalvas no voto de Dino",
+"link": "https://mais.uol.com.br/v/17431441",
+"sub": "STF formou maioria a favor da constitucionalidade da lei da dosimetria, que pode reduzir a pena do ex-presidente Jair Bolsonaro e de outros condenados pela trama golpista. O ministro Flávio Dino deu...",
+"hora": "06/12 14:29"
+},
+{
+"id": 273,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Dino vota para validar Lei da Dosimetria, mas faz ressalva de que tema pode ser revisitado no Supremo",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/06/dino-vota-para-validar-lei-da-dosimetria-mas-faz-ressalva-de-que-tema-pode-ser-revisitado-no-supremo.ghtml",
+"sub": "O ministro do Supremo Tribunal Federal (STF) Flávio Dino votou neste domingo a favor de validar a Lei da Dosimetria, que foi promulgada pelo Congresso Nacional com o objetivo de beneficiar os condenados pelos atos golpistas de 8 de janeiro de 2023, incluindo o ex-presidente Jair Bolsonaro. Dino, no",
+"hora": "06/12 13:48"
+},
+{
+"id": 272,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Lula diz que não haverá cortes na Saúde e na Educação às vésperas de novo ajuste fiscal",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/06/lula-diz-que-nao-havera-cortes-na-saude-e-na-educacao-as-vesperas-de-novo-ajuste-fiscal.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva afirmou neste domingo que não haverá cortes na saúde e na educação nem mudanças nos benefícios sociais durante seu governo. A declaração foi feita na véspera da apresentação prevista da nova proposta da ajuste fiscal, com a qual o governo pretende conter o cres",
+"hora": "06/12 14:31"
+},
+{
+"id": 271,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Lula: 'Fazenda que vá se preparando porque vamos precisar de dinheiro na Segurança Pública'",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/06/lula-fazenda-que-va-se-preparando-porque-vamos-precisar-de-dinheiro-na-seguranca-publica.htm",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) afirmou hoje (6) que o Ministério da Fazenda, que será chefiado por Luiz Carlos Trabuco no seu quarto mandato como presidente, precisará se preparar para destinar recurso suficiente no Orçamento para as secretarias do Ministério da Segurança Pública para q",
+"hora": "06/12 13:52"
+},
+{
+"id": 270,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Lula anuncia novos ministros a partir da próxima semana",
+"link": "https://www.poder360.com.br/poder-governo/lula-anuncia-novos-ministros-a-partir-da-proxima-semana/",
+"sub": "Presidente afirma que conversará com os partidos antes de definir a composição; objetivo é concluir mudanças em dezembro",
+"hora": "06/12 13:50"
+},
+{
+"id": 269,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Ministério da Segurança precisará de dinheirinho extra da Fazenda, diz Lula",
+"link": "https://www.cnnbrasil.com.br/politica/ministerio-da-seguranca-precisara-de-dinheirinho-extra-da-fazenda-diz-lula/",
+"sub": "Lula indica que Ministério da Segurança precisará de recursos extras da Fazenda, gerando impacto fiscal.",
+"hora": "06/12 13:47"
+},
+{
+"id": 268,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Lula: 'Não haverá corte na saúde ou na educação, ou em benefícios'",
+"link": "https://valor.globo.com/politica/noticia/2026/12/06/lula-nao-havera-corte-na-saude-ou-na-educacao-ou-em-beneficios.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste domingo (6) que não haverá cortes orçamentários nas áreas da saúde, da educação e de benefícios sociais. A declaração foi proferida durante live com André Janones, às vésperas do anúncio de novas medidas de ajuste fiscal pelo Planalto. \"Nós v",
+"hora": "06/12 13:19"
+},
+{
+"id": 267,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula diz que Ministério da Segurança vai precisar de “dinheirinho extra”",
+"link": "https://www.metropoles.com/brasil/lula-diz-que-ministerio-da-seguranca-vai-precisar-de-dinheirinho-extra",
+"sub": "Em live, presidente sinalizou necessidade de recursos adicionais para a pasta que será comandada por Alckmin, mas não detalhou valores",
+"hora": "06/12 13:12"
+},
+{
+"id": 266,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Lula diz que começará a montar novo governo e anunciará mais ministros a partir desta semana",
+"link": "https://www.estadao.com.br/politica/lula-diz-que-comecara-a-montar-novo-governo-e-anunciara-mais-ministros-a-partir-desta-semana/",
+"sub": "Lula diz que começará a montar novo governo e anunciará ministros nesta semana.",
+"hora": "06/12 12:59"
+},
+{
+"id": 265,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Lula diz que vai anunciar mais nomes do novo governo a partir da próxima semana",
+"link": "https://valor.globo.com/politica/noticia/2026/12/06/lula-diz-que-vai-anunciar-mais-nomes-do-novo-governo-a-partir-da-proxima-semana.ghtml",
+"sub": "Lula em live com André Janones após operação nas pálpebras Reprodução O presidente Luiz Inácio Lula da Silva (PT) disse neste domingo (6) que, na próxima semana, anunciará mais nomes que irão compor o primeiro escalão do seu quatro mandato na chefia do Executivo federal. Em live com André Janones, L",
+"hora": "06/12 12:56"
+},
+{
+"id": 264,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Lula diz que começará a anunciar novos ministros nesta semana",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/06/lula-diz-que-comecara-a-anunciar-novos-ministros-nesta-semana.ghtml",
+"sub": "O presidente Lula afirmou, em live nas redes sociais, que começará a anunciar, a partir desta semana, os novos ministros do próximo mandato. Segundo ele, também serão iniciadas as conversas com os partidos que vão integrar a base governista no Congresso Nacional, além de integrantes do próprio PT. L",
+"hora": "06/12 12:53"
+},
+{
+"id": 263,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Lula diz que anunciará novos ministros nesta semana e conversará com partidos aliados",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/06/lula-diz-que-anunciara-novos-ministros-nesta-semana-e-conversara-com-partidos-aliados.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste domingo que anunciará nesta semana o nome dos novos ministros que vão integrar seu quarto mandato. O petista disse que pretende conversar com os partidos que farão parte da base aliada e com o próprio PT antes de definir a composição da Espla",
+"hora": "06/12 12:46"
+},
+{
+"id": 262,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Lula diz que novo ministério da Segurança precisará de dinheiro extra",
+"link": "https://www.poder360.com.br/poder-governo/lula-diz-que-novo-ministerio-da-seguranca-precisara-de-dinheiro-extra/",
+"sub": "Ao explicar escolha de Geraldo Alckmin para comandar a estrutura, presidente afirmou que Fazenda precisa \"se preparar\"",
+"hora": "06/12 12:38"
+},
+{
+"id": 261,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Lula diz que conversará com partidos aliados nesta semana para formar governo",
+"link": "https://g1.globo.com/politica/noticia/2026/12/06/lula-diz-que-conversara-com-partidos-aliados-nesta-semana-para-formar-governo.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva afirmou neste domingo (6) que intensificará nesta semana conversas com partidos aliados para avançar na formação da Esplanada dos Ministérios de seu quarto mandato. A fala aconteceu em live realizada ao lado do deputado reeleito André Janones (Rede-MG) em São P",
+"hora": "06/12 12:32"
+},
+{
+"id": 260,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Ao vivo: Lula faz live com André Janones",
+"link": "https://www.poder360.com.br/poder-governo/ao-vivo-lula-faz-live-com-andre-janones/",
+"sub": "Presidente deve aproveitar conversa para antecipar nomes da equipe",
+"hora": "06/12 11:59"
+},
+{
+"id": 259,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "STF forma maioria para validar Lei da Dosimetria",
+"link": "https://www.poder360.com.br/poder-justica/stf-forma-maioria-para-validar-lei-da-dosimetria/",
+"sub": "Toffoli, Gilmar, Zanin, Nunes Marques e Flávio Dino acompanharam o relator Alexandre de Moraes; regras podem beneficiar Jair Bolsonaro",
+"hora": "06/12 11:42"
+},
+{
+"id": 258,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Saiba quanto pena de Bolsonaro pode cair com julgamento do STF que formou maioria para validar Lei da Dosimetria",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/06/saiba-quanto-pena-de-bolsonaro-pode-cair-com-julgamento-do-stf-que-formou-maioria-para-validar-lei-da-dosimetria.ghtml",
+"sub": "A maioria formada no Supremo Tribunal Federal (STF) neste domingo para validar a Lei da Dosimetria abre caminho para que a pena do ex-presidente Jair Bolsonaro (PL), condenado a 27 anos e três meses de prisão por liderar a trama golpista, seja reduzida para 22 anos e um mês, segundo estimativas apre",
+"hora": "06/12 11:32"
+},
+{
+"id": 257,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "STF tem maioria para validar Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+"link": "https://valor.globo.com/politica/noticia/2026/12/06/stf-tem-maioria-para-validar-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro.ghtml",
+"sub": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), votou neste domingo (6) pela validação da lei que diminui as penas dos condenados pelos atos golpistas do 8 de janeiro, mas apresentou ressalvas em relação ao voto do relator, Alexandre de Moraes. Com a manifestação, a Corte formou maioria p",
+"hora": "06/12 11:32"
+},
+{
+"id": 256,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "STF tem maioria para validar lei de dosimetria que pode reduzir pena de Bolsonaro",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/stf-tem-maioria-para-validar-lei-de-dosimetria-que-pode-reduzir-pena-de-bolsonaro.shtml",
+"sub": "O plenário do STF (Supremo Tribunal Federal) formou maioria para validar a Lei da Dosimetria, que permite reduzir a pena de condenados pelos ataques de 8 de Janeiro de 2023 e pela trama golpista e deve beneficiar o ex-presidente Jair Bolsonaro (PL) . Leia mais (12/06/2026 - 11h26)",
+"hora": "06/12 11:26"
+},
+{
+"id": 255,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "STF forma maioria para manter Lei da Dosimetria, que pode beneficiar Bolsonaro",
+"link": "https://veja.abril.com.br/brasil/stf-forma-maioria-para-manter-lei-da-dosimetria-que-pode-beneficiar-bolsonaro/",
+"sub": "Placar chegou a 6 a 0 com o voto de Flávio Dino, que acompanhou o relator com ressalvas",
+"hora": "06/12 11:19"
+},
+{
+"id": 254,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "STF forma maioria para validar Lei da Dosimetria, que beneficia Bolsonaro, após voto de Flávio Dino",
+"link": "https://www.estadao.com.br/politica/stf-forma-maioria-para-validar-lei-da-dosimetria-que-beneficia-bolsonaro-apos-voto-de-flavio-dino/",
+"sub": "STF forma maioria para validar Lei da Dosimetria.",
+"hora": "06/12 11:12"
+},
+{
+"id": 253,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "STF forma maioria para manter Lei da Dosimetria; veja os votos",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/06/stf-forma-maioria-para-manter-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro.ghtml",
+"sub": "Com o voto do ministro Flávio Dino, o Supremo Tribunal Federal (STF) formou maioria para manter em vigor a Lei da Dosimetria. Lei da Dosimetria: quem pode ser beneficiado com a mudança nas penas? Sete municípios realizam eleições suplementares para prefeito neste domingo (6) A decisão abre caminho p",
+"hora": "06/12 11:12"
+},
+{
+"id": 252,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Gilmar propõe mudança no regimento do STF que pode levar caso Master ao plenário",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/06/gilmar-prope-nova-regra-no-stf-que-abre-caminho-para-levar-caso-master-ao-plenrio.ghtml",
+"sub": "Decano do Supremo Tribunal Federal (STF), o ministro Gilmar Mendes encaminhou uma proposta de mudança no regimento interno da Corte que pode tirar o caso Master da Segunda Turma e levar para o plenário. O texto, encaminhado ao presidente do STF, Edson Fachin, sugere que inquéritos e ações penais dev",
+"hora": "06/12 11:11"
+},
+{
+"id": 251,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Ministro impedido: Gilmar propõe julgamento em plenário",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/ministro-impedido-gilmar-propoe-julgamento-em-plenario",
+"sub": "Mudança no regimento interno prevê transferência de processos criminais quando dois ou mais integrantes estiverem impedidos ou suspeitos",
+"hora": "06/12 11:04"
+},
+{
+"id": 250,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Com voto de Dino, STF forma maioria para validar a Lei da Dosimetria",
+"link": "https://www.metropoles.com/colunas/manoela-alcantara/com-voto-de-dino-stf-forma-maioria-para-validar-a-lei-da-dosimetria",
+"sub": "Lei da Dosimetria altera o cálculo das penas e as regras de progressão de regime. Julgamento no plenário virtual termina no próximo dia 15",
+"hora": "06/12 11:01"
+},
+{
+"id": 249,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "STF forma maioria pela validade da Lei da Dosimetria que pode reduzir pena de Bolsonaro",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/06/stf-forma-maioria-pela-validade-da-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro.ghtml",
+"sub": "O Supremo Tribunal Federal (STF) formou maioria neste domingo para validar a Lei da Dosimetria, que foi promulgada pelo Congresso Nacional com o objetivo de beneficiar os condenados pelos atos golpistas de 8 de janeiro de 2023, incluindo o ex-presidente Jair Bolsonaro. O julgamento em sessão virtual",
+"hora": "06/12 11:01"
+},
+{
+"id": 248,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "STF tem maioria para validar lei que reduz pena de Bolsonaro",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/stf-valida-lei-da-dosimetria",
+"sub": "Lei da Dosimetria altera regras de punição aos condenados pela trama golpista e pelo 8 de Janeiro; Bolsonaro pode ir para o semiaberto em 2028",
+"hora": "06/12 10:58"
+},
+{
+"id": 247,
+"nota": 7,
+"fonte": "G1",
+"titulo": "STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+"link": "https://g1.globo.com/politica/noticia/2026/12/06/stf-maioria-lei-dosimetria.ghtml",
+"sub": "Supremo Tribunal Federal (STF) Antonio Augusto/STF O Supremo Tribunal Federal formou maioria de votos para validar a Lei da Dosimetria, que abre caminho para reduzir as penas do ex-presidente Jair Bolsonaro e outros 454 condenados por atos golpistas. Neste domingo, o ministro Flávio Dino também voto",
+"hora": "06/12 10:45"
+},
+{
+"id": 246,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Gilmar propõe alteração no regimento do STF que pode levar caso Master ao plenário da Corte",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/06/gilmar-propoe-alteracao-no-regimento-do-stf-que-pode-levar-caso-master-ao-plenario-da-corte.ghtml",
+"sub": "O ministro e decano do Supremo Tribunal Federal (STF), Gilmar Mendes fez uma proposta para alterar o regimento da Corte em relação a inquéritos e ações penais que estejam sendo analisados por uma Turma, com dois ou mais ministros declarados impedidos. Quando isso acontecer, Gilmar defendeu que o cas",
+"hora": "06/12 10:32"
+},
+{
+"id": 245,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Um estranho no ninho de petistas no Planalto",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/um-estranho-no-ninho-de-petistas-no-planalto.ghtml",
+"sub": "O deputado federal Isnaldo Bulhões (MDB-AL) já é tratado por aliados de Lula como o futuro ministro da Secretaria de Relações Institucionais (SRI). Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "06/12 10:20"
+},
+{
+"id": 244,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "O espaço do PT nos governos Lula 3 e 4",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-espaco-do-pt-nos-governos-lula-3-e-4.ghtml",
+"sub": "A montagem do governo Lula 4 ainda está nos primeiros passos, mas lideranças petistas projetam que o partido terá até dez ministros, o mesmo número do atual mandato, apesar de perder a SRI. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "06/12 09:00"
+},
+{
+"id": 243,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Lei da Dosimetria: quem pode ser beneficiado com a mudança nas penas?",
+"link": "https://cbn.globo.com/programas/jornal-da-cbn/entrevista/2026/12/06/lei-da-dosimetria-quem-pode-ser-beneficiado-com-a-mudanca-nas-penas.ghtml",
+"sub": "O Supremo Tribunal Federal (STF) está a um voto de formar maioria para validar a Lei da Dosimetria, aprovada pelo Congresso Nacional. A norma altera os critérios de cálculo e de cumprimento de penas para crimes contra o Estado Democrático de Direito e pode beneficiar parte dos condenados pelos atos",
+"hora": "06/12 08:12"
+},
+{
+"id": 242,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Trabuco reacende discussão sobre grau de investimento, mas desafios são relevantes",
+"link": "https://valor.globo.com/financas/intraday/post/2026/12/trabuco-reacende-discussao-sobre-grau-de-investimento-mas-desafios-sao-relevantes.ghtml",
+"sub": "A chegada de Luiz Trabuco ao Ministério da Fazenda voltou a despertar expectativas entre autoridades públicas e agentes privados de que o Brasil possa retomar a condição de grau de investimento - o selo de “bom pagador” de um país. Economistas consultados pela reportagem, no entanto, trabalham com p",
+"hora": "06/12 08:00"
+},
+{
+"id": 241,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Lula diz que montará governo na próxima semana após conversar com partidos",
+"link": "https://www.cnnbrasil.com.br/politica/lula-diz-que-montara-governo-na-proxima-semana-apos-conversar-com-partidos/",
+"sub": "Lula confirma que montará o governo na próxima semana após conversas com partidos.",
+"hora": "06/12 13:47"
+},
+{
+"id": 240,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Trabuco “defende as causas do governo”, diz Lula sobre escolha para Fazenda",
+"link": "https://www.cnnbrasil.com.br/politica/trabuco-defende-as-causas-do-governo-diz-lula-sobre-escolha-para-fazenda/",
+"sub": "Lula endossa Trabuco para a Fazenda afirmando que ele defende as causas do governo.",
+"hora": "06/12 13:47"
+},
+{
+"id": 239,
+"nota": 8,
+"fonte": "SBT News",
+"titulo": "Lula promete anunciar novos ministros nesta semana",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/lula-promete-anunciar-novos-ministros-apos-sentar-com-centrao",
+"sub": "Presidente disse que retomará conversas com legendas do Centrão para definir a composição do próximo governo",
+"hora": "06/12 13:29"
+},
+{
+"id": 238,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Gilmar propõe nova regra no STF que abre caminho para levar caso Master ao plenário",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/gilmar-propoe-nova-regra-no-stf-que-abre-caminho-para-levar-caso-master-ao-plenario.shtml",
+"sub": "O ministro Gilmar Mendes , do STF (Supremo Tribunal Federal), apresentou uma proposta para levar ao plenário completo os inquéritos e ações penais que estiverem nas turmas mas tiverem dois ou mais ministros impedidos de participar dos julgamentos. Leia mais (12/06/2026 - 09h52)",
+"hora": "06/12 09:52"
+},
+{
+"id": 237,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Gilmar propõe mudança no regimento que pode levar Caso Master ao plenário do STF",
+"link": "https://g1.globo.com/politica/noticia/2026/12/06/gilmar-propoe-mudanca-no-regimento-que-pode-levar-caso-master-ao-plenario-do-stf.ghtml",
+"sub": "O ministro Gilmar Mendes propôs uma mudança no regimento do Supremo Tribunal Federal que pode levar inquéritos e eventuais ações penais do caso Master para julgamento no plenário da Corte, tirando casos da investigação da Operação Compliance Zero da Segunda Turma. A proposta prevê que, quando dois m",
+"hora": "06/12 09:09"
+}
+]
+}
