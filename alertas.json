@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 10:39",
+"atualizado": "08/12 10:45",
 "alertas": [
+{
+"id": 551,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Relatório da alíquota da CBS no Senado é adiado para quarta-feira",
+"link": "https://valor.globo.com/politica/noticia/2026/12/08/relatrio-da-alquota-da-cbs-no-senado-adiado-para-quarta-feira.ghtml",
+"sub": "A Comissão de Assuntos Econômicos (CAE) adiou para quarta-feira (8) a sessão para discutir a definição da alíquota da Contribuição sobre Bens e Serviços (CBS). O adiamento atende a pedido feito pelo relator, senador Eduardo Braga (MDB-AM). O senador afirmou na abertura da sessão que desde a noite de",
+"hora": "08/12 10:34"
+},
 {
 "id": 548,
 "nota": 7,
