@@ -1,5 +1,5 @@
 {
-"atualizado": "08/12 10:33",
+"atualizado": "08/12 10:39",
 "alertas": [
 {
 "id": 548,
@@ -9,6 +9,24 @@
 "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-sanciona-lei-com-mais-r-135-bi-para-financiar-empresas-afetadas-por-tarifaco/",
 "sub": "Sancionada lei de financiamento a empresas afetadas por tarifas, com impacto fiscal e parafiscal.",
 "hora": "08/12 10:32"
+},
+{
+"id": 550,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Meta de arrecadação da reforma tributária inclui nove cobranças vetadas pelo STF",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/meta-de-arrecadacao-da-reforma-tributaria-inclui-nove-cobrancas-vetadas-pelo-stf.shtml",
+"sub": "A meta de arrecadação da reforma tributária incorpora receitas que foram consideradas inconstitucionais em pelo menos nove decisões do STF (Supremo Tribunal Federal) nos últimos anos. Leia mais (12/08/2026 - 10h30)",
+"hora": "08/12 10:30"
+},
+{
+"id": 549,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Reforma Tributária: comissão do Senado adia para quarta-feira votação de alíquota da CBS; relator contesta os 11,3% do TCU",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/08/reforma-tributaria-comissao-do-senado-adia-para-quarta-feira-votacao-de-aliquota-da-cbs-relator-contesta-os-113percent-do-tcu.ghtml",
+"sub": "A Comissão de Assuntos Econômicos (CAE) do Senado adiou para quarta-feira a discussão e votação da alíquota de referência da Contribuição sobre Bens e Serviços (CBS), o tributo federal criado pela Reforma Tributária que substitui o PIS e a Cofins a partir de 1º de janeiro. A base da discussão é o cá",
+"hora": "08/12 10:24"
 },
 {
 "id": 547,
