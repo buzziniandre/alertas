@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 10:06",
+"atualizado": "08/12 10:12",
 "alertas": [
+{
+"id": 542,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Ajuste fiscal: Congresso busca \"meio-termo\" em corte de emenda parlamentar",
+"link": "https://www.cnnbrasil.com.br/blogs/larissa-rodrigues/politica/ajuste-fiscal-congresso-busca-meio-termo-em-corte-de-emenda-parlamentar/",
+"sub": "Congresso busca meio-termo em corte de emendas parlamentares do pacote fiscal.",
+"hora": "08/12 10:11"
+},
 {
 "id": 541,
 "nota": 9,
