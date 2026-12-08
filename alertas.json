@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 15:18",
+"atualizado": "08/12 15:24",
 "alertas": [
+{
+"id": 601,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Magda vai continuar comandando a Petrobras no Lula 4",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/magda-vai-continuar-comandando-a-petrobras-no-lula-4.ghtml",
+"sub": "Lula decidiu que Magda Chambriard será mantida na presidência da maior estatal brasileira no seu novo mandato. Independentemente do desejo do novo ministro de Minas e Energia, que tudo indica será mesmo Rui Costa, nada vai mudar na Petrobras. Matéria exclusiva para assinantes. Para ter acesso comple",
+"hora": "08/12 15:13"
+},
 {
 "id": 600,
 "nota": 7,
