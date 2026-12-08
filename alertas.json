@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 13:02",
+"atualizado": "08/12 13:09",
 "alertas": [
+{
+"id": 583,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Precatórios de alto valor terão de passar por negociação de descontos antes de entrar no Orçamento, prevê PEC do ajuste fiscal",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/08/precatorios-de-alto-valor-terao-de-passar-por-negociacao-de-descontos-antes-de-entrar-no-orcamento-preve-pec-do-ajuste-fiscal.ghtml",
+"sub": "A proposta de emenda à Constituição (PEC) do ajuste fiscal, apresentada pelo senador Jaques Wagner (PT-BA), estabelece que os precatórios de alto valor terão de passar por uma tentativa de negociação de descontos com o governo federal antes de serem incluídos no Orçamento da União. Se não houver aco",
+"hora": "08/12 13:01"
+},
 {
 "id": 581,
 "nota": 7,
@@ -9,6 +18,15 @@
 "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/08/lei-amplia-credito-a-exportadores-afetados-por-tarifas-e-conflitos.ghtm",
 "sub": "O presidente Lula sancionou hoje uma lei que acrescenta até R$ 13,5 bilhões ao Plano Brasil Soberano para financiar exportadores, informa a Agência Senado.",
 "hora": "08/12 12:58"
+},
+{
+"id": 582,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Governo propõe Cide de 5% sobre receita de big techs no Brasil",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/08/governo-propoe-cide-de-5percent-sobre-receita-de-big-techs-no-brasil.ghtml",
+"sub": "O governo propôs uma alíquota de 5% sobre a receita obtida no Brasil pelas grandes empresas de tecnologia, as big techs, com serviços digitais. O percentual consta do projeto de lei apresentado à Câmara dos Deputados nesta segunda-feira pelo líder do governo na Casa, Paulo Pimenta (PT-RS). Pelas est",
+"hora": "08/12 12:54"
 },
 {
 "id": 579,
