@@ -1,6 +1,24 @@
 {
-"atualizado": "08/12 17:00",
+"atualizado": "08/12 17:09",
 "alertas": [
+{
+"id": 633,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Dólar sobe a até R$ 5,80, e Bolsa cai após frustração com pacote fiscal",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-alta-com-frustracao-com-pacote-fiscal-e-avanco-da-moeda-no-exterior.shtml",
+"sub": "Manchete atualizada (antes: “Dólar sobe e fecha a R$ 5,72 após frustração com pacote fiscal; Bolsa recua”). O dólar sobe forte nesta terça-feira (8), em meio à decepção de analistas com o ajuste fiscal anunciado pelo governo e à desconfiança em relação à trajetória da dívida pública brasileira. Para",
+"hora": "08/12 17:06"
+},
+{
+"id": 632,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Ajuste fiscal: Motta anuncia como relatores Cajado para projeto de lei e Mauro Benevides para PEC",
+"link": "https://www.estadao.com.br/economia/ajuste-fiscal-motta-anuncia-como-relatores-cajado-para-projeto-de-lei-e-mauro-benevides-para-pec/",
+"sub": "Motta formaliza Cajado e Mauro Benevides como relatores do pacote fiscal na Câmara",
+"hora": "08/12 16:52"
+},
 {
 "id": 631,
 "nota": 7,
