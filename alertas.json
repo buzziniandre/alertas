@@ -1,6 +1,24 @@
 {
-"atualizado": "08/12 10:26",
+"atualizado": "08/12 10:33",
 "alertas": [
+{
+"id": 548,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula sanciona lei para financiar empresas afetadas por tarifaço",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-sanciona-lei-com-mais-r-135-bi-para-financiar-empresas-afetadas-por-tarifaco/",
+"sub": "Sancionada lei de financiamento a empresas afetadas por tarifas, com impacto fiscal e parafiscal.",
+"hora": "08/12 10:32"
+},
+{
+"id": 547,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Brasil estreia em panda bonds com emissão de 5 bi de yuans",
+"link": "https://www.poder360.com.br/poder-china/brasil-estreia-em-panda-bonds-com-emissao-de-5-bi-de-yuans/",
+"sub": "Tesouro Nacional define condições de oferta até 10.dez; prazos de vencimento são de 3 e 5 anos",
+"hora": "08/12 10:24"
+},
 {
 "id": 546,
 "nota": 8,
