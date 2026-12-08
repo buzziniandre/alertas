@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 16:52",
+"atualizado": "08/12 17:00",
 "alertas": [
+{
+"id": 631,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Motta diz que Câmara dará 'total prioridade' para PEC do ajuste fiscal",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/08/motta-diz-que-camara-dara-total-prioridade-para-pec-do-ajuste-fiscal.htm",
+"sub": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), afirmou que a Casa dará prioridade total à PEC do ajuste fiscal.",
+"hora": "08/12 16:52"
+},
 {
 "id": 630,
 "nota": 7,
