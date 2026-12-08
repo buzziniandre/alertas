@@ -1,5 +1,5 @@
 {
-"atualizado": "08/12 18:19",
+"atualizado": "08/12 18:25",
 "alertas": [
 {
 "id": 657,
@@ -9,6 +9,15 @@
 "link": "https://g1.globo.com/politica/noticia/2026/12/08/motta-define-relator-de-projeto-de-ajuste-fiscal-votacao-do-texto-deve-ocorrer-na-quarta.ghtml",
 "sub": "Manchete atualizada (antes: “Motta define relator de projeto de ajuste fiscal; votação do texto deve ocorrer na quarta”). O presidente da Câmara, Hugo Motta (Republicanos-PB), disse nesta terça-feira (8) que o Congresso Nacional não se furtará de \"cortar na própria carne\" na discussão do novo pacote",
 "hora": "08/12 18:17"
+},
+{
+"id": 658,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Relator da PEC do novo ajuste fiscal diz que há acordo para votação nesta semana",
+"link": "https://valor.globo.com/politica/noticia/2026/12/08/relator-da-pec-do-novo-ajuste-fiscal-diz-que-ha-acordo-para-votacao-nesta-semana.ghtml",
+"sub": "O deputado Mauro Benevides (União-CE), que deve relatar a proposta de emenda à Constituição (PEC) do novo ajuste fiscal do governo, afirmou que há acordo para votação do pacote ainda nesta semana. A ideia é votar a PEC no Senado Federal na próxima quarta-feira (8) e o projeto de lei (PL) que integra",
+"hora": "08/12 18:13"
 },
 {
 "id": 656,
