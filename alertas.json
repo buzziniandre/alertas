@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 15:06",
+"atualizado": "08/12 15:18",
 "alertas": [
+{
+"id": 600,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Bancada do PT colhe assinaturas para manter ministro da Educação no Lula 4",
+"link": "https://www.metropoles.com/colunas/milena-teixeira/bancada-do-pt-colhe-assinaturas-para-manter-ministro-da-educacao-no-lula-4",
+"sub": "Deputados petistas articulam manifesto para manter Leonardo Barchini no MEC durante o quarto mandato do presidente Lula",
+"hora": "08/12 15:11"
+},
 {
 "id": 599,
 "nota": 7,
@@ -2781,15 +2790,6 @@
 "link": "https://mais.uol.com.br/v/17431450",
 "sub": "ministro Gilmar Mendes, do STF (Supremo Tribunal Federal), apresentou uma proposta para levar ao plenário completo os inquéritos e ações penais que estiverem nas turmas mas tiverem dois ou mais mini...",
 "hora": "06/12 15:33"
-},
-{
-"id": 276,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Lula diz que começará a anunciar novos ministros ainda nesta semana",
-"link": "https://www.metropoles.com/brasil/lula-diz-que-comecara-a-anunciar-novos-ministros-ainda-nesta-semana",
-"sub": "Em live, presidente afirmou que conversará com partidos aliados e com o PT para definir a composição da Esplanada dos Ministérios",
-"hora": "06/12 15:10"
 }
 ]
 }
