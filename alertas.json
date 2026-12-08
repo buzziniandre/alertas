@@ -1,6 +1,24 @@
 {
-"atualizado": "08/12 12:29",
+"atualizado": "08/12 12:37",
 "alertas": [
+{
+"id": 578,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Câmara questiona corte de emendas e cobra Judiciário no pacote fiscal",
+"link": "https://www.poder360.com.br/poder-congresso/camara-questiona-corte-de-emendas-e-cobra-judiciario-no-pacote-fiscal/",
+"sub": "Corte de 30% nas emendas causa incômodo na Câmara; deputados ainda não firmaram posição, mas avaliam que o texto deve sofrer alterações",
+"hora": "08/12 12:29"
+},
+{
+"id": 577,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "PEC do pacote fiscal proíbe Justiça de descontar da renda gastos não previstos em lei para conceder BPC",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/08/pec-do-pacote-fiscal-proibe-justica-de-descontar-da-renda-gastos-nao-previstos-em-lei-para-conceder-bpc.ghtml",
+"sub": "A proposta de emenda à Constituição (PEC) do ajuste fiscal, apresentada pelo senador Jaques Wagner (PT-BA), estabelece que a Justiça só poderá descontar do cálculo da renda familiar usado para conceder o Benefício de Prestação Continuada (BPC) os rendimentos e as despesas previstos em lei. É esse cá",
+"hora": "08/12 12:23"
+},
 {
 "id": 574,
 "nota": 7,
@@ -17,6 +35,15 @@
 "titulo": "Citi: PEC deixa dúvidas sobre ajuste fiscal em cenário global mais adverso",
 "link": "https://www.cnnbrasil.com.br/blogs/lucinda-pinto/economia/money/macroeconomia/citi-pec-deixa-duvidas-sobre-ajuste-fiscal-em-cenario-global-mais-adverso/",
 "sub": "Citi aponta que PEC do ajuste fiscal deixa dúvidas em cenário adverso.",
+"hora": "08/12 12:22"
+},
+{
+"id": 576,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Chefe da Abin diz a funcionários que pretende deixar o cargo no quarto mandato de Lula em meio a resistências internas",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/08/chefe-da-abin-diz-a-funcionarios-que-pretende-deixar-o-cargo-no-quarto-mandato-de-lula-em-meio-a-resistencias-internas.ghtml",
+"sub": "O diretor-geral da Agência Brasileira de Inteligência (Abin), Luiz Fernando Corrêa, informou aos servidores do órgão que tem interesse em deixar o cargo após o início do próximo mandato do presidente Lula, em 2027. Corrêa, que ocupou o cargo desde o início do terceiro mandato do petista, foi alvo du",
 "hora": "08/12 12:22"
 },
 {
@@ -63,6 +90,15 @@
 "link": "https://sbtnews.sbt.com.br/noticia/politica/ajuste-fiscal-centrao-reage-mal-a-corte-de-emendas-e-taxacao-do-agro",
 "sub": "PEC do governo prevê cobrança de IOF em Letra de Crédito do Agronegócio (LCA) e redução de 30% em emendas caso a dívida pública suba em relação ao PIB",
 "hora": "08/12 11:58"
+},
+{
+"id": 575,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Trabuco não quis ser fiador exclusivo do ajuste fiscal e sinaliza aprofundamento, diz Josias",
+"link": "https://mais.uol.com.br/v/17432032",
+"sub": "? UOL News: \"Trabuco não quis ser fiador exclusivo do ajuste fiscal e sinaliza aprofundamento\", diz Josias. O futuro ministro da Fazenda, Luiz Carlos Trabuco, disse nesta segunda-feira (7), em coleti...",
+"hora": "08/12 11:47"
 },
 {
 "id": 566,
