@@ -1,6 +1,33 @@
 {
-"atualizado": "08/12 12:04",
+"atualizado": "08/12 12:10",
 "alertas": [
+{
+"id": 571,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Evair de Melo: oposição trabalhará para derrubar 2ª fase do ajuste fiscal",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/evair-de-melo-oposicao-trabalhara-para-derrubar-2-fase-do-ajuste-fiscal",
+"sub": "Deputado criticou pontos do texto como a tributação ao agro e disse que o corte de emendas é uma armadilha de Lula para a compra de votos no Congresso",
+"hora": "08/12 12:08"
+},
+{
+"id": 570,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "PEC do ajuste fiscal endurece regras para concessão judicial de benefícios do INSS",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/08/pec-do-ajuste-fiscal-endurece-regras-para-concessao-judicial-de-beneficios-do-inss.ghtml",
+"sub": "A proposta de emenda à Constituição (PEC) do ajuste fiscal, apresentada no Senado por Jaques Wagner (PT-BA), estabelece que a análise judicial de pedidos de benefícios negados pelo INSS só poderá ocorrer após a conclusão do processo administrativo, no qual serão garantidas duas instâncias de revisão",
+"hora": "08/12 12:01"
+},
+{
+"id": 569,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Governo aposta em cargos para aprovar pacote fiscal",
+"link": "https://www.metropoles.com/blog-do-noblat/governo-aposta-em-cargos-para-aprovar-pacote-fiscal",
+"sub": "Governo tem urgência para aprovar ajuste, enquanto tenta acomodar integrantes do Centrão na Esplanada e enfrenta críticas de petistas",
+"hora": "08/12 12:00"
+},
 {
 "id": 568,
 "nota": 7,
