@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Alertas</title>
+<style>
+  body { font-family: Segoe UI, Arial, sans-serif; margin: 0; background: #f4f5f7; color: #1d1f23; }
+  header { position: sticky; top: 0; background: #12263f; color: #fff; padding: 10px 16px;
+           display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  header h1 { font-size: 17px; margin: 0; flex: 1; }
+  header small { opacity: .8; }
+  button { font: inherit; font-size: 13px; cursor: pointer; border: 1px solid #c8ccd2; background: #fff;
+           border-radius: 4px; padding: 3px 9px; }
+  header button { border-color: transparent; }
+  main { max-width: 900px; margin: 0 auto; padding: 12px; }
+  .a { background: #fff; border-radius: 6px; padding: 10px 14px; margin-bottom: 8px; border-left: 5px solid #8a94a3; }
+  .a.n8 { border-left-color: #d9822b; } .a.n9 { border-left-color: #c23030; }
+  .a.novo { box-shadow: 0 0 0 2px #2b6cb0; }
+  .t { font-weight: 600; }
+  .t a { color: inherit; text-decoration: none; } .t a:hover { text-decoration: underline; }
+  .s { margin: 4px 0; color: #444; font-size: 14px; }
+  .l { font-size: 12px; color: #2b6cb0; word-break: break-all; }
+  .dia { margin: 16px 0 6px; font-size: 13px; color: #666; text-transform: uppercase; letter-spacing: .04em; }
+  #aviso { background: #fff3cd; padding: 8px 14px; display: none; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Notícias que mexem preço</h1>
+  <small id="atual">carregando…</small>
+  <button id="notif">Ativar avisos</button>
+</header>
+<div id="aviso"></div>
+<main id="lista"></main>
+<script>
+// Lê alertas.json (gravado pelo robô a cada ciclo) a cada 60 s e avisa pelo navegador quando chega alerta novo.
+const vistos = new Set(JSON.parse(localStorage.getItem("vistos") || "[]"));
+let primeira = true;
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+
+function texto(a) {  // mesmo formato do Telegram, para copiar para WhatsApp/Bloomberg
+  return `${a.nota} - ${a.hora.slice(6)} - ${a.fonte} - ${a.titulo}` + (a.sub ? `\n\n${a.sub}` : "") + `\n\n${a.link}`;
+}
+
+function desenhar(d) {
+  document.getElementById("atual").textContent = "atualizado " + d.atualizado;
+  const lista = document.getElementById("lista");
+  lista.replaceChildren();
+  let dia = "";
+  for (const a of d.alertas) {
+    if (a.hora.slice(0, 5) !== dia) { dia = a.hora.slice(0, 5); lista.append(el("div", "dia", dia)); }
+    const c = el("div", `a n${a.nota}` + (!primeira && !vistos.has(a.id) ? " novo" : ""));
+    const t = el("div", "t");
+    const link = el("a", "", `${a.nota} - ${a.hora.slice(6)} - ${a.fonte} - ${a.titulo}`);
+    link.href = a.link; link.target = "_blank"; link.rel = "noopener";
+    t.append(link);
+    c.append(t);
+    if (a.sub) c.append(el("div", "s", a.sub));
+    const l = el("div", "l", a.link + " ");
+    const b = el("button", "", "copiar");
+    b.onclick = () => navigator.clipboard.writeText(texto(a)).then(() => { b.textContent = "copiado"; });
+    l.append(b);
+    c.append(l);
+    lista.append(c);
+  }
+}
+
+async function carregar() {
+  try {
+    const r = await fetch("alertas.json?t=" + Date.now(), { cache: "no-store" });
+    const d = await r.json();
+    const novos = d.alertas.filter(a => !vistos.has(a.id));
+    desenhar(d);
+    if (!primeira && novos.length && Notification.permission === "granted") {
+      for (const a of novos.slice(0, 5)) {
+        const n = new Notification(`${a.nota} - ${a.fonte}`, { body: a.titulo, tag: "alerta" + a.id });
+        n.onclick = () => { window.open(a.link, "_blank"); n.close(); };
+      }
+      document.title = `(${novos.length}) Alertas`;
+    }
+    d.alertas.forEach(a => vistos.add(a.id));
+    localStorage.setItem("vistos", JSON.stringify([...vistos].slice(-500)));
+    primeira = false;
+    document.getElementById("aviso").style.display = "none";
+  } catch (e) {
+    const av = document.getElementById("aviso");
+    av.textContent = "Não consegui ler os alertas agora; tento de novo em 1 minuto.";
+    av.style.display = "block";
+  }
+}
+
+const bt = document.getElementById("notif");
+if (!("Notification" in window) || Notification.permission === "granted") bt.style.display = "none";
+bt.onclick = () => Notification.requestPermission().then(p => { if (p === "granted") bt.style.display = "none"; });
+document.addEventListener("visibilitychange", () => { if (!document.hidden) document.title = "Alertas"; });
+carregar();
+setInterval(carregar, 60000);
+</script>
+</body>
+</html>
