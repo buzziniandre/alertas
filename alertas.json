@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 16:13",
+"atualizado": "08/12 16:26",
 "alertas": [
+{
+"id": 624,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Motta diz que Congresso aceita cortar emendas no ajuste fiscal",
+"link": "https://www.poder360.com.br/poder-congresso/motta-diz-que-congresso-aceita-cortar-emendas-no-ajuste-fiscal/",
+"sub": "Presidente da Câmara diz que Congresso concorda em “cortar na própria carne” para permitir queda da taxa de juros no país",
+"hora": "08/12 16:24"
+},
 {
 "id": 623,
 "nota": 7,
@@ -2943,15 +2952,6 @@
 "link": "https://sbtnews.sbt.com.br/noticia/economia/banco-central-do-japao-planeja-elevar-juros-a-1-5-ao-ano",
 "sub": "Alta dos juros japoneses pode provocar a saída de capital estrangeiro do Brasil, pressionando o dólar e a Bolsa de Valores",
 "hora": "06/12 17:13"
-},
-{
-"id": 281,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Gilmar propõe regra que pode levar julgamento do caso Master para o plenário",
-"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/06/gilmar-propoe-regra-que-pode-levar-julgamento-do-caso-master-para-o-plenario.htm",
-"sub": "ministro decano do Supremo Tribunal Federal (STF), Gilmar Mendes, apresentou ao presidente da Corte, ministro Edson Fachin, uma proposta de emenda regimental que estabelece a competência do Plenário...",
-"hora": "06/12 16:08"
 }
 ]
 }
