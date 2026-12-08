@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 15:36",
+"atualizado": "08/12 15:42",
 "alertas": [
+{
+"id": 606,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Tesouro fará primeira emissão de títulos públicos na China, com captação de até R$ 4,2 bilhões",
+"link": "https://veja.abril.com.br/economia/tesouro-fara-primeira-emissao-de-titulos-publicos-na-china-com-captacao-de-ate-r-42-bilhoes/",
+"sub": "Iniciativa busca diversificar fontes de financiamento da dívida brasileira",
+"hora": "08/12 15:35"
+},
 {
 "id": 605,
 "nota": 7,
