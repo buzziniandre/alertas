@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 11:58",
+"atualizado": "08/12 12:04",
 "alertas": [
+{
+"id": 568,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Ajuste fiscal: Centrão reage mal a corte de emendas e taxação do agro",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/ajuste-fiscal-centrao-reage-mal-a-corte-de-emendas-e-taxacao-do-agro",
+"sub": "PEC do governo prevê cobrança de IOF em Letra de Crédito do Agronegócio (LCA) e redução de 30% em emendas caso a dívida pública suba em relação ao PIB",
+"hora": "08/12 11:58"
+},
 {
 "id": 566,
 "nota": 7,
