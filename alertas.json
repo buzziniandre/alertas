@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 09:59",
+"atualizado": "08/12 10:06",
 "alertas": [
+{
+"id": 541,
+"nota": 9,
+"fonte": "Valor",
+"titulo": "Rossano Maranhão deve ser o novo presidente do Banco do Brasil, diz fonte",
+"link": "https://valor.globo.com/financas/noticia/2026/12/08/rossano-maranho-deve-ser-o-novo-presidente-do-banco-do-brasil-diz-fonte.ghtml",
+"sub": "O ex-presidente do Banco do Brasil, Rossano Maranhão, pode voltar à presidência do banco controlado pela União. Segundo fontes próximas ao executivo, o presidente Luiz Inácio Lula da Silva convidou Rossano para assumir o cargo, e ele teria aceitado. A informação foi antecipada pelo colunista Lauro J",
+"hora": "08/12 09:58"
+},
 {
 "id": 540,
 "nota": 7,
