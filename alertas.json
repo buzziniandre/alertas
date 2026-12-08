@@ -1,14 +1,14 @@
 {
-"atualizado": "08/12 13:09",
+"atualizado": "08/12 13:36",
 "alertas": [
 {
-"id": 583,
+"id": 584,
 "nota": 7,
-"fonte": "O Globo",
-"titulo": "Precatórios de alto valor terão de passar por negociação de descontos antes de entrar no Orçamento, prevê PEC do ajuste fiscal",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/08/precatorios-de-alto-valor-terao-de-passar-por-negociacao-de-descontos-antes-de-entrar-no-orcamento-preve-pec-do-ajuste-fiscal.ghtml",
-"sub": "A proposta de emenda à Constituição (PEC) do ajuste fiscal, apresentada pelo senador Jaques Wagner (PT-BA), estabelece que os precatórios de alto valor terão de passar por uma tentativa de negociação de descontos com o governo federal antes de serem incluídos no Orçamento da União. Se não houver aco",
-"hora": "08/12 13:01"
+"fonte": "Veja",
+"titulo": "Quem é o cotado para assumir o Banco do Brasil",
+"link": "https://veja.abril.com.br/politica/quem-e-o-cotado-para-assumir-o-banco-do-brasil/",
+"sub": "Economista de 68 anos e funcionário de carreira da instituição é visto pelo governo como nome para conter danos e reorganizar o banco público",
+"hora": "08/12 13:22"
 },
 {
 "id": 581,
@@ -234,6 +234,15 @@
 "link": "https://www.cnnbrasil.com.br/politica/comissao-do-senado-adia-analise-da-cbs-para-quarta-9/",
 "sub": "Comissão do Senado adia análise da CBS para quarta-feira, postergando decisão fiscal e tributária importante.",
 "hora": "08/12 11:02"
+},
+{
+"id": 583,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Ajuste fiscal enfrenta resistência no PT por temor de impacto social; Janones defende pacote",
+"link": "https://mais.uol.com.br/v/17432026",
+"sub": "novo pacote de ajuste fiscal apresentado pelo governo Lula voltou a enfrentar resistências entre deputados do próprio PT na Câmara dos Deputados. A avaliação de parte dos parlamentares da legenda é ...",
+"hora": "08/12 10:58"
 },
 {
 "id": 557,
