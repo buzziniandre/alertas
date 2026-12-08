@@ -1,6 +1,33 @@
 {
-"atualizado": "08/12 17:49",
+"atualizado": "08/12 17:58",
 "alertas": [
+{
+"id": 652,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Câmara vota urgência de PL do pacote fiscal nesta 3ª feira",
+"link": "https://www.poder360.com.br/poder-congresso/camara-vota-urgencia-de-pl-do-pacote-fiscal-nesta-3a-feira/",
+"sub": "Proposta de aumento de receita pode ir a plenário na 4ª feira (9.dez); PEC será votada no Senado nesta semana",
+"hora": "08/12 17:47"
+},
+{
+"id": 651,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "A estratégia de Hugo Motta para acelerar a votação da PEC do ajuste fiscal",
+"link": "https://www.metropoles.com/colunas/gustavo-zucchi/a-estrategia-de-hugo-motta-para-acelerar-a-votacao-da-pec-do-ajuste-fiscal",
+"sub": "Hugo Motta avisou líderes que irá usar estratégia para acelerar a votação da PEC do ajuste fiscal na Câmara assim que for aprovada no Senado",
+"hora": "08/12 17:47"
+},
+{
+"id": 650,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Febraban diz que aumento da alíquota da CSLL dos bancos vai tornar crédito ainda mais caro no país",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/08/febraban-diz-que-aumento-da-aliquota-da-csll-dos-bancos-vai-tornar-credito-ainda-mais-caro-no-pais.ghtml",
+"sub": "O aumento da Contribuição Social sobre o Lucro Líquido (CSLL) de 20% para 25% das instituições financeiras, medida prevista no novo pacote de fiscal do governo para melhorar as contas públicas, recebeu críticas da Federação Brasileira dos Bancos (Febraban). Com a elevação da alíquota, o governo prev",
+"hora": "08/12 17:43"
+},
 {
 "id": 642,
 "nota": 8,
@@ -26,6 +53,15 @@
 "titulo": "Pacote fiscal deve prejudicar 55% de produtores rurais do Brasil, prevê CNA",
 "link": "https://www.cnnbrasil.com.br/agro/pacote-fiscal-deve-prejudicar-55-de-produtores-rurais-do-brasil-preve-cna/",
 "sub": "CNA aponta que pacote fiscal deve prejudicar maioria dos produtores rurais.",
+"hora": "08/12 17:37"
+},
+{
+"id": 649,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Imposto Seletivo será incluído em relatório do projeto de lei do ajuste fiscal, diz líder do governo na Câmara",
+"link": "https://valor.globo.com/politica/noticia/2026/12/08/imposto-seletivo-ser-includo-em-relatrio-do-projeto-de-lei-do-ajuste-fiscal-diz-lder-do-governo-na-cmara.ghtml",
+"sub": "O líder do governo na Câmara, Paulo Pimenta (PT-RS), afirmou hoje que o projeto de conversão da medida provisória (MP) que institui o Imposto Seletivo será incluído no relatório do projeto de lei do governo, apresentado ontem, que trata do ajuste fiscal. Segundo ele, o requerimento de urgência da pr",
 "hora": "08/12 17:37"
 },
 {
@@ -260,6 +296,15 @@
 "titulo": "Aumento da CSLL poderia reduzir lucro do Itaú em até 4%, Santander em 2% e Bradesco em 1%, diz BTG",
 "link": "https://valor.globo.com/financas/noticia/2026/12/08/aumento-da-csll-poderia-reduzir-lucro-do-ita-em-at-4-pontos-percentuais-santander-em-2-e-bradesco-em-1-diz-btg.ghtml",
 "sub": "O aumento da alíquota da contribuição social sobre lucro líquido (CSLL) de 20% para 25% pode afetar os lucros dos bancos. Segundo avaliação preliminar do BTG, isso poderia reduzir o lucro do Itaú em até 4%, do Santander Brasil em 2% e do Bradesco em 1%. No caso do Banco do Brasil, o resultado poderi",
+"hora": "08/12 15:51"
+},
+{
+"id": 648,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Centrão articula incluir Judiciário em novo ajuste fiscal e resiste à tributação de LCI e LCA",
+"link": "https://mais.uol.com.br/v/17432156",
+"sub": "ma ala do centrão já articula alterar o pacote de ajuste fiscal apresentado nesta segunda-feira (7) pelo governo do presidente Luiz Inácio Lula da Silva (PT) com o objetivo de incluir o Judiciário na...",
 "hora": "08/12 15:51"
 },
 {
@@ -3114,15 +3159,6 @@
 "link": "https://tnonline.uol.com.br/noticias/parana/lula-diz-que-brasil-trabalha-para-zerar-apostas-on-line-1179696",
 "sub": "presidente Luiz Inácio Lula da Silva afirmou neste domingo (6) que o governo vai zerar as apostas on-line no Brasil, as chamadas bets. Segundo ele, a polícia federal tem trabalhado para impedir novo...",
 "hora": "06/12 17:53"
-},
-{
-"id": 283,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Lula sobre ajuste fiscal: não cortaremos de educação, saúde nem benefícios",
-"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/06/lula-sobre-ajuste-fiscal-nao-cortaremos-de-educacao-saude-nem-beneficios.htm",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste domingo, 6, que não permitirá que sejam realizados cortes no orçamento público para saúde, educação ou benefícios sociais no processo de ajuste fiscal para seu quarto mandato, mas que haverá fiscalização mais \"rígida\" para evitar e retirar o",
-"hora": "06/12 17:32"
 }
 ]
 }
