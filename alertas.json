@@ -1,6 +1,33 @@
 {
-"atualizado": "08/12 13:36",
+"atualizado": "08/12 13:42",
 "alertas": [
+{
+"id": 586,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Desconfiança com pacote fiscal leva dólar a ficar acima de R$ 5,75",
+"link": "https://valor.globo.com/financas/noticia/2026/12/08/dolar-sobe-a-r-574-com-exterior-e-frustracao-com-pacote-fiscal.ghtml",
+"sub": "Manchete atualizada (antes: “Dólar sobe a R$ 5,74 com exterior e frustração com pacote fiscal”). O câmbio doméstico exibe forte desvalorização nesta terça-feira (8), com o real entre as moedas de pior desempenho na sessão, no momento em que os participantes do mercado seguem atentos à política fisca",
+"hora": "08/12 13:41"
+},
+{
+"id": 587,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Juros futuros avançam com mal-estar sobre pacote fiscal do governo",
+"link": "https://valor.globo.com/financas/noticia/2026/12/08/juros-futuros-tem-alta-firme-diante-da-desconfianca-do-mercado-com-o-novo-pacote-fiscal.ghtml",
+"sub": "Manchete atualizada (antes: “Juros futuros têm alta firme diante da desconfiança do mercado com o novo pacote fiscal”). Os juros futuros exibem avanço intenso nesta terça-feira (8) e, assim, voltam a operar estressados por conta da má recepção dos investidores às medidas de ajuste fiscal contidas na",
+"hora": "08/12 13:41"
+},
+{
+"id": 585,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Braga diz que corte em emendas deve dificultar aprovação do pacote de ajuste fiscal",
+"link": "https://valor.globo.com/politica/noticia/2026/12/08/braga-diz-que-corte-em-emendas-deve-dificultar-aprovao-do-pacote-de-ajuste-fiscal.ghtml",
+"sub": "O líder do MDB no Senado, Eduardo Braga (AM), afirmou nesta terça-feira (8) que o corte de emendas parlamentares proposto pelo Executivo federal no novo pacote de ajuste fiscal deve dificultar a aprovação no Congresso. O objetivo do Planalto é votar a proposta de emenda à Constituição com novas medi",
+"hora": "08/12 13:35"
+},
 {
 "id": 584,
 "nota": 7,
