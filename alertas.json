@@ -1,6 +1,33 @@
 {
-"atualizado": "08/12 15:55",
+"atualizado": "08/12 16:01",
 "alertas": [
+{
+"id": 616,
+"nota": 8,
+"fonte": "Veja",
+"titulo": "Sóstenes Cavalcante diz que PL votará contra pacote do governo que aumenta arrecadação",
+"link": "https://veja.abril.com.br/economia/sostenes-cavalcante-diz-que-pl-votara-contra-pacote-do-governo-que-aumenta-arrecadacao/",
+"sub": "Líder do PL na Câmara, deputado afirmou à coluna de VEJA Mercado que o partido rejeita medidas sem contrapartida de corte de despesas",
+"hora": "08/12 15:59"
+},
+{
+"id": 620,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "PL do pacote fiscal será votada na 4ª e PEC nesta semana, diz Motta",
+"link": "https://www.poder360.com.br/poder-congresso/pl-do-pacote-fiscal-sera-votada-na-4a-e-pec-nesta-semana-diz-motta/",
+"sub": "Presidente da Câmara anuncia Cláudio Cajado e Mauro Benevides Filho como relatores e promete dar celeridade à análise",
+"hora": "08/12 15:58"
+},
+{
+"id": 619,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Todos têm que fazer sacrifício, diz Camilo Santana sobre proposta de corte de emendas",
+"link": "https://valor.globo.com/politica/noticia/2026/12/08/todos-tm-que-fazer-sacrifcio-diz-camilo-santana-sobre-proposta-de-corte-de-emendas.ghtml",
+"sub": "O relator da proposta de emenda à Constituição (PEC) que faz parte das novas medidas de ajuste fiscal anunciadas pelo Planalto, senador Camilo Santana (PT-CE), afirmou nesta terça-feira (8) que \"todos têm que fazer sacrifício\" em referência ao corte de 30% das emendas parlamentares. O objetivo do go",
+"hora": "08/12 15:54"
+},
 {
 "id": 615,
 "nota": 7,
@@ -9,6 +36,15 @@
 "link": "https://valor.globo.com/financas/noticia/2026/12/08/aumento-da-csll-poderia-reduzir-lucro-do-ita-em-at-4-pontos-percentuais-santander-em-2-e-bradesco-em-1-diz-btg.ghtml",
 "sub": "O aumento da alíquota da contribuição social sobre lucro líquido (CSLL) de 20% para 25% pode afetar os lucros dos bancos. Segundo avaliação preliminar do BTG, isso poderia reduzir o lucro do Itaú em até 4%, do Santander Brasil em 2% e do Bradesco em 1%. No caso do Banco do Brasil, o resultado poderi",
 "hora": "08/12 15:51"
+},
+{
+"id": 618,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Projeto de ajuste fiscal pode ser votado na Câmara na quarta-feira, diz Motta",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/08/projeto-de-ajuste-fiscal-pode-ser-votado-na-camara-na-quarta-feira-diz-motta.htm",
+"sub": "8 Dez (Reuters) - O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), disse ?nesta terça-feira que o ?projeto de lei do ajuste fiscal elaborado pelo governo do presidente Luiz Inácio Lula da Silva ?pode ?ser votado ?já na quarta-feira na Casa.",
+"hora": "08/12 15:50"
 },
 {
 "id": 614,
@@ -54,6 +90,15 @@
 "link": "https://www.cnnbrasil.com.br/politica/hugo-escolhe-mauro-benevides-e-claudio-cajado-para-relatar-ajuste-na-camara/",
 "sub": "Hugo Motta define Mauro Benevides e Cláudio Cajado como relatores do ajuste fiscal.",
 "hora": "08/12 15:48"
+},
+{
+"id": 617,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Relator do arcabouço vai relatar pacote do governo na Câmara",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/relator-do-arcabouco-vai-relatar-pacote-do-governo-na-camara.ghtml",
+"sub": "Cláudio Cajado (PP-BA) vai relatar na Câmara o projeto de lei que trata da Cide-Digital, da CSLL dos bancos e dos créditos tributários das instituições financeiras. Esse PL é parte fundamental do pacote anunciado ontem pelo governo Lula. Matéria exclusiva para assinantes. Para ter acesso completo, a",
+"hora": "08/12 15:45"
 },
 {
 "id": 609,
