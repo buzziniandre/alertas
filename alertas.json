@@ -1,6 +1,69 @@
 {
-"atualizado": "08/12 15:42",
+"atualizado": "08/12 15:49",
 "alertas": [
+{
+"id": 610,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Motta diz que Câmara vota medidas fiscais na quarta-feira e que Congresso pode 'cortar na própria carne'",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/08/motta-anuncia-relatores-do-pacote-fiscal-na-camara.ghtml",
+"sub": "Manchete atualizada (antes: “Motta anuncia relatores do pacote fiscal na Câmara”). O presidente da Câmara, Hugo Motta (Republicanos-PB), afirmou nesta terça-feira que os projetos do pacote fiscal terão \"total prioridade\" na pauta e que pretende levá-los a votação nesta quarta-feira. Motta disse tamb",
+"hora": "08/12 15:48"
+},
+{
+"id": 611,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Medidas de ajuste fiscal devem ter total prioridade na pauta, diz Hugo",
+"link": "https://www.cnnbrasil.com.br/politica/medidas-de-ajuste-fiscal-devem-ter-total-prioridade-na-pauta-diz-hugo/",
+"sub": "Hugo Motta reitera prioridade para votar medidas de ajuste fiscal na Câmara.",
+"hora": "08/12 15:48"
+},
+{
+"id": 612,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Congresso não se furtará de debater corte na própria carne, diz Hugo",
+"link": "https://www.cnnbrasil.com.br/politica/congresso-nao-se-furtara-de-debater-corte-na-propria-carne-diz-hugo/",
+"sub": "Motta diz que Congresso discutirá corte de despesas e emendas no pacote fiscal.",
+"hora": "08/12 15:48"
+},
+{
+"id": 613,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Hugo escolhe Mauro Benevides e Cláudio Cajado para relatar ajuste na Câmara",
+"link": "https://www.cnnbrasil.com.br/politica/hugo-escolhe-mauro-benevides-e-claudio-cajado-para-relatar-ajuste-na-camara/",
+"sub": "Hugo Motta define Mauro Benevides e Cláudio Cajado como relatores do ajuste fiscal.",
+"hora": "08/12 15:48"
+},
+{
+"id": 609,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Mercado vê ajuste de R$ 100 bilhões inflado pelo governo",
+"link": "https://www.poder360.com.br/poder-economia/mercado-ve-ajuste-de-r-100-bilhoes-inflado-pelo-governo/",
+"sub": "XP projeta impacto de R$ 73,5 bilhões; se o Congresso não aprovar corte em emendas e Fundo Eleitoral, economia cai pela metade",
+"hora": "08/12 15:44"
+},
+{
+"id": 608,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Motta define relatores do ajuste fiscal na Câmara e quer votação na quarta",
+"link": "https://www.metropoles.com/brasil/motta-define-relatores-do-ajuste-fiscal-na-camara-e-quer-votacao-na-quarta",
+"sub": "Presidente da Câmara quer realizar votação do projeto de lei com as medidas de arrecadação apresentadas pelo governo nesta quarta (9/12)",
+"hora": "08/12 15:43"
+},
+{
+"id": 607,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Motta: nova fase do ajuste fiscal pode ser votada já nesta quarta (9)",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/motta-projeto-do-ajuste-fiscal-pode-ser-votado-na-camara-ja-na-quarta-9",
+"sub": "Presidente da Câmara disse que vai indicar o deputado Cláudio Cajado (PP-BA) como relator",
+"hora": "08/12 15:41"
+},
 {
 "id": 606,
 "nota": 7,
@@ -27,15 +90,6 @@
 "link": "https://g1.globo.com/politica/noticia/2026/12/08/motta-define-relator-de-projeto-de-ajuste-fiscal-votacao-do-texto-deve-ocorrer-na-quarta.ghtml",
 "sub": "Presidente da Câmara dos Deputados, Hugo Motta (REPUBLICANOS - PB) Kayo Magalhães / Câmara dos Deputados O presidente da Câmara, Hugo Motta (Republicanos-PB), disse nesta terça-feira (8) que o deputado Cláudio Cajado (PP-BA) será o relator do projeto de lei com as medidas de arrecadação apresentadas",
 "hora": "08/12 15:26"
-},
-{
-"id": 603,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Motta anuncia relatores do pacote fiscal na Câmara",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/08/motta-anuncia-relatores-do-pacote-fiscal-na-camara.ghtml",
-"sub": "O presidente da Câmara, Hugo Motta (Republicanos-PB), anunciou nesta terça-feira que o deputado Cláudio Cajado (PP-BA) será o relator do projeto de lei do pacote fiscal que aumenta impostos de bancos, do agronegócio e das big techs. A relatoria da proposta de emenda à Constituição (PEC) do pacote fi",
-"hora": "08/12 15:25"
 },
 {
 "id": 602,
@@ -2819,15 +2873,6 @@
 "hora": "06/12 16:00"
 },
 {
-"id": 277,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Lula rejeita cortes na saúde e educação às vésperas de enviar ajuste fiscal",
-"link": "https://www.metropoles.com/brasil/lula-rejeita-cortes-na-saude-e-educacao-as-vesperas-de-enviar-ajuste-fiscal",
-"sub": "Presidente também negou mudanças nos benefícios sociais, mas defendeu o reforço da fiscalização para identificar pagamentos indevidos",
-"hora": "06/12 15:42"
-},
-{
 "id": 279,
 "nota": 7,
 "fonte": "Estadão",
@@ -2835,15 +2880,6 @@
 "link": "https://www.estadao.com.br/politica/gilmar-propoe-regra-que-pode-tirar-julgamento-do-caso-master-da-2-turma-e-levar-para-o-plenario/",
 "sub": "Nova regra processual proposta por Gilmar Mendes pode alterar o foro de julgamento do Caso Master no STF.",
 "hora": "06/12 15:37"
-},
-{
-"id": 278,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Gilmar Mendes propõe nova regra no STF que abre caminho para levar caso Master ao plenário",
-"link": "https://mais.uol.com.br/v/17431450",
-"sub": "ministro Gilmar Mendes, do STF (Supremo Tribunal Federal), apresentou uma proposta para levar ao plenário completo os inquéritos e ações penais que estiverem nas turmas mas tiverem dois ou mais mini...",
-"hora": "06/12 15:33"
 }
 ]
 }
