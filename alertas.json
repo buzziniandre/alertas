@@ -1,6 +1,24 @@
 {
-"atualizado": "08/12 11:41",
+"atualizado": "08/12 11:47",
 "alertas": [
+{
+"id": 566,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula deve escolher Rossano Maranhão para o Banco do Brasil, dizem aliados",
+"link": "https://www.cnnbrasil.com.br/politica/lula-deve-escolher-rossano-maranhao-para-o-banco-do-brasil-dizem-aliados/",
+"sub": "Aliados confirmam que Lula deve escolher Rossano Maranhão para o Banco do Brasil.",
+"hora": "08/12 11:46"
+},
+{
+"id": 565,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Entidades veem perdas para a Educação com medida do pacote fiscal; governo aponta impacto de R$ 32 bilhões até 2030",
+"link": "https://g1.globo.com/economia/noticia/2026/12/08/entidades-veem-perdas-para-a-educacao-com-medida-do-pacote-fiscal-governo-aponta-impacto-de-r-32-bilhoes-ate-2030.ghtml",
+"sub": "Escola Paraná estudante Paraná educação sala de aula Lucas Fermin/SEED-PR Entidades do setor educacional apontam perdas para a Educação com uma das propostas incluídas no pacote de ajuste das contas públicas anunciado nesta semana pela equipe econômica. De acordo com o Ministério do Planejamento, a",
+"hora": "08/12 11:37"
+},
 {
 "id": 563,
 "nota": 7,
@@ -9,6 +27,15 @@
 "link": "https://economia.uol.com.br/noticias/redacao/2026/12/08/aneel-aprova-teto-para-limitar-subsidios-pagos-na-conta-de-luz.ghtm",
 "sub": "A Aneel (Agência Nacional de Energia Elétrica) aprovou a criação de um teto para limitar os subsídios pagos pelos consumidores na conta de luz.",
 "hora": "08/12 11:36"
+},
+{
+"id": 564,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Secretários de Educação criticam pacote de ajuste fiscal e cobram recursos",
+"link": "https://www.metropoles.com/brasil/secretarios-de-educacao-criticam-pacote-de-ajuste-fiscal-e-cobram-recursos",
+"sub": "Proposta prevê uso de recursos do Fundeb para custear merenda, transporte escolar e dobrar o percentual destinado ao ensino integral",
+"hora": "08/12 11:35"
 },
 {
 "id": 562,
