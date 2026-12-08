@@ -1,6 +1,24 @@
 {
-"atualizado": "08/12 17:58",
+"atualizado": "08/12 18:05",
 "alertas": [
+{
+"id": 653,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Novo pacote fiscal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram IR, diz CNA",
+"link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml",
+"sub": "Imagem de armazenamento de grãos. Confederação Nacional da Agricultura (CNA). O novo pacote fiscal apresentado pelo governo federal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram Imposto de Renda (IR) no país. A projeção é da Confederação da Agricultura e Pecuária do Bra",
+"hora": "08/12 17:55"
+},
+{
+"id": 654,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Ajuste fiscal terá corte de R$ 11 bilhões em emendas, diz relator",
+"link": "https://www.metropoles.com/brasil/ajuste-fiscal-tera-corte-de-r-11-bilhoes-em-emendas-diz-relator",
+"sub": "Governo Lula previa redução de R$ 17 bilhões nas emendas parlamentares. Congresso pretende concluir votação do pacote até sexta-feira (11)",
+"hora": "08/12 17:55"
+},
 {
 "id": 652,
 "nota": 7,
