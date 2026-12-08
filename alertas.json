@@ -1,6 +1,24 @@
 {
-"atualizado": "08/12 09:33",
+"atualizado": "08/12 09:46",
 "alertas": [
+{
+"id": 539,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Extrema direita assume poder na Alemanha pela primeira vez desde o fim do nazismo",
+"link": "https://veja.abril.com.br/mundo/extrema-direita-assume-poder-na-alemanha-pela-primeira-vez-desde-o-fim-do-nazismo/",
+"sub": "Ulrich Siegmund, da AfD, é eleito governador na Saxônia-Anhalt e quebra o histórico 'cordão sanitário' erguido no país desde a Segunda Guerra Mundial",
+"hora": "08/12 09:43"
+},
+{
+"id": 538,
+"nota": 9,
+"fonte": "Estadão",
+"titulo": "Rossano Maranhão, ex-presidente do Banco do Brasil, deve voltar ao comando do banco",
+"link": "https://www.estadao.com.br/economia/rossano-maranhao-presidencia-banco-do-brasil-lula/",
+"sub": "Rossano Maranhão cotado para voltar ao comando do Banco do Brasil, mexendo com a equipe econômica.",
+"hora": "08/12 09:36"
+},
 {
 "id": 537,
 "nota": 7,
