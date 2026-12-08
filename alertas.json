@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 09:46",
+"atualizado": "08/12 09:59",
 "alertas": [
+{
+"id": 540,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Governo propõe imposto de 5% sobre a receita de big techs no Brasil",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-imposto-de-5-sobre-a-receita-de-big-techs-no-brasil/",
+"sub": "Governo propõe imposto de 5% sobre a receita de big techs, gerando impacto fiscal e nas expectativas.",
+"hora": "08/12 09:58"
+},
 {
 "id": 539,
 "nota": 7,
