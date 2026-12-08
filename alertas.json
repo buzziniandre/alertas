@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 16:39",
+"atualizado": "08/12 16:46",
 "alertas": [
+{
+"id": 629,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Trabuco deve fazer novo ajuste fiscal em março",
+"link": "https://www.cnnbrasil.com.br/politica/trabuco-deve-fazer-novo-ajuste-fiscal-em-marco/",
+"sub": "Notícia reforça expectativas de novo ajuste fiscal em março, mantendo prêmios na curva de juros.",
+"hora": "08/12 16:45"
+},
 {
 "id": 628,
 "nota": 7,
