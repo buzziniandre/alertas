@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 13:55",
+"atualizado": "08/12 14:01",
 "alertas": [
+{
+"id": 592,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "PEC do ajuste amplia para 8% fatia do Fundeb para matrículas escolares",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/pec-do-ajuste-amplia-para-8-fatia-do-fundeb-para-matriculas-escolares/",
+"sub": "PEC do ajuste fiscal amplia para 8% a fatia do Fundeb, afetando regras de despesa pública.",
+"hora": "08/12 14:01"
+},
 {
 "id": 591,
 "nota": 7,
