@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 16:07",
+"atualizado": "08/12 16:13",
 "alertas": [
+{
+"id": 623,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Motta condiciona redução de emendas parlamentares a 'contribuição de todos os Poderes'",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/08/motta-condiciona-reducao-de-emendas-parlamentares-a-contribuicao-de-todos-os-poderes.ghtml",
+"sub": "Após a apresentação do novo pacote de medidas fiscais, o presidente da Câmara, Hugo Motta, afirmou nesta terça-feira que já escolheu os relatores para as propostas do novo pacote de ajuste fiscal anunciado pelo governo federal. Ele também disse que o Congresso vai discutir a proposta que trata da re",
+"hora": "08/12 16:07"
+},
 {
 "id": 616,
 "nota": 8,
@@ -8,6 +17,15 @@
 "titulo": "Sóstenes Cavalcante diz que PL votará contra pacote do governo que aumenta arrecadação",
 "link": "https://veja.abril.com.br/economia/sostenes-cavalcante-diz-que-pl-votara-contra-pacote-do-governo-que-aumenta-arrecadacao/",
 "sub": "Líder do PL na Câmara, deputado afirmou à coluna de VEJA Mercado que o partido rejeita medidas sem contrapartida de corte de despesas",
+"hora": "08/12 15:59"
+},
+{
+"id": 622,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Presidente do PT sai em defesa de líder do MDB após petistas articularem para não perder ministério da articulação política",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/08/presidente-do-pt-sai-em-defesa-de-lider-do-mdb-apos-petistas-articularem-para-nao-perder-ministerio-da-articulacao-politica.ghtml",
+"sub": "O presidente do PT, Edinho Silva (SP), saiu em defesa do líder do MDB na Câmara, Isnaldo Bulhões Jr. (AL), cotado para chefiar a Secretaria de Relações Institucionais (SRI) a partir do próximo ano, após o comando do ministério se tornar alvo de uma disputa interna entre petistas. A pasta com assento",
 "hora": "08/12 15:59"
 },
 {
@@ -2934,15 +2952,6 @@
 "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/06/gilmar-propoe-regra-que-pode-levar-julgamento-do-caso-master-para-o-plenario.htm",
 "sub": "ministro decano do Supremo Tribunal Federal (STF), Gilmar Mendes, apresentou ao presidente da Corte, ministro Edson Fachin, uma proposta de emenda regimental que estabelece a competência do Plenário...",
 "hora": "06/12 16:08"
-},
-{
-"id": 280,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Aliado de Lula desde 1989, PCdoB deve perder seu único ministério",
-"link": "https://oglobo.globo.com/blogs/bernardo-mello-franco/post/2026/12/aliado-de-lula-desde-1989-pcdob-deve-perder-seu-unico-ministerio.ghtml",
-"sub": "Enquanto o Centrão vai às compras, o PCdoB, que apoia Lula desde 1989, caminha para ficar sem ministérios no próximo governo. A pasta da Ciência e Tecnologia, hoje chefiada pelo partido, já está prometida ao PSB.",
-"hora": "06/12 16:00"
 }
 ]
 }
