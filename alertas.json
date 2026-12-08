@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 16:46",
+"atualizado": "08/12 16:52",
 "alertas": [
+{
+"id": 630,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Centrão negocia ministérios com \"porteira fechada\"",
+"link": "https://www.cnnbrasil.com.br/politica/centrao-negocia-ministerios-com-porteira-fechada/",
+"sub": "Centrão negocia ministérios com porteira fechada na montagem do governo Lula 4, elevando atrito político.",
+"hora": "08/12 16:51"
+},
 {
 "id": 629,
 "nota": 8,
