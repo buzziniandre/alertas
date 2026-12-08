@@ -1,6 +1,33 @@
 {
-"atualizado": "08/12 10:45",
+"atualizado": "08/12 10:51",
 "alertas": [
+{
+"id": 555,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Movimentos pedem a Lula que mantenha Machiaveli no Desenvolvimento Agrário",
+"link": "https://www.metropoles.com/colunas/matheus-leitao/movimentos-pedem-a-lula-que-mantenha-machiaveli-no-desenvolvimento-agrario",
+"sub": "Ao menos 19 entidades apoiam a permanência de Fernanda Machiaveli. A cúpula do MST defende o nome de João Paulo Rodrigues para o ministério",
+"hora": "08/12 10:48"
+},
+{
+"id": 554,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Candidato da AfD é eleito governador de Estado na Alemanha",
+"link": "https://www.poder360.com.br/poder-internacional/candidato-da-afd-e-eleito-governador-de-estado-na-alemanha/",
+"sub": "Ulrich Siegmund recebeu 44 votos no Parlamento; partido terá o 1º governo estadual desde o fim da 2ª Guerra Mundial",
+"hora": "08/12 10:46"
+},
+{
+"id": 553,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Lula deve escolher Rossano Maranhão para presidir Banco do Brasil diante de crise",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/lula-deve-escolher-rossano-maranhao-para-presidir-banco-do-brasil-diante-de-crise.shtml",
+"sub": "Aliados do presidente Lula (PT) afirmam que o economista Rossano Maranhão deve assumir o comando do Banco do Brasil. Leia mais (12/08/2026 - 10h44)",
+"hora": "08/12 10:44"
+},
 {
 "id": 551,
 "nota": 7,
@@ -27,6 +54,15 @@
 "link": "https://www1.folha.uol.com.br/mercado/2026/12/meta-de-arrecadacao-da-reforma-tributaria-inclui-nove-cobrancas-vetadas-pelo-stf.shtml",
 "sub": "A meta de arrecadação da reforma tributária incorpora receitas que foram consideradas inconstitucionais em pelo menos nove decisões do STF (Supremo Tribunal Federal) nos últimos anos. Leia mais (12/08/2026 - 10h30)",
 "hora": "08/12 10:30"
+},
+{
+"id": 552,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Ajuste fiscal: PEC coloca dinheiro de emendas em fundo de investimento compensando parte do corte",
+"link": "https://www.estadao.com.br/economia/ajuste-fiscal-pec-destina-emendas-para-fundo-de-investimento-compensando-parte-do-corte-de-30/",
+"sub": "PEC do ajuste destina recursos de emendas para fundo de investimento para amortizar corte fiscal.",
+"hora": "08/12 10:29"
 },
 {
 "id": 549,
