@@ -1,6 +1,24 @@
 {
-"atualizado": "08/12 15:49",
+"atualizado": "08/12 15:55",
 "alertas": [
+{
+"id": 615,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Aumento da CSLL poderia reduzir lucro do Itaú em até 4%, Santander em 2% e Bradesco em 1%, diz BTG",
+"link": "https://valor.globo.com/financas/noticia/2026/12/08/aumento-da-csll-poderia-reduzir-lucro-do-ita-em-at-4-pontos-percentuais-santander-em-2-e-bradesco-em-1-diz-btg.ghtml",
+"sub": "O aumento da alíquota da contribuição social sobre lucro líquido (CSLL) de 20% para 25% pode afetar os lucros dos bancos. Segundo avaliação preliminar do BTG, isso poderia reduzir o lucro do Itaú em até 4%, do Santander Brasil em 2% e do Bradesco em 1%. No caso do Banco do Brasil, o resultado poderi",
+"hora": "08/12 15:51"
+},
+{
+"id": 614,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Motta diz que Congresso 'pode melhorar' o novo pacote de ajuste fiscal e define relatorias",
+"link": "https://valor.globo.com/politica/noticia/2026/12/08/motta-diz-que-congresso-pode-melhorar-o-novo-pacote-de-ajuste-fiscal-e-define-os-relatores.ghtml",
+"sub": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), afirmou nesta terça-feira (8) que o Congresso Nacional deverá aperfeiçoar as propostas de ajuste fiscal apresentadas pelo governo e poderá incluir novas medidas no pacote. “Eu penso até que o Congresso pode melhorar o texto que foi",
+"hora": "08/12 15:49"
+},
 {
 "id": 610,
 "nota": 7,
@@ -2871,15 +2889,6 @@
 "link": "https://oglobo.globo.com/blogs/bernardo-mello-franco/post/2026/12/aliado-de-lula-desde-1989-pcdob-deve-perder-seu-unico-ministerio.ghtml",
 "sub": "Enquanto o Centrão vai às compras, o PCdoB, que apoia Lula desde 1989, caminha para ficar sem ministérios no próximo governo. A pasta da Ciência e Tecnologia, hoje chefiada pelo partido, já está prometida ao PSB.",
 "hora": "06/12 16:00"
-},
-{
-"id": 279,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Gilmar propõe regra que pode tirar julgamento do caso Master da 2ª Turma e levar para o plenário",
-"link": "https://www.estadao.com.br/politica/gilmar-propoe-regra-que-pode-tirar-julgamento-do-caso-master-da-2-turma-e-levar-para-o-plenario/",
-"sub": "Nova regra processual proposta por Gilmar Mendes pode alterar o foro de julgamento do Caso Master no STF.",
-"hora": "06/12 15:37"
 }
 ]
 }
