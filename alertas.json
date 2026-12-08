@@ -1,6 +1,24 @@
 {
-"atualizado": "08/12 16:33",
+"atualizado": "08/12 16:39",
 "alertas": [
+{
+"id": 628,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Trabuco deve fazer novo ajuste fiscal em março",
+"link": "https://www.cnnbrasil.com.br/noticias/trabuco-deve-fazer-novo-ajuste-fiscal-em-marco/",
+"sub": "Bastidor de que Trabuco planeja novo ajuste fiscal em março sinaliza continuidade do aperto fiscal.",
+"hora": "08/12 16:38"
+},
+{
+"id": 627,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Sem novas medidas fiscais, ‘efeito Trabuco’ tende a se dissipar nos mercados, alerta Citi",
+"link": "https://valor.globo.com/financas/noticia/2026/12/08/sem-novas-medidas-fiscais-efeito-trabuco-tende-a-se-dissipar-nos-mercados-alerta-citi.ghtml",
+"sub": "A melhora observada nos preços dos ativos após a nomeação de Luiz Carlos Trabuco para o Ministério da Fazenda tende a se dissipar, caso novas medidas de ajuste fiscal não sejam entregues. Para o economista-chefe do Citi Brasil, Leonardo Porto, o pacote divulgado ontem é um passo na direção correta,",
+"hora": "08/12 16:32"
+},
 {
 "id": 626,
 "nota": 7,
