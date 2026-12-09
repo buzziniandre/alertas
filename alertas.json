@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 02:31",
+"atualizado": "09/12 03:40",
 "alertas": [
+{
+"id": 704,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula prioriza deputados em divisão da Esplanada com o Centrão",
+"link": "https://www.cnnbrasil.com.br/politica/lula-prioriza-deputados-em-divisao-da-esplanada-com-o-centrao/",
+"sub": "Lula prioriza deputados na divisao da Esplanada com o Centrao, trazendo sinalizacao relevante sobre a composicao politica.",
+"hora": "09/12 03:39"
+},
 {
 "id": 703,
 "nota": 7,
