@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 04:23",
+"atualizado": "09/12 04:29",
 "alertas": [
+{
+"id": 716,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Assessora de Trump pressiona dirigentes do Fed por redução dos juros",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/assessora-de-trump-pressiona-dirigentes-do-fed-por-reducao-dos-juros/",
+"sub": "Assessora de Trump pressiona Fed por corte de juros, impactando Treasuries e repercutindo nos ativos globais.",
+"hora": "09/12 04:29"
+},
 {
 "id": 711,
 "nota": 8,
