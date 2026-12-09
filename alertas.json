@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 20:17",
+"atualizado": "09/12 20:19",
 "alertas": [
+{
+"id": 186,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Relator recua e retira liberação de vapes da proposta de ajuste fiscal",
+"link": "https://cbn.globo.com/economia/noticia/2026/12/09/relator-libera-vapes-em-proposta-de-ajuste-fiscal.ghtml",
+"sub": "Manchete atualizada (antes: “Relator libera vapes em proposta de ajuste fiscal”). O deputado Cláudio Cajado (PP-BA), relator do projeto que compõe o pacote de ajuste fiscal, voltou atrás e retirou do parecer a possibilidade de legalização dos vapes. Os cigarros eletrônicos são proibidos pela Anvisa.",
+"hora": "09/12 20:19"
+},
 {
 "id": 185,
 "nota": 7,
@@ -189,15 +198,6 @@
 "link": "https://www.estadao.com.br/economia/relator-libera-producao-de-vapes-para-exportacao-em-projeto-que-taxa-bancos-e-big-techs/",
 "sub": "Relator libera vapes para exportação no pacote fiscal que taxa bancos e big techs.",
 "hora": "09/12 19:23"
-},
-{
-"id": 164,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "Relator libera vapes em proposta de ajuste fiscal",
-"link": "https://cbn.globo.com/economia/noticia/2026/12/09/relator-libera-vapes-em-proposta-de-ajuste-fiscal.ghtml",
-"sub": "O deputado Cláudio Cajado (PP-BA), relator do projeto que compõe o pacote de ajuste fiscal, acrescentou ao texto que veio do governo a autorização para exportar e comercializar produtos à base de nicotina, incluindo os vapes. Os cigarros eletrônicos não são autorizados pela Anvisa. A medida é uma fo",
-"hora": "09/12 19:22"
 },
 {
 "id": 161,
