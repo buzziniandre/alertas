@@ -1,6 +1,24 @@
 {
-"atualizado": "09/12 17:29",
+"atualizado": "09/12 17:32",
 "alertas": [
+{
+"id": 94,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Relator na Câmara deve exluir empresas de varejo digital da taxação das big techs",
+"link": "https://g1.globo.com/politica/noticia/2026/12/09/relator-de-taxacao-das-big-techs-deve-retirar-empresas-de-varejo-do-projeto.ghtml",
+"sub": "Manchete atualizada (antes: “Relator de taxação das big techs deve retirar empresas de varejo do projeto”). O relator da taxação de big techs na Câmara dos Deputados, Cláudio Cajado (PP-BA), deve alterar o texto para excluir do novo imposto as empresas de marketplace, ou seja, do varejo digital. O p",
+"hora": "09/12 17:31"
+},
+{
+"id": 93,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "O ‘motim’ no Republicanos contra o corte de emendas no ajuste fiscal de Lula",
+"link": "https://www.estadao.com.br/politica/coluna-do-estadao/o-motim-no-republicanos-contra-o-corte-de-emendas-no-ajuste-fiscal-de-lula/",
+"sub": "Reação política do Republicanos contra corte de emendas ameaça tramitação do pacote fiscal.",
+"hora": "09/12 17:27"
+},
 {
 "id": 92,
 "nota": 8,
@@ -17,15 +35,6 @@
 "titulo": "Presidente da ABPA cobra reciprocidade da UE e alerta para impacto do pacote fiscal no agro",
 "link": "https://veja.abril.com.br/economia/presidente-da-abpa-cobra-reciprocidade-da-ue-e-alerta-para-impacto-do-pacote-fiscal-no-agro/",
 "sub": "Santin: agronegócio não pode pagar sozinho a conta do ajuste fiscal e classifica como discriminatória a exclusão do Brasil da lista",
-"hora": "09/12 17:23"
-},
-{
-"id": 89,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Relator de taxação das big techs deve retirar empresas de varejo do projeto",
-"link": "https://g1.globo.com/politica/noticia/2026/12/09/relator-de-taxacao-das-big-techs-deve-retirar-empresas-de-varejo-do-projeto.ghtml",
-"sub": "O relator da taxação de big techs, projeto do governo Luiz Inácio Lula da Silva (PT) parte do ajuste fiscal, deve alterar o texto para excluir do novo imposto as empresas de marketplace, ou seja, de varejo. Depois de apresentado na última segunda-feira (7), o projeto sofreu críticas do setor. O proj",
 "hora": "09/12 17:23"
 },
 {
