@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 08:58",
+"atualizado": "09/12 09:11",
 "alertas": [
+{
+"id": 749,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Trump escreveu diretamente a diretores do Fed para pressionar por juros mais baixos",
+"link": "https://oglobo.globo.com/economia/financas/noticia/2026/12/09/trump-escreveu-diretamente-a-diretores-do-fed-para-pressionar-por-juros-mais-baixos.ghtml",
+"sub": "O presidente Donald Trump escreveu diretamente aos integrantes do Conselho de Diretores do Federal Reserve (Fed), para manifestar sua insatisfação com a relutância do banco central americano em reduzir as taxas de juros, às vésperas da reunião de política monetária desta quarta-feira, segundo pessoa",
+"hora": "09/12 08:56"
+},
 {
 "id": 745,
 "nota": 7,
