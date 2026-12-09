@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 18:05",
+"atualizado": "09/12 18:09",
 "alertas": [
 {
 "id": 113,
@@ -9,15 +9,6 @@
 "link": "https://www.estadao.com.br/economia/congresso-abre-mao-de-calendario-mas-livra-emendas-de-congelamento-para-cumprir-centro-da-meta/",
 "sub": "Manchete atualizada (antes: “Congresso abre mão de calendário, mas livra emendas de congelamento para cumprir centro da meta”).",
 "hora": "09/12 18:05"
-},
-{
-"id": 114,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Congresso reduz corte nas emendas e desidrata novo acordo fiscal",
-"link": "https://veja.abril.com.br/politica/congresso-reduz-corte-nas-emendas-e-desidrata-novo-acordo-fiscal/",
-"sub": "Nova negociação entre líderes diminui a redução prevista inicialmente e mantém outras medidas para compensar o ajuste nas contas públicas",
-"hora": "09/12 18:02"
 },
 {
 "id": 107,
@@ -171,6 +162,15 @@
 "link": "https://g1.globo.com/politica/noticia/2026/12/09/relator-recua-e-permite-que-governo-contingencie-emendas-na-ldo-de-2027.ghtml",
 "sub": "Eduardo Gomes é senador pelo Tocantins Waldemir Barreto/Agência Senado Depois de propor que o governo ficasse proibido de congelar o pagamento de emendas, o relator da Lei de Diretrizes Orçamentárias (LDO), senador Eduardo Gomes (PL-TO), recuou da medida. Em uma nova versão de seu parecer, ele alter",
 "hora": "09/12 17:10"
+},
+{
+"id": 114,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Ajuste fiscal: prefeitos lotaram gabinetes de senadores e deputados para fazer pressão | Bilenky",
+"link": "https://mais.uol.com.br/v/17432508",
+"sub": "egundo a colunista Thais Bilenky, prefeitos lotaram gabinetes de senadores e deputados para fazer pressão contra medidas propostas no pacote fiscal do governo Lula.O UOL News vai ao ar de segunda a s...",
+"hora": "09/12 17:09"
 },
 {
 "id": 82,
