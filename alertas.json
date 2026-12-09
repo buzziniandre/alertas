@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 10:02",
+"atualizado": "09/12 10:08",
 "alertas": [
+{
+"id": 760,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Trump pressiona Fed por juros menores e diz que EUA deveriam ter a menor taxa do mundo",
+"link": "https://g1.globo.com/economia/noticia/2026/12/09/trump-fed-juros.ghtml",
+"sub": "O presidente dos Estados Unidos, Donald Trump, aumentou a pressão sobre o Federal Reserve (Fed), o banco central americano, para que reduza os juros. Às vésperas da decisão sobre a taxa básica, prevista para esta quarta-feira (9), Trump teria enviado uma mensagem a dirigentes da instituição defenden",
+"hora": "09/12 10:02"
+},
 {
 "id": 759,
 "nota": 7,
