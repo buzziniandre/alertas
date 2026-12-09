@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 19:44",
+"atualizado": "09/12 19:51",
 "alertas": [
+{
+"id": 174,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Lula prepara anúncio de ministros do PT; veja nomes",
+"link": "https://www.cnnbrasil.com.br/blogs/jussara-soares/politica/lula-prepara-anuncio-de-ministros-do-pt-veja-nomes/",
+"sub": "Anúncio iminente de ministros do PT pelo presidente Lula sinaliza composição da equipe do novo mandato.",
+"hora": "09/12 19:51"
+},
 {
 "id": 172,
 "nota": 8,
