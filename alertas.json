@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 16:40",
+"atualizado": "09/12 16:42",
 "alertas": [
 {
 "id": 71,
@@ -9,6 +9,15 @@
 "link": "https://www.metropoles.com/colunas/milena-teixeira/lula-chama-fonteles-rui-camilo-benedita-e-gleisi-para-fechar-ministerios",
 "sub": "Manchete atualizada (antes: “Lula chama Fonteles, Rui, Camilo e Benedita para conversas no Alvorada”). Lula chamou nomes como Rui Costa, Camilo Santana, Gleisi, Rafael Fonteles, Jack Rocha e Benedita da Silva para conversas no Alvorada",
 "hora": "09/12 16:38"
+},
+{
+"id": 73,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "ABBC defende aprovação do texto original de nova regra sobre ativos diferidos",
+"link": "https://valor.globo.com/financas/noticia/2026/12/09/abbc-defende-aprovao-do-texto-original-de-nova-regra-sobre-ativos-diferidos.ghtml",
+"sub": "A Associação Brasileira de Bancos (ABBC), que já tinha divulgado nota na terça-feira elogiando o projeto de lei 6.155, que, dentro do pacote de ajuste fiscal, muda as regras para ativos fiscais diferidos (DTAs, na sigla em inglês), soltou um novo comunicado há pouco, defendendo a aprovação do texto",
+"hora": "09/12 16:37"
 },
 {
 "id": 72,
