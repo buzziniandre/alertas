@@ -1,6 +1,24 @@
 {
-"atualizado": "09/12 18:46",
+"atualizado": "09/12 18:49",
 "alertas": [
+{
+"id": 133,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Câmara deve votar projeto que aumenta impostos de big techs e bancos",
+"link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+"sub": "Manchete atualizada (antes: “Câmara deve votar projeto que aumenta impostos de big techs, bancos e produtores rurais de alta renda”). Câmara deve votar projeto que aumenta impostos de big techs e bancos Relator fala em ganhos de R$ 13,7 bilhões em 2027 e até R$ 58,1 bilhões até 2030. Deputados aprov",
+"hora": "09/12 18:49"
+},
+{
+"id": 134,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "PEC do ajuste fiscal precisa chegar \"redonda\" para votação, diz relator",
+"link": "https://www.cnnbrasil.com.br/politica/pec-do-ajuste-fiscal-precisa-chegar-redonda-para-votacao-diz-relator/",
+"sub": "Relator reforça exigência de texto redondo para votação da PEC do ajuste fiscal.",
+"hora": "09/12 18:49"
+},
 {
 "id": 132,
 "nota": 8,
@@ -576,15 +594,6 @@
 "link": "https://g1.globo.com/politica/noticia/2026/12/09/relator-da-ldo-de-2027-propoe-proibir-congelamento-de-pagamento-de-emendas-pelo-governo.ghtml",
 "sub": "O relator da Lei de Diretrizes Orçamentária (LDO), senador Eduardo Gomes (PL-TO), propôs em seu parecer proibir o governo de congelar temporariamente gastos com emendas de bancada e individuais em 2027. Segundo o texto, o contingenciamento poderia atingir somente as despesas do Poder Executivo. A me",
 "hora": "09/12 15:35"
-},
-{
-"id": 55,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Câmara deve votar projeto que aumenta impostos de big techs, bancos e produtores rurais de alta renda",
-"link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-"sub": "Câmara deve votar projeto que aumenta impostos de big techs, bancos e produtores rurais de alta renda Proposta faz parte do novo pacote de ajuste fiscal do governo e prevê aumento de arrecadação de R$ 18 bilhões em 2027. Deputados aprovaram a urgência do texto na terça-feira (8). A Câmara dos Deputa",
-"hora": "09/12 15:32"
 },
 {
 "id": 56,
