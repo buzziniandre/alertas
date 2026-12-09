@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 10:54",
+"atualizado": "09/12 11:00",
 "alertas": [
+{
+"id": 772,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Reforma Tributária: Fazenda e relator fecham acordo para alíquota da CBS ser de 10,5%",
+"link": "https://oglobo.globo.com/economia/fabio-graner/post/2026/12/reforma-tributaria-fazenda-e-relator-fecham-acordo-para-aliquota-da-cbs-ser-de-105percent.ghtml",
+"sub": "O Ministério da Fazenda e o senador Eduardo Braga (MDB-AM), relator da proposta de alíquota para a CBS, fecharam um acordo definindo a redução da alíquota do tributo criado com a Reforma Tributária para 10,5%. Em atualização.",
+"hora": "09/12 10:48"
+},
 {
 "id": 770,
 "nota": 7,
@@ -3636,15 +3645,6 @@
 "link": "https://www.estadao.com.br/economia/economista-felipe-salto-equipe-transicao-trabuco/",
 "sub": "Felipe Salto é confirmado na equipe de transição de Trabuco na Fazenda.",
 "hora": "07/12 10:56"
-},
-{
-"id": 345,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Governo quer alta real do gasto até 1,5% ao ano com PEC e projeto do ajuste fiscal; veja medidas",
-"link": "https://www.estadao.com.br/economia/governo-quer-alta-real-do-gasto-ate-15-ao-ano-com-pec-e-projeto-do-ajuste-fiscal-veja-medidas/",
-"sub": "Governo detalha limite de alta real do gasto em até 1,5% ao ano na PEC de ajuste.",
-"hora": "07/12 10:51"
 },
 {
 "id": 366,
