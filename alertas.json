@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 20:01",
+"atualizado": "09/12 20:06",
 "alertas": [
+{
+"id": 181,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "PT faz campanha para manter Barchini no MEC, e Lula deve deixar pasta na cota pessoal",
+"link": "https://www.estadao.com.br/politica/pt-faz-campanha-para-manter-barchini-no-mec-e-lula-deve-deixar-pasta-na-cota-pessoal/",
+"sub": "Pressão do PT para manter Barchini no MEC define composição da Esplanada e sinaliza espaço da base aliada.",
+"hora": "09/12 19:57"
+},
 {
 "id": 177,
 "nota": 7,
