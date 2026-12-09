@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 19:06",
+"atualizado": "09/12 19:09",
 "alertas": [
+{
+"id": 148,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Varejo, delivery e apps de transporte fazem ofensiva contra Cide das Big Techs",
+"link": "https://c-level.folha.uol.com.br/negocios/2026/12/varejo-delivery-e-apps-de-transporte-fazem-ofensiva-contra-cide-das-big-techs.shtml",
+"sub": "Grandes plataformas do varejo digital, do transporte por aplicativo e do delivery de alimentos se movimentam para derrubar a proposta do governo federal de criar uma contribuição sobre a receita bruta das companhias do setor, em uma operação que inclui disparo para lojistas, mobilização de restauran",
+"hora": "09/12 19:06"
+},
 {
 "id": 144,
 "nota": 8,
