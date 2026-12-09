@@ -1,6 +1,33 @@
 {
-"atualizado": "09/12 10:27",
+"atualizado": "09/12 10:47",
 "alertas": [
+{
+"id": 770,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Relator da CBS propõe alíquota em 10,5%, abaixo do que propôs TCU",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/relator-da-cbs-propoe-aliquota-em-105-abaixo-do-que-propos-tcu/",
+"sub": "Relator propõe alíquota da CBS em 10,5%, indicando impacto fiscal e nos preços.",
+"hora": "09/12 10:46"
+},
+{
+"id": 769,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Alíquota da CBS vai ser 10,5% e não mais de 11,3%",
+"link": "https://www.poder360.com.br/poder-economia/aliquota-da-cbs-vai-ser-105-e-nao-mais-de-113/",
+"sub": "Percentual da Contribuição sobre Bens e Serviços (que substitui PIS e Cofins) a partir de 1º de janeiro foi acertado entre equipe econômica de Lula e integrantes do Congresso",
+"hora": "09/12 10:43"
+},
+{
+"id": 768,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "União Europeia adia decisão sobre importação de frango e mel do Brasil para 2027",
+"link": "https://veja.abril.com.br/economia/uniao-europeia-adia-decisao-sobre-importacao-de-frango-e-mel-do-brasil-para-2027/",
+"sub": "Falta de consenso entre os países do bloco impede retomada das exportações brasileiras; restrições estão em vigor desde setembro",
+"hora": "09/12 10:38"
+},
 {
 "id": 765,
 "nota": 8,
