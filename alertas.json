@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 03:40",
+"atualizado": "09/12 03:46",
 "alertas": [
 {
 "id": 704,
@@ -9,6 +9,15 @@
 "link": "https://www.cnnbrasil.com.br/politica/lula-prioriza-deputados-em-divisao-da-esplanada-com-o-centrao/",
 "sub": "Lula prioriza deputados na divisao da Esplanada com o Centrao, trazendo sinalizacao relevante sobre a composicao politica.",
 "hora": "09/12 03:39"
+},
+{
+"id": 705,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Lula tentará manter Waldez no Ministério da Integração Nacional, dizem aliados",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/09/lula-tentara-manter-waldez-no-ministerio-da-integracao-nacional-dizem-aliados.ghtml",
+"sub": "Aliados afirmam que o presidente Luiz Inácio Lula da Silva abrirá negociações para manter Waldez Góes no Ministério da Integração Nacional. Até a semana passada, era dado como certa a escolha do líder do União Brasil na Câmara, Pedro Lucas (MA), para assumir a pasta no quarto mandato do petista. De",
+"hora": "09/12 03:33"
 },
 {
 "id": 703,
