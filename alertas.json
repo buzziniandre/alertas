@@ -1,6 +1,51 @@
 {
-"atualizado": "09/12 19:15",
+"atualizado": "09/12 19:20",
 "alertas": [
+{
+"id": 153,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Comissão aprova Lei de Diretrizes Orçamentárias após relator recuar da blindagem de emendas parlamentares",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/comissao-aprova-texto-base-da-lei-de-diretrizes-orcamentarias-de-2027-que-protege-emendas-de-cortes-extras.ghtml",
+"sub": "Manchete atualizada (antes: “Comissão aprova texto-base da lei de diretrizes orçamentárias de 2027 que protege emendas de cortes extras”). A Comissão Mista de Orçamento (CMO) aprovou nesta quarta-feira o projeto da Lei de Diretrizes Orçamentárias (LDO) de 2027, que traz as regras para o Orçamento do",
+"hora": "09/12 19:20"
+},
+{
+"id": 154,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Banco Central mantém Selic em 13,75% e vê projeção de inflação mais alta em 2027 e 2028",
+"link": "https://oglobo.globo.com/economia/financas/noticia/2026/12/09/banco-central-mantem-selic-em-1375.ghtml",
+"sub": "Manchete atualizada (antes: “Mesmo com novo pacote fiscal, Banco Central mantém Selic em 13,75%”). O Comitê de Política Monetária (Copom) do Banco Central decidiu manter a taxa Selic em 13,75% ao ano pela segunda reunião consecutiva nesta quarta-feira, mesmo após o governo ter encaminhado dois proje",
+"hora": "09/12 19:20"
+},
+{
+"id": 152,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Senado aprova CBS em 10,5% para 2027, abaixo do cálculo do TCU",
+"link": "https://www.poder360.com.br/poder-congresso/senado-aprova-cbs-em-105-para-2027-abaixo-do-calculo-do-tcu/",
+"sub": "Proposta reduz de 44,2% para 39,6% o redutor aplicado à CBS nas compras da administração pública direta, autarquias e fundações públicas",
+"hora": "09/12 19:18"
+},
+{
+"id": 151,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Senado Federal aprova alíquota de 10,5% para novo tributo do governo sobre consumo em 2027",
+"link": "https://g1.globo.com/economia/noticia/2026/12/09/senado-federal-aprova-aliquota-de-105percent-para-novo-tributo-do-governo-sobre-consumo-em-2027.ghtml",
+"sub": "A Comissão de Assuntos Econômicos (CAE) do Senado Federal aprovou nesta quarta-feira (9) que a alíquota de referência do futuro tributo sobre consumo do governo federal, a Contribuição sobre Bens e Serviços (CBS), seja de 10,5% em 2027. Prevista no relatório do senador Eduardo Braga (MDB-AM), a cobr",
+"hora": "09/12 19:17"
+},
+{
+"id": 150,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Senado aprova alíquota de 10,5% para a CBS em 2027",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/09/senado-aprova-aliquota-de-105-para-a-cbs-em-2027.htm",
+"sub": "O plenário do Senado Federal aprovou nesta quarta-feira (9) que a alíquota da Contribuição sobre Bens e Serviços (CBS), o novo tributo da reforma tributária, será de 10,5% em 2027. O percentual será fixado por meio de uma resolução e valerá para o próximo ano.",
+"hora": "09/12 19:16"
+},
 {
 "id": 148,
 "nota": 7,
@@ -74,6 +119,15 @@
 "hora": "09/12 19:00"
 },
 {
+"id": 141,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Com Selic mantida a 13,75% ao ano, Brasil tem terceiro maior juro real do mundo",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/com-selic-mantida-a-1375percent-ao-ano-brasil-fica-na-terceira-posicao-em-ranking-global-de-juros-reais.ghtml",
+"sub": "Com a decisão do Comitê de Política Monetária (Copom), do Banco Central, em manter a taxa básica de juros (Selic), a 13,75% ao ano, o Brasil cai para a terceira colocação no ranking dos juros reais elaborado pelo MoneYou em parceria com a Lev Intelligence. A taxa real de de juros no país é de 7,91%,",
+"hora": "09/12 18:57"
+},
+{
 "id": 136,
 "nota": 7,
 "fonte": "Folha",
@@ -98,15 +152,6 @@
 "titulo": "Banco Central mantém juros em 13,75% ao ano em decisão unânime, como esperado pelo mercado",
 "link": "https://www.estadao.com.br/economia/copom-dezembro-2026-selic-juros/",
 "sub": "Banco Central mantém juros em 13,75% ao ano em decisão unânime, conforme esperado.",
-"hora": "09/12 18:55"
-},
-{
-"id": 141,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Mesmo com novo pacote fiscal, Banco Central mantém Selic em 13,75%",
-"link": "https://oglobo.globo.com/economia/financas/noticia/2026/12/09/banco-central-mantem-selic-em-1375.ghtml",
-"sub": "O Comitê de Política Monetária (Copom) do Banco Central decidiu manter a taxa Selic em 13,75% ao ano pela segunda reunião consecutiva nesta quarta-feira, mesmo após o governo ter encaminhado dois projetos com o objetivo de melhorar a trajetória das contas pública. O movimento era esperado por todas",
 "hora": "09/12 18:55"
 },
 {
@@ -389,6 +434,15 @@
 "hora": "09/12 17:33"
 },
 {
+"id": 92,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Ao vivo: CMO vota relatório final da LDO de 2027",
+"link": "https://www.poder360.com.br/poder-congresso/ao-vivo-cmo-vota-relatorio-final-da-ldo-de-2027/",
+"sub": "Parecer de Eduardo Gomes analisa 1.504 emendas e define as regras para executar o Orçamento do ano que vem",
+"hora": "09/12 17:30"
+},
+{
 "id": 93,
 "nota": 7,
 "fonte": "Estadão",
@@ -396,15 +450,6 @@
 "link": "https://www.estadao.com.br/politica/coluna-do-estadao/o-motim-no-republicanos-contra-o-corte-de-emendas-no-ajuste-fiscal-de-lula/",
 "sub": "Reação política do Republicanos contra corte de emendas ameaça tramitação do pacote fiscal.",
 "hora": "09/12 17:27"
-},
-{
-"id": 92,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Comissão aprova texto-base da lei de diretrizes orçamentárias de 2027 que protege emendas de cortes extras",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/comissao-aprova-texto-base-da-lei-de-diretrizes-orcamentarias-de-2027-que-protege-emendas-de-cortes-extras.ghtml",
-"sub": "A Comissão Mista de Orçamento (CMO) aprovou nesta quarta-feira o texto-base do projeto da Lei de Diretrizes Orçamentárias (LDO) de 2027, que traz as regras para o Orçamento do ano que vem. O texto protege as emendas parlamentares individuais e de bancada estadual de bloqueios extras feitos para cump",
-"hora": "09/12 17:25"
 },
 {
 "id": 91,
