@@ -1,14 +1,32 @@
 {
-"atualizado": "09/12 17:51",
+"atualizado": "09/12 17:54",
 "alertas": [
 {
-"id": 103,
-"nota": 7,
+"id": 104,
+"nota": 8,
 "fonte": "Estadão",
 "titulo": "Congresso abre mão de calendário, mas livra emendas de congelamento para cumprir centro da meta",
 "link": "https://www.estadao.com.br/economia/congresso-abre-mao-de-calendario-mas-livra-emendas-de-congelamento-para-cumprir-centro-da-meta/",
 "sub": "Manchete atualizada (antes: “LDO 2027: Relator recua e mantém congelamento de emendas, mas blinda fundo partidário”).",
-"hora": "09/12 17:51"
+"hora": "09/12 17:54"
+},
+{
+"id": 106,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Emenda para retirar educação de ajuste fiscal já tem apoio de 42 senadores",
+"link": "https://www.cnnbrasil.com.br/politica/emenda-para-retirar-educacao-de-ajuste-fiscal-ja-tem-apoio-de-42-senadores/",
+"sub": "Apoio de 42 senadores à emenda que retira educação do ajuste fiscal pressiona o lado de despesas.",
+"hora": "09/12 17:54"
+},
+{
+"id": 105,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Centrão quer volta do financiamento empresarial a campanhas como compensação a corte nas emendas",
+"link": "https://www.estadao.com.br/politica/centrao-quer-volta-do-financiamento-empresarial-a-campanhas-como-compensacao-a-corte-nas-emendas/",
+"sub": "Centrão exige volta do financiamento empresarial de campanhas em troca de cortes em emendas.",
+"hora": "09/12 17:49"
 },
 {
 "id": 99,
