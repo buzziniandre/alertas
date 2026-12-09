@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 18:27",
+"atualizado": "09/12 18:29",
 "alertas": [
+{
+"id": 123,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "PL do ajuste: relator inclui \"imposto do pecado\" e tira tributação do agro",
+"link": "https://www.cnnbrasil.com.br/politica/pl-do-ajuste-relator-inclui-imposto-do-pecado-e-tira-tributacao-do-agro/",
+"sub": "Relator do PL do ajuste inclui imposto do pecado e retira tributação do agro, mexendo no fiscal.",
+"hora": "09/12 18:29"
+},
 {
 "id": 121,
 "nota": 8,
