@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 18:18",
+"atualizado": "09/12 18:20",
 "alertas": [
 {
 "id": 118,
@@ -9,6 +9,24 @@
 "link": "https://www.cnnbrasil.com.br/politica/relator-do-ajuste-fiscal-propoe-tributar-lci-e-lca-e-liberar-vapes/",
 "sub": "Relator do ajuste fiscal propõe tributar LCI e LCA, alterando regras de financiamento do agro e impacto fiscal.",
 "hora": "09/12 18:18"
+},
+{
+"id": 119,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Relator do ajuste fiscal propõe liberar venda de cigarros eletrônicos",
+"link": "https://www.metropoles.com/brasil/relator-do-ajuste-fiscal-propoe-liberar-venda-de-cigarros-eletronicos",
+"sub": "Cláudio Cajado (PP-BA) incluiu medida no parecer que deve ser votado nesta quarta-feira (9/12) pela Câmara",
+"hora": "09/12 18:17"
+},
+{
+"id": 120,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Ajuste: Motta diz que Câmara vota PL hoje e PEC na 5ª, caso Senado a aprove",
+"link": "https://www.metropoles.com/brasil/ajuste-motta-diz-que-camara-vota-pl-hoje-e-pec-na-5a-caso-senado-a-aprove",
+"sub": "Presidente da Câmara prevê análise do projeto de arrecadação nesta quarta e da proposta de contenção de gastos na quinta-feira",
+"hora": "09/12 18:16"
 },
 {
 "id": 117,
