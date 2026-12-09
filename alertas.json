@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 11:20",
+"atualizado": "09/12 11:27",
 "alertas": [
+{
+"id": 779,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Câmara do DF deve votar nesta quarta propostas que permitem federalização ou privatização do BRB",
+"link": "https://valor.globo.com/financas/noticia/2026/12/09/camara-do-df-deve-votar-nesta-quarta-propostas-que-permitem-federalizacao-ou-privatizacao-do-brb.ghtml",
+"sub": "Deputados distritais se reúnem nesta quarta-feira (9) com o presidente do Banco de Brasília (BRB), Nelson Antônio de Souza, para discutir a pauta de votação das propostas que autorizam a transferência do controle acionário da instituição para a Caixa Econômica Federal ou para a iniciativa privada. M",
+"hora": "09/12 11:16"
+},
 {
 "id": 777,
 "nota": 8,
@@ -36,6 +45,15 @@
 "link": "https://www.estadao.com.br/economia/senado-fazenda-acordo-aliquota-referencia-cbs/",
 "sub": "Relator propõe alíquota da CBS em 10,5% para 2027, abaixo dos 11,3% do TCU, reduzindo pressão inflacionária.",
 "hora": "09/12 11:06"
+},
+{
+"id": 778,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Márcio Macêdo é cotado para assumir Meio Ambiente",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/marcio-macedo-e-cotado-para-assumir-meio-ambiente.ghtml",
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "09/12 11:01"
 },
 {
 "id": 773,
