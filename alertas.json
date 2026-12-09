@@ -1,15 +1,6 @@
 {
-"atualizado": "09/12 10:21",
+"atualizado": "09/12 10:27",
 "alertas": [
-{
-"id": 767,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "IAB Brasil critica Cide-digital de 5% no pacote de ajuste fiscal",
-"link": "https://economia.uol.com.br/noticias/redacao/2026/12/09/iab-brasil-rejeita-cide-digital-de-5-e-propoe-aliquota-maxima-de-2.ghtm",
-"sub": "O IAB Brasil se posicionou contra a proposta da Cide-Digital (Contribuição de Intervenção no Domínio Econômico incidente sobre serviços digitais) e pediu a redução da alíquota cobrada para no máximo 2%.",
-"hora": "09/12 10:18"
-},
 {
 "id": 765,
 "nota": 8,
@@ -18,6 +9,15 @@
 "link": "https://www1.folha.uol.com.br/poder/2026/12/governo-oferece-r-10-mi-de-verba-da-saude-a-deputado-por-voto-no-pacote-fiscal-dizem-parlamentares.shtml",
 "sub": "O governo Lula (PT) ofereceu R$ 10 milhões por deputado e cerca de R$ 30 milhões por senador que votar a favor do pacote de ajuste fiscal , com discussão prevista para esta quarta (8) no Congresso, de acordo com quatro parlamentares ouvidos pela Folha sob condição de anonimato. A verba sera repassad",
 "hora": "09/12 10:15"
+},
+{
+"id": 767,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Discurso de Lula lido por Alckmin cobra responsabilidade de plataformas digitais no combate à violência contra mulheres",
+"link": "https://g1.globo.com/politica/noticia/2026/12/09/discurso-de-lula-lido-por-alckmin-cobra-responsabilidade-de-plataformas-digitais-no-combate-a-violencia-contra-mulheres.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) defendeu, em discurso preparado para esta quarta-feira (9), que as plataformas digitais sejam responsabilizadas pela disseminação de conteúdos que incentivem a misoginia e a violência contra mulheres e meninas. O pronunciamento foi lido pelo vice-president",
+"hora": "09/12 10:14"
 },
 {
 "id": 766,
@@ -3627,69 +3627,6 @@
 "link": "https://mais.uol.com.br/v/17431602",
 "sub": "om a presença de Luiz Carlos Trabuco, nome escolhido para assumir o Ministério da Fazenda a partir de 2027, o governo Lula anunciou para a tarde desta segunda-feira (7) o anúncio de medidas ligadas a...",
 "hora": "07/12 10:47"
-},
-{
-"id": 340,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Dólar acelera queda com 2ª rodada de pacote fiscal e equipe econômica",
-"link": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/07/dolar-abertura-7-de-dezembro-2026.ghtm",
-"sub": "Manchete atualizada (antes: “Dólar oscila no aguardo da 2ª rodada de pacote fiscal e da 'superquarta'”). pós abrir em ligeira alta, o dólar comercial na venda acelera o ritmo de queda nesta segunda-feira (7), a R$ 5,6821 (-0,46%), por volta das 10h15 (horário de Brasília), de olho na nova rodada do ",
-"hora": "07/12 10:23"
-},
-{
-"id": 337,
-"nota": 9,
-"fonte": "Valor",
-"titulo": "Lula se reúne com equipe econômica para definir novo ajuste fiscal",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/07/durigan-e-moretti-dao-entrevista-as-15h-para-falar-sobre-plano-de-ajuste-fiscal-trabuco-participa.ghtml",
-"sub": "Manchete atualizada (antes: “Durigan e Moretti dão entrevista às 15h para falar sobre plano de ajuste fiscal; Trabuco participa”). O presidente Luiz Inácio Lula da Silva está reunido, na manhã desta segunda-feira (7), no Palácio da Alvorada, com a equipe econômica para definir a nova etapa do plano ",
-"hora": "07/12 10:16"
-},
-{
-"id": 338,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Estudo do IBPT sugere que Senado fixe a alíquota da CBS em 9,53%, no máximo",
-"link": "https://veja.abril.com.br/economia/estudo-do-ibpt-sugere-que-senado-fixe-a-aliquota-da-cbs-em-953-no-maximo/",
-"sub": "Comissão do casa legislativa marcou para esta terça-feira, 8, a votação da definição da alíquota de referência do novo imposto",
-"hora": "07/12 10:14"
-},
-{
-"id": 339,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "Felipe Salto entra na equipe de Trabuco, que começa transição na Fazenda",
-"link": "https://www.cnnbrasil.com.br/blogs/pedro-venceslau/economia/money/macroeconomia/felipe-salto-entra-na-equipe-de-trabuco-que-comeca-transicao-na-fazenda/",
-"sub": "Felipe Salto entra na equipe de Trabuco, que inicia transição na Fazenda.",
-"hora": "07/12 10:01"
-},
-{
-"id": 343,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Lula se reúne com Trabuco e equipe econômica para discutir nova etapa do pacote fiscal",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/07/lula-se-reune-com-trabuco-e-equipe-economica-para-discutir-nova-etapa-do-pacote-fiscal.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva está reunido na manhã desta segunda-feira, no Palácio da Alvorada, com ministros e auxiliares para discutir a nova etapa do pacote fiscal do governo, que será anunciada nesta tarde. Míriam Leitão: Regra de crescimento das despesas ficará abaixo de 2% por quatro",
-"hora": "07/12 09:45"
-},
-{
-"id": 342,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Lula se reúne com Trabuco antes de anúncio de novo ajuste fiscal",
-"link": "https://www.poder360.com.br/poder-flash/lula-se-reune-com-trabuco-antes-de-anuncio-de-novo-ajuste-fiscal/",
-"sub": "Bruno Moretti, Camilo Santana e Dario Durigam também participam; divulgação será feita por ministros às 15h",
-"hora": "07/12 09:36"
-},
-{
-"id": 341,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Com Trabuco e Durigan, governo vai apresentar pacote de ajuste fiscal nesta segunda",
-"link": "https://veja.abril.com.br/brasil/com-trabuco-e-durigan-governo-vai-apresentar-pacote-de-ajuste-fiscal-nesta-segunda/",
-"sub": "A expectativa do governo é de um impacto de 70 a 80 bilhões de reais nas contas",
-"hora": "07/12 09:30"
 }
 ]
 }
