@@ -1,6 +1,114 @@
 {
-"atualizado": "09/12 06:55",
+"atualizado": "09/12 08:45",
 "alertas": [
+{
+"id": 743,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "G20 vai ter novo capítulo do choque entre Lula e Trump",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/09/g20-vai-ter-novo-capitulo-do-choque-entre-lula-e-trump.ghtml",
+"sub": "Após manifestar publicamente sua “alegria” pela derrota de Donald Trump nas eleições de meio de mandato, o presidente Luiz Inácio Lula da Silva encontrará o mandatário americano na cúpula do G20, nos dias 14 e 15, em Miami, num cenário de evidente choque entre Brasil e EUA sobre os grandes temas da",
+"hora": "09/12 08:22"
+},
+{
+"id": 742,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Arcabouço pode perder eficácia mais cedo com PEC, indica IFI",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/09/arcabouco-pode-perder-eficacia-mais-cedo-com-pec-indica-ifi.ghtml",
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "09/12 08:20"
+},
+{
+"id": 741,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Fed deve aumentar juros três vezes, e ainda assim não levará inflação à meta, diz BNP Paribas",
+"link": "https://valor.globo.com/financas/intraday/post/2026/12/fed-deve-aumentar-juros-tres-vezes-e-ainda-assim-nao-levara-inflacao-a-meta-diz-bnp-paribas.ghtml",
+"sub": "Primeiro grande banco a projetar que o Federal Reserve precisaria voltar a elevar os juros ainda neste ano, o BNP Paribas espera que a alta nos Fed Funds nesta quarta-feira seja sucedida por duas outras em janeiro e março. O movimento, no entanto, não deve ser suficiente para recolocar a inflação na",
+"hora": "09/12 07:54"
+},
+{
+"id": 740,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Lula tem semana de conversas com Centrão para definir Esplanada",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/lula-tem-semana-de-conversas-com-centrao-para-definir-esplanada.ghtml",
+"sub": "Lula: confirmação dos indicados pelos partidos para o ministério depende da garantia de entrega de votos para o governo no Congresso, segundo fontes Eraldo Peres/AP O presidente Luiz Inácio Lula da Silva reservou esta semana para finalizar as conversas com presidentes de partidos e lideranças sobre",
+"hora": "09/12 07:53"
+},
+{
+"id": 739,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Fed deve elevar juros dos EUA nesta quarta, apesar da pressão de Trump por corte",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/trump-cobra-diretores-do-fed-para-reduzir-juros-mas-previsao-e-de-aumento-nesta-quarta-feira.shtml",
+"sub": "O Fed (Federal Reserve, o banco central dos Estados Unidos) anuncia nesta quarta-feira (9) o resultado da reunião de política monetária que começou na terça-feira (8), com expectativa de aumento dos juros americanos, apesar da pressão do presidente Donald Trump . Leia mais (12/09/2026 - 07h53)",
+"hora": "09/12 07:53"
+},
+{
+"id": 738,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "CNA diz que pacote fiscal impacta crédito e renda do agronegócio",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/09/cna-critica-pacote-fiscal-e-alerta-para-alta-de-impostos-no-agronegocio.ghtm",
+"sub": "A CNA (Confederação da Agricultura e Pecuária do Brasil) criticou a parte do pacote fiscal lançada pelo governo federal que afeta o agronegócio.",
+"hora": "09/12 07:51"
+},
+{
+"id": 737,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Na PEC do ajuste, impulsos ao investimento",
+"link": "https://valor.globo.com/brasil/coluna/na-pec-do-ajuste-impulsos-ao-investimento.ghtml",
+"sub": "Quase como uma nota de rodapé na divulgação da Proposta de Emenda à Constituição (PEC) do ajuste fiscal, entraram alguns dispositivos que miram no objetivo central de Luiz Inácio Lula da Silva (PT) em seu quarto mandato: aumentar investimentos. Matéria exclusiva para assinantes. Para ter acesso comp",
+"hora": "09/12 07:51"
+},
+{
+"id": 736,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Marina ou não Marina: eis a questão de Lula para Ministério do Meio Ambiente",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/marina-ou-nao-marina-eis-a-questao-de-lula-para-ministerio-do-meio-ambiente.ghtml",
+"sub": "O súbito interesse do PT pela pasta do Meio Ambiente tem uma explicação lógica e uma intenção pouco sutil. O racional é que o governo busca fontes de receita para o país em um momento em que o ajuste fiscal não pode pressionar programas sociais, caros ao presidente Lula, e responder a um cenário int",
+"hora": "09/12 07:43"
+},
+{
+"id": 734,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Projeto de lei vem com ‘jabuti’ para equacionar crédito fiscal de bancos",
+"link": "https://valor.globo.com/impresso/noticia/2026/12/09/projeto-de-lei-vem-com-jabuti-para-equacionar-credito-fiscal-de-bancos.ghtml",
+"sub": "O pacote do ajuste fiscal apresentado pelo governo veio com um “jabuti” inesperado, ao incluir no projeto de lei um capítulo sobre os ativos fiscais diferidos (DTAs, na sigla em inglês) dos bancos. A proposta autoriza as instituições financeiras a converterem o DTA em crédito compensável, sujeito a",
+"hora": "09/12 07:43"
+},
+{
+"id": 733,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Câmara e Senado devem votar pacote de ajuste fiscal nesta quarta-feira",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/acordo-reduz-corte-em-emendas-para-tentar-destravar-pec-fiscal.ghtml",
+"sub": "Líderes partidários do Congresso chegaram a um acordo com a equipe econômica para cortar R$ 10,8 bilhões em emendas parlamentares em 2027, no âmbito da segunda etapa do pacote de ajuste fiscal, ante uma economia de R$ 17,2 bilhões prevista originalmente pelo governo. Também avança um entendimento pa",
+"hora": "09/12 07:40"
+},
+{
+"id": 732,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Articulação política ficará com MDB mesmo sob queixas do PT, avisam emissários de Lula a partidos",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/articulacao-politica-ficara-com-mdb-mesmo-sob-queixas-do-pt-avisam-emissarios-de-lula-a-partidos.shtml",
+"sub": "Emissários do presidente Lula (PT) afirmaram, na noite desta terça-feira (8), a dirigentes de partidos aliados que o MDB deverá assumir a Secretaria de Relações Institucionais. O líder do partido na Câmara, Isnaldo Bulhões (AL), é o favorito para assumir a articulação política do Planalto, apesar da",
+"hora": "09/12 07:34"
+},
+{
+"id": 735,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Kanczuk: com crescimento real de 1,8% das despesas, dívida começa a cair só em 2042",
+"link": "https://valor.globo.com/financas/intraday/post/2026/12/kanczuk-com-crescimento-real-de-18percent-das-despesas-divida-comeca-a-cair-so-em-2042.ghtml",
+"sub": "A redução no crescimento real das despesas de 2,5% para 1,8% ao ano levaria a uma melhora importante na trajetória da dívida pública, mas pode não garantir a sua sustentabilidade, dado que a estabilização ocorreria apenas em 2042 e após registrar um pico de 113,5% do PIB. Em um exercício feito pelo",
+"hora": "09/12 07:18"
+},
 {
 "id": 731,
 "nota": 7,
@@ -3510,42 +3618,6 @@
 "link": "https://g1.globo.com/economia/noticia/2026/12/07/governo-anuncia-nesta-segunda-nova-etapa-do-pacote-fiscal-para-equilibrar-contas-publicas.ghtml",
 "sub": "Governo pode apresentar nova etapa do pacote de ajuste fiscal nesta segunda (7) O governo do presidente Luiz Inácio Lula da Silva (PT) anuncia, nesta segunda-feira (7), as medidas que irão compor a próxima etapa do pacote de ajuste fiscal, com medidas para conter o crescimento das despesas públicas",
 "hora": "07/12 08:39"
-},
-{
-"id": 321,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Gilmar propõe regra que pode levar caso Master ao plenário do STF",
-"link": "https://www.poder360.com.br/poder-justica/gilmar-propoe-regra-que-pode-levar-caso-master-ao-plenario-do-stf/",
-"sub": "Ministro sugere que casos criminais passem ao plenário quando dois ministros de uma turma se declarem suspeitos",
-"hora": "07/12 08:29"
-},
-{
-"id": 320,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "O primeiro teste de fogo de Trabuco",
-"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-primeiro-teste-de-fogo-de-trabuco.ghtml",
-"sub": "Luiz Carlos Trabuco terá nesta segunda-feira o seu primeiro teste de fogo desde que foi anunciado como futuro ministro da Fazenda. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "07/12 08:19"
-},
-{
-"id": 319,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Ao dar uma mão aos seus, Congresso estende o braço ao PCC",
-"link": "https://noticias.uol.com.br/colunas/leonardo-sakamoto/2026/12/07/ao-dar-uma-mao-aos-seus-congresso-estende-o-braco-ao-pcc.htm",
-"sub": "Senado deve votar (e aprovar), nesta terça (8), um projeto que transforma em crime a recusa de um banco em abrir conta ou dar crédito a alguém por ele ser pessoa politicamente exposta. Pena de dois ...",
-"hora": "07/12 07:30"
-},
-{
-"id": 318,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Regra de crescimento das despesas ficará abaixo de 2% por quatro anos. Veja outros pontos do pacote de hoje",
-"link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/regra-de-crescimento-das-despesas-ficara-abaixo-de-2percent-por-quatro-anos-veja-outros-pontos-do-pacote-de-hoje.ghtml",
-"sub": "O que eu já apurei hoje cedo sobre o pacote fiscal. O limite de aumento das despesas ficará em 2%, mas não apenas em momentos de crise, será abaixo de 2% pelos próximos quatro anos. Já se sabia que haveria essa redução, mas apenas em momentos de crise, agora, o que eu soube é que será durante todo o",
-"hora": "07/12 07:18"
 }
 ]
 }
