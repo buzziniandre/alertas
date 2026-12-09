@@ -1,6 +1,24 @@
 {
-"atualizado": "09/12 08:45",
+"atualizado": "09/12 08:52",
 "alertas": [
+{
+"id": 745,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Relator se reúne com Moretti e Durigan para discutir ajuste fiscal",
+"link": "https://www.poder360.com.br/poder-congresso/relator-se-reune-com-moretti-e-durigan-para-discutir-ajuste-fiscal/",
+"sub": "Deputado Cláudio Cajado é relator do PL que compõe o pacote; texto deve ser votado nesta 4ª feira (9.dez) na Câmara",
+"hora": "09/12 08:48"
+},
+{
+"id": 744,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Governo federal renova concessão da Enel Rio por 30 anos",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/09/governo-federal-renova-concessao-da-enel-rio-por-30-anos.ghtml",
+"sub": "Às vésperas do vencimento do contrato, o Ministério de Minas e Energia (MME) anunciou na noite desta terça-feira (8) a renovação da concessão da Enel Rio por mais 30 anos. O termo aditivo assinado pelo ministro Alexandre Silveira estende a outorga até dezembro de 2056 e estabelece novas exigências d",
+"hora": "09/12 08:39"
+},
 {
 "id": 743,
 "nota": 7,
