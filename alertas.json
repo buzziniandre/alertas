@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 20:47",
+"atualizado": "09/12 20:51",
 "alertas": [
+{
+"id": 200,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Rafael Fonteles é o favorito para assumir Ministério da Educação após ser preterido para Fazenda",
+"link": "https://www1.folha.uol.com.br/educacao/2026/12/rafael-fonteles-e-o-favorito-para-assumir-ministerio-da-educacao-apos-ser-preterido-para-fazenda.shtml",
+"sub": "O governador do Piauí, Rafael Fonteles ( PT ), é o favorito para o Ministério da Educação do próximo mandato do presidente Lula (PT), depois de ter sido preterido para a Fazenda. Leia mais (12/09/2026 - 20h48)",
+"hora": "09/12 20:48"
+},
 {
 "id": 198,
 "nota": 7,
