@@ -1,6 +1,42 @@
 {
-"atualizado": "09/12 05:58",
+"atualizado": "09/12 06:05",
 "alertas": [
+{
+"id": 727,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Saiba quais ministros já foram definidos por Lula para o 4º mandato",
+"link": "https://www.poder360.com.br/poder-governo/saiba-quais-ministros-ja-foram-definidos-por-lula-para-o-4o-mandato-3/",
+"sub": "Geraldo Alckmin e Luiz Carlos Trabuco são os primeiros nomes anunciados; Camilo Santana e Rui Costa devem ser os próximos",
+"hora": "09/12 06:02"
+},
+{
+"id": 728,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Congresso tira R$ 2 bi de ministérios para reforçar caixa e emendas",
+"link": "https://www.poder360.com.br/poder-congresso/congresso-tira-r-2-bi-de-ministerios-para-reforcar-caixa-e-emendas/",
+"sub": "Enquanto Lula mira o bloqueio de repasses no ajuste fiscal, Congresso corta R$ 424,8 mi da Educação, R$ 395 mi da Saúde e R$ 70 mi do Pé-de-Meia",
+"hora": "09/12 06:00"
+},
+{
+"id": 726,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Senado vota PEC do ajuste fiscal nesta 4ª feira",
+"link": "https://www.poder360.com.br/poder-congresso/senado-vota-pec-do-ajuste-fiscal-nesta-4a-feira/",
+"sub": "Alcolumbre quer texto relatado por Camilo Santana como 1º item da pauta; corte em emendas segue em negociação",
+"hora": "09/12 06:00"
+},
+{
+"id": 725,
+"nota": 8,
+"fonte": "SBT News",
+"titulo": "Câmara deve votar nesta quarta (9) projeto que taxa big techs e bancos",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/camara-deve-votar-nesta-quarta-9-projeto-que-taxa-big-techs-e-bancos",
+"sub": "Parte do novo pacote de ajuste fiscal do governo Lula, proposta teve urgência aprovada e depende da apresentação do parecer do relator",
+"hora": "09/12 06:00"
+},
 {
 "id": 723,
 "nota": 8,
@@ -3483,15 +3519,6 @@
 "link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/regra-de-crescimento-das-despesas-ficara-abaixo-de-2percent-por-quatro-anos-veja-outros-pontos-do-pacote-de-hoje.ghtml",
 "sub": "O que eu já apurei hoje cedo sobre o pacote fiscal. O limite de aumento das despesas ficará em 2%, mas não apenas em momentos de crise, será abaixo de 2% pelos próximos quatro anos. Já se sabia que haveria essa redução, mas apenas em momentos de crise, agora, o que eu soube é que será durante todo o",
 "hora": "07/12 07:18"
-},
-{
-"id": 317,
-"nota": 8,
-"fonte": "Poder360",
-"titulo": "A 29 dias da posse, Lula definiu 2 ministros; saiba quais",
-"link": "https://www.poder360.com.br/poder-governo/a-29-dias-da-posse-lula-definiu-2-ministros-saiba-quais/",
-"sub": "Geraldo Alckmin e Luiz Carlos Trabuco são os primeiros nomes anunciados; Camilo Santana e Rui Costa devem ser os próximos",
-"hora": "07/12 06:00"
 }
 ]
 }
