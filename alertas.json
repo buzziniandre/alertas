@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 16:51",
+"atualizado": "09/12 16:54",
 "alertas": [
+{
+"id": 76,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Adiar Reforma Tributária por um ano custaria R$ 65,5 bi à União, diz Receita",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/adiar-reforma-tributaria-por-um-ano-custaria-r-655-bi-a-uniao-diz-receita.ghtml",
+"sub": "Manter em 2027 as regras de transição da Reforma Tributária que valem neste ano, como pedem três confederações empresariais no Supremo Tribunal Federal (STF), reduziria a arrecadação federal em R$ 65,5 bilhões no ano que vem, segundo cálculos da Receita Federal. As estimativas estão em notas técnica",
+"hora": "09/12 16:47"
+},
 {
 "id": 74,
 "nota": 7,
