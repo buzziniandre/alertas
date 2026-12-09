@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 14:24",
+"atualizado": "09/12 14:33",
 "alertas": [
+{
+"id": 43,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Relator deve incluir cobrança de IR sobre títulos incentivados no PL do ajuste fiscal",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/relator-deve-incluir-cobranca-de-ir-sobre-titulos-incentivados-no-pl-do-ajuste-fiscal.ghtml",
+"sub": "O deputado Cláudio Cajado (PP-BA), relator do projeto de lei (PL) que integra o pacote de ajuste fiscal, deve incluir no texto a tributação dos títulos incentivados por meio do Imposto de Renda (IR), em vez de o governo instituir a cobrança do Imposto sobre Operações Financeiras (IOF), apurou o Valo",
+"hora": "09/12 14:25"
+},
 {
 "id": 42,
 "nota": 7,
