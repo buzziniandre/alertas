@@ -1,6 +1,24 @@
 {
-"atualizado": "09/12 16:56",
+"atualizado": "09/12 17:03",
 "alertas": [
+{
+"id": 80,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Alcolumbre diz que vai 'tentar' votar hoje em plenário PEC do ajuste fiscal",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/alcolumbre-diz-que-vai-tentar-votar-hoje-em-plenrio-pec-do-ajuste-fiscal.ghtml",
+"sub": "O presidente do Senado, Davi Alcolumbre (União-AP), afirmou ter a intenção de votar a proposta de emenda à Constituição (PEC) que promove um novo ajuste fiscal nesta quarta-feira (9) no plenário da Casa. A análise do projeto de lei que também compõe o novo pacote pelos senadores, contudo, ficará par",
+"hora": "09/12 16:59"
+},
+{
+"id": 81,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Fundo de investimentos da PEC do ajuste reduz transparência do Orçamento e é visto como ‘parafiscal'",
+"link": "https://www.estadao.com.br/economia/fundo-de-investimentos-da-pec-do-ajuste-reduz-transparencia-do-orcamento-e-e-visto-como-parafiscal/",
+"sub": "Fundo de investimentos da PEC do ajuste reduz transparência do Orçamento e é visto como parafiscal.",
+"hora": "09/12 16:54"
+},
 {
 "id": 78,
 "nota": 7,
@@ -9,6 +27,15 @@
 "link": "https://economia.uol.com.br/noticias/redacao/2026/12/09/oposicao-aposta-em-emendas-para-modificar-texto-da-pec-do-ajuste-fiscal.htm",
 "sub": "m uma ofensiva para modificar pontos da PEC do ajuste fiscal, a oposição no Senado apresentou, nesta quarta-feira (9), uma série de propostas às vésperas do início da votação do texto. As iniciativas...",
 "hora": "09/12 16:53"
+},
+{
+"id": 79,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Congresso aceita corte de emendas, mas exige que governo corte mais gastos e envolva Judiciário",
+"link": "https://www.estadao.com.br/economia/congresso-aceita-corte-de-emendas-mas-exige-que-governo-corte-mais-gastos-e-envolva-judiciario/",
+"sub": "Congresso aceita corte de emendas, mas exige que governo corte mais gastos e envolva Judiciário.",
+"hora": "09/12 16:51"
 },
 {
 "id": 76,
