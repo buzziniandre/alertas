@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 16:42",
+"atualizado": "09/12 16:47",
 "alertas": [
+{
+"id": 74,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "EUA eleva taxas de juros para faixa entre 4% e 4,25% devido à inflação \"elevada\"",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/09/eua-eleva-taxas-de-juros-para-faixa-entre-4-e-425-devido-a-inflacao-elevada.htm",
+"sub": "Os responsáveis pela política monetária do Federal Reserve (Fed) dos Estados Unidos elevaram os juros nesta quarta-feira (9) para combater a inflação \"elevada\", apesar da pressão de Donald Trump para reduzi-los.",
+"hora": "09/12 16:43"
+},
 {
 "id": 71,
 "nota": 8,
