@@ -1,6 +1,24 @@
 {
-"atualizado": "09/12 15:54",
+"atualizado": "09/12 15:56",
 "alertas": [
+{
+"id": 60,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Apresentado a apenas dois dias, novo imposto sobre big techs pode ser aprovado pela Câmara sem diálogo com o setor",
+"link": "https://veja.abril.com.br/economia/apresentado-a-apenas-dois-dias-novo-imposto-sobre-big-techs-pode-ser-aprovado-pela-camara-sem-dialogo-com-o-setor/",
+"sub": "Taxação de 5% sobre receita de empresas como Amazon, Uber e iFood pode encarecer serviços",
+"hora": "09/12 15:55"
+},
+{
+"id": 59,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Relator do Orçamento admite reação de deputados ao corte nas emendas",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/relator-do-orcamento-admite-reacao-de-deputados-a-corte-nas-emendas",
+"sub": "Bancadas de estados menores rejeitam acordo preliminar; PEC do governo propõe redução de 30% para 2027",
+"hora": "09/12 15:53"
+},
 {
 "id": 58,
 "nota": 7,
