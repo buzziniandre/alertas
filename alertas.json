@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 22:55",
+"atualizado": "08/12 23:15",
 "alertas": [
+{
+"id": 693,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Câmara aprova urgência de votação de projeto de lei de ajuste fiscal do governo Lula",
+"link": "https://mais.uol.com.br/v/17432275",
+"sub": "Câmara aprovou nesta terça-feira (8) a urgência do projeto de lei de ajuste fiscal proposto pelo governo do presidente Luiz Inácio Lula da Silva (PT). Dessa forma, a proposta não precisará passar po...",
+"hora": "08/12 23:10"
+},
 {
 "id": 692,
 "nota": 7,
