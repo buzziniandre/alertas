@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 20:06",
+"atualizado": "09/12 20:08",
 "alertas": [
+{
+"id": 182,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Câmara começa a debater projeto do ajuste fiscal",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/09/camara-pl-ajuste-fiscal.ghtm",
+"sub": "A Câmara dos Deputados começa a debater na noite desta quarta-feira (9) o projeto de lei (PL) do ajuste fiscal, que integra o pacote do governo Lula (PT) para melhorar as contas públicas.",
+"hora": "09/12 20:04"
+},
 {
 "id": 181,
 "nota": 7,
