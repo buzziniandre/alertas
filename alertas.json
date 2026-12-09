@@ -1,6 +1,33 @@
 {
-"atualizado": "09/12 10:14",
+"atualizado": "09/12 10:21",
 "alertas": [
+{
+"id": 767,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "IAB Brasil critica Cide-digital de 5% no pacote de ajuste fiscal",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/09/iab-brasil-rejeita-cide-digital-de-5-e-propoe-aliquota-maxima-de-2.ghtm",
+"sub": "O IAB Brasil se posicionou contra a proposta da Cide-Digital (Contribuição de Intervenção no Domínio Econômico incidente sobre serviços digitais) e pediu a redução da alíquota cobrada para no máximo 2%.",
+"hora": "09/12 10:18"
+},
+{
+"id": 765,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Governo oferece R$ 10 mi de verba da saúde a deputado por voto no pacote fiscal, dizem parlamentares",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/governo-oferece-r-10-mi-de-verba-da-saude-a-deputado-por-voto-no-pacote-fiscal-dizem-parlamentares.shtml",
+"sub": "O governo Lula (PT) ofereceu R$ 10 milhões por deputado e cerca de R$ 30 milhões por senador que votar a favor do pacote de ajuste fiscal , com discussão prevista para esta quarta (8) no Congresso, de acordo com quatro parlamentares ouvidos pela Folha sob condição de anonimato. A verba sera repassad",
+"hora": "09/12 10:15"
+},
+{
+"id": 766,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "As explicações no pós-pacote elevam as dúvidas",
+"link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/as-explicacoes-no-pos-pacote-elevam-as-duvidas.ghtml",
+"sub": "O ministro do Planejamento e Orçamento, Bruno Moretti, disse em entrevista a Fábio Graner e Thaís Barcellos do GLOBO, que a conjugação dos dois pacotes de medidas fiscais apresentados pelo governo reduziria o o crescimento real das despesas de 1,8% a, na verdade, 1,5%. Ou seja, está dizendo que o co",
+"hora": "09/12 10:12"
+},
 {
 "id": 764,
 "nota": 7,
