@@ -1,6 +1,51 @@
 {
-"atualizado": "09/12 11:00",
+"atualizado": "09/12 11:20",
 "alertas": [
+{
+"id": 777,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Relator propõe CBS de 10,5% em 2027, abaixo dos 11,3% propostos pelo TCU",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/relator-propoe-cbs-de-105-em-2027-abaixo-dos-113-propostos-pelo-tcu.shtml",
+"sub": "O senador Eduardo Braga ( MDB -AM) vai propor nesta quarta-feira (9) que a alíquota da CBS (Contribuição sobre Bens e Serviços) seja de 10,5%, abaixo dos 11,3% definidos pelo TCU (Tribunal de Contas da União) . Leia mais (12/09/2026 - 11h16)",
+"hora": "09/12 11:16"
+},
+{
+"id": 776,
+"nota": 8,
+"fonte": "SBT News",
+"titulo": "Reforma tributária: relator propõe alíquota de 10,5% para a CBS",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/reforma-tributaria-relator-propoe-aliquota-de-10-5-para-a-cbs",
+"sub": "Percentual do imposto federal é inferior aos 11,3% calculados pelo TCU; relatório será analisado no Senado nesta tarde",
+"hora": "09/12 11:15"
+},
+{
+"id": 775,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Relator diz que alíquota da CBS será de 10,5% após acordo com a Fazenda",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/relator-diz-que-aliquota-da-cbs-sera-de-105percent-apos-acordo-com-a-fazenda.ghtml",
+"sub": "O relator da fixação da alíquota da Contribuição sobre Bens e Serviços (CBS), senador Eduardo Braga (MDB-AM), afirmou que o percentual será de 10,5%, após acordo com a Fazenda. O parecer deve ser votado na Comissão de Assuntos Econômicos nesta quarta-feira (9). A alíquota foi definida depois de uma",
+"hora": "09/12 11:09"
+},
+{
+"id": 774,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Senado e Fazenda fecham acordo para fixar alíquota de referência da CBS em 10,5%",
+"link": "https://www.estadao.com.br/economia/senado-fazenda-acordo-aliquota-referencia-cbs/",
+"sub": "Relator propõe alíquota da CBS em 10,5% para 2027, abaixo dos 11,3% do TCU, reduzindo pressão inflacionária.",
+"hora": "09/12 11:06"
+},
+{
+"id": 773,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Relator propõe que alíquota da CBS seja de 10,5% em 2027",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/09/relator-propoe-que-aliquota-da-cbs-seja-de-xx-em-2027.htm",
+"sub": "O senador Eduardo Braga (MDB-AM) propôs nesta quarta-feira (9) que a alíquota da Contribuição sobre Bens e Serviços (CBS), o novo tributo da reforma tributária, seja de 10,5% em 2027. O percentual é inferior aos 11,3% calculado pelo Tribunal de Contas da União (TCU).",
+"hora": "09/12 11:01"
+},
 {
 "id": 772,
 "nota": 8,
@@ -3584,33 +3629,6 @@
 "hora": "07/12 11:26"
 },
 {
-"id": 350,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "Ex-Coordenador da Fazenda diz que pacote de ajuste fiscal é 'feito meramente a partir do mercado financeiro'",
-"link": "https://cbn.globo.com/programas/jornal-da-cbn/entrevista/2026/12/07/ex-coordenador-da-fazenda-diz-que-pacote-de-ajuste-fiscal-e-feito-meramente-a-partir-do-mercado-financeiro.ghtml",
-"sub": "O governo federal deve apresentar ao Congresso Nacional a segunda etapa do pacote de ajuste fiscal nesta segunda-feira (7). A proposta seria enviada na semana passada, mas foi adiada. O conjunto de medidas de contenção de despesas e aumento da arrecadação tem impacto estimado de até R$ 80 bilhões. N",
-"hora": "07/12 11:22"
-},
-{
-"id": 348,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "PEC do ajuste fiscal terá gatilho para limitar avanço do gasto a 2%",
-"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/pec-do-ajuste-fiscal-tera-gatilho-para-limitar-avanco-do-gasto-a-2/",
-"sub": "PEC do ajuste fiscal traz gatilho para limitar avanço do gasto a 2%.",
-"hora": "07/12 11:13"
-},
-{
-"id": 351,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Segunda rodada do ajuste terá novos limites para compensações tributárias",
-"link": "https://www.cnnbrasil.com.br/blogs/daniel-rittner/economia/money/macroeconomia/segunda-rodada-do-ajuste-tera-novos-limites-para-compensacoes-tributarias/",
-"sub": "Nova rodada do ajuste traz limites para compensações tributárias.",
-"hora": "07/12 11:13"
-},
-{
 "id": 352,
 "nota": 8,
 "fonte": "Valor",
@@ -3618,33 +3636,6 @@
 "link": "https://valor.globo.com/brasil/noticia/2026/12/07/felipe-salto-integrar-equipe-de-trabuco-diz-fonte.ghtml",
 "sub": "O economista Felipe Salto deverá integrar a equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco, segundo pessoas próximas. A informação foi antecipada pela Folha e confirmada pelo Valor. Especialista em contas públicas, Salto foi diretor-executivo da Instituição Fiscal Independente (IFI) e sec",
 "hora": "07/12 11:13"
-},
-{
-"id": 347,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Pacote de ajuste fiscal incluirá corte de emendas parlamentares",
-"link": "https://www.metropoles.com/brasil/pacote-de-ajuste-fiscal-incluira-corte-de-emendas-parlamentares",
-"sub": "Governo discute redução de despesas do Congresso, novas regras para gastos públicos e aumento de impostos sobre bancos e produtores rurais",
-"hora": "07/12 11:00"
-},
-{
-"id": 349,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Indústria do tabaco quer levar ao Imposto Seletivo vantagem tributária obtida na Justiça e reduzir alíquota",
-"link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/industria-do-tabaco-quer-levar-ao-imposto-seletivo-vantagem-tributaria-obtida-na-justica-e-reduzir-aliquota.ghtml",
-"sub": "A indústria de tabaco, uma das atingidas pelo Imposto Seletivo — que entra em vigor em 2027, com a Reforma Tributária —, movimenta-se nos bastidores para que seja fixada a alíquota específica de R$ 2,25 por maço de cigarros, em vez dos R$ 3,50 propostos pelo governo. Detentoras de cerca de 90% do me",
-"hora": "07/12 10:59"
-},
-{
-"id": 346,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Economista Felipe Salto integrará equipe de transição de Trabuco na Fazenda",
-"link": "https://www.estadao.com.br/economia/economista-felipe-salto-equipe-transicao-trabuco/",
-"sub": "Felipe Salto é confirmado na equipe de transição de Trabuco na Fazenda.",
-"hora": "07/12 10:56"
 },
 {
 "id": 366,
