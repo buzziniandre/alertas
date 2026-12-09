@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 18:35",
+"atualizado": "09/12 18:37",
 "alertas": [
+{
+"id": 126,
+"nota": 8,
+"fonte": "SBT News",
+"titulo": "Relator do ajuste mantém taxação a bancos e big techs, mas poupa agro",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/relator-do-ajuste-mantem-taxacao-a-bancos-e-big-techs-mas-poupa-agro",
+"sub": "Deputado Cláudio Cajado (PP-BA) apresentou relatório de projeto de ajuste fiscal que prevê aumentar arrecadação do governo em R$ 31 bilhões para 2027",
+"hora": "09/12 18:34"
+},
 {
 "id": 125,
 "nota": 7,
