@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 18:53",
+"atualizado": "09/12 19:00",
 "alertas": [
+{
+"id": 136,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Relator do ajuste fiscal propõe liberar cigarro eletrônico e sachês de nicotina para arrecadar imposto",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/relator-do-ajuste-fiscal-propoe-liberar-cigarro-eletronico-e-saches-de-nicotina-para-arrecadar-imposto.shtml",
+"sub": "O relator do pacote de ajuste fiscal na Câmara, deputado Claudio Cajado (PP-BA), incluiu no projeto de lei autorização para fabricação e venda no Brasil de cigarros eletrônicos, vapes, produtos com tabaco aquecido, e líquidos e sachês de nicotina. Leia mais (12/09/2026 - 18h57)",
+"hora": "09/12 18:57"
+},
 {
 "id": 135,
 "nota": 7,
