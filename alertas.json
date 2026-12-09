@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 18:33",
+"atualizado": "09/12 18:35",
 "alertas": [
+{
+"id": 125,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Lula chama Fonteles, agora cotado para o MEC, para conversa no Alvorada, dizem fontes",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/lula-chama-fonteles-agora-cotado-para-o-mec-para-conversa-no-alvorada-dizem-fontes.ghtml",
+"sub": "Depois de cancelar compromissos para preservar a voz, o presidente Luiz Inácio Lula da Silva convocou algumas lideranças do PT para conversas reservadas na tarde dessa quarta-feira (9), no Palácio da Alvorada. Foram chamados o líder do PT no Senado, Camilo Santana (CE), cotado para assumir a Casa Ci",
+"hora": "09/12 18:31"
+},
 {
 "id": 123,
 "nota": 8,
