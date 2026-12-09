@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 17:23",
+"atualizado": "09/12 17:25",
 "alertas": [
+{
+"id": 89,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Relator de taxação das big techs deve retirar empresas de varejo do projeto",
+"link": "https://g1.globo.com/politica/noticia/2026/12/09/relator-de-taxacao-das-big-techs-deve-retirar-empresas-de-varejo-do-projeto.ghtml",
+"sub": "O relator da taxação de big techs, projeto do governo Luiz Inácio Lula da Silva (PT) parte do ajuste fiscal, deve alterar o texto para excluir do novo imposto as empresas de marketplace, ou seja, de varejo. Depois de apresentado na última segunda-feira (7), o projeto sofreu críticas do setor. O proj",
+"hora": "09/12 17:23"
+},
 {
 "id": 87,
 "nota": 7,
@@ -17,6 +26,15 @@
 "titulo": "Comissão do Senado aprova alíquota de 10,5% para a CBS, contribuição criada pela reforma tributária",
 "link": "https://g1.globo.com/economia/noticia/2026/12/09/comissao-do-senado-aprova-aliquota-de-105percent-para-novo-imposto-do-governo-sobre-consumo-texto-vai-ao-plenario.ghtml",
 "sub": "Manchete atualizada (antes: “Comissão do Senado aprova alíquota de 10,5% para novo imposto do governo sobre consumo; texto vai ao plenário”). A Comissão de Assuntos Econômicos (CAE) do Senado Federal aprovou nesta quarta-feira (9) que a alíquota de referência da Contribuição sobre Bens e Serviços (C",
+"hora": "09/12 17:20"
+},
+{
+"id": 88,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Lula anunciará bloco de ministros do PT para reduzir insatisfação com emedebista",
+"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-anunciara-bloco-de-ministros-do-pt-para-reduzir-insatisfacao-com-emedebista.shtml",
+"sub": "Para conter a insatisfação do PT com a ida de Isnaldo Bulhões ( MDB -AL) para a articulação política do governo , o presidente Lula prepara o anúncio de um bloco de ministros da legenda. Leia mais (12/09/2026 - 17h20)",
 "hora": "09/12 17:20"
 },
 {
