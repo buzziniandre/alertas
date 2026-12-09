@@ -1,6 +1,24 @@
 {
-"atualizado": "09/12 20:51",
+"atualizado": "09/12 20:55",
 "alertas": [
+{
+"id": 202,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Relator da PEC do ajuste fiscal reduz corte em emendas de 30% para 10%",
+"link": "https://www.cnnbrasil.com.br/politica/relator-da-pec-do-ajuste-fiscal-reduz-corte-em-emendas-de-30-para-10/",
+"sub": "Relator reduz o corte de emendas para 10% na PEC do ajuste fiscal, alterando o impacto fiscal.",
+"hora": "09/12 20:55"
+},
+{
+"id": 201,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "PEC do ajuste fiscal: relator propõe retomar doações eleitorais de empresas",
+"link": "https://www.metropoles.com/brasil/pec-do-ajuste-fiscal-relator-propoe-retomar-doacoes-eleitorais-de-empresas",
+"sub": "Medida foi sugerida por Alcolumbre como contrapartida ao corte de 30% no fundo eleitoral e dependerá do aumento da dívida pública",
+"hora": "09/12 20:53"
+},
 {
 "id": 200,
 "nota": 8,
