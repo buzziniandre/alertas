@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 09:49",
+"atualizado": "09/12 09:55",
 "alertas": [
+{
+"id": 757,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Congresso articula limitar alta do gasto a 1,5% em PEC do ajuste fiscal",
+"link": "https://www.cnnbrasil.com.br/politica/congresso-articula-limitar-alta-do-gasto-a-15-em-pec-do-ajuste-fiscal/",
+"sub": "Congresso articula limitar alta do gasto a 1,5% na PEC do ajuste fiscal.",
+"hora": "09/12 09:54"
+},
 {
 "id": 755,
 "nota": 7,
@@ -3566,15 +3575,6 @@
 "hora": "07/12 10:01"
 },
 {
-"id": 334,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "Projeto de lei do ajuste terá imposto maior para bancos e agronegócio",
-"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/projeto-de-lei-do-ajuste-tera-imposto-maior-para-bancos-e-agronegocio/",
-"sub": "Projeto de lei do ajuste fiscal trara imposto maior para bancos e agronegocio.",
-"hora": "07/12 09:51"
-},
-{
 "id": 343,
 "nota": 7,
 "fonte": "O Globo",
@@ -3593,24 +3593,6 @@
 "hora": "07/12 09:36"
 },
 {
-"id": 333,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "Projeto de lei do ajuste terá alíquota maior para bancos e agronegócio",
-"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/projeto-de-lei-do-ajuste-tera-aliquota-maior-para-bancos-e-agronegocio/",
-"sub": "Projeto fiscal traz alíquota maior para bancos e agronegócio.",
-"hora": "07/12 09:35"
-},
-{
-"id": 325,
-"nota": 9,
-"fonte": "Poder360",
-"titulo": "Moretti, Durigan e Trabuco divulgam novo ajuste fiscal nesta 2ª",
-"link": "https://www.poder360.com.br/poder-economia/moretti-durigan-e-trabuco-divulgam-novo-ajuste-fiscal-nesta-2a/",
-"sub": "Pacote reúne ações para conter despesas e aumentar receitas, com impacto estimado de R$ 50 bilhões a R$ 80 bilhões nas contas públicas",
-"hora": "07/12 09:35"
-},
-{
 "id": 341,
 "nota": 7,
 "fonte": "Veja",
@@ -3618,96 +3600,6 @@
 "link": "https://veja.abril.com.br/brasil/com-trabuco-e-durigan-governo-vai-apresentar-pacote-de-ajuste-fiscal-nesta-segunda/",
 "sub": "A expectativa do governo é de um impacto de 70 a 80 bilhões de reais nas contas",
 "hora": "07/12 09:30"
-},
-{
-"id": 324,
-"nota": 9,
-"fonte": "UOL",
-"titulo": "Novo pacote fiscal cria trava de gastos com dívida em alta e preserva saúde e educação",
-"link": "https://www.redetv.uol.com.br/jornalismo/geral/novo-pacote-fiscal-cria-trava-de-gastos-com-divida-em-alta-e-preserva-saude",
-"sub": "Futuro ministro da Fazenda, Luiz Carlos Trabuco deve participar do anúncio nesta segunda (7)",
-"hora": "07/12 09:28"
-},
-{
-"id": 336,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "PEC do ajuste fiscal pode salvar a Lei Rouanet do corte; entenda",
-"link": "https://www.metropoles.com/colunas/matheus-leitao/pec-do-ajuste-fiscal-pode-salvar-a-lei-rouanet-do-corte-entenda",
-"sub": "Texto deixa ao Executivo definir por decreto como aplicar o corte de 20% nas renúncias, o que abre caminho para poupar a cultura",
-"hora": "07/12 09:26"
-},
-{
-"id": 323,
-"nota": 9,
-"fonte": "G1",
-"titulo": "Nova etapa do ajuste fiscal vai limitar aumento real de gastos em 2% e proibir novas vinculações de receitas",
-"link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/07/nova-etapa-do-ajuste-fiscal-vai-limitar-aumento-real-de-gastos-em-2percent-e-proibir-novas-vinculacoes-de-receitas.ghtml",
-"sub": "Governo pode apresentar nova etapa do pacote de ajuste fiscal nesta segunda (7) A nova etapa do ajuste fiscal vai limitar o aumento real dos gastos públicos federais em 2% durante o quarto mandato do presidente Lula, proibir novas vinculações de receitas e propor um corte de 30% nas emendas parlamen",
-"hora": "07/12 09:25"
-},
-{
-"id": 335,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Lula deve receber presidentes de partidos do Centrão e parlamentares para negociar participação no Ministério no quarto mandato",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/07/lula-deve-receber-presidentes-de-partidos-do-centrao-e-parlamentares-para-negociar-participacao-no-ministerio-no-quarto-mandato.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) deve receber no começo da semana dirigentes partidários do Centrão para negociar espaços das legendas na Esplanada de seu próximo governo. A ideia é que os encontros ocorram até terça-feira. Segundo relatos de dois auxiliares, há previsão de reuniões com o",
-"hora": "07/12 09:05"
-},
-{
-"id": 332,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "Governo confirma apresentação de plano fiscal na tarde desta segunda (7)",
-"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-confirma-apresentacao-de-plano-fiscal-na-tarde-desta-segunda-7/",
-"sub": "Governo confirma plano fiscal para tarde desta segunda-feira.",
-"hora": "07/12 09:02"
-},
-{
-"id": 331,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Governo reúne Durigan e Trabuco para detalhar plano fiscal nesta segunda",
-"link": "https://www.metropoles.com/brasil/governo-reune-durigan-e-trabuco-para-detalhar-plano-fiscal-nesta-segunda",
-"sub": "Anúncio está marcado para as 15h desta segunda-feira (7/12) no Ministério do Planejamento e Orçamento",
-"hora": "07/12 08:55"
-},
-{
-"id": 330,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Trabuco, Durigan e Moretti anunciam novas medidas de ajuste fiscal hoje",
-"link": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/07/trabuco-durigan-e-moretti-explicam-novas-medidas-de-ajuste-nesta-segunda-feira-as-15h.htm",
-"sub": "Os ministros da Fazenda, Dario Durigan, e do Planejamento e Orçamento, Bruno Moretti, apresentarão as novas medidas de ajuste fiscal do governo em coletiva de imprensa nesta segunda-feira, 7, às 15h. O futuro ministro da Fazenda, Luiz Carlos Trabuco, também participará da entrevista na sede do MPO (",
-"hora": "07/12 08:55"
-},
-{
-"id": 329,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Governo Lula convoca anúncio de novas medidas fiscais para a tarde desta segunda",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-convoca-anuncio-de-novas-medidas-fiscais-para-a-tarde-desta-segunda.shtml",
-"sub": "O governo do presidente Lula ( PT ) anuncia, às 15h desta segunda-feira (7), um novo conjunto de medidas de ajuste fiscal. De acordo com nota publicada pelo governo, participam do anúncio o futuro ministro da Fazenda, Luiz Carlos Trabuco , e os ministros Dario Durigan (atual titular da Fazenda) e Br",
-"hora": "07/12 08:52"
-},
-{
-"id": 327,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Governo confirma anúncio de novo pacote fiscal nesta segunda-feira com participação de Trabuco",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/07/governo-confirma-anuncio-de-novo-pacote-fiscal-nesta-segunda-feira-com-participacao-de-trabuco.ghtml",
-"sub": "O governo do presidente Luiz Inácio Lula da Silva confirmou a apresentação da nova etapa do ajuste fiscal nesta segunda-feira. O futuro ministro da Fazenda, Luiz Carlos Trabuco, participará da entrevista coletiva de anúncio, como mostrou o colunista Fabio Graner. Ele estará ao lado do atual comandan",
-"hora": "07/12 08:48"
-},
-{
-"id": 326,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Governo anunciará às 15h plano de equilíbrio das contas públicas com Moretti, Durigan e Trabuco",
-"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/07/governo-anunciara-as-15h-plano-de-equilibrio-das-contas-publicas-com-moretti-durigan-e-trabuco.htm",
-"sub": "SÃO PAULO, 7 Dez (Reuters) - O governo anunciará às 15h ?desta segunda-feira nova ?etapa do plano de equilíbrio das contas públicas e ampliação de ?investimentos, de ?acordo ?com comunicado do Ministério ?do Planejamento e ?Orçamento.",
-"hora": "07/12 08:41"
 }
 ]
 }
