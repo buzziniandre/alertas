@@ -1,6 +1,24 @@
 {
-"atualizado": "09/12 18:16",
+"atualizado": "09/12 18:18",
 "alertas": [
+{
+"id": 118,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Relator do ajuste fiscal propõe tributar LCI e LCA e liberar \"vapes\"",
+"link": "https://www.cnnbrasil.com.br/politica/relator-do-ajuste-fiscal-propoe-tributar-lci-e-lca-e-liberar-vapes/",
+"sub": "Relator do ajuste fiscal propõe tributar LCI e LCA, alterando regras de financiamento do agro e impacto fiscal.",
+"hora": "09/12 18:18"
+},
+{
+"id": 117,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Ajuste fiscal: relator de taxação das big techs legaliza cigarro eletrônico e retira IR sobre alta renda do agronegócio",
+"link": "https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-relator-de-taxacao-das-big-techs-legaliza-cigarro-eletronico-e-retira-ir-sobre-alta-renda-do-agronegocio.ghtml",
+"sub": "O deputado Cláudio Cajado (PP-BA), relator do projeto que taxa as big techs, apresentou seu relatório sobre o projeto. No texto, Cajado propõe legalizar os cigarros eletrônicos e retira o imposto de renda para agricultores que ganham mais de R$ 600 mil por ano.",
+"hora": "09/12 18:14"
+},
 {
 "id": 116,
 "nota": 7,
