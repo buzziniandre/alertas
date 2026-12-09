@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 13:25",
+"atualizado": "09/12 13:28",
 "alertas": [
+{
+"id": 21,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Comissão do Senado aprova alíquota de 10,5% para CBS em 2027",
+"link": "https://www.cnnbrasil.com.br/politica/comissao-do-senado-aprova-aliquota-de-105-para-cbs-em-2027/",
+"sub": "Comissão do Senado aprova alíquota de 10,5% para CBS em 2027, avançando na reforma tributária.",
+"hora": "09/12 13:27"
+},
 {
 "id": 20,
 "nota": 7,
