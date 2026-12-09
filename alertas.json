@@ -1,6 +1,24 @@
 {
-"atualizado": "09/12 11:49",
+"atualizado": "09/12 11:55",
 "alertas": [
+{
+"id": 4,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Felipe Salto deixa cargo de economista-chefe da Warren para integrar equipe de Trabuco",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/felipe-salto-deixa-cargo-de-economista-chefe-da-warren-para-integrar-equipe-de-trabuco.shtml",
+"sub": "Felipe Salto, economista-chefe da Warren Rena desde 2023, deixou o cargo nesta quarta-feira (9) para integrar a equipe de transição no Ministério da Fazenda , capitaneado por Luiz Carlos Trabuco a partir do ano que vem. Leia mais (12/09/2026 - 11h49)",
+"hora": "09/12 11:49"
+},
+{
+"id": 5,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Relator sugere reduzir alíquota do futuro imposto sobre consumo do governo",
+"link": "https://veja.abril.com.br/politica/relator-sugere-reduzir-aliquota-do-futuro-imposto-sobre-consumo-do-governo/",
+"sub": "Proposta configura uma diminuição de 0,8 ponto percentual em relação ao recomendado pelo TCU, que indicou uma alíquota maior, de 11,3%",
+"hora": "09/12 11:48"
+},
 {
 "id": 3,
 "nota": 7,
