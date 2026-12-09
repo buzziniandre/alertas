@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 03:46",
+"atualizado": "09/12 03:52",
 "alertas": [
+{
+"id": 706,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Míssil atinge torre na capital da Arábia Saudita",
+"link": "https://www.poder360.com.br/poder-internacional/missil-atinge-torre-na-capital-da-arabia-saudita/",
+"sub": "A Kingdom Centre Tower havia sido marcada como alvo pelos houthis, grupo rebelde do Iêmen; há ao menos 13 pessoas feridas",
+"hora": "09/12 03:51"
+},
 {
 "id": 704,
 "nota": 7,
