@@ -1,6 +1,24 @@
 {
-"atualizado": "09/12 14:33",
+"atualizado": "09/12 14:40",
 "alertas": [
+{
+"id": 44,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Receita diz ao STF que adiamento da reforma tem impacto de R$ 65,5 bi na arrecadação",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/receita-diz-ao-stf-que-adiamento-da-reforma-tem-impacto-de-r-655-bi-na-arrecadacao.shtml",
+"sub": "O adiamento da implementação da reforma tributária em 12 meses tem impacto de R$ 65,5 bilhões na arrecadação, segundo cálculos atualizados entregues pela Receita Federal ao ministro do STF (Supremo Tribunal Federal) Dias Toffoli. Leia mais (12/09/2026 - 14h35)",
+"hora": "09/12 14:35"
+},
+{
+"id": 45,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Congresso abre mão de calendário, mas livra emendas de congelamento para cumprir centro da meta",
+"link": "https://www.estadao.com.br/economia/congresso-abre-mao-de-calendario-mas-livra-emendas-de-congelamento-para-cumprir-centro-da-meta/",
+"sub": "Congresso discute salvaguardas para emendas e cumprimento da meta fiscal.",
+"hora": "09/12 14:29"
+},
 {
 "id": 43,
 "nota": 8,
