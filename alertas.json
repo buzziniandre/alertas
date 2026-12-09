@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 17:27",
+"atualizado": "09/12 17:29",
 "alertas": [
+{
+"id": 92,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Comissão aprova texto-base da lei de diretrizes orçamentárias de 2027 que protege emendas de cortes extras",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/comissao-aprova-texto-base-da-lei-de-diretrizes-orcamentarias-de-2027-que-protege-emendas-de-cortes-extras.ghtml",
+"sub": "A Comissão Mista de Orçamento (CMO) aprovou nesta quarta-feira o texto-base do projeto da Lei de Diretrizes Orçamentárias (LDO) de 2027, que traz as regras para o Orçamento do ano que vem. O texto protege as emendas parlamentares individuais e de bancada estadual de bloqueios extras feitos para cump",
+"hora": "09/12 17:25"
+},
 {
 "id": 91,
 "nota": 7,
