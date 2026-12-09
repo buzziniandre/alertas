@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 23:42",
+"atualizado": "08/12 23:48",
 "alertas": [
+{
+"id": 696,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Alcolumbre coloca ajuste fiscal como prioridade na pauta do Senado nesta quarta-feira",
+"link": "https://valor.globo.com/politica/noticia/2026/12/08/alcolumbre-coloca-ajuste-fiscal-como-prioridade-na-pauta-do-senado-nesta-quarta-feira.ghtml",
+"sub": "As negociações sobre o novo pacote de ajuste fiscal do governo se estendem até tarde na noite desta terça-feira (8) no Congresso Nacional. Às 23h, o presidente do Senado Federal, Davi Alcolumbre (União-AP), ainda se reunia com o governo para tratar de ajustes nos textos. Ao deixar a Casa, Alcolumbre",
+"hora": "08/12 23:43"
+},
 {
 "id": 695,
 "nota": 7,
