@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 18:29",
+"atualizado": "09/12 18:33",
 "alertas": [
 {
 "id": 123,
@@ -9,6 +9,15 @@
 "link": "https://www.cnnbrasil.com.br/politica/pl-do-ajuste-relator-inclui-imposto-do-pecado-e-tira-tributacao-do-agro/",
 "sub": "Relator do PL do ajuste inclui imposto do pecado e retira tributação do agro, mexendo no fiscal.",
 "hora": "09/12 18:29"
+},
+{
+"id": 124,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Relator retira taxação do agro e troca IOF por Imposto de Renda de 5% em LCI e LCA",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/relator-retira-taxacao-do-agro-e-troca-iof-por-imposto-de-renda-de-5percent-em-lci-e-lca.ghtml",
+"sub": "O relator do projeto de lei que aumenta impostos no pacote fiscal, deputado Cláudio Cajado (PP-BA), retirou do texto a inclusão da renda agrícola no imposto mínimo cobrado das altas rendas. O parecer apresentado nesta quarta-feira também cria um Imposto de Renda de 5% sobre os rendimentos de quatro",
+"hora": "09/12 18:26"
 },
 {
 "id": 121,
