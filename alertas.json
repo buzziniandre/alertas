@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 18:11",
+"atualizado": "09/12 18:16",
 "alertas": [
+{
+"id": 116,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "CMO aprova texto-base da LDO de 2027 e deixa destaques para quinta",
+"link": "https://www.metropoles.com/brasil/cmo-aprova-texto-base-da-ldo-de-2027-e-deixa-destaques-para-quinta",
+"sub": "Relatório de Eduardo Gomes (PL-TO) mantém meta de superávit de R$ 73,2 bilhões. Texto ainda precisa passar pelo plenário do Congresso",
+"hora": "09/12 18:09"
+},
 {
 "id": 113,
 "nota": 8,
