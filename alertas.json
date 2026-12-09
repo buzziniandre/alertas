@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 09:55",
+"atualizado": "09/12 10:02",
 "alertas": [
+{
+"id": 759,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "UE não aprova retomada de importações de frango brasileiro",
+"link": "https://www.poder360.com.br/poder-internacional/ue-nao-aprova-retomada-de-importacoes-de-frango-brasileiro/",
+"sub": "Bloco europeu não atinge maioria qualificada para decidir e remete o caso para um comitê de recurso",
+"hora": "09/12 09:59"
+},
 {
 "id": 757,
 "nota": 7,
@@ -9,6 +18,15 @@
 "link": "https://www.cnnbrasil.com.br/politica/congresso-articula-limitar-alta-do-gasto-a-15-em-pec-do-ajuste-fiscal/",
 "sub": "Congresso articula limitar alta do gasto a 1,5% na PEC do ajuste fiscal.",
 "hora": "09/12 09:54"
+},
+{
+"id": 758,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Relator propõe reduzir para 10,5% alíquota do novo imposto sobre consumo do governo; comissão do Senado deve votar nesta quarta",
+"link": "https://g1.globo.com/economia/noticia/2026/12/09/relator-propoe-reduzir-para-105percent-aliquota-do-novo-imposto-sobre-consumo-do-governo-comissao-do-senado-deve-votar-nesta-quarta.ghtml",
+"sub": "O senador Eduardo Braga (MDB-AM), relator da alíquota de referência da Contribuição sobre Bens e Serviços (CBS) na Comissão de Assuntos Econômicos (CAE) do Senado, informou nesta quarta-feira (9) que vai propor que a alíquota do futuro imposto sobre consumo do governo federal seja de 10,5% a partir",
+"hora": "09/12 09:51"
 },
 {
 "id": 755,
