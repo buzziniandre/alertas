@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 15:36",
+"atualizado": "09/12 15:38",
 "alertas": [
+{
+"id": 57,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Relator da LDO de 2027 propõe proibir congelamento de pagamento de emendas pelo governo",
+"link": "https://g1.globo.com/politica/noticia/2026/12/09/relator-da-ldo-de-2027-propoe-proibir-congelamento-de-pagamento-de-emendas-pelo-governo.ghtml",
+"sub": "O relator da Lei de Diretrizes Orçamentária (LDO), senador Eduardo Gomes (PL-TO), propôs em seu parecer proibir o governo de congelar temporariamente gastos com emendas de bancada e individuais em 2027. Segundo o texto, o contingenciamento poderia atingir somente as despesas do Poder Executivo. A me",
+"hora": "09/12 15:35"
+},
 {
 "id": 55,
 "nota": 8,
