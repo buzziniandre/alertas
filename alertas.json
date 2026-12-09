@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 19:35",
+"atualizado": "09/12 19:38",
 "alertas": [
 {
 "id": 169,
@@ -9,6 +9,15 @@
 "link": "https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-relator-de-taxacao-das-big-techs-legaliza-cigarro-eletronico-e-retira-ir-sobre-alta-renda-do-agronegocio.ghtml",
 "sub": "Manchete atualizada (antes: “Ajuste fiscal: relator de taxação das big techs legaliza cigarro eletrônico e retira IR sobre alta renda do agronegócio”). O deputado Cláudio Cajado (PP-BA), relator do projeto que taxa as big techs na Câmara dos Deputados, propôs legalizar os cigarros eletrônicos no Bra",
 "hora": "09/12 19:35"
+},
+{
+"id": 171,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Governo reage à UE e avalia adotar medidas em defesa da reciprocidade por conta de carne de frango",
+"link": "https://www.estadao.com.br/economia/governo-reage-a-ue-e-avalia-adotar-medidas-em-defesa-da-reciprocidade-por-conta-de-carne-de-frango/",
+"sub": "Governo avalia medidas de reciprocidade comercial contra UE no frango, gerando impacto setorial cambial.",
+"hora": "09/12 19:34"
 },
 {
 "id": 168,
@@ -63,6 +72,15 @@
 "link": "https://www.cnnbrasil.com.br/politica/senado-aprova-aliquota-de-105-para-cbs-em-2027-texto-vai-a-promulgacao/",
 "sub": "Senado aprova alíquota de 10,5% para CBS em 2027, indo para promulgação.",
 "hora": "09/12 19:24"
+},
+{
+"id": 170,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Relator libera produção de vapes para exportação em projeto de ajuste que taxa bancos e big techs",
+"link": "https://www.estadao.com.br/economia/relator-libera-producao-de-vapes-para-exportacao-em-projeto-que-taxa-bancos-e-big-techs/",
+"sub": "Relator libera vapes para exportação no pacote fiscal que taxa bancos e big techs.",
+"hora": "09/12 19:23"
 },
 {
 "id": 164,
