@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 16:47",
+"atualizado": "09/12 16:51",
 "alertas": [
 {
 "id": 74,
@@ -45,6 +45,15 @@
 "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/09/deputados-aprovam-teto-que-limitara-gastos-do-governo-cleitinho.ghtm",
 "sub": "A ALMG (Assembleia Legislativa de Minas Gerais) aprovou hoje (9) o teto de gastos que, se sancionado, limitará o crescimento das despesas a partir do próximo governo, de Cleitinho Azevedo (Republicanos-MG).",
 "hora": "09/12 16:33"
+},
+{
+"id": 75,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Taxação retirará R$ 2 bi de motoristas e entregadores, diz entidade que reúne Uber e iFood",
+"link": "https://www.estadao.com.br/politica/coluna-do-estadao/taxacao-retirara-r-2-bi-de-motoristas-e-entregadores-diz-entidade-que-reune-uber-e-ifood/",
+"sub": "Estudo aponta impacto de R$ 2 bi sobre motoristas e entregadores em projeto de taxação.",
+"hora": "09/12 16:31"
 },
 {
 "id": 68,
