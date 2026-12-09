@@ -1,15 +1,6 @@
 {
-"atualizado": "09/12 19:59",
+"atualizado": "09/12 20:01",
 "alertas": [
-{
-"id": 178,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Ajuste fiscal: relator propõe liberar vapes e arrecadar até R$ 13,7 bi",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/ajuste-fiscal-relator-propoe-liberar-vapes-e-arrecadar-ate-r-13-7-bi",
-"sub": "Cláudio Cajado (PP-BA) incluiu medida para compensar a retirada da taxação do agro; comercialização de cigarros eletrônicos é proibida pela Anvisa",
-"hora": "09/12 19:57"
-},
 {
 "id": 177,
 "nota": 7,
@@ -29,12 +20,39 @@
 "hora": "09/12 19:51"
 },
 {
+"id": 178,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Incluída por relator em proposta de ajuste fiscal, liberação de cigarro eletrônico contraria evidências de males à saúde",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/incluida-por-relator-em-proposta-de-ajuste-fiscal-liberacao-de-cigarro-eletronico-contraria-evidencias-de-males-a-saude.ghtml",
+"sub": "Pesquisas internacionais mostram que, embora os vapes não contenham todos os produtos químicos perigosos dos cigarros, eles trazem seus próprios riscos. São considerados pelos cientistas tão tão ou mais viciantes que os produtos convencionais, com maior vulnerabilidade para os jovens, cujos cérebros",
+"hora": "09/12 19:50"
+},
+{
+"id": 180,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Lula vê em Rafael Fonteles nome para dar novo impulso à Educação e ampliar escolas em tempo integral",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/09/lula-ve-em-rafael-fonteles-nome-para-dar-novo-impulso-a-educacao-e-ampliar-escolas-em-tempo-integral.ghtml",
+"sub": "Após ser preterido na disputa pelo Ministério da Fazenda, o governador do Piauí, Rafael Fonteles (PT), voltou a ganhar espaço nas conversas sobre a montagem do próximo governo de Luiz Inácio Lula da Silva (PT). Desta vez, Fonteles é considerado favorito para comandar o Ministério da Educação (MEC),",
+"hora": "09/12 19:49"
+},
+{
 "id": 176,
 "nota": 7,
 "fonte": "Metrópoles",
 "titulo": "Após pressão, relator do ajuste recua parcialmente sobre liberação de vapes",
 "link": "https://www.metropoles.com/brasil/apos-pressao-relator-do-ajuste-recua-parcialmente-sobre-liberacao-de-vapes",
 "sub": "Cláudio Cajado apresentou quatro pareceres sobre o ajuste fiscal; última versão dá 60 dias para o governo regulamentar cigarros eletrônicos",
+"hora": "09/12 19:49"
+},
+{
+"id": 179,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Ajuste fiscal: Câmara discute projeto que eleva receitas",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/ajuste-fiscal-camara-discute-projeto-que-eleva-receitas.ghtml",
+"sub": "A Câmara começou a analisar, na noite desta quarta-feira, o projeto de lei que aumenta impostos no pacote fiscal. O relator, deputado Cláudio Cajado (PP-BA), retirou do texto a inclusão da renda agrícola no imposto mínimo cobrado das altas rendas. O parecer apresentado nesta quarta-feira também cria",
 "hora": "09/12 19:49"
 },
 {
