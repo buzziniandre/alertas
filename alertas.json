@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 18:24",
+"atualizado": "09/12 18:27",
 "alertas": [
 {
 "id": 121,
@@ -9,6 +9,15 @@
 "link": "https://sbtnews.sbt.com.br/noticia/politica/governo-quer-aprovar-projeto-de-supersalarios-ainda-neste-ano",
 "sub": "Regulamentação dos salários acima do teto no funcionalismo público estava prevista no primeiro pacote de ajuste fiscal; prazo iria até 5 de março",
 "hora": "09/12 18:22"
+},
+{
+"id": 122,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Relator da Cide digital, Cajado mantém alíquota de 5% sobre big techs, retira produtores rurais e prevê receitas de até R$ 31 bi",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/relator-da-cide-digital-cajado-mantm-alquota-de-5-pontos-percentuais-sobre-big-techs-retira-produtores-rurais-e-prev-receitas-de-at-r-31-bi.ghtml",
+"sub": "O deputado Cláudio Cajado (PP-BA), relator do projeto de lei (PL) que prevê a criação de uma Contribuição de Intervenção no Domínio Econômico (Cide) digital, divulgou o parecer que deve ser levado à votação na Câmara ainda hoje. O relator manteve a alíquota de 5% a ser cobrada sobre as big techs e a",
+"hora": "09/12 18:20"
 },
 {
 "id": 118,
