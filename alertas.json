@@ -1,6 +1,33 @@
 {
-"atualizado": "09/12 03:52",
+"atualizado": "09/12 04:04",
 "alertas": [
+{
+"id": 709,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Brasil anuncia primeira emissão de títulos da dívida pública na China",
+"link": "https://www.cnnbrasil.com.br/economia/money/mercado/brasil-anuncia-primeira-emissao-de-titulos-da-divida-publica-na-china/",
+"sub": "Brasil anuncia emissao inédita de titulos da divida publica no mercado chines, criando novo canal de captacao externa.",
+"hora": "09/12 04:03"
+},
+{
+"id": 707,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Governo Lula negocia reforço em PEC para cortar despesas, e Congresso quer reduzir trava a 1,5%",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-negocia-reforco-em-pec-para-cortar-despesas-e-congresso-quer-reduzir-trava-a-15.shtml",
+"sub": "O governo de Luiz Inácio Lula da Silva (PT) negocia com lideranças do Congresso Nacional um reforço na PEC (proposta de emenda à Constituição) de ajuste das contas públicas , que pode ser votada no senado nesta quarta-feira (9). Leia mais (12/09/2026 - 04h00)",
+"hora": "09/12 04:00"
+},
+{
+"id": 708,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Contribuição de big techs pode encarecer streaming, delivery e Uber, dizem entidades",
+"link": "https://c-level.folha.uol.com.br/negocios/2026/12/contribuicao-de-big-techs-pode-encarecer-streaming-delivery-e-uber-dizem-entidades.shtml",
+"sub": "A criação de uma Cide (Contribuição de Intervenção no Domínio Econômico) pelo novo pacote de medidas fiscais a ser cobrada das big techs tende a ser repassada ao consumidor por meio de aumentos de preços de serviços como streaming, transporte por aplicativo e delivery, segundo entidades desses setor",
+"hora": "09/12 04:00"
+},
 {
 "id": 706,
 "nota": 7,
