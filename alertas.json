@@ -1,14 +1,32 @@
 {
-"atualizado": "09/12 13:51",
+"atualizado": "09/12 13:55",
 "alertas": [
 {
-"id": 33,
+"id": 37,
 "nota": 7,
+"fonte": "PlatôBR",
+"titulo": "O recado de Hugo Motta antes da votação do PL do ajuste fiscal",
+"link": "https://platobr.com.br/o-recado-de-hugo-motta-antes-da-votacao-do-pl-do-ajuste-fiscal",
+"sub": "O presidente da Câmara, Hugo Motta (Republicanos-PB), defendeu nesta quarta-feira, 9, a aprovação, na véspera, do regime de urgência para votação do projeto de lei que compõe o segundo pacote de ajuste fiscal do governo Lula (PT). A proposta, de autoria do deputado Paulo Pimenta (PT-RS), pode ser vo",
+"hora": "09/12 13:56"
+},
+{
+"id": 35,
+"nota": 8,
 "fonte": "Estadão",
-"titulo": "Fazenda e relator no Senado fecham acordo para fixar alíquota de referência da CBS em 10,5%",
+"titulo": "Comissão no Senado aprova alíquota de referência da CBS em 10,5%; texto vai ao plenário",
 "link": "https://www.estadao.com.br/economia/senado-fazenda-acordo-aliquota-referencia-cbs/",
-"sub": "Manchete atualizada (antes: “Comissão no Senado aprova alíquota de referência da CBS em 10,5%; texto vai ao plenário”).",
-"hora": "09/12 13:51"
+"sub": "Manchete atualizada (antes: “Fazenda e relator no Senado fecham acordo para fixar alíquota de referência da CBS em 10,5%”).",
+"hora": "09/12 13:55"
+},
+{
+"id": 36,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Trabuco entra em campo nas negociações pela aprovação do pacote fiscal",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-entra-em-campo-nas-negociacoes-pela-aprovacao-do-pacote-fiscal.shtml",
+"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco , entrou em campo nas negociações políticas do segundo pacote de medidas fiscais. Leia mais (12/09/2026 - 13h53)",
+"hora": "09/12 13:53"
 },
 {
 "id": 34,
