@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 15:56",
+"atualizado": "09/12 16:03",
 "alertas": [
+{
+"id": 27,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Por que Moro poderá nomear a própria esposa para comandar secretaria no PR",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/09/por-que-moro-conseguiu-nomear-esposa-para-secretaria-no-pr.ghtm",
+"sub": "Sergio Moro (PL), governador eleito do Paraná, anunciou que a deputada federal Rosangela Moro (PL), sua esposa, vai comandar a futura Secretaria de Estado das Políticas Sociais Integradas a partir de 2027. A legislação permite a indicação de cônjuges e familiares a cargos políticos em certos casos.",
+"hora": "09/12 16:01"
+},
 {
 "id": 60,
 "nota": 7,
