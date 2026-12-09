@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 12:05",
+"atualizado": "09/12 12:10",
 "alertas": [
 {
 "id": 7,
@@ -9,6 +9,24 @@
 "link": "https://www.poder360.com.br/poder-congresso/governo-lula-aceita-discutir-limite-de-18-para-despesas/",
 "sub": "Líder no Congresso diz que Executivo pode negociar redução para 1,5% no pacote fiscal, preservando programas sociais",
 "hora": "09/12 12:04"
+},
+{
+"id": 10,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Parlamentares alertam sobre resistência à nova fase do ajuste fiscal, e Planalto negocia liberação de R$ 10 milhões em verbas extra para deputados",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/parlamentares-alertam-sobre-resistencia-a-nova-fase-do-ajuste-fiscal-e-planalto-negocia-liberacao-de-r-10-milhoes-em-verbas-extra-para-deputados.ghtml",
+"sub": "Parlamentares de partidos da base de Luiz Inácio Lula da Silva (PT) têm alertado governistas sobre a resistência de deputados e senadores para aprovar o novo pacote de ajuste fiscal que está em discussão nesta semana. Sete congressistas, entre deputados e líderes, dizem que o Palácio do Planalto sin",
+"hora": "09/12 12:04"
+},
+{
+"id": 9,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Ajuste fiscal: acordo entre governo e Congresso preserva emendas individuais e de comissão e concentra corte nas de bancada",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/ajuste-fiscal-acordo-entre-governo-e-congresso-preserva-emendas-individuais-e-de-comissao-e-concentra-corte-nas-de-bancada.ghtml",
+"sub": "Diante da resistência de parlamentares ao novo pacote de ajuste fiscal, o governo do presidente Luiz Inácio Lula da Silva (PT) cedeu à pressão do Congresso e concordou em restringir o corte nas emendas parlamentares. Segundo aliados dos presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senad",
+"hora": "09/12 12:03"
 },
 {
 "id": 8,
