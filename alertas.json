@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 16:38",
+"atualizado": "09/12 16:40",
 "alertas": [
 {
 "id": 71,
@@ -9,6 +9,15 @@
 "link": "https://www.metropoles.com/colunas/milena-teixeira/lula-chama-fonteles-rui-camilo-benedita-e-gleisi-para-fechar-ministerios",
 "sub": "Manchete atualizada (antes: “Lula chama Fonteles, Rui, Camilo e Benedita para conversas no Alvorada”). Lula chamou nomes como Rui Costa, Camilo Santana, Gleisi, Rafael Fonteles, Jack Rocha e Benedita da Silva para conversas no Alvorada",
 "hora": "09/12 16:38"
+},
+{
+"id": 72,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Relator da LDO blinda despesas de agências reguladoras das regras de contingenciamento",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/relator-da-ldo-blinda-despesas-de-agncias-reguladoras-das-regras-de-contingenciamento.ghtml",
+"sub": "O relator do Projeto de Lei de Diretrizes Orçamentárias (PLDO), senador Eduardo Gomes (PL-TO), incluiu no seu parecer as despesas de agências reguladoras, da Embrapa e da defesa agropecuária entre os gastos ressalvados do contingenciamento. A expectativa é que o texto seja aprovado nesta quarta-feir",
+"hora": "09/12 16:33"
 },
 {
 "id": 70,
