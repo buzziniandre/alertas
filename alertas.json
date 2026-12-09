@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 19:26",
+"atualizado": "09/12 19:29",
 "alertas": [
 {
 "id": 162,
@@ -8,6 +8,15 @@
 "titulo": "Comissão aprova lei de diretrizes orçamentárias de 2027 que protege emendas de cortes extras",
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/09/comissao-aprova-texto-base-da-lei-de-diretrizes-orcamentarias-de-2027-que-protege-emendas-de-cortes-extras.ghtml",
 "sub": "Manchete atualizada (antes: “Comissão aprova Lei de Diretrizes Orçamentárias após relator recuar da blindagem de emendas parlamentares”). A Comissão Mista de Orçamento (CMO) aprovou nesta quarta-feira o projeto da Lei de Diretrizes Orçamentárias (LDO) de 2027, que traz as regras para o Orçamento do ",
+"hora": "09/12 19:26"
+},
+{
+"id": 163,
+"nota": 8,
+"fonte": "SBT News",
+"titulo": "Reforma Tributária: Senado aprova alíquota de 10,5% para o CBS",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/reforma-tributaria-senado-aprova-aliquota-de-10-5-para-o-cbs",
+"sub": "Alíquota de referência do novo imposto ficou 0,8 pontos percentuais abaixo do calculado pelo TCU, após acordo com a Fazenda",
 "hora": "09/12 19:26"
 },
 {
@@ -27,6 +36,15 @@
 "link": "https://www.cnnbrasil.com.br/politica/senado-aprova-aliquota-de-105-para-cbs-em-2027-texto-vai-a-promulgacao/",
 "sub": "Senado aprova alíquota de 10,5% para CBS em 2027, indo para promulgação.",
 "hora": "09/12 19:24"
+},
+{
+"id": 164,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Relator libera vapes em proposta de ajuste fiscal",
+"link": "https://cbn.globo.com/economia/noticia/2026/12/09/relator-libera-vapes-em-proposta-de-ajuste-fiscal.ghtml",
+"sub": "O deputado Cláudio Cajado (PP-BA), relator do projeto que compõe o pacote de ajuste fiscal, acrescentou ao texto que veio do governo a autorização para exportar e comercializar produtos à base de nicotina, incluindo os vapes. Os cigarros eletrônicos não são autorizados pela Anvisa. A medida é uma fo",
+"hora": "09/12 19:22"
 },
 {
 "id": 161,
