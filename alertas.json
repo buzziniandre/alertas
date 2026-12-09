@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 12:53",
+"atualizado": "09/12 13:20",
 "alertas": [
+{
+"id": 17,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Relator mantém alta de impostos do pacote fiscal e estuda fixar em lei IOF sobre LCA e LCI",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/relator-mantem-alta-de-impostos-do-pacote-fiscal-e-estuda-fixar-em-lei-iof-sobre-lca-e-lci.ghtml",
+"sub": "O relator do projeto de lei que integra o pacote fiscal do governo na Câmara dos Deputados, Cláudio Cajado (PP-BA), sinalizou a aliados que deve manter no parecer as medidas de aumento de impostos. Ele estuda ainda fixar em lei uma alíquota de 10% de Imposto sobre Operações Financeiras (IOF) sobre o",
+"hora": "09/12 13:11"
+},
 {
 "id": 16,
 "nota": 8,
