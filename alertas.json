@@ -1,6 +1,24 @@
 {
-"atualizado": "09/12 13:37",
+"atualizado": "09/12 13:39",
 "alertas": [
+{
+"id": 27,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Fazenda e relator no Senado fecham acordo para fixar alíquota de referência da CBS em 10,5%",
+"link": "https://www.estadao.com.br/economia/senado-fazenda-acordo-aliquota-referencia-cbs/",
+"sub": "Manchete atualizada (antes: “Comissão no Senado aprova alíquota de referência da CBS em 10,5%; texto vai ao plenário”).",
+"hora": "09/12 13:39"
+},
+{
+"id": 26,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Comissão do Senado aprova relatório que fixa CBS em 10,5% para 2027",
+"link": "https://www.metropoles.com/brasil/comissao-do-senado-aprova-relatorio-que-fixa-cbs-em-105-para-2027",
+"sub": "Parecer de Eduardo Braga reduz percentual calculado pelo TCU e altera premissas da reforma tributária para o próximo ano",
+"hora": "09/12 13:34"
+},
 {
 "id": 25,
 "nota": 7,
