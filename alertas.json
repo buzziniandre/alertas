@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 09:24",
+"atualizado": "09/12 09:30",
 "alertas": [
+{
+"id": 753,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "UE adia decisão sobre embargo ao frango brasileiro para 2027",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/ue-adia-decisao-sobre-embargo-ao-frango-brasileiro-para-2027",
+"sub": "Impasse prolonga restrições a um mercado que movimentou US$ 763 mi em exportações brasileiras de frango em 2025",
+"hora": "09/12 09:26"
+},
 {
 "id": 752,
 "nota": 7,
