@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 06:23",
+"atualizado": "09/12 06:55",
 "alertas": [
+{
+"id": 731,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Novo pacote fiscal do governo Lula deve ser votado por Câmara e Senado nesta quarta-feira (9)",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/09/novo-pacote-fiscal-do-lula-4-deve-ser-votado-por-camara-e-senado-nesta-quarta-feira-9.ghtml",
+"sub": "A Câmara e o Senado devem começar a votar nesta quarta-feira (09) o novo pacote de ajuste fiscal do governo Lula. Os deputados aprovaram a urgência do projeto que aumenta a arrecadação, o que acelera a tramitação da proposta. O texto prevê a taxação das big techs; o aumento da tributação para bancos",
+"hora": "09/12 06:46"
+},
 {
 "id": 730,
 "nota": 7,
