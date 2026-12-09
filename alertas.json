@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 05:41",
+"atualizado": "09/12 05:47",
 "alertas": [
+{
+"id": 723,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Moretti fala em alta anual de gastos acima da inflação de 1,5% até 2030",
+"link": "https://www.poder360.com.br/poder-governo/moretti-fala-em-alta-anual-de-gastos-acima-da-inflacao-de-15-ate-2030/",
+"sub": "Ministro do Planejamento estima economia de R$ 100 bilhões em 4 anos e condiciona investimentos à abertura de espaço fiscal",
+"hora": "09/12 05:43"
+},
 {
 "id": 722,
 "nota": 7,
