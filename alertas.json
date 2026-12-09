@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 19:51",
+"atualizado": "09/12 19:53",
 "alertas": [
+{
+"id": 177,
+"nota": 7,
+"fonte": "PlatôBR",
+"titulo": "A ofensiva da CNC no Congresso para evitar o fechamento de unidades do Sesc e do Senac",
+"link": "https://platobr.com.br/a-ofensiva-da-cnc-no-congresso-para-evitar-o-fechamento-de-unidades-do-sesc-e-do-senac",
+"sub": "Em meio à articulação do governo Lula (PT) para aprovar o novo pacote de ajuste fiscal no Congresso Nacional, a Confederação Nacional do Comércio de Bens, Serviços e Turismo ( CNC ) declarou ser contra um dispositivo incluído no substitutivo apresentado pelo deputado federal Claudio Cajado (PP-BA).",
+"hora": "09/12 19:52"
+},
 {
 "id": 174,
 "nota": 8,
@@ -9,6 +18,15 @@
 "link": "https://www.cnnbrasil.com.br/blogs/jussara-soares/politica/lula-prepara-anuncio-de-ministros-do-pt-veja-nomes/",
 "sub": "Anúncio iminente de ministros do PT pelo presidente Lula sinaliza composição da equipe do novo mandato.",
 "hora": "09/12 19:51"
+},
+{
+"id": 176,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Após pressão, relator do ajuste recua parcialmente sobre liberação de vapes",
+"link": "https://www.metropoles.com/brasil/apos-pressao-relator-do-ajuste-recua-parcialmente-sobre-liberacao-de-vapes",
+"sub": "Cláudio Cajado apresentou quatro pareceres sobre o ajuste fiscal; última versão dá 60 dias para o governo regulamentar cigarros eletrônicos",
+"hora": "09/12 19:49"
 },
 {
 "id": 172,
@@ -386,6 +404,15 @@
 "titulo": "Relator do ajuste mantém taxação a bancos e big techs, mas poupa agro",
 "link": "https://sbtnews.sbt.com.br/noticia/politica/relator-do-ajuste-mantem-taxacao-a-bancos-e-big-techs-mas-poupa-agro",
 "sub": "Deputado Cláudio Cajado (PP-BA) apresentou relatório de projeto de ajuste fiscal que prevê aumentar arrecadação do governo em R$ 31 bilhões para 2027",
+"hora": "09/12 18:34"
+},
+{
+"id": 175,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "PL Fiscal: estabelecemos 5% de IR sobre LCIs, CRIs, LCAs e CRAs, diz relator",
+"link": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/09/pl-fiscal-estabelecemos-5-de-ir-sobre-lcis-cris-lcas-e-cras-diz-cajado.htm",
+"sub": "O deputado federal Cláudio Cajado (PP-BA), relator do projeto de lei do ajuste fiscal, acrescentou no texto a cobrança de 5% de Imposto de Renda sobre os rendimentos de quatro títulos atualmente isentos para as pessoas físicas: Letra de Crédito Imobiliário (LCI), Certificado de Recebíveis Imobiliári",
 "hora": "09/12 18:34"
 },
 {
