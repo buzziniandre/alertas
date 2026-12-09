@@ -1,6 +1,42 @@
 {
-"atualizado": "09/12 10:08",
+"atualizado": "09/12 10:14",
 "alertas": [
+{
+"id": 764,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Atender ao mercado seria estelionato eleitoral, diz relator do ajuste fiscal na Câmara",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/09/cajado-atender-ao-mercado-seria-estelionato-eleitoral-de-lula.ghtm",
+"sub": "Relator do projeto de ajuste fiscal na Câmara, o deputado Cláudio Cajado (PP-BA) disse hoje (9) que o presidente Luiz Inácio Lula da Silva (PT) cometeria estelionato eleitoral se atendesse ao que o mercado deseja. A declaração foi dada à GloboNews.",
+"hora": "09/12 10:08"
+},
+{
+"id": 761,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Nome de Marcio Elias ganha força pra Defesa, mas Lula ainda não decidiu",
+"link": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/09/nome-de-marcio-elias-ganha-forca-pra-defesa-mas-lula-ainda-nao-decidiu.htm",
+"sub": "O presidente Lula (PT) ainda não bateu o martelo, mas o nome do ministro Márcio Elias Rosa, atualmente à frente do Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), para ser o sucessor de José Múcio no Ministério da Defesa é tratado como uma possibilidade, confirmaram fontes ofic",
+"hora": "09/12 10:07"
+},
+{
+"id": 763,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Câmara aprova urgência para Cide sobre big techs",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/camara-aprova-urgencia-para-cide-sobre-big-techs.ghtml",
+"sub": "A Câmara dos Deputados aprovou o regime de urgência para o projeto de lei (PL), por 318 a 153 votos, do governo que prevê a criação de uma Contribuição de Intervenção no Domínio Econômico (Cide), com alíquota de 5%, sobre o faturamento das big techs. A expectativa é que a proposta seja analisada dir",
+"hora": "09/12 10:07"
+},
+{
+"id": 762,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "UE mantém suspensão da importação de carne de aves do Brasil",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/09/ue-mantem-suspensao-da-importacao-de-carne-de-aves-do-brasil.htm",
+"sub": "As importações de carne de aves brasileiras continuam suspensas na União Europeia (UE), já que o bloco dos 27 países não deu aval nesta quarta-feira (9) para a retomada do comércio.",
+"hora": "09/12 10:06"
+},
 {
 "id": 760,
 "nota": 7,
