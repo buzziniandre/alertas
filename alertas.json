@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 18:09",
+"atualizado": "09/12 18:11",
 "alertas": [
 {
 "id": 113,
@@ -9,6 +9,15 @@
 "link": "https://www.estadao.com.br/economia/congresso-abre-mao-de-calendario-mas-livra-emendas-de-congelamento-para-cumprir-centro-da-meta/",
 "sub": "Manchete atualizada (antes: “Congresso abre mão de calendário, mas livra emendas de congelamento para cumprir centro da meta”).",
 "hora": "09/12 18:05"
+},
+{
+"id": 115,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "CMO rejeita destaques e aprova projeto de Lei de Diretrizes Orçamentárias 2027",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/cmo-rejeita-destaques-e-aprova-projeto-de-lei-de-diretrizes-orcamentarias-2027.ghtml",
+"sub": "A Comissão Mista de Orçamento (CMO) do Congresso Nacional aprovou o Projeto de Lei de Diretrizes Orçamentárias (PLDO) de 2027. O relator da proposta, senador Eduardo Gomes (PL-TO), incluiu no seu parecer as despesas de agências reguladoras, da Embrapa e da defesa agropecuária entre os gastos ressalv",
+"hora": "09/12 18:04"
 },
 {
 "id": 107,
