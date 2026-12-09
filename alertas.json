@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 04:04",
+"atualizado": "09/12 04:11",
 "alertas": [
+{
+"id": 711,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Congresso deve avançar hoje com novo pacote de ajuste fiscal do governo",
+"link": "https://www.cnnbrasil.com.br/politica/congresso-deve-avancar-hoje-com-novo-pacote-de-ajuste-fiscal-do-governo/",
+"sub": "Congresso avança na votação do pacote de ajuste fiscal e PEC de corte de despesas.",
+"hora": "09/12 04:10"
+},
 {
 "id": 709,
 "nota": 7,
@@ -9,6 +18,15 @@
 "link": "https://www.cnnbrasil.com.br/economia/money/mercado/brasil-anuncia-primeira-emissao-de-titulos-da-divida-publica-na-china/",
 "sub": "Brasil anuncia emissao inédita de titulos da divida publica no mercado chines, criando novo canal de captacao externa.",
 "hora": "09/12 04:03"
+},
+{
+"id": 710,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "O que o Centrão quer incluir na PEC do ajuste fiscal",
+"link": "https://www.metropoles.com/brasil/o-que-o-centrao-quer-incluir-na-pec-do-ajuste-fiscal",
+"sub": "Parlamentares aceitaram corte de R$ 11 bilhões nas emendas, mas querem preservar indicações individuais e ampliar contribuição do Judiciário",
+"hora": "09/12 04:00"
 },
 {
 "id": 707,
@@ -26,6 +44,15 @@
 "titulo": "Contribuição de big techs pode encarecer streaming, delivery e Uber, dizem entidades",
 "link": "https://c-level.folha.uol.com.br/negocios/2026/12/contribuicao-de-big-techs-pode-encarecer-streaming-delivery-e-uber-dizem-entidades.shtml",
 "sub": "A criação de uma Cide (Contribuição de Intervenção no Domínio Econômico) pelo novo pacote de medidas fiscais a ser cobrada das big techs tende a ser repassada ao consumidor por meio de aumentos de preços de serviços como streaming, transporte por aplicativo e delivery, segundo entidades desses setor",
+"hora": "09/12 04:00"
+},
+{
+"id": 712,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Militares e indústria aprovam favorito de Lula para Defesa",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/militares-e-industria-aprovam-favorito-de-lula-para-defesa.shtml",
+"sub": "A cúpula militar e integrantes da indústria do setor bélico do país aprovaram a provável escolha de Márcio Elias Rosa para assumir o Ministério da Defesa do governo Lula 4. Atual titular do Desenvolvimento, ele é o favorito para a vaga e pode ser anunciado nos próximos dias. Leia mais (12/09/2026 -",
 "hora": "09/12 04:00"
 },
 {
