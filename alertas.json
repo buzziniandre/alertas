@@ -1,14 +1,23 @@
 {
-"atualizado": "09/12 13:46",
+"atualizado": "09/12 13:49",
 "alertas": [
 {
-"id": 32,
+"id": 34,
+"nota": 7,
+"fonte": "PlatôBR",
+"titulo": "O que Rui Costa quer com Minas e Energia?",
+"link": "https://platobr.com.br/o-que-rui-costa-quer-com-minas-e-energia",
+"sub": "O mercado de mineração aguarda, com alguma consternação, a confirmação ou não do nome de Rui Costa para o Ministério de Minas e Energia no quarto mandato de Lula. Representantes do setor dizem ser “estranho” o movimento de Rui para garantir a pasta.",
+"hora": "09/12 13:49"
+},
+{
+"id": 33,
 "nota": 7,
 "fonte": "Estadão",
 "titulo": "Fazenda e relator no Senado fecham acordo para fixar alíquota de referência da CBS em 10,5%",
 "link": "https://www.estadao.com.br/economia/senado-fazenda-acordo-aliquota-referencia-cbs/",
 "sub": "Manchete atualizada (antes: “Comissão no Senado aprova alíquota de referência da CBS em 10,5%; texto vai ao plenário”).",
-"hora": "09/12 13:46"
+"hora": "09/12 13:48"
 },
 {
 "id": 29,
