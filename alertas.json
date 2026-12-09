@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 20:55",
+"atualizado": "09/12 20:58",
 "alertas": [
 {
 "id": 202,
@@ -18,6 +18,24 @@
 "link": "https://www.metropoles.com/brasil/pec-do-ajuste-fiscal-relator-propoe-retomar-doacoes-eleitorais-de-empresas",
 "sub": "Medida foi sugerida por Alcolumbre como contrapartida ao corte de 30% no fundo eleitoral e dependerá do aumento da dívida pública",
 "hora": "09/12 20:53"
+},
+{
+"id": 204,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Gleisi vai assumir ministério do Bolsa Família, dizem aliados",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/09/gleisi-vai-assumir-ministerio-do-bolsa-familia-dizem-aliados.ghtml",
+"sub": "Cotada inicialmente para assumir a Secretaria de Comunicação Social (Secom) no novo mandato do presidente Luiz Inácio Lula da Silva, a ex-presidente do PT Gleisi Hoffmann foi escalada para comandar o Ministério do Desenvolvimento Social (MDS), pasta responsável pelo Bolsa Família, de acordo com alia",
+"hora": "09/12 20:51"
+},
+{
+"id": 203,
+"nota": 9,
+"fonte": "O Globo",
+"titulo": "PEC do ajuste trava gasto com servidores na inflação quando a dívida subir",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/pec-do-ajuste-trava-gasto-com-servidores-na-inflacao-quando-a-divida-subir.ghtml",
+"sub": "O relator da PEC do ajuste fiscal no Senado, Camilo Santana (PT-CE), incluiu no texto uma trava para os gastos com o funcionalismo federal. Pelo parecer divulgado nesta quarta-feira, sempre que a dívida pública crescer, a despesa com pessoal de cada Poder só poderá ser corrigida pela inflação do ano",
+"hora": "09/12 20:51"
 },
 {
 "id": 200,
