@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 14:13",
+"atualizado": "09/12 14:18",
 "alertas": [
+{
+"id": 41,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Governo vai prorrogar desoneração da gasolina até 31 de dezembro",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/09/governo-vai-prorrogar-desoneracao-da-gasolina-ate-31-de-dezembro.htm",
+"sub": "O governo vai prorrogar até 31 de dezembro a desoneração dos tributos federais sobre a gasolina, segundo apurou a coluna. A redução a zero dos tributos federais valeria somente até esta quarta-feira (9), mas será estendida até o fim deste ano, de acordo com uma fonte.",
+"hora": "09/12 14:15"
+},
 {
 "id": 38,
 "nota": 7,
@@ -8,6 +17,15 @@
 "titulo": "Comissão do Senado aprova reduzir alíquota da CBS para 10,5%",
 "link": "https://valor.globo.com/politica/noticia/2026/12/09/comissao-do-senado-aprova-aliquota-de-105percent-da-cbs-sem-alterar-meta-de-arrecadacao.ghtml",
 "sub": "Manchete atualizada (antes: “Comissão do Senado aprova alíquota de 10,5% da CBS sem alterar meta de arrecadação”). A Comissão de Assuntos Econômicos (CAE) do Senado aprovou nesta quarta-feira (9), em votação simbólica, a fixação da alíquota de referência da Contribuição sobre Bens e Serviços (CBS) e",
+"hora": "09/12 14:09"
+},
+{
+"id": 40,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Felipe Salto deixa cargo de economista-chefe da Warren para integrar equipe de transição na Fazenda",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/felipe-salto-sai-warren-para-integrar-transicao-fazenda.ghtml",
+"sub": "O economista Felipe Salto, então economista-chefe da Warren Investimentos desde 2023, se desligou da gestora para integrar a equipe de transição do Ministério da Fazenda. A pasta será chefiada por Luiz Carlos Trabuco, ex-presidente do Conselho de Administração do Bradesco, a partir do ano que vem. A",
 "hora": "09/12 14:09"
 },
 {
