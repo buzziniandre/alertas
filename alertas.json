@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 20:08",
+"atualizado": "09/12 20:10",
 "alertas": [
+{
+"id": 183,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Novo acordo faz corte das emendas parlamentares na PEC cair para R$ 5,7 bilhões, dizem fontes",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/novo-acordo-faz-corte-das-emendas-parlamentares-na-pec-cair-para-r-57-bilhoes-dizem-fontes.ghtml",
+"sub": "Um novo acordo para o avanço da proposta de emenda à Constituição (PEC) do ajuste fiscal no Senado prevê uma queda do corte das emendas parlamentares de 30% para 10%, o que representa uma queda do corte para R$ 5,7 bilhões no valor destes recursos, segundo apurou o Valor com pessoas a par das negoci",
+"hora": "09/12 20:05"
+},
 {
 "id": 182,
 "nota": 7,
