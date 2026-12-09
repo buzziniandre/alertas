@@ -1,14 +1,23 @@
 {
-"atualizado": "09/12 17:34",
+"atualizado": "09/12 17:36",
 "alertas": [
 {
-"id": 95,
+"id": 97,
 "nota": 7,
 "fonte": "G1",
-"titulo": "Relator de taxação das big techs deve retirar empresas de varejo digital do projeto",
+"titulo": "Relator na Câmara deve exluir empresas de varejo digital da taxação das big techs",
 "link": "https://g1.globo.com/politica/noticia/2026/12/09/relator-de-taxacao-das-big-techs-deve-retirar-empresas-de-varejo-do-projeto.ghtml",
-"sub": "Manchete atualizada (antes: “Relator na Câmara deve exluir empresas de varejo digital da taxação das big techs”). O relator da taxação de big techs na Câmara dos Deputados, Cláudio Cajado (PP-BA), deve alterar o texto para excluir do novo imposto as empresas de marketplace, ou seja, do varejo digita",
-"hora": "09/12 17:34"
+"sub": "Manchete atualizada (antes: “Relator de taxação das big techs deve retirar empresas de varejo digital do projeto”). O relator da taxação de big techs na Câmara dos Deputados, Cláudio Cajado (PP-BA), deve alterar o texto para excluir do novo imposto as empresas de marketplace, ou seja, do varejo digi",
+"hora": "09/12 17:36"
+},
+{
+"id": 96,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Comissão Mista de Orçamento aprova texto-base da Lei de Diretrizes Orçamentárias de 2027",
+"link": "https://g1.globo.com/politica/noticia/2026/12/09/comissao-mista-de-orcamento-aprova-texto-base-da-lei-de-diretrizes-orcamentarias-de-2027.ghtml",
+"sub": "Eduardo Gomes é senador pelo Tocantins Waldemir Barreto/Agência Senado A Comissão Mista de Orçamento do Congresso Nacional aprovou nesta quarta-feira (9) o texto-base da Lei de Diretrizes Orçamentárias (LDO) de 2027. Depois de propor que o governo ficasse proibido de congelar o pagamento de emendas,",
+"hora": "09/12 17:33"
 },
 {
 "id": 93,
