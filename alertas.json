@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 00:47",
+"atualizado": "09/12 02:31",
 "alertas": [
+{
+"id": 703,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Ajuste fiscal: Relator na Câmara diz que corte em emendas será de R$ 11 bi",
+"link": "https://www.cnnbrasil.com.br/politica/ajuste-fiscal-relator-na-camara-diz-que-corte-em-emendas-sera-de-r-11-bi/",
+"sub": "Relator confirma corte de R$ 11 bi em emendas no pacote fiscal, detalhando o acordo com o governo.",
+"hora": "09/12 02:31"
+},
 {
 "id": 702,
 "nota": 7,
