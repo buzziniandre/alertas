@@ -1,14 +1,14 @@
 {
-"atualizado": "09/12 17:56",
+"atualizado": "09/12 17:58",
 "alertas": [
 {
-"id": 108,
+"id": 110,
 "nota": 7,
 "fonte": "Estadão",
 "titulo": "Congresso abre mão de calendário, mas livra emendas de congelamento para cumprir centro da meta",
 "link": "https://www.estadao.com.br/economia/congresso-abre-mao-de-calendario-mas-livra-emendas-de-congelamento-para-cumprir-centro-da-meta/",
 "sub": "Manchete atualizada (antes: “LDO 2027: Relator recua e mantém congelamento de emendas, mas blinda fundo partidário”).",
-"hora": "09/12 17:56"
+"hora": "09/12 17:58"
 },
 {
 "id": 107,
@@ -27,6 +27,15 @@
 "link": "https://www.cnnbrasil.com.br/politica/emenda-para-retirar-educacao-de-ajuste-fiscal-ja-tem-apoio-de-42-senadores/",
 "sub": "Apoio de 42 senadores à emenda que retira educação do ajuste fiscal pressiona o lado de despesas.",
 "hora": "09/12 17:54"
+},
+{
+"id": 109,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Senado aprova alíquota de referência de 10,5% para novo imposto da reforma tributária",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/09/senado-aprova-aliquota-de-referencia-de-105percent-para-novo-imposto-da-reforma-tributaria.ghtml",
+"sub": "A Comissão de Assuntos Econômicos (CAE) do Senado aprovou, por unanimidade, a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), novo tributo federal criado pela reforma tributária. O percentual é inferior aos 11,3% recomendados pelo Tribunal de Contas da União (TCU). A",
+"hora": "09/12 17:49"
 },
 {
 "id": 105,
