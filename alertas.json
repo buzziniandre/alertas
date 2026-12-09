@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 15:38",
+"atualizado": "09/12 15:54",
 "alertas": [
+{
+"id": 58,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Trabuco participa de negociações com Congresso para aprovar pacote fiscal",
+"link": "https://veja.abril.com.br/economia/trabuco-participa-de-negociacoes-com-congresso-para-aprovar-pacote-fiscal/",
+"sub": "Futuro ministro da Fazenda se reuniu com lideranças do Legislativo e com relator do Orçamento em meio à discussão das medidas de ajuste das contas públicas",
+"hora": "09/12 15:51"
+},
 {
 "id": 57,
 "nota": 7,
