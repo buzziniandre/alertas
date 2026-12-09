@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 16:03",
+"atualizado": "09/12 16:09",
 "alertas": [
+{
+"id": 62,
+"nota": 8,
+"fonte": "Veja",
+"titulo": "Federal Reserve eleva juro em 0,25 ponto percentual nos Estados Unidos",
+"link": "https://veja.abril.com.br/economia/federal-reserve-eleva-juro-em-025-ponto-percentual/",
+"sub": "Os juros americanos saíram da faixa de 3,75% a 4% ao ano para 4% a 4,25% ao ano",
+"hora": "09/12 16:02"
+},
 {
 "id": 27,
 "nota": 7,
@@ -9,6 +18,15 @@
 "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/09/por-que-moro-conseguiu-nomear-esposa-para-secretaria-no-pr.ghtm",
 "sub": "Sergio Moro (PL), governador eleito do Paraná, anunciou que a deputada federal Rosangela Moro (PL), sua esposa, vai comandar a futura Secretaria de Estado das Políticas Sociais Integradas a partir de 2027. A legislação permite a indicação de cônjuges e familiares a cargos políticos em certos casos.",
 "hora": "09/12 16:01"
+},
+{
+"id": 61,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Fed sobe juros nos EUA, para faixa entre 4 e 4,25%. Entenda impacto no Brasil",
+"link": "https://oglobo.globo.com/economia/financas/noticia/2026/12/09/fed-sobe-juros-nos-eua-para-faixa-entre-4-e-425percent-entenda-impacto-no-brasil.ghtml",
+"sub": "O Federal Reserve (Fed, o banco central americano) decidiu pela alta na taxa básica de juros dos Estados Unidos em 0,25 ponto percentual, para a faixa entre 4% e 4,25%. Todos os doze diretores votaram pelo aumento. Ajuste fiscal: acordo entre governo e Congresso preserva emendas individuais e de com",
+"hora": "09/12 16:00"
 },
 {
 "id": 60,
