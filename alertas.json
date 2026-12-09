@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 00:06",
+"atualizado": "09/12 00:12",
 "alertas": [
+{
+"id": 698,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Congresso e governo fecham acordo por corte de R$ 10,8 bi em emendas",
+"link": "https://www.poder360.com.br/poder-congresso/congresso-e-governo-fecham-acordo-por-corte-de-r-108-bi-em-emendas/",
+"sub": "Acerto entre cúpula do Legislativo e equipe econômica representa recuo em relação à proposta original, que era de reduzir repasses em R$ 17,2 bi",
+"hora": "09/12 00:06"
+},
 {
 "id": 697,
 "nota": 8,
@@ -8,6 +17,15 @@
 "titulo": "Ajuste fiscal: Alcolumbre diz desejar que PEC seja 1º item da pauta na 4ª",
 "link": "https://www.metropoles.com/brasil/ajuste-fiscal-alcolumbre-diz-desejar-que-pec-seja-1o-item-da-pauta-na-4a",
 "sub": "Davi Alcolumbre espera iniciar sessão às 16h com análise da proposta. Percentual e formato dos cortes nas emendas ainda são negociados",
+"hora": "09/12 00:02"
+},
+{
+"id": 699,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Câmara e Senado devem votar pacote de ajuste fiscal nesta quarta",
+"link": "https://g1.globo.com/politica/noticia/2026/12/09/camara-e-senado-devem-votar-pacote-de-ajuste-fiscal-nesta-quarta.ghtml",
+"sub": "Deputados e senadores devem começar a votar nesta quarta-feira (9) o projeto de lei e a Proposta de Emenda à Constituição (PEC) do pacote fiscal. O projeto de lei, cuja tramitação começa pela Câmara dos Deputados, prevê a taxação das big techs, o aumento da tributação para bancos e o fim da isenção",
 "hora": "09/12 00:02"
 },
 {
