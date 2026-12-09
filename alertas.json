@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 04:11",
+"atualizado": "09/12 04:17",
 "alertas": [
 {
 "id": 711,
@@ -18,6 +18,15 @@
 "link": "https://www.cnnbrasil.com.br/economia/money/mercado/brasil-anuncia-primeira-emissao-de-titulos-da-divida-publica-na-china/",
 "sub": "Brasil anuncia emissao inédita de titulos da divida publica no mercado chines, criando novo canal de captacao externa.",
 "hora": "09/12 04:03"
+},
+{
+"id": 713,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Novo pacote fiscal avança no Congresso: negociações passam por acordo para reduzir corte de emendas",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/novo-pacote-fiscal-avanca-no-congresso-negociacoes-passam-por-acordo-para-reduzir-corte-de-emendas.ghtml",
+"sub": "Enquanto governo e senadores costuram um acordo para reduzir o corte de emendas parlamentares e destravar a proposta de emenda à Constituição (PEC) de contenção de gastos, a Câmara começou a andar com a parte do pacote fiscal que aumenta impostos. Os deputados aprovaram ontem, por 318 votos a 153, a",
+"hora": "09/12 04:02"
 },
 {
 "id": 710,
