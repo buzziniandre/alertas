@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 20:38",
+"atualizado": "09/12 20:45",
 "alertas": [
+{
+"id": 198,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Alcolumbre diz que Senado votará ainda hoje PL do ajuste fiscal após aval da Câmara",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/alcolumbre-diz-que-senado-votar-ainda-hoje-pl-do-ajuste-fiscal-aps-aval-da-cmara.ghtml",
+"sub": "O presidente do Senado, Davi Alcolumbre (União-AP), afirmou que, após a votação da proposta de emenda à Constituição (PEC) do ajuste fiscal, a Casa votará, ainda hoje, o projeto de lei (PL) que reúne as medidas de aumento de arrecadação do pacote. O PL está em votação na Câmara dos Deputados. Alcolu",
+"hora": "09/12 20:40"
+},
 {
 "id": 195,
 "nota": 7,
