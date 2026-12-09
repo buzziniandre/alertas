@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 13:55",
+"atualizado": "09/12 14:09",
 "alertas": [
+{
+"id": 38,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Comissão do Senado aprova reduzir alíquota da CBS para 10,5%",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/comissao-do-senado-aprova-aliquota-de-105percent-da-cbs-sem-alterar-meta-de-arrecadacao.ghtml",
+"sub": "Manchete atualizada (antes: “Comissão do Senado aprova alíquota de 10,5% da CBS sem alterar meta de arrecadação”). A Comissão de Assuntos Econômicos (CAE) do Senado aprovou nesta quarta-feira (9), em votação simbólica, a fixação da alíquota de referência da Contribuição sobre Bens e Serviços (CBS) e",
+"hora": "09/12 14:09"
+},
 {
 "id": 37,
 "nota": 7,
@@ -90,15 +99,6 @@
 "link": "https://www.cnnbrasil.com.br/politica/comissao-do-senado-aprova-aliquota-de-105-para-cbs-em-2027/",
 "sub": "Comissão do Senado aprova alíquota de 10,5% para CBS em 2027, avançando na reforma tributária.",
 "hora": "09/12 13:27"
-},
-{
-"id": 22,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Comissão do Senado aprova alíquota de 10,5% da CBS sem alterar meta de arrecadação",
-"link": "https://valor.globo.com/politica/noticia/2026/12/09/comissao-do-senado-aprova-aliquota-de-105percent-da-cbs-sem-alterar-meta-de-arrecadacao.ghtml",
-"sub": "A Comissão de Assuntos Econômicos (CAE) do Senado aprovou nesta quarta-feira (9), em votação simbólica, a fixação da alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 10,5%, proposta pelo relator, senador Eduardo Braga (MDB-AM). A expectativa é que a resolução seja votada pelo pl",
-"hora": "09/12 13:26"
 },
 {
 "id": 24,
