@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 12:26",
+"atualizado": "09/12 12:42",
 "alertas": [
 {
 "id": 13,
@@ -9,6 +9,15 @@
 "link": "https://www.cnnbrasil.com.br/politica/governo-acena-com-liberacao-de-emendas-para-aprovar-ajuste/",
 "sub": "Governo sinaliza liberação de emendas para destravar votação do ajuste fiscal.",
 "hora": "09/12 12:26"
+},
+{
+"id": 14,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Relator vai propor alíquota de 10,5% para CBS, abaixo do sugerido pelo TCU, diz assessoria",
+"link": "https://mais.uol.com.br/v/17432380",
+"sub": "relator da alíquota de referência da Contribuição sobre Bens e Serviços, Eduardo ?Braga (MDB-AM), vai propor que a alíquota ?do tributo que substituirá outros impostos no âmbito da reforma tributári...",
+"hora": "09/12 12:20"
 },
 {
 "id": 11,
