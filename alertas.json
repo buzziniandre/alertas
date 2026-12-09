@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 16:36",
+"atualizado": "09/12 16:38",
 "alertas": [
+{
+"id": 71,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Lula chama Fonteles, Rui, Camilo e Benedita para tratar de ministérios",
+"link": "https://www.metropoles.com/colunas/milena-teixeira/lula-chama-fonteles-rui-camilo-benedita-e-gleisi-para-fechar-ministerios",
+"sub": "Manchete atualizada (antes: “Lula chama Fonteles, Rui, Camilo e Benedita para conversas no Alvorada”). Lula chamou nomes como Rui Costa, Camilo Santana, Gleisi, Rafael Fonteles, Jack Rocha e Benedita da Silva para conversas no Alvorada",
+"hora": "09/12 16:38"
+},
 {
 "id": 70,
 "nota": 7,
@@ -9,15 +18,6 @@
 "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/09/deputados-aprovam-teto-que-limitara-gastos-do-governo-cleitinho.ghtm",
 "sub": "A ALMG (Assembleia Legislativa de Minas Gerais) aprovou hoje (9) o teto de gastos que, se sancionado, limitará o crescimento das despesas a partir do próximo governo, de Cleitinho Azevedo (Republicanos-MG).",
 "hora": "09/12 16:33"
-},
-{
-"id": 69,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Lula chama Fonteles, Rui, Camilo, Benedita e Gleisi para fechar ministérios",
-"link": "https://www.metropoles.com/colunas/milena-teixeira/lula-chama-fonteles-rui-camilo-benedita-e-gleisi-para-fechar-ministerios",
-"sub": "Lula chamou nomes como Rui Costa, Camilo Santana, Gleisi, Rafael Fonteles, Jack Rocha e Benedita da Silva para conversas no Alvorada",
-"hora": "09/12 16:29"
 },
 {
 "id": 68,
