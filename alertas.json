@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 16:33",
+"atualizado": "09/12 16:36",
 "alertas": [
+{
+"id": 70,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Assembleia aprova teto de gastos para o governo de MG; texto vai a sanção",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/09/deputados-aprovam-teto-que-limitara-gastos-do-governo-cleitinho.ghtm",
+"sub": "A ALMG (Assembleia Legislativa de Minas Gerais) aprovou hoje (9) o teto de gastos que, se sancionado, limitará o crescimento das despesas a partir do próximo governo, de Cleitinho Azevedo (Republicanos-MG).",
+"hora": "09/12 16:33"
+},
 {
 "id": 69,
 "nota": 7,
