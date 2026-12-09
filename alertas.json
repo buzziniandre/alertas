@@ -1,6 +1,249 @@
 {
-"atualizado": "08/12 18:32",
+"atualizado": "08/12 21:47",
 "alertas": [
+{
+"id": 687,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Projeto fiscal permite a bancos abater mais impostos com crédito gerado por calote",
+"link": "https://c-level.folha.uol.com.br/negocios/2026/12/projeto-de-ajuste-fiscal-permite-a-bancos-quitar-tributos-com-creditos.shtml",
+"sub": "Manchete atualizada (antes: “Projeto de ajuste fiscal permite a bancos quitar tributos com créditos”). O projeto de lei do novo pacote de ajuste fiscal , apresentado nesta terça-feira (8), prevê uma solução para um estoque bilionário de créditos tributários das instituições financeiras decorrentes d",
+"hora": "08/12 21:43"
+},
+{
+"id": 688,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Com três vetos, Lula sanciona lei de renegociação de dívidas rurais",
+"link": "https://www.cnnbrasil.com.br/agro/com-tres-vetos-lula-sanciona-lei-de-renegociacao-de-dividas-rurais/",
+"sub": "Lula sanciona lei de renegociação de dívidas rurais com vetos, impactando passivos do setor.",
+"hora": "08/12 21:43"
+},
+{
+"id": 686,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Relator do PL que cria Cide digital prevê apresentar o texto nesta quarta-feira",
+"link": "https://valor.globo.com/politica/noticia/2026/12/08/relator-do-pl-que-cria-cide-digital-prev-apresentar-parecer-nesta-quarta-feira.ghtml",
+"sub": "O deputado Cláudio Cajado (PP-BA), relator do projeto de lei (PL) que prevê a criação de uma Contribuição de Intervenção no Domínio Econômico (Cide), com alíquota de 5%, sobre o faturamento das big techs, afirmou que pretende apresentar seu relatório nesta quarta-feira (9) para tentar votar o texto",
+"hora": "08/12 21:39"
+},
+{
+"id": 685,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Expectativa do governo é reverter recomendação de novas tarifas dos EUA, diz ministro Elias Rosa",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/08/expectativa-do-governo-e-reverter-recomendacao-de-novas-tarifas-dos-eua-diz-ministro-elias-rosa.ghtml",
+"sub": "O ministro do Desenvolvimento, Indústria, Comércio e Serviços, Márcio Elias Rosa, afirmou que a expectativa do governo brasileiro é reverter a recomendação do Representante Comercial dos Estados Unidos (USTR, na sigla em inglês) de impor novas tarifas sobre produtos brasileiros, como aeronaves pront",
+"hora": "08/12 21:19"
+},
+{
+"id": 684,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Acordo reduz corte nas emendas parlamentares",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/acordo-reduz-corte-nas-emendas-parlamentares",
+"sub": "Redução deve ficar em R$ 10,8 bilhões para 2027, abaixo dos R$ 17,2 bilhões previstos a partir da proposta inicial do governo no ajuste fiscal",
+"hora": "08/12 21:15"
+},
+{
+"id": 683,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Senadores discutem retorno do financiamento empresarial de campanha e fim do fundo eleitoral em novo ajuste fiscal",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/08/senadores-discutem-retorno-do-financiamento-empresarial-de-campanha-e-fim-do-fundo-eleitoral-em-novo-ajuste-fiscal.ghtml",
+"sub": "Senadores da base do governo e líderes articulam para incluir na Proposta de Emenda Constitucional (PEC) do pacote de corte de gastos o fim do fundo eleitoral abastecido com recursos públicos e a volta do financiamento empresarial de campanhas. A iniciativa serviria para compensar cortes previstos n",
+"hora": "08/12 20:52"
+},
+{
+"id": 682,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Governo inclui prorrogação do IPI na PEC do ajuste fiscal",
+"link": "https://valor.globo.com/politica/noticia/2026/12/08/governo-inclui-prorrogao-do-ipi-na-pec-do-ajuste-fiscal.ghtml",
+"sub": "O governo incluiu na segunda etapa do pacote de ajuste fiscal a prorrogação temporária da cobrança do Imposto sobre Produtos Industrializados (IPI) e o conteúdo da medida provisória (MP) que estabelece as alíquotas do Imposto Seletivo. A estratégia busca acelerar a aprovação de duas propostas consid",
+"hora": "08/12 20:47"
+},
+{
+"id": 681,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Oposição diz que vai propor mudanças no pacote fiscal de Lula por meio de emendas",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/08/oposicao-diz-que-vai-propor-mudancas-no-pacote-fiscal-de-lula-por-meio-de-emendas.ghtml",
+"sub": "O líder da oposição no Senado, Rogério Marinho (PL-RN), afirmou nesta terça-feira que o grupo apresentará alternativas ao novo pacote de ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva (PT), por meio de emendas para suprimir trechos das propostas. O senador pediu um prazo de pelo me",
+"hora": "08/12 20:24"
+},
+{
+"id": 680,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Câmara aprova urgência de projeto de lei do pacote de ajuste fiscal",
+"link": "https://veja.abril.com.br/economia/camara-aprova-urgencia-de-projeto-de-lei-do-pacote-de-ajuste-fiscal/",
+"sub": "Requerimento recebeu 318 votos favoráveis e 153 contrários; proposta deve ser votada pelo plenário nesta quarta-feira, 9",
+"hora": "08/12 20:03"
+},
+{
+"id": 679,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Câmara aprova urgência para projeto de lei que cria Cide de 5% sobre faturamento de big techs",
+"link": "https://valor.globo.com/politica/noticia/2026/12/08/camara-aprova-urgencia-para-projeto-de-lei-que-cria-cide-de-5percent-sobre-faturamento-de-big-techs.ghtml",
+"sub": "A Câmara dos Deputados aprovou a urgência do projeto de lei (PL), por 318 a 153 votos, do governo que prevê a criação de uma Contribuição de Intervenção no Domínio Econômico (Cide), com alíquota de 5%, sobre o faturamento das big techs. A expectativa é que a proposta seja analisada diretamente no pl",
+"hora": "08/12 20:00"
+},
+{
+"id": 678,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Congresso deve desidratar pacote de ajuste fiscal do governo Lula com corte menor em emendas",
+"link": "https://www.estadao.com.br/economia/congresso-deve-desidratar-pacote-de-ajuste-fiscal-com-corte-menor-em-emendas/",
+"sub": "Congresso deve desidratar pacote fiscal com corte menor em emendas parlamentares.",
+"hora": "08/12 20:00"
+},
+{
+"id": 677,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Câmara aprova votação acelerada de medidas de aumento de arrecadação em pacote do governo Lula",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/camara-aprova-urgencia-e-projeto-de-lei-de-ajuste-fiscal-do-governo-lula-fica-pronto-para-votacao.shtml",
+"sub": "A Câmara aprovou nesta terça-feira (8) a urgência do projeto de lei de ajuste fiscal proposto pelo governo do presidente Luiz Inácio Lula da Silva (PT) . Dessa forma, a proposta não precisará passar por comissões e pode ser votada diretamente no plenário nesta quarta-feira (9). Leia mais (12/08/2026",
+"hora": "08/12 19:57"
+},
+{
+"id": 676,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Líder do governo sinaliza acordo para reduzir o tamanho do corte das emendas parlamentares",
+"link": "https://g1.globo.com/politica/noticia/2026/12/08/lider-do-governo-sinaliza-acordo-para-reduzir-o-tamanho-do-corte-das-emendas-parlamentares.ghtml",
+"sub": "Da esquerda para a direita: o líder do governo Lula na Câmara, Paulo Pimenta, o ministro do Planejamento, Bruno Moretti, o ministro da Fazenda, Dario Durigan, e o futuro ministro da Fazenda, Luiz Carlos Trabuco, participam de coletiva sobre o novo ajuste fiscal. Washington Costa/MF O líder do govern",
+"hora": "08/12 19:56"
+},
+{
+"id": 675,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Câmara aprova urgência de PL do pacote fiscal",
+"link": "https://www.poder360.com.br/poder-congresso/camara-aprova-urgencia-de-pl-do-pacote-fiscal-nesta-3a-feira/",
+"sub": "Proposta de aumento de receita vai a plenário na 4ª feira (9.dez); PEC será votada no Senado nesta semana",
+"hora": "08/12 19:50"
+},
+{
+"id": 674,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Câmara acelera projeto do ajuste fiscal que taxa big techs e bancos",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/camara-acelera-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-bancos",
+"sub": "Plenário aprovou urgência do texto, que deve ser votado na quarta-feira (9); pacote é parte dos esforços para aumentar arrecadação",
+"hora": "08/12 19:47"
+},
+{
+"id": 673,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Ajuste fiscal: Câmara acelera projeto que taxa big techs e eleva tributação de bancos e agro",
+"link": "https://www.estadao.com.br/economia/camara-acelera-projeto-de-ajuste-que-taxa-big-techs-e-eleva-tributacao-de-bancos-e-agro/",
+"sub": "Câmara acelera votação do pacote fiscal com taxação de big techs e bancos.",
+"hora": "08/12 19:44"
+},
+{
+"id": 672,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Pacote fiscal: Câmara aprova urgência de projeto que eleva receitas",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/08/pacote-fiscal-camara-aprova-urgencia-de-projeto-que-eleva-receitas.ghtml",
+"sub": "A Câmara dos Deputados aprovou nesta terça-feira, por 318 votos favoráveis e 153 contrários, a urgência de um projeto de lei que faz parte do pacote fiscal elaborado pela equipe econômica do presidente Luiz Inácio Lula da Silva. A urgência permite que o texto seja votado direto no plenário, sem pass",
+"hora": "08/12 19:43"
+},
+{
+"id": 671,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Câmara aprova urgência de projeto de ajuste fiscal; Congresso tentará aprovar pacote nesta semana",
+"link": "https://g1.globo.com/politica/noticia/2026/12/08/camara-ajuste-fiscal-cide-bigtechs.ghtml",
+"sub": "A Câmara dos Deputados aprovou nesta terça-feira (8) a tramitação acelerada para o projeto de lei do pacote fiscal que traz medidas de arrecadação para o governo. O texto prevê a taxação sobre o faturamento das big techs que atuam no Brasil, o aumento da tributação para bancos e o fim da isenção de",
+"hora": "08/12 19:42"
+},
+{
+"id": 670,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Governo incorpora MP do Seletivo e PEC do IPI ao pacote de ajuste fiscal",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/08/governo-incorpora-mp-do-seletivo-e-pec-do-ipi-ao-pacote-de-ajuste-fiscal.htm",
+"sub": "O governo incorporou à segunda etapa do pacote de ajuste fiscal a medida provisória do Imposto Seletivo e a prorrogação temporária do Imposto sobre Produtos Industrializados (IPI), dando uma solução para duas medidas tributárias que estavam pendentes de votação no Congresso Nacional ainda neste ano.",
+"hora": "08/12 19:32"
+},
+{
+"id": 669,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Relator da PEC do ajuste já admite discutir percentual de corte nas emendas",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/relator-da-pec-do-ajuste-ja-admite-discutir-percentual-de-corte-nas-emendas",
+"sub": "Camilo Santana ainda deu e entender que existe a possibilidade de restringir o corte a grupo específico de emendas",
+"hora": "08/12 19:28"
+},
+{
+"id": 668,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Jaques Wagner protocola PEC do ajuste fiscal",
+"link": "https://valor.globo.com/politica/noticia/2026/12/08/jaques-wagner-protocola-pec-do-ajuste-fiscal.ghtml",
+"sub": "Ex-líder do governo no Senado, Jaques Wagner (PT-BA) protocolou a proposta de emenda à Constituição (PEC) que faz parte das novas medidas de ajuste fiscal propostas pelo Executivo federal. O objetivo dos governistas é votar o texto na Casa ainda nesta semana. A matéria prevê que o crescimento real d",
+"hora": "08/12 19:13"
+},
+{
+"id": 667,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Congresso e governo discutem corte de 20% nas emendas em novo pacote fiscal",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/08/congresso-e-governo-discutem-corte-de-20percent-nas-emendas-em-novo-pacote-fiscal.ghtml",
+"sub": "Diante da resistência de deputados e senadores à proposta de redução de 30% das emendas parlamentares, congressistas articulam mudanças no percentual de corte previsto no novo pacote de ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva (PT). Em meio às negociações para viabilizar a ap",
+"hora": "08/12 19:01"
+},
+{
+"id": 666,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Pacote fiscal: governo vai limitar benefício de bancos a perdas do agro",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/pacote-fiscal-governo-vai-limitar-beneficio-de-bancos-a-perdas-do-agro",
+"sub": "Mudança anunciada por Paulo Pimenta restringe uso de ativos fiscais diferidos a empréstimos rurais; texto também prevê alta da CSLL",
+"hora": "08/12 18:57"
+},
+{
+"id": 665,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Congresso fecha acordo com governo para reduzir corte em emendas de R$ 17 bi para R$ 11 bi",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-fecha-acordo-com-governo-para-reduzir-corte-em-emendas-de-r-17-bi-para-r-11-bi.shtml",
+"sub": "Os presidentes da Câmara, Hugo Motta ( Republicanos -PB), e do Senado , Davi Alcolumbre ( União Brasil -AP), se reuniram com o ministro da Fazenda, Dario Durigan, e com o futuro titular da pasta, Luiz Carlos Trabuco , e acertaram que as emendas parlamentares serão cortadas em R$ 10,8 bilhões, menos",
+"hora": "08/12 18:52"
+},
+{
+"id": 664,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Congresso e governo fecham acordo e corte de emendas cai de R$ 17,2 bilhões para R$ 10,8 bilhões",
+"link": "https://valor.globo.com/politica/noticia/2026/12/08/parlamentares-querem-reduzir-corte-de-emendas-de-30percent-pra-20percent-em-novo-pacote-de-ajuste-fiscal.ghtml",
+"sub": "Líderes partidários do Congresso Nacional chegaram a um acordo para cortar R$ 10,8 bilhões em emendas parlamentares em 2027, no âmbito da segunda etapa do pacote de ajuste fiscal, ante uma economia de R$ 17,2 bilhões prevista originalmente pelo governo. Também avança um entendimento para explicitar",
+"hora": "08/12 18:49"
+},
+{
+"id": 663,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Observatório do Clima lança manifesto pela recondução de Marina Silva ao Ministério do Meio Ambiente e campanha nas redes",
+"link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/observatorio-do-clima-lanca-manifesto-pela-reconducao-de-marina-silva-ao-ministerio-do-meio-ambiente-e-campanha-nas-redes.ghtml",
+"sub": "O Observatório do Clima, rede constituída por 172 organizações, lança nesta terça-feira um manifesto pela recondução de Marina Silva ao Ministério do Meio Ambiente (MMA) no quarto mandato do presidente Lula. A adesão foi aberta a outras organizações de fora da rede, numa campanha de apoio da socieda",
+"hora": "08/12 18:43"
+},
+{
+"id": 662,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Governo está 'chegando a entendimentos comuns' com relator da CBS, diz Durigan",
+"link": "https://valor.globo.com/politica/noticia/2026/12/08/governo-esta-chegando-a-entendimentos-comuns-com-relator-da-cbs-diz-durigan.ghtml",
+"sub": "O ministro da Fazenda, Dario Durigan, afirmou que a equipe econômica do governo está chegando a um entendimento com o relator da definição da alíquota da Contribuição sobre Bens e Serviços (CBS), senador Eduardo Braga (MDB-AM). O texto deve ser votado nesta quarta-feira (9) pela Comissão de Assuntos",
+"hora": "08/12 18:37"
+},
 {
 "id": 661,
 "nota": 7,
@@ -846,15 +1089,6 @@
 "link": "https://www.metropoles.com/colunas/milena-teixeira/lideres-procuram-lula-para-tentar-barrar-nome-do-centrao-no-planalto",
 "sub": "Lideranças do governo tentam convencer Lula a barrar Isnaldo Bulhões na articulação política do governo",
 "hora": "08/12 11:33"
-},
-{
-"id": 561,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Projeto de ajuste fiscal permite a bancos quitar tributos com créditos",
-"link": "https://c-level.folha.uol.com.br/negocios/2026/12/projeto-de-ajuste-fiscal-permite-a-bancos-quitar-tributos-com-creditos.shtml",
-"sub": "O projeto de lei do novo pacote de ajuste fiscal , apresentado nesta terça-feira (8), prevê uma solução para o estoque de créditos tributários das instituições financeiras decorrentes de perdas com inadimplência que ainda estão em seus balanços. Leia mais (12/08/2026 - 11h19)",
-"hora": "08/12 11:19"
 },
 {
 "id": 560,
