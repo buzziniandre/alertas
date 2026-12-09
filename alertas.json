@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 16:20",
+"atualizado": "09/12 16:22",
 "alertas": [
 {
 "id": 65,
@@ -9,6 +9,15 @@
 "link": "https://www.metropoles.com/brasil/relator-da-ldo-blinda-emendas-individuais-e-de-bancada-do-congelamento",
 "sub": "Limitação adicional de gastos para alcançar o centro da meta fiscal em 2027 ficará restrita às despesas do Executivo",
 "hora": "09/12 16:19"
+},
+{
+"id": 66,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Ministro da Secretaria-Geral, Boulos defende mudar meta de inflação e mandato múltiplo para o Banco Central",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/ministro-da-secretaria-geral-boulos-defende-mudar-meta-de-inflacao-e-mandato-multiplo-para-o-banco-central.ghtml",
+"sub": "O ministro da Secretaria-Geral da Presidência, Guilherme Boulos, defendeu nesta quarta-feira mudanças na meta de inflação e na atuação do Banco Central (BC), de modo a dar maior peso à geração de empregos nas decisões da autoridade monetária. Para o ministro, as duas medidas seriam necessárias para",
+"hora": "09/12 16:18"
 },
 {
 "id": 64,
