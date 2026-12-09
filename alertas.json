@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 12:10",
+"atualizado": "09/12 12:21",
 "alertas": [
+{
+"id": 11,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Leia a íntegra do relatório de Eduardo Braga que propõe CBS de 10,5%",
+"link": "https://www.poder360.com.br/poder-congresso/cbs-tera-aliquota-de-105-em-2027-leia-a-integra-do-relatorio/",
+"sub": "Relatório de Eduardo Braga propõe reduzir percentual calculado pelo TCU para 2027; CAE vota proposta nesta 4ª feira",
+"hora": "09/12 12:17"
+},
 {
 "id": 7,
 "nota": 8,
