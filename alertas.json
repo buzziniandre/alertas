@@ -1,14 +1,23 @@
 {
-"atualizado": "09/12 17:18",
+"atualizado": "09/12 17:23",
 "alertas": [
+{
+"id": 87,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Congresso negocia volta de doações empresariais a campanhas e taxação de vapes",
+"link": "https://veja.abril.com.br/politica/congresso-negocia-volta-de-doacoes-empresariais-a-campanhas-e-taxacao-de-vapes/",
+"sub": "Acordo entre líderes prevê mudanças no pacote fiscal, com redução menor nas emendas parlamentares e novas fontes de arrecadação para compensar cortes no Fundão",
+"hora": "09/12 17:22"
+},
 {
 "id": 86,
 "nota": 7,
 "fonte": "G1",
-"titulo": "Comissão do Senado aprova alíquota de 10,5% para novo imposto do governo sobre consumo; texto vai ao plenário",
+"titulo": "Comissão do Senado aprova alíquota de 10,5% para a CBS, contribuição criada pela reforma tributária",
 "link": "https://g1.globo.com/economia/noticia/2026/12/09/comissao-do-senado-aprova-aliquota-de-105percent-para-novo-imposto-do-governo-sobre-consumo-texto-vai-ao-plenario.ghtml",
-"sub": "Manchete atualizada (antes: “Comissão do Senado aprova alíquota de 10,5% para a CBS, contribuição criada pela reforma tributária”). A Comissão de Assuntos Econômicos (CAE) do Senado Federal aprovou nesta quarta-feira (9) que a alíquota de referência do futuro imposto sobre consumo do governo federal",
-"hora": "09/12 17:18"
+"sub": "Manchete atualizada (antes: “Comissão do Senado aprova alíquota de 10,5% para novo imposto do governo sobre consumo; texto vai ao plenário”). A Comissão de Assuntos Econômicos (CAE) do Senado Federal aprovou nesta quarta-feira (9) que a alíquota de referência da Contribuição sobre Bens e Serviços (C",
+"hora": "09/12 17:20"
 },
 {
 "id": 85,
