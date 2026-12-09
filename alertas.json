@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 04:17",
+"atualizado": "09/12 04:23",
 "alertas": [
 {
 "id": 711,
@@ -9,6 +9,24 @@
 "link": "https://www.cnnbrasil.com.br/politica/congresso-deve-avancar-hoje-com-novo-pacote-de-ajuste-fiscal-do-governo/",
 "sub": "Congresso avança na votação do pacote de ajuste fiscal e PEC de corte de despesas.",
 "hora": "09/12 04:10"
+},
+{
+"id": 714,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Governo deve mudar PEC fiscal para evitar salto de gastos quando trava for desligada",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/governo-deve-mudar-pec-fiscal-para-evitar-salto-de-gastos-quando-trava-for-desligada.ghtml",
+"sub": "O governo vai mudar a proposta de emenda à Constituição (PEC) do ajuste fiscal para evitar que os gastos deem um salto quando a nova trava de despesas deixar de valer. A mudança será negociada com o relator, o senador Camilo Santana (PT-CE), disse o ministro do Planejamento, Bruno Moretti. A PEC lim",
+"hora": "09/12 04:06"
+},
+{
+"id": 715,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Governo recorre a 'novos' aliados para aprovar ajuste fiscal, e oposição busca articulação com ruralistas e dissidentes do Centrão",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/governo-recorre-a-novos-aliados-para-aprovar-ajuste-fiscal-e-oposicao-busca-articulacao-com-ruralistas-e-dissidentes-do-centrao.ghtml",
+"sub": "O governo Luiz Inácio Lula da Silva (PT) aposta na articulação de líderes do Centrão que trabalham para ter espaço na Esplanada no próximo mandato petista para garantir votos suficientes para aprovar a nova etapa do ajuste fiscal. A oposição, por sua vez, tem buscado articulação com ruralistas e dis",
+"hora": "09/12 04:05"
 },
 {
 "id": 709,
