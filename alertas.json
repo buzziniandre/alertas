@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 05:11",
+"atualizado": "09/12 05:34",
 "alertas": [
+{
+"id": 721,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "PT pressiona pelo Meio Ambiente e tenta empurrar Marina para novo cargo",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/09/pt-pressiona-pelo-meio-ambiente-e-tenta-empurrar-marina-para-novo-cargo.ghtm",
+"sub": "O PT articula a indicação do ex-ministro da Secretaria-Geral da Presidência Márcio Macêdo (PT) para o Ministério do Meio Ambiente e tenta deslocar Marina Silva para a futura Autoridade de Segurança Climática ?posto que a ex-ministra já afirmou não ter interesse em ocupar.",
+"hora": "09/12 05:30"
+},
 {
 "id": 720,
 "nota": 7,
@@ -3465,24 +3474,6 @@
 "link": "https://www.poder360.com.br/poder-congresso/partidos-disputam-r-17-trilhao-em-ministerios-sem-favoritos/",
 "sub": "Levantamento identificou cotados para 17 pastas, com PT à frente; Educação, Previdência e Combate à Fome seguem sem nomes cotados",
 "hora": "07/12 05:55"
-},
-{
-"id": 314,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Em SP, Alckmin usou métodos atacados pelo PT para conter escalada de crimes",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/07/geraldo-alckmin-seguranca-publica-sao-paulo-ministerio-governo.htm",
-"sub": "Escolhido para estar à frente de um dos mais importantes ministérios do presidente Lula (PT), o vice-presidente Geraldo Alckmin (PSB) tem a seu favor o mérito de ter contido a escalada de violência e o caos na segurança pública que atingiu São Paulo em sua gestão.",
-"hora": "07/12 05:30"
-},
-{
-"id": 315,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Bancos reagem a projeto que dificulta veto a conta de político suspeito",
-"link": "https://noticias.uol.com.br/colunas/daniela-lima/2026/12/07/bancos-reagem-a-projeto-que-dificulta-veto-a-conta-de-politico-suspeito.htm",
-"sub": "Bancos e instituições financeiras preparam uma reação a um projeto de lei que está para ser votado no Senado e pune o veto a contas ou empréstimos a pessoas politicamente expostas, ainda que suspeitas de crimes como corrupção e lavagem de dinheiro, com prisão de dois a quatro anos, além de multa.",
-"hora": "07/12 05:30"
 }
 ]
 }
