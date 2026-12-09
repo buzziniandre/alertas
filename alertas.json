@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 18:49",
+"atualizado": "09/12 18:53",
 "alertas": [
+{
+"id": 135,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Comissão do Senado aprova CBS com alíquota abaixo do cálculo do TCU",
+"link": "https://veja.abril.com.br/economia/comissao-do-senado-aprova-cbs-com-aliquota-abaixo-do-calculo-do-tcu/",
+"sub": "O percentual para o imposto é inferior ao estimado pelo Tribunal de Contas da União no fim de outubro. Texto vai ao plenário da Casa",
+"hora": "09/12 18:53"
+},
 {
 "id": 133,
 "nota": 8,
