@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 16:27",
+"atualizado": "09/12 16:33",
 "alertas": [
+{
+"id": 69,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula chama Fonteles, Rui, Camilo, Benedita e Gleisi para fechar ministérios",
+"link": "https://www.metropoles.com/colunas/milena-teixeira/lula-chama-fonteles-rui-camilo-benedita-e-gleisi-para-fechar-ministerios",
+"sub": "Lula chamou nomes como Rui Costa, Camilo Santana, Gleisi, Rafael Fonteles, Jack Rocha e Benedita da Silva para conversas no Alvorada",
+"hora": "09/12 16:29"
+},
 {
 "id": 68,
 "nota": 7,
