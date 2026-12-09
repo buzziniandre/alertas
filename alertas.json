@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 20:23",
+"atualizado": "09/12 20:27",
 "alertas": [
 {
 "id": 187,
@@ -9,6 +9,15 @@
 "link": "https://cbn.globo.com/economia/noticia/2026/12/09/relator-libera-vapes-em-proposta-de-ajuste-fiscal.ghtml",
 "sub": "Manchete atualizada (antes: “Relator recua e retira liberação de vapes da proposta de ajuste fiscal”). O deputado Cláudio Cajado (PP-BA), relator do projeto que compõe o pacote de ajuste fiscal, acrescentou ao texto que veio do governo a autorização para exportar e comercializar produtos à base de n",
 "hora": "09/12 20:23"
+},
+{
+"id": 188,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Novo acordo entre Congresso e governo reduz corte em emendas a um terço da proposta original",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/novo-acordo-entre-congresso-e-governo-reduz-corte-em-emendas-a-um-terco-da-proposta-original.shtml",
+"sub": "O Congresso decidiu reduzir ainda mais, para cerca de R$ 5,7 bilhões, o corte previsto em emendas parlamentares para votar a PEC (proposta de emenda à Constituição) do ajuste fiscal proposto pelo governo Lula (PT). A proposta deve ser deliberada pelo Senado nesta quarta-feira (9). Leia mais (12/09/2",
+"hora": "09/12 20:22"
 },
 {
 "id": 185,
