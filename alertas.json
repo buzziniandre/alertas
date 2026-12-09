@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 17:43",
+"atualizado": "09/12 17:45",
 "alertas": [
+{
+"id": 100,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Congresso abre mão de calendário, mas livra emendas de congelamento para cumprir centro da meta",
+"link": "https://www.estadao.com.br/economia/congresso-abre-mao-de-calendario-mas-livra-emendas-de-congelamento-para-cumprir-centro-da-meta/",
+"sub": "Manchete atualizada (antes: “LDO 2027: Relator recua e mantém congelamento de emendas, mas blinda fundo partidário”).",
+"hora": "09/12 17:45"
+},
 {
 "id": 99,
 "nota": 7,
@@ -468,15 +477,6 @@
 "link": "https://cbn.globo.com/economia/noticia/2026/12/09/comissao-do-senado-aprova-reduzir-aliquota-da-cbs-para-105percent-texto-vai-ao-plenario.ghtml",
 "sub": "A Comissão de Assuntos Econômicos do Senado aprovou a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços, a CBS, novo tributo federal criado pela reforma tributária. O percentual foi aprovado por unanimidade nesta quarta-feira e é inferior aos 11,3% recomendados pelo Tribunal",
 "hora": "09/12 14:32"
-},
-{
-"id": 45,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Congresso abre mão de calendário, mas livra emendas de congelamento para cumprir centro da meta",
-"link": "https://www.estadao.com.br/economia/congresso-abre-mao-de-calendario-mas-livra-emendas-de-congelamento-para-cumprir-centro-da-meta/",
-"sub": "Congresso discute salvaguardas para emendas e cumprimento da meta fiscal.",
-"hora": "09/12 14:29"
 },
 {
 "id": 43,
