@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 16:25",
+"atualizado": "09/12 16:27",
 "alertas": [
+{
+"id": 68,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Com IOF, refinanciamento de R$ 81 bi em CRIs e CRAs pode ficar mais caro, diz estudo",
+"link": "https://valor.globo.com/financas/noticia/2026/12/09/com-iof-refinanciamento-de-r-81-bi-em-cris-e-cras-pode-ficar-mais-caro-diz-estudo.ghtml",
+"sub": "A cobrança de Imposto sobre Operações Financeiras (IOF) sobre títulos hoje isentos de Imposto de Renda (IR) para pessoas físicas pode elevar o custo de refinanciamento das empresas. Somente em certificados de recebíveis imobiliários (CRIs) e do agronegócio (CRAs), são cerca de R$ 81 bilhões que venc",
+"hora": "09/12 16:20"
+},
 {
 "id": 65,
 "nota": 7,
