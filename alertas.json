@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 18:37",
+"atualizado": "09/12 18:40",
 "alertas": [
 {
 "id": 126,
@@ -9,6 +9,15 @@
 "link": "https://sbtnews.sbt.com.br/noticia/politica/relator-do-ajuste-mantem-taxacao-a-bancos-e-big-techs-mas-poupa-agro",
 "sub": "Deputado Cláudio Cajado (PP-BA) apresentou relatório de projeto de ajuste fiscal que prevê aumentar arrecadação do governo em R$ 31 bilhões para 2027",
 "hora": "09/12 18:34"
+},
+{
+"id": 127,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Relator inclui 'jabuti' que libera cigarros eletrônicos em projeto de ajuste fiscal na Câmara",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/relator-inclui-jabuti-que-libera-cigarros-eletronicos-em-projeto-de-ajuste-fiscal-na-camara.ghtml",
+"sub": "O deputado Claudio Cajado (PP-BA), relator de um projeto do pacote de ajuste fiscal do governo na Câmara, incluiu em seu parecer um dispositivo que libera o comércio de cigarros eletrônicos, conhecidos como vapes, no país. O parlamentar propõe que seja cobrado imposto sobre a venda do produto. A pro",
+"hora": "09/12 18:33"
 },
 {
 "id": 125,
