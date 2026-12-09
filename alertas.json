@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 04:36",
+"atualizado": "09/12 04:42",
 "alertas": [
+{
+"id": 719,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Congresso tem Dia D sobre medidas de ajuste fiscal do governo Lula",
+"link": "https://www.metropoles.com/brasil/congresso-tem-dia-d-sobre-medidas-de-ajuste-fiscal-do-governo-lula",
+"sub": "Câmara deve votar medidas de arrecadação, enquanto Senado analisa cortes de despesas; acordo prevê inversão das votações na quinta (10/12)",
+"hora": "09/12 04:30"
+},
 {
 "id": 717,
 "nota": 7,
@@ -8,6 +17,15 @@
 "titulo": "Cotado a ministro de Lula fez campanha ao presidente do partido de Tarcísio",
 "link": "https://www.metropoles.com/colunas/ramiro-brites/cotado-a-ministro-de-lula-fez-campanha-ao-presidente-do-partido-de-tarcisio",
 "sub": "Presidente da Autoridade Portuária de Santos, o advogado Anderson Pomini pode se tornar ministro de Portos e Aeroportos no governo Lula 4",
+"hora": "09/12 04:30"
+},
+{
+"id": 718,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula negocia pessoalmente e quer terminar escalação do Centrão na Esplanada",
+"link": "https://www.metropoles.com/brasil/lula-negocia-pessoalmente-e-quer-terminar-escalacao-do-centrao-na-esplanada",
+"sub": "Presidente articula conversa com presidentes de partidos para avançar na definição de pastas para o novo governo",
 "hora": "09/12 04:30"
 },
 {
