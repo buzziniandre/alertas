@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 09:37",
+"atualizado": "09/12 09:43",
 "alertas": [
+{
+"id": 755,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "UE não chega a acordo sobre retomada das exportações de frango do Brasil",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/comite-da-ue-rejeita-retomada-de-exportacao-de-frango-brasileiro-para-o-bloco.ghtml",
+"sub": "Manchete atualizada (antes: “Comitê da UE rejeita retomada de exportação de frango brasileiro para o bloco, diz agência”). Os países da União Europeia não chegaram a um acordo sobre a proposta da Comissão Europeia de voltar a incluir o Brasil na lista de países autorizados a exportar carne de aves e",
+"hora": "09/12 09:42"
+},
 {
 "id": 754,
 "nota": 8,
@@ -36,15 +45,6 @@
 "link": "https://www.poder360.com.br/poder-congresso/se-lula-fizer-tudo-que-o-mercado-quer-e-estelionato-eleitoral-diz-cajado/",
 "sub": "Deputado é relator do PL do pacote de ajuste fiscal apresentado pelo governo; afirma que urnas “foram claras” ao rejeitar corte de “direitos sociais”",
 "hora": "09/12 09:12"
-},
-{
-"id": 751,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Comitê da UE rejeita retomada de exportação de frango brasileiro para o bloco, diz agência",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/comite-da-ue-rejeita-retomada-de-exportacao-de-frango-brasileiro-para-o-bloco.ghtml",
-"sub": "O comitê da União Europeia responsável por analisar as importações de carne de frango brasileira não aprovou a retomada das vendas para o bloco, segundo fontes da agência de notícias Bloomberg. A decisão será encaminhada, agora, a um comitê de apelação. As exportações brasileiras de produtos de orig",
-"hora": "09/12 09:08"
 },
 {
 "id": 749,
