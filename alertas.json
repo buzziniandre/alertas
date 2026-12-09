@@ -1,6 +1,24 @@
 {
-"atualizado": "08/12 22:42",
+"atualizado": "08/12 22:48",
 "alertas": [
+{
+"id": 691,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Congresso tenta reduzir corte de emendas parlamentares em ajuste fiscal",
+"link": "https://www.cnnbrasil.com.br/politica/congresso-tenta-reduzir-corte-de-emendas-parlamentares-em-ajuste-fiscal/",
+"sub": "Congresso articula redução no corte de emendas parlamentares do pacote de ajuste fiscal, impactando o montante da economia.",
+"hora": "08/12 22:48"
+},
+{
+"id": 690,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Ajuste fiscal: Moretti se reúne com Alcolumbre na véspera de votação da PEC",
+"link": "https://www.metropoles.com/brasil/ajuste-fiscal-moretti-se-reune-com-alcolumbre-na-vespera-de-votacao-da-pec",
+"sub": "Ministro do Planejamento se reúne no fim da noite desta 3ª com Alcolumbre, Camilo Santana e Randolfe na véspera da votação da proposta",
+"hora": "08/12 22:40"
+},
 {
 "id": 689,
 "nota": 7,
