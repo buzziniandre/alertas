@@ -1,6 +1,24 @@
 {
-"atualizado": "09/12 19:02",
+"atualizado": "09/12 19:04",
 "alertas": [
+{
+"id": 144,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Relator amplia em até R$ 56 bilhões impacto do ajuste fiscal em quatro anos",
+"link": "https://www.cnnbrasil.com.br/politica/relator-amplia-em-ate-r-56-bilhoes-impacto-do-ajuste-fiscal-em-quatro-anos/",
+"sub": "Relator amplia impacto do ajuste fiscal em até R$ 56 bilhões, gerando efeito fiscal material.",
+"hora": "09/12 19:04"
+},
+{
+"id": 145,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Lula deve esperar votação do ajuste fiscal para anunciar ministros do Centrão",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/lula-se-reune-com-liderancas-do-pt-cotadas-para-ministerios-e-avalia-anuncios.ghtml",
+"sub": "Manchete atualizada (antes: “Lula se reúne com lideranças do PT cotadas para ministérios e avalia anúncios”). Depois de cancelar compromissos para preservar a voz, o presidente Luiz Inácio Lula da Silva convocou algumas lideranças do PT para conversas reservadas na tarde desta quarta-feira (9), no P",
+"hora": "09/12 19:04"
+},
 {
 "id": 142,
 "nota": 8,
@@ -8,15 +26,6 @@
 "titulo": "Pacote fiscal: Relator derruba cobrança de imposto rural e muda IOF por IR para investimentos isentos",
 "link": "https://cbn.globo.com/economia/noticia/2026/12/09/pacote-fiscal-relator-derruba-cobranca-de-imposto-rural-e-muda-iof-por-ir-para-investimentos-isentos.ghtml",
 "sub": "O relator do projeto que prevê taxação de bets, big techs e investimentos isentos, Cláudio Cajado (PP-BA) apresentou um substitutivo cortando a cobrança de 10% sobre lucros de pessoas físicas no campo e reuniu no mesmo texto a tributação para investimento isentos. Além disso, o parlamentar acrescent",
-"hora": "09/12 19:00"
-},
-{
-"id": 141,
-"nota": 8,
-"fonte": "CBN",
-"titulo": "Copom mantém Selic em 13,75% ao ano",
-"link": "https://cbn.globo.com/economia/noticia/2026/12/09/copom-mantem-selic-em-1375percent-ao-ano.ghtml",
-"sub": "O Comitê de Política Monetária (Copom) do Banco Central decidiu manter a taxa básica de juros em 13,75% ao ano. Com isso, a Selic termina o terceiro mandato do presidente Luiz Inácio Lula da Silva (PT) no mesmo nível em que estava no início do governo, em janeiro de 2023. A decisão já era prevista p",
 "hora": "09/12 19:00"
 },
 {
@@ -53,6 +62,15 @@
 "titulo": "Juros: Banco Central mantém taxa Selic em 13,75% ao ano",
 "link": "https://www.metropoles.com/brasil/juros-copom-mantem-selic-em-1375-ao-ano",
 "sub": "Decisão vem em meio à tramitação de medidas de ajuste fiscal do governo federal, alta de juros nos EUA e indicadores de inflação e PIB",
+"hora": "09/12 18:55"
+},
+{
+"id": 141,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Mesmo com novo pacote fiscal, Banco Central mantém Selic em 13,75%",
+"link": "https://oglobo.globo.com/economia/financas/noticia/2026/12/09/banco-central-mantem-selic-em-1375.ghtml",
+"sub": "O Comitê de Política Monetária (Copom) do Banco Central decidiu manter a taxa Selic em 13,75% ao ano pela segunda reunião consecutiva nesta quarta-feira, mesmo após o governo ter encaminhado dois projetos com o objetivo de melhorar a trajetória das contas pública. O movimento era esperado por todas",
 "hora": "09/12 18:55"
 },
 {
@@ -126,15 +144,6 @@
 "link": "https://www1.folha.uol.com.br/poder/2026/12/lula-convida-benedita-para-futuro-ministerio-dos-idosos-afirmam-aliados.shtml",
 "sub": "O presidente Lula ( PT ) convidou a deputada federal e ex-governadora Benedita da Silva (PT-RJ), 84, para chefiar o Ministério dos Idosos, que deve ser criado no próximo mandato. Ainda segundo esses aliados, Benedita aceitou e deverá ter seu nome anunciado no sábado (12), quando o presidente pretend",
 "hora": "09/12 18:41"
-},
-{
-"id": 129,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Lula se reúne com lideranças do PT cotadas para ministérios e avalia anúncios",
-"link": "https://valor.globo.com/politica/noticia/2026/12/09/lula-se-reune-com-liderancas-do-pt-cotadas-para-ministerios-e-avalia-anuncios.ghtml",
-"sub": "Depois de cancelar compromissos para preservar a voz, o presidente Luiz Inácio Lula da Silva convocou algumas lideranças do PT para conversas reservadas na tarde desta quarta-feira (9), no Palácio da Alvorada. Entre essas lideranças, foram chamados o líder do PT no Senado, Camilo Santana (CE), cotad",
-"hora": "09/12 18:38"
 },
 {
 "id": 128,
