@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 19:09",
+"atualizado": "09/12 19:15",
 "alertas": [
 {
 "id": 148,
@@ -9,6 +9,15 @@
 "link": "https://c-level.folha.uol.com.br/negocios/2026/12/varejo-delivery-e-apps-de-transporte-fazem-ofensiva-contra-cide-das-big-techs.shtml",
 "sub": "Grandes plataformas do varejo digital, do transporte por aplicativo e do delivery de alimentos se movimentam para derrubar a proposta do governo federal de criar uma contribuição sobre a receita bruta das companhias do setor, em uma operação que inclui disparo para lojistas, mobilização de restauran",
 "hora": "09/12 19:06"
+},
+{
+"id": 149,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Mudança em regra de ativos diferidos gera tensão entre bancos",
+"link": "https://valor.globo.com/financas/noticia/2026/12/09/mudana-em-regra-de-ativos-diferidos-gera-tenso-entre-bancos.ghtml",
+"sub": "As mudanças nas regras de ativos fiscais diferidos (DTAs), incluídas no pacote de ajuste fiscal anunciado na segunda-feira pelo governo, geraram tensões nos bastidores da indústria bancária. Como o Valor vem mostrando, um grupo liderado por Santander e Bradesco trabalhava pela mudança e apoiou o nov",
+"hora": "09/12 19:05"
 },
 {
 "id": 144,
