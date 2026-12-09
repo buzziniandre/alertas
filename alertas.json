@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 04:42",
+"atualizado": "09/12 04:48",
 "alertas": [
+{
+"id": 720,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Trump envia mensagem a dirigentes do Fed para defender juros menores",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/09/trump-envia-mensagem-a-dirigentes-do-fed-para-defender-juros-menores.ghtm",
+"sub": "O presidente dos Estados Unidos, Donald Trump, enviou uma mensagem a dirigentes do Fed (o banco central americano) para defender juros mais baixos antes da reunião de política monetária.",
+"hora": "09/12 04:42"
+},
 {
 "id": 719,
 "nota": 7,
