@@ -1,6 +1,24 @@
 {
-"atualizado": "09/12 18:40",
+"atualizado": "09/12 18:42",
 "alertas": [
+{
+"id": 129,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Lula se reúne com lideranças do PT cotadas para ministérios e avalia anúncios",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/lula-se-reune-com-liderancas-do-pt-cotadas-para-ministerios-e-avalia-anuncios.ghtml",
+"sub": "Depois de cancelar compromissos para preservar a voz, o presidente Luiz Inácio Lula da Silva convocou algumas lideranças do PT para conversas reservadas na tarde desta quarta-feira (9), no Palácio da Alvorada. Entre essas lideranças, foram chamados o líder do PT no Senado, Camilo Santana (CE), cotad",
+"hora": "09/12 18:38"
+},
+{
+"id": 128,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Lula deve antecipar anúncio de petistas para conter pressão sobre Isnaldo",
+"link": "https://www.metropoles.com/brasil/lula-deve-antecipar-anuncio-de-petistas-para-conter-pressao-sobre-isnaldo",
+"sub": "Anúncios estão previstos para quinta-feira (10/12), em meio à pressão de petistas para manter o comando da articulação política do governo",
+"hora": "09/12 18:37"
+},
 {
 "id": 126,
 "nota": 8,
