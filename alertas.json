@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 15:34",
+"atualizado": "09/12 15:36",
 "alertas": [
 {
 "id": 55,
@@ -9,6 +9,15 @@
 "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
 "sub": "Câmara deve votar projeto que aumenta impostos de big techs, bancos e produtores rurais de alta renda Proposta faz parte do novo pacote de ajuste fiscal do governo e prevê aumento de arrecadação de R$ 18 bilhões em 2027. Deputados aprovaram a urgência do texto na terça-feira (8). A Câmara dos Deputa",
 "hora": "09/12 15:32"
+},
+{
+"id": 56,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "PEC de ajuste de Lula trava repasses a estados e municípios mesmo que a arrecadação suba",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/pec-de-ajuste-de-lula-trava-repasses-a-estados-e-municipios-mesmo-que-a-arrecadacao-suba.shtml",
+"sub": "A PEC (proposta de emenda à Constituição) de ajuste do governo Luiz Inácio Lula da Silva (PT) prevê uma trava para os repasses constitucionais devidos a estados e municípios ficarão limitados aos valores previstos no Orçamento, mesmo que a arrecadação federal suba ao longo do ano. Leia mais (12/09/2",
+"hora": "09/12 15:31"
 },
 {
 "id": 54,
