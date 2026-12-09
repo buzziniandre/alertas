@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 23:30",
+"atualizado": "08/12 23:42",
 "alertas": [
+{
+"id": 695,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Ataque houthi danifica torre emblemática na Arábia Saudita e deixa 13 feridos",
+"link": "https://oglobo.globo.com/mundo/noticia/2026/12/08/ataque-houthi-danifica-torre-emblematica-na-arabia-saudita-e-deixa-13-feridos.ghtml",
+"sub": "Um ataque de combatentes houthis do Iêmen atingiu, nesta quarta-feira (horário local, noite de terça em Brasília), uma torre icônica em Riade, deixando 13 pessoas feridas, segundo a Defesa Civil da Arábia Saudita. A torre Kingdom Centre, uma das mais altas de Riade, foi atingida, pouco depois de pel",
+"hora": "08/12 23:28"
+},
 {
 "id": 694,
 "nota": 7,
