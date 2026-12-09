@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 20:30",
+"atualizado": "09/12 20:32",
 "alertas": [
+{
+"id": 191,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Relator mantém taxação de LCI e LCA em PL de ajuste fiscal",
+"link": "https://www.poder360.com.br/poder-congresso/relator-taxa-lci-e-lca-e-libera-vapes-em-pl-de-ajuste-fiscal/",
+"sub": "Manchete atualizada (antes: “Relator taxa LCI e LCA e libera vapes em PL de ajuste fiscal”). Em 3ª versão de relatório, Cláudio Cajado preserva cobrança de IR sobre investimentos e recua na liberação de cigarros eletrônicos",
+"hora": "09/12 20:32"
+},
 {
 "id": 189,
 "nota": 7,
@@ -35,6 +44,15 @@
 "titulo": "Ajuste fiscal: relator propõe liberar cigarros eletrônicos, mas recua",
 "link": "https://sbtnews.sbt.com.br/noticia/politica/ajuste-fiscal-relator-propoe-liberar-vapes-e-arrecadar-ate-r-13-7-bi",
 "sub": "Manchete atualizada (antes: “Ajuste fiscal: relator propõe liberar vapes e arrecadar até R$ 13,7 bi”). Cláudio Cajado havia incluído medida para compensar a retirada da taxação do agro; novo texto limita aval para itens voltados à exportação",
+"hora": "09/12 20:12"
+},
+{
+"id": 190,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Governo e Congresso fecham acordo e reduzem corte de emendas no pacote fiscal para 10%",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/governo-e-congresso-fecham-acordo-e-reduzem-corte-de-emendas-no-pacote-fiscal-para-10percent.ghtml",
+"sub": "Governo e Congresso fecharam um acordo para reduzir de 30% para 10% o corte nas emendas parlamentares previsto na proposta de emenda à Constituição (PEC) do pacote fiscal. A mudança foi confirmada nesta quarta-feira pelo relator da proposta no Senado, Camilo Santana (PT-CE), e pelo ministro do Plane",
 "hora": "09/12 20:12"
 },
 {
@@ -332,15 +350,6 @@
 "titulo": "Pacote fiscal: Relator derruba cobrança de imposto rural e muda IOF por IR para investimentos isentos",
 "link": "https://cbn.globo.com/economia/noticia/2026/12/09/pacote-fiscal-relator-derruba-cobranca-de-imposto-rural-e-muda-iof-por-ir-para-investimentos-isentos.ghtml",
 "sub": "O relator do projeto que prevê taxação de bets, big techs e investimentos isentos, Cláudio Cajado (PP-BA) apresentou um substitutivo cortando a cobrança de 10% sobre lucros de pessoas físicas no campo e reuniu no mesmo texto a tributação para investimento isentos. Além disso, o parlamentar acrescent",
-"hora": "09/12 19:00"
-},
-{
-"id": 140,
-"nota": 8,
-"fonte": "Poder360",
-"titulo": "Relator taxa LCI e LCA e libera vapes em PL de ajuste fiscal",
-"link": "https://www.poder360.com.br/poder-congresso/relator-taxa-lci-e-lca-e-libera-vapes-em-pl-de-ajuste-fiscal/",
-"sub": "Novo relatório eleva de 3,5% para 7% a remuneração da Receita Federal pela arrecadação de contribuições destinadas às entidades do Sistema S",
 "hora": "09/12 19:00"
 },
 {
