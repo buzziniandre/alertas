@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 16:22",
+"atualizado": "09/12 16:25",
 "alertas": [
 {
 "id": 65,
@@ -18,6 +18,15 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/09/ministro-da-secretaria-geral-boulos-defende-mudar-meta-de-inflacao-e-mandato-multiplo-para-o-banco-central.ghtml",
 "sub": "O ministro da Secretaria-Geral da Presidência, Guilherme Boulos, defendeu nesta quarta-feira mudanças na meta de inflação e na atuação do Banco Central (BC), de modo a dar maior peso à geração de empregos nas decisões da autoridade monetária. Para o ministro, as duas medidas seriam necessárias para",
 "hora": "09/12 16:18"
+},
+{
+"id": 67,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "PL do ajuste fiscal: Congresso e governo negociam aumento da retenção de recursos do Sistema S",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/pl-do-ajuste-fiscal-congresso-e-governo-negociam-aumento-da-retencao-de-recursos-do-sistema-s.ghtml",
+"sub": "Parlamentares articulam incluir no projeto de lei que integra o pacote de ajuste fiscal uma medida para aumentar a retenção de recursos do Sistema S. A iniciativa, que prevê ampliar a parcela da arrecadação que fica com a União, permitira elevar receitas sem aumentar a carga tributária das empresas.",
+"hora": "09/12 16:14"
 },
 {
 "id": 64,
