@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 09:30",
+"atualizado": "09/12 09:37",
 "alertas": [
+{
+"id": 754,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Governo Lula negocia com Congresso limite mais rígido para a alta dos gastos públicos",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-negocia-reforco-em-pec-para-cortar-despesas-e-congresso-quer-reduzir-trava-a-15.shtml",
+"sub": "Manchete atualizada (antes: “Governo Lula negocia reforço em PEC para cortar despesas, e Congresso quer reduzir trava a 1,5%”). O governo de Luiz Inácio Lula da Silva (PT) negocia com lideranças do Congresso Nacional um endurecimento na PEC (proposta de emenda à Constituição) de ajuste das contas pú",
+"hora": "09/12 09:36"
+},
 {
 "id": 753,
 "nota": 7,
@@ -395,15 +404,6 @@
 "titulo": "O que o Centrão quer incluir na PEC do ajuste fiscal",
 "link": "https://www.metropoles.com/brasil/o-que-o-centrao-quer-incluir-na-pec-do-ajuste-fiscal",
 "sub": "Parlamentares aceitaram corte de R$ 11 bilhões nas emendas, mas querem preservar indicações individuais e ampliar contribuição do Judiciário",
-"hora": "09/12 04:00"
-},
-{
-"id": 707,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Governo Lula negocia reforço em PEC para cortar despesas, e Congresso quer reduzir trava a 1,5%",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-negocia-reforco-em-pec-para-cortar-despesas-e-congresso-quer-reduzir-trava-a-15.shtml",
-"sub": "O governo de Luiz Inácio Lula da Silva (PT) negocia com lideranças do Congresso Nacional um reforço na PEC (proposta de emenda à Constituição) de ajuste das contas públicas , que pode ser votada no senado nesta quarta-feira (9). Leia mais (12/09/2026 - 04h00)",
 "hora": "09/12 04:00"
 },
 {
