@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 08:52",
+"atualizado": "09/12 08:58",
 "alertas": [
 {
 "id": 745,
@@ -9,6 +9,33 @@
 "link": "https://www.poder360.com.br/poder-congresso/relator-se-reune-com-moretti-e-durigan-para-discutir-ajuste-fiscal/",
 "sub": "Deputado Cláudio Cajado é relator do PL que compõe o pacote; texto deve ser votado nesta 4ª feira (9.dez) na Câmara",
 "hora": "09/12 08:48"
+},
+{
+"id": 748,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "CNA: proposta de incluir produtores em alta renda deve afetar 537 mil pessoas",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/09/cna-proposta-de-incluir-produtores-em-alta-renda-deve-afetar-537-mil-pessoas.htm",
+"sub": "rasília, 9 - A Confederação da Agricultura e Pecuária do Brasil (CNA) estima que a proposta do governo no âmbito do ajuste fiscal, de inclusão dos produtores rurais pessoas físicas com renda anual su...",
+"hora": "09/12 08:45"
+},
+{
+"id": 747,
+"nota": 7,
+"fonte": "G1",
+"titulo": "ANÁLISE: Corte de emendas pelo Congresso deve ser menor do que o esperado pelo governo",
+"link": "https://g1.globo.com/politica/blog/julia-duailibi/post/2026/12/09/analise-emendas-congresso.ghtml",
+"sub": "EMENDAS PARLAMENTARES ✂️ O corte em emendas a ser feito pelo Congresso deve ser menor do que o esperado pelo governo Lula com o envio para a Casa do pacote de ajuste fiscal. A proposta do governo era uma redução de 30% nas emendas, que somam R$ 60 bilhões, o que significaria uma economia de R$ 17 bi",
+"hora": "09/12 08:44"
+},
+{
+"id": 746,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Corte de emendas é teste de fogo do compromisso do Congresso com ajuste fiscal",
+"link": "https://oglobo.globo.com/economia/fabio-graner/post/2026/12/corte-de-emendas-e-teste-de-fogo-do-compromisso-do-congresso-com-ajuste-fiscal.ghtml",
+"sub": "Em meio ao esforço para fazer avançar seu pacote de medidas fiscais, o governo travava na noite de terça-feira intensas negociações para conseguir um corte substancial de emendas. As notícias apontavam que as discussões evoluíam para um redução de R$ 10,8 bilhões, que representaria um corte da ordem",
+"hora": "09/12 08:42"
 },
 {
 "id": 744,
@@ -3627,15 +3654,6 @@
 "link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/07/governo-anunciara-as-15h-plano-de-equilibrio-das-contas-publicas-com-moretti-durigan-e-trabuco.htm",
 "sub": "SÃO PAULO, 7 Dez (Reuters) - O governo anunciará às 15h ?desta segunda-feira nova ?etapa do plano de equilíbrio das contas públicas e ampliação de ?investimentos, de ?acordo ?com comunicado do Ministério ?do Planejamento e ?Orçamento.",
 "hora": "07/12 08:41"
-},
-{
-"id": 322,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Governo anuncia nesta segunda nova etapa do pacote fiscal para equilibrar contas públicas",
-"link": "https://g1.globo.com/economia/noticia/2026/12/07/governo-anuncia-nesta-segunda-nova-etapa-do-pacote-fiscal-para-equilibrar-contas-publicas.ghtml",
-"sub": "Governo pode apresentar nova etapa do pacote de ajuste fiscal nesta segunda (7) O governo do presidente Luiz Inácio Lula da Silva (PT) anuncia, nesta segunda-feira (7), as medidas que irão compor a próxima etapa do pacote de ajuste fiscal, com medidas para conter o crescimento das despesas públicas",
-"hora": "07/12 08:39"
 }
 ]
 }
