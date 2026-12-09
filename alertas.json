@@ -1,14 +1,41 @@
 {
-"atualizado": "09/12 19:22",
+"atualizado": "09/12 19:24",
 "alertas": [
 {
-"id": 155,
+"id": 158,
 "nota": 7,
 "fonte": "O Globo",
-"titulo": "Comissão aprova lei de diretrizes orçamentárias de 2027 que protege emendas de cortes extras",
+"titulo": "Comissão aprova Lei de Diretrizes Orçamentárias após relator recuar da blindagem de emendas parlamentares",
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/09/comissao-aprova-texto-base-da-lei-de-diretrizes-orcamentarias-de-2027-que-protege-emendas-de-cortes-extras.ghtml",
-"sub": "Manchete atualizada (antes: “Comissão aprova Lei de Diretrizes Orçamentárias após relator recuar da blindagem de emendas parlamentares”). A Comissão Mista de Orçamento (CMO) aprovou nesta quarta-feira o texto-base do projeto da Lei de Diretrizes Orçamentárias (LDO) de 2027, que traz as regras para o",
-"hora": "09/12 19:22"
+"sub": "Manchete atualizada (antes: “Comissão aprova lei de diretrizes orçamentárias de 2027 que protege emendas de cortes extras”). A Comissão Mista de Orçamento (CMO) aprovou nesta quarta-feira o projeto da Lei de Diretrizes Orçamentárias (LDO) de 2027, que traz as regras para o Orçamento do ano que vem, ",
+"hora": "09/12 19:24"
+},
+{
+"id": 159,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Banco Central mantém Selic em 13,75% e vê projeção de inflação mais alta em 2027 e 2028",
+"link": "https://oglobo.globo.com/economia/financas/noticia/2026/12/09/banco-central-mantem-selic-em-1375.ghtml",
+"sub": "Manchete atualizada (antes: “Mesmo com novo pacote fiscal, Banco Central mantém Selic em 13,75%”). O Comitê de Política Monetária (Copom) do Banco Central decidiu manter a taxa Selic em 13,75% ao ano pela segunda reunião consecutiva nesta quarta-feira, mesmo após o governo ter encaminhado dois proje",
+"hora": "09/12 19:24"
+},
+{
+"id": 160,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Senado aprova alíquota de 10,5% para CBS em 2027; texto vai à promulgação",
+"link": "https://www.cnnbrasil.com.br/politica/senado-aprova-aliquota-de-105-para-cbs-em-2027-texto-vai-a-promulgacao/",
+"sub": "Senado aprova alíquota de 10,5% para CBS em 2027, indo para promulgação.",
+"hora": "09/12 19:24"
+},
+{
+"id": 157,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Ajuste fiscal: relator de taxação das big techs recua em legalizar cigarro eletrônico no Brasil, mas autoriza exportação",
+"link": "https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-relator-de-taxacao-das-big-techs-recua-em-legalizar-cigarro-eletronico-no-brasil-mas-autoriza-exportacao.ghtml",
+"sub": "O deputado Cláudio Cajado (PP-BA), relator do projeto que taxa as big techs, recuou da proposta de legalizar os cigarros eletrônicos no Brasil. O relator apresentou uma nova versão do relatório em que autoriza a fabricação para exportação desses produtos. Segundo Cajado, legalizar cigarros eletrônic",
+"hora": "09/12 19:21"
 },
 {
 "id": 154,
@@ -18,6 +45,15 @@
 "link": "https://www.poder360.com.br/poder-economia/copom-eleva-de-47-para-51-projecao-de-inflacao-para-2027/",
 "sub": "Comitê também aumentou estimativa para 2028 e não sinalizou quando pretende retomar os cortes na taxa básica de juros",
 "hora": "09/12 19:21"
+},
+{
+"id": 156,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Reforma tributária: Senado aprova taxa de 10,5% para novo tributo federal",
+"link": "https://www.metropoles.com/brasil/reforma-tributaria-senado-aprova-taxa-de-105-para-novo-tributo-federal",
+"sub": "Percentual aprovado servirá de base para a cobrança da CBS, que substituirá o PIS e a Cofins a partir de janeiro",
+"hora": "09/12 19:18"
 },
 {
 "id": 152,
