@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 20:10",
+"atualizado": "09/12 20:12",
 "alertas": [
+{
+"id": 184,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Ajuste fiscal: relator propõe liberar cigarros eletrônicos, mas recua",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/ajuste-fiscal-relator-propoe-liberar-vapes-e-arrecadar-ate-r-13-7-bi",
+"sub": "Manchete atualizada (antes: “Ajuste fiscal: relator propõe liberar vapes e arrecadar até R$ 13,7 bi”). Cláudio Cajado havia incluído medida para compensar a retirada da taxação do agro; novo texto limita aval para itens voltados à exportação",
+"hora": "09/12 20:12"
+},
 {
 "id": 183,
 "nota": 8,
