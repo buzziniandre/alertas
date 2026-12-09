@@ -1,13 +1,22 @@
 {
-"atualizado": "09/12 18:02",
+"atualizado": "09/12 18:05",
 "alertas": [
 {
-"id": 112,
-"nota": 7,
+"id": 113,
+"nota": 8,
 "fonte": "Estadão",
-"titulo": "Congresso abre mão de calendário, mas livra emendas de congelamento para cumprir centro da meta",
+"titulo": "LDO 2027: Relator recua e mantém congelamento de emendas, mas blinda fundo partidário",
 "link": "https://www.estadao.com.br/economia/congresso-abre-mao-de-calendario-mas-livra-emendas-de-congelamento-para-cumprir-centro-da-meta/",
-"sub": "Manchete atualizada (antes: “LDO 2027: Relator recua e mantém congelamento de emendas, mas blinda fundo partidário”).",
+"sub": "Manchete atualizada (antes: “Congresso abre mão de calendário, mas livra emendas de congelamento para cumprir centro da meta”).",
+"hora": "09/12 18:05"
+},
+{
+"id": 114,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Congresso reduz corte nas emendas e desidrata novo acordo fiscal",
+"link": "https://veja.abril.com.br/politica/congresso-reduz-corte-nas-emendas-e-desidrata-novo-acordo-fiscal/",
+"sub": "Nova negociação entre líderes diminui a redução prevista inicialmente e mantém outras medidas para compensar o ajuste nas contas públicas",
 "hora": "09/12 18:02"
 },
 {
