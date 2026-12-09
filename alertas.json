@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 10:47",
+"atualizado": "09/12 10:54",
 "alertas": [
 {
 "id": 770,
@@ -17,6 +17,15 @@
 "titulo": "Alíquota da CBS vai ser 10,5% e não mais de 11,3%",
 "link": "https://www.poder360.com.br/poder-economia/aliquota-da-cbs-vai-ser-105-e-nao-mais-de-113/",
 "sub": "Percentual da Contribuição sobre Bens e Serviços (que substitui PIS e Cofins) a partir de 1º de janeiro foi acertado entre equipe econômica de Lula e integrantes do Congresso",
+"hora": "09/12 10:43"
+},
+{
+"id": 771,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Reforma Tributária: relator diz que alíquota de novo imposto será de 10,5%",
+"link": "https://www.metropoles.com/brasil/reforma-tributaria-relator-diz-que-aliquota-de-novo-imposto-sera-de-105",
+"sub": "Novo tributo, chamado de Contribuição sobre Bens e Serviços (CBS) começa a valer a partir de janeiro",
 "hora": "09/12 10:43"
 },
 {
@@ -3636,15 +3645,6 @@
 "link": "https://www.estadao.com.br/economia/governo-quer-alta-real-do-gasto-ate-15-ao-ano-com-pec-e-projeto-do-ajuste-fiscal-veja-medidas/",
 "sub": "Governo detalha limite de alta real do gasto em até 1,5% ao ano na PEC de ajuste.",
 "hora": "07/12 10:51"
-},
-{
-"id": 344,
-"nota": 8,
-"fonte": "SBT News",
-"titulo": "Lula recebe Trabuco antes de anúncio de novo ajuste fiscal",
-"link": "https://sbtnews.sbt.com.br/noticia/economia/lula-recebe-trabuco-antes-de-anuncio-de-novo-ajuste-fiscal",
-"sub": "Futuro ministro da Fazenda participa de reunião no Alvorada com integrantes do governo; medidas serão detalhadas nesta tarde",
-"hora": "07/12 10:47"
 },
 {
 "id": 366,
