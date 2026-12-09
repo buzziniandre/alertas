@@ -1,6 +1,33 @@
 {
-"atualizado": "09/12 00:12",
+"atualizado": "09/12 00:47",
 "alertas": [
+{
+"id": 702,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Governo tenta votar hoje na Câmara e no Senado projetos do pacote fiscal",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/governo-tenta-votar-hoje-na-camara-e-no-senado-projetos-do-pacote-fiscal.ghtml",
+"sub": "O governo tenta aprovar nesta quarta-feira, em votações simultâneas na Câmara e no Senado, as duas principais propostas do novo pacote de ajuste fiscal. Os senadores devem analisar a proposta de emenda à Constituição (PEC) que cria um gatilho de contenção de gastos e corta emendas parlamentares. Os",
+"hora": "09/12 00:35"
+},
+{
+"id": 701,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Reforma Tributária: comissão do Senado deve analisar hoje alíquota da CBS, após conversas entre governo e relator",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/reforma-tributaria-comissao-do-senado-deve-analisar-hoje-aliquota-da-cbs-apos-conversas-entre-governo-e-relator.ghtml",
+"sub": "A Comissão de Assuntos Econômicos (CAE) do Senado deve votar nesta quarta-feira, às 12h, a alíquota de referência da Contribuição sobre Bens e Serviços (CBS), o tributo federal criado pela Reforma Tributária que substitui o PIS e a Cofins a partir de 1º de janeiro. A votação estava prevista para est",
+"hora": "09/12 00:34"
+},
+{
+"id": 700,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Zona Franca de Manaus vira entrave no Senado para corte de benefícios fiscais da PEC",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/zona-franca-de-manaus-vira-entrave-no-senado-para-corte-de-beneficios-fiscais-da-pec.ghtml",
+"sub": "A redução dos benefícios tributários prevista na proposta de emenda à Constituição (PEC) do pacote fiscal enfrenta resistência no Senado por causa da Zona Franca de Manaus. A PEC prevê que, quando a dívida pública subir, os benefícios tributários federais fiquem limitados a 80% do valor atual, o que",
+"hora": "09/12 00:34"
+},
 {
 "id": 698,
 "nota": 8,
