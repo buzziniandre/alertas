@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 14:55",
+"atualizado": "09/12 14:57",
 "alertas": [
 {
 "id": 47,
@@ -9,6 +9,24 @@
 "link": "https://cbn.globo.com/politica/noticia/2026/12/09/congresso-negocia-mudancas-em-pacote-fiscal-com-reducao-de-cortes-nas-emendas-e-limite-menor-para-gastos.ghtml",
 "sub": "Nesta quarta-feira (9), o Congresso Nacional começa a votar a segunda etapa do pacote de ajuste fiscal do governo. As negociações giram em torno de uma redução no corte de emendas parlamentares e de uma trava mais rígida, de 1,5% para o crescimento das despesas públicas. O corte nas emendas parlamen",
 "hora": "09/12 14:53"
+},
+{
+"id": 48,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Warren Investimentos comunica saída de Felipe Salto, que integra a equipe de transição da Fazenda",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/09/warren-investimentos-comunica-sada-de-felipe-salto-que-integra-a-equipe-de-transio-da-fazenda.ghtml",
+"sub": "A Warren Investimentos comunicou nesta quarta-feira (9) que o economista Felipe Salto deixa suas funções de economista-chefe da instituição para integrar a equipe de transição no Ministério da Fazenda. Segundo a nota, Salto desempenhou um papel relevante no fortalecimento da área de estratégia fisca",
+"hora": "09/12 14:50"
+},
+{
+"id": 49,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Fachin se reúne com Moretti e Camilo Santana em meio a discussões sobre reajuste no Judiciário",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/fachin-se-reune-com-moretti-e-camilo-santana-em-meio-a-discussoes-sobre-reajuste-no-judiciario.ghtml",
+"sub": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, reuniu-se na tarde desta quarta-feira (9) com o ministro do Planejamento e Orçamento, Bruno Moretti, e com o senador Camilo Santana (PT-CE). O encontro ocorre em meio às discussões sobre o reajuste de salários de ministros e da trava de c",
+"hora": "09/12 14:50"
 },
 {
 "id": 44,
