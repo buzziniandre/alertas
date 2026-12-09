@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 13:35",
+"atualizado": "09/12 13:37",
 "alertas": [
+{
+"id": 25,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Governo preserva emendas individuais e de comissão e corta as de bancada",
+"link": "https://www.metropoles.com/brasil/governo-preserva-emendas-individuais-e-de-comissao-e-corta-as-de-bancada",
+"sub": "Acordo entre Executivo e Congresso altera desenho do ajuste fiscal, que previa redução de 30% na destinação às emendas parlamentares",
+"hora": "09/12 13:31"
+},
 {
 "id": 23,
 "nota": 7,
