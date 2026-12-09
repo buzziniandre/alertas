@@ -1,6 +1,24 @@
 {
-"atualizado": "09/12 12:42",
+"atualizado": "09/12 12:53",
 "alertas": [
+{
+"id": 16,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Parlamentares de Estados menores resistem à proposta de corte em 20% nas emendas de bancada",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/parlamentares-de-estados-menores-resistem-a-proposta-de-corte-em-20percent-nas-emendas-de-bancada.ghtml",
+"sub": "O acordo firmado pela equipe econômica do governo com a cúpula do Congresso para o avanço da proposta de emenda à Constituição (PEC) do ajuste fiscal enfrenta a resistência de parlamentares de pequenos Estados. A sugestão é de cortar 20% das emendas de bancada previstas para 2027. Matéria exclusiva",
+"hora": "09/12 12:45"
+},
+{
+"id": 15,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Felipe Salto deixa cargo de economista-chefe da Warren para integrar equipe de transição na Fazenda",
+"link": "https://www.estadao.com.br/economia/felipe-salto-deixa-cargo-economista-chefe-warren-equipe-transicao-fazenda/",
+"sub": "Felipe Salto deixa cargo na Warren para integrar a equipe na Fazenda.",
+"hora": "09/12 12:40"
+},
 {
 "id": 13,
 "nota": 7,
