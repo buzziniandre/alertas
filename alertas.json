@@ -1,4 +1,14 @@
 {
-"atualizado": "09/12 11:33",
-"alertas": []
+"atualizado": "09/12 11:38",
+"alertas": [
+{
+"id": 1,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Reforma tributária: Braga propõe CBS de 10,5%, abaixo do percentual do TCU",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/reforma-tributaria-relator-propoe-aliquota-de-10-5-para-a-cbs",
+"sub": "Manchete atualizada (antes: “Reforma tributária: relator propõe alíquota de 10,5% para a CBS”). Relator manteve os benefícios fiscais previstos na reforma tributária, mas alterou os anos-base do cálculo e a estimativa de perdas de arrecadação",
+"hora": "09/12 11:38"
+}
+]
 }
