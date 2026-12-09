@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 13:28",
+"atualizado": "09/12 13:30",
 "alertas": [
+{
+"id": 23,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Comissão do Senado aprova CBS de 10,5% após acordo com Durigan e Trabuco",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/comissao-do-senado-aprova-cbs-de-10-5-apos-acordo-com-durigan-e-trabuco",
+"sub": "Percentual é inferior aos 11,3% calculados pelo TCU; Renan Calheiros e Eduardo Braga articulam votação no plenário ainda nesta quarta-feira (9)",
+"hora": "09/12 13:29"
+},
 {
 "id": 21,
 "nota": 7,
@@ -9,6 +18,15 @@
 "link": "https://www.cnnbrasil.com.br/politica/comissao-do-senado-aprova-aliquota-de-105-para-cbs-em-2027/",
 "sub": "Comissão do Senado aprova alíquota de 10,5% para CBS em 2027, avançando na reforma tributária.",
 "hora": "09/12 13:27"
+},
+{
+"id": 22,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Comissão do Senado aprova alíquota de 10,5% da CBS sem alterar meta de arrecadação",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/comissao-do-senado-aprova-aliquota-de-105percent-da-cbs-sem-alterar-meta-de-arrecadacao.ghtml",
+"sub": "A Comissão de Assuntos Econômicos (CAE) do Senado aprovou nesta quarta-feira (9), em votação simbólica, a fixação da alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 10,5%, proposta pelo relator, senador Eduardo Braga (MDB-AM). A expectativa é que a resolução seja votada pelo pl",
+"hora": "09/12 13:26"
 },
 {
 "id": 20,
