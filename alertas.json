@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 11:55",
+"atualizado": "09/12 12:00",
 "alertas": [
+{
+"id": 6,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "FMI cobra ajuste fiscal mais ambicioso do Brasil e faz alerta sobre dívida",
+"link": "https://veja.abril.com.br/economia/fmi-cobra-ajuste-fiscal-mais-ambicioso-do-brasil-e-faz-alerta-sobre-divida/",
+"sub": "Organismo afirma que o elevado custo dos juros tem comprometido os investimentos produtivos no país",
+"hora": "09/12 11:52"
+},
 {
 "id": 4,
 "nota": 8,
