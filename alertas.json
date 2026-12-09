@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 18:20",
+"atualizado": "09/12 18:24",
 "alertas": [
+{
+"id": 121,
+"nota": 8,
+"fonte": "SBT News",
+"titulo": "Governo quer aprovar projeto de supersalários ainda neste ano",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/governo-quer-aprovar-projeto-de-supersalarios-ainda-neste-ano",
+"sub": "Regulamentação dos salários acima do teto no funcionalismo público estava prevista no primeiro pacote de ajuste fiscal; prazo iria até 5 de março",
+"hora": "09/12 18:22"
+},
 {
 "id": 118,
 "nota": 8,
