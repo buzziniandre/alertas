@@ -1,6 +1,15 @@
 {
-"atualizado": "08/12 23:15",
+"atualizado": "08/12 23:30",
 "alertas": [
+{
+"id": 694,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Governo estuda cortar só emendas de bancada na PEC do ajuste fiscal",
+"link": "https://www.poder360.com.br/poder-congresso/governo-estuda-cortar-so-emendas-de-bancada-na-pec-do-ajuste-fiscal/",
+"sub": "Proposta original reduzia todos os tipos em 30%, mas encontrou resistência; Jaques Wagner afirma que senadores avaliam zerar repasses de bancada",
+"hora": "08/12 23:25"
+},
 {
 "id": 693,
 "nota": 8,
