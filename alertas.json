@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 15:28",
+"atualizado": "09/12 15:34",
 "alertas": [
+{
+"id": 55,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Câmara deve votar projeto que aumenta impostos de big techs, bancos e produtores rurais de alta renda",
+"link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+"sub": "Câmara deve votar projeto que aumenta impostos de big techs, bancos e produtores rurais de alta renda Proposta faz parte do novo pacote de ajuste fiscal do governo e prevê aumento de arrecadação de R$ 18 bilhões em 2027. Deputados aprovaram a urgência do texto na terça-feira (8). A Câmara dos Deputa",
+"hora": "09/12 15:32"
+},
 {
 "id": 54,
 "nota": 7,
