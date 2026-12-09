@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 06:11",
+"atualizado": "09/12 06:23",
 "alertas": [
+{
+"id": 730,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Setor imobiliário teme menor acesso a capital com pacote fiscal",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/09/setor-imobiliario-critica-cobranca-de-iof-em-pacote-fiscal.ghtm",
+"sub": "Entidades que representam empresas do setor imobiliário, de construção e incorporação, como a Abrainc e a CBIC, criticaram parte das medidas anunciadas pelo governo no pacote fiscal, sustentando que a cobrança de IOF vai reduzir o acesso do setor a uma fonte de capital que tem ganhado espaço para fi",
+"hora": "09/12 06:19"
+},
 {
 "id": 729,
 "nota": 7,
