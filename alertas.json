@@ -1,14 +1,23 @@
 {
-"atualizado": "09/12 17:54",
+"atualizado": "09/12 17:56",
 "alertas": [
 {
-"id": 104,
-"nota": 8,
+"id": 108,
+"nota": 7,
 "fonte": "Estadão",
 "titulo": "Congresso abre mão de calendário, mas livra emendas de congelamento para cumprir centro da meta",
 "link": "https://www.estadao.com.br/economia/congresso-abre-mao-de-calendario-mas-livra-emendas-de-congelamento-para-cumprir-centro-da-meta/",
 "sub": "Manchete atualizada (antes: “LDO 2027: Relator recua e mantém congelamento de emendas, mas blinda fundo partidário”).",
-"hora": "09/12 17:54"
+"hora": "09/12 17:56"
+},
+{
+"id": 107,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Comissão aprova LDO de 2027 com meta fiscal de R$ 73,2 bilhões",
+"link": "https://www.poder360.com.br/poder-congresso/comissao-aprova-ldo-de-2027-com-meta-fiscal-de-r-732-bilhoes/",
+"sub": "Texto amplia mecanismos de contenção de gastos e protege emendas impositivas de contingenciamento adicional; segue ao plenário",
+"hora": "09/12 17:55"
 },
 {
 "id": 106,
