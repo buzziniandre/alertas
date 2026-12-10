@@ -1,6 +1,24 @@
 {
-"atualizado": "10/12 11:22",
+"atualizado": "10/12 11:28",
 "alertas": [
+{
+"id": 370,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Relator recua e retira trecho sobre escala 5x2 da PEC do ajuste fiscal",
+"link": "https://www.cnnbrasil.com.br/politica/relator-recua-e-retira-trecho-sobre-escala-5x2-da-pec-do-ajuste-fiscal/",
+"sub": "Relator retira trecho sobre escala 5x2 da PEC do ajuste fiscal, alterando o escopo da medida.",
+"hora": "10/12 11:28"
+},
+{
+"id": 369,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Rafael Fonteles pediu MEC a Lula e deve abrir disputa presidencial com Camilo Santana",
+"link": "https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/rafael-fonteles-pediu-mec-a-lula-e-deve-abrir-disputa-presidencial-com-camilo-santana.shtml",
+"sub": "O governador do Piauí, Rafael Fonteles ( PT -PI), surpreendeu o entorno de Lula ao pedir explicitamente ao presidente para integrar seu próximo governo. Leia mais (12/10/2026 - 11h24)",
+"hora": "10/12 11:24"
+},
 {
 "id": 368,
 "nota": 7,
