@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 20:32",
+"atualizado": "10/12 20:40",
 "alertas": [
+{
+"id": 536,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Câmara deve votar ainda hoje PEC do ajuste fiscal aprovada pelo Senado",
+"link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+"sub": "Manchete atualizada (antes: “Câmara começa a discutir PEC do ajuste fiscal aprovada pelo Senado”). Câmara deve votar ainda hoje PEC do ajuste fiscal aprovada pelo Senado Senadores aprovaram proposta após relator anunciar série de mudanças no texto. Entre elas, a alteração de regras de financiamento ",
+"hora": "10/12 20:40"
+},
 {
 "id": 535,
 "nota": 7,
@@ -792,15 +801,6 @@
 "link": "https://valor.globo.com/politica/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-em-primeiro-turno.ghtml",
 "sub": "Manchete atualizada (antes: “Senado aprova PEC do ajuste fiscal em primeiro turno”). O plenário do Senado aprovou nesta quinta-feira (10) em dois turnos a proposta de emenda à Constituição (PEC) que promove um novo ajuste fiscal, por 66 votos a favor e 8 contra. A aprovação ocorreu após o relator re",
 "hora": "10/12 14:23"
-},
-{
-"id": 438,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Câmara deve votar ainda hoje PEC do ajuste fiscal aprovada pelo Senado",
-"link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-"sub": "Manchete atualizada (antes: “Câmara aprova projeto que taxa big techs, aumenta imposto sobre bancos e legaliza vapes”). Câmara deve votar ainda hoje PEC do ajuste fiscal aprovada pelo Senado Senadores aprovaram proposta após relator anunciar série de mudanças no texto. Entre elas, a alteração de reg",
-"hora": "10/12 14:16"
 },
 {
 "id": 437,
