@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 22:52",
+"atualizado": "09/12 22:57",
 "alertas": [
+{
+"id": 258,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Líder do PT usa PEC do ajuste para alterar escala 6x1 e confirmar que descanso extra não será remunerado",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/lider-do-pt-usa-pec-do-ajuste-para-alterar-escala-6x1-e-confirmar-que-descanso-extra-nao-sera-remunerado.shtml",
+"sub": "Líder do PT no Senado e favorito para ocupar a Casa Civil do quarto governo Lula (PT), o senador Camilo Santana (CE) usou a PEC (Proposta de Emenda à Constituição) do ajuste fiscal para alterar de surpresa o fim da escala 6x1 e determinar que o descanso semanal extra não será mais remunerado, como p",
+"hora": "09/12 22:55"
+},
 {
 "id": 257,
 "nota": 7,
