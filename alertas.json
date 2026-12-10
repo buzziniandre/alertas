@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 20:43",
+"atualizado": "10/12 20:45",
 "alertas": [
 {
 "id": 536,
@@ -9,6 +9,15 @@
 "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
 "sub": "Manchete atualizada (antes: “Câmara deve votar ainda hoje PEC do ajuste fiscal aprovada pelo Senado”). Câmara começa a discutir PEC do ajuste fiscal aprovada pelo Senado Senadores aprovaram proposta após relator anunciar série de mudanças no texto. Entre elas, a alteração de regras de financiamento ",
 "hora": "10/12 20:42"
+},
+{
+"id": 538,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Câmara começa a analisar PEC do ajuste fiscal após desidratação em corte de emendas",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/camara-comeca-a-analisar-pec-do-ajuste-fiscal-apos-desidratacao-em-corte-de-emendas.shtml",
+"sub": "A Câmara dos Deputados começou a analisar, na noite desta quinta-feira (10), a PEC (proposta de emenda à Constituição) de ajuste fiscal do governo Lula (PT), horas após o Senado Federal aprovar o texto em dois turnos, com mudanças que desidrataram o corte previsto sobre emendas parlamentares e a eco",
+"hora": "10/12 20:40"
 },
 {
 "id": 537,
