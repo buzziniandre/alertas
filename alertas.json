@@ -1,6 +1,24 @@
 {
-"atualizado": "10/12 01:14",
+"atualizado": "10/12 01:16",
 "alertas": [
+{
+"id": 280,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Ajuste fiscal: Senado adia votação de PEC com ações de contenção de gastos",
+"link": "https://www.cnnbrasil.com.br/politica/ajuste-fiscal-senado-adia-votacao-de-pec-com-acoes-de-contencao-de-gastos/",
+"sub": "Senado adia votação da PEC do ajuste fiscal, mantendo incerteza sobre os limites de gastos.",
+"hora": "10/12 01:16"
+},
+{
+"id": 279,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Senado adia PEC fiscal, que reduz corte em emendas e flexibiliza 5 X 2",
+"link": "https://www.poder360.com.br/poder-congresso/senado-adia-pec-fiscal-que-reduz-corte-em-emendas-e-flexibiliza-5-x-2/",
+"sub": "Texto também autoriza doações de empresas a campanhas eleitorais quando acionado o gatilho fiscal e mantém corte de 30% no Fundo Eleitoral",
+"hora": "10/12 01:16"
+},
 {
 "id": 277,
 "nota": 8,
