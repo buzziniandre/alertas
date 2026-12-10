@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 20:27",
+"atualizado": "10/12 20:32",
 "alertas": [
+{
+"id": 535,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Presidente do PT diz que governo não deu aval a financiamento privado de campanha e defende discutir tema no futuro",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/presidente-do-pt-diz-que-governo-nao-deu-aval-a-financiamento-privado-de-campanha-e-defende-discutir-tema-no-futuro.shtml",
+"sub": "O presidente do PT, Edinho Silva, disse nesta quinta-feira (10) que a volta do financiamento privado de campanhas não teve aval do governo Lula e que o tema deveria ser discutido em outro momento. De acordo com Edinho, o ideal seria debater o assunto em um projeto de reforma política mais ampla. Lei",
+"hora": "10/12 20:29"
+},
 {
 "id": 534,
 "nota": 7,
