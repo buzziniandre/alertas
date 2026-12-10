@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 16:54",
+"atualizado": "10/12 16:56",
 "alertas": [
+{
+"id": 483,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Senado aprova taxação de big techs e aumento de imposto sobre bancos",
+"link": "https://www.metropoles.com/brasil/senado-taxa-big-techs-e-eleva-imposto-sobre-bancos",
+"sub": "Manchete atualizada (antes: “Senado aprova texto-base que taxa big techs e eleva imposto sobre bancos”). Projeto de ajuste fiscal também estabelece regras para o \"imposto do pecado\". Texto voltará à Câmara após alterações feitas pelos senadores",
+"hora": "10/12 16:56"
+},
 {
 "id": 482,
 "nota": 7,
@@ -81,15 +90,6 @@
 "link": "https://valor.globo.com/politica/noticia/2026/12/10/motta-determina-que-pec-do-ajuste-fiscal-seja-apensada-da-reforma-da-previdncia-de-temer-para-acelerar-tramitao.ghtml",
 "sub": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), determinou que a proposta de emenda à Constituição (PEC) do ajuste fiscal seja apensada à PEC da Reforma da Previdência apresentada por Michel Temer (MDB) em 2016. A proposta está pronta para apreciação em Plenário e o objetivo é ac",
 "hora": "10/12 16:37"
-},
-{
-"id": 470,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Senado aprova texto-base que taxa big techs e eleva imposto sobre bancos",
-"link": "https://www.metropoles.com/brasil/senado-taxa-big-techs-e-eleva-imposto-sobre-bancos",
-"sub": "Projeto também estabelece regras para o Imposto Seletivo. Senadores ainda precisam analisar destaques",
-"hora": "10/12 16:36"
 },
 {
 "id": 480,
