@@ -1,6 +1,33 @@
 {
-"atualizado": "10/12 17:54",
+"atualizado": "10/12 17:57",
 "alertas": [
+{
+"id": 509,
+"nota": 8,
+"fonte": "SBT News",
+"titulo": "Helder Barbalho diz que MDB negocia assumir articulação política de Lula",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/helder-barbalho-diz-que-mdb-negocia-mais-espaco-no-governo-lula",
+"sub": "Ao SBT News, senador eleito pelo Pará confirmou que conversas envolvem a indicação de Isnaldo Bulhões Jr., para a Secretaria de Relações Institucionais",
+"hora": "10/12 17:55"
+},
+{
+"id": 508,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "MDB quer Paredão na Comunicação e reivindica três ministérios",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/10/mdb-quer-paredao-na-comunicacao-e-reivindica-tres-ministerios.htm",
+"sub": "Deputados do MDB articulam a indicação do deputado federal Yury Paredão (MDB) para o Ministério das Comunicações na próxima gestão do presidente Lula. A pasta faz parte da proposta que o partido deve apresentar como condição de apoio ao novo governo.",
+"hora": "10/12 17:54"
+},
+{
+"id": 510,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Congresso é ‘puxadinho do Executivo’, diz deputado do PL",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/congresso-e-puxadinho-do-executivo-diz-deputado-do-pl",
+"sub": "Alberto Fraga critica articulação para aprovação do ajuste fiscal, questiona atuação das lideranças partidárias e antecipa voto contrário à PEC",
+"hora": "10/12 17:54"
+},
 {
 "id": 502,
 "nota": 7,
