@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 13:47",
+"atualizado": "10/12 13:54",
 "alertas": [
+{
+"id": 432,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Relator da PEC fiscal recua e não vai direcionar mais parte dos recursos para investimentos",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/relator-da-pec-fiscal-recua-e-direciona-economia-da-proposta-apenas-para-melhora-das-contas-publicas.ghtml",
+"sub": "Manchete atualizada (antes: “Relator da PEC fiscal recua e direciona economia da proposta apenas para melhora das contas públicas”). O relator da proposta de emenda à Constituição (PEC) do ajuste fiscal, senador Camilo Santana (PT-CE), recuou de destinar parte da economia obtida com a proposta ao fu",
+"hora": "10/12 13:54"
+},
 {
 "id": 431,
 "nota": 7,
@@ -18,15 +27,6 @@
 "link": "https://www.poder360.com.br/poder-economia/saiba-quais-impostos-foram-elevados-ou-criados-pelo-pl-do-ajuste-fiscal/",
 "sub": "Pacote impacta bancos, big techs e títulos incentivados; texto foi aprovado pela Câmara e segue para o Senado",
 "hora": "10/12 13:36"
-},
-{
-"id": 429,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Relator da PEC fiscal recua e direciona economia da proposta apenas para melhora das contas públicas",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/relator-da-pec-fiscal-recua-e-direciona-economia-da-proposta-apenas-para-melhora-das-contas-publicas.ghtml",
-"sub": "O relator da proposta de emenda à Constituição (PEC) do ajuste fiscal, senador Camilo Santana (PT-CE), recuou de destinar parte da economia obtida com a proposta ao fundo de investimento, também criado pela iniciativa, direcionando a totalidade para contribuir com o resultado das contas públicas. A",
-"hora": "10/12 13:31"
 },
 {
 "id": 428,
