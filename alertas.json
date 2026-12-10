@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 06:01",
+"atualizado": "10/12 06:03",
 "alertas": [
+{
+"id": 316,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Com nova Esplanada em montagem, Lula e Alckmin são diplomados pelo TSE",
+"link": "https://veja.abril.com.br/politica/com-nova-esplanada-em-montagem-lula-e-alckmin-sao-diplomados-pelo-tse/",
+"sub": "Marcada para 17h, a cerimônia terá aproximadamente mil convidados, entre eles, políticos e membros dos Três Poderes",
+"hora": "10/12 06:01"
+},
 {
 "id": 315,
 "nota": 8,
