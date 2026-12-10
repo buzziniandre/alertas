@@ -1,6 +1,24 @@
 {
-"atualizado": "10/12 16:36",
+"atualizado": "10/12 16:38",
 "alertas": [
+{
+"id": 470,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Senado aprova texto-base que taxa big techs e eleva imposto sobre bancos",
+"link": "https://www.metropoles.com/brasil/senado-taxa-big-techs-e-eleva-imposto-sobre-bancos",
+"sub": "Projeto também estabelece regras para o Imposto Seletivo. Senadores ainda precisam analisar destaques",
+"hora": "10/12 16:36"
+},
+{
+"id": 469,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Congresso aprova PL de ajuste fiscal com taxação de big techs",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/10/senado-vota-pl-do-ajuste-fiscal-que-veio-da-camara.ghtm",
+"sub": "Senado aprovou nesta quinta-feira (10) o texto-base do projeto de lei (PL) que faz parte do pacote de ajuste fiscal apresentado pelo governo Lula (PT) para melhorar as contas públicas e enfrentar o ...",
+"hora": "10/12 16:34"
+},
 {
 "id": 468,
 "nota": 7,
