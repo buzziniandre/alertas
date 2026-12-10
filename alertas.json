@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 08:30",
+"atualizado": "10/12 08:32",
 "alertas": [
 {
 "id": 333,
@@ -9,6 +9,15 @@
 "link": "https://platobr.com.br/o-convite-do-presidente-que-contraria-a-investida-dos-movimentos-sociais",
 "sub": "O convite do presidente Luiz Inácio Lula da Silva (PT) a Marcelo Freixo (PT-RJ) para comandar o Ministério dos Direitos Humanos e da Cidadania no próximo governo incomodou setores dos movimentos sociais que se mobilizaram pela indicação da deputada federal Erika Kokay (PT-DF). Conforme revelou o Pla",
 "hora": "10/12 08:30"
+},
+{
+"id": 334,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Governo renova isençăo de impostos sobre gasolina e etanol até dia 31",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/10/desoneracao-gasolina-e-etanol.ghtm",
+"sub": "O governo federal editou um decreto no final da noite de ontem (9) para prorrogar novamente isençăo de impostos sobre a gasolina e o etanol. A desoneraçăo permanece válida até 31 de dezembro de 2026.",
+"hora": "10/12 08:29"
 },
 {
 "id": 332,
