@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 10:21",
+"atualizado": "10/12 10:25",
 "alertas": [
+{
+"id": 356,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Ajuste fiscal ameaça 54 unidades do Sesc e 26 escolas do Senac",
+"link": "https://sbtnews.sbt.com.br/noticia/brasil/ajuste-fiscal-ameaca-54-unidades-do-sesc-e-26-escolas-do-senac-diz-cnc",
+"sub": "Em entrevista ao SBT News, José Roberto Tadros criticou a elevação de 3,5% para 7% da taxa retida pela Receita Federal sobre os repasses ao Sistema S",
+"hora": "10/12 10:23"
+},
 {
 "id": 355,
 "nota": 7,
