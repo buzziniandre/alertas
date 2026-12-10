@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 16:00",
+"atualizado": "10/12 16:02",
 "alertas": [
+{
+"id": 460,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Senado aprova projeto de ajuste fiscal com modificações e texto voltará à Câmara",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/senado-comeca-a-analisar-projeto-de-lei-do-ajuste-fiscal-que-ja-passou-pela-camara.shtml",
+"sub": "Manchete atualizada (antes: “Relator no Senado de projeto para aumento de receitas reduz uso de crédito tributário por bancos”). O Senado aprovou na tarde desta quinta-feira (10) o texto-base do projeto de lei do governo Lula para aumentar suas receitas em 2027. O texto teve mudanças em relação ao q",
+"hora": "10/12 16:02"
+},
 {
 "id": 458,
 "nota": 7,
@@ -11,21 +20,21 @@
 "hora": "10/12 16:00"
 },
 {
+"id": 459,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Ajuste fiscal: Senado aprova texto-base de projeto que taxa big techs e aumenta imposto sobre bancos",
+"link": "https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-senado-aprova-texto-base-de-projeto-que-taxa-big-techs-e-aumenta-imposto-sobre-bancos.ghtml",
+"sub": "O Senado Federal aprovou nesta quinta-feira (10) o projeto de lei que faz parte do pacote de ajuste fiscal enviado pelo governo Lula ao Congresso. O texto foi aprovado em votação simbólica. Como parlamentares pediram verificação, o Senado realiza uma outra votação nominal, em que cada senador declar",
+"hora": "10/12 15:55"
+},
+{
 "id": 455,
 "nota": 8,
 "fonte": "Valor",
 "titulo": "Procuradora-Geral da Fazenda Nacional deve seguir no cargo na gestão Trabuco, segundo fontes",
 "link": "https://valor.globo.com/brasil/noticia/2026/12/10/procuradora-geral-da-fazenda-nacional-deve-seguir-no-cargo-na-gestao-trabuco-segundo-fontes.ghtml",
 "sub": "A Procuradora-Geral da Fazenda Nacional, Anelize Lenzi Ruas de Almeida, deve seguir à frente da pasta durante a gestão do novo ministro da Fazenda, Luiz Carlos Trabuco, segundo fontes ouvidas pelo Valor. O futuro ministro teria feito o convite à procuradora, que teria aceitado permanecer no cargo. M",
-"hora": "10/12 15:51"
-},
-{
-"id": 453,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Relator no Senado de projeto para aumento de receitas reduz uso de crédito tributário por bancos",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/senado-comeca-a-analisar-projeto-de-lei-do-ajuste-fiscal-que-ja-passou-pela-camara.shtml",
-"sub": "Manchete atualizada (antes: “Senado começa a analisar projeto de lei do ajuste fiscal, que já passou pela Câmara”). O Senado começou a analisar na tarde desta quinta-feira (10) o projeto de lei do governo Lula para aumentar suas receitas em 2027. Leia mais (12/10/2026 - 13h40)",
 "hora": "10/12 15:51"
 },
 {
