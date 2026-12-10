@@ -1,6 +1,24 @@
 {
-"atualizado": "10/12 18:17",
+"atualizado": "10/12 18:28",
 "alertas": [
+{
+"id": 515,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Confederações empresariais recorrem ao STF para ampliar prazo da reforma tributária",
+"link": "https://oglobo.globo.com/conteudo-de-marca/cnc-noticias/noticia/2026/12/10/confederacoes-empresariais-recorrem-ao-stf-para-ampliar-prazo-da-reforma-tributaria.ghtml",
+"sub": "A Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC), a Confederação da Agricultura e Pecuária do Brasil (CNA) e a Confederação Nacional do Transporte (CNT) protocolaram, no dia 25 de novembro, no Supremo Tribunal Federal (STF), uma ação conjunta com pedido de liminar para suspender",
+"hora": "10/12 18:21"
+},
+{
+"id": 514,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Lula escolhe Rafael Fonteles para MEC e abre disputa por sua sucessão no PT",
+"link": "https://www.estadao.com.br/politica/lula-escolhe-rafael-fonteles-para-mec-e-abre-disputa-por-sua-sucessao-no-pt/",
+"sub": "Lula escolhe Rafael Fonteles para o Ministério da Educação, movimentando a montagem ministerial.",
+"hora": "10/12 18:17"
+},
 {
 "id": 513,
 "nota": 8,
