@@ -1,6 +1,24 @@
 {
-"atualizado": "09/12 21:53",
+"atualizado": "09/12 22:03",
 "alertas": [
+{
+"id": 231,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Congresso articula aumento para servidores enquanto discute ajuste fiscal",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-articula-aumento-para-servidores-enquanto-discute-ajuste-fiscal.shtml",
+"sub": "O Congresso Nacional prepara a derrubada de vetos do presidente Luiz Inácio Lula da Silva (PT) para aumentar o salário de servidores públicos, enquanto também avança com o novo pacote de ajuste fiscal . A articulação conta com o aval do governo, segundo interlocutores a par das negociações entre o E",
+"hora": "09/12 21:58"
+},
+{
+"id": 230,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Lula se reúne com cotados para ocupar ministérios e PT pode ter 16 das 40 pastas; veja nomes",
+"link": "https://www.estadao.com.br/politica/lula-se-reune-com-cotados-para-ocupar-ministerios-e-pt-pode-ter-16-das-40-pastas-veja-nomes/",
+"sub": "Lula se reúne com cotados e avança na definição da Esplanada com expectativa de fatia relevante para o PT.",
+"hora": "09/12 21:52"
+},
 {
 "id": 228,
 "nota": 7,
@@ -9,6 +27,15 @@
 "link": "https://sbtnews.sbt.com.br/noticia/politica/ajuste-fiscal-relator-retoma-financiamento-privado-para-eleicao",
 "sub": "Camilo Santana (PT-CE) incluiu trecho diante da previsão de corte no fundo eleitoral; financiamento empresarial foi proibido pelo STF em 2015",
 "hora": "09/12 21:50"
+},
+{
+"id": 229,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Lula deve indicar governador do Piauí para comandar Educação",
+"link": "https://www.estadao.com.br/politica/lula-deve-indicar-governador-do-piaui-para-comandar-educacao/",
+"sub": "Lula deve indicar Rafael Fonteles para o Ministério da Educação, definindo nomes importantes da nova Esplanada.",
+"hora": "09/12 21:42"
 },
 {
 "id": 227,
