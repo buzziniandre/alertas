@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 16:25",
+"atualizado": "10/12 16:31",
 "alertas": [
+{
+"id": 466,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Ajuste fiscal: tentativa de aliviar Sistema S une governistas e oposição",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/ajuste-fiscal-alivio-para-o-sistema-s-une-governistas-e-oposicao",
+"sub": "Senadores tentaram retirar trecho do projeto que aumenta cobrança sobre entidades voltadas à formação técnica e profissional",
+"hora": "10/12 16:29"
+},
 {
 "id": 463,
 "nota": 7,
