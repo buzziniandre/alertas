@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 23:48",
+"atualizado": "09/12 23:59",
 "alertas": [
+{
+"id": 265,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Cálculos preliminares do governo indicam que parecer da PEC fiscal reduz impacto na despesa para cerca de R$ 74 bilhões",
+"link": "https://oglobo.globo.com/economia/fabio-graner/coluna/2026/12/calculos-preliminares-do-governo-indicam-que-parecer-da-pec-fiscal-reduz-impacto-na-despesa-para-cerca-de-r-74-bilhoes.ghtml",
+"sub": "Cálculos preliminares do governo sobre o impacto do parecer da PEC do ajuste fiscal apontam para uma redução de despesas da ordem de R$ 74 bilhões no primeiro ano de vigência das medidas. A estimativa considera o conjunto de iniciativas em discussão, incluindo a redução do corte de emendas parlament",
+"hora": "09/12 23:48"
+},
 {
 "id": 264,
 "nota": 7,
