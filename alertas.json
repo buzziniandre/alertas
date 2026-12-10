@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 15:58",
+"atualizado": "10/12 16:00",
 "alertas": [
+{
+"id": 458,
+"nota": 7,
+"fonte": "PlatôBR",
+"titulo": "O aval do STF para a volta do financiamento privado",
+"link": "https://platobr.com.br/o-aval-do-stf-para-a-volta-do-financiamento-privado",
+"sub": "A proposta que permite a retomada das doações de empresas a campanhas políticas quando for acionado o gatilho de contenção da dívida pública recebeu o aval de ministros do STF. O relator da PEC do ajuste fiscal, senador Camilo Santana (PT-CE), incluiu esse trecho no texto por sugestão de Davi Alcolu",
+"hora": "10/12 16:00"
+},
 {
 "id": 455,
 "nota": 8,
