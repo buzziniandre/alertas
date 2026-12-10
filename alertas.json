@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 13:12",
+"atualizado": "10/12 13:14",
 "alertas": [
+{
+"id": 423,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Senado aprova PEC que corta 10% de emendas e retoma doações privada a campanhas; texto vai à Câmara",
+"link": "https://www.estadao.com.br/economia/senado-pec-ajuste-fiscal-governo-lula/",
+"sub": "Manchete atualizada (antes: “Senado aprova em 1º turno PEC que corta 10% de emendas e retoma doações de empresas a campanhas”).",
+"hora": "10/12 13:14"
+},
 {
 "id": 421,
 "nota": 8,
@@ -9,6 +18,15 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-apos-acordo-entre-governo-e-oposicao.ghtml",
 "sub": "Manchete atualizada (antes: “Senado aprova PEC que reduz despesas e abre caminho para financiamento empresarial de campanhas”). O Senado aprovou nesta quinta-feira, em dois turnos, a proposta de emenda à Constituição (PEC) do ajuste fiscal após um acordo entre governo e oposição. O texto corta emend",
 "hora": "10/12 13:11"
+},
+{
+"id": 422,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Congresso altera pacote de ajuste fiscal e desidratação chega a R$ 25 bi; entenda as mudanças",
+"link": "https://www.estadao.com.br/economia/congresso-pacote-ajuste-fiscal-desidratacao-entenda-mudancas/",
+"sub": "Balanço detalha desidratação de R$ 25 bilhões no pacote de ajuste fiscal aprovado no Congresso.",
+"hora": "10/12 13:09"
 },
 {
 "id": 419,
@@ -170,15 +188,6 @@
 "titulo": "Após acordo com oposição, PEC do ajuste fiscal passa no Senado em 1º turno",
 "link": "https://economia.uol.com.br/noticias/redacao/2026/12/10/votacao-da-pec-do-ajuste-fiscal-no-senado-2-dia.ghtm",
 "sub": "O Plenário do Senado aprovou nesta quinta-feira (10), em primeiro turno, a Proposta de Emenda à Constituição conhecida como PEC do ajuste fiscal. A votação foi concluída após um acordo firmado pela manhã entre o relator, senador Camilo Santana (PT-CE), e a oposição, liderada por Rogério Marinho (PL-",
-"hora": "10/12 12:40"
-},
-{
-"id": 407,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Senado aprova em 1º turno PEC que corta 10% de emendas e retoma doações de empresas a campanhas",
-"link": "https://www.estadao.com.br/economia/senado-pec-ajuste-fiscal-governo-lula/",
-"sub": "Senado aprova em 1º turno PEC do ajuste fiscal com corte de 10% em emendas e doações de empresas.",
 "hora": "10/12 12:40"
 },
 {
