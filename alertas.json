@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 09:07",
+"atualizado": "10/12 09:25",
 "alertas": [
+{
+"id": 345,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Republicanos tenta contornar exigência de Lula por parlamentares para ministérios",
+"link": "https://veja.abril.com.br/politica/republicanos-tenta-contornar-exigencia-de-lula-por-parlamentares-para-ministerios/",
+"sub": "Na negociação com partidos do Centrão por espaço no governo, presidente dá preferência para deputados e senadores, de olho em votos no Congresso",
+"hora": "10/12 09:23"
+},
 {
 "id": 344,
 "nota": 7,
