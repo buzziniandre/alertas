@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 01:53",
+"atualizado": "10/12 02:03",
 "alertas": [
+{
+"id": 288,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Câmara aprova PL de ajuste fiscal com taxação a LCI e LCA",
+"link": "https://www.poder360.com.br/poder-congresso/camara-aprova-pl-que-libera-cigarro-eletronico-e-taxa-titulos/",
+"sub": "Manchete atualizada (antes: “Câmara aprova PL que libera cigarro eletrônico e taxa títulos”). Relatório de Cláudio Cajado estima uma arrecadação em R$ 8,9 bilhões e soma regras a texto de Paulo Pimenta",
+"hora": "10/12 02:03"
+},
 {
 "id": 287,
 "nota": 7,
@@ -405,15 +414,6 @@
 "link": "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-de-lei-do-ajuste-fiscal/",
 "sub": "Câmara aprova projeto de ajuste fiscal com taxação de big techs e isenção ao agro.",
 "hora": "09/12 22:26"
-},
-{
-"id": 238,
-"nota": 8,
-"fonte": "Poder360",
-"titulo": "Câmara aprova PL que libera cigarro eletrônico e taxa títulos",
-"link": "https://www.poder360.com.br/poder-congresso/camara-aprova-pl-que-libera-cigarro-eletronico-e-taxa-titulos/",
-"sub": "Relatório de Cláudio Cajado estima uma arrecadação em R$ 13 bilhões e soma regras a texto de Paulo Pimenta",
-"hora": "09/12 22:24"
 },
 {
 "id": 237,
