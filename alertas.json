@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 21:00",
+"atualizado": "09/12 21:03",
 "alertas": [
+{
+"id": 207,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Relator na Câmara exclui taxação de alta renda do agro do pacote fiscal",
+"link": "https://veja.abril.com.br/economia/relator-na-camara-exclui-taxacao-de-alta-renda-do-agro-do-pacote-fiscal/",
+"sub": "O substitutivo apresentado pelo parlamentar manteve a tributação das big techs e aumentou a contribuição sobre o lucro dos bancos",
+"hora": "09/12 20:59"
+},
 {
 "id": 202,
 "nota": 8,
