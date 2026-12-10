@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 02:03",
+"atualizado": "10/12 02:08",
 "alertas": [
 {
 "id": 288,
@@ -9,6 +9,24 @@
 "link": "https://www.poder360.com.br/poder-congresso/camara-aprova-pl-que-libera-cigarro-eletronico-e-taxa-titulos/",
 "sub": "Manchete atualizada (antes: “Câmara aprova PL que libera cigarro eletrônico e taxa títulos”). Relatório de Cláudio Cajado estima uma arrecadação em R$ 8,9 bilhões e soma regras a texto de Paulo Pimenta",
 "hora": "10/12 02:03"
+},
+{
+"id": 289,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Projeto com aumento de impostos incluído no pacote do ajuste é aprovado com 19 votos do PL",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/10/projeto-com-aumento-de-impostos-incluido-no-pacote-do-ajuste-e-aprovado-com-19-votos-do-pl.ghtml",
+"sub": "Maior bancada da Câmara dos Deputados e principal partido de oposição ao governo federal, o PL deu 19 votos favoráveis ao projeto de lei do governo federal que aumenta impostos como parte do pacote de ajuste fiscal apresentado pelo Palácio do Planalto. O texto foi aprovado nesta quarta-feira pela Câ",
+"hora": "10/12 02:00"
+},
+{
+"id": 290,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Pacote fiscal: governo tenta superar impasse no Senado com PEC que prevê corte de gastos; Câmara avança com projeto que aumenta receitas",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/pacote-fiscal-governo-tenta-superar-impasse-no-senado-com-pec-que-preve-corte-de-gastos-camara-avanca-com-projeto-que-aumenta-receitas.ghtml",
+"sub": "Em sessões que se estenderam até a madrugada, o governo conseguiu avançar com parte do pacote fiscal que apresentou como forma de equilibrar as contas públicas no novo mandato de Luiz Inácio Lula da Silva. A Câmara aprovou nesta quarta-feira, por 361 a 122, projeto de lei que aumenta impostos e a re",
+"hora": "10/12 02:00"
 },
 {
 "id": 287,
