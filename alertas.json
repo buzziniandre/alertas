@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 20:00",
+"atualizado": "10/12 20:07",
 "alertas": [
+{
+"id": 530,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Presidente do PT expõe irritação com Camilo sobre financiamento privado",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/presidente-do-pt-expoe-irritacao-com-camilo-sobre-financiamento-privado",
+"sub": "Edinho Silva afirma que nem o partido nem o Planalto foram informados sobre a inclusão da medida na PEC do Ajuste Fiscal",
+"hora": "10/12 20:03"
+},
 {
 "id": 529,
 "nota": 7,
