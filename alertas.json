@@ -1,14 +1,23 @@
 {
-"atualizado": "10/12 13:14",
+"atualizado": "10/12 13:18",
 "alertas": [
 {
-"id": 423,
+"id": 425,
 "nota": 7,
 "fonte": "Estadão",
 "titulo": "Senado aprova PEC que corta 10% de emendas e retoma doações privada a campanhas; texto vai à Câmara",
 "link": "https://www.estadao.com.br/economia/senado-pec-ajuste-fiscal-governo-lula/",
 "sub": "Manchete atualizada (antes: “Senado aprova em 1º turno PEC que corta 10% de emendas e retoma doações de empresas a campanhas”).",
-"hora": "10/12 13:14"
+"hora": "10/12 13:18"
+},
+{
+"id": 424,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Relator do PL no Senado vai restringir mudança em DTAs ao agro e flexibilizar taxação de plataformas de serviços essenciais",
+"link": "https://valor.globo.com/politica/noticia/2026/12/10/relator-do-pl-no-senado-vai-restringir-mudanca-em-dtas-ao-agro-e-flexibilizar-taxacao-de-plataformas-de-servicos-essenciais.ghtml",
+"sub": "Aprovada a PEC do ajuste que trata dos cortes de gastos, o Senado se debruçará sobre o PL que trata das receitas. Para evitar que o projeto de lei que trata das receitas no pacote do ajuste fiscal volte à Câmara, o relator, senador Renan Filho (MDB-AL), deve apresentar pelo menos duas alterações de",
+"hora": "10/12 13:12"
 },
 {
 "id": 421,
