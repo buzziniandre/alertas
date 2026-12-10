@@ -1,6 +1,24 @@
 {
-"atualizado": "10/12 17:48",
+"atualizado": "10/12 17:52",
 "alertas": [
+{
+"id": 502,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Secretário da Receita Federal seguirá no cargo na gestão de Trabuco, segundo Fazenda",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/robinson-barreirinhas-seguira-no-comando-da-receita-federal-na-gestao-de-trabuco-segundo-fazenda.ghtml",
+"sub": "Manchete atualizada (antes: “Robinson Barreirinhas seguirá no comando da Receita Federal na gestão de Trabuco, segundo Fazenda”). O secretário especial da Receita Federal, Robinson Barreirinhas, permanecerá no comando do órgão na gestão de Luiz Carlos Trabuco à frente do Ministério da Fazenda. A inf",
+"hora": "10/12 17:52"
+},
+{
+"id": 505,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "CNS aciona STF contra cobrança da CBS em janeiro de 2027",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cns-aciona-stf-contra-cobranca-da-cbs-em-janeiro-de-2027/",
+"sub": "CNS aciona STF contra cobrança da CBS em janeiro de 2027, trazendo risco jurídico e fiscal relevante.",
+"hora": "10/12 17:52"
+},
 {
 "id": 504,
 "nota": 7,
@@ -18,15 +36,6 @@
 "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-mantera-barreirinhas-e-anelize-na-fazenda/",
 "sub": "Trabuco confirma manutenção de Barreirinhas e Anelize na Fazenda, consolidando equipe econômica.",
 "hora": "10/12 17:46"
-},
-{
-"id": 502,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Robinson Barreirinhas seguirá no comando da Receita Federal na gestão de Trabuco, segundo Fazenda",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/robinson-barreirinhas-seguira-no-comando-da-receita-federal-na-gestao-de-trabuco-segundo-fazenda.ghtml",
-"sub": "Manchete atualizada (antes: “Secretário da Receita Federal seguirá no cargo na gestão de Trabuco, segundo Fazenda”). O secretário especial da Receita Federal, Robinson Barreirinhas, vai seguir no cargo na gestão do futuro ministro da Fazenda, Luiz Carlos Trabuco, segundo o Ministério da Fazenda. Em ",
-"hora": "10/12 17:43"
 },
 {
 "id": 501,
