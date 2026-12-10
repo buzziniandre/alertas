@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 03:36",
+"atualizado": "10/12 03:50",
 "alertas": [
+{
+"id": 296,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Governo cita parágrafo inexistente da Constituição em PL que cria tributo",
+"link": "https://www.poder360.com.br/poder-governo/governo-cita-paragrafo-inexistente-da-constituicao-em-pl-que-cria-tributo/",
+"sub": "Novo trecho do artigo 149 está na PEC do ajuste fiscal, que não tinha sido votada quando projeto de lei foi protocolado",
+"hora": "10/12 03:47"
+},
 {
 "id": 293,
 "nota": 8,
