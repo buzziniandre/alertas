@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 16:31",
+"atualizado": "10/12 16:34",
 "alertas": [
 {
 "id": 466,
@@ -9,6 +9,15 @@
 "link": "https://sbtnews.sbt.com.br/noticia/politica/ajuste-fiscal-alivio-para-o-sistema-s-une-governistas-e-oposicao",
 "sub": "Senadores tentaram retirar trecho do projeto que aumenta cobrança sobre entidades voltadas à formação técnica e profissional",
 "hora": "10/12 16:29"
+},
+{
+"id": 467,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Relator no Senado propõe alterações no PL da Cide sobre big techs e texto pode voltar à Câmara",
+"link": "https://valor.globo.com/politica/noticia/2026/12/10/relator-no-senado-propoe-alteracoes-no-pl-da-cide-sobre-big-techs-e-texto-pode-voltar-a-camara.ghtml",
+"sub": "O relator do projeto de lei que estabelece uma taxação às big techs, senador Renan Filho (MDB-AL), irá fazer três mudanças no conteúdo do texto, o que pode, uma vez aprovadas, fazer com que a matéria retorne à análise da Câmara dos Deputados. A proposição está sendo discutida neste momento pelo plen",
+"hora": "10/12 16:25"
 },
 {
 "id": 463,
