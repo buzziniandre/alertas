@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 09:42",
+"atualizado": "10/12 09:51",
 "alertas": [
+{
+"id": 352,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Relator da PEC fiscal deve retirar repasse direto de receitas do pré-sal a fundo privado",
+"link": "https://valor.globo.com/politica/noticia/2026/12/10/relator-da-pec-fiscal-deve-retirar-repasse-direto-de-receitas-do-pr-sal-a-fundo-privado.ghtml",
+"sub": "O relator da proposta de emenda à Constituição (PEC) do ajuste fiscal, senador Camilo Santana (PT-CE), deve retirar de seu parecer o dispositivo que permite repassar diretamente a um fundo privado de investimentos receitas de leilões do pré-sal e de outras áreas estratégicas. Pela regra incluída pel",
+"hora": "10/12 09:43"
+},
 {
 "id": 351,
 "nota": 7,
