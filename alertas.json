@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 16:56",
+"atualizado": "10/12 16:58",
 "alertas": [
 {
 "id": 483,
@@ -9,6 +9,15 @@
 "link": "https://www.metropoles.com/brasil/senado-taxa-big-techs-e-eleva-imposto-sobre-bancos",
 "sub": "Manchete atualizada (antes: “Senado aprova texto-base que taxa big techs e eleva imposto sobre bancos”). Projeto de ajuste fiscal também estabelece regras para o \"imposto do pecado\". Texto voltará à Câmara após alterações feitas pelos senadores",
 "hora": "10/12 16:56"
+},
+{
+"id": 484,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Senado aprova texto-base do PL que cria Cide de 5% sobre faturamento de big techs",
+"link": "https://valor.globo.com/politica/noticia/2026/12/10/senado-aprova-texto-base-do-pl-que-cria-cide-de-5percent-sobre-faturamento-de-big-techs.ghtml",
+"sub": "O plenário do Senado aprovou, por 47 votos a 25, o texto-base do projeto de lei (PL) que reúne medidas de aumento de arrecadação do novo pacote fiscal do governo de Luiz Inácio Lula da Silva (PT). Entre as medidas estão a taxação das big techs, o aumento da tributação sobre os bancos e a cobrança de",
+"hora": "10/12 16:53"
 },
 {
 "id": 482,
