@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 00:23",
+"atualizado": "10/12 00:25",
 "alertas": [
 {
 "id": 233,
@@ -9,6 +9,15 @@
 "link": "https://www1.folha.uol.com.br/mercado/2026/12/relator-de-ajuste-na-camara-vai-poupar-agro-de-imposto-maior-e-fixar-ir-de-5-para-lci-e-lca.shtml",
 "sub": "Manchete atualizada (antes: “Câmara aprova projeto de ajuste com tributos sobre big techs, LCIs e LCAs e legalização de vapes”). A Câmara dos Deputados aprovou nesta quarta-feira (9) a primeira de duas propostas do governo de Luiz Inácio Lula da Silva (PT) para melhorar as contas públicas e sinaliza",
 "hora": "10/12 00:23"
+},
+{
+"id": 271,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Câmara aprova imposto sobre 'big techs'",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/10/camara-aprova-imposto-sobre-big-techs.htm",
+"sub": "A Câmara dos Deputados aprovou nesta quarta-feira um novo imposto sobre as grandes multinacionais de tecnologia proposto pelo governo.",
+"hora": "10/12 00:20"
 },
 {
 "id": 269,
