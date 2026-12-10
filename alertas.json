@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 07:42",
+"atualizado": "10/12 07:45",
 "alertas": [
 {
 "id": 324,
@@ -9,6 +9,15 @@
 "link": "https://veja.abril.com.br/economia/senado-deve-retomar-votacao-do-ajuste-fiscal-nesta-quinta-feira/",
 "sub": "Votação deve ser retomada por volta das 10h da manhã de hoje",
 "hora": "10/12 07:41"
+},
+{
+"id": 325,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Deputado do PT de MG deve comandar Secom no governo Lula 4",
+"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/deputado-do-pt-de-mg-deve-comandar-secom-no-governo-lula-4.shtml",
+"sub": "O deputado federal Reginaldo Lopes (PT-MG) virou o favorito para comandar a Secretaria de Comunicação Social da Presidência da República no quarto governo de Luiz Inácio Lula da Silva. Leia mais (12/10/2026 - 07h40)",
+"hora": "10/12 07:40"
 },
 {
 "id": 322,
