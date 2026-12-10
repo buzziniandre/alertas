@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 08:21",
+"atualizado": "10/12 08:30",
 "alertas": [
+{
+"id": 333,
+"nota": 7,
+"fonte": "PlatôBR",
+"titulo": "O convite do presidente que contraria a investida dos movimentos sociais",
+"link": "https://platobr.com.br/o-convite-do-presidente-que-contraria-a-investida-dos-movimentos-sociais",
+"sub": "O convite do presidente Luiz Inácio Lula da Silva (PT) a Marcelo Freixo (PT-RJ) para comandar o Ministério dos Direitos Humanos e da Cidadania no próximo governo incomodou setores dos movimentos sociais que se mobilizaram pela indicação da deputada federal Erika Kokay (PT-DF). Conforme revelou o Pla",
+"hora": "10/12 08:30"
+},
 {
 "id": 332,
 "nota": 7,
