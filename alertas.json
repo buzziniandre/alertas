@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 17:28",
+"atualizado": "10/12 17:30",
 "alertas": [
+{
+"id": 497,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Janones diz esperar que Lula anuncie mais ministros em live no sábado",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/10/janones-diz-esperar-que-lula-anuncie-mais-ministros-em-live-no-sabado.ghtm",
+"sub": "O deputado federal André Janones (Rede-MG) afirmou nesta quinta-feira (10), antes da diplomação do presidente Lula (PT) no TSE (Tribunal Superior Eleitoral), que espera que mais ministros sejam anunciados em uma live no sábado (12).",
+"hora": "10/12 17:27"
+},
 {
 "id": 495,
 "nota": 8,
@@ -9,6 +18,15 @@
 "link": "https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-fiscal-abre-brecha-para-governo-manter-desoneracao-de-combustiveis-em-2027.shtml",
 "sub": "O texto final da PEC (proposta de emenda à Constituição) do ajuste , aprovada pelo Senado Federal nesta quinta-feira (10), deixa a porta aberta para o governo de Luiz Inácio Lula da Silva (PT) manter a desoneração de combustíveis a partir de 2027. Leia mais (12/10/2026 - 17h25)",
 "hora": "10/12 17:25"
+},
+{
+"id": 496,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Impasse da 6x1 na PEC do ajuste fiscal pegou Planalto de surpresa, teve reunião na madrugada e críticas a Camilo; veja bastidores",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/impasse-da-6x1-na-pec-do-ajuste-fiscal-pegou-planalto-de-surpresa-teve-reuniao-na-madrugada-e-criticas-a-camilo-veja-bastidores.ghtml",
+"sub": "A inclusão de um “jabuti” que alterava a lei que acabou com a escala de trabalho 6x1 no texto da proposta de emenda à Constituição (PEC) do ajuste fiscal pegou o Palácio do Planalto de surpresa e virou motivo para críticas ao senador Camilo Santana (PT-CE), relator do projeto e apontado como futuro",
+"hora": "10/12 17:22"
 },
 {
 "id": 493,
