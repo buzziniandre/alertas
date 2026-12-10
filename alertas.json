@@ -1,6 +1,24 @@
 {
-"atualizado": "09/12 22:48",
+"atualizado": "09/12 22:52",
 "alertas": [
+{
+"id": 257,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Copom mantém Selic em 13,75% na última reunião do ano e acirra debate sobre corte em 2027",
+"link": "https://valor.globo.com/financas/noticia/2026/12/09/bc-mantem-a-selic-em-1375percent-ao-ano-na-ultima-reuniao-de-2026.ghtml",
+"sub": "Manchete atualizada (antes: “BC mantém a Selic em 13,75% ao ano na última reunião de 2026”). O Comitê de Política Monetária (Copom) manteve a Selic inalterada em 13,75%, como era amplamente esperado pelos economistas, mas tornou evidente a divisão do mercado em torno da possibilidade de o colegiado ",
+"hora": "09/12 22:52"
+},
+{
+"id": 256,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Texto da PEC do ajuste acata emenda de Marinho sobre gastos com pessoal",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/09/texto-pec-ajuste-fiscal-emenda-marino.htm",
+"sub": "A PEC do Ajuste Fiscal, proposta pela equipe econômica do governo Lula (PT), limita o crescimento das despesas com pessoal dos Poderes e órgãos autônomos. A regra foi incluída pelo relator, senador Camilo Santana (PT-CE), que acolheu parcialmente uma emenda de Rogério Marinho (PL-RN). O texto está e",
+"hora": "09/12 22:50"
+},
 {
 "id": 254,
 "nota": 7,
@@ -9,6 +27,15 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/09/pacote-fiscal-camara-aprova-projeto-que-eleva-receitas.ghtml",
 "sub": "Manchete atualizada (antes: “Pacote fiscal: Câmara aprova projeto que eleva receitas”). A Câmara dos Deputados aprovou nesta quarta-feira, por 361 a 122 o texto-base do projeto de lei, que faz parte de um pacote fiscal do governo e que aumenta impostos. A medida é considerada crucial pelo Palácio do",
 "hora": "09/12 22:48"
+},
+{
+"id": 255,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Relator da PEC do ajuste propõe prorrogar flexibilização da LRF para desoneração de combustíveis",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/relator-da-pec-do-ajuste-prope-prorrogar-flexibilizao-da-lrf-para-desonerao-de-combustveis.ghtml",
+"sub": "O relator da proposta de emenda à Constituição (PEC) que promove um novo ajuste fiscal, senador Camilo Santana (PT-CE), incluiu em seu parecer a prorrogação, sem estabelecer prazo, da flexibilização das regras de compensação da Lei de Responsabilidade Fiscal (LRF) para desonerações tributárias desti",
+"hora": "09/12 22:44"
 },
 {
 "id": 250,
@@ -891,15 +918,6 @@
 "link": "https://www.estadao.com.br/economia/copom-dezembro-2026-selic-juros/",
 "sub": "Banco Central mantém juros em 13,75% ao ano em decisão unânime, conforme esperado.",
 "hora": "09/12 18:55"
-},
-{
-"id": 138,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "BC mantém a Selic em 13,75% ao ano na última reunião de 2026",
-"link": "https://valor.globo.com/financas/noticia/2026/12/09/bc-mantem-a-selic-em-1375percent-ao-ano-na-ultima-reuniao-de-2026.ghtml",
-"sub": "O Comitê de Política Monetária (Copom) decidiu, nesta quarta-feira (9), manter a taxa básica de juros em 13,75% ao ano no seu último encontro de 2026. Foi a segunda reunião seguida em que o colegiado do Banco Central (BC) deixa a Selic inalterada. Medida pelo Índice Nacional de Preços ao Consumidor",
-"hora": "09/12 18:54"
 },
 {
 "id": 135,
