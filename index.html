@@ -57,7 +57,7 @@
 <div id="aviso"></div>
 <main id="lista"></main>
 <script>
-// Lê alertas.json (gravado pelo robô a cada ciclo) a cada 60 s e avisa pelo navegador quando chega alerta novo.
+// Lê alertas.json (gravado pelo robô a cada ciclo; ver buscar) a cada 60 s e avisa pelo navegador quando chega alerta novo.
 const vistos = new Set(JSON.parse(localStorage.getItem("vistos") || "[]"));
 let primeira = true, ultimo = null;
 const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
@@ -67,7 +67,7 @@ function texto(a) {  // mesmo formato do Telegram, para copiar para WhatsApp/Blo
 }
 
 function desenhar(d) {
-  document.getElementById("atual").textContent = "atualizado " + d.atualizado;
+  document.getElementById("atual").textContent = "atualizado " + d.atualizado + via;
   const lista = document.getElementById("lista");
   lista.replaceChildren();
   let dia = "";
@@ -103,10 +103,30 @@ function desenhar(d) {
   }
 }
 
+// 10/12/2026: o Pages leva de 1 a 8 min para publicar cada gravação (reconstrói o site e cancela a anterior se vier
+// outra). A API do GitHub serve o arquivo na hora. Sem login são 60 leituras/hora por IP; com "no-cache" o navegador
+// manda o ETag e a resposta 304 (nada mudou) não gasta cota. Se a API falhar (cota, bloqueio), usa o Pages por 15 min.
+const API = "https://api.github.com/repos/buzziniandre/alertas/contents/alertas.json";
+let apiPausada = 0, via = "";
+async function buscar() {
+  if (Date.now() > apiPausada) {
+    try {
+      const r = await fetch(API, { cache: "no-cache" });
+      if (!r.ok) throw new Error(r.status);
+      const j = await r.json();
+      const bytes = Uint8Array.from(atob(j.content.replace(/\n/g, "")), c => c.charCodeAt(0));
+      via = "";
+      return JSON.parse(new TextDecoder().decode(bytes));
+    } catch (e) { apiPausada = Date.now() + 15 * 60000; }
+  }
+  const r = await fetch("alertas.json?t=" + Date.now(), { cache: "no-store" });
+  via = " (via Pages, pode atrasar)";
+  return r.json();
+}
+
 async function carregar() {
   try {
-    const r = await fetch("alertas.json?t=" + Date.now(), { cache: "no-store" });
-    const d = await r.json();
+    const d = await buscar();
     const novos = d.alertas.filter(a => !vistos.has(a.id));
     ultimo = d;
     desenhar(d);
