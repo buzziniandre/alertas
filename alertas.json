@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 14:14",
+"atualizado": "10/12 14:16",
 "alertas": [
+{
+"id": 438,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Câmara deve votar ainda hoje PEC do ajuste fiscal aprovada pelo Senado",
+"link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+"sub": "Manchete atualizada (antes: “Câmara aprova projeto que taxa big techs, aumenta imposto sobre bancos e legaliza vapes”). Câmara deve votar ainda hoje PEC do ajuste fiscal aprovada pelo Senado Senadores aprovaram proposta após relator anunciar série de mudanças no texto. Entre elas, a alteração de reg",
+"hora": "10/12 14:16"
+},
 {
 "id": 437,
 "nota": 7,
@@ -1415,6 +1424,15 @@
 "hora": "09/12 23:31"
 },
 {
+"id": 250,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Câmara abre caminho para liberação dos cigarros eletrônicos no Brasil",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/camara-abre-caminho-para-liberacao-dos-cigarros-eletronicos",
+"sub": "Pelo texto, o governo terá 60 dias para regulamentar a fabricação e comercialização dos chamados \"vapes\"",
+"hora": "09/12 23:08"
+},
+{
 "id": 260,
 "nota": 7,
 "fonte": "Folha",
@@ -1476,15 +1494,6 @@
 "link": "https://valor.globo.com/politica/noticia/2026/12/09/relator-da-pec-do-ajuste-prope-prorrogar-flexibilizao-da-lrf-para-desonerao-de-combustveis.ghtml",
 "sub": "O relator da proposta de emenda à Constituição (PEC) que promove um novo ajuste fiscal, senador Camilo Santana (PT-CE), incluiu em seu parecer a prorrogação, sem estabelecer prazo, da flexibilização das regras de compensação da Lei de Responsabilidade Fiscal (LRF) para desonerações tributárias desti",
 "hora": "09/12 22:44"
-},
-{
-"id": 250,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Câmara aprova projeto que taxa big techs, aumenta imposto sobre bancos e legaliza vapes",
-"link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-"sub": "Manchete atualizada (antes: “Câmara deve votar projeto que aumenta impostos de big techs e bancos”). Câmara aprova projeto que taxa big techs, aumenta imposto sobre bancos e legaliza vapes O texto aprovado pelos deputados aumenta a arrecadação prevista para o próximo ano para R$ 31,2 bilhões, ante o",
-"hora": "09/12 22:42"
 },
 {
 "id": 251,
