@@ -1,6 +1,33 @@
 {
-"atualizado": "10/12 12:46",
+"atualizado": "10/12 12:50",
 "alertas": [
+{
+"id": 403,
+"nota": 9,
+"fonte": "CNN Brasil",
+"titulo": "Senado aprova PEC do ajuste com corte em emendas e sem trecho sobre 6x1",
+"link": "https://www.cnnbrasil.com.br/politica/senado-aprova-pec-do-ajuste-com-corte-em-emendas-e-sem-trecho-sobre-6x1/",
+"sub": "Senado aprova PEC do ajuste fiscal com corte de despesas, emendas e sem escala 6x1.",
+"hora": "10/12 12:48"
+},
+{
+"id": 402,
+"nota": 9,
+"fonte": "Poder360",
+"titulo": "Senado aprova PEC do ajuste fiscal em 1º turno após acordo",
+"link": "https://www.poder360.com.br/poder-congresso/senado-aprova-pec-do-ajuste-fiscal-em-1o-turno-apos-acordo/",
+"sub": "Relator fez 10 alterações para assegurar a aprovação sem destaques; flexibilização das regras da escala 5 X 2 foi retirada",
+"hora": "10/12 12:47"
+},
+{
+"id": 405,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Lula convoca Pimenta ao Alvorada, e ex-ministro pode assumir a Previdência",
+"link": "https://www.metropoles.com/colunas/milena-teixeira/lula-convoca-pimenta-ao-alvorada-e-ex-ministro-pode-assumir-a-previdencia",
+"sub": "Além de Pimenta na Previdência, Lula negocia nomes do PT para ministérios como Minas e Energia, Educação e Casa Civil",
+"hora": "10/12 12:46"
+},
 {
 "id": 398,
 "nota": 9,
@@ -9,6 +36,15 @@
 "link": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
 "sub": "Manchete atualizada (antes: “ASSISTA: Relator de PEC muda texto e retira trecho sobre receitas do petróleo que iriam para fundo”). ASSISTA: com mudanças, Senado aprova em 1º turno texto da PEC do ajuste fiscal Proposta faz parte do novo pacote de ajuste fiscal do governo e estabelece mecanismos para",
 "hora": "10/12 12:46"
+},
+{
+"id": 401,
+"nota": 9,
+"fonte": "Veja",
+"titulo": "Senado aprova em primeiro turno PEC do ajuste fiscal após mudanças no texto",
+"link": "https://veja.abril.com.br/economia/senado-aprova-em-primeiro-turno-pec-do-ajuste-fiscal-pos-mudancas-no-texto/",
+"sub": "Proposta limita o crescimento real das despesas quando a dívida pública crescer",
+"hora": "10/12 12:44"
 },
 {
 "id": 393,
@@ -72,6 +108,15 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-apos-acordo-entre-governo-e-oposicao.ghtml",
 "sub": "O Senado aprovou nesta quinta-feira, em primeiro turno, a proposta de emenda à Constituição (PEC) do ajuste fiscal após um acordo entre governo e oposição. O texto corta emendas e limita o crescimento de despesas do governo federal. O segundo turno será votado ainda hoje. Depois, o texto vai para a",
 "hora": "10/12 12:40"
+},
+{
+"id": 404,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Amigo de Janones, Reginaldo Lopes é agora favorito para comandar a Secom",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/10/amigo-de-janones-reginaldo-lopes-e-agora-favorito-para-comandar-a-secom.htm",
+"sub": "O deputado federal Reginaldo Lopes (PT-MG) é agora o nome favorito para comandar a Secretaria de Comunicação Social da Presidência (Secom), hoje dirigida pelo publicitário Sidônio Palmeira. Lopes é muito próximo do deputado André Janones (Rede-MG), criador do \"Exército do Lula\", canal de WhatsApp qu",
+"hora": "10/12 12:39"
 },
 {
 "id": 395,
