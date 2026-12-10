@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 19:36",
+"atualizado": "10/12 19:45",
 "alertas": [
+{
+"id": 527,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Flávio Bolsonaro diz querer 'conversa franca' com Valdemar sobre PL: 'Está ruim'",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/flavio-bolsonaro-diz-querer-conversa-franca-com-valdemar-sobre-pl-esta-ruim.shtml",
+"sub": "O senador Flávio Bolsonaro ( PL -RJ) disse que quer uma conversa \"muito franca\" com Valdemar Costa Neto e criticou a forma como o presidente do PL conduz o partido. Leia mais (12/10/2026 - 19h41)",
+"hora": "10/12 19:41"
+},
 {
 "id": 525,
 "nota": 7,
