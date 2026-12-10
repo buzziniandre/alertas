@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 13:07",
+"atualizado": "10/12 13:12",
 "alertas": [
+{
+"id": 421,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Senado aprova PEC com limite ao crescimento de despesas e corte em emendas; texto vai à Câmara",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-apos-acordo-entre-governo-e-oposicao.ghtml",
+"sub": "Manchete atualizada (antes: “Senado aprova PEC que reduz despesas e abre caminho para financiamento empresarial de campanhas”). O Senado aprovou nesta quinta-feira, em dois turnos, a proposta de emenda à Constituição (PEC) do ajuste fiscal após um acordo entre governo e oposição. O texto corta emend",
+"hora": "10/12 13:11"
+},
 {
 "id": 419,
 "nota": 7,
@@ -13,11 +22,11 @@
 {
 "id": 420,
 "nota": 7,
-"fonte": "Veja",
-"titulo": "Senado aprova PEC do ajuste fiscal após mudanças; texto segue para a Câmara",
-"link": "https://veja.abril.com.br/economia/senado-aprova-em-primeiro-turno-pec-do-ajuste-fiscal-pos-mudancas-no-texto/",
-"sub": "Manchete atualizada (antes: “Senado aprova em primeiro turno PEC do ajuste fiscal após mudanças no texto”). Proposta limita o crescimento real das despesas quando a dívida pública crescer",
-"hora": "10/12 13:07"
+"fonte": "G1",
+"titulo": "Senado aprova PEC do ajuste fiscal: como votaram os senadores",
+"link": "https://g1.globo.com/politica/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-como-votaram-os-senadores.ghtml",
+"sub": "Senado e Câmara Jornal Nacional/ Reprodução O Senado Federal aprovou em primeiro turno, nesta quinta-feira (10), a proposta de emenda à Constituição (PEC) do ajuste fiscal, que estabelece medidas para conter o crescimento dos gastos públicos. O texto foi aprovado após o relator, senador Camilo Santa",
+"hora": "10/12 13:05"
 },
 {
 "id": 417,
@@ -54,15 +63,6 @@
 "link": "https://www.poder360.com.br/poder-congresso/senado-aprova-pec-do-ajuste-fiscal-em-1o-turno-apos-acordo/",
 "sub": "Manchete atualizada (antes: “Senado aprova PEC do ajuste fiscal em 1º turno após acordo”). Relator fez 10 alterações para assegurar a aprovação sem destaques; flexibilização das regras da escala foi retirada",
 "hora": "10/12 12:59"
-},
-{
-"id": 411,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Senado aprova PEC que reduz despesas e abre caminho para financiamento empresarial de campanhas",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-apos-acordo-entre-governo-e-oposicao.ghtml",
-"sub": "Manchete atualizada (antes: “Senado aprova PEC do ajuste fiscal após acordo entre governo e oposição com limite ao crescimento de despesas e corte em emendas”). O Senado aprovou nesta quinta-feira, em primeiro turno, a proposta de emenda à Constituição (PEC) do ajuste fiscal após um acordo entre gov",
-"hora": "10/12 12:57"
 },
 {
 "id": 416,
