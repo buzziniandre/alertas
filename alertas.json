@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 10:28",
+"atualizado": "10/12 10:32",
 "alertas": [
+{
+"id": 359,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Expectativa no Congresso é de votar PEC do ajuste fiscal no Senado e na Câmara nesta quinta-feira",
+"link": "https://valor.globo.com/politica/noticia/2026/12/10/expectativa-no-congresso-e-de-votar-pec-do-ajuste-fiscal-no-senado-e-na-camara-nesta-quinta-feira.ghtml",
+"sub": "A expectativa de senadores é de que a votação da proposta de emenda à Constituição (PEC), prevista para começar nesta manhã, seja concluída no Senado e, após, o texto seja encaminhado e votado na Câmara dos Deputados ainda hoje. Leia mais: Os senadores começaram a discutir a proposta na quarta-feira",
+"hora": "10/12 10:27"
+},
 {
 "id": 356,
 "nota": 7,
@@ -18,6 +27,15 @@
 "link": "https://valor.globo.com/financas/noticia/2026/12/10/dta-nao-e-jabuti-e-regra-foi-debatida-de-maneira-transparente-para-proteger-caixa-do-tesouro-diz-abbc.ghtml",
 "sub": "A Associação Brasileira de Bancos (ABBC) divulgou nota rebatendo críticas de que a mudança nas regras sobre ativos fiscais diferidos (DTAs, na sigla em inglês) seria um “jabuti” incluído no pacote do ajuste fiscal com o objetivo de beneficiar bancos específicos. A proposta que amplia uso de créditos",
 "hora": "10/12 10:20"
+},
+{
+"id": 358,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Alcolumbre diz que vai 'tentar' votar PEC do ajuste fiscal nesta quinta-feira em meio a impasses sobre o texto",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/alcolumbre-diz-que-vai-tentar-votar-pec-do-ajuste-fiscal-nesta-quinta-feira-em-meio-a-impasses-sobre-o-texto.ghtml",
+"sub": "O presidente do Senado, Davi Alcolumbre (União-AP), afirmou na manhã desta quinta-feira que tentará concluir ainda hoje a votação da proposta de emenda à Constituição (PEC) do ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva (PT). A análise foi interrompida durante a madrugada, após",
+"hora": "10/12 10:19"
 },
 {
 "id": 355,
