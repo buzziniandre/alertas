@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 22:26",
+"atualizado": "09/12 22:28",
 "alertas": [
+{
+"id": 241,
+"nota": 8,
+"fonte": "SBT News",
+"titulo": "Câmara aprova projeto do ajuste fiscal que taxa big techs e bancos",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/camara-aprova-projeto-do-ajuste-fiscal-que-preve-arrecadar-r-18-bi",
+"sub": "Texto cria novo imposto sobre grandes plataformas, aumenta taxa sobre bancos, inclui alíquotas do Imposto Seletivo e libera tributação de vapes exportados",
+"hora": "09/12 22:27"
+},
 {
 "id": 239,
 "nota": 8,
@@ -63,6 +72,15 @@
 "link": "https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-camara-projeto-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-legaliza-vapes-veja-pontos.ghtml",
 "sub": "A Câmara dos Deputados aprovou nesta quarta-feira (9) o texto-base do projeto de lei que faz parte do pacote de ajuste fiscal enviado pelo governo Lula ao Congresso. O projeto ainda pode ter trechos alterados – através de votações sobre pontos do projeto realizadas separadamente. O texto aprovado pe",
 "hora": "09/12 22:20"
+},
+{
+"id": 240,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Relator inclui retomada do financiamento privado de campanhas na PEC do ajuste fiscal",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/relator-inclui-retomada-do-financiamento-privado-de-campanhas-na-pec-do-ajuste-fiscal.ghtml",
+"sub": "O relator da proposta de emenda à Constituição (PEC) do ajuste fiscal, senador Camilo Santana (PT-CE), incluiu no texto a possibilidade de retomada do financiamento de campanhas eleitorais por empresas como contrapartida ao corte de 30% dos recursos do fundo eleitoral enquanto a dívida pública estiv",
+"hora": "09/12 22:19"
 },
 {
 "id": 232,
