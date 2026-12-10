@@ -1,14 +1,23 @@
 {
-"atualizado": "10/12 17:16",
+"atualizado": "10/12 17:19",
 "alertas": [
 {
-"id": 490,
-"nota": 8,
+"id": 492,
+"nota": 7,
 "fonte": "CBN",
-"titulo": "Senado aprova projeto que taxa big techs e aumenta imposto sobre bancos",
+"titulo": "Senado aprova pacote fiscal para empresas digitais",
 "link": "https://cbn.globo.com/politica/noticia/2026/12/10/senado-aprova-pacote-fiscal-para-empresas-digitais.ghtml",
-"sub": "Manchete atualizada (antes: “Senado aprova pacote fiscal para empresas digitais”). Por 47 votos favoráveis e 25 contrários, os senadores aprovaram o projeto que taxa as big techs e taxa investimentos isentos. Após resistência dos senadores, o relator do texto, Renan Filho (MDB-AL), acatou três emend",
-"hora": "10/12 17:16"
+"sub": "Manchete atualizada (antes: “Senado aprova projeto que taxa big techs e aumenta imposto sobre bancos”). Por 47 votos favoráveis e 25 contrários, os senadores aprovaram o projeto que taxa as big techs e taxa investimentos isentos. Após resistência dos senadores, o relator do texto, Renan Filho (MDB-A",
+"hora": "10/12 17:18"
+},
+{
+"id": 491,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Debêntures incentivadas ganham atratividade com mudanças tributárias",
+"link": "https://valor.globo.com/financas/noticia/2026/12/10/debentures-incentivadas-ganham-atratividade-com-mudancas-tributarias.ghtml",
+"sub": "A tributação de 5% sobre os rendimentos de títulos bancários (LCI, LCA e LIG) e de certificados de recebíveis imobiliários (CRIs) e do agronegócio (CRAs), até então isentos de Imposto de Renda, prevista no texto aprovado no Senado, poupou as debêntures incentivadas. A manutenção do benefício fiscal",
+"hora": "10/12 17:15"
 },
 {
 "id": 489,
