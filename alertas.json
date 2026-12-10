@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 00:10",
+"atualizado": "10/12 00:16",
 "alertas": [
 {
 "id": 269,
@@ -9,6 +9,15 @@
 "link": "https://www.poder360.com.br/poder-congresso/camara-derruba-trecho-de-pl-que-regulava-cigarros-eletronicos/",
 "sub": "Em votação simbólica, requerimento de Tabata Amaral excluiu do pacote fiscal dispositivos sobre vapes; texto segue ao Senado",
 "hora": "10/12 00:09"
+},
+{
+"id": 270,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Parecer da PEC do ajuste fiscal muda fim da escala 6x1 para reduzir custo ao empregador",
+"link": "https://valor.globo.com/politica/noticia/2026/12/10/parecer-da-pec-do-ajuste-fiscal-muda-fim-da-escala-6x1-para-reduzir-custo-ao-empregador.ghtml",
+"sub": "O parecer da proposta de emenda à Constituição (PEC) do ajuste fiscal do senador Camilo Santana (PT-CE) muda a emenda constitucional que determinou o fim da escala 6x1 para adequar a Constituição às regulamentações baixadas pelo Executivo federal com a instauração da escala 5x2 para diminuir os cust",
+"hora": "10/12 00:08"
 },
 {
 "id": 266,
