@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 04:11",
+"atualizado": "10/12 04:37",
 "alertas": [
+{
+"id": 301,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Lula dá a Freixo missão de cuidar de presídios no Ministério dos Direitos Humanos",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/10/lula-da-a-freixo-missao-de-cuidar-de-presidios-no-ministerio-dos-direitos-humanos.ghtml",
+"sub": "Convidado pelo presidente Luiz Inácio Lula da Silva nesta quarta-feira para assumir o Ministério dos Direitos Humanos, o deputado eleito Marcelo Freixo (PT-RJ) recebeu do mandatário a missão de focar a sua atuação na situação dos presídios brasileiros. Lula quer que o novo titular da pasta rode o pa",
+"hora": "10/12 04:30"
+},
 {
 "id": 299,
 "nota": 8,
