@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 20:45",
+"atualizado": "10/12 20:47",
 "alertas": [
 {
 "id": 536,
@@ -18,6 +18,15 @@
 "link": "https://www1.folha.uol.com.br/mercado/2026/12/camara-comeca-a-analisar-pec-do-ajuste-fiscal-apos-desidratacao-em-corte-de-emendas.shtml",
 "sub": "A Câmara dos Deputados começou a analisar, na noite desta quinta-feira (10), a PEC (proposta de emenda à Constituição) de ajuste fiscal do governo Lula (PT), horas após o Senado Federal aprovar o texto em dois turnos, com mudanças que desidrataram o corte previsto sobre emendas parlamentares e a eco",
 "hora": "10/12 20:40"
+},
+{
+"id": 539,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Câmara discute PEC fiscal que pode levar a uma economia de cerca de R$ 70 bi em 2027",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/camara-votacao-pec-fiscal.ghtml",
+"sub": "A Câmara iniciou nesta quinta-feira as discussões da proposta de emenda à Constituição (PEC) do ajuste fiscal, que cria gatilhos de limitação de gastos e corte de benefícios tributários em momentos de aumento da dívida pública. O texto também muda regras de precatórios e do Benefício de Prestação Co",
+"hora": "10/12 20:39"
 },
 {
 "id": 537,
