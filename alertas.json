@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 09:05",
+"atualizado": "10/12 09:07",
 "alertas": [
+{
+"id": 344,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Ajuste fiscal tem queda de arrecadação para R$ 17,5 bi; entenda",
+"link": "https://www.poder360.com.br/poder-economia/ajuste-fiscal-tem-queda-de-arrecadacao-para-r-175-bi-entenda/",
+"sub": "Projeto inicial estabelecia era arrecadar R$ 22 bi; PL 6.155 perde taxação de vapes e produtores rurais de alta renda na Câmara",
+"hora": "10/12 09:06"
+},
 {
 "id": 343,
 "nota": 7,
