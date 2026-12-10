@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 08:39",
+"atualizado": "10/12 08:41",
 "alertas": [
+{
+"id": 337,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Governo prorroga desoneração da gasolina e do etanol até 31 de dezembro de 2026",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/10/governo-prorroga-desoneracao-da-gasolina-e-do-etanol-ate-31-de-dezembro-de-2026.ghtml",
+"sub": "O governo prorrogou até o dia 31 de dezembro a desoneração da gasolina e do etanol para evitar pressão sobre os preços ao consumidor. Segundo o Ministério da Fazenda, a prorrogação é necessária devido à persistência de riscos de oferta e de exposição do mercado brasileiro às oscilações externas. Pub",
+"hora": "10/12 08:35"
+},
 {
 "id": 336,
 "nota": 8,
