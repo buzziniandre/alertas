@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 06:45",
+"atualizado": "10/12 06:47",
 "alertas": [
+{
+"id": 320,
+"nota": 9,
+"fonte": "Poder360",
+"titulo": "Governo federal prorroga desoneração de gasolina e etanol para o fim do ano",
+"link": "https://www.poder360.com.br/poder-economia/governo-federal-prorroga-desoneracao-de-gasolina-e-etanol-para-o-fim-do-ano/",
+"sub": "Lula também edita MP com subvenção de R$ 2,12 por litro de diesel a produtores e importadores; medida custará R$ 15,4 bilhões",
+"hora": "10/12 06:46"
+},
 {
 "id": 319,
 "nota": 7,
