@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 17:57",
+"atualizado": "10/12 18:10",
 "alertas": [
+{
+"id": 511,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Deputado diz que PT não deve exigir número de ministérios no governo Lula",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/deputado-diz-que-pt-nao-deve-exigir-numero-de-ministerios-no-governo-lula",
+"sub": "Emídio de Souza (PT-SP) espera que partido tenha participação expressiva no quarto mandato de Lula, que ainda não anunciou nomes da sigla para primeiro escalão",
+"hora": "10/12 18:08"
+},
 {
 "id": 509,
 "nota": 8,
