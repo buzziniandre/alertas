@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 05:48",
+"atualizado": "10/12 06:01",
 "alertas": [
+{
+"id": 315,
+"nota": 8,
+"fonte": "PlatôBR",
+"titulo": "Lula centraliza escolhas e manda recados aos 'pidões' de cargos",
+"link": "https://platobr.com.br/lula-centraliza-escolhas-e-manda-recados-aos-pidoes-de-cargos",
+"sub": "Lula sinalizou aos mais próximos que pretende definir toda a Esplanada antes da posse, em 5 de janeiro de 2027. As confirmações de nomes devem ser aceleradas nos próximos dias.",
+"hora": "10/12 06:00"
+},
 {
 "id": 313,
 "nota": 7,
