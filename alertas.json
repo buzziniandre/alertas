@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 18:48",
+"atualizado": "10/12 18:52",
 "alertas": [
 {
 "id": 487,
@@ -8,6 +8,15 @@
 "titulo": "Mercado Livre critica tributação em e-mail: \"Sufoca quem vende na internet”",
 "link": "https://www.metropoles.com/colunas/grande-angular/mercado-livre-critica-tributacao-em-e-mail-sufoca-quem-vende-na-internet",
 "sub": "Mercado Livre envia e-mail contra imposto de 5% sobre plataformas digitais aprovado no Senado e pede mobilização de usuários",
+"hora": "10/12 18:46"
+},
+{
+"id": 517,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Lula escolhe Rafael Fonteles para MEC e abre disputa por sua sucessão no PT",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/10/lula-escolhe-rafael-fonteles-para-mec-e-abre-disputa-por-sua-sucessao-no-pt.htm",
+"sub": "O presidente Luiz Inácio Lula da Silva convidou o governador reeleito do Piauí, Rafael Fonteles, para assumir o Ministério da Educação. O anúncio será feito por Lula nos próximos dias.",
 "hora": "10/12 18:46"
 },
 {
