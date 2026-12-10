@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 06:47",
+"atualizado": "10/12 06:52",
 "alertas": [
+{
+"id": 321,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Camilo recua em proposta da PEC do ajuste fiscal que alteraria escala 5x2",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/10/camilo-recua-em-proposta-da-pec-do-ajuste-fiscal-que-alterararia-escala-5x2.ghtm",
+"sub": "O senador Camilo Santana (PT-CE), relator da PEC (Proposta de Emenda à Constituição) do ajuste fiscal, voltou atrás e avisou que vai retirar do seu texto no parecer o trecho que alteraria a recém-aprovada emenda constitucional que acabou com a escala de trabalho 6x1.",
+"hora": "10/12 06:49"
+},
 {
 "id": 320,
 "nota": 9,
