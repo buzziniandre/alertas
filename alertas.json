@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 14:35",
+"atualizado": "10/12 14:41",
 "alertas": [
+{
+"id": 443,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Fachin recebe Durigan e Trabuco em meio à discussão sobre reajuste do Judiciário",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/10/fachin-recebe-durigan-e-trabuco-em-meio-discusso-sobre-reajuste-do-judicirio.ghtml",
+"sub": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, se reuniu nesta quinta-feira (10) com o ministro da Fazenda, Dario Durigan, e o seu sucessor, Luiz Carlos Trabuco. O encontro foi uma visita de cortesia e não teve a pauta divulgada, mas ocorre em meio às discussões sobre o reaju",
+"hora": "10/12 14:35"
+},
 {
 "id": 442,
 "nota": 7,
@@ -90,15 +99,6 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/10/relator-da-pec-fiscal-recua-e-direciona-economia-da-proposta-apenas-para-melhora-das-contas-publicas.ghtml",
 "sub": "Manchete atualizada (antes: “Relator da PEC fiscal recua e direciona economia da proposta apenas para melhora das contas públicas”). O relator da proposta de emenda à Constituição (PEC) do ajuste fiscal, senador Camilo Santana (PT-CE), recuou de destinar parte da economia obtida com a proposta ao fu",
 "hora": "10/12 13:54"
-},
-{
-"id": 434,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "STJ define que IRPJ e CSLL incidem sobre créditos tributários na habilitação",
-"link": "https://valor.globo.com/legislacao/noticia/2026/12/10/stj-define-que-irpj-e-csll-incidem-sobre-creditos-tributarios-na-habilitacao.ghtml",
-"sub": "A 1ª Seção do Superior Tribunal de Justiça (STJ) definiu que a tributação pelo Imposto de Renda (IRPJ) e Contribuição Social sobre Lucro Líquido (CSLL) sobre créditos tributários deve incidir no momento da habilitação da compensação na Receita Federal. A decisão foi dada na sessão de julgamento de o",
-"hora": "10/12 13:51"
 },
 {
 "id": 433,
