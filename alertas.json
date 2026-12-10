@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 19:01",
+"atualizado": "10/12 19:05",
 "alertas": [
+{
+"id": 520,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "'Não era jabuti, era elefante', diz ministro de Lula sobre tentativa de líder do PT de alterar 6x1 em pacote de ajuste",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/nao-era-jabuti-era-elefante-diz-ministro-de-lula-sobre-tentativa-de-lider-do-pt-de-alterar-6x1-em-pacote-de-ajuste.shtml",
+"sub": "O ministro do Trabalho, Luiz Marinho , criticou nesta quinta-feira (10) a tentativa de parlamentares de incluir na PEC (proposta de emenda à Constituição) do ajuste fiscal um jabuti que alteraria o fim da escala 6x1 . A emenda, proposta pelo líder do PT no Senado , Camilo Santana (CE), previa que o",
+"hora": "10/12 19:01"
+},
 {
 "id": 487,
 "nota": 7,
