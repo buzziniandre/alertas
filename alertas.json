@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 17:46",
+"atualizado": "10/12 17:48",
 "alertas": [
+{
+"id": 504,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Fazenda confirma Anelize Lenzi na PGFN e Barreirinhas na Receita para gestão Trabuco",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/10/robinson-barreirinhas-deve-seguir-como-secretario-da-receita-segundo-fonte.ghtml",
+"sub": "Manchete atualizada (antes: “Robinson Barreirinhas deve seguir como secretário da Receita, segundo fonte”). O Ministério da Fazenda confirmou, em nota, que a procuradora-geral da Fazenda Nacional, Anelize Lenzi Ruas de Almeida, e o secretário especial da Receita Federal do Brasil, Robinson Barreirin",
+"hora": "10/12 17:48"
+},
 {
 "id": 503,
 "nota": 8,
@@ -36,15 +45,6 @@
 "link": "https://www.estadao.com.br/politica/relator-da-pec-do-ajuste-fiscal-nao-teme-nova-derrota-no-stf-com-volta-de-doacoes-empresariais/",
 "sub": "Relator da PEC do ajuste fiscal descarta temor de derrota no STF sobre doações empresariais.",
 "hora": "10/12 17:32"
-},
-{
-"id": 498,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Robinson Barreirinhas deve seguir como secretário da Receita, segundo fonte",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/10/robinson-barreirinhas-deve-seguir-como-secretario-da-receita-segundo-fonte.ghtml",
-"sub": "O secretário Especial da Receita Federal, Robinson Barreirinhas, deve permanecer no cargo, segundo indicado por uma fonte ao Valor. A informação foi publicada pelo jornal Folha de São Paulo. Barreirinhas se tornou chefe da pasta no mandato do ex-ministro Fernando Haddad, com quem havia trabalhado na",
-"hora": "10/12 17:29"
 },
 {
 "id": 497,
