@@ -1,14 +1,23 @@
 {
-"atualizado": "10/12 20:40",
+"atualizado": "10/12 20:43",
 "alertas": [
 {
 "id": 536,
 "nota": 7,
 "fonte": "G1",
-"titulo": "Câmara deve votar ainda hoje PEC do ajuste fiscal aprovada pelo Senado",
+"titulo": "Câmara começa a discutir PEC do ajuste fiscal aprovada pelo Senado",
 "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-"sub": "Manchete atualizada (antes: “Câmara começa a discutir PEC do ajuste fiscal aprovada pelo Senado”). Câmara deve votar ainda hoje PEC do ajuste fiscal aprovada pelo Senado Senadores aprovaram proposta após relator anunciar série de mudanças no texto. Entre elas, a alteração de regras de financiamento ",
-"hora": "10/12 20:40"
+"sub": "Manchete atualizada (antes: “Câmara deve votar ainda hoje PEC do ajuste fiscal aprovada pelo Senado”). Câmara começa a discutir PEC do ajuste fiscal aprovada pelo Senado Senadores aprovaram proposta após relator anunciar série de mudanças no texto. Entre elas, a alteração de regras de financiamento ",
+"hora": "10/12 20:42"
+},
+{
+"id": 537,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Petistas contrariam Camilo e tentam derrubar doação privada de campanha",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/10/petistas-contrariam-camilo-e-tentam-derrubar-doacao-privada-de-campanha.ghtm",
+"sub": "A bancada do PT na Câmara pretende tentar derrubar o trecho da PEC do ajuste fiscal que autoriza o financiamento privado de campanhas eleitorais.",
+"hora": "10/12 20:39"
 },
 {
 "id": 535,
