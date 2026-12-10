@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 14:30",
+"atualizado": "10/12 14:32",
 "alertas": [
+{
+"id": 401,
+"nota": 9,
+"fonte": "Metrópoles",
+"titulo": "Atuação de Camilo na PEC do ajuste fiscal incomoda líderes do Congresso",
+"link": "https://www.metropoles.com/brasil/atuacao-de-camilo-na-pec-do-ajuste-fiscal-incomoda-lideres-do-congresso",
+"sub": "Lideranças da Câmara e do Senado avaliaram que vaivém nas mudanças do parecer criou obstáculos desnecessários à aprovação da proposta",
+"hora": "10/12 14:29"
+},
 {
 "id": 440,
 "nota": 7,
