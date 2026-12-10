@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 15:51",
+"atualizado": "10/12 15:58",
 "alertas": [
+{
+"id": 455,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Procuradora-Geral da Fazenda Nacional deve seguir no cargo na gestão Trabuco, segundo fontes",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/10/procuradora-geral-da-fazenda-nacional-deve-seguir-no-cargo-na-gestao-trabuco-segundo-fontes.ghtml",
+"sub": "A Procuradora-Geral da Fazenda Nacional, Anelize Lenzi Ruas de Almeida, deve seguir à frente da pasta durante a gestão do novo ministro da Fazenda, Luiz Carlos Trabuco, segundo fontes ouvidas pelo Valor. O futuro ministro teria feito o convite à procuradora, que teria aceitado permanecer no cargo. M",
+"hora": "10/12 15:51"
+},
 {
 "id": 453,
 "nota": 7,
@@ -11,6 +20,24 @@
 "hora": "10/12 15:51"
 },
 {
+"id": 457,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Governo prevê R$ 26,7 bilhões no Orçamento de 2027 para bancar promessas de Lula",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/governo-preve-r-267-bilhoes-no-orcamento-de-2027-para-bancar-promessas-de-lula.ghtml",
+"sub": "O governo do presidente Luiz Inácio Lula da Silva encaminhou ao Congresso Nacional uma proposta de alteração do Orçamento de 2027 para bancar parte das medidas anunciadas durante a campanha eleitoral. No total, serão R$ 26,7 bilhões adicionais para custear o reajuste do Bolsa Família, a nova etapa d",
+"hora": "10/12 15:50"
+},
+{
+"id": 456,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Ajuste fiscal: relator anuncia mudanças em projeto que eleva receitas, e texto deve voltar à Câmara",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/ajuste-fiscal-relator-anuncia-mudancas-em-projeto-que-eleva-receitas-e-texto-deve-voltar-a-camara.ghtml",
+"sub": "O relator do projeto de lei que reúne as medidas de aumento da arrecadação do pacote fiscal, senador Renan Filho (MDB-AL), anunciou nesta quinta-feira três alterações no texto aprovado pela Câmara dos Deputados. As mudanças envolvem a tributação das big techs, o aproveitamento de créditos tributário",
+"hora": "10/12 15:47"
+},
+{
 "id": 452,
 "nota": 7,
 "fonte": "Poder360",
@@ -18,6 +45,15 @@
 "link": "https://www.poder360.com.br/poder-congresso/bancada-do-agro-preserva-uso-de-creditos-de-pis-e-cofins-para-pagar-cbs/",
 "sub": "Restrição poderia afetar exportadoras do agro, que venderam US$ 149,4 bilhões até outubro; texto segue para a Câmara",
 "hora": "10/12 15:43"
+},
+{
+"id": 454,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Procuradora da Fazenda deve ficar no cargo com chegada de Trabuco",
+"link": "https://oglobo.globo.com/economia/fabio-graner/post/2026/12/procuradora-da-fazenda-deve-ficar-no-cargo-com-chegada-de-trabuco.ghtml",
+"sub": "A procuradora-geral da Fazenda Nacional, Anelize Almeida, deve permanecer no cargo na gestão do futuro ministro da Fazenda, Luís Carlos Trabuco, que assume a pasta em janeiro. A continuidade é uma das definições em discussão durante a montagem da nova equipe econômica, processo que avançou nas últim",
+"hora": "10/12 15:42"
 },
 {
 "id": 451,
