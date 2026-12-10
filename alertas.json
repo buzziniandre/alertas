@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 19:14",
+"atualizado": "10/12 19:28",
 "alertas": [
+{
+"id": 524,
+"nota": 8,
+"fonte": "SBT News",
+"titulo": "Lula diz que enviará PL dos supersalários ao Congresso nesta semana",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/lula-diz-que-enviara-pl-dos-supersalarios-ao-congresso-nesta-semana",
+"sub": "Durante diplomação no Tribunal Superior Eleitoral, presidente também criticou o fundo eleitoral e pediu mudanças no Poder Judiciário",
+"hora": "10/12 19:24"
+},
 {
 "id": 523,
 "nota": 7,
