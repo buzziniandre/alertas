@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 22:37",
+"atualizado": "09/12 22:39",
 "alertas": [
+{
+"id": 247,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Câmara aprova Cide de 5% sobre big techs e IR para títulos antes isentos",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/camara-aprova-projeto-de-lei-que-cria-cide-de-5percent-sobre-faturamento-de-big-techs.ghtml",
+"sub": "Manchete atualizada (antes: “Câmara aprova projeto de lei que cria Cide de 5% sobre faturamento de big techs”). Em acordo com o governo, a Câmara aprovou nesta quarta-feira (9), por 361 votos a 122, o projeto de lei (PL) que integra o pacote fiscal do Executivo e cria uma Contribuição de Intervenção",
+"hora": "09/12 22:39"
+},
 {
 "id": 246,
 "nota": 7,
@@ -9,15 +18,6 @@
 "link": "https://www.cnnbrasil.com.br/politica/pec-do-ajuste-relator-poupa-fundo-partidario-e-preve-doacao-pj-a-campanhas/",
 "sub": "Relator da PEC do ajuste mantém doação PJ e poupa fundo partidário, alterando o impacto fiscal esperado.",
 "hora": "09/12 22:37"
-},
-{
-"id": 245,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Câmara aprova projeto de lei que cria Cide de 5% sobre faturamento de big techs",
-"link": "https://valor.globo.com/politica/noticia/2026/12/09/camara-aprova-projeto-de-lei-que-cria-cide-de-5percent-sobre-faturamento-de-big-techs.ghtml",
-"sub": "Em acordo com o governo, a Câmara aprovou, nesta quarta-feira (9) o projeto de lei (PL) que integra o pacote fiscal do Executivo e prevê a criação de uma Contribuição de Intervenção no Domínio Econômico (Cide), com alíquota de 5%, sobre o faturamento das big techs. Foram 361 votos a favor e 122 cont",
-"hora": "09/12 22:29"
 },
 {
 "id": 243,
