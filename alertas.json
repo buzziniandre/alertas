@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 12:50",
+"atualizado": "10/12 12:55",
 "alertas": [
+{
+"id": 406,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Senado aprova PEC do ajuste fiscal em primeiro turno",
+"link": "https://valor.globo.com/politica/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-em-primeiro-turno.ghtml",
+"sub": "O Senado aprovou nesta manhã (10), em primeiro turno, a proposta de emenda à Constituição (PEC) que promove um novo ajuste fiscal. Foram 68 votos favoráveis e sete contrários. A votação em segundo turno já está aberta. (texto em atualização)",
+"hora": "10/12 12:50"
+},
 {
 "id": 403,
 "nota": 9,
