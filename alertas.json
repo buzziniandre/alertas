@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 22:10",
+"atualizado": "09/12 22:22",
 "alertas": [
+{
+"id": 233,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Câmara aprova projeto de ajuste com tributos sobre big techs, LCIs e LCAs e legalização de vapes",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/relator-de-ajuste-na-camara-vai-poupar-agro-de-imposto-maior-e-fixar-ir-de-5-para-lci-e-lca.shtml",
+"sub": "Manchete atualizada (antes: “Relator de ajuste na Câmara vai poupar agro de imposto maior e fixar IR de 5% para LCI e LCA”). A Câmara dos Deputados aprovou nesta quarta-feira (9) o texto-base da primeira de duas propostas do governo de Luiz Inácio Lula da Silva (PT) para melhorar as contas públicas ",
+"hora": "09/12 22:22"
+},
 {
 "id": 232,
 "nota": 7,
@@ -963,15 +972,6 @@
 "link": "https://www.cnnbrasil.com.br/economia/money/tecnologia/entidades-do-setor-de-tecnologia-pedem-adiamento-da-votacao-da-cide-digital/",
 "sub": "Entidades pedem adiamento da Cide-Digital, mantendo pressão sobre o projeto de tributação e impacto fiscal.",
 "hora": "09/12 17:42"
-},
-{
-"id": 98,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Relator de ajuste na Câmara vai poupar agro de imposto maior e fixar IR de 5% para LCI e LCA",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/relator-de-ajuste-na-camara-vai-poupar-agro-de-imposto-maior-e-fixar-ir-de-5-para-lci-e-lca.shtml",
-"sub": "O relator do pacote de ajuste fiscal na Câmara , deputado federal Claudio Cajado (PP-BA), vai retirar de seu relatório a inclusão da renda rural no cálculo do imposto mínimo de 10% de Imposto de Renda, considerando a alíquota efetiva (após isenções e deduções). Leia mais (12/09/2026 - 17h39)",
-"hora": "09/12 17:39"
 },
 {
 "id": 97,
