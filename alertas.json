@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 12:43",
+"atualizado": "10/12 12:46",
 "alertas": [
+{
+"id": 398,
+"nota": 9,
+"fonte": "G1",
+"titulo": "ASSISTA: com mudanças, Senado aprova em 1º turno texto da PEC do ajuste fiscal",
+"link": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
+"sub": "Manchete atualizada (antes: “ASSISTA: Relator de PEC muda texto e retira trecho sobre receitas do petróleo que iriam para fundo”). ASSISTA: com mudanças, Senado aprova em 1º turno texto da PEC do ajuste fiscal Proposta faz parte do novo pacote de ajuste fiscal do governo e estabelece mecanismos para",
+"hora": "10/12 12:46"
+},
 {
 "id": 393,
 "nota": 9,
@@ -8,15 +17,6 @@
 "titulo": "Senado aprova em 1º turno PEC do ajuste após desidratação em corte de emendas e recuos do relator",
 "link": "https://www1.folha.uol.com.br/mercado/2026/12/senado-retoma-votacao-da-pec-do-ajuste-fiscal-acompanhe-ao-vivo.shtml",
 "sub": "Manchete atualizada (antes: “Senado retoma votação da PEC do ajuste fiscal; acompanhe ao vivo”). O Senado aprovou nesta quinta-feira (10), em primeiro turno, o texto-base da PEC (proposta de emenda à Constituição) de ajuste fiscal do governo Lula (PT), após o Congresso desidratar o corte nas emendas",
-"hora": "10/12 12:43"
-},
-{
-"id": 394,
-"nota": 8,
-"fonte": "G1",
-"titulo": "ASSISTA: Relator de PEC muda texto e retira trecho sobre receitas do petróleo que iriam para fundo",
-"link": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
-"sub": "Manchete atualizada (antes: “ASSISTA: com mudanças, Senado aprova em 1º turno texto da PEC do ajuste fiscal”). ASSISTA: Relator de PEC muda texto e retira trecho sobre receitas do petróleo que iriam para fundo Proposta faz parte do novo pacote de ajuste fiscal do governo e estabelece mecanismos para",
 "hora": "10/12 12:43"
 },
 {
@@ -38,12 +38,39 @@
 "hora": "10/12 12:41"
 },
 {
+"id": 397,
+"nota": 9,
+"fonte": "G1",
+"titulo": "Senado aprova PEC do ajuste fiscal em primeiro turno após mudanças no texto",
+"link": "https://g1.globo.com/politica/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-em-primeiro-turno-apos-recuo-sobre-5x2-e-financiamento-de-fundo-de-investimentos.ghtml",
+"sub": "O Senado aprovou nesta quinta-feira (10), em primeiro turno, a proposta de emenda à Constituição (PEC) do ajuste fiscal, que estabelece medidas para conter o crescimento dos gastos públicos. O texto foi aprovado por 68 votos favoráveis e sete contrários, após o relator, senador Camilo Santana (PT-CE",
+"hora": "10/12 12:41"
+},
+{
+"id": 400,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "PEC do ajuste fiscal: veja como votou cada senador e partido",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/pec-do-ajuste-fiscal-veja-como-votou-cada-senador-e-partido.ghtml",
+"sub": "O Senado Federal aprovou nesta quinta-feira, por 68 votos a 7, a Proposta de Emenda à Constituição (PEC) que limita a menos de 1,8% acima da inflação o crescimento das despesas do Executivo sujeitas ao arcabouço fiscal quando a dívida pública estiver subindo. Caso seja também aprovada pela Câmara do",
+"hora": "10/12 12:40"
+},
+{
 "id": 391,
 "nota": 9,
 "fonte": "UOL",
 "titulo": "Após acordo com oposição, PEC do ajuste fiscal passa no Senado em 1º turno",
 "link": "https://economia.uol.com.br/noticias/redacao/2026/12/10/votacao-da-pec-do-ajuste-fiscal-no-senado-2-dia.ghtm",
 "sub": "O Plenário do Senado aprovou nesta quinta-feira (10), em primeiro turno, a Proposta de Emenda à Constituição conhecida como PEC do ajuste fiscal. A votação foi concluída após um acordo firmado pela manhã entre o relator, senador Camilo Santana (PT-CE), e a oposição, liderada por Rogério Marinho (PL-",
+"hora": "10/12 12:40"
+},
+{
+"id": 399,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Senado aprova PEC do ajuste fiscal após acordo entre governo e oposição com limite ao crescimento de despesas e corte em emendas",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-apos-acordo-entre-governo-e-oposicao.ghtml",
+"sub": "O Senado aprovou nesta quinta-feira, em primeiro turno, a proposta de emenda à Constituição (PEC) do ajuste fiscal após um acordo entre governo e oposição. O texto corta emendas e limita o crescimento de despesas do governo federal. O segundo turno será votado ainda hoje. Depois, o texto vai para a",
 "hora": "10/12 12:40"
 },
 {
