@@ -1,6 +1,87 @@
 {
-"atualizado": "10/12 04:58",
+"atualizado": "10/12 05:09",
 "alertas": [
+{
+"id": 304,
+"nota": 8,
+"fonte": "Valor (impresso)",
+"titulo": "Câmara aprova PL que taxa big techs e títulos incentivados",
+"link": "https://valor.globo.com/politica/noticia/2026/12/10/camara-aprova-pl-que-taxa-big-techs-e-titulos-incentivados.ghtml",
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "10/12 05:00"
+},
+{
+"id": 310,
+"nota": 7,
+"fonte": "Valor (impresso)",
+"titulo": "Lula prepara anúncio de ministros do PT e Fonteles deve ir para MEC",
+"link": "https://valor.globo.com/politica/noticia/2026/12/10/lula-prepara-anuncio-de-ministros-do-pt-e-fonteles-deve-ir-para-mec.ghtml",
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "10/12 05:00"
+},
+{
+"id": 311,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Congresso eleva pedágio para aprovar ajuste",
+"link": "https://valor.globo.com/politica/coluna/congresso-eleva-pedagio-para-aprovar-ajuste.ghtml",
+"sub": "O Congresso ficou de fora do ajuste fiscal cobrado ao resto do país. A preservação das emendas parlamentares não foi o único pedágio cobrado. Além de manter a integridade do fundo partidário, que a proposta original sugeria cortar em 30%, o Congresso deu um passo além e criou o céu na terra para que",
+"hora": "10/12 05:00"
+},
+{
+"id": 303,
+"nota": 8,
+"fonte": "Valor (impresso)",
+"titulo": "Câmara aprova projeto do ajuste fiscal; votação da PEC no Senado ocorre hoje",
+"link": "https://valor.globo.com/impresso/noticia/2026/12/10/camara-aprova-projeto-do-ajuste-fiscal-votacao-da-pec-no-senado-ocorre-hoje.ghtml",
+"sub": "A Câmara dos Deputados aprovou no final da noite de ontem o projeto de lei do pacote fiscal, por 361 votos a favor e 122 contrários. Com as mudanças feitas no texto original encaminhado pelo governo, o relator Cláudio Cajado (PP-BA) estimou elevar a arrecadação de R$ 18 bilhões para R$ 31 bilhões. M",
+"hora": "10/12 05:00"
+},
+{
+"id": 305,
+"nota": 7,
+"fonte": "Valor (impresso)",
+"titulo": "Senadores estabelecem alíquota da CBS em 10,5%",
+"link": "https://valor.globo.com/impresso/noticia/2026/12/10/senadores-estabelecem-aliquota-da-cbs-em-105.ghtml",
+"sub": "O plenário do Senado aprovou na noite de ontem, em votação simbólica, resolução que estabelece a alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 10,5%. O patamar ficou abaixo dos 11,3% calculados pelo Tribunal de Contas da União (TCU). Matéria exclusiva para assinantes. Para te",
+"hora": "10/12 05:00"
+},
+{
+"id": 306,
+"nota": 7,
+"fonte": "Valor (impresso)",
+"titulo": "Lula prepara anúncio de ministros do PT",
+"link": "https://valor.globo.com/impresso/noticia/2026/12/10/lula-prepara-anuncio-de-ministros-do-pt.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva planeja anunciar um lote de novos ministros, a maioria do PT, até o fim da semana. Lula cogita reservar ao menos uma parcela dos nomes para a live semanal programada para sábado. Entretanto, o presidente pretende esperar a conclusão da votação do novo ajuste fi",
+"hora": "10/12 05:00"
+},
+{
+"id": 307,
+"nota": 7,
+"fonte": "Valor (impresso)",
+"titulo": "Senado adia votação da PEC do ajuste após divergências sobre Fundeb e investimentos",
+"link": "https://valor.globo.com/politica/noticia/2026/12/10/senado-adia-votacao-da-pec-do-ajuste-apos-divergencias-sobre-fundeb-e-investimentos.ghtml",
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "10/12 05:00"
+},
+{
+"id": 308,
+"nota": 7,
+"fonte": "Valor (impresso)",
+"titulo": "Senado fixa em 10,5% alíquota de referência da CBS",
+"link": "https://valor.globo.com/politica/noticia/2026/12/10/senado-fixa-em-105-aliquota-de-referencia-da-cbs.ghtml",
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "10/12 05:00"
+},
+{
+"id": 309,
+"nota": 7,
+"fonte": "Valor (impresso)",
+"titulo": "Senado aprova PL que regulamenta streaming",
+"link": "https://valor.globo.com/politica/noticia/2026/12/10/senado-aprova-pl-que-regulamenta-streaming.ghtml",
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "10/12 05:00"
+},
 {
 "id": 302,
 "nota": 8,
