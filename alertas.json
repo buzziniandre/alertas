@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 01:50",
+"atualizado": "10/12 01:53",
 "alertas": [
+{
+"id": 287,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Proposta de liberação da venda de vapes é derrubada após críticas na Câmara",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/10/proposta-de-liberacao-da-venda-de-vapes-e-derrubada-apos-criticas-na-camara.ghtm",
+"sub": "Câmara dos Deputados aprovou na noite de ontem (9) o projeto de lei (PL) do ajuste fiscal, que integra o pacote apresentado pelo governo Lula (PT) nesta semana para melhorar as contas públicas. Incl...",
+"hora": "10/12 01:50"
+},
 {
 "id": 285,
 "nota": 7,
