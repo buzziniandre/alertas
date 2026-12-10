@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 10:25",
+"atualizado": "10/12 10:28",
 "alertas": [
 {
 "id": 356,
@@ -9,6 +9,15 @@
 "link": "https://sbtnews.sbt.com.br/noticia/brasil/ajuste-fiscal-ameaca-54-unidades-do-sesc-e-26-escolas-do-senac-diz-cnc",
 "sub": "Em entrevista ao SBT News, José Roberto Tadros criticou a elevação de 3,5% para 7% da taxa retida pela Receita Federal sobre os repasses ao Sistema S",
 "hora": "10/12 10:23"
+},
+{
+"id": 357,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "DTA 'não é jabuti' e regra foi debatida de maneira transparente para proteger caixa do Tesouro, diz ABBC",
+"link": "https://valor.globo.com/financas/noticia/2026/12/10/dta-nao-e-jabuti-e-regra-foi-debatida-de-maneira-transparente-para-proteger-caixa-do-tesouro-diz-abbc.ghtml",
+"sub": "A Associação Brasileira de Bancos (ABBC) divulgou nota rebatendo críticas de que a mudança nas regras sobre ativos fiscais diferidos (DTAs, na sigla em inglês) seria um “jabuti” incluído no pacote do ajuste fiscal com o objetivo de beneficiar bancos específicos. A proposta que amplia uso de créditos",
+"hora": "10/12 10:20"
 },
 {
 "id": 355,
