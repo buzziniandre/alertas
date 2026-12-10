@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 22:35",
+"atualizado": "09/12 22:37",
 "alertas": [
+{
+"id": 246,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "PEC do ajuste: relator poupa fundo partidário e prevê doação PJ a campanhas",
+"link": "https://www.cnnbrasil.com.br/politica/pec-do-ajuste-relator-poupa-fundo-partidario-e-preve-doacao-pj-a-campanhas/",
+"sub": "Relator da PEC do ajuste mantém doação PJ e poupa fundo partidário, alterando o impacto fiscal esperado.",
+"hora": "09/12 22:37"
+},
 {
 "id": 245,
 "nota": 7,
