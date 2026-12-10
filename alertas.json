@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 05:31",
+"atualizado": "10/12 05:48",
 "alertas": [
 {
 "id": 313,
@@ -8,6 +8,15 @@
 "titulo": "Planalto vê movimento de Hugo Motta para virar ministro de Lula",
 "link": "https://noticias.uol.com.br/colunas/marcela-mattos/2026/12/10/planalto-ve-movimento-de-hugo-motta-para-virar-ministro-de-lula.htm",
 "sub": "Enquanto a formação do próximo mandato de Lula ainda está sendo costurada, aliados do presidente já projetam uma nova escalação na metade da gestão, quando provavelmente terminará o comando de Hugo Motta (Republicanos-PB) à frente da Presidência da Câmara.",
+"hora": "10/12 05:30"
+},
+{
+"id": 314,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Cotados para ministérios de Lula pedem que aliados evitem ‘forçar a barra’ na defesa de seus nomes",
+"link": "https://www.estadao.com.br/politica/coluna-do-estadao/cotados-para-ministerios-de-lula-pedem-que-aliados-evitem-forcar-a-barra-na-defesa-de-seus-nomes/",
+"sub": "Bastidor da montagem do ministério de Lula com orientação para aliados sobre a disputa por pastas.",
 "hora": "10/12 05:30"
 },
 {
