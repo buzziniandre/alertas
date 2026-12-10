@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 09:25",
+"atualizado": "10/12 09:27",
 "alertas": [
+{
+"id": 346,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Ajuste fiscal taxa big techs, mas reduz imposto para varejo on-line",
+"link": "https://www.poder360.com.br/poder-economia/ajuste-fiscal-taxa-big-techs-mas-reduz-imposto-para-varejo-on-line/",
+"sub": "Texto aprovado na Câmara cria a Cide-Digital com alíquota de 5% e permite redução para 1,25% no caso de empresas que empregam muitos trabalhadores no Brasil",
+"hora": "10/12 09:25"
+},
 {
 "id": 345,
 "nota": 7,
