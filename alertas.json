@@ -1,6 +1,24 @@
 {
-"atualizado": "10/12 17:30",
+"atualizado": "10/12 17:37",
 "alertas": [
+{
+"id": 499,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Robinson Barreirinhas seguirá no comando da Receita Federal na gestão de Trabuco, segundo Fazenda",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/robinson-barreirinhas-seguira-no-comando-da-receita-federal-na-gestao-de-trabuco-segundo-fazenda.ghtml",
+"sub": "O secretário especial da Receita Federal, Robinson Barreirinhas, vai seguir no cargo na gestão do futuro ministro da Fazenda, Luiz Carlos Trabuco, segundo o Ministério da Fazenda. Em nota divulgada nesta quinta-feira, a pasta confirmou a permanência de Barreirinhas à frente do Fisco. O secretário es",
+"hora": "10/12 17:32"
+},
+{
+"id": 498,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Robinson Barreirinhas deve seguir como secretário da Receita, segundo fonte",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/10/robinson-barreirinhas-deve-seguir-como-secretario-da-receita-segundo-fonte.ghtml",
+"sub": "O secretário Especial da Receita Federal, Robinson Barreirinhas, deve permanecer no cargo, segundo indicado por uma fonte ao Valor. A informação foi publicada pelo jornal Folha de São Paulo. Barreirinhas se tornou chefe da pasta no mandato do ex-ministro Fernando Haddad, com quem havia trabalhado na",
+"hora": "10/12 17:29"
+},
 {
 "id": 497,
 "nota": 7,
