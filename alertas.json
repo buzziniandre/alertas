@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 23:42",
+"atualizado": "09/12 23:44",
 "alertas": [
+{
+"id": 263,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Câmara rejeita legalização de cigarros eletrônicos após resistência de partidos",
+"link": "https://g1.globo.com/politica/noticia/2026/12/09/camara-rejeita-legalizacao-de-cigarros-eletronicos-apos-resistencia-de-partidos.ghtml",
+"sub": "Câmara aprova texto-base de projeto de ajuste fiscal O plenário da Câmara dos Deputados rejeitou o trecho do projeto de taxação das big techs que liberava os cigarros eletrônicos e vapes no Brasil. Com isso, o governo perde até R$ 13,7 bilhões de arrecadação em 2027. Em 4 anos, R$ 58 bilhões. O rela",
+"hora": "09/12 23:41"
+},
 {
 "id": 262,
 "nota": 7,
