@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 01:48",
+"atualizado": "10/12 01:50",
 "alertas": [
 {
 "id": 285,
@@ -18,6 +18,15 @@
 "link": "https://platobr.com.br/senado-vira-a-madrugada-nao-fecha-acordo-e-adia-votacao-da-pec-do-ajuste-fiscal",
 "sub": "O Senado adiou para quinta-feira, 10, a votação da PEC (Proposta de Emenda à Constituição) que integra o novo pacote de ajuste fiscal do governo Lula (PT). O adiamento ocorreu em razão do avançar da sessão, que já durava há mais de sete horas, passando a madrugada e da falta de consenso entre senado",
 "hora": "10/12 01:39"
+},
+{
+"id": 286,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Relator tira uso de Fundeb para transporte e merenda e votação da PEC do ajuste fiscal é adiada",
+"link": "https://www.estadao.com.br/economia/relator-tira-uso-de-fundeb-para-transporte-e-alimentacao-e-votacao-da-pec-do-ajuste-e-adiada/",
+"sub": "Relator retira Fundeb de texto da PEC fiscal e votação é adiada, mantendo impasse no Senado.",
+"hora": "10/12 01:35"
 },
 {
 "id": 283,
