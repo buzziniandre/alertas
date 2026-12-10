@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 15:15",
+"atualizado": "10/12 15:19",
 "alertas": [
+{
+"id": 450,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Governo propõe incluir Desenrola, Pé-de-Meia e Pix-MEI no Orçamento de 2027",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/10/governo-propoe-incluir-desenrola-pe-de-meia-e-pix-mei-no-orcamento-de-2027.htm",
+"sub": "governo encaminhou uma ofício ao Congresso Nacional um ofício pedindo alterações no Projeto de Lei Orçamentária Anual (PLOA) de 2027 para incluir as promessas de campanha do presidente Luiz Inácio L...",
+"hora": "10/12 15:18"
+},
 {
 "id": 448,
 "nota": 8,
