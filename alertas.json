@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 12:23",
+"atualizado": "10/12 12:27",
 "alertas": [
 {
 "id": 386,
@@ -9,6 +9,15 @@
 "link": "https://www.poder360.com.br/poder-governo/petista-marcelo-ramos-defende-correcoes-em-regra-sobre-fim-da-6-x-1/",
 "sub": "Ex-vice-presidente da Câmara diz que proposta de Camilo Santana no relatório da PEC do ajuste fiscal traz alterações “imprescindíveis” sobre folgas",
 "hora": "10/12 12:21"
+},
+{
+"id": 387,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "O que muda no LCI e LCA com a aprovação de cobrança de Imposto de Renda sobre esses títulos? Entenda",
+"link": "https://oglobo.globo.com/economia/financas/noticia/2026/12/10/o-que-muda-no-lci-e-lca-com-a-aprovacao-de-cobranca-de-imposto-de-renda-sobre-esses-titulos-entenda.ghtml",
+"sub": "Aprovado pela Câmara dos Deputados, o projeto de lei que reúne as medidas de aumento de arrecadação do pacote fiscal do governo prevê a cobrança de Imposto de Renda (IR) de 5% sobre os rendimentos de quatro títulos de renda fixa atualmente isentos para pessoas físicas. O texto foi encaminhado ao Sen",
+"hora": "10/12 12:16"
 },
 {
 "id": 385,
