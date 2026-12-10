@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 12:01",
+"atualizado": "10/12 12:04",
 "alertas": [
+{
+"id": 382,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Senado retoma votação da PEC do ajuste fiscal; acompanhe ao vivo",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/senado-retoma-votacao-da-pec-do-ajuste-fiscal-acompanhe-ao-vivo.shtml",
+"sub": "O Senado retomou, nesta quinta-feira (10), a votação da PEC (proposta de emenda à Constituição) de ajuste fiscal do governo Lula (PT). A Casa começou a análise do projeto nesta quarta-feira (9), mas a resistência da oposição e a falta de consenso sobre dispositivos de corte e contenção de despesas i",
+"hora": "10/12 12:01"
+},
 {
 "id": 379,
 "nota": 7,
