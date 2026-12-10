@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 18:28",
+"atualizado": "10/12 18:32",
 "alertas": [
+{
+"id": 516,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula anuncia envio de projeto sobre supersalários ao Congresso nesta semana",
+"link": "https://www.cnnbrasil.com.br/politica/lula-anuncia-envio-de-projeto-sobre-supersalarios-ao-congresso-nesta-semana/",
+"sub": "Envio de projeto sobre supersalários ao Congresso nesta semana impacta corte de despesas do pacote fiscal.",
+"hora": "10/12 18:32"
+},
 {
 "id": 515,
 "nota": 7,
