@@ -1,6 +1,24 @@
 {
-"atualizado": "10/12 13:05",
+"atualizado": "10/12 13:07",
 "alertas": [
+{
+"id": 419,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Senado aprova PEC do ajuste fiscal do governo Lula após recuos do relator",
+"link": "https://www.metropoles.com/brasil/senado-aprova-pec-do-ajuste-fiscal-do-governo-lula",
+"sub": "Manchete atualizada (antes: “Senado aprova, em 1º turno, PEC do ajuste fiscal do governo Lula”). Texto estabelece novas travas para gastos e prevê cortes em emendas parlamentares. Proposta segue para análise da Câmara dos Deputados",
+"hora": "10/12 13:07"
+},
+{
+"id": 420,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Senado aprova PEC do ajuste fiscal após mudanças; texto segue para a Câmara",
+"link": "https://veja.abril.com.br/economia/senado-aprova-em-primeiro-turno-pec-do-ajuste-fiscal-pos-mudancas-no-texto/",
+"sub": "Manchete atualizada (antes: “Senado aprova em primeiro turno PEC do ajuste fiscal após mudanças no texto”). Proposta limita o crescimento real das despesas quando a dívida pública crescer",
+"hora": "10/12 13:07"
+},
 {
 "id": 417,
 "nota": 8,
@@ -119,15 +137,6 @@
 "hora": "10/12 12:46"
 },
 {
-"id": 401,
-"nota": 9,
-"fonte": "Veja",
-"titulo": "Senado aprova em primeiro turno PEC do ajuste fiscal após mudanças no texto",
-"link": "https://veja.abril.com.br/economia/senado-aprova-em-primeiro-turno-pec-do-ajuste-fiscal-pos-mudancas-no-texto/",
-"sub": "Proposta limita o crescimento real das despesas quando a dívida pública crescer",
-"hora": "10/12 12:44"
-},
-{
 "id": 393,
 "nota": 9,
 "fonte": "Folha",
@@ -144,15 +153,6 @@
 "link": "https://sbtnews.sbt.com.br/noticia/economia/senado-adia-votacao-da-pec-do-ajuste-fiscal-para-esta-quinta-10",
 "sub": "Manchete atualizada (antes: “Senado adia votação da PEC do ajuste fiscal para esta quinta (10)”). Divergências sobre o uso de recursos do Fundeb para merenda e transporte escolar levaram ao adiamento da votação para esta quinta (10)",
 "hora": "10/12 12:43"
-},
-{
-"id": 392,
-"nota": 9,
-"fonte": "Metrópoles",
-"titulo": "Senado aprova, em 1º turno, PEC do ajuste fiscal do governo Lula",
-"link": "https://www.metropoles.com/brasil/senado-aprova-pec-do-ajuste-fiscal-do-governo-lula",
-"sub": "Texto endurece limites para gastos e prevê corte nas emendas parlamentares. Senadores ainda precisam concluir 2ª etapa da análise",
-"hora": "10/12 12:41"
 },
 {
 "id": 400,
