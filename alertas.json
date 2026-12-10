@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 21:03",
+"atualizado": "09/12 21:05",
 "alertas": [
+{
+"id": 209,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Lula define destino de petistas para esplanada no quarto mandato; Fonteles deve ir para o MEC",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/lula-prepara-anuncios-de-novos-ministros-para-os-proximos-dias-fonteles-deve-ir-para-o-mec.ghtml",
+"sub": "Manchete atualizada (antes: “Lula prepara anúncios de novos ministros para os próximos dias; Fonteles deve ir para o MEC”). Em meio à pressão do PT, o presidente Luiz Inácio Lula da Silva reservou essa quarta-feira (9) para definir o espaço do partido na futura Esplanada. O mandatário planeja anunci",
+"hora": "09/12 21:05"
+},
 {
 "id": 207,
 "nota": 7,
@@ -11,6 +20,15 @@
 "hora": "09/12 20:59"
 },
 {
+"id": 208,
+"nota": 8,
+"fonte": "CBN",
+"titulo": "Governo e Congresso chegam a acordo para cortar 10% das emendas parlamentares",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/09/governo-e-congresso-chegam-a-acordo-para-cortar-10percent-das-emendas-parlamentares.ghtml",
+"sub": "O senador Camilo Santana (PT-CE), relator da PEC que corta gastos do governo federal, estabeleceu o corte das emendas parlamentares em 10%. O valor é significativamente menor do que os 30% previstos no projeto do Executivo. Dessa forma, se aprovada, o esforço será de redução de R$ 5,7 bilhões em eme",
+"hora": "09/12 20:59"
+},
+{
 "id": 202,
 "nota": 8,
 "fonte": "CNN Brasil",
@@ -18,15 +36,6 @@
 "link": "https://www.cnnbrasil.com.br/politica/relator-da-pec-do-ajuste-fiscal-reduz-corte-em-emendas-de-30-para-10/",
 "sub": "Relator reduz o corte de emendas para 10% na PEC do ajuste fiscal, alterando o impacto fiscal.",
 "hora": "09/12 20:55"
-},
-{
-"id": 206,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Lula prepara anúncios de novos ministros para os próximos dias; Fonteles deve ir para o MEC",
-"link": "https://valor.globo.com/politica/noticia/2026/12/09/lula-prepara-anuncios-de-novos-ministros-para-os-proximos-dias-fonteles-deve-ir-para-o-mec.ghtml",
-"sub": "Em meio à pressão do PT, o presidente Luiz Inácio Lula da Silva reservou essa quarta-feira (9) para definir o espaço do partido na futura Esplanada. O mandatário planeja anunciar um lote de novos ministros, a maioria do PT, até o fim da semana. Seguindo sugestão do deputado André Janones (Rede-MG),",
-"hora": "09/12 20:54"
 },
 {
 "id": 201,
