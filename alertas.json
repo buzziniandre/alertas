@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 22:59",
+"atualizado": "09/12 23:03",
 "alertas": [
+{
+"id": 260,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Lula recebe presidente do União Brasil e fala em zerar relação com sigla que havia rompido com governo",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/lula-recebe-presidente-do-uniao-brasil-e-fala-em-zerar-relacao-com-sigla-que-havia-rompido-com-governo.shtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) recebeu na semana passada o presidente do União Brasil, Antônio Rueda. Segundo interlocutores do petista e pessoas próximas ao dirigente partidário, a conversa foi positiva e selou o embarque da legenda na Esplanada dos Ministérios. Leia mais (12/09/2026 -",
+"hora": "09/12 23:00"
+},
 {
 "id": 259,
 "nota": 8,
