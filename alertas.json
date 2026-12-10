@@ -1,6 +1,24 @@
 {
-"atualizado": "10/12 16:45",
+"atualizado": "10/12 16:47",
 "alertas": [
+{
+"id": 478,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Senado aprova texto-base de PL do ajuste fiscal com taxação de big techs",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/10/senado-vota-pl-do-ajuste-fiscal-que-veio-da-camara.ghtm",
+"sub": "Manchete atualizada (antes: “Congresso aprova PL de ajuste fiscal com taxação de big techs”). Senado aprovou nesta quinta-feira (10) o texto-base do projeto de lei (PL) que faz parte do pacote de ajuste fiscal apresentado pelo governo Lula (PT) para melhorar as contas públicas e enfrentar o ...",
+"hora": "10/12 16:47"
+},
+{
+"id": 477,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Ajuste fiscal: texto-base de projeto que taxa big techs e aumenta imposto sobre bancos é aprovado: como votaram os senadores",
+"link": "https://g1.globo.com/politica/votacoes-no-congresso/noticia/2026/12/10/ajuste-fiscal-projeto-taxa-big-techs-aumenta-imposto-sobre-bancos-aprovado-como-votaram-senadores.ghtml",
+"sub": "O Senado Federal aprovou nesta quinta-feira (10) o texto-base do projeto de lei que faz parte do pacote de ajuste fiscal enviado pelo governo do presidente Lula (PT) ao Congresso Nacional. Foram 47 votos a favor e 25 votos contra. Com a votação do texto-base nominalmente, há a expectativa de que os",
+"hora": "10/12 16:44"
+},
 {
 "id": 474,
 "nota": 8,
@@ -47,12 +65,21 @@
 "hora": "10/12 16:36"
 },
 {
-"id": 469,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Congresso aprova PL de ajuste fiscal com taxação de big techs",
-"link": "https://economia.uol.com.br/noticias/redacao/2026/12/10/senado-vota-pl-do-ajuste-fiscal-que-veio-da-camara.ghtm",
-"sub": "Senado aprovou nesta quinta-feira (10) o texto-base do projeto de lei (PL) que faz parte do pacote de ajuste fiscal apresentado pelo governo Lula (PT) para melhorar as contas públicas e enfrentar o ...",
+"id": 476,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Pacote fiscal: veja como votou cada senador e partido",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/pacote-fiscal-veja-como-votou-cada-senador-e-partido.ghtml",
+"sub": "O Senado Federal aprovou, com 47 votos favoráveis e 25 votos contrários, o projeto de lei que reúne medidas de aumento de arrecadação do novo pacote de ajuste fiscal. O texto prevê a elevação da tributação de bancos e big techs, além da cobrança de Imposto de Renda sobre títulos incentivados dos set",
+"hora": "10/12 16:35"
+},
+{
+"id": 475,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Pacote fiscal: Senado aprova projeto que aumenta tributação de bancos e big techs e eleva receitas em até R$ 17,5 bilhões",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/pacote-fiscal-senado-aprova-projeto-que-aumenta-tributacao-de-bancos-e-big-techs-e-eleva-receitas.ghtml",
+"sub": "O Senado aprovou nesta quinta-feira o texto-base do projeto de lei que reúne as medidas de aumento da arrecadação do novo pacote de ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva (PT). O texto prevê a elevação da tributação de bancos e big techs, além da cobrança de Imposto de Rend",
 "hora": "10/12 16:34"
 },
 {
