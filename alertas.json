@@ -1,14 +1,23 @@
 {
-"atualizado": "10/12 13:00",
+"atualizado": "10/12 13:05",
 "alertas": [
 {
-"id": 413,
+"id": 417,
 "nota": 8,
 "fonte": "Metrópoles",
 "titulo": "Pimenta é chamado por Lula em meio a articulações pela Previdência",
 "link": "https://www.metropoles.com/colunas/milena-teixeira/lula-convoca-pimenta-ao-alvorada-e-ex-ministro-pode-assumir-a-previdencia",
 "sub": "Manchete atualizada (antes: “Lula convoca Pimenta ao Alvorada, e ex-ministro pode assumir a Previdência”). Além de Pimenta na Previdência, Lula negocia nomes do PT para ministérios como Minas e Energia, Educação e Casa Civil",
-"hora": "10/12 12:59"
+"hora": "10/12 13:02"
+},
+{
+"id": 418,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Petistas apontam sequência de injustiças contra ministro da articulação política",
+"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/petistas-apontam-sequencia-de-injusticas-contra-ministro-da-articulacao-politica.shtml",
+"sub": "Governistas e lideranças do PT têm apontado nos bastidores uma sequência de injustiças contra o atual ministro das Relações Institucionais, José Guimarães , nos últimos meses, culminando com sua provável troca na função pelo líder do MDB, Isnaldo Bulhões (AL). Leia mais (12/10/2026 - 13h00)",
+"hora": "10/12 13:00"
 },
 {
 "id": 414,
@@ -36,6 +45,15 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-apos-acordo-entre-governo-e-oposicao.ghtml",
 "sub": "Manchete atualizada (antes: “Senado aprova PEC do ajuste fiscal após acordo entre governo e oposição com limite ao crescimento de despesas e corte em emendas”). O Senado aprovou nesta quinta-feira, em primeiro turno, a proposta de emenda à Constituição (PEC) do ajuste fiscal após um acordo entre gov",
 "hora": "10/12 12:57"
+},
+{
+"id": 416,
+"nota": 8,
+"fonte": "CBN",
+"titulo": "Com mudanças, Senado aprova em 1º turno texto da PEC do ajuste fiscal",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/10/com-mudancas-senado-aprova-em-1o-turno-texto-da-pec-do-ajuste-fiscal.ghtml",
+"sub": "O Senado aprovou, em primeiro turno, por 68 votos a favor e 7 contra, a proposta de emenda à Constituição que limita o crescimento real dos gastos do Executivo a menos de 1,8%. Entre as mudanças, o senador Camilo Santana manteve o corte de 30% no Fundo Eleitoral e a possibilidade de financiamento pr",
+"hora": "10/12 12:55"
 },
 {
 "id": 410,
