@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 08:41",
+"atualizado": "10/12 08:43",
 "alertas": [
+{
+"id": 338,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Governo prorroga isenção de impostos sobre gasolina e etanol até 31/12",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/governo-prorroga-isencao-de-impostos-sobre-gasolina-e-etanol-ate-31-12",
+"sub": "Decreto mantém zeradas até o fim do ano alíquotas federais sobre esses dois combustíveis; impacto é de R$ 1,844 bilhão, segundo Ministério da Fazenda",
+"hora": "10/12 08:41"
+},
 {
 "id": 337,
 "nota": 7,
