@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 08:52",
+"atualizado": "10/12 08:54",
 "alertas": [
 {
 "id": 340,
@@ -9,6 +9,15 @@
 "link": "https://noticias.uol.com.br/colunas/josias-de-souza/2026/12/10/congresso-se-exclui-dos-cortes.htm",
 "sub": "o início, os deputados e senadores ficaram com raiva do pacote fiscal. Depois, ficaram com tudo. Na PEC relatada por Camilo Santana, futuro chefe da Casa Civil de Lula, o Congresso tratou de se poupa...",
 "hora": "10/12 08:49"
+},
+{
+"id": 341,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Governo vai atuar para retirar do parecer da PEC do ajuste fiscal manobra com recursos do petróleo",
+"link": "https://oglobo.globo.com/economia/fabio-graner/post/2026/12/governo-vai-atuar-para-retirar-do-parecer-da-pec-do-ajuste-fiscal-manobra-com-recursos-do-petroleo.ghtml",
+"sub": "O governo vai trabalhar para retirar duas medidas incluídas ontem pelo senador Camilo Santana, relator do texto, no parecer da PEC do ajuste fiscal. Uma delas destina recursos da exploração de petróleo, especialmente do pré-sal, a um fundo de investimentos, sem passar pelo Orçamento da União. A outr",
+"hora": "10/12 08:48"
 },
 {
 "id": 338,
