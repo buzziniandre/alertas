@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 09:51",
+"atualizado": "10/12 10:10",
 "alertas": [
+{
+"id": 353,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Paulo Pimenta deve assumir Ministério da Previdência no Lula 4",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/10/paulo-pimenta-deve-assumir-ministerio-da-previdencia-no-lula-4.ghtml",
+"sub": "O deputado federal Paulo Pimenta, atual líder do governo na Câmara, deve assumir o Ministério da Previdência Social no próximo mandato do presidente Lula. De acordo com fontes do governo ouvidas pela CBN, ele é o principal cotado para substituir o atual ministro, Wolney Queiroz, do PDT. A mudança es",
+"hora": "10/12 10:10"
+},
 {
 "id": 352,
 "nota": 8,
