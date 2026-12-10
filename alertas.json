@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 17:23",
+"atualizado": "10/12 17:28",
 "alertas": [
+{
+"id": 495,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "PEC do ajuste fiscal abre brecha para governo manter desoneração de combustíveis em 2027",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-fiscal-abre-brecha-para-governo-manter-desoneracao-de-combustiveis-em-2027.shtml",
+"sub": "O texto final da PEC (proposta de emenda à Constituição) do ajuste , aprovada pelo Senado Federal nesta quinta-feira (10), deixa a porta aberta para o governo de Luiz Inácio Lula da Silva (PT) manter a desoneração de combustíveis a partir de 2027. Leia mais (12/10/2026 - 17h25)",
+"hora": "10/12 17:25"
+},
 {
 "id": 493,
 "nota": 8,
