@@ -1,14 +1,14 @@
 {
-"atualizado": "10/12 13:18",
+"atualizado": "10/12 13:24",
 "alertas": [
 {
 "id": 425,
 "nota": 7,
-"fonte": "Estadão",
-"titulo": "Senado aprova PEC que corta 10% de emendas e retoma doações privada a campanhas; texto vai à Câmara",
-"link": "https://www.estadao.com.br/economia/senado-pec-ajuste-fiscal-governo-lula/",
-"sub": "Manchete atualizada (antes: “Senado aprova em 1º turno PEC que corta 10% de emendas e retoma doações de empresas a campanhas”).",
-"hora": "10/12 13:18"
+"fonte": "UOL",
+"titulo": "Senado conclui aprovação da PEC do ajuste fiscal e texto vai à Câmara dos Deputados",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/10/senado-conclui-aprovacao-da-pec-do-ajuste-fiscal-e-texto-vai-a-camara-dos-deputados.htm",
+"sub": "Por Ricardo Brito",
+"hora": "10/12 13:15"
 },
 {
 "id": 424,
@@ -153,15 +153,6 @@
 "link": "https://oglobo.globo.com/politica/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-que-abre-caminho-para-retomada-do-financiamento-empresarial-de-campanhas.ghtml",
 "sub": "O Senado aprovou nesta quinta-feira a Proposta de Emenda à Constituição (PEC) do ajuste fiscal que abre caminho para a retomada do financiamento empresarial de campanhas eleitorais, proibido pelo Supremo Tribunal Federal (STF) desde 2015. A medida foi incorporada ao parecer do relator, senador Camil",
 "hora": "10/12 12:48"
-},
-{
-"id": 398,
-"nota": 9,
-"fonte": "G1",
-"titulo": "ASSISTA: com mudanças, Senado aprova em 1º turno texto da PEC do ajuste fiscal",
-"link": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
-"sub": "Manchete atualizada (antes: “ASSISTA: Relator de PEC muda texto e retira trecho sobre receitas do petróleo que iriam para fundo”). ASSISTA: com mudanças, Senado aprova em 1º turno texto da PEC do ajuste fiscal Proposta faz parte do novo pacote de ajuste fiscal do governo e estabelece mecanismos para",
-"hora": "10/12 12:46"
 },
 {
 "id": 393,
