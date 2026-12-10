@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 15:44",
+"atualizado": "10/12 15:51",
 "alertas": [
+{
+"id": 453,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Relator no Senado de projeto para aumento de receitas reduz uso de crédito tributário por bancos",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/senado-comeca-a-analisar-projeto-de-lei-do-ajuste-fiscal-que-ja-passou-pela-camara.shtml",
+"sub": "Manchete atualizada (antes: “Senado começa a analisar projeto de lei do ajuste fiscal, que já passou pela Câmara”). O Senado começou a analisar na tarde desta quinta-feira (10) o projeto de lei do governo Lula para aumentar suas receitas em 2027. Leia mais (12/10/2026 - 13h40)",
+"hora": "10/12 15:51"
+},
 {
 "id": 452,
 "nota": 7,
