@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 16:58",
+"atualizado": "10/12 17:03",
 "alertas": [
+{
+"id": 485,
+"nota": 8,
+"fonte": "CBN",
+"titulo": "Senado aprova pacote fiscal para empresas digitais",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/10/senado-aprova-pacote-fiscal-para-empresas-digitais.ghtml",
+"sub": "Por 47 votos favoráveis e 25 contrários, os senadores aprovaram o projeto que taxa as big techs e taxa investimentos isentos. Após resistência dos senadores, o relator do texto, Renan Filho (MDB-AL), acatou três emendas e o texto vai voltar para a Câmara. Entre os principais pontos da matéria está a",
+"hora": "10/12 16:59"
+},
 {
 "id": 483,
 "nota": 7,
