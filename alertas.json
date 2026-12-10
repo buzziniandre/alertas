@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 14:59",
+"atualizado": "10/12 15:06",
 "alertas": [
+{
+"id": 447,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "PEC do ajuste fiscal abre brecha para governo protelar pagamento de precatórios na área da Previdência",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/pec-do-ajuste-fiscal-abre-brecha-para-governo-protelar-pagamento-de-precatorios-na-area-da-previdencia.ghtml",
+"sub": "A Proposta de Emenda à Constituição (PEC) do ajuste fiscal, aprovada pelo Senado nesta quinta-feira, dá margem ao governo federal para rediscutir e protelar o pagamento de precatórios a beneficiários do INSS. Precatórios são valores devidos pela administração pública em casos já analisados pela Just",
+"hora": "10/12 14:59"
+},
 {
 "id": 446,
 "nota": 8,
