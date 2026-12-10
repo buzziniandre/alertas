@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 21:16",
+"atualizado": "09/12 21:18",
 "alertas": [
 {
 "id": 213,
@@ -8,7 +8,25 @@
 "titulo": "PEC corta só 10% de emendas, mantém teto do gasto em 1,8% e volta com doação privada a campanhas",
 "link": "https://www.estadao.com.br/economia/pec-do-ajuste-fiscal-vai-cortar-so-10-de-emendas-e-manter-teto-de-alta-do-gasto-em-18-ao-ano/",
 "sub": "Manchete atualizada (antes: “PEC do ajuste fiscal vai cortar só 10% de emendas e manter teto de alta do gasto em 1,8% ao ano”).",
-"hora": "09/12 21:16"
+"hora": "09/12 21:18"
+},
+{
+"id": 215,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "PEC do ajuste limita alta de despesa a 1,8% a todos os Poderes e trava gasto com servidores na inflação quando a dívida subir",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/pec-do-ajuste-trava-gasto-com-servidores-na-inflacao-quando-a-divida-subir.ghtml",
+"sub": "Manchete atualizada (antes: “PEC do ajuste trava gasto com servidores na inflação quando a dívida subir”). O relator da PEC do ajuste fiscal no Senado, Camilo Santana (PT-CE), incluiu no texto uma trava para os gastos com o funcionalismo federal. Pelo parecer divulgado nesta quarta-feira, sempre que",
+"hora": "09/12 21:18"
+},
+{
+"id": 214,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Senado aprova requerimento para que PEC do ajuste fiscal possa ser analisada diretamente no plenário",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/senado-aprova-requerimento-para-que-pec-do-ajuste-fiscal-possa-ser-analisada-diretamente-no-plenario.ghtml",
+"sub": "O Senado aprovou, por 52 votos a 23, o requerimento de calendário especial que permite que a proposta de emenda à Constituição (PEC) do ajuste fiscal seja deliberada diretamente pelo plenário da Casa. O mérito do texto também deve ser discutido e votado nesta quarta-feira (9). A votação do requerime",
+"hora": "09/12 21:09"
 },
 {
 "id": 210,
@@ -71,15 +89,6 @@
 "titulo": "Gleisi vai assumir ministério do Bolsa Família, dizem aliados",
 "link": "https://oglobo.globo.com/politica/noticia/2026/12/09/gleisi-vai-assumir-ministerio-do-bolsa-familia-dizem-aliados.ghtml",
 "sub": "Cotada inicialmente para assumir a Secretaria de Comunicação Social (Secom) no novo mandato do presidente Luiz Inácio Lula da Silva, a ex-presidente do PT Gleisi Hoffmann foi escalada para comandar o Ministério do Desenvolvimento Social (MDS), pasta responsável pelo Bolsa Família, de acordo com alia",
-"hora": "09/12 20:51"
-},
-{
-"id": 203,
-"nota": 9,
-"fonte": "O Globo",
-"titulo": "PEC do ajuste trava gasto com servidores na inflação quando a dívida subir",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/pec-do-ajuste-trava-gasto-com-servidores-na-inflacao-quando-a-divida-subir.ghtml",
-"sub": "O relator da PEC do ajuste fiscal no Senado, Camilo Santana (PT-CE), incluiu no texto uma trava para os gastos com o funcionalismo federal. Pelo parecer divulgado nesta quarta-feira, sempre que a dívida pública crescer, a despesa com pessoal de cada Poder só poderá ser corrigida pela inflação do ano",
 "hora": "09/12 20:51"
 },
 {
