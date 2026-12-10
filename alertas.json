@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 22:22",
+"atualizado": "09/12 22:24",
 "alertas": [
 {
 "id": 233,
@@ -9,6 +9,24 @@
 "link": "https://www1.folha.uol.com.br/mercado/2026/12/relator-de-ajuste-na-camara-vai-poupar-agro-de-imposto-maior-e-fixar-ir-de-5-para-lci-e-lca.shtml",
 "sub": "Manchete atualizada (antes: “Relator de ajuste na Câmara vai poupar agro de imposto maior e fixar IR de 5% para LCI e LCA”). A Câmara dos Deputados aprovou nesta quarta-feira (9) o texto-base da primeira de duas propostas do governo de Luiz Inácio Lula da Silva (PT) para melhorar as contas públicas ",
 "hora": "09/12 22:22"
+},
+{
+"id": 235,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Câmara aprova texto-base de projeto de ajuste fiscal",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/09/camara-aprova-texto-base-de-projeto-de-ajuste-fiscal.htm",
+"sub": "A Câmara dos Deputados aprovou na noite desta quarta-feira (9) o texto-base projeto de lei (PL) do ajuste fiscal, que integra o pacote apresentado pelo governo Lula (PT) para melhorar as contas públicas.",
+"hora": "09/12 22:21"
+},
+{
+"id": 234,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Ajuste fiscal: Câmara aprova projeto que taxa big techs, aumenta imposto sobre bancos e legaliza vapes; veja pontos",
+"link": "https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-camara-projeto-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-legaliza-vapes-veja-pontos.ghtml",
+"sub": "A Câmara dos Deputados aprovou nesta quarta-feira (9) o texto-base do projeto de lei que faz parte do pacote de ajuste fiscal enviado pelo governo Lula ao Congresso. O projeto ainda pode ter trechos alterados – através de votações sobre pontos do projeto realizadas separadamente. O texto aprovado pe",
+"hora": "09/12 22:20"
 },
 {
 "id": 232,
