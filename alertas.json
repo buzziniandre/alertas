@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 16:09",
+"atualizado": "10/12 16:11",
 "alertas": [
+{
+"id": 462,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Adiar reforma tributária custaria R$ 65,5 bi, diz Receita",
+"link": "https://www.poder360.com.br/poder-economia/adiar-reforma-tributaria-custaria-r-655-bi-diz-receita/",
+"sub": "Confederações empresariais pediram ao STF prazo de 90 dias depois da fixação de alíquota para iniciar cobrança da CBS",
+"hora": "10/12 16:10"
+},
 {
 "id": 461,
 "nota": 8,
