@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 20:19",
+"atualizado": "10/12 20:27",
 "alertas": [
+{
+"id": 534,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Marinho chama de 'elefante' mudança na 6x1 incluída na PEC fiscal; relator recuou",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/marinho-chama-de-elefante-mudanca-na-6x1-incluida-na-pec-fiscal-relator-recuou.ghtml",
+"sub": "O ministro do Trabalho e Emprego, Luiz Marinho, criticou nesta quinta-feira a mudança nas regras do fim da escala 6x1 incluída pelo senador Camilo Santana (PT-CE) no relatório da proposta de emenda à Constituição (PEC) do ajuste fiscal. Marinho chamou o dispositivo de \"elefante\", numa referência ao",
+"hora": "10/12 20:21"
+},
 {
 "id": 533,
 "nota": 7,
