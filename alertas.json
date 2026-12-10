@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 12:04",
+"atualizado": "10/12 12:06",
 "alertas": [
+{
+"id": 383,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "PEC do ajuste fiscal: PL votará a favor após retirada de jabuti do petróleo",
+"link": "https://www.metropoles.com/brasil/apos-retirada-de-jabuti-do-petroleo-pl-votara-a-favor-da-pec-do-ajuste",
+"sub": "Manchete atualizada (antes: “Após retirada de \"jabuti\" do petróleo, PL votará a favor da PEC do ajuste”). Rogério Marinho confirmou apoio da bancada após Camilo Santana sinalizar a retirada de dispositivo sobre receitas do petróleo",
+"hora": "10/12 12:06"
+},
 {
 "id": 382,
 "nota": 7,
@@ -45,15 +54,6 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/10/pec-do-ajuste-fiscal-novo-texto.ghtml",
 "sub": "O Senado retomou nesta quinta-feira a votação da proposta de emenda à Constituição (PEC) do ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva (PT), após uma sessão que se estendeu até a madrugada e terminou sem acordo entre os parlamentares. Para destravar a análise da matéria, o rela",
 "hora": "10/12 11:53"
-},
-{
-"id": 375,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Após retirada de \"jabuti\" do petróleo, PL votará a favor da PEC do ajuste",
-"link": "https://www.metropoles.com/brasil/apos-retirada-de-jabuti-do-petroleo-pl-votara-a-favor-da-pec-do-ajuste",
-"sub": "Rogério Marinho confirmou apoio da bancada após Camilo Santana sinalizar a retirada de dispositivo sobre receitas do petróleo",
-"hora": "10/12 11:45"
 },
 {
 "id": 377,
