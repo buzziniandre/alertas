@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 00:25",
+"atualizado": "10/12 00:34",
 "alertas": [
+{
+"id": 272,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Um 'jabuti' polêmico aprovado pela Câmara",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/um-jabuti-polemico-aprovado-pela-camara.ghtml",
+"sub": "A Câmara aprovou no fim da noite desta quarta-feira o texto do projeto de lei do ajuste fiscal, relatado por Cláudio Cajado (PP-BA), com um \"jabuti\" que está sendo chamado no Congresso de “emenda Bradesco”. Trata-se de medidas relativas aos ativos fiscais diferidos (DTAs, na sigla em inglês) dos ban",
+"hora": "10/12 00:24"
+},
 {
 "id": 233,
 "nota": 7,
