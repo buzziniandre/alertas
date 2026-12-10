@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 13:27",
+"atualizado": "10/12 13:34",
 "alertas": [
+{
+"id": 428,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "A cobrança do setor elétrico a Lula por uma definição sobre Angra 3",
+"link": "https://veja.abril.com.br/brasil/a-cobranca-do-setor-eletrico-a-lula-por-uma-definicao-sobre-angra-3/",
+"sub": "Carta de 12 entidades lideradas por ABDAN e FASE cita prazo de 240 dias do TCU e calcula impacto da desistência em até R$ 25,9 bilhões",
+"hora": "10/12 13:30"
+},
 {
 "id": 427,
 "nota": 7,
