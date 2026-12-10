@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 16:43",
+"atualizado": "10/12 16:45",
 "alertas": [
+{
+"id": 474,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Senado altera e aprova texto-base de PL fiscal com aumento de impostos",
+"link": "https://www.poder360.com.br/poder-congresso/senado-altera-e-aprova-texto-base-de-pl-fiscal-com-aumento-de-impostos/",
+"sub": "Proposta do governo estimava elevar a arrecadação em R$ 22 bilhões, mas foi desidratada durante a tramitação no Congresso; com as mudanças, o texto precisa voltar à Câmara",
+"hora": "10/12 16:42"
+},
 {
 "id": 471,
 "nota": 7,
