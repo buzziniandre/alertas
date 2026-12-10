@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 10:12",
+"atualizado": "10/12 10:21",
 "alertas": [
+{
+"id": 355,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Relator da PEC do ajuste fiscal recua em proposta que alteraria regras do fim da 6x1: 'vou retirar do relatório'",
+"link": "https://valor.globo.com/politica/noticia/2026/12/10/relator-recua-em-proposta-que-alteraria-regras-do-fim-da-6x1-vou-retirar-do-relatorio.ghtml",
+"sub": "O relator da proposta de emenda à Constituição (PEC) que promove um novo ajuste fiscal, senador Camilo Santana (PT-CE), voltou atrás sobre a alteração das regras do fim da escala de trabalho 6x1, que foi incluída ontem em seu parecer. Ele anunciou, nesta manhã (10), que vai retirar o trecho do texto",
+"hora": "10/12 10:16"
+},
 {
 "id": 353,
 "nota": 7,
