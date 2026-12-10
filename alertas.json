@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 07:27",
+"atualizado": "10/12 07:42",
 "alertas": [
+{
+"id": 324,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Senado deve retomar votação do ajuste fiscal nesta quinta-feira",
+"link": "https://veja.abril.com.br/economia/senado-deve-retomar-votacao-do-ajuste-fiscal-nesta-quinta-feira/",
+"sub": "Votação deve ser retomada por volta das 10h da manhã de hoje",
+"hora": "10/12 07:41"
+},
 {
 "id": 322,
 "nota": 7,
