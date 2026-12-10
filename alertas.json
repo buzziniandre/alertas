@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 22:42",
+"atualizado": "09/12 22:44",
 "alertas": [
 {
 "id": 250,
@@ -18,6 +18,15 @@
 "link": "https://economia.uol.com.br/noticias/redacao/2026/12/09/camara-aprova-texto-base-de-projeto-de-ajuste-fiscal.htm",
 "sub": "Manchete atualizada (antes: “Câmara aprova texto-base de projeto de ajuste fiscal”). A Câmara dos Deputados aprovou na noite desta quarta-feira (9) o texto-base projeto de lei (PL) do ajuste fiscal, que integra o pacote apresentado pelo governo Lula (PT) nesta semana para melhorar as contas públicas",
 "hora": "09/12 22:42"
+},
+{
+"id": 252,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Relator do ajuste fiscal resiste à Fazenda para manter “emenda Bradesco\"",
+"link": "https://www.metropoles.com/colunas/andreza-matais/relator-do-ajuste-fiscal-resiste-a-fazenda-para-manter-emenda-bradesco",
+"sub": "Cajado resiste à proposta de Dario de restringir ao agronegócio medida que permite aos bancos usar créditos tributários para abater imposto",
+"hora": "09/12 22:40"
 },
 {
 "id": 249,
@@ -125,6 +134,15 @@
 "titulo": "Câmara aprova PL que taxa big techs e avança com ajuste fiscal de Lula",
 "link": "https://www.metropoles.com/brasil/camara-aprova-pl-que-taxa-big-techs-e-avanca-com-ajuste-fiscal-de-lula",
 "sub": "Texto determina a taxação de big techs, bancos e investimentos hoje isentos; Senado ainda pode votar PEC do ajuste nesta quarta (9/12)",
+"hora": "09/12 22:21"
+},
+{
+"id": 253,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Câmara aprova texto-base de projeto que tributa bancos e big techs e cobra IR de LCI e LCA",
+"link": "https://www.estadao.com.br/economia/camara-aprova-texto-base-de-projeto-que-tributa-bancos-e-big-techs-e-cobra-ir-de-lci-e-lca/",
+"sub": "Aprovação na Câmara de projeto com tributação de bancos e big techs no pacote fiscal.",
 "hora": "09/12 22:21"
 },
 {
