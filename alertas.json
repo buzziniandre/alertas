@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 18:14",
+"atualizado": "10/12 18:17",
 "alertas": [
+{
+"id": 513,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Impacto de pacote fiscal em 2027 deve cair para cerca de R$ 88 bilhões após mudanças",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/impacto-de-pacote-fiscal-em-2027-deve-cair-para-cerca-de-r-88-bilhoes-apos-mudancas.ghtml",
+"sub": "O impacto nas contas públicas gerado pelo pacote fiscal em 2027 deve somar R$ 88 bilhões em 2027, sendo cerca de R$ 70 bilhões em redução de despesas e R$ 18 bilhões em ganho de arrecadação. Originalmente, o governo previa que o pacote ajudaria o resultado das contas públicas no ano que vem em R$ 10",
+"hora": "10/12 18:11"
+},
 {
 "id": 511,
 "nota": 7,
