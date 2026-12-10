@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 14:32",
+"atualizado": "10/12 14:35",
 "alertas": [
+{
+"id": 442,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Foi o “possível”, diz Camilo sobre corte de 10% nas emendas",
+"link": "https://www.poder360.com.br/poder-economia/foi-o-possivel-diz-camilo-sobre-corte-de-10-nas-emendas/",
+"sub": "Governo queria reduzir em 30% os recursos destinados às emendas parlamentares; economia estimada caiu de R$ 17,2 bilhões para R$ 5,7 bilhões",
+"hora": "10/12 14:33"
+},
 {
 "id": 401,
 "nota": 9,
@@ -18,6 +27,15 @@
 "link": "https://www.metropoles.com/minas-gerais/janones-celebra-aprovacao-de-ajuste-fiscal-na-camara-vitoria-do-povo",
 "sub": "André Janones destacou que a atuação política do eleitorado não se resume aos votos nas urnas, mas devem acompanhar as propostas",
 "hora": "10/12 14:28"
+},
+{
+"id": 441,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Governo prorroga desoneração de etanol e gasolina até o final de 2026",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/governo-prorroga-desoneracao-de-etanol-e-gasolina-ate-o-final-de-2026.ghtml",
+"sub": "O governo do presidente Luiz Inácio Lula da Silva prorrogou nesta quinta-feira a desoneração da gasolina e do etanol até 31 de dezembro. O impacto da medida, segundo o Ministério da Fazenda, é de R$ 2,44 bilhões. A prorrogação foi feita via Medida Provisória (MP) publicada no Diário Oficial da União",
+"hora": "10/12 14:27"
 },
 {
 "id": 439,
