@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 15:19",
+"atualizado": "10/12 15:26",
 "alertas": [
+{
+"id": 451,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "PixMEI prevê até R$ 5 mil para pequenos empreendedores a partir de janeiro de 2027",
+"link": "https://tnonline.uol.com.br/noticias/cotidiano/pixmei-preve-ate-r-5-mil-para-pequenos-empreendedores-a-partir-de-janeiro-de-2027-1181019",
+"sub": "programa PixMEI, que prevê o repasse de até R$ 5 mil a microempreendedores individuais sem cobrança de juros ou necessidade de devolução do dinheiro, avançou nesta semana no Congresso Nacional. O Go...",
+"hora": "10/12 15:18"
+},
 {
 "id": 450,
 "nota": 7,
