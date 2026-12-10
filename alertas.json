@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 09:31",
+"atualizado": "10/12 09:36",
 "alertas": [
+{
+"id": 348,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Agro consegue alívio no imposto de renda, mas taxação de LCA preocupa setor",
+"link": "https://www.cnnbrasil.com.br/noticias/agro-consegue-alivio-no-imposto-de-renda-mas-taxacao-de-lca-preocupa-setor/",
+"sub": "Novas concessões no pacote fiscal com impacto na tributação do agro e LCAs, mexendo na precificação de juros.",
+"hora": "10/12 09:35"
+},
 {
 "id": 347,
 "nota": 7,
