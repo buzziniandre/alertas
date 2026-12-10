@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 11:45",
+"atualizado": "10/12 11:48",
 "alertas": [
+{
+"id": 375,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Após retirada de \"jabuti\" do petróleo, PL votará a favor da PEC do ajuste",
+"link": "https://www.metropoles.com/brasil/apos-retirada-de-jabuti-do-petroleo-pl-votara-a-favor-da-pec-do-ajuste",
+"sub": "Rogério Marinho confirmou apoio da bancada após Camilo Santana sinalizar a retirada de dispositivo sobre receitas do petróleo",
+"hora": "10/12 11:45"
+},
 {
 "id": 372,
 "nota": 7,
@@ -8,6 +17,15 @@
 "titulo": "Dino pede para Fachin pautar julgamento de ação sobre escala 5x2",
 "link": "https://www.metropoles.com/brasil/dino-pede-para-fachin-pautar-julgamento-de-acao-sobre-escala-5x2",
 "sub": "Julgamento iria para discussão presencial no Supremo, mas voltará para plenário físico após cancelamento de ministro Luiz Fux",
+"hora": "10/12 11:35"
+},
+{
+"id": 376,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Senado retoma votação da PEC do ajuste fiscal após impasse sobre mudanças no texto e destinação de recursos",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/senado-retoma-votacao-da-pec-do-ajuste-fiscal-apos-impasse-sobre-mudancas-no-texto-e-destinacao-de-recursos.ghtml",
+"sub": "O Senado retomou nesta quinta-feira a votação da proposta de emenda à Constituição (PEC) do ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva (PT), após uma sessão que se estendeu até a madrugada e terminou sem acordo entre os parlamentares. Para destravar a análise da matéria, o rela",
 "hora": "10/12 11:35"
 },
 {
