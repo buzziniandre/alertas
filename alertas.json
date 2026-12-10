@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 19:10",
+"atualizado": "10/12 19:12",
 "alertas": [
+{
+"id": 522,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula diz que enviará ao Congresso nesta semana projeto sobre supersalários",
+"link": "https://www.metropoles.com/brasil/lula-diz-que-enviara-ao-congresso-nesta-semana-projeto-sobre-supersalarios",
+"sub": "Presidente anunciou medida durante discurso de diplomação no TSE, a poucos dias do início do recesso parlamentar",
+"hora": "10/12 19:08"
+},
 {
 "id": 521,
 "nota": 8,
