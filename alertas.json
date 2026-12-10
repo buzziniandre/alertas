@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 16:47",
+"atualizado": "10/12 16:49",
 "alertas": [
 {
 "id": 478,
@@ -8,6 +8,15 @@
 "titulo": "Senado aprova texto-base de PL do ajuste fiscal com taxação de big techs",
 "link": "https://economia.uol.com.br/noticias/redacao/2026/12/10/senado-vota-pl-do-ajuste-fiscal-que-veio-da-camara.ghtm",
 "sub": "Manchete atualizada (antes: “Congresso aprova PL de ajuste fiscal com taxação de big techs”). Senado aprovou nesta quinta-feira (10) o texto-base do projeto de lei (PL) que faz parte do pacote de ajuste fiscal apresentado pelo governo Lula (PT) para melhorar as contas públicas e enfrentar o ...",
+"hora": "10/12 16:47"
+},
+{
+"id": 479,
+"nota": 8,
+"fonte": "Veja",
+"titulo": "Senado aprova texto-base de projeto que cria imposto sobre big techs e onera bancos e títulos",
+"link": "https://veja.abril.com.br/economia/senado-aprova-texto-base-de-projeto-que-cria-imposto-sobre-big-techs-e-onera-bancos-e-titulos/",
+"sub": "Projeto também altera o uso de créditos tributários pelos bancos, prevê regras para o Imposto Seletivo e reduz repasses a entidades do Sistema S",
 "hora": "10/12 16:47"
 },
 {
