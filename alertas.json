@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 08:36",
+"atualizado": "10/12 08:39",
 "alertas": [
+{
+"id": 336,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Câmara aprova projeto de lei do ajuste fiscal; Senado adia votação de PEC para esta 5ª",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/10/camara-aprova-projeto-de-lei-do-ajuste-fiscal-senado-adia-votacao-de-pec-para-esta-5.htm",
+"sub": "Por Maria Carolina Marcello e Ricardo Brito",
+"hora": "10/12 08:30"
+},
 {
 "id": 333,
 "nota": 7,
