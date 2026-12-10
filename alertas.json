@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 22:33",
+"atualizado": "09/12 22:35",
 "alertas": [
+{
+"id": 245,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Câmara aprova projeto de lei que cria Cide de 5% sobre faturamento de big techs",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/camara-aprova-projeto-de-lei-que-cria-cide-de-5percent-sobre-faturamento-de-big-techs.ghtml",
+"sub": "Em acordo com o governo, a Câmara aprovou, nesta quarta-feira (9) o projeto de lei (PL) que integra o pacote fiscal do Executivo e prevê a criação de uma Contribuição de Intervenção no Domínio Econômico (Cide), com alíquota de 5%, sobre o faturamento das big techs. Foram 361 votos a favor e 122 cont",
+"hora": "09/12 22:29"
+},
 {
 "id": 243,
 "nota": 7,
