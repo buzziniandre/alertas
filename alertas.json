@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 14:53",
+"atualizado": "10/12 14:57",
 "alertas": [
+{
+"id": 445,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "PEC do ajuste fiscal prevê que INSS pode deixar de pagar atrasados mesmo após determinação da Justiça; entenda",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-fiscal-preve-que-inss-pode-deixar-de-pagar-atrasados-mesmo-apos-determinacao-da-justica-entenda.shtml",
+"sub": "A PEC (proposta de emenda à Constituição ) do ajuste fiscal aprovada pelo Senado na manhã desta quinta-feira (10) prevê que o INSS (Instituto Nacional do Seguro Social) pode deixar de pagar precatórios ou RPVs (Requisições de Pequeno Valor) mesmo após o segurado ganhar ação na Justiça com trânsito e",
+"hora": "10/12 14:54"
+},
 {
 "id": 444,
 "nota": 8,
