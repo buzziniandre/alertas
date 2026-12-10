@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 22:03",
+"atualizado": "09/12 22:10",
 "alertas": [
+{
+"id": 232,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Reforma Tributária: Senado aprova alíquota de 10,5% para a CBS em 2027",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/reforma-tributaria-senado-aprova-aliquota-de-10-5-para-a-cbs-em-2027",
+"sub": "Percentual é inferior aos 11,3% calculados pelo TCU; redução foi acordada com a Fazenda sem revisão dos benefícios fiscais previstos na reforma tributária",
+"hora": "09/12 22:08"
+},
 {
 "id": 231,
 "nota": 8,
