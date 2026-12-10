@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 01:18",
+"atualizado": "10/12 01:23",
 "alertas": [
+{
+"id": 282,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Sem acordo, Senado adia votação da PEC do Ajuste Fiscal para hoje às 10h",
+"link": "https://www.cnnbrasil.com.br/politica/ajuste-fiscal-senado-adia-votacao-de-pec-com-acoes-de-contencao-de-gastos/",
+"sub": "Manchete atualizada (antes: “Ajuste fiscal: Senado adia votação de PEC com ações de contenção de gastos”).",
+"hora": "10/12 01:23"
+},
 {
 "id": 281,
 "nota": 7,
@@ -9,15 +18,6 @@
 "link": "https://veja.abril.com.br/economia/senado-adia-votacao-da-pec-do-ajuste-fiscal-para-a-manha-de-quinta/",
 "sub": "Alcolumbre marcou retomada da análise para as 10h depois de discussão prolongada sobre mudanças no texto",
 "hora": "10/12 01:17"
-},
-{
-"id": 280,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Ajuste fiscal: Senado adia votação de PEC com ações de contenção de gastos",
-"link": "https://www.cnnbrasil.com.br/politica/ajuste-fiscal-senado-adia-votacao-de-pec-com-acoes-de-contencao-de-gastos/",
-"sub": "Senado adia votação da PEC do ajuste fiscal, mantendo incerteza sobre os limites de gastos.",
-"hora": "10/12 01:16"
 },
 {
 "id": 279,
