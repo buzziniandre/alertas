@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 20:12",
+"atualizado": "10/12 20:14",
 "alertas": [
 {
 "id": 531,
@@ -18,6 +18,15 @@
 "link": "https://sbtnews.sbt.com.br/noticia/politica/presidente-do-pt-expoe-irritacao-com-camilo-sobre-financiamento-privado",
 "sub": "Edinho Silva afirma que nem o partido nem o Planalto foram informados sobre a inclusão da medida na PEC do Ajuste Fiscal",
 "hora": "10/12 20:03"
+},
+{
+"id": 532,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula diz que vai apresentar projeto para redução de altos salários ao ser diplomado no TSE",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/10/lula-diz-que-vai-apresentar-projeto-para-reducao-de-altos-salarios-ao-ser-diplomado-no-tse.htm",
+"sub": "O presidente Luiz Inácio Lula da Silva foi diplomado como candidato eleito este ano no Tribunal Superior Eleitoral (TSE) nesta quinta-feira, 10. Na solenidade, o petista disse que vai mandar um projeto ao Congresso ainda nesta semana para redução de altos salários no funcionalismo público.",
+"hora": "10/12 20:00"
 },
 {
 "id": 529,
