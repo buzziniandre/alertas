@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 11:48",
+"atualizado": "10/12 11:55",
 "alertas": [
+{
+"id": 378,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Senado retoma votação da PEC do ajuste fiscal",
+"link": "https://veja.abril.com.br/economia/senado-deve-retomar-votacao-do-ajuste-fiscal-nesta-quinta-feira/",
+"sub": "Manchete atualizada (antes: “Senado deve retomar votação do ajuste fiscal nesta quinta-feira”). Votação deve ser retomada por volta das 10h da manhã de hoje",
+"hora": "10/12 11:54"
+},
 {
 "id": 375,
 "nota": 8,
@@ -9,6 +18,15 @@
 "link": "https://www.metropoles.com/brasil/apos-retirada-de-jabuti-do-petroleo-pl-votara-a-favor-da-pec-do-ajuste",
 "sub": "Rogério Marinho confirmou apoio da bancada após Camilo Santana sinalizar a retirada de dispositivo sobre receitas do petróleo",
 "hora": "10/12 11:45"
+},
+{
+"id": 377,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Após resistência, relator retira pena de prisão por recusa de serviços bancários a políticos, mas votação no Senado é incerta",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/10/apos-resistencia-relator-retira-pena-de-prisao-por-recusa-de-servicos-bancarios-a-politicos-mas-votacao-no-senado-e-incerta.ghtml",
+"sub": "O senador Cid Gomes (PSB-CE) recuou da proposta de criminalizar a negativa de serviços bancários a políticos e outras autoridades públicas após enfrentar resistência de parlamentares. Em novo parecer apresentado na quarta-feira, o relator excluiu a previsão de pena de prisão e manteve a aplicação de",
+"hora": "10/12 11:39"
 },
 {
 "id": 372,
@@ -450,15 +468,6 @@
 "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/10/congresso-enfraquece-ajuste-fiscal-e-aumenta-desafio-de-trabuco-na-fazenda.ghtml",
 "sub": "Em vez de endurecer o ajuste fiscal, como vinha prometendo, o Congresso Nacional reduziu o alcance das medidas propostas pelo governo, tornando mais desafiador o futuro trabalho de Luiz Carlos Trabuco à frente do Ministério da Fazenda. Com as mudanças negociadas por deputados e senadores, o impacto",
 "hora": "10/12 07:54"
-},
-{
-"id": 324,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Senado deve retomar votação do ajuste fiscal nesta quinta-feira",
-"link": "https://veja.abril.com.br/economia/senado-deve-retomar-votacao-do-ajuste-fiscal-nesta-quinta-feira/",
-"sub": "Votação deve ser retomada por volta das 10h da manhã de hoje",
-"hora": "10/12 07:41"
 },
 {
 "id": 325,
