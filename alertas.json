@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 08:32",
+"atualizado": "10/12 08:36",
 "alertas": [
 {
 "id": 333,
@@ -17,6 +17,15 @@
 "titulo": "Governo renova isençăo de impostos sobre gasolina e etanol até dia 31",
 "link": "https://economia.uol.com.br/noticias/redacao/2026/12/10/desoneracao-gasolina-e-etanol.ghtm",
 "sub": "O governo federal editou um decreto no final da noite de ontem (9) para prorrogar novamente isençăo de impostos sobre a gasolina e o etanol. A desoneraçăo permanece válida até 31 de dezembro de 2026.",
+"hora": "10/12 08:29"
+},
+{
+"id": 335,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Relator da PEC do ajuste deve retirar artigo visto como drible a regras fiscais após alerta do governo",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/relator-da-pec-do-ajuste-deve-retirar-artigo-visto-como-drible-a-regras-fiscais-apos-alerta-do-governo.shtml",
+"sub": "O senador Camilo Santana (PT-CE), relator da PEC (proposta de emenda à Constituição) de ajuste fiscal do governo Lula (PT), deve retirar do texto o artigo que autoriza a União a antecipar receitas futuras com a venda de petróleo do pré-sal e direcionar o dinheiro para um fundo fora do Orçamento e da",
 "hora": "10/12 08:29"
 },
 {
