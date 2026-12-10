@@ -1,6 +1,33 @@
 {
-"atualizado": "10/12 01:10",
+"atualizado": "10/12 01:12",
 "alertas": [
+{
+"id": 277,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Após impasse sobre destaques, Senado adia para hoje votação da PEC fiscal",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/senado-discute-proposta-pec-do-ajuste-fiscal-apos-acordo-que-reduz-corte-de-emendas.ghtml",
+"sub": "Manchete atualizada (antes: “Senado discute proposta PEC do ajuste fiscal, após acordo que reduz corte de emendas”). Após um dia de intensa articulação entre integrantes do governo federal e líderes no Congresso, o Senado adiou a votação da proposta de emenda à Constituição (PEC) que limita a menos ",
+"hora": "10/12 01:12"
+},
+{
+"id": 276,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Senado adia votação da PEC do ajuste fiscal do governo Lula para 5ª",
+"link": "https://www.metropoles.com/brasil/senado-pec-do-ajuste-fiscal-do-governo-lula",
+"sub": "Adiamento ocorreu após divergências sobre mudanças feitas pelo relator no parecer. Alcolumbre marcou nova sessão para as 10h",
+"hora": "10/12 01:10"
+},
+{
+"id": 275,
+"nota": 8,
+"fonte": "SBT News",
+"titulo": "Senado adia votação da PEC do ajuste fiscal para esta quinta (10)",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/senado-adia-votacao-da-pec-do-ajuste-fiscal-para-esta-quinta-10",
+"sub": "Texto corta em 10% as emendas parlamentares, ante os 30% previstos inicialmente; relator inclui flexibilização do fim da escala 6x1",
+"hora": "10/12 01:10"
+},
 {
 "id": 273,
 "nota": 7,
@@ -9,6 +36,15 @@
 "link": "https://www1.folha.uol.com.br/mercado/2026/12/novo-acordo-entre-congresso-e-governo-reduz-corte-em-emendas-a-um-terco-da-proposta-original.shtml",
 "sub": "Manchete atualizada (antes: “Novo acordo entre Congresso e governo reduz corte em emendas a um terço da proposta original”). O Congresso Nacional e o governo de Luiz Inácio Lula da Silva ( PT ) acertaram um corte menor de emendas parlamentares, de cerca de R$ 5,7 bilhões, como parte do esforço do Le",
 "hora": "10/12 01:10"
+},
+{
+"id": 274,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Ajuste fiscal: Senado adia votação da PEC que prevê limite menor para crescimento das despesas",
+"link": "https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-senado-adia-votacao-da-pec-que-preve-limite-menor-para-crescimento-das-despesas.ghtml",
+"sub": "O Senado adiou para a manhã desta quinta-feira (10) a votação da Proposta de Emenda à Constituição (PEC) que compõe o novo pacote fiscal do governo, com ações de contenção de gastos. O principal instrumento da PEC é um novo limite para o crescimento das despesas, de 1,8% ao ano, além da inflação, ca",
+"hora": "10/12 01:06"
 },
 {
 "id": 272,
@@ -675,15 +711,6 @@
 "link": "https://www.metropoles.com/brasil/governo-cede-e-acerta-corte-de-10-nas-emendas-em-pec-do-ajuste-fiscal",
 "sub": "Acordo prevê corte de R$ 5,7 bilhões em 2027 caso a dívida pública cresça em relação ao PIB. Proposta deve ser votado ainda hoje no Senado",
 "hora": "09/12 20:29"
-},
-{
-"id": 188,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Senado discute proposta PEC do ajuste fiscal, após acordo que reduz corte de emendas",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/senado-discute-proposta-pec-do-ajuste-fiscal-apos-acordo-que-reduz-corte-de-emendas.ghtml",
-"sub": "O Senado discute nesta quarta-feira a proposta de emenda à Constituição (PEC) que limita a menos de 1,8% acima da inflação o crescimento das despesas do Executivo sujeitas ao arcabouço fiscal quando a dívida pública estiver subindo. Se for aprovada pelos senadores, a proposta ainda precisa passar pe",
-"hora": "09/12 20:23"
 },
 {
 "id": 185,
