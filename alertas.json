@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 01:16",
+"atualizado": "10/12 01:18",
 "alertas": [
+{
+"id": 281,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Senado adia votação da PEC do ajuste fiscal para a manhã de quinta",
+"link": "https://veja.abril.com.br/economia/senado-adia-votacao-da-pec-do-ajuste-fiscal-para-a-manha-de-quinta/",
+"sub": "Alcolumbre marcou retomada da análise para as 10h depois de discussão prolongada sobre mudanças no texto",
+"hora": "10/12 01:17"
+},
 {
 "id": 280,
 "nota": 7,
