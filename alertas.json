@@ -1,6 +1,24 @@
 {
-"atualizado": "10/12 08:11",
+"atualizado": "10/12 08:15",
 "alertas": [
+{
+"id": 330,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Governo prorroga desoneração da gasolina e etanol até 31 de dezembro",
+"link": "https://www.cnnbrasil.com.br/economia/governo-prorroga-desoneracao-da-gasolina-e-etanol-ate-31-de-dezembro/",
+"sub": "Governo prorroga desoneração de combustíveis até o fim do ano, impactando projeções de inflação e preços administrados.",
+"hora": "10/12 08:15"
+},
+{
+"id": 329,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Governo prorroga até 31 de dezembro desoneração da gasolina e do etanol",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/10/governo-prorroga-ate-31-de-dezembro-desoneracao-da-gasolina-e-do-etanol.htm",
+"sub": "SÃO PAULO, 10 Dez (Reuters) - O governo ?prorrogou a desoneração ?da gasolina e do etanol até 31 de ?dezembro, ?de ?acordo com ?decreto publicado no ?Diário Oficial desta quinta-feira.",
+"hora": "10/12 08:12"
+},
 {
 "id": 327,
 "nota": 8,
@@ -9,6 +27,15 @@
 "link": "https://www.poder360.com.br/poder-congresso/leia-a-integra-do-pl-do-ajuste-fiscal-de-lula-aprovado-na-camara/",
 "sub": "Texto estabelece alíquota de 5% de Imposto de Renda sobre 5 tipos de investimentos isentos",
 "hora": "10/12 08:09"
+},
+{
+"id": 328,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Governo prorroga isenção de tributos federais sobre a gasolina até o fim do ano",
+"link": "https://www.estadao.com.br/economia/governo-prorroga-isencao-tributos-federais-gasolina/",
+"sub": "Governo prorroga isenção de tributos federais sobre a gasolina, com impacto direto na inflação de curto prazo.",
+"hora": "10/12 08:00"
 },
 {
 "id": 326,
