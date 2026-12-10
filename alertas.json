@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 20:14",
+"atualizado": "10/12 20:19",
 "alertas": [
+{
+"id": 533,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Relator na Câmara sinaliza discordar de mudanças feitas pelo Senado no PL da Cide sobre big techs",
+"link": "https://valor.globo.com/politica/noticia/2026/12/10/relator-na-camara-sinaliza-discordar-de-mudancas-feitas-pelo-senado-no-pl-da-cide-sobre-big-techs.ghtml",
+"sub": "O relator do projeto de lei (PL) que prevê a criação da Cide-Digital a ser cobrada sobre big techs e que tributa títulos de renda fixa antes isentos, deputado Cláudio Cajado (PP-BA), sinalizou discordância das mudanças feitas pelos senadores no texto. O parlamentar trabalha em seu parecer e ainda nã",
+"hora": "10/12 20:16"
+},
 {
 "id": 531,
 "nota": 7,
