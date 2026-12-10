@@ -1,6 +1,24 @@
 {
-"atualizado": "10/12 16:38",
+"atualizado": "10/12 16:40",
 "alertas": [
+{
+"id": 471,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Senado aprova taxa de 5% sobre big techs; projeto volta à Câmara",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/senado-aprova-taxa-de-5-sobre-big-techs-e-eleva-imposto-dos-bancos",
+"sub": "Manchete atualizada (antes: “Senado aprova texto-base de projeto que taxa big techs e bancos”). Texto do ajuste fiscal também eleva a tributação dos bancos, reduz repasses ao Sistema S e prevê cobrança de IR sobre investimentos atualmente isentos",
+"hora": "10/12 16:40"
+},
+{
+"id": 472,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Senado aprova texto-base do ajuste com brecha para aliviar apps de serviços",
+"link": "https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-de-lei-do-ajuste-fiscal/",
+"sub": "Senado aprova ajuste com brecha para aliviar aplicativos de serviços, impactando receitas fiscais.",
+"hora": "10/12 16:40"
+},
 {
 "id": 470,
 "nota": 8,
@@ -81,15 +99,6 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/10/camara-recorre-a-atalho-e-vai-usar-pec-da-previdencia-de-temer-para-acelerar-ajuste-fiscal.ghtml",
 "sub": "Para apressar a votação da proposta de emenda constitucional (PEC) do ajuste fiscal, a Câmara dos Deputados tirou da gaveta outra PEC, a da Reforma da Previdência enviada pelo ex-presidente Michel Temer em 2016. Esta proposta será apensada à PEC do ajuste fiscal, programada para ser votada pelo plen",
 "hora": "10/12 16:09"
-},
-{
-"id": 461,
-"nota": 8,
-"fonte": "SBT News",
-"titulo": "Senado aprova texto-base de projeto que taxa big techs e bancos",
-"link": "https://sbtnews.sbt.com.br/noticia/economia/senado-aprova-taxa-de-5-sobre-big-techs-e-eleva-imposto-dos-bancos",
-"sub": "Projeto integra a frente de aumento da arrecadação do pacote de ajuste fiscal do governo Lula e já havia sido aprovado pela Câmara na quarta-feira (9)",
-"hora": "10/12 16:06"
 },
 {
 "id": 460,
