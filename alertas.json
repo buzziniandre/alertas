@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 07:25",
+"atualizado": "10/12 07:27",
 "alertas": [
 {
 "id": 322,
@@ -8,6 +8,15 @@
 "titulo": "Senado aprova regulação do streaming; entenda",
 "link": "https://www.poder360.com.br/poder-congresso/senado-aprova-regulacao-do-streaming-entenda/",
 "sub": "Texto cria taxa de até 3% sobre receita bruta no Brasil e estabelece cota gradual de 10% para obras nacionais; PL 2.331 de 2022 vai à sanção",
+"hora": "10/12 07:24"
+},
+{
+"id": 323,
+"nota": 8,
+"fonte": "G1",
+"titulo": "PEC do ajuste fiscal prevê fundo que funciona como super ministério e pode receber até R$ 20 bi em 2027",
+"link": "https://g1.globo.com/politica/noticia/2026/12/10/pec-do-ajuste-fiscal-preve-fundo-que-funciona-como-super-ministerio-e-pode-receber-ate-r-20-bi-em-2027.ghtml",
+"sub": "A proposta de emenda à Constituição (PEC) do ajuste fiscal, que começou a ser analisada no Senado na quarta-feira (9), cria o Fundo de Investimentos Estruturantes, que pode receber até cerca de R$ 20 bilhões em 2027, segundo cálculo com base em estimativas do próprio governo. Com recursos para inves",
 "hora": "10/12 07:24"
 },
 {
