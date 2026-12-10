@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 21:46",
+"atualizado": "09/12 21:53",
 "alertas": [
+{
+"id": 228,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Ajuste fiscal: relator retoma financiamento privado para eleição",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/ajuste-fiscal-relator-retoma-financiamento-privado-para-eleicao",
+"sub": "Camilo Santana (PT-CE) incluiu trecho diante da previsão de corte no fundo eleitoral; financiamento empresarial foi proibido pelo STF em 2015",
+"hora": "09/12 21:50"
+},
 {
 "id": 227,
 "nota": 7,
