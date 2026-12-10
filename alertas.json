@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 19:47",
+"atualizado": "10/12 20:00",
 "alertas": [
+{
+"id": 529,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Barreirinhas segue na Receita Federal e Anelize Almeida na PGFN na Fazenda de Trabuco",
+"link": "https://www.estadao.com.br/economia/barreirinhas-segue-na-receita-federal-e-anelize-almeida-na-pgfn-na-fazenda-de-trabuco/",
+"sub": "Fazenda confirma permanência de Barreirinhas na Receita e Anelize na PGFN sob Trabuco.",
+"hora": "10/12 19:59"
+},
 {
 "id": 528,
 "nota": 8,
