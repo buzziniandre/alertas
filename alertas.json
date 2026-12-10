@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 00:16",
+"atualizado": "10/12 00:23",
 "alertas": [
+{
+"id": 233,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Câmara aprova projeto de ajuste com tributos sobre big techs e títulos isentos",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/relator-de-ajuste-na-camara-vai-poupar-agro-de-imposto-maior-e-fixar-ir-de-5-para-lci-e-lca.shtml",
+"sub": "Manchete atualizada (antes: “Câmara aprova projeto de ajuste com tributos sobre big techs, LCIs e LCAs e legalização de vapes”). A Câmara dos Deputados aprovou nesta quarta-feira (9) a primeira de duas propostas do governo de Luiz Inácio Lula da Silva (PT) para melhorar as contas públicas e sinaliza",
+"hora": "10/12 00:23"
+},
 {
 "id": 269,
 "nota": 7,
@@ -270,15 +279,6 @@
 "link": "https://economia.uol.com.br/noticias/redacao/2026/12/09/governo-inclui-jabuti-e-propoe-flexibilizacao-de-regras-do-fim-da-6x1.ghtm",
 "sub": "base governista no Senado incluiu no texto da PEC do ajuste fiscal um dispositivo que altera as regras da recém-promulgada PEC do fim da escala 6x1. A nova redação reduz de dois para um o número de ...",
 "hora": "09/12 22:23"
-},
-{
-"id": 233,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Câmara aprova projeto de ajuste com tributos sobre big techs, LCIs e LCAs e legalização de vapes",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/relator-de-ajuste-na-camara-vai-poupar-agro-de-imposto-maior-e-fixar-ir-de-5-para-lci-e-lca.shtml",
-"sub": "Manchete atualizada (antes: “Relator de ajuste na Câmara vai poupar agro de imposto maior e fixar IR de 5% para LCI e LCA”). A Câmara dos Deputados aprovou nesta quarta-feira (9) o texto-base da primeira de duas propostas do governo de Luiz Inácio Lula da Silva (PT) para melhorar as contas públicas ",
-"hora": "09/12 22:22"
 },
 {
 "id": 236,
