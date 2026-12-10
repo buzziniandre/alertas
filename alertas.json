@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 13:54",
+"atualizado": "10/12 13:56",
 "alertas": [
+{
+"id": 435,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "CEO do iFood diz estar surpreso com Cide-Digital",
+"link": "https://www.poder360.com.br/poder-economia/ceo-do-ifood-diz-estar-surpreso-com-cide-digital/",
+"sub": "Executivo afirma que empresa foi pega de surpresa com inclusão de plataformas de delivery no texto que avançou na Câmara",
+"hora": "10/12 13:55"
+},
 {
 "id": 432,
 "nota": 7,
@@ -9,6 +18,24 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/10/relator-da-pec-fiscal-recua-e-direciona-economia-da-proposta-apenas-para-melhora-das-contas-publicas.ghtml",
 "sub": "Manchete atualizada (antes: “Relator da PEC fiscal recua e direciona economia da proposta apenas para melhora das contas públicas”). O relator da proposta de emenda à Constituição (PEC) do ajuste fiscal, senador Camilo Santana (PT-CE), recuou de destinar parte da economia obtida com a proposta ao fu",
 "hora": "10/12 13:54"
+},
+{
+"id": 434,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "STJ define que IRPJ e CSLL incidem sobre créditos tributários na habilitação",
+"link": "https://valor.globo.com/legislacao/noticia/2026/12/10/stj-define-que-irpj-e-csll-incidem-sobre-creditos-tributarios-na-habilitacao.ghtml",
+"sub": "A 1ª Seção do Superior Tribunal de Justiça (STJ) definiu que a tributação pelo Imposto de Renda (IRPJ) e Contribuição Social sobre Lucro Líquido (CSLL) sobre créditos tributários deve incidir no momento da habilitação da compensação na Receita Federal. A decisão foi dada na sessão de julgamento de o",
+"hora": "10/12 13:51"
+},
+{
+"id": 433,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Relator vai restringir mudanças nas regras de ativos fiscais diferidos dos bancos ao crédito rural",
+"link": "https://valor.globo.com/financas/noticia/2026/12/10/relator-vai-restringir-mudancas-nas-regras-de-ativos-fiscais-diferidos-dos-bancos-ao-credito-rural.ghtml",
+"sub": "O relator do projeto de lei (PL) do ajuste fiscal no Senado, Renan Filho (MDB-AL), afirmou nesta quinta-feira (10) que vai restringir as mudanças nas regras de aproveitamento dos chamados ativos fiscais diferidos (DTAs, na sigla em inglês) dos bancos àqueles decorrentes de operações de crédito rural",
+"hora": "10/12 13:45"
 },
 {
 "id": 431,
