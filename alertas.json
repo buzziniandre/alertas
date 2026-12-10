@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 17:21",
+"atualizado": "10/12 17:23",
 "alertas": [
 {
 "id": 493,
@@ -9,6 +9,15 @@
 "link": "https://cbn.globo.com/politica/noticia/2026/12/10/senado-aprova-pacote-fiscal-para-empresas-digitais.ghtml",
 "sub": "Manchete atualizada (antes: “Senado aprova pacote fiscal para empresas digitais”). Por 47 votos favoráveis e 25 contrários, os senadores aprovaram o projeto que taxa as big techs e taxa investimentos isentos. Após resistência dos senadores, o relator do texto, Renan Filho (MDB-AL), acatou três emend",
 "hora": "10/12 17:21"
+},
+{
+"id": 494,
+"nota": 9,
+"fonte": "UOL",
+"titulo": "Trabuco anuncia que manterá secretário da Receita e PGFN na sua gestão",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/10/trabuco-anuncia-que-mantera-secretario-da-receita-e-pgfn-na-sua-gestao.htm",
+"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, decidiu manter a procuradora-geral da Fazenda Nacional, Anelize Lenzi Ruas de Almeida, e o secretário especial da Receita Federal do Brasil, Robinson Barreirinhas, nos cargos na sua gestão à frente da Fazenda no governo Lula 4.",
+"hora": "10/12 17:20"
 },
 {
 "id": 491,
