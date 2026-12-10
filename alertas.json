@@ -1,5 +1,5 @@
 {
-"atualizado": "09/12 21:27",
+"atualizado": "09/12 21:29",
 "alertas": [
 {
 "id": 217,
@@ -8,6 +8,15 @@
 "titulo": "PEC corta só 10% de emendas, mantém teto do gasto em 1,8% e volta com doação privada a campanhas",
 "link": "https://www.estadao.com.br/economia/pec-do-ajuste-fiscal-vai-cortar-so-10-de-emendas-e-manter-teto-de-alta-do-gasto-em-18-ao-ano/",
 "sub": "Manchete atualizada (antes: “PEC do ajuste fiscal vai cortar só 10% de emendas e manter teto de alta do gasto em 1,8% ao ano”).",
+"hora": "09/12 21:22"
+},
+{
+"id": 222,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Relator inclui na PEC fiscal compensação extraordinária de desonerações de combustíveis",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/relator-inclui-na-pec-fiscal-compensacao-extraordinaria-de-desoneracoes-de-combustiveis.ghtml",
+"sub": "O relator da Proposta de Emenda à Constituição (PEC) do pacote fiscal, senador Camilo Santana (PT-CE), incluiu em seu parecer um dispositivo que constitucionaliza a compensação extraordinária das desonerações de combustíveis que tenham o objetivo de \"mitigar os impactos econômicos causados pelo choq",
 "hora": "09/12 21:22"
 },
 {
