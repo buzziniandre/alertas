@@ -1,14 +1,23 @@
 {
-"atualizado": "10/12 17:03",
+"atualizado": "10/12 17:07",
 "alertas": [
 {
-"id": 485,
-"nota": 8,
+"id": 487,
+"nota": 7,
 "fonte": "CBN",
-"titulo": "Senado aprova pacote fiscal para empresas digitais",
+"titulo": "Senado aprova projeto que taxa big techs e aumenta imposto sobre bancos",
 "link": "https://cbn.globo.com/politica/noticia/2026/12/10/senado-aprova-pacote-fiscal-para-empresas-digitais.ghtml",
-"sub": "Por 47 votos favoráveis e 25 contrários, os senadores aprovaram o projeto que taxa as big techs e taxa investimentos isentos. Após resistência dos senadores, o relator do texto, Renan Filho (MDB-AL), acatou três emendas e o texto vai voltar para a Câmara. Entre os principais pontos da matéria está a",
-"hora": "10/12 16:59"
+"sub": "Manchete atualizada (antes: “Senado aprova pacote fiscal para empresas digitais”). Por 47 votos favoráveis e 25 contrários, os senadores aprovaram o projeto que taxa as big techs e taxa investimentos isentos. Após resistência dos senadores, o relator do texto, Renan Filho (MDB-AL), acatou três emend",
+"hora": "10/12 17:07"
+},
+{
+"id": 486,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Senado aprova taxa de 5% sobre títulos como LCI e LCA, hoje isentos de IRPF",
+"link": "https://www.metropoles.com/brasil/senado-aprova-taxa-de-5-sobre-titulos-como-lci-e-lca-hoje-isentos-de-irpf",
+"sub": "Medida atinge aplicações que financiam os setores imobiliário e agropecuário. Se virar lei, cobrança começará em 2027",
+"hora": "10/12 17:05"
 },
 {
 "id": 483,
