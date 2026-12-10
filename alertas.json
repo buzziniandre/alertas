@@ -1,6 +1,24 @@
 {
-"atualizado": "10/12 03:50",
+"atualizado": "10/12 04:03",
 "alertas": [
+{
+"id": 297,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Barreirinhas deve permanecer na Receita para virada de chave da reforma tributária em 2027",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/barreirinhas-deve-permanecer-na-receita-para-virada-de-chave-da-reforma-tributaria-em-2027.shtml",
+"sub": "O secretário da Receita Federal , Robinson Barreirinhas , deve permanecer no cargo na equipe econômica de Luiz Carlos Trabuco no Ministério da Fazenda. Leia mais (12/10/2026 - 04h00)",
+"hora": "10/12 04:00"
+},
+{
+"id": 298,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Aposentadorias do INSS podem subir 5,36% e ampliar teto para R$ 8.930 em 2027",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/aposentadorias-do-inss-podem-subir-536-e-ampliar-teto-para-r-8930-em-2027.shtml",
+"sub": "As aposentadorias do INSS (Instituto Nacional do Seguro Social) e demais benefícios acima do salário mínimo podem ter reajuste de 5,36% em 2027 caso a previsão de inflação feita pelo Ministério da Fazenda se confirme. Com isso, o teto da Previdência Social subiria dos atuais 8.475,55 para R$ 8.929,8",
+"hora": "10/12 04:00"
+},
 {
 "id": 296,
 "nota": 7,
