@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 21:31",
+"atualizado": "09/12 21:33",
 "alertas": [
+{
+"id": 224,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Cotado a ministro, líder do MDB faz aceno a petistas: ?Eu sou um deles?",
+"link": "https://noticias.uol.com.br/colunas/marcela-mattos/2026/12/09/cotado-a-ministro-lider-do-mdb-faz-aceno-a-petistas-eu-sou-um-deles.htm",
+"sub": "O líder do MDB na Câmara, deputado Isnaldo Bulhões (AL), tenta minimizar a resistência que vem sofrendo de uma ala do PT à sua indicação para assumir a Secretaria de Relações Institucionais (SRI), pasta estratégica para a negociação de cargos e emendas.",
+"hora": "09/12 21:30"
+},
 {
 "id": 223,
 "nota": 8,
