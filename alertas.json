@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 14:41",
+"atualizado": "10/12 14:53",
 "alertas": [
+{
+"id": 444,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Disputa bilionária por créditos tributários coloca bancos em lados opostos",
+"link": "https://c-level.folha.uol.com.br/financas/2026/12/disputa-bilionaria-por-creditos-tributarios-coloca-bancos-em-lados-opostos.shtml",
+"sub": "As discussões sobre o uso por bancos de bilhões de reais em créditos tributários decorrentes de perdas com empréstimos, tema que dividiu as instituições financeiras nos últimos meses, provocaram um vaivém nos bastidores das negociações no Congresso durante a tramitação na Câmara e no Senado . Leia m",
+"hora": "10/12 14:47"
+},
 {
 "id": 443,
 "nota": 8,
