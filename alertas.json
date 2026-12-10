@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 12:27",
+"atualizado": "10/12 12:29",
 "alertas": [
+{
+"id": 388,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Taxação sobre big techs deve atingir de 15 a 20 plataformas",
+"link": "https://www.cnnbrasil.com.br/blogs/daniel-rittner/politica/taxacao-sobre-big-techs-deve-atingir-de-15-a-20-plataformas/",
+"sub": "Novos detalhes sobre a taxação de big techs com estimativa de plataformas atingidas.",
+"hora": "10/12 12:29"
+},
 {
 "id": 386,
 "nota": 7,
