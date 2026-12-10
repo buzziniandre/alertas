@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 08:50",
+"atualizado": "10/12 08:52",
 "alertas": [
+{
+"id": 340,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Congresso se exclui dos cortes",
+"link": "https://noticias.uol.com.br/colunas/josias-de-souza/2026/12/10/congresso-se-exclui-dos-cortes.htm",
+"sub": "o início, os deputados e senadores ficaram com raiva do pacote fiscal. Depois, ficaram com tudo. Na PEC relatada por Camilo Santana, futuro chefe da Casa Civil de Lula, o Congresso tratou de se poupa...",
+"hora": "10/12 08:49"
+},
 {
 "id": 338,
 "nota": 7,
