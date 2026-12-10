@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 18:10",
+"atualizado": "10/12 18:14",
 "alertas": [
 {
 "id": 511,
@@ -9,6 +9,15 @@
 "link": "https://sbtnews.sbt.com.br/noticia/politica/deputado-diz-que-pt-nao-deve-exigir-numero-de-ministerios-no-governo-lula",
 "sub": "Emídio de Souza (PT-SP) espera que partido tenha participação expressiva no quarto mandato de Lula, que ainda não anunciou nomes da sigla para primeiro escalão",
 "hora": "10/12 18:08"
+},
+{
+"id": 512,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Proteção das emendas e volta de doações empresariais a campanhas podem causar ‘agravamento da corrupção’, avalia Transparência Internacional",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/10/protecao-das-emendas-e-volta-de-doacoes-empresariais-a-campanhas-podem-causar-agravamento-da-corrupcao-avalia-transparencia-internacional.ghtml",
+"sub": "As alterações feitas pelo Senado na PEC do ajuste fiscal apresentada pelo governo levaram a Transparência Internacional Brasil a ligar o alerta para possíveis \"agravamentos\" da corrupção no país. Além de reduzir de 30% para 10% a diminuição no montante de emendas sugerida pela equipe econômica do pr",
+"hora": "10/12 18:04"
 },
 {
 "id": 509,
