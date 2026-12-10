@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 19:45",
+"atualizado": "10/12 19:47",
 "alertas": [
+{
+"id": 528,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Senado publica resolução que fixa alíquota de 10,5% da CBS",
+"link": "https://valor.globo.com/legislacao/noticia/2026/12/10/senado-publica-resoluo-que-fixa-alquota-de-105-pontos-percentuais-da-cbs.ghtml",
+"sub": "O Senado Federal publicou, na tarde de hoje, a resolução que formaliza a fixação da alíquota de 10,5% para a Contribuição Social sobre Bens e Serviços (CBS), que substituirá o PIS e a Cofins de forma gradual a partir de 1º de janeiro de 2027. A publicação da norma foi feita pelo presidente do Senado",
+"hora": "10/12 19:41"
+},
 {
 "id": 527,
 "nota": 7,
