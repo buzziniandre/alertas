@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 17:10",
+"atualizado": "10/12 17:12",
 "alertas": [
+{
+"id": 489,
+"nota": 8,
+"fonte": "Veja",
+"titulo": "Cajado rejeita mudanças do Senado e volta a Brasília após ligação de Hugo Motta",
+"link": "https://veja.abril.com.br/economia/cajado-rejeita-mudancas-do-senado-e-volta-a-brasilia-apos-ligacao-de-hugo-motta/",
+"sub": "Relator do pacote fiscal na Câmara, deputado disse à coluna VEJA Mercado que discorda das alterações feitas pelos senadores e decidiu retornar à capital",
+"hora": "10/12 17:10"
+},
 {
 "id": 488,
 "nota": 9,
