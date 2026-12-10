@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 00:34",
+"atualizado": "10/12 01:10",
 "alertas": [
+{
+"id": 273,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Governo e Congresso acertam corte menor em emendas em PEC do ajuste, mas votação é adiada",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/novo-acordo-entre-congresso-e-governo-reduz-corte-em-emendas-a-um-terco-da-proposta-original.shtml",
+"sub": "Manchete atualizada (antes: “Novo acordo entre Congresso e governo reduz corte em emendas a um terço da proposta original”). O Congresso Nacional e o governo de Luiz Inácio Lula da Silva ( PT ) acertaram um corte menor de emendas parlamentares, de cerca de R$ 5,7 bilhões, como parte do esforço do Le",
+"hora": "10/12 01:10"
+},
 {
 "id": 272,
 "nota": 8,
@@ -670,11 +679,11 @@
 {
 "id": 188,
 "nota": 8,
-"fonte": "Folha",
-"titulo": "Novo acordo entre Congresso e governo reduz corte em emendas a um terço da proposta original",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/novo-acordo-entre-congresso-e-governo-reduz-corte-em-emendas-a-um-terco-da-proposta-original.shtml",
-"sub": "O Congresso decidiu reduzir ainda mais, para cerca de R$ 5,7 bilhões, o corte previsto em emendas parlamentares para votar a PEC (proposta de emenda à Constituição) do ajuste fiscal proposto pelo governo Lula (PT). A proposta deve ser deliberada pelo Senado nesta quarta-feira (9). Leia mais (12/09/2",
-"hora": "09/12 20:22"
+"fonte": "O Globo",
+"titulo": "Senado discute proposta PEC do ajuste fiscal, após acordo que reduz corte de emendas",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/senado-discute-proposta-pec-do-ajuste-fiscal-apos-acordo-que-reduz-corte-de-emendas.ghtml",
+"sub": "O Senado discute nesta quarta-feira a proposta de emenda à Constituição (PEC) que limita a menos de 1,8% acima da inflação o crescimento das despesas do Executivo sujeitas ao arcabouço fiscal quando a dívida pública estiver subindo. Se for aprovada pelos senadores, a proposta ainda precisa passar pe",
+"hora": "09/12 20:23"
 },
 {
 "id": 185,
