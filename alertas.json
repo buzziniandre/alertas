@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 07:45",
+"atualizado": "10/12 07:57",
 "alertas": [
+{
+"id": 326,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Congresso enfraquece ajuste fiscal e aumenta desafio de Trabuco na Fazenda",
+"link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/10/congresso-enfraquece-ajuste-fiscal-e-aumenta-desafio-de-trabuco-na-fazenda.ghtml",
+"sub": "Em vez de endurecer o ajuste fiscal, como vinha prometendo, o Congresso Nacional reduziu o alcance das medidas propostas pelo governo, tornando mais desafiador o futuro trabalho de Luiz Carlos Trabuco à frente do Ministério da Fazenda. Com as mudanças negociadas por deputados e senadores, o impacto",
+"hora": "10/12 07:54"
+},
 {
 "id": 324,
 "nota": 7,
