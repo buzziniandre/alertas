@@ -1,6 +1,15 @@
 {
-"atualizado": "09/12 21:33",
+"atualizado": "09/12 21:38",
 "alertas": [
+{
+"id": 225,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Cigarro eletrônico: relator retira autorização para venda no Brasil, mas mantém brecha para futura regulamentação",
+"link": "https://valor.globo.com/politica/noticia/2026/12/09/cigarro-eletronico-relator-retira-autorizacao-para-venda-no-brasil-mas-mantem-brecha-para-futura-regulamentacao.ghtml",
+"sub": "Após a inclusão no projeto de lei (PL) que integra o pacote fiscal do governo de um dispositivo que prevê a regulamentação dos cigarros eletrônicos com a tributação pelo Imposto Seletivo (IS), o relator da proposta, deputado Cláudio Cajado (PP-BA) mudou versões e o assunto foi alvo de vaivém em dife",
+"hora": "09/12 21:33"
+},
 {
 "id": 224,
 "nota": 7,
