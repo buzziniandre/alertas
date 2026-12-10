@@ -1,6 +1,24 @@
 {
-"atualizado": "10/12 11:06",
+"atualizado": "10/12 11:08",
 "alertas": [
+{
+"id": 366,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula deve oficializar nomes de ministros em live com Janones no sábado",
+"link": "https://www.cnnbrasil.com.br/politica/lula-deve-oficializar-nomes-de-ministros-em-live-com-janones-no-sabado/",
+"sub": "Lula deve oficializar novos nomes para o ministério em live neste sábado",
+"hora": "10/12 11:08"
+},
+{
+"id": 365,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Gleisi vai comandar ministério do Bolsa Família em 2027, dizem aliados",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/10/gleisi-ministerio-do-bolsa-familia.ghtm",
+"sub": "A deputada federal Gleisi Hoffmann (PT-PR) deve comandar o Ministério do Desenvolvimento e Assistência Social, responsável pelo Bolsa Família, no governo Lula 4. A informação foi confirmada ao UOL por aliados da petista.",
+"hora": "10/12 11:06"
+},
 {
 "id": 362,
 "nota": 8,
@@ -9,15 +27,6 @@
 "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/10/governo-abre-credito-de-r-154-bi-para-subsidiar-diesel.ghtm",
 "sub": "O governo federal abriu crédito extraordinário de R$ 15,4 bilhões para subsidiar produtores e importadores de diesel, segundo a Agência Senado.",
 "hora": "10/12 11:04"
-},
-{
-"id": 364,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Fux tira destaque e STF pode retomar julgamento de ações sobre fim da escala 6x1",
-"link": "https://valor.globo.com/legislacao/noticia/2026/12/10/fux-tira-destaque-e-stf-pode-retomar-julgamento-de-aes-sobre-fim-da-escala-6x1.ghtml",
-"sub": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), retirou o pedido de destaque que havia interrompido o julgamento sobre o fim da escala 6x1 no Plenário Virtual da Corte. Com a retirada da medida, que levaria o caso a uma sessão presencial, a análise poderá ser retomada. O presidente da Corte,",
-"hora": "10/12 11:03"
 },
 {
 "id": 363,
@@ -36,6 +45,15 @@
 "link": "https://www.metropoles.com/brasil/alcolumbre-fala-em-tentar-aprovar-pec-do-ajuste-fiscal-nesta-quinta",
 "sub": "Presidente do Senado chegou à Casa junto com o relator do texto, Camilo Santana (PT-CE), na manhã desta quinta (10/12)",
 "hora": "10/12 11:01"
+},
+{
+"id": 364,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Fux cancela pedido para levar julgamento sobre escala 5x2 ao plenário físico do STF",
+"link": "https://www.estadao.com.br/economia/fux-cancela-pedido-julgamento-escala-5x2-plenario-fisico/",
+"sub": "Fux retira destaque e STF retoma julgamento sobre o fim da escala 6x1 no Plenário Virtual.",
+"hora": "10/12 10:55"
 },
 {
 "id": 360,
