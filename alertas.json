@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 01:12",
+"atualizado": "10/12 01:14",
 "alertas": [
 {
 "id": 277,
@@ -8,6 +8,15 @@
 "titulo": "Após impasse sobre destaques, Senado adia para hoje votação da PEC fiscal",
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/09/senado-discute-proposta-pec-do-ajuste-fiscal-apos-acordo-que-reduz-corte-de-emendas.ghtml",
 "sub": "Manchete atualizada (antes: “Senado discute proposta PEC do ajuste fiscal, após acordo que reduz corte de emendas”). Após um dia de intensa articulação entre integrantes do governo federal e líderes no Congresso, o Senado adiou a votação da proposta de emenda à Constituição (PEC) que limita a menos ",
+"hora": "10/12 01:12"
+},
+{
+"id": 278,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Divergências sobre texto adiam votação da PEC do ajuste fiscal no Senado",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/10/senado-pec-ajuste-fiscal.htm",
+"sub": "Senado Federal adiou na madrugada desta quinta-feira (10) a votação da PEC do Ajuste Fiscal após mais de quatro horas de debate em plenário. O recuo ocorreu diante de uma crise aberta entre a própri...",
 "hora": "10/12 01:12"
 },
 {
