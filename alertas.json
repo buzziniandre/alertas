@@ -1,6 +1,33 @@
 {
-"atualizado": "10/12 12:57",
+"atualizado": "10/12 13:00",
 "alertas": [
+{
+"id": 413,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Pimenta é chamado por Lula em meio a articulações pela Previdência",
+"link": "https://www.metropoles.com/colunas/milena-teixeira/lula-convoca-pimenta-ao-alvorada-e-ex-ministro-pode-assumir-a-previdencia",
+"sub": "Manchete atualizada (antes: “Lula convoca Pimenta ao Alvorada, e ex-ministro pode assumir a Previdência”). Além de Pimenta na Previdência, Lula negocia nomes do PT para ministérios como Minas e Energia, Educação e Casa Civil",
+"hora": "10/12 12:59"
+},
+{
+"id": 414,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Senado aprova PEC do ajuste fiscal após mudanças no texto; entenda como ficou a proposta",
+"link": "https://g1.globo.com/politica/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-em-primeiro-turno-apos-recuo-sobre-5x2-e-financiamento-de-fundo-de-investimentos.ghtml",
+"sub": "Manchete atualizada (antes: “Senado aprova PEC do ajuste fiscal em primeiro turno após mudanças no texto”). O Senado aprovou nesta quinta-feira (10) a proposta de emenda à Constituição (PEC) do ajuste fiscal, que estabelece medidas para conter o crescimento dos gastos públicos. O texto foi aprovado ",
+"hora": "10/12 12:59"
+},
+{
+"id": 415,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Senado aprova PEC fiscal após acordo e sem mudanças na 5 X 2",
+"link": "https://www.poder360.com.br/poder-congresso/senado-aprova-pec-do-ajuste-fiscal-em-1o-turno-apos-acordo/",
+"sub": "Manchete atualizada (antes: “Senado aprova PEC do ajuste fiscal em 1º turno após acordo”). Relator fez 10 alterações para assegurar a aprovação sem destaques; flexibilização das regras da escala foi retirada",
+"hora": "10/12 12:59"
+},
 {
 "id": 411,
 "nota": 8,
@@ -65,24 +92,6 @@
 "hora": "10/12 12:48"
 },
 {
-"id": 402,
-"nota": 9,
-"fonte": "Poder360",
-"titulo": "Senado aprova PEC do ajuste fiscal em 1º turno após acordo",
-"link": "https://www.poder360.com.br/poder-congresso/senado-aprova-pec-do-ajuste-fiscal-em-1o-turno-apos-acordo/",
-"sub": "Relator fez 10 alterações para assegurar a aprovação sem destaques; flexibilização das regras da escala 5 X 2 foi retirada",
-"hora": "10/12 12:47"
-},
-{
-"id": 405,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Lula convoca Pimenta ao Alvorada, e ex-ministro pode assumir a Previdência",
-"link": "https://www.metropoles.com/colunas/milena-teixeira/lula-convoca-pimenta-ao-alvorada-e-ex-ministro-pode-assumir-a-previdencia",
-"sub": "Além de Pimenta na Previdência, Lula negocia nomes do PT para ministérios como Minas e Energia, Educação e Casa Civil",
-"hora": "10/12 12:46"
-},
-{
 "id": 398,
 "nota": 9,
 "fonte": "G1",
@@ -125,15 +134,6 @@
 "titulo": "Senado aprova, em 1º turno, PEC do ajuste fiscal do governo Lula",
 "link": "https://www.metropoles.com/brasil/senado-aprova-pec-do-ajuste-fiscal-do-governo-lula",
 "sub": "Texto endurece limites para gastos e prevê corte nas emendas parlamentares. Senadores ainda precisam concluir 2ª etapa da análise",
-"hora": "10/12 12:41"
-},
-{
-"id": 397,
-"nota": 9,
-"fonte": "G1",
-"titulo": "Senado aprova PEC do ajuste fiscal em primeiro turno após mudanças no texto",
-"link": "https://g1.globo.com/politica/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-em-primeiro-turno-apos-recuo-sobre-5x2-e-financiamento-de-fundo-de-investimentos.ghtml",
-"sub": "O Senado aprovou nesta quinta-feira (10), em primeiro turno, a proposta de emenda à Constituição (PEC) do ajuste fiscal, que estabelece medidas para conter o crescimento dos gastos públicos. O texto foi aprovado por 68 votos favoráveis e sete contrários, após o relator, senador Camilo Santana (PT-CE",
 "hora": "10/12 12:41"
 },
 {
