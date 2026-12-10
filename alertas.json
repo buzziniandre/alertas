@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 14:57",
+"atualizado": "10/12 14:59",
 "alertas": [
+{
+"id": 446,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Para viabilizar aprovação da PEC do ajuste fiscal, relator retira previsão de uso de receitas do pré-sal em fundo",
+"link": "https://g1.globo.com/politica/noticia/2026/12/10/para-viabilizar-aprovacao-da-pec-do-ajuste-fiscal-relator-retira-previsao-de-uso-de-receitas-do-pre-sal-em-fundo.ghtml",
+"sub": "O relator da PEC do Ajuste Fiscal, senador Camilo Santana (PT-CE) Ton Molina/Agência Senado Para permitir o avanço da Proposta de Emenda à Constituição (PEC) do ajuste fiscal, o relator, Camilo Santana (PT-CE), manteve a criação do fundo de investimentos estruturantes, mas excluiu do texto a autoriz",
+"hora": "10/12 14:56"
+},
 {
 "id": 445,
 "nota": 8,
