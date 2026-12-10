@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 15:13",
+"atualizado": "10/12 15:15",
 "alertas": [
 {
 "id": 448,
@@ -9,6 +9,15 @@
 "link": "https://economia.uol.com.br/noticias/redacao/2026/12/10/votacao-da-pec-do-ajuste-fiscal-no-senado-2-dia.ghtm",
 "sub": "Manchete atualizada (antes: “Após acordo com oposição, PEC do ajuste fiscal passa no Senado em 1º turno”). Plenário do Senado aprovou nesta quinta-feira (10), em primeiro e segundo turnos, a Proposta de Emenda à Constituição conhecida como PEC do ajuste fiscal. Com as alterações feitas no texto, a e",
 "hora": "10/12 15:13"
+},
+{
+"id": 449,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Mudança no pacote fiscal aprovado no Senado enfraquece discurso do governo sobre estímulo a investimentos",
+"link": "https://oglobo.globo.com/economia/fabio-graner/noticia/2026/12/10/mudanca-no-pacote-fiscal-aprovado-no-senado-enfraquece-discurso-do-governo-sobre-estimulo-a-investimentos.ghtml",
+"sub": "A mudança no pacote fiscal aprovado no Senado hoje enfraquece o discurso político do governo em torno do mecanismo também como promotor dos investimentos. Ao anunciar as medidas, na segunda-feira, o governo batizou o pacote de Plano do Equilíbrio das Contas, Crescimento Econômico e Incentivo ao Inve",
+"hora": "10/12 15:07"
 },
 {
 "id": 447,
