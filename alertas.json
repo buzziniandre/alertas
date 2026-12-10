@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 19:12",
+"atualizado": "10/12 19:14",
 "alertas": [
+{
+"id": 523,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Fachin tenta poupar Judiciário de cortes no ajuste fiscal",
+"link": "https://www.cnnbrasil.com.br/blogs/luisa-martins/politica/fachin-tenta-poupar-judiciario-de-cortes-no-ajuste-fiscal/",
+"sub": "Fachin atua para poupar o Judiciário de cortes do pacote fiscal, afetando o lado de despesas.",
+"hora": "10/12 19:14"
+},
 {
 "id": 522,
 "nota": 7,
