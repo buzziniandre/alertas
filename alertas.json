@@ -1,6 +1,24 @@
 {
-"atualizado": "10/12 16:49",
+"atualizado": "10/12 16:54",
 "alertas": [
+{
+"id": 482,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Líder do PT defende que Lula indique uma mulher para o STF",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/uczai-defende-que-lula-indique-uma-mulher-para-o-stf",
+"sub": "Pedro Uczai também defendeu maior participação feminina na Esplanada dos Ministérios e comentou negociações para composição do novo governo",
+"hora": "10/12 16:53"
+},
+{
+"id": 481,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Coordenador do PT defende que Lula crie Ministério de Assuntos Religiosos",
+"link": "https://www.estadao.com.br/politica/coluna-do-estadao/coordenador-do-pt-defende-que-lula-crie-ministerio-de-assuntos-religiosos/",
+"sub": "Coluna aponta sugestão de criação de novo ministério na articulação política do governo.",
+"hora": "10/12 16:49"
+},
 {
 "id": 478,
 "nota": 7,
@@ -71,6 +89,15 @@
 "titulo": "Senado aprova texto-base que taxa big techs e eleva imposto sobre bancos",
 "link": "https://www.metropoles.com/brasil/senado-taxa-big-techs-e-eleva-imposto-sobre-bancos",
 "sub": "Projeto também estabelece regras para o Imposto Seletivo. Senadores ainda precisam analisar destaques",
+"hora": "10/12 16:36"
+},
+{
+"id": 480,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Senado aprova projeto que taxa big techs, bancos e títulos hoje isentos; texto volta à Câmara",
+"link": "https://www.estadao.com.br/economia/senado-aprova-texto-base-do-projeto-que-taxa-big-techs-bancos-e-titulos-hoje-isentos/",
+"sub": "Senado aprova texto-base de projeto de aumento de receitas e taxações que retorna para a Câmara.",
 "hora": "10/12 16:36"
 },
 {
