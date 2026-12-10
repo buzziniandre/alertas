@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 15:06",
+"atualizado": "10/12 15:13",
 "alertas": [
+{
+"id": 448,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Senado aprova PEC do ajuste fiscal com economia de R$ 59 bi em 2027",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/10/votacao-da-pec-do-ajuste-fiscal-no-senado-2-dia.ghtm",
+"sub": "Manchete atualizada (antes: “Após acordo com oposição, PEC do ajuste fiscal passa no Senado em 1º turno”). Plenário do Senado aprovou nesta quinta-feira (10), em primeiro e segundo turnos, a Proposta de Emenda à Constituição conhecida como PEC do ajuste fiscal. Com as alterações feitas no texto, a e",
+"hora": "10/12 15:13"
+},
 {
 "id": 447,
 "nota": 8,
@@ -359,15 +368,6 @@
 "titulo": "PEC do ajuste fiscal: veja como votou cada senador e partido",
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/10/pec-do-ajuste-fiscal-veja-como-votou-cada-senador-e-partido.ghtml",
 "sub": "O Senado Federal aprovou nesta quinta-feira, por 68 votos a 7, a Proposta de Emenda à Constituição (PEC) que limita a menos de 1,8% acima da inflação o crescimento das despesas do Executivo sujeitas ao arcabouço fiscal quando a dívida pública estiver subindo. Caso seja também aprovada pela Câmara do",
-"hora": "10/12 12:40"
-},
-{
-"id": 391,
-"nota": 9,
-"fonte": "UOL",
-"titulo": "Após acordo com oposição, PEC do ajuste fiscal passa no Senado em 1º turno",
-"link": "https://economia.uol.com.br/noticias/redacao/2026/12/10/votacao-da-pec-do-ajuste-fiscal-no-senado-2-dia.ghtm",
-"sub": "O Plenário do Senado aprovou nesta quinta-feira (10), em primeiro turno, a Proposta de Emenda à Constituição conhecida como PEC do ajuste fiscal. A votação foi concluída após um acordo firmado pela manhã entre o relator, senador Camilo Santana (PT-CE), e a oposição, liderada por Rogério Marinho (PL-",
 "hora": "10/12 12:40"
 },
 {
