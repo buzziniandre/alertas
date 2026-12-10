@@ -1,14 +1,23 @@
 {
-"atualizado": "10/12 17:41",
+"atualizado": "10/12 17:46",
 "alertas": [
+{
+"id": 503,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Trabuco manterá Barreirinhas e Anelize na Fazenda",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-mantera-barreirinhas-e-anelize-na-fazenda/",
+"sub": "Trabuco confirma manutenção de Barreirinhas e Anelize na Fazenda, consolidando equipe econômica.",
+"hora": "10/12 17:46"
+},
 {
 "id": 502,
 "nota": 7,
 "fonte": "O Globo",
-"titulo": "Secretário da Receita Federal seguirá no cargo na gestão de Trabuco, segundo Fazenda",
+"titulo": "Robinson Barreirinhas seguirá no comando da Receita Federal na gestão de Trabuco, segundo Fazenda",
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/10/robinson-barreirinhas-seguira-no-comando-da-receita-federal-na-gestao-de-trabuco-segundo-fazenda.ghtml",
-"sub": "Manchete atualizada (antes: “Robinson Barreirinhas seguirá no comando da Receita Federal na gestão de Trabuco, segundo Fazenda”). O secretário especial da Receita Federal, Robinson Barreirinhas, permanecerá no comando do órgão na gestão de Luiz Carlos Trabuco à frente do Ministério da Fazenda. A inf",
-"hora": "10/12 17:41"
+"sub": "Manchete atualizada (antes: “Secretário da Receita Federal seguirá no cargo na gestão de Trabuco, segundo Fazenda”). O secretário especial da Receita Federal, Robinson Barreirinhas, vai seguir no cargo na gestão do futuro ministro da Fazenda, Luiz Carlos Trabuco, segundo o Ministério da Fazenda. Em ",
+"hora": "10/12 17:43"
 },
 {
 "id": 501,
