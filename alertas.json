@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 15:02",
+"atualizado": "11/12 15:04",
 "alertas": [
+{
+"id": 718,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "“Isso é um programa social, que não pode ser reduzido”, diz presidente da CNC sobre a alta da tributação do Sistema S",
+"link": "https://veja.abril.com.br/brasil/isso-e-um-programa-social-que-nao-pode-ser-reduzido-diz-presidente-da-cnc-sobre-a-alta-da-tributacao-do-sistema-s/",
+"sub": "Entidade liderada por José Roberto Tadros projeta perda anual de R$ 367,1 milhões no Sesc e de R$ 212,3 milhões no Senac com o PL 6.155/2026",
+"hora": "11/12 15:01"
+},
 {
 "id": 717,
 "nota": 7,
