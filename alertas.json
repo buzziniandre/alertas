@@ -1,6 +1,33 @@
 {
-"atualizado": "11/12 11:30",
+"atualizado": "11/12 11:35",
 "alertas": [
+{
+"id": 645,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Financiamento privado de campanha sem limites é aprovado, em vitória para o Centrão",
+"link": "https://g1.globo.com/politica/noticia/2026/12/11/financiamento-privado-de-campanha-sem-limites-e-aprovado-em-vitoria-para-o-centrao.ghtml",
+"sub": "A Câmara dos Deputado aprovou nesta sexta-feira (11) uma emenda articulada pelo Centrão para retomar sem qualquer limitação o financiamento privado de campanhas eleitorais. O grupo de partidos de centro articulou a alteração em um trecho da PEC do ajuste fiscal. O destaque - votação em separado - re",
+"hora": "11/12 11:31"
+},
+{
+"id": 646,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Fachin diz à equipe econômica de Lula que corte de 30% do custeio pode comprometer Judiciário",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/fachin-diz-a-equipe-economica-de-lula-que-corte-de-30-do-custeio-pode-comprometer-judiciario.shtml",
+"sub": "O presidente do STF (Supremo Tribunal Federal), Edson Fachin , afirmou à equipe econômica do presidente Lula (PT), em reunião na quinta-feira (10), que o corte de 30% do custeio administrativo, caso aplicado de maneira linear, pode comprometer o funcionamento do Poder Judiciário. Leia mais (12/11/20",
+"hora": "11/12 11:31"
+},
+{
+"id": 644,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Câmara libera financiamento empresarial de campanhas eleitorais e derruba teto para doações",
+"link": "https://www.estadao.com.br/politica/camara-libera-financiamento-empresarial-de-campanhas-eleitorais-e-derruba-teto-para-doacoes/",
+"sub": "Câmara libera financiamento empresarial sem teto, alterando o escopo da PEC do ajuste fiscal e sinalizando risco fiscal.",
+"hora": "11/12 11:30"
+},
 {
 "id": 642,
 "nota": 7,
@@ -26,6 +53,15 @@
 "titulo": "Câmara aprova financiamento de campanhas eleitorais por empresas 11 anos após proibição",
 "link": "https://www1.folha.uol.com.br/poder/2026/12/camara-aprova-financiamento-de-campanhas-eleitorais-por-empresas-11-anos-apos-proibicao.shtml",
 "sub": "Onze anos após as denúncias de corrupção reveladas pela operação Lava Jato causarem a proibição das doações de empresas para campanhas políticas, a Câmara dos Deputados aprovou nesta sexta (11) a volta do financiamento empresarial das eleições. O texto recebeu o voto favorável de 358 deputados, ante",
+"hora": "11/12 11:24"
+},
+{
+"id": 643,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "O favorito para ocupar o Ministério da Justiça",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-favorito-para-ocupar-o-ministerio-da-justica.ghtml",
+"sub": "Coordenador-geral do Prerrogativas, filiado ao PT desde os 16 anos e bastante próximo de Lula, Marco Aurélio de Carvalho, avançou várias casas para ser nomeado ministro da Justiça. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
 "hora": "11/12 11:24"
 },
 {
