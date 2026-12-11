@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 12:22",
+"atualizado": "11/12 12:25",
 "alertas": [
+{
+"id": 668,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Câmara vota em 2ª turno da PEC do ajuste fiscal após liberar financiamento privado de campanhas",
+"link": "https://veja.abril.com.br/economia/camara-conclui-votacao-da-pec-do-ajuste-fiscal-e-libera-doacoes-privadas-sem-limites-a-campanhas-eleitorais/",
+"sub": "Manchete atualizada (antes: “Câmara conclui votação da PEC do ajuste fiscal e libera doações privadas sem limites a campanhas eleitorais”). Texto-base passou em primeiro turno por 356 votos a 116; deputados analisam destaques antes da votação final",
+"hora": "11/12 12:24"
+},
 {
 "id": 666,
 "nota": 8,
@@ -17,15 +26,6 @@
 "titulo": "Fachin e Gilmar votam a favor de proposta para barrar \"pautas-bomba\"",
 "link": "https://www.cnnbrasil.com.br/politica/fachin-e-gilmar-votam-a-favor-de-proposta-para-barrar-pautas-bomba/",
 "sub": "Fachin e Gilmar votam a favor de barrar leis com aumento de despesa sem impacto",
-"hora": "11/12 12:20"
-},
-{
-"id": 667,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Câmara conclui votação da PEC do ajuste fiscal e libera doações privadas sem limites a campanhas eleitorais",
-"link": "https://veja.abril.com.br/economia/camara-conclui-votacao-da-pec-do-ajuste-fiscal-e-libera-doacoes-privadas-sem-limites-a-campanhas-eleitorais/",
-"sub": "Texto-base passou em primeiro turno por 356 votos a 116; deputados analisam destaques antes da votação final",
 "hora": "11/12 12:20"
 },
 {
