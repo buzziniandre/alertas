@@ -1,6 +1,16 @@
 {
-"atualizado": "11/12 20:01",
+"atualizado": "11/12 20:03",
 "alertas": [
+{
+"id": 763,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Fachin diz que STF poderá deliberar sobre a volta do financiamento empresarial de campanhas, aprovado pelo Congresso",
+"link": "https://valor.globo.com/politica/noticia/2026/12/11/fachin-diz-que-stf-poder-deliberar-sobre-a-volta-do-financiamento-empresarial-de-campanhas-aprovado-pelo-congresso.ghtml",
+"sub": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, disse nesta sexta-feira (11) que a Corte poderá deliberar sobre a volta do financiamento empresarial de campanhas eleitorais, aprovado pelo Congresso. Em 2015, a Corte proibiu a doação de empresas para candidatos nas eleições. “Esse é um",
+"hora": "11/12 19:53",
+"outros": []
+},
 {
 "id": 761,
 "nota": 7,
@@ -311,6 +321,11 @@
 "f": "Estadão",
 "t": "Qual é a avaliação dos economistas sobre o pacote fiscal do governo aprovado pelo Congresso?",
 "l": "https://www.estadao.com.br/economia/avaliacao-economistas-pacote-fiscal/"
+},
+{
+"f": "Estadão",
+"t": "Alcolumbre classifica Senado como instituição científica e retira gastos da Casa do arcabouço fiscal",
+"l": "https://www.estadao.com.br/economia/alcolumbre-classifica-senado-como-instituicao-cientifica-e-retira-gastos-da-casa-do-arcabouco-fiscal/"
 }
 ]
 },
@@ -5172,26 +5187,6 @@
 "link": "https://www.estadao.com.br/politica/pt-faz-campanha-para-manter-barchini-no-mec-e-lula-deve-deixar-pasta-na-cota-pessoal/",
 "sub": "Pressão do PT para manter Barchini no MEC define composição da Esplanada e sinaliza espaço da base aliada.",
 "hora": "09/12 19:57",
-"outros": []
-},
-{
-"id": 180,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Lula vê em Rafael Fonteles nome para dar novo impulso à Educação e ampliar escolas em tempo integral",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/09/lula-ve-em-rafael-fonteles-nome-para-dar-novo-impulso-a-educacao-e-ampliar-escolas-em-tempo-integral.ghtml",
-"sub": "Após ser preterido na disputa pelo Ministério da Fazenda, o governador do Piauí, Rafael Fonteles (PT), voltou a ganhar espaço nas conversas sobre a montagem do próximo governo de Luiz Inácio Lula da Silva (PT). Desta vez, Fonteles é considerado favorito para comandar o Ministério da Educação (MEC),",
-"hora": "09/12 19:49",
-"outros": []
-},
-{
-"id": 179,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Ajuste fiscal: Câmara discute projeto que eleva receitas",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/ajuste-fiscal-camara-discute-projeto-que-eleva-receitas.ghtml",
-"sub": "A Câmara começou a analisar, na noite desta quarta-feira, o projeto de lei que aumenta impostos no pacote fiscal. O relator, deputado Cláudio Cajado (PP-BA), retirou do texto a inclusão da renda agrícola no imposto mínimo cobrado das altas rendas. O parecer apresentado nesta quarta-feira também cria",
-"hora": "09/12 19:49",
 "outros": []
 }
 ]
