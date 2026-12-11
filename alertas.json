@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 11:35",
+"atualizado": "11/12 11:37",
 "alertas": [
+{
+"id": 648,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Lula recebe lideranças do Centrão para avançar na montagem de Ministério",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/11/lula-recebe-liderancas-do-centrao-para-avancar-na-montagem-de-ministerio.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) recebe nesta sexta-feira no Palácio da Alvorada dirigentes partidários do Centrão para avançar com as negociações em torno da montagem da Esplanada de seu próximo governo, segundo aliados. Já está marcada uma conversa com representantes do PP. O partido se",
+"hora": "11/12 11:32"
+},
 {
 "id": 645,
 "nota": 8,
@@ -26,6 +35,15 @@
 "titulo": "Câmara libera financiamento empresarial de campanhas eleitorais e derruba teto para doações",
 "link": "https://www.estadao.com.br/politica/camara-libera-financiamento-empresarial-de-campanhas-eleitorais-e-derruba-teto-para-doacoes/",
 "sub": "Câmara libera financiamento empresarial sem teto, alterando o escopo da PEC do ajuste fiscal e sinalizando risco fiscal.",
+"hora": "11/12 11:30"
+},
+{
+"id": 647,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Câmara aprova liberação irrestrita de doações empresariais a campanhas eleitorais; texto foi inserido na PEC do ajuste fiscal",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/11/centrao-emplaca-liberacao-irrestrita-de-doacoes-empresariais-a-campanhas-eleitorais-na-pec-do-ajuste-fiscal.ghtml",
+"sub": "A Câmara dos Deputados aprovou nesta sexta-feira a liberação irrestrita de doações de empresas a campanhas eleitorais na proposta de emenda à Constituição (PEC) do ajuste fiscal. Por meio de um destaque apresentado pelo deputado Doutor Luizinho (PP-RJ), líder do bloco do Centrão, os deputados derrub",
 "hora": "11/12 11:30"
 },
 {
