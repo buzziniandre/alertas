@@ -1,6 +1,16 @@
 {
-"atualizado": "11/12 18:06",
+"atualizado": "11/12 18:09",
 "alertas": [
+{
+"id": 746,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Pesquisa reforça apelo da indústria para adiar implementação da reforma tributária",
+"link": "https://veja.abril.com.br/economia/pesquisa-reforca-apelo-da-industria-para-adiar-implementacao-da-reforma-tributaria/",
+"sub": "Empresas apontam gargalos e consideram necessário postergar entrada em vigor da CBS por pelo menos seis meses",
+"hora": "11/12 18:04",
+"outros": []
+},
 {
 "id": 745,
 "nota": 7,
@@ -54,6 +64,11 @@
 "f": "SBT News",
 "t": "Congresso promulga PEC do Ajuste Fiscal com nova trava para gastos",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/congresso-promulga-pec-do-ajuste-com-financiamento-de-campanhas-sem-travas"
+},
+{
+"f": "Veja",
+"t": "Congresso promulga PEC do ajuste fiscal do governo Lula",
+"l": "https://veja.abril.com.br/economia/congresso-promulga-pec-do-ajuste-fiscal-do-governo-lula/"
 }
 ]
 },
