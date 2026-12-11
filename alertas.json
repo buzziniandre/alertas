@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 14:16",
+"atualizado": "11/12 14:18",
 "alertas": [
+{
+"id": 711,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Câmara conclui votação da PEC do ajuste fiscal e libera doações de empresas a campanhas",
+"link": "https://www.estadao.com.br/economia/camara-pec-ajuste-fiscal-derruba-travas-financiamento-empresarial/",
+"sub": "Manchete atualizada (antes: “Câmara aprova em 2º turno PEC do ajuste fiscal e derruba travas a financiamento empresarial”).",
+"hora": "11/12 14:18"
+},
 {
 "id": 709,
 "nota": 7,
@@ -5121,24 +5130,6 @@
 "link": "https://valor.globo.com/politica/noticia/2026/12/09/fazenda-confirma-acordo-sobre-alquota-de-105-pontos-percentuais-da-cbs-e-descarta-mudanas-no-ploa.ghtml",
 "sub": "O Ministério da Fazenda confirmou, nesta quarta-feira (9), o entendimento com o senador Eduardo Braga (MDB-AM) em torno da alíquota de 10,5% da Contribuição sobre Bens e Serviços (CBS), abaixo dos 11,3% calculados pelo Tribunal de Contas da União (TCU). A pasta reafirmou a neutralidade arrecadatória",
 "hora": "09/12 14:22"
-},
-{
-"id": 41,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Governo vai prorrogar desoneração da gasolina até 31 de dezembro",
-"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/09/governo-vai-prorrogar-desoneracao-da-gasolina-ate-31-de-dezembro.htm",
-"sub": "O governo vai prorrogar até 31 de dezembro a desoneração dos tributos federais sobre a gasolina, segundo apurou a coluna. A redução a zero dos tributos federais valeria somente até esta quarta-feira (9), mas será estendida até o fim deste ano, de acordo com uma fonte.",
-"hora": "09/12 14:15"
-},
-{
-"id": 40,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Felipe Salto deixa cargo de economista-chefe da Warren para integrar equipe de transição na Fazenda",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/felipe-salto-sai-warren-para-integrar-transicao-fazenda.ghtml",
-"sub": "O economista Felipe Salto, então economista-chefe da Warren Investimentos desde 2023, se desligou da gestora para integrar a equipe de transição do Ministério da Fazenda. A pasta será chefiada por Luiz Carlos Trabuco, ex-presidente do Conselho de Administração do Bradesco, a partir do ano que vem. A",
-"hora": "09/12 14:09"
 }
 ]
 }
