@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 12:01",
+"atualizado": "11/12 12:04",
 "alertas": [
+{
+"id": 660,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Câmara retira trava e libera doações de empresas a campanhas eleitorais",
+"link": "https://www.poder360.com.br/poder-congresso/camara-retira-trava-e-libera-doacoes-de-empresas-a-campanhas-eleitorais/",
+"sub": "Texto mantém financiamento público de campanhas e autoriza contribuições empresariais sem teto constitucional",
+"hora": "11/12 12:02"
+},
 {
 "id": 658,
 "nota": 8,
