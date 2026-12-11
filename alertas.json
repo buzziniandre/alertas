@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 10:22",
+"atualizado": "11/12 10:24",
 "alertas": [
 {
 "id": 631,
@@ -18,6 +18,15 @@
 "link": "https://www.metropoles.com/brasil/pacote-fiscal-pode-restringir-novos-concursos-e-reajustes-para-servidores",
 "sub": "PEC diz que quando houver aumento da dívida pública em relação ao PIB, as despesas com pessoal não poderão aumentar acima da inflação",
 "hora": "11/12 10:17"
+},
+{
+"id": 632,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Bank of America vê 2027 como ano perdido para o Brasil",
+"link": "https://www.poder360.com.br/poder-economia/bank-of-america-ve-2027-como-ano-perdido-para-o-brasil/",
+"sub": "David Beker estima alta de 0,3% do PIB e inflação de 5,2% no próximo ano, com risco de estagflação",
+"hora": "11/12 10:11"
 },
 {
 "id": 627,
