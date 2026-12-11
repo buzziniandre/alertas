@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 23:44",
+"atualizado": "10/12 23:51",
 "alertas": [
+{
+"id": 566,
+"nota": 9,
+"fonte": "SBT News",
+"titulo": "Ajuste fiscal: Câmara aprova texto-base da PEC do limite de gastos",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/camara-aprova-ajuste-fiscal-com-novo-limite-para-gastos-do-governo",
+"sub": "Manchete atualizada (antes: “Câmara aprova ajuste fiscal com novo limite para gastos do governo”). PEC limita a alta anual dos gastos a 1,8% acima da inflação se a dívida crescer mais que a economia; restrição a repasses a estados e municípios foi retirada",
+"hora": "10/12 23:51"
+},
 {
 "id": 569,
 "nota": 9,
@@ -36,15 +45,6 @@
 "link": "https://www.metropoles.com/brasil/camara-aprova-pec-do-ajuste-fiscal-de-lula-em-primeiro-turno",
 "sub": "Proposta determina corte de emendas parlamentares e de despesas públicas caso a dívida cresça; texto ainda precisa passar pelo segundo turno",
 "hora": "10/12 23:32"
-},
-{
-"id": 566,
-"nota": 9,
-"fonte": "SBT News",
-"titulo": "Câmara aprova ajuste fiscal com novo limite para gastos do governo",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/camara-aprova-ajuste-fiscal-com-novo-limite-para-gastos-do-governo",
-"sub": "PEC limita a alta anual dos gastos a 1,8% acima da inflação se a dívida crescer mais que a economia; restrição a repasses a estados e municípios foi retirada",
-"hora": "10/12 23:31"
 },
 {
 "id": 561,
