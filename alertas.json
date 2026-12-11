@@ -1,6 +1,24 @@
 {
-"atualizado": "11/12 12:25",
+"atualizado": "11/12 12:27",
 "alertas": [
+{
+"id": 636,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Câmara começa a discutir segundo turno da PEC do ajuste fiscal; acompanhe ao vivo",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/camara-retoma-votacao-da-pec-do-ajuste-fiscal-acompanhe-ao-vivo.shtml",
+"sub": "Manchete atualizada (antes: “Câmara retoma votação da PEC do ajuste fiscal; acompanhe ao vivo”). A Câmara dos Deputados deu início há pouco a discussão em segundo turno da PEC (proposta de emenda à Constituição) de ajuste fiscal do governo de Luiz Inácio Lula da Silva (PT). Leia mais (12/11/2026 - 1",
+"hora": "11/12 12:27"
+},
+{
+"id": 669,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Câmara exclui da PEC do ajuste limite de repasses federais a estados",
+"link": "https://www.cnnbrasil.com.br/politica/camara-exclui-da-pec-do-ajuste-limite-de-repasses-federais-a-estados/",
+"sub": "Câmara exclui da PEC do ajuste o limite de repasses federais a estados, alterando o impacto fiscal.",
+"hora": "11/12 12:27"
+},
 {
 "id": 668,
 "nota": 7,
@@ -269,15 +287,6 @@
 "titulo": "Câmara retoma votação da PEC do ajuste fiscal",
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/11/camara-votacao-da-pec-do-ajuste-fiscal.ghtml",
 "sub": "A Câmara dos Deputados retomou nesta sexta-feira a votação da proposta de emenda à Constituição (PEC) do ajuste fiscal, que cria gatilhos de limitação de gastos e corte de benefícios tributários em momentos de aumento da dívida pública. O projeto também muda regras de precatórios e do Benefício de P",
-"hora": "11/12 10:43"
-},
-{
-"id": 636,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Câmara retoma votação da PEC do ajuste fiscal; acompanhe ao vivo",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/camara-retoma-votacao-da-pec-do-ajuste-fiscal-acompanhe-ao-vivo.shtml",
-"sub": "A Câmara dos Deputados retomou a votação da PEC (proposta de emenda à Constituição) de ajuste fiscal do governo Lula (PT) na manhã desta sexta-feira (11). Os deputados ainda precisam votar o texto-base em segundo turno e também os destaques que podem alterar a proposta. Leia mais (12/11/2026 - 10h43",
 "hora": "11/12 10:43"
 },
 {
@@ -5096,15 +5105,6 @@
 "hora": "09/12 12:40"
 },
 {
-"id": 13,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Governo acena com liberação de emendas para aprovar ajuste",
-"link": "https://www.cnnbrasil.com.br/politica/governo-acena-com-liberacao-de-emendas-para-aprovar-ajuste/",
-"sub": "Governo sinaliza liberação de emendas para destravar votação do ajuste fiscal.",
-"hora": "09/12 12:26"
-},
-{
 "id": 14,
 "nota": 7,
 "fonte": "UOL",
@@ -5112,15 +5112,6 @@
 "link": "https://mais.uol.com.br/v/17432380",
 "sub": "relator da alíquota de referência da Contribuição sobre Bens e Serviços, Eduardo ?Braga (MDB-AM), vai propor que a alíquota ?do tributo que substituirá outros impostos no âmbito da reforma tributári...",
 "hora": "09/12 12:20"
-},
-{
-"id": 12,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Leia a íntegra do relatório de Eduardo Braga que propõe CBS de 10,5%",
-"link": "https://www.poder360.com.br/poder-congresso/leia-a-integra-do-relatorio-de-eduardo-braga-que-propoe-cbs-de-105/",
-"sub": "Relatório propõe reduzir percentual calculado pelo TCU para 2027; CAE vota proposta nesta 4ª feira",
-"hora": "09/12 12:17"
 }
 ]
 }
