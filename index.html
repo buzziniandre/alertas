@@ -44,31 +44,27 @@
   .lin button { padding: 0 4px; font-size: 12px; border: none; background: none; opacity: .5; }
   .lin button:hover { opacity: 1; }
   .compacto .dia { margin: 10px 0 2px; }
-  /* tela "Todas" (11/12/2026): o Painel de notícias, últimas de cada jornal sem seleção */
-  #painel { display: none; max-width: 1500px; margin: 0 auto; padding: 8px 12px; columns: 2 460px; column-gap: 18px; }
+  /* tela "Todas" (11/12/2026): tudo o que o robô leu, sem seleção, no mesmo formato da compacta:
+     hora | veículo | manchete; em vermelho só o que virou alerta */
+  #painel { display: none; max-width: 1200px; margin: 0 auto; padding: 6px 12px; }
   .todas #painel { display: block; } .todas #lista { display: none; } .todas #modo { display: none; }
-  #pins { display: none; padding: 6px 16px; gap: 6px; align-items: center; flex-wrap: wrap; font-size: 13px;
-          background: var(--cartao); border-bottom: 1px solid var(--botao-borda); }
-  .todas #pins { display: flex; }
-  #pins input { font: inherit; padding: 2px 6px; border: 1px solid var(--botao-borda); border-radius: 4px;
-                background: var(--fundo); color: var(--texto); width: 160px; }
-  .chip { background: #0066cc; color: #fff; border-radius: 10px; padding: 1px 8px; }
-  .chip b { cursor: pointer; margin-left: 4px; }
-  .jor { break-inside: avoid; margin-bottom: 12px; }
-  .jor h2 { font-size: 13px; margin: 0 0 2px; color: var(--dia); cursor: pointer; text-transform: uppercase;
-            letter-spacing: .04em; user-select: none; }
-  .jor h2 small { text-transform: none; letter-spacing: 0; font-weight: normal; }
-  .it { display: grid; grid-template-columns: 18px 42px 1fr 22px; gap: 6px; align-items: baseline;
-        padding: 2px 4px; font-size: 14px; border-bottom: 1px solid transparent; }
-  .it:hover { background: var(--cartao); }
-  .it .h { font-variant-numeric: tabular-nums; color: var(--dia); font-size: 12px; }
-  .it a { color: var(--texto); text-decoration: none; } .it a:hover { text-decoration: underline; }
-  .it.kw a { color: #d0021b; } .escuro .it.kw a { color: #ff6b6b; }
-  .it.pin a { color: #0066cc; font-weight: 600; } .escuro .it.pin a { color: #4a9eff; }
-  .it .nb { font-size: 11px; font-weight: 700; color: #fff; background: #c23030; border-radius: 3px; padding: 0 3px; margin-left: 4px; }
-  .it button { padding: 0 4px; font-size: 12px; border: none; background: none; opacity: .4; }
-  .it button:hover { opacity: 1; }
-  .mais { font-size: 12px; color: var(--link); cursor: pointer; padding: 2px 28px; }
+  .lin2 { display: grid; grid-template-columns: 44px 110px 1fr 26px; gap: 8px; align-items: baseline;
+          padding: 4px 6px; border-bottom: 1px solid var(--botao-borda); font-size: 14px; }
+  .lin2:hover { background: var(--cartao); }
+  .lin2 .h { font-variant-numeric: tabular-nums; color: var(--dia); }
+  .lin2 .f { color: var(--dia); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .lin2 a { color: var(--texto); text-decoration: none; } .lin2 a:hover { text-decoration: underline; }
+  .lin2.al a { color: #c23030; font-weight: 600; } .escuro .lin2.al a { color: #ff6b6b; }
+  .lin2 button { padding: 0 4px; font-size: 12px; border: none; background: none; opacity: .5; }
+  .lin2 button:hover { opacity: 1; }
+  .todas .dia { margin: 10px 0 2px; }
+  /* filtro de jornais (as duas telas) */
+  #filtro { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; padding: 6px 16px; font-size: 12px;
+            background: var(--cartao); border-bottom: 1px solid var(--botao-borda); }
+  #filtro button { font-size: 12px; padding: 1px 8px; border-radius: 10px; }
+  #filtro button.on { background: #12263f; color: #fff; border-color: #12263f; }
+  .escuro #filtro button.on { background: #3a5f8f; border-color: #3a5f8f; }
+  #filtro button.off { opacity: .55; text-decoration: line-through; }
 </style>
 </head>
 <body>
@@ -81,15 +77,11 @@
   <button id="notif">Ativar avisos</button>
 </header>
 <div id="aviso"></div>
-<div id="pins">
-  Em vermelho: palavras-chave do Painel. Em azul, as suas:
-  <input id="pinin" placeholder="nova palavra + Enter">
-  <span id="pinlista"></span>
-</div>
+<div id="filtro"></div>
 <main id="lista"></main>
-<div id="painel"></div>
+<main id="painel"></main>
 <script>
-// Lê alertas.json (gravado pelo robô a cada ciclo; ver buscar) a cada 60 s e avisa pelo navegador quando chega alerta novo.
+// Lê dados.json (gravado pelo robô a cada ciclo; ver buscar) a cada 75 s e avisa pelo navegador quando chega alerta novo.
 const vistos = new Set(JSON.parse(localStorage.getItem("vistos") || "[]"));
 let primeira = true, ultimo = null;
 const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
@@ -104,7 +96,7 @@ function desenhar(d) {
   lista.replaceChildren();
   let dia = "";
   const compacto = raiz.classList.contains("compacto");
-  for (const a of d.alertas) {
+  for (const a of d.alertas.filter(a => mostra(a.fonte))) {
     if (a.hora.slice(0, 5) !== dia) { dia = a.hora.slice(0, 5); lista.append(el("div", "dia", dia)); }
     const novo = !primeira && !vistos.has(a.id) ? " novo" : "";
     if (compacto) {  // só o título; o subtítulo aparece ao passar o mouse
@@ -165,124 +157,64 @@ async function buscar() {
   return r.json();
 }
 
-// ---- tela "Todas": o Painel de notícias (palavras-chave copiadas do "Painel de notícias.py") ----
-const PALAVRAS = ["Lula", "Bolsonaro", "Haddad", "Tebet", "Alckmin", "Ceron", "Barreirinhas", "Durigan", "Galípolo",
-  "Campos Neto", "Banco Central", "BCB", "Copom", "CMN", "Conselho Monetário Nacional", "Master", "Tarcísio",
-  "Arthur Lira", "Rodrigo Pacheco", "Davi Alcolumbre", "Alcolumbre", "Hugo Motta", "Motta", "Câmara dos Deputados",
-  "Senado", "Congresso Nacional", "Governo", "Planalto", "PT", "PL", "MDB", "PSD", "PP", "União Brasil", "PSDB",
-  "PSOL", "Republicanos", "eleição", "eleições", "greve", "greves", "manifestação", "manifestações", "Bolsa Família",
-  "Messias", "Ciro Gomes", "Ciro", "Simone Tebet", "Simone", "Caiado", "Zema", "Rui Costa", "Ratinho",
-  "Ratinho Junior", "Ratinho Jr", "Correios", "Eletrobras", "Petrobras", "bancada ruralista", "bancada evangélica",
-  "bancada empresarial", "STF", "Supremo Tribunal Federal", "STJ", "TSE", "TRF-1", "TRF-2", "TRF-3", "TRF-4", "TRF-5",
-  "PGR", "Procuradoria-Geral da República", "MPF", "Ministério Público Federal", "Alexandre de Moraes", "Moraes",
-  "Luís Roberto Barroso", "Barroso", "Gilmar Mendes", "Gilmar", "Dias Toffoli", "Toffoli", "Cármen Lúcia",
-  "Luiz Fux", "Fux", "Edson Fachin", "Fachin", "Flávio Dino", "Dino", "André Mendonça", "Mendonça", "Nunes Marques",
-  "Kassio Nunes", "Kassio", "Cristiano Zanin", "Zanin", "Rosa Weber", "Celso de Mello", "Marco Aurélio", "IOF",
-  "imposto de renda", "IRPF", "IRPJ", "reforma tributária", "IVA", "CBS", "IBS", "arcabouço", "meta fiscal",
-  "resultado primário", "superávit primário", "déficit primário", "contingenciamento", "bloqueio orçamentário",
-  "LDO", "PLOA", "LOA", "precatórios", "teto de gastos", "regra fiscal", "renúncia fiscal", "desoneração",
-  "gastos obrigatórios", "BPC", "Desvinculação de Receitas", "PEC", "MP", "PLP", "ADPF", "reforma administrativa",
-  "reforma da previdência", "Selic", "taxa Selic", "política monetária", "IPCA", "IGP-M", "IGPM", "IBC-Br", "Focus",
-  "Boletim Focus", "PIB", "inflação", "juros", "juro real", "taxa real", "dólar", "câmbio", "curva de juros", "NTN-B",
-  "Tesouro Direto", "risco fiscal", "prêmio de risco", "balança comercial", "conta corrente", "fluxo estrangeiro",
-  "rating", "agência de rating", "Itaipu", "Aneel", "bandeira tarifária", "gripe aviária", "tarifa", "tarifas",
-  "guerra comercial", "Trump", "FOMC", "Federal Reserve", "Banco Central Americano"];
+// ---- filtro de jornais: guarda os ocultos (fonte nova aparece sozinha) ----
 const ORDEM = ["Folha", "O Globo", "G1", "CNN Brasil", "Metrópoles", "Poder360", "Estadão", "UOL", "Valor",
   "Valor (impresso)", "Veja", "SBT News", "CBN", "PlatôBR"];
-const semAcento = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
-const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-// palavra inteira, sem diferenciar maiúscula nem acento (como o Painel); as suas pegam também derivações (início da palavra)
-const reKw = new RegExp("(?<![\\p{L}\\p{N}])(" + PALAVRAS.map(p => esc(semAcento(p))).join("|") + ")(?![\\p{L}\\p{N}])", "u");
-let pins = JSON.parse(localStorage.getItem("pins") || "[]"), rePin = null;
-const fechados = new Set(JSON.parse(localStorage.getItem("fechados") || "[]")), abertosMais = new Set();
-const primeiroVisto = new Map();
-let novosPainel = new Set();
-
-function montarPins() {
-  rePin = pins.length ? new RegExp("(?<![\\p{L}\\p{N}])(" + pins.map(p => esc(semAcento(p))).join("|") + ")", "u") : null;
-  const l = document.getElementById("pinlista");
-  l.replaceChildren(...pins.map(p => {
-    const c = el("span", "chip", p), x = el("b", "", "×");
-    x.title = "remover";
-    x.onclick = () => { pins = pins.filter(q => q !== p); salvarPins(); };
-    c.append(x);
-    return c;
-  }));
+const ocultos = new Set(JSON.parse(localStorage.getItem("ocultos") || "[]"));
+const mostra = f => !ocultos.has(f);
+function redesenhar() { if (ultimo) desenhar(ultimo); desenharPainel(); }
+function montarFiltro(fontes) {
+  const box = document.getElementById("filtro");
+  const nomes = [...fontes].sort((a, b) => ((ORDEM.indexOf(a) + 1) || 99) - ((ORDEM.indexOf(b) + 1) || 99) || a.localeCompare(b));
+  const salvar = () => { localStorage.setItem("ocultos", JSON.stringify([...ocultos])); montarFiltro(fontes); redesenhar(); };
+  const todos = el("button", "", "todos"), nenhum = el("button", "", "nenhum");
+  todos.onclick = () => { ocultos.clear(); salvar(); };
+  nenhum.onclick = () => { nomes.forEach(n => ocultos.add(n)); salvar(); };
+  box.replaceChildren(el("span", "", "Jornais:"), ...nomes.map(n => {
+    const b = el("button", mostra(n) ? "on" : "off", n);
+    b.title = mostra(n) ? "clique para esconder" : "clique para mostrar";
+    b.onclick = () => { mostra(n) ? ocultos.add(n) : ocultos.delete(n); salvar(); };
+    return b;
+  }), todos, nenhum);
 }
-function salvarPins() { localStorage.setItem("pins", JSON.stringify(pins)); montarPins(); desenharPainel(); }
-document.getElementById("pinin").addEventListener("keydown", e => {
-  const v = e.target.value.trim();
-  if (e.key === "Enter" && v && !pins.includes(v)) { pins.push(v); e.target.value = ""; salvarPins(); }
-});
 
+// ---- tela "Todas": tudo o que o robô leu nas últimas horas, do mais novo para o mais velho ----
 const hora = p => new Date(p * 1000).toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
-function celHora(p) {  // só HH:MM; de outro dia fica em itálico, com a data ao passar o mouse
-  const d = new Date(p * 1000), c = el("span", "h", hora(p));
-  if (new Date().toDateString() !== d.toDateString()) {
-    c.style.fontStyle = "italic"; c.title = d.toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit" });
-  }
-  return c;
-}
-
+const diaDe = p => new Date(p * 1000).toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit" });
 function desenharPainel() {
   const box = document.getElementById("painel");
   if (!painelDados) {
     box.replaceChildren(el("p", "", "A lista de todas as notícias não está disponível agora (o robô ainda não gravou ou o GitHub não respondeu)."));
     return;
   }
-  const nomes = Object.keys(painelDados).sort((a, b) =>
-    ((ORDEM.indexOf(a) + 1) || 99) - ((ORDEM.indexOf(b) + 1) || 99) || a.localeCompare(b));
+  const alertados = new Set((ultimo ? ultimo.alertas : []).map(a => a.link));
+  const itens = Object.entries(painelDados).filter(([f]) => mostra(f))
+    .flatMap(([f, l]) => l.map(i => ({ ...i, f }))).sort((a, b) => b.p - a.p);
   box.replaceChildren();
-  for (const nome of nomes) {
-    const itens = painelDados[nome], fechado = fechados.has(nome);
-    const bloco = el("div", "jor"), h = el("h2", "", (fechado ? "▶ " : "▼ ") + nome + " ");
-    h.append(el("small", "", `(${itens.length})`));
-    h.title = "clique para recolher/abrir";
-    h.onclick = () => { fechado ? fechados.delete(nome) : fechados.add(nome);
-                        localStorage.setItem("fechados", JSON.stringify([...fechados])); desenharPainel(); };
-    bloco.append(h);
-    if (!fechado) {
-      const lim = abertosMais.has(nome) ? itens.length : 8;
-      for (const it of itens.slice(0, lim)) {
-        const tx = semAcento(it.t), pin = rePin && rePin.test(tx), kw = reKw.test(tx);
-        const c = el("div", "it" + (pin ? " pin" : kw ? " kw" : ""));
-        const a = el("a", "", it.t);
-        a.href = it.l; a.target = "_blank"; a.rel = "noopener";
-        if (it.n >= 7) { const nb = el("span", "nb", it.n); nb.title = "alertado pelo robô (nota)"; a.append(nb); }
-        const b = el("button", "", "⧉");
-        b.title = "copiar (hora - jornal - título + link)";
-        b.onclick = () => navigator.clipboard.writeText(`${hora(it.p)} - ${nome} - ${it.t}\n\n${it.l}`)
-                                    .then(() => { b.textContent = "✓"; });
-        const marca = el("span", "", (kw || pin) && novosPainel.has(it.l) ? "🔴" : "");
-        marca.title = "nova desde a última atualização";
-        c.append(marca, celHora(it.p), a, b);
-        bloco.append(c);
-      }
-      if (itens.length > 8) {
-        const m = el("div", "mais", abertosMais.has(nome) ? "menos" : `+ ${itens.length - 8}`);
-        m.onclick = () => { abertosMais.has(nome) ? abertosMais.delete(nome) : abertosMais.add(nome); desenharPainel(); };
-        bloco.append(m);
-      }
-    }
-    box.append(bloco);
+  let dia = "";
+  for (const it of itens) {
+    if (diaDe(it.p) !== dia) { dia = diaDe(it.p); box.append(el("div", "dia", dia)); }
+    const c = el("div", "lin2" + (alertados.has(it.l) ? " al" : ""));
+    if (alertados.has(it.l)) c.title = `alertado pelo robô (nota ${it.n})`;
+    const a = el("a", "", it.t);
+    a.href = it.l; a.target = "_blank"; a.rel = "noopener";
+    const b = el("button", "", "⧉");
+    b.title = "copiar (hora - jornal - manchete + link)";
+    b.onclick = () => navigator.clipboard.writeText(`${hora(it.p)} - ${it.f} - ${it.t}\n\n${it.l}`).then(() => { b.textContent = "✓"; });
+    c.append(el("span", "h", hora(it.p)), el("span", "f", it.f), a, b);
+    box.append(c);
   }
 }
 
 async function carregar() {
   try {
     const d = await buscar();
-    if (d.painel) {
-      // 🔴 como no Painel: matéria com palavra-chave que apareceu com a página aberta; fica 10 min
-      const agora = Date.now();
-      for (const i of Object.values(d.painel).flat())
-        if (!primeiroVisto.has(i.l)) primeiroVisto.set(i.l, painelDados ? agora : 0);
-      novosPainel = new Set([...primeiroVisto].filter(([, t]) => agora - t < 10 * 60000).map(([l]) => l));
-      painelDados = d.painel;
-    }
-    desenharPainel();
-    const novos = d.alertas.filter(a => !vistos.has(a.id));
     ultimo = d;
+    if (d.painel) painelDados = d.painel;
+    montarFiltro(new Set([...Object.keys(painelDados || {}), ...d.alertas.map(a => a.fonte)]));
+    const novos = d.alertas.filter(a => !vistos.has(a.id) && mostra(a.fonte));
     desenhar(d);
+    desenharPainel();
     if (!primeira && novos.length && Notification.permission === "granted") {
       for (const a of novos.slice(0, 5)) {
         const n = new Notification(`${a.nota} - ${a.fonte}`, { body: a.titulo, tag: "alerta" + a.id });
@@ -315,7 +247,7 @@ aplicarModo(localStorage.getItem("modo") !== "detalhado");
 btModo.onclick = () => {
   const c = !raiz.classList.contains("compacto");
   aplicarModo(c); localStorage.setItem("modo", c ? "compacto" : "detalhado");
-  if (ultimo) desenhar(ultimo);
+  redesenhar();
 };
 
 // tela: selecionadas (alertas do robô) ou todas (últimas de cada jornal); fica salva no navegador
@@ -323,11 +255,10 @@ const btTela = document.getElementById("tela");
 function aplicarTela(todas) {
   raiz.classList.toggle("todas", todas);
   btTela.textContent = todas ? "Selecionadas" : "Todas as notícias";
-  document.getElementById("titulo").textContent = todas ? "Últimas de cada jornal" : "Notícias que mexem preço";
+  document.getElementById("titulo").textContent = todas ? "Todas as notícias" : "Notícias que mexem preço";
 }
 aplicarTela(localStorage.getItem("tela") === "todas");
 btTela.onclick = () => { const t = !raiz.classList.contains("todas"); aplicarTela(t); localStorage.setItem("tela", t ? "todas" : "sel"); };
-montarPins();
 
 const bt = document.getElementById("notif");
 if (!("Notification" in window) || Notification.permission === "granted") bt.style.display = "none";
