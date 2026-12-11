@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 08:30",
+"atualizado": "11/12 08:36",
 "alertas": [
+{
+"id": 618,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "LCIs e LCAs terão rendimentos tributados a partir do ano que vem. O que muda para o investidor?",
+"link": "https://cbn.globo.com/podcasts/cbn-dinheiro-marcelo-dagosto/analise/2026/12/11/lcis-e-lcas-terao-rendimentos-tributados-a-partir-do-ano-que-vem-o-que-muda-para-o-investidor.ghtml",
+"sub": "Resposta: A mudança principal é que diminuiu a quantidade de títulos isentos. As LCIs e as LCAs emitidas a partir do ano que vem deixam de ser isentas do Imposto de Renda e os rendimentos vão ser tributados em 5%. Ainda é uma vantagem, porque é menos do que as aplicações em títulos do Tesouro, CDB,",
+"hora": "11/12 08:34"
+},
 {
 "id": 617,
 "nota": 7,
