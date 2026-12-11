@@ -1,15 +1,6 @@
 {
-"atualizado": "11/12 14:07",
+"atualizado": "11/12 14:09",
 "alertas": [
-{
-"id": 708,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Câmara aprova em 2º turno PEC do ajuste fiscal e derruba travas a financiamento empresarial",
-"link": "https://www.estadao.com.br/economia/camara-pec-ajuste-fiscal-derruba-travas-financiamento-empresarial/",
-"sub": "Manchete atualizada (antes: “Câmara conclui votação da PEC do ajuste fiscal e libera doações de empresas a campanhas”).",
-"hora": "11/12 14:07"
-},
 {
 "id": 707,
 "nota": 7,
@@ -5121,15 +5112,6 @@
 "link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/09/governo-vai-prorrogar-desoneracao-da-gasolina-ate-31-de-dezembro.htm",
 "sub": "O governo vai prorrogar até 31 de dezembro a desoneração dos tributos federais sobre a gasolina, segundo apurou a coluna. A redução a zero dos tributos federais valeria somente até esta quarta-feira (9), mas será estendida até o fim deste ano, de acordo com uma fonte.",
 "hora": "09/12 14:15"
-},
-{
-"id": 38,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Comissão do Senado aprova reduzir alíquota da CBS para 10,5%",
-"link": "https://valor.globo.com/politica/noticia/2026/12/09/comissao-do-senado-aprova-aliquota-de-105percent-da-cbs-sem-alterar-meta-de-arrecadacao.ghtml",
-"sub": "Manchete atualizada (antes: “Comissão do Senado aprova alíquota de 10,5% da CBS sem alterar meta de arrecadação”). A Comissão de Assuntos Econômicos (CAE) do Senado aprovou nesta quarta-feira (9), em votação simbólica, a fixação da alíquota de referência da Contribuição sobre Bens e Serviços (CBS) e",
-"hora": "09/12 14:09"
 },
 {
 "id": 40,
