@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 23:38",
+"atualizado": "10/12 23:44",
 "alertas": [
+{
+"id": 569,
+"nota": 9,
+"fonte": "Valor",
+"titulo": "Por 356 votos a favor e 116 contra, Câmara aprova em primeiro turno PEC do ajuste fiscal",
+"link": "https://valor.globo.com/politica/noticia/2026/12/10/por-356-votos-a-favor-e-116-contra-cmara-aprova-em-primeiro-turno-pec-do-ajuste-fiscal.ghtml",
+"sub": "A Câmara dos Deputados aprovou em primeiro turno, na noite desta quinta-feira (10), a proposta de emenda à Constituição (PEC) que contempla a segunda etapa do ajuste fiscal proposto pelo governo federal. Foram 356 votos a favor e 116 contra. Mais cedo, os senadores aprovaram a matéria por 66 votos a",
+"hora": "10/12 23:38"
+},
 {
 "id": 563,
 "nota": 8,
