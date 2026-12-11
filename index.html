@@ -65,6 +65,12 @@
   #filtro button.on { background: #12263f; color: #fff; border-color: #12263f; }
   .escuro #filtro button.on { background: #3a5f8f; border-color: #3a5f8f; }
   #filtro button.off { opacity: .55; text-decoration: line-through; }
+  #falhas { margin-left: auto; color: var(--dia); }
+  /* mesmo fato em outros veículos (11/12/2026): não notificou; abre embaixo do alerta */
+  .mv { font-size: 12px; color: var(--link); cursor: pointer; margin-left: 6px; white-space: nowrap; }
+  .outros { padding: 2px 0 6px 186px; font-size: 13px; border-bottom: 1px solid var(--botao-borda); }
+  .outros div { padding: 1px 0; } .outros a { color: var(--sub); text-decoration: none; }
+  .outros a:hover { text-decoration: underline; } .outros span { color: var(--dia); font-size: 12px; margin-right: 6px; }
 </style>
 </head>
 <body>
@@ -85,6 +91,18 @@
 const vistos = new Set(JSON.parse(localStorage.getItem("vistos") || "[]"));
 let primeira = true, ultimo = null;
 const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+
+const abertos = new Set();  // alertas com a lista "+N veículos" aberta
+function listaOutros(outros) {
+  const box = el("div", "outros");
+  for (const o of outros) {
+    const d = el("div"), x = el("a", "", o.t);
+    x.href = o.l; x.target = "_blank"; x.rel = "noopener";
+    d.append(el("span", "", o.f), x);
+    box.append(d);
+  }
+  return box;
+}
 
 function texto(a) {  // mesmo formato do Telegram, para copiar para WhatsApp/Bloomberg
   return `${a.nota} - ${a.hora.slice(6)} - ${a.fonte} - ${a.titulo}` + (a.sub ? `\n\n${a.sub}` : "") + `\n\n${a.link}`;
@@ -107,8 +125,18 @@ function desenhar(d) {
       const b = el("button", "", "⧉");
       b.title = "copiar no formato do Telegram";
       b.onclick = () => navigator.clipboard.writeText(texto(a)).then(() => { b.textContent = "✓"; });
-      c.append(el("span", "h", a.hora.slice(6)), el("span", `n n${a.nota}`, a.nota), el("span", "f", a.fonte), t, b);
+      const tit = el("span", "", null);
+      tit.append(t);
+      const outros = (a.outros || []).filter(o => mostra(o.f));
+      if (outros.length) {
+        const mv = el("span", "mv", `+${outros.length} veículo${outros.length > 1 ? "s" : ""}`);
+        mv.title = "o mesmo fato em outros veículos (não notificou)";
+        mv.onclick = () => { abertos.has(a.id) ? abertos.delete(a.id) : abertos.add(a.id); desenhar(ultimo); };
+        tit.append(mv);
+      }
+      c.append(el("span", "h", a.hora.slice(6)), el("span", `n n${a.nota}`, a.nota), el("span", "f", a.fonte), tit, b);
       lista.append(c);
+      if (outros.length && abertos.has(a.id)) lista.append(listaOutros(outros));
       continue;
     }
     const c = el("div", `a n${a.nota}` + novo);
@@ -118,6 +146,13 @@ function desenhar(d) {
     t.append(link);
     c.append(t);
     if (a.sub) c.append(el("div", "s", a.sub));
+    const outrosD = (a.outros || []).filter(o => mostra(o.f));
+    if (outrosD.length) {
+      const s = el("div", "s", "Também em: ");
+      outrosD.forEach((o, k) => { const x = el("a", "", o.f); x.href = o.l; x.target = "_blank"; x.title = o.t;
+                                  s.append(...(k ? [", ", x] : [x])); });
+      c.append(s);
+    }
     const l = el("div", "l", a.link + " ");
     const b = el("button", "", "copiar");
     b.onclick = () => navigator.clipboard.writeText(texto(a)).then(() => { b.textContent = "copiado"; });
@@ -175,7 +210,8 @@ function montarFiltro(fontes) {
     b.title = mostra(n) ? "clique para esconder" : "clique para mostrar";
     b.onclick = () => { mostra(n) ? ocultos.add(n) : ocultos.delete(n); salvar(); };
     return b;
-  }), todos, nenhum);
+  }), todos, nenhum, el("span", "", ""));
+  const fx = el("span", "", ""); fx.id = "falhas"; box.lastChild.replaceWith(fx);
 }
 
 // ---- tela "Todas": tudo o que o robô leu nas últimas horas, do mais novo para o mais velho ----
@@ -211,6 +247,8 @@ async function carregar() {
     const d = await buscar();
     ultimo = d;
     if (d.painel) painelDados = d.painel;
+    // 11/12/2026: avisa se o robô parou de gravar e mostra fontes com falha na última hora
+    const parado = d.ts ? (Date.now() / 1000 - d.ts) / 60 : 0;
     montarFiltro(new Set([...Object.keys(painelDados || {}), ...d.alertas.map(a => a.fonte)]));
     const novos = d.alertas.filter(a => !vistos.has(a.id) && mostra(a.fonte));
     desenhar(d);
@@ -225,7 +263,13 @@ async function carregar() {
     d.alertas.forEach(a => vistos.add(a.id));
     localStorage.setItem("vistos", JSON.stringify([...vistos].slice(-500)));
     primeira = false;
-    document.getElementById("aviso").style.display = "none";
+    const av = document.getElementById("aviso");
+    av.textContent = parado > 10 ? `⚠️ O robô não atualiza há ${Math.round(parado)} min (último: ${d.atualizado}).` : "";
+    av.style.display = parado > 10 ? "block" : "none";
+    const f = Object.entries((d.saude || {}).fontes || {}).filter(([, n]) => n >= 5).map(([n]) => n);
+    const fx = document.getElementById("falhas");
+    if (fx) fx.textContent = (f.length ? `fontes com falha na última hora: ${f.join(", ")}` : "") +
+      ((d.saude || {}).classificacao ? " · Gemini falhando" : "");
   } catch (e) {
     const av = document.getElementById("aviso");
     av.textContent = "Não consegui ler os alertas agora; tento de novo em 1 minuto.";
