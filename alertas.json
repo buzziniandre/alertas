@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 10:36",
+"atualizado": "11/12 10:40",
 "alertas": [
+{
+"id": 634,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Apesar da desidratação, pacote fiscal inclui Judiciário e Legislativo na trava de aumento de despesas e proíbe criar gasto sem receita",
+"link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/11/apesar-da-desidratacao-pacote-fiscal-inclui-judiciario-e-legislativo-na-trava-de-aumento-de-despesas-e-proibe-criar-gasto-sem-receita.ghtml",
+"sub": "Apesar da desidratação de parte das medidas fiscais, o pacote fiscal trouxe avanços importantes para conter o crescimento das despesas públicas. A proposta de emenda à Constituição (PEC), que deve ter sua votação encerrada nesta sexta-feira (11) na Câmara dos Deputados, inclui os poderes Judiciário",
+"hora": "11/12 10:38"
+},
 {
 "id": 633,
 "nota": 7,
