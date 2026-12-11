@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 18:39",
+"atualizado": "11/12 18:41",
 "alertas": [
 {
 "id": 753,
@@ -9,7 +9,13 @@
 "link": "https://economia.uol.com.br/noticias/redacao/2026/12/11/governo-e-banco-central-aumentam-teto-de-credito-de-estados-para-r-326-bi.ghtm",
 "sub": "Conselho Monetário Nacional (CMN) aprovou nesta sexta-feira (11) a ampliação de R$ 1 bilhão no limite global de crédito para estados, Distrito Federal e municípios em 2026. A medida emergencial elev...",
 "hora": "11/12 18:36",
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "CMN amplia limite de crédito para Estados e municípios em R$ 1 bi",
+"l": "https://www.poder360.com.br/poder-economia/cmn-amplia-limite-de-credito-para-estados-e-municipios-em-r-1-bi/"
+}
+]
 },
 {
 "id": 752,
@@ -5506,16 +5512,6 @@
 "link": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/09/pl-fiscal-estabelecemos-5-de-ir-sobre-lcis-cris-lcas-e-cras-diz-cajado.htm",
 "sub": "O deputado federal Cláudio Cajado (PP-BA), relator do projeto de lei do ajuste fiscal, acrescentou no texto a cobrança de 5% de Imposto de Renda sobre os rendimentos de quatro títulos atualmente isentos para as pessoas físicas: Letra de Crédito Imobiliário (LCI), Certificado de Recebíveis Imobiliári",
 "hora": "09/12 18:34",
-"outros": []
-},
-{
-"id": 127,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Relator inclui 'jabuti' que libera cigarros eletrônicos em projeto de ajuste fiscal na Câmara",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/relator-inclui-jabuti-que-libera-cigarros-eletronicos-em-projeto-de-ajuste-fiscal-na-camara.ghtml",
-"sub": "O deputado Claudio Cajado (PP-BA), relator de um projeto do pacote de ajuste fiscal do governo na Câmara, incluiu em seu parecer um dispositivo que libera o comércio de cigarros eletrônicos, conhecidos como vapes, no país. O parlamentar propõe que seja cobrado imposto sobre a venda do produto. A pro",
-"hora": "09/12 18:33",
 "outros": []
 }
 ]
