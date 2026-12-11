@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 10:13",
+"atualizado": "11/12 10:15",
 "alertas": [
 {
 "id": 627,
@@ -8,6 +8,15 @@
 "titulo": "Ajuste fiscal: Câmara vota destaques da PEC do corte de gastos nesta sexta-feira",
 "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
 "sub": "Manchete atualizada (antes: “Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto que taxa big techs também”). Ajuste fiscal: Câmara vota destaques da PEC do corte de gastos nesta sexta-feira Deputados aprovaram a proposta em 1º turno na noite de quinta-feira. Foram 356 votos a f",
+"hora": "11/12 10:08"
+},
+{
+"id": 629,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "IPCA de dezembro não pode passar de 0,03% para inflação ficar no teto da meta em 2026",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/11/ipca-de-dezembro-nao-pode-passar-de-003percent-para-inflacao-ficar-no-teto-da-meta-em-2026.ghtml",
+"sub": "Pelos cálculos do Instituto Brasileiro de Geografia e Estatística (IBGE), o Índice de Preços ao Consumidor Amplo (IPCA) de dezembro precisa subir no máximo 0,03% para que o índice encerre o ano no teto da meta de inflação de 2026, de 4,5%. Ao longo deste ano, houve apenas duas taxas abaixo desse pat",
 "hora": "11/12 10:08"
 },
 {
