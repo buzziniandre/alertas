@@ -1,6 +1,24 @@
 {
-"atualizado": "11/12 16:56",
+"atualizado": "11/12 17:01",
 "alertas": [
+{
+"id": 735,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Caixa estima necessidade de aporte de cerca de R$ 30 bilhões para federalizar BRB",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/11/caixa-estima-necessidade-de-aporte-de-cerca-de-r-30-bilhoes-para-federalizar-brb.ghtml",
+"sub": "Com base em um levantamento prévio sobre os resultados do Banco de Brasília (BRB), a Caixa estima a necessidade de um aporte em torno de R$ 30 bilhões para incorporar a instituição financeira controlada pelo governo do Distrito Federal, segundo pessoas com conhecimento no assunto. Desse total, R$ 10",
+"hora": "11/12 16:53"
+},
+{
+"id": 734,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Lula recebe Kassab para discutir nomeações do PSD na Esplanada; dirigente deve assumir Cidades",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/11/lula-recebe-kassab-para-discutir-nomeacoes-do-psd-na-esplanada-dirigente-deve-assumir-cidades.ghtml",
+"sub": "O presidente do PSD, Gilberto Kassab (SP) e parlamentares da sigla se reúnem nesta tarde com o presidente Luiz Inácio Lula da Silva (PT) para discutir o espaço do partido na Esplanada petista a partir do próximo ano. O próprio Kassab é dado como certo por políticos que acompanham as conversas para c",
+"hora": "11/12 16:52"
+},
 {
 "id": 733,
 "nota": 8,
