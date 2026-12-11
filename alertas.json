@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 13:57",
+"atualizado": "11/12 14:05",
 "alertas": [
+{
+"id": 706,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Motta manobra para liberar doações de empresas e manda PEC à promulgação mesmo após Câmara alterá-la",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/motta-manobra-para-liberar-doacoes-de-empresas-e-manda-pec-a-promulgacao-mesmo-apos-camara-altera-la.shtml",
+"sub": "O presidente da Câmara dos Deputados , Hugo Motta (Republicanos-PB), fez uma manobra legislativa e enviou à promulgação a PEC (Proposta de Emenda à Constituição ) do novo ajuste fiscal enviada pelo governo com a volta do financiamento empresarial de campanhas eleitorais. Leia mais (12/11/2026 - 13h5",
+"hora": "11/12 13:58"
+},
 {
 "id": 705,
 "nota": 7,
