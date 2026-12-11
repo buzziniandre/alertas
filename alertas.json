@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 11:44",
+"atualizado": "11/12 11:46",
 "alertas": [
+{
+"id": 656,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Brasil lidera oposição a propostas de Trump sobre energia e comércio e acirra disputa econômica com os EUA no G20",
+"link": "https://g1.globo.com/economia/noticia/2026/12/11/brasil-g20-eua.ghtml",
+"sub": "Manchete atualizada (antes: “Brasil lidera reação contra propostas econômicas dos EUA e amplia impasse no G20”). 'O povo disse: o futuro do Brasil pertence a nós', diz Lula citando Trump e big techs Brasil e Estados Unidos caminham para um novo confronto na cúpula do G20, que será realizada na próxi",
+"hora": "11/12 11:46"
+},
 {
 "id": 655,
 "nota": 7,
@@ -125,15 +134,6 @@
 "titulo": "O favorito para ocupar o Ministério da Justiça",
 "link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-favorito-para-ocupar-o-ministerio-da-justica.ghtml",
 "sub": "Coordenador-geral do Prerrogativas, filiado ao PT desde os 16 anos e bastante próximo de Lula, Marco Aurélio de Carvalho, avançou várias casas para ser nomeado ministro da Justiça. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "11/12 11:24"
-},
-{
-"id": 649,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Brasil lidera reação contra propostas econômicas dos EUA e amplia impasse no G20",
-"link": "https://g1.globo.com/economia/noticia/2026/12/11/brasil-g20-eua.ghtml",
-"sub": "'O povo disse: o futuro do Brasil pertence a nós', diz Lula citando Trump e big techs Brasil e Estados Unidos caminham para um novo confronto na cúpula do G20, que será realizada na próxima semana, em Miami, nos Estados Unidos. As divergências entre os dois países aumentam o risco de que o encontro",
 "hora": "11/12 11:24"
 },
 {
