@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 12:57",
+"atualizado": "11/12 12:59",
 "alertas": [
 {
 "id": 679,
@@ -8,6 +8,15 @@
 "titulo": "Câmara aprova pacote fiscal e libera doações de empresas a campanhas",
 "link": "https://www.poder360.com.br/poder-congresso/camara-aprova-pacote-fiscal-e-libera-doacoes-de-empresas-a-campanhas/",
 "sub": "PEC corta 10% das emendas e 30% do fundo eleitoral se a dívida crescer em relação ao PIB e poupa repasses a Estados e municípios",
+"hora": "11/12 12:56"
+},
+{
+"id": 680,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Câmara aprova texto-base da PEC do ajuste fiscal em 2º turno",
+"link": "https://www.metropoles.com/brasil/camara-aprova-pec-do-ajuste-fiscal",
+"sub": "Proposta estabelece gatilhos para conter despesas públicas, reduz recursos para emendas e prevê mudanças em benefícios fiscais e precatórios",
 "hora": "11/12 12:56"
 },
 {
