@@ -1,6 +1,26 @@
 {
-"atualizado": "11/12 20:10",
+"atualizado": "11/12 20:12",
 "alertas": [
+{
+"id": 765,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Lula convida Kassab para o Ministério das Cidades e acerta espaço do MDB e PSD no governo",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/lula-sinaliza-a-mdb-aceitar-isnaldo-renan-filho-e-jader-filho-como-ministros-mas-diz-que-so-anuncia-apos-g20.shtml",
+"sub": "Manchete atualizada (antes: “Lula sinaliza a MDB aceitar Isnaldo para articulação política e se reúne com Kassab, mas prevê anúncios após G20”). O presidente Lula ( PT ) convidou o ex-prefeito e presidente do PSD , Gilberto Kassab , para chefiar o Ministério das Cidades em seu quarto mandato. Ainda ",
+"hora": "11/12 20:12",
+"outros": []
+},
+{
+"id": 764,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Lula monta 'cozinha' do Planalto, MDB volta ao núcleo do governo e Kassab fica com Cidades",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/11/lula-monta-cozinha-do-planalto-mdb-volta-ao-nucleo-do-governo-e-kassab-fica-com-cidades.htm",
+"sub": "presidente Luiz Inácio Lula da Silva terminou de montar a \"cozinha\" do Palácio do Planalto, como ficou conhecido o núcleo de ministros com assento na sede do governo, e também definiu a cota do Cent...",
+"hora": "11/12 20:04",
+"outros": []
+},
 {
 "id": 763,
 "nota": 8,
@@ -89,16 +109,6 @@
 "link": "https://www1.folha.uol.com.br/colunas/adriana-fernandes/2026/12/marinho-faz-movimento-politico-com-a-pec-do-ajuste-de-olho-na-presidencia-do-senado.shtml",
 "sub": "A tentativa de drible para antecipar receitas futuras com a venda de petróleo do pré-sal e direcionar o dinheiro para um fundo de investimentos fora do Orçamento e das regras fiscais quase pôs a pique a credibilidade do pacote de ajuste fiscal do governo Lula . Leia mais (12/11/2026 - 19h00)",
 "hora": "11/12 19:00",
-"outros": []
-},
-{
-"id": 754,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Lula sinaliza a MDB aceitar Isnaldo para articulação política e se reúne com Kassab, mas prevê anúncios após G20",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/lula-sinaliza-a-mdb-aceitar-isnaldo-renan-filho-e-jader-filho-como-ministros-mas-diz-que-so-anuncia-apos-g20.shtml",
-"sub": "Manchete atualizada (antes: “Lula sinaliza a MDB aceitar Isnaldo, Renan Filho e Jader Filho como ministros, mas diz que só anuncia após G20”). O presidente Lula ( PT ) indicou a líderes do MDB ter aceitado o nome do deputado Isnaldo Bulhões (AL) para assumir o ministério das Relações Institucionais,",
-"hora": "11/12 18:50",
 "outros": []
 },
 {
@@ -5137,16 +5147,6 @@
 "link": "https://valor.globo.com/politica/noticia/2026/12/09/novo-acordo-faz-corte-das-emendas-parlamentares-na-pec-cair-para-r-57-bilhoes-dizem-fontes.ghtml",
 "sub": "Manchete atualizada (antes: “Novo acordo faz corte das emendas parlamentares na PEC cair para R$ 5,7 bilhões, dizem fontes”). Um novo acordo para o avanço da proposta de emenda à Constituição (PEC) do ajuste fiscal no Senado prevê uma queda do corte das emendas parlamentares de 30% para 10%, o que r",
 "hora": "09/12 20:17",
-"outros": []
-},
-{
-"id": 184,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Ajuste fiscal: relator propõe liberar cigarros eletrônicos, mas recua",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/ajuste-fiscal-relator-propoe-liberar-vapes-e-arrecadar-ate-r-13-7-bi",
-"sub": "Manchete atualizada (antes: “Ajuste fiscal: relator propõe liberar vapes e arrecadar até R$ 13,7 bi”). Cláudio Cajado havia incluído medida para compensar a retirada da taxação do agro; novo texto limita aval para itens voltados à exportação",
-"hora": "09/12 20:12",
 "outros": []
 },
 {
