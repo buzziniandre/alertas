@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 06:11",
+"atualizado": "11/12 06:15",
 "alertas": [
+{
+"id": 602,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Saiba quais ações estão na pauta do Congresso nesta 6ª feira",
+"link": "https://www.poder360.com.br/poder-congresso/saiba-quais-acoes-estao-na-pauta-do-congresso-nesta-6a-feira/",
+"sub": "Deputados votam em 2º turno a PEC do ajuste fiscal; relatório do Orçamento de 2027 tem de ser publicado",
+"hora": "11/12 06:15"
+},
 {
 "id": 601,
 "nota": 8,
