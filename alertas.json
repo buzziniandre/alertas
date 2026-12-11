@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 04:11",
+"atualizado": "11/12 04:37",
 "alertas": [
+{
+"id": 582,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Favorito para a articulação política de Lula reforça negociação para liberação total de doação de empresas a campanhas",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/11/favorito-para-a-articulacao-politica-de-lula-reforca-negociacao-para-liberacao-total-de-doacao-de-empresas-a-campanhas.ghtml",
+"sub": "Líder do MDB na Câmara e favorito para assumir a articulação política no próximo mandato de Luiz Inácio Lula da Silva, Isnaldo Bulhões (AL) reforçou na quinta-feira a articulação do Centrão para alterar a PEC do ajuste fiscal e aprovar uma liberação total do financiamento de campanha por empresas. A",
+"hora": "11/12 04:30"
+},
 {
 "id": 581,
 "nota": 7,
