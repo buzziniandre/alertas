@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 10:20",
+"atualizado": "11/12 10:22",
 "alertas": [
+{
+"id": 631,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "A conversa de Alexandre Silveira com Lula sobre sua situação no Lula 4",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/a-conversa-de-lula-com-alexandre-silveira-sobre-sua-situacao-no-lula-4.ghtml",
+"sub": "Escanteado do Ministério de Minas e Energia a partir de 5 de janeiro, Alexandre Silveira foi chamado para conversar com Lula no domingo. Um dia antes, Lula anuncia um grupo expressivo de ministros do quarto mandato. Entre eles, Rui Costa, que será confirmado oficialmente como sucessor de Silveira. M",
+"hora": "11/12 10:18"
+},
 {
 "id": 630,
 "nota": 7,
