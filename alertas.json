@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 11:58",
+"atualizado": "11/12 12:01",
 "alertas": [
 {
 "id": 658,
@@ -8,6 +8,15 @@
 "titulo": "Com futuro incerto, Silveira falta a evento no MME",
 "link": "https://www.poder360.com.br/poder-governo/com-futuro-incerto-silveira-falta-a-evento-no-mme/",
 "sub": "Ministro está desde o dia 2 de dezembro sem participar de um compromisso público no Brasil; Rui Costa deve assumir o cargo",
+"hora": "11/12 11:57"
+},
+{
+"id": 659,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Diretora do Fundo Nacional de Segurança diz que novo ministério trará mais projeção e recursos para o órgão",
+"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/diretora-do-fundo-nacional-de-seguranca-diz-que-novo-ministerio-trara-mais-projecao-e-recursos-para-o-orgao.shtml",
+"sub": "Diretora do Fundo Nacional de Segurança Pública, Camila Pintarelli diz que a criação de um ministério específico para a área, a ser chefiado por Geraldo Alckmin, dará mais projeção ao tema e pode ajudar no aumento do orçamento para o aparelhamento das polícias em todo o país. Leia mais (12/11/2026 -",
 "hora": "11/12 11:57"
 },
 {
@@ -5094,15 +5103,6 @@
 "link": "https://www.metropoles.com/colunas/milena-teixeira/paulo-pimenta-entra-no-pareo-pela-previdencia-no-lula-4",
 "sub": "Ex-ministro da Secom, deputado Paulo Pimenta é um dos nomes cotados para assumir ministério no Lula 4",
 "hora": "09/12 12:00"
-},
-{
-"id": 6,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "FMI cobra ajuste fiscal mais ambicioso do Brasil e faz alerta sobre dívida",
-"link": "https://veja.abril.com.br/economia/fmi-cobra-ajuste-fiscal-mais-ambicioso-do-brasil-e-faz-alerta-sobre-divida/",
-"sub": "Organismo afirma que o elevado custo dos juros tem comprometido os investimentos produtivos no país",
-"hora": "09/12 11:52"
 }
 ]
 }
