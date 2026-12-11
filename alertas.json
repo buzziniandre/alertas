@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 00:10",
+"atualizado": "11/12 00:13",
 "alertas": [
+{
+"id": 575,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Câmara aprova PL que taxa big techs e bancos e o envia à sanção de Lula",
+"link": "https://www.metropoles.com/brasil/camara-aprova-pl-que-taxa-big-techs-e-bancos",
+"sub": "Manchete atualizada (antes: “Câmara aprova PL que taxa big techs e bancos em 2ª fase de ajuste fiscal”). Em vitória para o governo, Congresso conclui votação do projeto de lei do ajuste fiscal; estimativa inicial era arrecadar R$ 18 bi em 2027",
+"hora": "11/12 00:12"
+},
 {
 "id": 574,
 "nota": 8,
@@ -18,15 +27,6 @@
 "link": "https://g1.globo.com/politica/noticia/2026/12/11/apos-mudancas-no-senado-camara-aprova-texto-base-do-projeto-taxacao-das-big-techs-com-receita-de-r-18-bilhoes-para-o-governo.ghtml",
 "sub": "Relator no Senado do projeto que taxa big techs faz ajustes no texto A Câmara dos Deputados aprovou nesta quinta-feira (10) o texto-base do projeto de lei que cria uma taxa para as grandes empresas de tecnologia, as chamadas big techs. Com a versão atual do texto, o governo terá uma arrecadação de R",
 "hora": "11/12 00:09"
-},
-{
-"id": 572,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Câmara aprova PL que taxa big techs e bancos em 2ª fase de ajuste fiscal",
-"link": "https://www.metropoles.com/brasil/camara-aprova-pl-que-taxa-big-techs-e-bancos",
-"sub": "Em vitória para o governo, Congresso conclui votação do projeto de lei do ajuste fiscal; estimativa inicial era arrecadar R$ 18 bi em 2027",
-"hora": "11/12 00:06"
 },
 {
 "id": 566,
