@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 23:19",
+"atualizado": "10/12 23:28",
 "alertas": [
+{
+"id": 559,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Mudanças no Congresso reduzem impacto do pacote fiscal em R$ 8 bilhões em 2027, diz Moretti",
+"link": "https://valor.globo.com/politica/noticia/2026/12/10/mudancas-no-congresso-reduzem-impacto-do-pacote-fiscal-em-r-8-bilhoes-em-2027-diz-moretti.ghtml",
+"sub": "O ministro do Planejamento e Orçamento, Bruno Moretti, afirmou que as mudanças promovidas pelo Congresso reduziram em cerca de R$ 8 bilhões o impacto estimado do pacote fiscal em 2027, inicialmente calculado em R$ 100 bilhões. A perda se concentrou nas medidas de contenção de despesas previstas na p",
+"hora": "10/12 23:24"
+},
 {
 "id": 558,
 "nota": 8,
