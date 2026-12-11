@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 16:22",
+"atualizado": "11/12 16:24",
 "alertas": [
+{
+"id": 731,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Lula se reúne com Centrão e avisa que só anunciará ministérios após G20",
+"link": "https://www.metropoles.com/colunas/gustavo-zucchi/lula-se-reune-com-centrao-e-avisa-que-so-anunciara-ministerios-apos-g20",
+"sub": "Lula recebeu líderes do MDB e avisou que só baterá o martelo sobre indicações do Centrão quando voltar da reunião do G20 nos Estados Unidos",
+"hora": "11/12 16:23"
+},
 {
 "id": 730,
 "nota": 7,
@@ -5085,15 +5094,6 @@
 "link": "https://valor.globo.com/financas/noticia/2026/12/09/com-iof-refinanciamento-de-r-81-bi-em-cris-e-cras-pode-ficar-mais-caro-diz-estudo.ghtml",
 "sub": "A cobrança de Imposto sobre Operações Financeiras (IOF) sobre títulos hoje isentos de Imposto de Renda (IR) para pessoas físicas pode elevar o custo de refinanciamento das empresas. Somente em certificados de recebíveis imobiliários (CRIs) e do agronegócio (CRAs), são cerca de R$ 81 bilhões que venc",
 "hora": "09/12 16:20"
-},
-{
-"id": 66,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Ministro da Secretaria-Geral, Boulos defende mudar meta de inflação e mandato múltiplo para o Banco Central",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/ministro-da-secretaria-geral-boulos-defende-mudar-meta-de-inflacao-e-mandato-multiplo-para-o-banco-central.ghtml",
-"sub": "O ministro da Secretaria-Geral da Presidência, Guilherme Boulos, defendeu nesta quarta-feira mudanças na meta de inflação e na atuação do Banco Central (BC), de modo a dar maior peso à geração de empregos nas decisões da autoridade monetária. Para o ministro, as duas medidas seriam necessárias para",
-"hora": "09/12 16:18"
 },
 {
 "id": 67,
