@@ -1,6 +1,16 @@
 {
-"atualizado": "11/12 20:52",
+"atualizado": "11/12 20:55",
 "alertas": [
+{
+"id": 771,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Republicanos indica deputado Murilo Galdino ao Ministério da Pesca",
+"link": "https://www.estadao.com.br/economia/republicanos-indica-deputado-murilo-galdino-ao-ministerio-da-pesca/",
+"sub": "Republicanos indica Murilo Galdino para o Ministério da Pesca, avançando na composição ministerial.",
+"hora": "11/12 20:53",
+"outros": []
+},
 {
 "id": 770,
 "nota": 9,
