@@ -1,6 +1,24 @@
 {
-"atualizado": "11/12 10:40",
+"atualizado": "11/12 10:49",
 "alertas": [
+{
+"id": 635,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Lula deve anunciar ministérios do Centrão na próxima semana",
+"link": "https://www.cnnbrasil.com.br/blogs/taina-falcao/politica/lula-deve-anunciar-ministerios-do-centrao-na-proxima-semana/",
+"sub": "Anúncio de ministérios do Centrão previsto para a próxima semana avança na montagem da base.",
+"hora": "11/12 10:49"
+},
+{
+"id": 636,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Câmara retoma votação da PEC do ajuste fiscal; acompanhe ao vivo",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/camara-retoma-votacao-da-pec-do-ajuste-fiscal-acompanhe-ao-vivo.shtml",
+"sub": "A Câmara dos Deputados retomou a votação da PEC (proposta de emenda à Constituição) de ajuste fiscal do governo Lula (PT) na manhã desta sexta-feira (11). Os deputados ainda precisam votar o texto-base em segundo turno e também os destaques que podem alterar a proposta. Leia mais (12/11/2026 - 10h43",
+"hora": "11/12 10:43"
+},
 {
 "id": 634,
 "nota": 7,
