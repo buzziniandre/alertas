@@ -1,6 +1,33 @@
 {
-"atualizado": "11/12 15:13",
+"atualizado": "11/12 15:20",
 "alertas": [
+{
+"id": 723,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Inflação sobe 0,36% em novembro com a maior alta dos alimentos em 4 anos",
+"link": "https://www.estadao.com.br/economia/inflacao-ipca-ibge-novembro-2026/",
+"sub": "Manchete atualizada (antes: “IPCA: inflação acelera em novembro e fica em 0,36%, puxada pelo preço dos alimentos”).",
+"hora": "11/12 15:20"
+},
+{
+"id": 722,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Orçamento 2027: governo quer R$ 26 bilhões de reforço para bancar programas",
+"link": "https://www.metropoles.com/brasil/orcamento-2027-governo-quer-r-26-bilhoes-de-reforco-para-bancar-programas",
+"sub": "Aporte aos programas sociais como Bolsa Família, Desenrola, Pix MEI e Pé-de-Meia Universitário estão em jogo para o orçamento do ano que vem",
+"hora": "11/12 15:15"
+},
+{
+"id": 721,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Lula recebe lideranças do PP e MDB no Alvorada para tratar de ministérios",
+"link": "https://www.estadao.com.br/politica/lula-recebe-liderancas-do-pp-e-mdb-no-alvorada-para-tratar-de-ministerios/",
+"sub": "Lula negocia cargos com PP e MDB no Alvorada, avançando na definição da base e da Esplanada.",
+"hora": "11/12 15:13"
+},
 {
 "id": 720,
 "nota": 7,
@@ -5112,15 +5139,6 @@
 "link": "https://g1.globo.com/politica/noticia/2026/12/09/relator-atende-ao-governo-e-inclui-mp-do-imposto-do-pecado-em-projeto-sobre-big-techs.ghtml",
 "sub": "O relator do projeto que cria um imposto para as big techs, deputado Claudio Cajado (PP-BA), atendeu a um pedido do governo do presidente Luiz Inácio Lula da Silva (PT) e incluiu em seu parecer as regras para cobrança do Imposto Seletivo, também conhecido como \"imposto do pecado\". Com a mudança, o g",
 "hora": "09/12 15:24"
-},
-{
-"id": 53,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Senador apresenta emenda à PEC do Ajuste Fiscal para acabar com Fundo Eleitoral",
-"link": "https://www.estadao.com.br/politica/coluna-do-estadao/senador-apresenta-emenda-a-pec-do-ajuste-fiscal-para-acabar-com-fundo-eleitoral/",
-"sub": "Senador apresenta emenda à PEC do ajuste para acabar com fundo eleitoral, afetando o debate fiscal.",
-"hora": "09/12 15:08"
 }
 ]
 }
