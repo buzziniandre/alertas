@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 22:06",
+"atualizado": "10/12 22:08",
 "alertas": [
 {
 "id": 550,
@@ -9,6 +9,15 @@
 "link": "https://www.estadao.com.br/economia/governo-ve-perda-de-r-8-bi-com-mudancas-do-pacote-fiscal-congresso-estima-desidratacao-de-r-30-bi/",
 "sub": "Estimativa de desidratação fiscal de até R$ 30 bi pelo Congresso sinaliza piora no resultado primário esperado.",
 "hora": "10/12 22:05"
+},
+{
+"id": 552,
+"nota": 8,
+"fonte": "SBT News",
+"titulo": "Governo quer votar projeto contra supersalários na próxima semana",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/governo-quer-votar-projeto-contra-supersalarios-na-proxima-semana",
+"sub": "Deputado Paulo Pimenta (PT-RS) diz que proposta será enviada ao Congresso e que governo também tenta aprovar a MP das bets antes do recesso",
+"hora": "10/12 22:04"
 },
 {
 "id": 551,
