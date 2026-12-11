@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 09:27",
+"atualizado": "11/12 09:47",
 "alertas": [
+{
+"id": 625,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "STF começa a julgar proposta para barrar 'pautas-bomba' no Congresso",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/11/stf-comeca-a-julgar-proposta-para-barrar-pautas-bomba-no-congresso.ghtm",
+"sub": "STF (Supremo Tribunal Federal) começa a julgar nesta sexta-feira (11) uma proposta do ministro Gilmar Mendes para estabelecer regras mais rígidas à aprovação de medidas com impacto nas contas públic...",
+"hora": "11/12 09:43"
+},
 {
 "id": 624,
 "nota": 7,
