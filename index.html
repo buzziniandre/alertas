@@ -44,18 +44,50 @@
   .lin button { padding: 0 4px; font-size: 12px; border: none; background: none; opacity: .5; }
   .lin button:hover { opacity: 1; }
   .compacto .dia { margin: 10px 0 2px; }
+  /* tela "Todas" (11/12/2026): o Painel de notícias, últimas de cada jornal sem seleção */
+  #painel { display: none; max-width: 1500px; margin: 0 auto; padding: 8px 12px; columns: 2 460px; column-gap: 18px; }
+  .todas #painel { display: block; } .todas #lista { display: none; } .todas #modo { display: none; }
+  #pins { display: none; padding: 6px 16px; gap: 6px; align-items: center; flex-wrap: wrap; font-size: 13px;
+          background: var(--cartao); border-bottom: 1px solid var(--botao-borda); }
+  .todas #pins { display: flex; }
+  #pins input { font: inherit; padding: 2px 6px; border: 1px solid var(--botao-borda); border-radius: 4px;
+                background: var(--fundo); color: var(--texto); width: 160px; }
+  .chip { background: #0066cc; color: #fff; border-radius: 10px; padding: 1px 8px; }
+  .chip b { cursor: pointer; margin-left: 4px; }
+  .jor { break-inside: avoid; margin-bottom: 12px; }
+  .jor h2 { font-size: 13px; margin: 0 0 2px; color: var(--dia); cursor: pointer; text-transform: uppercase;
+            letter-spacing: .04em; user-select: none; }
+  .jor h2 small { text-transform: none; letter-spacing: 0; font-weight: normal; }
+  .it { display: grid; grid-template-columns: 18px 42px 1fr 22px; gap: 6px; align-items: baseline;
+        padding: 2px 4px; font-size: 14px; border-bottom: 1px solid transparent; }
+  .it:hover { background: var(--cartao); }
+  .it .h { font-variant-numeric: tabular-nums; color: var(--dia); font-size: 12px; }
+  .it a { color: var(--texto); text-decoration: none; } .it a:hover { text-decoration: underline; }
+  .it.kw a { color: #d0021b; } .escuro .it.kw a { color: #ff6b6b; }
+  .it.pin a { color: #0066cc; font-weight: 600; } .escuro .it.pin a { color: #4a9eff; }
+  .it .nb { font-size: 11px; font-weight: 700; color: #fff; background: #c23030; border-radius: 3px; padding: 0 3px; margin-left: 4px; }
+  .it button { padding: 0 4px; font-size: 12px; border: none; background: none; opacity: .4; }
+  .it button:hover { opacity: 1; }
+  .mais { font-size: 12px; color: var(--link); cursor: pointer; padding: 2px 28px; }
 </style>
 </head>
 <body>
 <header>
-  <h1>Notícias que mexem preço</h1>
+  <h1 id="titulo">Notícias que mexem preço</h1>
   <small id="atual">carregando…</small>
+  <button id="tela" title="Alternar entre as notícias selecionadas pelo robô e todas as últimas de cada jornal">Todas as notícias</button>
   <button id="modo" title="Alternar entre só títulos e detalhado">Detalhado</button>
   <button id="tema" title="Alternar modo claro/escuro">🌙</button>
   <button id="notif">Ativar avisos</button>
 </header>
 <div id="aviso"></div>
+<div id="pins">
+  Em vermelho: palavras-chave do Painel. Em azul, as suas:
+  <input id="pinin" placeholder="nova palavra + Enter">
+  <span id="pinlista"></span>
+</div>
 <main id="lista"></main>
+<div id="painel"></div>
 <script>
 // Lê alertas.json (gravado pelo robô a cada ciclo; ver buscar) a cada 60 s e avisa pelo navegador quando chega alerta novo.
 const vistos = new Set(JSON.parse(localStorage.getItem("vistos") || "[]"));
@@ -106,8 +138,11 @@ function desenhar(d) {
 // 10/12/2026: o Pages leva de 1 a 8 min para publicar cada gravação (reconstrói o site e cancela a anterior se vier
 // outra). A API do GitHub serve o arquivo na hora. Sem login são 60 leituras/hora por IP; com "no-cache" o navegador
 // manda o ETag e a resposta 304 (nada mudou) não gasta cota. Se a API falhar (cota, bloqueio), usa o Pages por 15 min.
-const API = "https://api.github.com/repos/buzziniandre/alertas/contents/alertas.json";
-let apiPausada = 0, via = "";
+// 11/12/2026: o robô grava alertas + painel (últimas de cada jornal) em dados.json, no ramo "dados". Reservas:
+// o mesmo arquivo pelo raw.githubusercontent (cache de até 5 min) e, por último, o alertas.json do Pages (sem painel).
+const API = "https://api.github.com/repos/buzziniandre/alertas/contents/dados.json?ref=dados";
+const RAW = "https://raw.githubusercontent.com/buzziniandre/alertas/dados/dados.json";
+let apiPausada = 0, via = "", painelDados = null;
 async function buscar() {
   if (Date.now() > apiPausada) {
     try {
@@ -119,14 +154,132 @@ async function buscar() {
       return JSON.parse(new TextDecoder().decode(bytes));
     } catch (e) { apiPausada = Date.now() + 15 * 60000; }
   }
+  try {
+    const r = await fetch(RAW, { cache: "no-cache" });
+    if (!r.ok) throw new Error(r.status);
+    via = " (cópia de até 5 min)";
+    return await r.json();
+  } catch (e) {}
   const r = await fetch("alertas.json?t=" + Date.now(), { cache: "no-store" });
   via = " (via Pages, pode atrasar)";
   return r.json();
 }
 
+// ---- tela "Todas": o Painel de notícias (palavras-chave copiadas do "Painel de notícias.py") ----
+const PALAVRAS = ["Lula", "Bolsonaro", "Haddad", "Tebet", "Alckmin", "Ceron", "Barreirinhas", "Durigan", "Galípolo",
+  "Campos Neto", "Banco Central", "BCB", "Copom", "CMN", "Conselho Monetário Nacional", "Master", "Tarcísio",
+  "Arthur Lira", "Rodrigo Pacheco", "Davi Alcolumbre", "Alcolumbre", "Hugo Motta", "Motta", "Câmara dos Deputados",
+  "Senado", "Congresso Nacional", "Governo", "Planalto", "PT", "PL", "MDB", "PSD", "PP", "União Brasil", "PSDB",
+  "PSOL", "Republicanos", "eleição", "eleições", "greve", "greves", "manifestação", "manifestações", "Bolsa Família",
+  "Messias", "Ciro Gomes", "Ciro", "Simone Tebet", "Simone", "Caiado", "Zema", "Rui Costa", "Ratinho",
+  "Ratinho Junior", "Ratinho Jr", "Correios", "Eletrobras", "Petrobras", "bancada ruralista", "bancada evangélica",
+  "bancada empresarial", "STF", "Supremo Tribunal Federal", "STJ", "TSE", "TRF-1", "TRF-2", "TRF-3", "TRF-4", "TRF-5",
+  "PGR", "Procuradoria-Geral da República", "MPF", "Ministério Público Federal", "Alexandre de Moraes", "Moraes",
+  "Luís Roberto Barroso", "Barroso", "Gilmar Mendes", "Gilmar", "Dias Toffoli", "Toffoli", "Cármen Lúcia",
+  "Luiz Fux", "Fux", "Edson Fachin", "Fachin", "Flávio Dino", "Dino", "André Mendonça", "Mendonça", "Nunes Marques",
+  "Kassio Nunes", "Kassio", "Cristiano Zanin", "Zanin", "Rosa Weber", "Celso de Mello", "Marco Aurélio", "IOF",
+  "imposto de renda", "IRPF", "IRPJ", "reforma tributária", "IVA", "CBS", "IBS", "arcabouço", "meta fiscal",
+  "resultado primário", "superávit primário", "déficit primário", "contingenciamento", "bloqueio orçamentário",
+  "LDO", "PLOA", "LOA", "precatórios", "teto de gastos", "regra fiscal", "renúncia fiscal", "desoneração",
+  "gastos obrigatórios", "BPC", "Desvinculação de Receitas", "PEC", "MP", "PLP", "ADPF", "reforma administrativa",
+  "reforma da previdência", "Selic", "taxa Selic", "política monetária", "IPCA", "IGP-M", "IGPM", "IBC-Br", "Focus",
+  "Boletim Focus", "PIB", "inflação", "juros", "juro real", "taxa real", "dólar", "câmbio", "curva de juros", "NTN-B",
+  "Tesouro Direto", "risco fiscal", "prêmio de risco", "balança comercial", "conta corrente", "fluxo estrangeiro",
+  "rating", "agência de rating", "Itaipu", "Aneel", "bandeira tarifária", "gripe aviária", "tarifa", "tarifas",
+  "guerra comercial", "Trump", "FOMC", "Federal Reserve", "Banco Central Americano"];
+const ORDEM = ["Folha", "O Globo", "G1", "CNN Brasil", "Metrópoles", "Poder360", "Estadão", "UOL", "Valor",
+  "Valor (impresso)", "Veja", "SBT News", "CBN", "PlatôBR"];
+const semAcento = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+// palavra inteira, sem diferenciar maiúscula nem acento (como o Painel); as suas pegam também derivações (início da palavra)
+const reKw = new RegExp("(?<![\\p{L}\\p{N}])(" + PALAVRAS.map(p => esc(semAcento(p))).join("|") + ")(?![\\p{L}\\p{N}])", "u");
+let pins = JSON.parse(localStorage.getItem("pins") || "[]"), rePin = null;
+const fechados = new Set(JSON.parse(localStorage.getItem("fechados") || "[]")), abertosMais = new Set();
+const primeiroVisto = new Map();
+let novosPainel = new Set();
+
+function montarPins() {
+  rePin = pins.length ? new RegExp("(?<![\\p{L}\\p{N}])(" + pins.map(p => esc(semAcento(p))).join("|") + ")", "u") : null;
+  const l = document.getElementById("pinlista");
+  l.replaceChildren(...pins.map(p => {
+    const c = el("span", "chip", p), x = el("b", "", "×");
+    x.title = "remover";
+    x.onclick = () => { pins = pins.filter(q => q !== p); salvarPins(); };
+    c.append(x);
+    return c;
+  }));
+}
+function salvarPins() { localStorage.setItem("pins", JSON.stringify(pins)); montarPins(); desenharPainel(); }
+document.getElementById("pinin").addEventListener("keydown", e => {
+  const v = e.target.value.trim();
+  if (e.key === "Enter" && v && !pins.includes(v)) { pins.push(v); e.target.value = ""; salvarPins(); }
+});
+
+const hora = p => new Date(p * 1000).toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
+function celHora(p) {  // só HH:MM; de outro dia fica em itálico, com a data ao passar o mouse
+  const d = new Date(p * 1000), c = el("span", "h", hora(p));
+  if (new Date().toDateString() !== d.toDateString()) {
+    c.style.fontStyle = "italic"; c.title = d.toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit" });
+  }
+  return c;
+}
+
+function desenharPainel() {
+  const box = document.getElementById("painel");
+  if (!painelDados) {
+    box.replaceChildren(el("p", "", "A lista de todas as notícias não está disponível agora (o robô ainda não gravou ou o GitHub não respondeu)."));
+    return;
+  }
+  const nomes = Object.keys(painelDados).sort((a, b) =>
+    ((ORDEM.indexOf(a) + 1) || 99) - ((ORDEM.indexOf(b) + 1) || 99) || a.localeCompare(b));
+  box.replaceChildren();
+  for (const nome of nomes) {
+    const itens = painelDados[nome], fechado = fechados.has(nome);
+    const bloco = el("div", "jor"), h = el("h2", "", (fechado ? "▶ " : "▼ ") + nome + " ");
+    h.append(el("small", "", `(${itens.length})`));
+    h.title = "clique para recolher/abrir";
+    h.onclick = () => { fechado ? fechados.delete(nome) : fechados.add(nome);
+                        localStorage.setItem("fechados", JSON.stringify([...fechados])); desenharPainel(); };
+    bloco.append(h);
+    if (!fechado) {
+      const lim = abertosMais.has(nome) ? itens.length : 8;
+      for (const it of itens.slice(0, lim)) {
+        const tx = semAcento(it.t), pin = rePin && rePin.test(tx), kw = reKw.test(tx);
+        const c = el("div", "it" + (pin ? " pin" : kw ? " kw" : ""));
+        const a = el("a", "", it.t);
+        a.href = it.l; a.target = "_blank"; a.rel = "noopener";
+        if (it.n >= 7) { const nb = el("span", "nb", it.n); nb.title = "alertado pelo robô (nota)"; a.append(nb); }
+        const b = el("button", "", "⧉");
+        b.title = "copiar (hora - jornal - título + link)";
+        b.onclick = () => navigator.clipboard.writeText(`${hora(it.p)} - ${nome} - ${it.t}\n\n${it.l}`)
+                                    .then(() => { b.textContent = "✓"; });
+        const marca = el("span", "", (kw || pin) && novosPainel.has(it.l) ? "🔴" : "");
+        marca.title = "nova desde a última atualização";
+        c.append(marca, celHora(it.p), a, b);
+        bloco.append(c);
+      }
+      if (itens.length > 8) {
+        const m = el("div", "mais", abertosMais.has(nome) ? "menos" : `+ ${itens.length - 8}`);
+        m.onclick = () => { abertosMais.has(nome) ? abertosMais.delete(nome) : abertosMais.add(nome); desenharPainel(); };
+        bloco.append(m);
+      }
+    }
+    box.append(bloco);
+  }
+}
+
 async function carregar() {
   try {
     const d = await buscar();
+    if (d.painel) {
+      // 🔴 como no Painel: matéria com palavra-chave que apareceu com a página aberta; fica 10 min
+      const agora = Date.now();
+      for (const i of Object.values(d.painel).flat())
+        if (!primeiroVisto.has(i.l)) primeiroVisto.set(i.l, painelDados ? agora : 0);
+      novosPainel = new Set([...primeiroVisto].filter(([, t]) => agora - t < 10 * 60000).map(([l]) => l));
+      painelDados = d.painel;
+    }
+    desenharPainel();
     const novos = d.alertas.filter(a => !vistos.has(a.id));
     ultimo = d;
     desenhar(d);
@@ -164,6 +317,17 @@ btModo.onclick = () => {
   aplicarModo(c); localStorage.setItem("modo", c ? "compacto" : "detalhado");
   if (ultimo) desenhar(ultimo);
 };
+
+// tela: selecionadas (alertas do robô) ou todas (últimas de cada jornal); fica salva no navegador
+const btTela = document.getElementById("tela");
+function aplicarTela(todas) {
+  raiz.classList.toggle("todas", todas);
+  btTela.textContent = todas ? "Selecionadas" : "Todas as notícias";
+  document.getElementById("titulo").textContent = todas ? "Últimas de cada jornal" : "Notícias que mexem preço";
+}
+aplicarTela(localStorage.getItem("tela") === "todas");
+btTela.onclick = () => { const t = !raiz.classList.contains("todas"); aplicarTela(t); localStorage.setItem("tela", t ? "todas" : "sel"); };
+montarPins();
 
 const bt = document.getElementById("notif");
 if (!("Notification" in window) || Notification.permission === "granted") bt.style.display = "none";
