@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 23:53",
+"atualizado": "10/12 23:59",
 "alertas": [
 {
 "id": 566,
@@ -9,6 +9,15 @@
 "link": "https://sbtnews.sbt.com.br/noticia/politica/camara-aprova-ajuste-fiscal-com-novo-limite-para-gastos-do-governo",
 "sub": "Manchete atualizada (antes: “Câmara aprova ajuste fiscal com novo limite para gastos do governo”). PEC limita a alta anual dos gastos a 1,8% acima da inflação se a dívida crescer mais que a economia; restrição a repasses a estados e municípios foi retirada",
 "hora": "10/12 23:51"
+},
+{
+"id": 571,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Ajuste fiscal: Câmara aprova projeto que taxa big techs e aumenta tributo de bancos",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/ajuste-fiscal-camara-aprova-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos.ghtml",
+"sub": "A Câmara aprovou, na noite desta quinta-feira, o texto-base do projeto de lei que reúne as medidas de aumento da arrecadação do novo pacote de ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva (PT). Agora, o texto segue para a sanção presidencial. A proposta prevê a criação de uma con",
+"hora": "10/12 23:50"
 },
 {
 "id": 570,
