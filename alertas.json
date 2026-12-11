@@ -1,13 +1,13 @@
 {
-"atualizado": "11/12 14:11",
+"atualizado": "11/12 14:14",
 "alertas": [
 {
 "id": 708,
 "nota": 7,
-"fonte": "Estadão",
-"titulo": "Câmara conclui votação da PEC do ajuste fiscal e libera doações de empresas a campanhas",
-"link": "https://www.estadao.com.br/economia/camara-pec-ajuste-fiscal-derruba-travas-financiamento-empresarial/",
-"sub": "Manchete atualizada (antes: “Câmara aprova em 2º turno PEC do ajuste fiscal e derruba travas a financiamento empresarial”).",
+"fonte": "Folha",
+"titulo": "Veja como cada deputado votou na PEC do ajuste fiscal",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/veja-como-cada-deputado-votou-na-pec-do-ajuste-fiscal.shtml",
+"sub": "A Câmara dos Deputados aprovou nesta sexta-feira (11) a PEC (proposta de emenda à Constituição) do ajuste fiscal , com 362 votos a favor, 121 contra e duas abstenções. Para ser aprovada na Câmara, a proposta precisava receber ao menos 308 votos favoráveis, entre os 513 deputados, em dois turnos de v",
 "hora": "11/12 14:11"
 },
 {
@@ -5130,15 +5130,6 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/09/felipe-salto-sai-warren-para-integrar-transicao-fazenda.ghtml",
 "sub": "O economista Felipe Salto, então economista-chefe da Warren Investimentos desde 2023, se desligou da gestora para integrar a equipe de transição do Ministério da Fazenda. A pasta será chefiada por Luiz Carlos Trabuco, ex-presidente do Conselho de Administração do Bradesco, a partir do ano que vem. A",
 "hora": "09/12 14:09"
-},
-{
-"id": 39,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Aliados de Lula descartam Marina no Meio Ambiente, e Capobianco e Luciana Santos são cotados para assumir pasta em novo governo",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/09/aliados-de-lula-descartam-marina-no-meio-ambiente-e-capobianco-e-luciana-santos-sao-cotados-para-assumir-pasta-em-novo-governo.ghtml",
-"sub": "A ex-ministra Marina Silva não voltará ao comando do Ministério do Meio Ambiente no quarto mandato do presidente Luiz Inácio Lula da Silva, avaliam aliados do petista que acompanham as discussões sobre a nova configuração da Esplanada a partir de janeiro. Embora ainda não tenha batido o martelo, ent",
-"hora": "09/12 14:05"
 }
 ]
 }
