@@ -1,6 +1,24 @@
 {
-"atualizado": "10/12 22:31",
+"atualizado": "10/12 22:36",
 "alertas": [
+{
+"id": 555,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Agora: Câmara começa a discutir PEC do ajuste fiscal aprovada pelo Senado",
+"link": "https://www.cnnbrasil.com.br/politica/agora-camara-analise-propostas-fiscais/",
+"sub": "Câmara inicia discussão da PEC do ajuste fiscal, avanço importante para votação e impacto fiscal.",
+"hora": "10/12 22:36"
+},
+{
+"id": 554,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Fachin se reúne com Trabuco e diz que fiscal precisa respeitar equilibrio institucional",
+"link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/10/fachin-se-reune-com-trabuco-e-diz-que-fiscal-precisa-respeitar-equilibrio-institucional.ghtml",
+"sub": "O ministro Edson Fachin, presidente do Supremo Tribunal Federal (STF), se reuniu com o futuro ministro da Fazenda, Luiz Carlos Trabuco, o atual, Dário Durigan, e o ministro do Planejamento, Bruno Moretti, para tratar do ajuste fiscal e da colaboração que o Judiciário vem sendo cobrado a dar. Ao blog",
+"hora": "10/12 22:34"
+},
 {
 "id": 553,
 "nota": 8,
