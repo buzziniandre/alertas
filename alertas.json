@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 17:51",
+"atualizado": "11/12 17:55",
 "alertas": [
 {
 "id": 745,
@@ -9,7 +9,23 @@
 "link": "https://www.poder360.com.br/poder-congresso/ao-vivo-congresso-promulga-pec-do-ajuste-fiscal-de-lula/",
 "sub": "Proposta estabelece mecanismos de contenção de despesas públicas e foi aprovada com alterações nos textos da Câmara e do Senado",
 "hora": "11/12 17:49",
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Autora de ação no STF que levou ao veto a doações, OAB rediscutirá o tema após decisão do Congresso",
+"l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/autora-de-acao-no-stf-que-levou-ao-veto-a-doacoes-oab-rediscutira-o-tema-apos-decisao-do-congresso.shtml"
+},
+{
+"f": "Metrópoles",
+"t": "Congresso promulga PEC fiscal com aval a doações de empresas a campanhas",
+"l": "https://www.metropoles.com/brasil/congresso-promulga-pec-fiscal-com-aval-a-doacoes-de-empresas-a-campanhas"
+},
+{
+"f": "CNN Brasil",
+"t": "Congresso promulga PEC do ajuste fiscal proposta pelo governo Lula",
+"l": "https://www.cnnbrasil.com.br/politica/congresso-promulga-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/"
+}
+]
 },
 {
 "id": 744,
@@ -5492,32 +5508,12 @@
 "outros": []
 },
 {
-"id": 106,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Emenda para retirar educação de ajuste fiscal já tem apoio de 42 senadores",
-"link": "https://www.cnnbrasil.com.br/politica/emenda-para-retirar-educacao-de-ajuste-fiscal-ja-tem-apoio-de-42-senadores/",
-"sub": "Apoio de 42 senadores à emenda que retira educação do ajuste fiscal pressiona o lado de despesas.",
-"hora": "09/12 17:54",
-"outros": []
-},
-{
 "id": 109,
 "nota": 7,
 "fonte": "CBN",
 "titulo": "Senado aprova alíquota de referência de 10,5% para novo imposto da reforma tributária",
 "link": "https://cbn.globo.com/politica/noticia/2026/12/09/senado-aprova-aliquota-de-referencia-de-105percent-para-novo-imposto-da-reforma-tributaria.ghtml",
 "sub": "A Comissão de Assuntos Econômicos (CAE) do Senado aprovou, por unanimidade, a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), novo tributo federal criado pela reforma tributária. O percentual é inferior aos 11,3% recomendados pelo Tribunal de Contas da União (TCU). A",
-"hora": "09/12 17:49",
-"outros": []
-},
-{
-"id": 105,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Centrão quer volta do financiamento empresarial a campanhas como compensação a corte nas emendas",
-"link": "https://www.estadao.com.br/politica/centrao-quer-volta-do-financiamento-empresarial-a-campanhas-como-compensacao-a-corte-nas-emendas/",
-"sub": "Centrão exige volta do financiamento empresarial de campanhas em troca de cortes em emendas.",
 "hora": "09/12 17:49",
 "outros": []
 },
