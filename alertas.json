@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 19:24",
+"atualizado": "11/12 19:26",
 "alertas": [
 {
 "id": 757,
@@ -9,6 +9,16 @@
 "link": "https://www1.folha.uol.com.br/educacao/2026/12/fonteles-chega-ao-mec-com-fama-de-gestor-proximo-das-escolas-e-desafio-de-articular-redes-de-ensino.shtml",
 "sub": "A cada três meses, Rafael Fonteles ( PT ) reúne os diretores regionais de ensino do Piauí para discutir os resultados das escolas e cobrar providências. O governador preside pessoalmente os encontros e acompanha de perto a execução das políticas educacionais. Leia mais (12/11/2026 - 19h20)",
 "hora": "11/12 19:20",
+"outros": []
+},
+{
+"id": 758,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Aliados de Lula sinalizam veto a Pomini, indicado pelo Republicanos ao Ministério de Portos",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/11/aliados-de-lula-sinalizam-veto-a-pomini-indicado-pelo-republicanos-ao-ministerio-de-portos.ghtml",
+"sub": "Aliados do presidente Luiz Inácio Lula da Silva (PT) sinalizaram à cúpula do Republicanos o veto à indicação de Anderson Pomini, presidente do porto de Santos, para o primeiro escalão do petista a partir do próximo ano, segundo relatos de quatro pessoas a par das conversas. Pomini foi indicado pelo",
+"hora": "11/12 19:17",
 "outros": []
 },
 {
@@ -5255,26 +5265,6 @@
 "outros": []
 },
 {
-"id": 159,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Banco Central mantém Selic em 13,75% e vê projeção de inflação mais alta em 2027 e 2028",
-"link": "https://oglobo.globo.com/economia/financas/noticia/2026/12/09/banco-central-mantem-selic-em-1375.ghtml",
-"sub": "Manchete atualizada (antes: “Mesmo com novo pacote fiscal, Banco Central mantém Selic em 13,75%”). O Comitê de Política Monetária (Copom) do Banco Central decidiu manter a taxa Selic em 13,75% ao ano pela segunda reunião consecutiva nesta quarta-feira, mesmo após o governo ter encaminhado dois proje",
-"hora": "09/12 19:24",
-"outros": []
-},
-{
-"id": 160,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Senado aprova alíquota de 10,5% para CBS em 2027; texto vai à promulgação",
-"link": "https://www.cnnbrasil.com.br/politica/senado-aprova-aliquota-de-105-para-cbs-em-2027-texto-vai-a-promulgacao/",
-"sub": "Senado aprova alíquota de 10,5% para CBS em 2027, indo para promulgação.",
-"hora": "09/12 19:24",
-"outros": []
-},
-{
 "id": 170,
 "nota": 8,
 "fonte": "Estadão",
@@ -5292,26 +5282,6 @@
 "link": "https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-aliquota-de-105-para-a-cbs-da-reforma-tributaria-em-2027.shtml",
 "sub": "O Senado Federal aprovou nesta quarta-feira (9) a alíquota de 10,5% para a CBS (Contribuição sobre Bens e Serviços), abaixo dos 11,3% definidos pelo TCU (Tribunal de Contas da União) . Leia mais (12/09/2026 - 19h22)",
 "hora": "09/12 19:22",
-"outros": []
-},
-{
-"id": 157,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Ajuste fiscal: relator de taxação das big techs recua em legalizar cigarro eletrônico no Brasil, mas autoriza exportação",
-"link": "https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-relator-de-taxacao-das-big-techs-recua-em-legalizar-cigarro-eletronico-no-brasil-mas-autoriza-exportacao.ghtml",
-"sub": "O deputado Cláudio Cajado (PP-BA), relator do projeto que taxa as big techs, recuou da proposta de legalizar os cigarros eletrônicos no Brasil. O relator apresentou uma nova versão do relatório em que autoriza a fabricação para exportação desses produtos. Segundo Cajado, legalizar cigarros eletrônic",
-"hora": "09/12 19:21",
-"outros": []
-},
-{
-"id": 156,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Reforma tributária: Senado aprova taxa de 10,5% para novo tributo federal",
-"link": "https://www.metropoles.com/brasil/reforma-tributaria-senado-aprova-taxa-de-105-para-novo-tributo-federal",
-"sub": "Percentual aprovado servirá de base para a cobrança da CBS, que substituirá o PIS e a Cofins a partir de janeiro",
-"hora": "09/12 19:18",
 "outros": []
 },
 {
