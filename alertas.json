@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 16:38",
+"atualizado": "11/12 16:40",
 "alertas": [
 {
 "id": 733,
@@ -5060,15 +5060,6 @@
 "hora": "09/12 16:43"
 },
 {
-"id": 71,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Lula chama Fonteles, Rui, Camilo e Benedita para tratar de ministérios",
-"link": "https://www.metropoles.com/colunas/milena-teixeira/lula-chama-fonteles-rui-camilo-benedita-e-gleisi-para-fechar-ministerios",
-"sub": "Manchete atualizada (antes: “Lula chama Fonteles, Rui, Camilo e Benedita para conversas no Alvorada”). Lula chamou nomes como Rui Costa, Camilo Santana, Gleisi, Rafael Fonteles, Jack Rocha e Benedita da Silva para conversas no Alvorada",
-"hora": "09/12 16:38"
-},
-{
 "id": 73,
 "nota": 7,
 "fonte": "Valor",
@@ -5076,15 +5067,6 @@
 "link": "https://valor.globo.com/financas/noticia/2026/12/09/abbc-defende-aprovao-do-texto-original-de-nova-regra-sobre-ativos-diferidos.ghtml",
 "sub": "A Associação Brasileira de Bancos (ABBC), que já tinha divulgado nota na terça-feira elogiando o projeto de lei 6.155, que, dentro do pacote de ajuste fiscal, muda as regras para ativos fiscais diferidos (DTAs, na sigla em inglês), soltou um novo comunicado há pouco, defendendo a aprovação do texto",
 "hora": "09/12 16:37"
-},
-{
-"id": 72,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Relator da LDO blinda despesas de agências reguladoras das regras de contingenciamento",
-"link": "https://valor.globo.com/politica/noticia/2026/12/09/relator-da-ldo-blinda-despesas-de-agncias-reguladoras-das-regras-de-contingenciamento.ghtml",
-"sub": "O relator do Projeto de Lei de Diretrizes Orçamentárias (PLDO), senador Eduardo Gomes (PL-TO), incluiu no seu parecer as despesas de agências reguladoras, da Embrapa e da defesa agropecuária entre os gastos ressalvados do contingenciamento. A expectativa é que o texto seja aprovado nesta quarta-feir",
-"hora": "09/12 16:33"
 },
 {
 "id": 75,
