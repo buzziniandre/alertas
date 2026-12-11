@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 18:27",
+"atualizado": "11/12 18:29",
 "alertas": [
 {
 "id": 748,
@@ -89,6 +89,11 @@
 "f": "Poder360",
 "t": "Congresso promulga emenda do governo Lula com limite de gastos",
 "l": "https://www.poder360.com.br/poder-congresso/congresso-promulga-pec-fiscal-com-corte-de-emendas-e-limite-de-gastos/"
+},
+{
+"f": "Valor",
+"t": "Congresso Nacional promulga emenda constitucional do ajuste fiscal",
+"l": "https://valor.globo.com/politica/noticia/2026/12/11/congresso-nacional-promulga-emenda-constitucional-do-ajuste-fiscal.ghtml"
 }
 ]
 },
@@ -5471,16 +5476,6 @@
 "link": "https://valor.globo.com/politica/noticia/2026/12/09/lula-chama-fonteles-agora-cotado-para-o-mec-para-conversa-no-alvorada-dizem-fontes.ghtml",
 "sub": "Depois de cancelar compromissos para preservar a voz, o presidente Luiz Inácio Lula da Silva convocou algumas lideranças do PT para conversas reservadas na tarde dessa quarta-feira (9), no Palácio da Alvorada. Foram chamados o líder do PT no Senado, Camilo Santana (CE), cotado para assumir a Casa Ci",
 "hora": "09/12 18:31",
-"outros": []
-},
-{
-"id": 123,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "PL do ajuste: relator inclui \"imposto do pecado\" e tira tributação do agro",
-"link": "https://www.cnnbrasil.com.br/politica/pl-do-ajuste-relator-inclui-imposto-do-pecado-e-tira-tributacao-do-agro/",
-"sub": "Relator do PL do ajuste inclui imposto do pecado e retira tributação do agro, mexendo no fiscal.",
-"hora": "09/12 18:29",
 "outros": []
 },
 {
