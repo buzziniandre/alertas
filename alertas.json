@@ -1,13 +1,13 @@
 {
-"atualizado": "11/12 00:13",
+"atualizado": "11/12 00:15",
 "alertas": [
 {
 "id": 575,
 "nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Câmara aprova PL que taxa big techs e bancos e o envia à sanção de Lula",
-"link": "https://www.metropoles.com/brasil/camara-aprova-pl-que-taxa-big-techs-e-bancos",
-"sub": "Manchete atualizada (antes: “Câmara aprova PL que taxa big techs e bancos em 2ª fase de ajuste fiscal”). Em vitória para o governo, Congresso conclui votação do projeto de lei do ajuste fiscal; estimativa inicial era arrecadar R$ 18 bi em 2027",
+"fonte": "Veja",
+"titulo": "Câmara aprova projeto do pacote fiscal que taxa big techs e aumenta imposto a bancos",
+"link": "https://veja.abril.com.br/economia/camara-aprova-projeto-do-pacote-fiscal-que-taxa-big-techs-e-aumenta-imposto-a-bancos/",
+"sub": "Proposta cria contribuição de 5% sobre a receita de grandes plataformas digitais e eleva a CSLL de instituições financeiras",
 "hora": "11/12 00:12"
 },
 {
@@ -27,6 +27,15 @@
 "link": "https://g1.globo.com/politica/noticia/2026/12/11/apos-mudancas-no-senado-camara-aprova-texto-base-do-projeto-taxacao-das-big-techs-com-receita-de-r-18-bilhoes-para-o-governo.ghtml",
 "sub": "Relator no Senado do projeto que taxa big techs faz ajustes no texto A Câmara dos Deputados aprovou nesta quinta-feira (10) o texto-base do projeto de lei que cria uma taxa para as grandes empresas de tecnologia, as chamadas big techs. Com a versão atual do texto, o governo terá uma arrecadação de R",
 "hora": "11/12 00:09"
+},
+{
+"id": 576,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "STF inicia hoje julgamento de súmula contra pautas-bomba",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/11/stf-inicia-hoje-julgamento-de-sumula-contra-pautas-bomba.ghtml",
+"sub": "O Supremo Tribunal Federal (STF) inicia nesta sexta-feira o julgamento da proposta de súmula vinculante que tenta barrar as chamadas pautas-bomba — projetos que criam despesas ou reduzem receitas sem indicar de onde sairá o dinheiro. A análise será no plenário virtual: os ministros poderão registrar",
+"hora": "11/12 00:00"
 },
 {
 "id": 566,
