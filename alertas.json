@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 11:46",
+"atualizado": "11/12 11:49",
 "alertas": [
 {
 "id": 656,
@@ -17,6 +17,15 @@
 "titulo": "Ministério dos Idosos: o que fará a nova pasta do governo Lula?",
 "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/11/ministerio-dos-idosos-o-que-fara-a-nova-pasta-do-governo-lula.ghtm",
 "sub": "O presidente Lula (PT) pretende criar um ministério dedicado à população idosa em seu quarto mandato, que começa em janeiro de 2027. A iniciativa busca ampliar as políticas públicas voltadas ao envelhecimento saudável, à qualidade de vida e à garantia dos direitos dessa parcela da população.",
+"hora": "11/12 11:43"
+},
+{
+"id": 657,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Câmara derruba teto para financiamento privado de campanhas eleitorais da PEC fiscal",
+"link": "https://valor.globo.com/politica/noticia/2026/12/11/camara-derruba-teto-para-financiamento-privado-de-campanhas-eleitorais-da-pec-fiscal.ghtml",
+"sub": "A Câmara dos Deputados derrubou, nesta sexta-feira (11), o teto para financiamento privado de campanha previsto na proposta de emenda à Constituição (PEC) que contempla a segunda etapa do ajuste fiscal proposto pelo governo federal. A PEC prevê, entre os gatilhos de contenção de despesas, a redução",
 "hora": "11/12 11:43"
 },
 {
@@ -5103,24 +5112,6 @@
 "link": "https://veja.abril.com.br/politica/relator-sugere-reduzir-aliquota-do-futuro-imposto-sobre-consumo-do-governo/",
 "sub": "Proposta configura uma diminuição de 0,8 ponto percentual em relação ao recomendado pelo TCU, que indicou uma alíquota maior, de 11,3%",
 "hora": "09/12 11:48"
-},
-{
-"id": 3,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Governo Trump envia mensagem a membros do Fed pedindo cortes de juros",
-"link": "https://valor.globo.com/financas/noticia/2026/12/09/governo-trump-envia-mensagem-a-membros-do-fed-pedindo-cortes-de-juros.ghtml",
-"sub": "O governo do presidente dos Estados Unidos, Donald Trump, voltou a pressionar o Federal Reserve (Fed, o banco central americano) por juros mais baixos. A assessora executiva do republicano, Natalie Harp, teria enviado, no fim de semana, um e-mail aos membros do conselho do Fed demandando que a autar",
-"hora": "09/12 11:41"
-},
-{
-"id": 2,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Reforma Tributária: relatório prevê revisão trimestral de cálculo da alíquota da CBS",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/reforma-tributaria-relatorio-preve-revisao-trimestral-de-calculo-da-aliquota-da-cbs.ghtml",
-"sub": "O relatório apresentado nesta quarta-feira pelo senador Eduardo Braga (MDB-AM) sobre a alíquota de referência da Contribuição sobre Bens e Serviços (CBS) prevê uma revisão trimestral do cálculo da alíquota. Braga estabeleceu em seu parecer uma alíquota de referência de 10,5% para 2027. O percentual",
-"hora": "09/12 11:41"
 }
 ]
 }
