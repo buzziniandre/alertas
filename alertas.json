@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 10:08",
+"atualizado": "11/12 10:13",
 "alertas": [
 {
 "id": 627,
@@ -9,6 +9,15 @@
 "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
 "sub": "Manchete atualizada (antes: “Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto que taxa big techs também”). Ajuste fiscal: Câmara vota destaques da PEC do corte de gastos nesta sexta-feira Deputados aprovaram a proposta em 1º turno na noite de quinta-feira. Foram 356 votos a f",
 "hora": "11/12 10:08"
+},
+{
+"id": 628,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "PT votará contra financiamento empresarial de campanhas, mas prevê aprovação na Câmara",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/11/pt-votara-contra-financiamento-empresarial-de-campanhas-mas-preve-aprovacao-na-camara.ghtml",
+"sub": "O PT vai votar contra a volta do financiamento de campanhas eleitorais por empresas, mas nos bastidores já conta como certa a aprovação da regra na Câmara dos Deputados. A mudança está na PEC do ajuste fiscal, que passou pelo texto-base, aprovado na quinta (10), e agora segue para a análise de desta",
+"hora": "11/12 10:07"
 },
 {
 "id": 626,
