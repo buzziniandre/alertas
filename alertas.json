@@ -1,14 +1,32 @@
 {
-"atualizado": "11/12 13:04",
+"atualizado": "11/12 13:06",
 "alertas": [
 {
-"id": 691,
-"nota": 7,
+"id": 692,
+"nota": 8,
 "fonte": "Valor",
-"titulo": "Câmara conclui votação da PEC do ajuste fiscal em 1º turno e aprova doações ilimitadas de empresas a campanhas eleitorais",
+"titulo": "Câmara aprova da PEC do ajuste fiscal em 2º turno",
 "link": "https://valor.globo.com/politica/noticia/2026/12/11/camara-derruba-teto-para-financiamento-privado-de-campanhas-eleitorais-da-pec-fiscal.ghtml",
-"sub": "Manchete atualizada (antes: “Câmara aprova da PEC do ajuste fiscal em 2º turno”). A Câmara dos Deputados derrubou, nesta sexta-feira (11), o limite para doações empresariais a campanhas eleitorais na proposta de emenda à Constituição (PEC) que contempla a segunda etapa do ajuste fiscal proposto pelo",
-"hora": "11/12 13:04"
+"sub": "Manchete atualizada (antes: “Câmara conclui votação da PEC do ajuste fiscal em 1º turno e aprova doações ilimitadas de empresas a campanhas eleitorais”). A Câmara dos Deputados aprovou em votação de segundo turno a proposta de emenda à Constituição (PEC) que contempla a segunda etapa do ajuste fisca",
+"hora": "11/12 13:06"
+},
+{
+"id": 693,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Câmara aprova em 2º turno PEC do ajuste fiscal e conclui tramitação",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/11/camara-vota-2-turno-de-texto-base-e-emendas-da-pec-do-ajuste-fiscal.ghtm",
+"sub": "Manchete atualizada (antes: “Câmara aprova em 2º turno da PEC do ajuste fiscal”). O Plenário da Câmara dos Deputados aprovou nesta sexta-feira em segundo turno o texto-base da PEC 26/2016 (Proposta de Emenda à Constituição 26 de 2016), a segunda parte do pacote de ajuste fiscal enviado pelo governo ",
+"hora": "11/12 13:06"
+},
+{
+"id": 694,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Fonteles diz que será diplomado governador após ser dado como certo no MEC",
+"link": "https://www.cnnbrasil.com.br/blogs/jussara-soares/politica/fonteles-confirma-diplomacao-como-governador-apos-ser-dado-certo-para-o-mec/",
+"sub": "Manchete atualizada (antes: “Fonteles confirma diplomação como governador após ser dado certo para o MEC”).",
+"hora": "11/12 13:06"
 },
 {
 "id": 684,
@@ -38,15 +56,6 @@
 "hora": "11/12 13:01"
 },
 {
-"id": 689,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Fonteles confirma diplomação como governador após ser dado certo para o MEC",
-"link": "https://www.cnnbrasil.com.br/blogs/jussara-soares/politica/fonteles-confirma-diplomacao-como-governador-apos-ser-dado-certo-para-o-mec/",
-"sub": "Fonteles confirma diplomação após especulação para o MEC.",
-"hora": "11/12 13:01"
-},
-{
 "id": 683,
 "nota": 8,
 "fonte": "SBT News",
@@ -63,15 +72,6 @@
 "link": "https://www1.folha.uol.com.br/colunas/marcos-mendes/2026/12/para-nao-esquecer.shtml",
 "sub": "Argumentei em coluna recente nesta Folha que o \"Fundo de Investimentos Estruturantes\" que se está criando na PEC do ajuste fiscal vai na contramão do ajuste, do investimento e da produtividade da economia. Leia mais (12/11/2026 - 13h00)",
 "hora": "11/12 13:00"
-},
-{
-"id": 682,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Câmara aprova em 2º turno da PEC do ajuste fiscal",
-"link": "https://economia.uol.com.br/noticias/redacao/2026/12/11/camara-vota-2-turno-de-texto-base-e-emendas-da-pec-do-ajuste-fiscal.ghtm",
-"sub": "O Plenário da Câmara dos Deputados aprovou nesta sexta-feira em segundo turno o texto-base da PEC 26/2016 (Proposta de Emenda à Constituição 26 de 2016), a segunda parte do pacote de ajuste fiscal enviado pelo governo do presidente Lula ao Congresso. Os deputados analisaram também destaques que prop",
-"hora": "11/12 12:57"
 },
 {
 "id": 690,
