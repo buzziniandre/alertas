@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 17:17",
+"atualizado": "11/12 17:19",
 "alertas": [
 {
 "id": 738,
@@ -8,6 +8,16 @@
 "titulo": "Dani Lima: Alas no STF e STJ lançam restrições a nome de Carvalho na Justiça",
 "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/11/dani-lima-alas-no-stf-e-stj-lancam-restricoes-a-nome-de-carvalho-na-justica.ghtm",
 "sub": "Ministros do STF (Supremo Tribunal Federal) e do STJ (Superior Tribunal de Justiça) passaram a fazer chegar ao Planalto restrições ao nome do advogado Marco Aurélio de Carvalho para o Ministério da Justiça, disse a colunista Daniela Lima no UOL News - 2ª edição, do Canal UOL.",
+"hora": "11/12 17:13",
+"outros": []
+},
+{
+"id": 739,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Lula sinaliza a MDB aceitar Isnaldo, Renan Filho e Jader Filho como ministros, mas diz que só anuncia após G20",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/lula-sinaliza-a-mdb-aceitar-isnaldo-renan-filho-e-jader-filho-como-ministros-mas-diz-que-so-anuncia-apos-g20.shtml",
+"sub": "O presidente Lula ( PT ) indicou a líderes do MDB que aceita as três indicações do partido para compor o primeiro escalão do governo, mas disse que só fará anúncios desses nomes quando voltar da viagem aos Estados Unidos. Ele participará da cúpula do G20, na segunda (14) e na terça-feira (15), em Mi",
 "hora": "11/12 17:13",
 "outros": []
 },
@@ -5529,16 +5539,6 @@
 "link": "https://veja.abril.com.br/politica/congresso-negocia-volta-de-doacoes-empresariais-a-campanhas-e-taxacao-de-vapes/",
 "sub": "Acordo entre líderes prevê mudanças no pacote fiscal, com redução menor nas emendas parlamentares e novas fontes de arrecadação para compensar cortes no Fundão",
 "hora": "09/12 17:22",
-"outros": []
-},
-{
-"id": 86,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Comissão do Senado aprova alíquota de 10,5% para a CBS, contribuição criada pela reforma tributária",
-"link": "https://g1.globo.com/economia/noticia/2026/12/09/comissao-do-senado-aprova-aliquota-de-105percent-para-novo-imposto-do-governo-sobre-consumo-texto-vai-ao-plenario.ghtml",
-"sub": "Manchete atualizada (antes: “Comissão do Senado aprova alíquota de 10,5% para novo imposto do governo sobre consumo; texto vai ao plenário”). A Comissão de Assuntos Econômicos (CAE) do Senado Federal aprovou nesta quarta-feira (9) que a alíquota de referência da Contribuição sobre Bens e Serviços (C",
-"hora": "09/12 17:20",
 "outros": []
 },
 {
