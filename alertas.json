@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 15:09",
+"atualizado": "11/12 15:11",
 "alertas": [
+{
+"id": 720,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Caixa pode ter de gastar quase R$ 30 bilhões com o BRB",
+"link": "https://valor.globo.com/financas/noticia/2026/12/11/caixa-pode-ter-de-gastar-quase-r-30-bilhes-com-o-brb.ghtml",
+"sub": "A Caixa pode ter de gastar quase R$ 30 bilhões com a federalização do Banco de Brasília (BRB). Pelas avaliações técnicas feitas até o momento, seriam cerca de R$ 20 bilhões para capitalizar o BRB e mais R$ 10 bilhões de reserva para possíveis perdas futuras. A informação foi divulgada primeiro pela",
+"hora": "11/12 15:09"
+},
 {
 "id": 718,
 "nota": 7,
