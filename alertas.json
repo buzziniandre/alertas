@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 19:28",
+"atualizado": "11/12 19:31",
 "alertas": [
 {
 "id": 759,
@@ -230,6 +230,11 @@
 "f": "Metrópoles",
 "t": "Cotados para ministérios de Lula vão à sessão da PEC e recebem saudações",
 "l": "https://www.metropoles.com/brasil/cotados-para-ministerios-de-lula-vao-a-sessao-da-pec-e-recebem-saudacoes"
+},
+{
+"f": "Poder360",
+"t": "Moretti vai à promulgação do pacote fiscal; saiba quem mais participou",
+"l": "https://www.poder360.com.br/poder-congresso/moretti-vai-a-promulgacao-do-pacote-fiscal-saiba-quem-mais-participou/"
 }
 ]
 },
@@ -5266,16 +5271,6 @@
 "titulo": "Lula reúne nomes do PT e pode anunciar qual será o espaço da esquerda no governo",
 "link": "https://veja.abril.com.br/politica/lula-reune-nomes-do-pt-e-pode-anunciar-o-que-sera-o-espaco-da-esquerda-no-governo/",
 "sub": "Presidente chamou correligionários para afinar as costuras de primeiro escalão do próximo mandato",
-"hora": "09/12 19:26",
-"outros": []
-},
-{
-"id": 163,
-"nota": 8,
-"fonte": "SBT News",
-"titulo": "Reforma Tributária: Senado aprova alíquota de 10,5% para o CBS",
-"link": "https://sbtnews.sbt.com.br/noticia/economia/reforma-tributaria-senado-aprova-aliquota-de-10-5-para-o-cbs",
-"sub": "Alíquota de referência do novo imposto ficou 0,8 pontos percentuais abaixo do calculado pelo TCU, após acordo com a Fazenda",
 "hora": "09/12 19:26",
 "outros": []
 },
