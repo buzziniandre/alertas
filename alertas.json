@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 14:58",
+"atualizado": "11/12 15:02",
 "alertas": [
+{
+"id": 717,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Diplomatas criticam corte de 30% no custeio do Itamaraty",
+"link": "https://www.poder360.com.br/poder-brasil/diplomatas-criticam-corte-de-30-no-custeio-do-itamaraty/",
+"sub": "Sindicato diz que redução proposta pelo governo federal esgotaria recursos do ministério entre julho e agosto de 2027",
+"hora": "11/12 14:57"
+},
 {
 "id": 716,
 "nota": 7,
@@ -5094,24 +5103,6 @@
 "link": "https://www.estadao.com.br/politica/coluna-do-estadao/senador-apresenta-emenda-a-pec-do-ajuste-fiscal-para-acabar-com-fundo-eleitoral/",
 "sub": "Senador apresenta emenda à PEC do ajuste para acabar com fundo eleitoral, afetando o debate fiscal.",
 "hora": "09/12 15:08"
-},
-{
-"id": 51,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Congresso articula cortar emendas de bancada em 70%; mudança reduz economia proposta pelo governo",
-"link": "https://g1.globo.com/politica/noticia/2026/12/09/congresso-articula-cortar-emendas-de-bancada-em-70percent-mudanca-reduz-economia-proposta-pelo-governo.ghtml",
-"sub": "Motta diz estar ‘disposto’ a discutir corte de emendas A cúpula do Congresso articula um acordo para cortar R$ 11,5 bilhões das emendas de bancada – 70% do valor total desta modalidade – na proposta de emenda à Constituição (PEC) que compõe o pacote de ajuste fiscal. A mudança reduz de 30% para 20%",
-"hora": "09/12 14:57"
-},
-{
-"id": 50,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Lula decide criar secretária de investimentos estratégicos e reduz poder da Casa Civil de Camilo",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/09/lula-decide-criar-secretaria-de-investimentos-estrategicos-e-reduz-poder-da-casa-civil-de-camilo.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva decidiu criar dentro da estrutura do governo de seu quarto mandato uma secretaria de investimentos estratégicos que assumirá uma parte substancial das funções que hoje estão com a Casa Civil, pasta que será comandada por Camilo Santana. A nova estrutura cuidará",
-"hora": "09/12 14:55"
 }
 ]
 }
