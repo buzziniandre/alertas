@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 07:13",
+"atualizado": "11/12 07:21",
 "alertas": [
+{
+"id": 608,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Câmara aprova em primeiro turno texto-base da PEC do ajuste fiscal",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/11/camara-aprova-em-primeiro-turno-texto-base-da-pec-do-ajuste-fiscal.htm",
+"sub": "11 Dez (Reuters) - A Câmara dos Deputados aprovou na noite ?de quinta-feira o texto-base ?da PEC do ajuste fiscal do Senado em primeiro turno, informou a ?Agência Câmara, ?e ?nesta sexta devem ser ?analisados os destaques ?apresentados pelos partidos.",
+"hora": "11/12 07:17"
+},
 {
 "id": 607,
 "nota": 7,
