@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 04:41",
+"atualizado": "11/12 04:44",
 "alertas": [
+{
+"id": 584,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Câmara analisa PEC do ajuste fiscal em 2° turno nesta sexta",
+"link": "https://www.metropoles.com/brasil/camara-analisa-pec-do-ajuste-fiscal-em-2-turno-nesta-sexta",
+"sub": "Texto foi aprovado em 1° turno com 356 votos favoráveis e 116 contrários. PEC já passou pelo Senado",
+"hora": "11/12 04:30"
+},
 {
 "id": 583,
 "nota": 7,
