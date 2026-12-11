@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 15:34",
+"atualizado": "11/12 15:36",
 "alertas": [
+{
+"id": 726,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "MDB se reúne com Lula e acerta ficar com Comunicações e Transportes",
+"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/mdb-se-reune-com-lula-e-acerta-ficar-com-comunicacoes-e-transportes.shtml",
+"sub": "A cúpula do MDB se reuniu com o presidente Luiz Inácio Lula da Silva (PT) nesta sexta-feira (11) no Palácio da Alvorada, e saiu com a promessa de que seus ministros devem ser anunciados na semana que vem, após viagem do presidente ao encontro do G20, em Miami (EUA). Leia mais (12/11/2026 - 15h32)",
+"hora": "11/12 15:32"
+},
 {
 "id": 725,
 "nota": 8,
@@ -16,6 +25,15 @@
 "fonte": "Poder360",
 "titulo": "Relator nega que PEC fiscal libere financiamento ilimitado de campanhas",
 "link": "https://www.poder360.com.br/poder-congresso/relator-nega-que-pec-fiscal-libere-financiamento-ilimitado-de-campanhas/",
+"sub": "Mauro Benevides afirma que candidatos poderão complementar recursos públicos com doações de empresas",
+"hora": "11/12 15:23"
+},
+{
+"id": 727,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "PEC fiscal não libera financiamento “ilimitado” de campanhas, diz relator",
+"link": "https://www.poder360.com.br/poder-congresso/pec-fiscal-nao-libera-financiamento-ilimitado-de-campanhas-diz-relator/",
 "sub": "Mauro Benevides afirma que candidatos poderão complementar recursos públicos com doações de empresas",
 "hora": "11/12 15:23"
 },
@@ -5139,15 +5157,6 @@
 "link": "https://g1.globo.com/politica/noticia/2026/12/09/relator-da-ldo-de-2027-propoe-proibir-congelamento-de-pagamento-de-emendas-pelo-governo.ghtml",
 "sub": "O relator da Lei de Diretrizes Orçamentária (LDO), senador Eduardo Gomes (PL-TO), propôs em seu parecer proibir o governo de congelar temporariamente gastos com emendas de bancada e individuais em 2027. Segundo o texto, o contingenciamento poderia atingir somente as despesas do Poder Executivo. A me",
 "hora": "09/12 15:35"
-},
-{
-"id": 56,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "PEC de ajuste de Lula trava repasses a estados e municípios mesmo que a arrecadação suba",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/pec-de-ajuste-de-lula-trava-repasses-a-estados-e-municipios-mesmo-que-a-arrecadacao-suba.shtml",
-"sub": "A PEC (proposta de emenda à Constituição) de ajuste do governo Luiz Inácio Lula da Silva (PT) prevê uma trava para os repasses constitucionais devidos a estados e municípios ficarão limitados aos valores previstos no Orçamento, mesmo que a arrecadação federal suba ao longo do ano. Leia mais (12/09/2",
-"hora": "09/12 15:31"
 }
 ]
 }
