@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 20:32",
+"atualizado": "11/12 20:34",
 "alertas": [
 {
 "id": 765,
@@ -5080,52 +5080,12 @@
 "outros": []
 },
 {
-"id": 195,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "BC mantém Selic em 13,75% ao ano pela segunda vez e vê inflação mais alta à frente",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/banco-central-mantem-selic-em-1375-pela-segunda-vez-seguida-no-ultimo-encontro-de-2026.shtml",
-"sub": "Manchete atualizada (antes: “Banco Central mantém Selic em 13,75% pela segunda vez seguida no último encontro de 2026”). O Copom (Comitê de Política Monetária) manteve nesta quarta-feira (9), no último encontro de 2026, a taxa básica de juros em 13,75% ao ano pela segunda vez seguida. O colegiado do",
-"hora": "09/12 20:34",
-"outros": []
-},
-{
-"id": 194,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Senado começa a debater PEC do ajuste fiscal",
-"link": "https://economia.uol.com.br/noticias/redacao/2026/12/09/pec-ajuste-fiscal-senado.ghtm",
-"sub": "O Senado Federal começa a analisar a PEC (Proposta de Emenda à Constituição) 26/2026. O texto representa uma das apostas de ajuste fiscal desenhadas pela equipe econômica do governo federal. Se aprovada, a medida estabelece um alívio anual de R$ 78,4 bilhões nas contas públicas.",
-"hora": "09/12 20:32",
-"outros": []
-},
-{
-"id": 193,
-"nota": 8,
-"fonte": "SBT News",
-"titulo": "Alcolumbre e Motta articulam votação de todo o ajuste fiscal nesta quarta",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/alcolumbre-e-motta-articulam-votacao-de-todo-o-ajuste-fiscal-nesta-quarta",
-"sub": "Presidentes da Câmara e do Senado acertam análise simultânea das propostas que ampliam receitas e cortam despesas da União",
-"hora": "09/12 20:31",
-"outros": []
-},
-{
 "id": 196,
 "nota": 7,
 "fonte": "O Globo",
 "titulo": "Lula convida Benedita e Freixo para ministérios de Idosos e Direitos Humanos",
 "link": "https://oglobo.globo.com/blogs/bernardo-mello-franco/coluna/2026/12/lula-convida-benedita-e-freixo-para-ministerios-de-idosos-e-direitos-humanos.ghtml",
 "sub": "O presidente Lula convidou nesta quarta-feira a deputada Benedita da Silva e o deputado eleito Marcelo Freixo, ambos do PT-RJ, para serem ministros a partir de janeiro. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "09/12 20:29",
-"outros": []
-},
-{
-"id": 192,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Governo cede e acerta corte de 10% nas emendas em PEC do ajuste fiscal",
-"link": "https://www.metropoles.com/brasil/governo-cede-e-acerta-corte-de-10-nas-emendas-em-pec-do-ajuste-fiscal",
-"sub": "Acordo prevê corte de R$ 5,7 bilhões em 2027 caso a dívida pública cresça em relação ao PIB. Proposta deve ser votado ainda hoje no Senado",
 "hora": "09/12 20:29",
 "outros": []
 },
