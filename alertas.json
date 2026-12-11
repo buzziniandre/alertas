@@ -1,6 +1,24 @@
 {
-"atualizado": "10/12 21:19",
+"atualizado": "10/12 21:28",
 "alertas": [
+{
+"id": 544,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "PEC prevê revisão de precatórios e adia pagamento a credor que não aceitar deságio",
+"link": "https://valor.globo.com/financas/noticia/2026/12/10/pec-preve-revisao-de-precatorios-e-adia-pagamento-a-credor-que-nao-aceitar-desagio.ghtml",
+"sub": "A Proposta de Emenda à Constituição (PEC) 26/2026 prevê a criação de mecanismos que permitirão ao poder público questionar valores de precatórios mesmo após o trânsito em julgado das decisões judiciais, suspender pagamentos por prazo indeterminado e adiar em um ano a quitação de dívidas com credores",
+"hora": "10/12 21:24"
+},
+{
+"id": 543,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Governo encaminha à CMO pedido de alteração no Orçamento 2027 para acomodar promessas de campanha",
+"link": "https://valor.globo.com/politica/noticia/2026/12/10/governo-encaminha-cmo-pedido-de-alterao-no-oramento-2027-para-acomodar-promessas-de-campanha.ghtml",
+"sub": "O governo do presidente Luiz Inácio Lula da Silva encaminhou ao Congresso Nacional um ofício com pedidos de alterações no Orçamento de 2027 para acomodar medidas anunciadas durante a campanha eleitoral. Entre as mudanças propostas estão um reforço de R$ 16,7 bilhões do orçamento do Bolsa Família, a",
+"hora": "10/12 21:20"
+},
 {
 "id": 542,
 "nota": 8,
