@@ -1,14 +1,14 @@
 {
-"atualizado": "11/12 14:18",
+"atualizado": "11/12 14:21",
 "alertas": [
 {
 "id": 711,
 "nota": 7,
-"fonte": "Estadão",
-"titulo": "Câmara conclui votação da PEC do ajuste fiscal e libera doações de empresas a campanhas",
-"link": "https://www.estadao.com.br/economia/camara-pec-ajuste-fiscal-derruba-travas-financiamento-empresarial/",
-"sub": "Manchete atualizada (antes: “Câmara aprova em 2º turno PEC do ajuste fiscal e derruba travas a financiamento empresarial”).",
-"hora": "11/12 14:18"
+"fonte": "Metrópoles",
+"titulo": "Ajuste fiscal: veja as medidas previstas na PEC e o que mudou no texto",
+"link": "https://www.metropoles.com/brasil/ajuste-fiscal-veja-as-medidas-previstas-na-pec-e-o-que-mudou-no-texto",
+"sub": "Texto estabelece gatilhos para conter despesas, altera regras de precatórios e muda limites para doações empresariais às campanhas",
+"hora": "11/12 14:17"
 },
 {
 "id": 709,
@@ -26,6 +26,15 @@
 "titulo": "Governo propõe incluir Desenrola, Pé-de-Meia e Pix MEI no Orçamento de 2027",
 "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-incluir-desenrola-pe-de-meia-e-pix-mei-no-orcamento-de-2027/",
 "sub": "Governo propõe incluir programas sociais como Desenrola e Pé-de-Meia no Orçamento de 2027 com impacto fiscal.",
+"hora": "11/12 14:16"
+},
+{
+"id": 712,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Câmara dos Deputados conclui votação da PEC fiscal, que será promulgada às 17h",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/11/camara-dos-deputados-conclui-votacao-da-pec-fiscal-que-sera-promulgada-as-17h.htm",
+"sub": "Por Ricardo Brito",
 "hora": "11/12 14:16"
 },
 {
