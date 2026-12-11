@@ -1,6 +1,26 @@
 {
-"atualizado": "11/12 17:44",
+"atualizado": "11/12 17:48",
 "alertas": [
+{
+"id": 743,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Lula recebe Kassab, cotado para ministério, e lideranças do PSD no Alvorada",
+"link": "https://www.metropoles.com/brasil/lula-recebe-kassab-cotado-para-ministerio-e-liderancas-do-psd-no-alvorada",
+"sub": "Lula recebe Kassab no Alvorada para tratar de cargos na Esplanada.",
+"hora": "11/12 17:48",
+"outros": []
+},
+{
+"id": 742,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Congresso conclui votação do pacote fiscal; veja como ficaram a PEC do corte de gastos e o projeto que aumenta impostos",
+"link": "https://g1.globo.com/politica/noticia/2026/12/11/congresso-conclui-votacao-do-pacote-fiscal-veja-como-ficaram-a-pec-do-corte-de-gastos-e-o-projeto-que-aumenta-impostos.ghtml",
+"sub": "Senado aprova PEC do Ajuste Fiscal em 2º turno Nos últimos dias, a Câmara dos Deputados e o Senado se debruçaram sobre o pacote de ajuste fiscal proposto pelo governo do presidente Luiz Inácio Lula da Silva (PT) para tentar reequilibrar as contas públicas. A equipe econômica apresentou dois textos:",
+"hora": "11/12 17:45",
+"outros": []
+},
 {
 "id": 741,
 "nota": 7,
