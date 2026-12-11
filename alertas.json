@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 16:54",
+"atualizado": "11/12 16:56",
 "alertas": [
 {
 "id": 733,
@@ -5015,15 +5015,6 @@
 "hora": "09/12 16:54"
 },
 {
-"id": 78,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Oposição aposta em emendas para modificar texto da PEC do ajuste fiscal",
-"link": "https://economia.uol.com.br/noticias/redacao/2026/12/09/oposicao-aposta-em-emendas-para-modificar-texto-da-pec-do-ajuste-fiscal.htm",
-"sub": "m uma ofensiva para modificar pontos da PEC do ajuste fiscal, a oposição no Senado apresentou, nesta quarta-feira (9), uma série de propostas às vésperas do início da votação do texto. As iniciativas...",
-"hora": "09/12 16:53"
-},
-{
 "id": 79,
 "nota": 8,
 "fonte": "Estadão",
@@ -5031,15 +5022,6 @@
 "link": "https://www.estadao.com.br/economia/congresso-aceita-corte-de-emendas-mas-exige-que-governo-corte-mais-gastos-e-envolva-judiciario/",
 "sub": "Congresso aceita corte de emendas, mas exige que governo corte mais gastos e envolva Judiciário.",
 "hora": "09/12 16:51"
-},
-{
-"id": 77,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Governo avalia reduzir gatilho da despesa para 1,5% na PEC do ajuste fiscal",
-"link": "https://valor.globo.com/politica/noticia/2026/12/09/governo-avalia-reduzir-gatilho-da-despesa-para-15percent-na-pec-do-ajuste-fiscal.ghtml",
-"sub": "O governo de Luiz Inácio Lula da Silva (PT) avalia reduzir de 1,8% para 1,5% o limite de crescimento real da despesa primária quando houver aumento da dívida pública. O percentual de 1,8% consta na proposta de emenda à Constituição (PEC) que promove um novo ajuste fiscal, mas poderá ser reduzido pel",
-"hora": "09/12 16:46"
 }
 ]
 }
