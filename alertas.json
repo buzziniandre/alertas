@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 15:20",
+"atualizado": "11/12 15:25",
 "alertas": [
+{
+"id": 724,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Relator nega que PEC fiscal libere financiamento ilimitado de campanhas",
+"link": "https://www.poder360.com.br/poder-congresso/relator-nega-que-pec-fiscal-libere-financiamento-ilimitado-de-campanhas/",
+"sub": "Mauro Benevides afirma que candidatos poderão complementar recursos públicos com doações de empresas",
+"hora": "11/12 15:23"
+},
 {
 "id": 723,
 "nota": 7,
@@ -8,7 +17,7 @@
 "titulo": "Inflação sobe 0,36% em novembro com a maior alta dos alimentos em 4 anos",
 "link": "https://www.estadao.com.br/economia/inflacao-ipca-ibge-novembro-2026/",
 "sub": "Manchete atualizada (antes: “IPCA: inflação acelera em novembro e fica em 0,36%, puxada pelo preço dos alimentos”).",
-"hora": "11/12 15:20"
+"hora": "11/12 15:23"
 },
 {
 "id": 722,
