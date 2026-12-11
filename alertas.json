@@ -1,6 +1,16 @@
 {
-"atualizado": "11/12 19:01",
+"atualizado": "11/12 19:03",
 "alertas": [
+{
+"id": 755,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Marinho faz movimento político com a PEC do ajuste de olho na presidência do Senado",
+"link": "https://www1.folha.uol.com.br/colunas/adriana-fernandes/2026/12/marinho-faz-movimento-politico-com-a-pec-do-ajuste-de-olho-na-presidencia-do-senado.shtml",
+"sub": "A tentativa de drible para antecipar receitas futuras com a venda de petróleo do pré-sal e direcionar o dinheiro para um fundo de investimentos fora do Orçamento e das regras fiscais quase pôs a pique a credibilidade do pacote de ajuste fiscal do governo Lula . Leia mais (12/11/2026 - 19h00)",
+"hora": "11/12 19:00",
+"outros": []
+},
 {
 "id": 754,
 "nota": 7,
@@ -5385,46 +5395,6 @@
 "outros": []
 },
 {
-"id": 142,
-"nota": 8,
-"fonte": "CBN",
-"titulo": "Pacote fiscal: Relator derruba cobrança de imposto rural e muda IOF por IR para investimentos isentos",
-"link": "https://cbn.globo.com/economia/noticia/2026/12/09/pacote-fiscal-relator-derruba-cobranca-de-imposto-rural-e-muda-iof-por-ir-para-investimentos-isentos.ghtml",
-"sub": "O relator do projeto que prevê taxação de bets, big techs e investimentos isentos, Cláudio Cajado (PP-BA) apresentou um substitutivo cortando a cobrança de 10% sobre lucros de pessoas físicas no campo e reuniu no mesmo texto a tributação para investimento isentos. Além disso, o parlamentar acrescent",
-"hora": "09/12 19:00",
-"outros": []
-},
-{
-"id": 143,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "PT resiste a corte em fundo partidário e teme volta de doações empresariais",
-"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/pt-resiste-a-corte-em-fundo-partidario-e-teme-volta-de-doacoes-empresariais.shtml",
-"sub": "A bancada do PT na Câmara e no Senado discorda da proposta de cortar 30% dos fundos partidário e eleitoral, como previsto no ajuste fiscal do governo Lula , porque teme a volta das doações empresariais. Leia mais (12/09/2026 - 19h00)",
-"hora": "09/12 19:00",
-"outros": []
-},
-{
-"id": 141,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Com Selic mantida a 13,75% ao ano, Brasil tem terceiro maior juro real do mundo",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/com-selic-mantida-a-1375percent-ao-ano-brasil-fica-na-terceira-posicao-em-ranking-global-de-juros-reais.ghtml",
-"sub": "Com a decisão do Comitê de Política Monetária (Copom), do Banco Central, em manter a taxa básica de juros (Selic), a 13,75% ao ano, o Brasil cai para a terceira colocação no ranking dos juros reais elaborado pelo MoneYou em parceria com a Lev Intelligence. A taxa real de de juros no país é de 7,91%,",
-"hora": "09/12 18:57",
-"outros": []
-},
-{
-"id": 139,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Juros: Banco Central mantém taxa Selic em 13,75% ao ano",
-"link": "https://www.metropoles.com/brasil/juros-copom-mantem-selic-em-1375-ao-ano",
-"sub": "Decisão vem em meio à tramitação de medidas de ajuste fiscal do governo federal, alta de juros nos EUA e indicadores de inflação e PIB",
-"hora": "09/12 18:55",
-"outros": []
-},
-{
 "id": 146,
 "nota": 8,
 "fonte": "Estadão",
@@ -5432,16 +5402,6 @@
 "link": "https://www.estadao.com.br/economia/copom-dezembro-2026-selic-juros/",
 "sub": "Banco Central mantém juros em 13,75% ao ano em decisão unânime, conforme esperado.",
 "hora": "09/12 18:55",
-"outros": []
-},
-{
-"id": 137,
-"nota": 8,
-"fonte": "CBN",
-"titulo": "Lula reúne cotados para ministérios do próximo mandato no Palácio da Alvorada",
-"link": "https://cbn.globo.com/politica/noticia/2026/12/09/lula-reune-cotados-para-ministerios-do-proximo-mandato-no-palacio-da-alvorada.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva está reunido, nesta quarta-feira (9), no Palácio da Alvorada, com nomes cotados para integrar a Esplanada dos Ministérios a partir do próximo ano. Entre os participantes estão Camilo Santana (PT) e Rui Costa (PT), além do governador reeleito do Piauí, Rafael Fo",
-"hora": "09/12 18:53",
 "outros": []
 },
 {
