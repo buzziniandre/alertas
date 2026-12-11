@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 21:37",
+"atualizado": "10/12 21:43",
 "alertas": [
+{
+"id": 548,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "PEC fiscal prevê nova regra para autorizar pagamento de precatórios",
+"link": "https://www.metropoles.com/brasil/pec-fiscal-preve-nova-regra-para-autorizar-pagamento-de-precatorios",
+"sub": "Precatórios são dívidas da União reconhecidas em Justiça em decisões que não cabem mais recurso",
+"hora": "10/12 21:39"
+},
 {
 "id": 545,
 "nota": 8,
