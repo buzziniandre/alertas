@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 18:50",
+"atualizado": "11/12 18:57",
 "alertas": [
 {
 "id": 754,
@@ -170,6 +170,11 @@
 "f": "CBN",
 "t": "Congresso promulga PEC do ajuste fiscal",
 "l": "https://cbn.globo.com/economia/noticia/2026/12/11/congresso-promulga-pec-do-ajuste-fiscal.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Cotados para ministérios de Lula vão à sessão da PEC e recebem saudações",
+"l": "https://www.metropoles.com/brasil/cotados-para-ministerios-de-lula-vao-a-sessao-da-pec-e-recebem-saudacoes"
 }
 ]
 },
@@ -5437,16 +5442,6 @@
 "link": "https://www.estadao.com.br/economia/copom-dezembro-2026-selic-juros/",
 "sub": "Banco Central mantém juros em 13,75% ao ano em decisão unânime, conforme esperado.",
 "hora": "09/12 18:55",
-"outros": []
-},
-{
-"id": 135,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Comissão do Senado aprova CBS com alíquota abaixo do cálculo do TCU",
-"link": "https://veja.abril.com.br/economia/comissao-do-senado-aprova-cbs-com-aliquota-abaixo-do-calculo-do-tcu/",
-"sub": "O percentual para o imposto é inferior ao estimado pelo Tribunal de Contas da União no fim de outubro. Texto vai ao plenário da Casa",
-"hora": "09/12 18:53",
 "outros": []
 },
 {
