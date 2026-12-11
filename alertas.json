@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 09:58",
+"atualizado": "11/12 10:08",
 "alertas": [
+{
+"id": 627,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Ajuste fiscal: Câmara vota destaques da PEC do corte de gastos nesta sexta-feira",
+"link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+"sub": "Manchete atualizada (antes: “Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto que taxa big techs também”). Ajuste fiscal: Câmara vota destaques da PEC do corte de gastos nesta sexta-feira Deputados aprovaram a proposta em 1º turno na noite de quinta-feira. Foram 356 votos a f",
+"hora": "11/12 10:08"
+},
 {
 "id": 626,
 "nota": 7,
@@ -432,15 +441,6 @@
 "link": "https://www.poder360.com.br/poder-congresso/camara-aprova-pl-do-ajuste-fiscal-e-mantem-tributacao-de-fiagro/",
 "sub": "Deputados mantiveram IR de 5% sobre rendimentos de FIIs e Fiagros; proposta, que também eleva tributos sobre bancos e big techs, segue para sanção presidencial",
 "hora": "11/12 01:14"
-},
-{
-"id": 563,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto que taxa big techs também",
-"link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-"sub": "Manchete atualizada (antes: “Câmara aprova texto-base da PEC do ajuste fiscal aprovada pelo Senado; Motta abre a votação do PL”). Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto que taxa big techs também Foram 356 votos a favor, 116 contra e três abstenções. Deputados votarã",
-"hora": "11/12 00:21"
 },
 {
 "id": 578,
