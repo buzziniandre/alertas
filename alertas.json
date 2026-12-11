@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 10:24",
+"atualizado": "11/12 10:36",
 "alertas": [
+{
+"id": 633,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Cotado para a Secom, Reginaldo Lopes se reúne com Lula no Alvorada",
+"link": "https://www.metropoles.com/brasil/cotado-para-a-secom-reginaldo-lopes-se-reune-com-lula-no-alvorada",
+"sub": "Presidente recebe deputado mineiro no Alvorada nesta sexta (11/12), sob expectativa de novos anúncios para a Esplanada",
+"hora": "11/12 10:30"
+},
 {
 "id": 631,
 "nota": 8,
