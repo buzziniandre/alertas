@@ -1,6 +1,114 @@
 {
-"atualizado": "11/12 04:44",
+"atualizado": "11/12 05:06",
 "alertas": [
+{
+"id": 596,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Petistas esperam que Lula anuncie Gleisi e Fonteles no sábado",
+"link": "https://www.metropoles.com/colunas/gustavo-zucchi/petistas-esperam-que-lula-anuncie-gleisi-e-fonteles-no-sabado",
+"sub": "Lideranças petistas têm a expectativa de que, em live no sábado (12/12), Lula anuncia ao menos dois ministros do partido para seu governo",
+"hora": "11/12 05:00"
+},
+{
+"id": 595,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Fachin recebe Durigan e Trabuco em meio a negociações",
+"link": "https://valor.globo.com/politica/noticia/2026/12/11/fachin-recebe-durigan-e-trabuco-em-meio-a-negociacoes.ghtml",
+"sub": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, recebeu na quinta-feira (10) o ministro da Fazenda, Dario Durigan, e o futuro ministro da Fazenda, Luiz Carlos Trabuco. O encontro ocorreu em meio às discussões sobre o reajuste de salários de ministros e da trava de despesas de crescimen",
+"hora": "11/12 05:00"
+},
+{
+"id": 585,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Desoneração de etanol e gasolina é prorrogada",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/11/desoneracao-de-etanol-e-gasolina-e-prorrogada.ghtml",
+"sub": "O governo federal prorrogou até 31 de dezembro a desoneração da gasolina e do etanol para evitar pressão sob os preços ao consumidor. Segundo o Ministério da Fazenda, a prorrogação é necessária devido à persistência de riscos de oferta no mercado de combustível e à exposição do mercado brasileiro às",
+"hora": "11/12 05:00"
+},
+{
+"id": 586,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Cide digital preocupa plataformas de comércio eletrônico",
+"link": "https://valor.globo.com/politica/noticia/2026/12/11/cide-digital-preocupa-plataformas-de-comercio-eletronico.ghtml",
+"sub": "Plataformas de comércio eletrônico manifestaram preocupação com a inclusão de marketplaces entre as atividades tributadas pela Contribuição de Intervenção no Domínio Econômico (Cide) digital, proposta no projeto de lei 6.155/26, e já se movimentam para tentar reverter a medida por meio de pressões d",
+"hora": "11/12 05:00"
+},
+{
+"id": 587,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Ajuste fiscal avança no Congresso após concessões do governo",
+"link": "https://valor.globo.com/impresso/noticia/2026/12/11/ajuste-fiscal-avanca-no-congresso-apos-concessoes-do-governo.ghtml",
+"sub": "O Congresso avançou, na quinta-feira (10), com a aprovação da segunda etapa do ajuste fiscal proposto pelo governo. O Senado concluiu a votação da proposta de emenda à Constituição (PEC) e do projeto de lei (PL), após o Executivo realizar concessões aos parlamentares. Já a Câmara dos Deputados aprov",
+"hora": "11/12 05:00"
+},
+{
+"id": 588,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Anelize Almeida segue na PGFN e Barreirinhas é mantido na Receita Federal",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/11/anelize-almeida-segue-na-pgfn-e-barreirinhas-e-mantido-na-receita-federal.ghtml",
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "11/12 05:00"
+},
+{
+"id": 589,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Decepção fiscal eleva ansiedade por equipe de Trabuco",
+"link": "https://valor.globo.com/financas/noticia/2026/12/11/decepcao-fiscal-eleva-ansiedade-por-equipe-de-trabuco.ghtml",
+"sub": "O mercado segue bastante incomodado com o pacote fiscal que tramita no Congresso Nacional e tem se agarrado à ainda desconhecida composição do futuro Ministério da Fazenda para manter expectativas de que algum ajuste fiscal crível de fato sairá do papel. Matéria exclusiva para assinantes. Para ter a",
+"hora": "11/12 05:00"
+},
+{
+"id": 590,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Número menor era desejável, mas redução da alíquota da CBS é avanço",
+"link": "https://valor.globo.com/opiniao/coluna/numero-menor-era-desejavel-mas-reducao-da-aliquota-da-cbs-e-avanco.ghtml",
+"sub": "Divulgação O Senado definiu em 10,5% a alíquota da Contribuição de Bens e Serviços (CBS) para o ano que vem, abaixo dos 11,3% que haviam sido calculados pelo Tribunal de Contas da União (TCU). Tributo que vai reunir o PIS e a Cofins a partir do ano que vem, a CBS terá a sua taxa determinada pelos se",
+"hora": "11/12 05:00"
+},
+{
+"id": 591,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Queda do hiato do produto traz alerta de freio monetário excessivo, diz Ibre",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/11/queda-do-hiato-do-produto-traz-alerta-de-freio-monetario-excessivo-diz-ibre.ghtml",
+"sub": "A divulgação do Produto Interno Bruto (PIB) do terceiro trimestre, que mostrou queda de 0,4% frente aos três meses anteriores, trouxe também a forte redução do hiato do produto, que é a diferença entre o PIB real e o PIB potencial de uma economia. Estudo dos economistas Claudio Considera e Bruno Toz",
+"hora": "11/12 05:00"
+},
+{
+"id": 592,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Pacote fiscal avança, mas com impacto menor",
+"link": "https://valor.globo.com/politica/noticia/2026/12/11/pacote-fiscal-avanca-mas-com-impacto-menor.ghtml",
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "11/12 05:00"
+},
+{
+"id": 593,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "‘Sou uma pessoa fácil de relacionar’, diz Camilo",
+"link": "https://valor.globo.com/politica/coluna/sou-uma-pessoa-facil-de-relacionar-diz-camilo.ghtml",
+"sub": "A votação do novo pacote fiscal, a toque de caixa, jogou luz sobre a sintonia fina entre o presidente do Senado, Davi Alcolumbre (União-AP), e o senador Camilo Santana (CE), líder do PT e futuro ministro da Casa Civil. Questionado sobre essa afinidade, Camilo atribuiu ao seu temperamento: “Sou uma p",
+"hora": "11/12 05:00"
+},
+{
+"id": 594,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "No Senado, governo mostrou que pode pactuar com oposição",
+"link": "https://valor.globo.com/politica/noticia/2026/12/11/no-senado-governo-mostrou-que-pode-pactuar-com-oposicao.ghtml",
+"sub": "O relator do ajuste fiscal pelo lado da despesa, senador Camilo Santana (PT-CE), deu na noite de quarta-feira (9) uma demonstração do pragmatismo com que deve exercer a pasta da Casa Civil, caso seja confirmado no cargo pelo presidente Luiz Inácio Lula da Silva. Entre idas e vindas, o Senado aprovou",
+"hora": "11/12 05:00"
+},
 {
 "id": 584,
 "nota": 7,
