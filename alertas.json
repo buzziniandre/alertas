@@ -1,6 +1,24 @@
 {
-"atualizado": "11/12 11:37",
+"atualizado": "11/12 11:40",
 "alertas": [
+{
+"id": 650,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Ajuste fiscal: Câmara analisa destaques da PEC do corte de gastos nesta sexta-feira; ASSISTA",
+"link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+"sub": "Manchete atualizada (antes: “Ajuste fiscal: Câmara aprova financiamento privado de campanhas sem limite de valor e segue com análise de destaques da PEC; ASSISTA”). Ajuste fiscal: Câmara analisa destaques da PEC do corte de gastos nesta sexta-feira; ASSISTA Deputados aprovaram a proposta em 1º turno",
+"hora": "11/12 11:39"
+},
+{
+"id": 651,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "PEC do ajuste: Câmara retira teto de doação de empresas para campanhas",
+"link": "https://www.cnnbrasil.com.br/politica/pec-do-ajuste-camara-retira-teto-de-doacao-de-empresas-para-campanhas/",
+"sub": "Câmara retira teto de doação de empresas para campanhas na PEC do ajuste.",
+"hora": "11/12 11:39"
+},
 {
 "id": 648,
 "nota": 7,
@@ -83,6 +101,15 @@
 "hora": "11/12 11:24"
 },
 {
+"id": 649,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Brasil lidera reação contra propostas econômicas dos EUA e amplia impasse no G20",
+"link": "https://g1.globo.com/economia/noticia/2026/12/11/brasil-g20-eua.ghtml",
+"sub": "'O povo disse: o futuro do Brasil pertence a nós', diz Lula citando Trump e big techs Brasil e Estados Unidos caminham para um novo confronto na cúpula do G20, que será realizada na próxima semana, em Miami, nos Estados Unidos. As divergências entre os dois países aumentam o risco de que o encontro",
+"hora": "11/12 11:24"
+},
+{
 "id": 641,
 "nota": 7,
 "fonte": "Valor",
@@ -108,6 +135,15 @@
 "link": "https://www.cnnbrasil.com.br/blogs/taina-falcao/politica/lula-deve-anunciar-ministerios-do-centrao-na-proxima-semana/",
 "sub": "Anúncio de ministérios do Centrão previsto para a próxima semana avança na montagem da base.",
 "hora": "11/12 10:49"
+},
+{
+"id": 627,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Câmara retoma análise da PEC do ajuste fiscal; acompanhe ao vivo",
+"link": "https://www.cnnbrasil.com.br/politica/camara-retoma-analise-da-pec-do-ajuste-fiscal-acompanhe-ao-vivo/",
+"sub": "Câmara vota destaques da PEC do ajuste fiscal nesta sexta-feira após aprovação em 1º turno.",
+"hora": "11/12 10:45"
 },
 {
 "id": 637,
@@ -171,15 +207,6 @@
 "link": "https://www.poder360.com.br/poder-economia/bank-of-america-ve-2027-como-ano-perdido-para-o-brasil/",
 "sub": "David Beker estima alta de 0,3% do PIB e inflação de 5,2% no próximo ano, com risco de estagflação",
 "hora": "11/12 10:11"
-},
-{
-"id": 627,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Ajuste fiscal: Câmara vota destaques da PEC do corte de gastos nesta sexta-feira",
-"link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-"sub": "Manchete atualizada (antes: “Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto que taxa big techs também”). Ajuste fiscal: Câmara vota destaques da PEC do corte de gastos nesta sexta-feira Deputados aprovaram a proposta em 1º turno na noite de quinta-feira. Foram 356 votos a f",
-"hora": "11/12 10:08"
 },
 {
 "id": 629,
@@ -5067,15 +5094,6 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/09/reforma-tributaria-relatorio-preve-revisao-trimestral-de-calculo-da-aliquota-da-cbs.ghtml",
 "sub": "O relatório apresentado nesta quarta-feira pelo senador Eduardo Braga (MDB-AM) sobre a alíquota de referência da Contribuição sobre Bens e Serviços (CBS) prevê uma revisão trimestral do cálculo da alíquota. Braga estabeleceu em seu parecer uma alíquota de referência de 10,5% para 2027. O percentual",
 "hora": "09/12 11:41"
-},
-{
-"id": 1,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Reforma tributária: Braga propõe CBS de 10,5%, abaixo do percentual do TCU",
-"link": "https://sbtnews.sbt.com.br/noticia/economia/reforma-tributaria-relator-propoe-aliquota-de-10-5-para-a-cbs",
-"sub": "Manchete atualizada (antes: “Reforma tributária: relator propõe alíquota de 10,5% para a CBS”). Relator manteve os benefícios fiscais previstos na reforma tributária, mas alterou os anos-base do cálculo e a estimativa de perdas de arrecadação",
-"hora": "09/12 11:38"
 }
 ]
 }
