@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 19:56",
+"atualizado": "11/12 20:01",
 "alertas": [
 {
 "id": 761,
@@ -8,6 +8,16 @@
 "titulo": "Lula marca nova reunião com o Centrão para definir ministérios",
 "link": "https://sbtnews.sbt.com.br/noticia/politica/lula-marca-nova-reuniao-com-centrao-para-definir-ministerios",
 "sub": "Presidente quer mais uma rodada de negociações na próxima semana, após participar de reunião do G20",
+"hora": "11/12 19:53",
+"outros": []
+},
+{
+"id": 762,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Lula monta ‘cozinha’ do Planalto, MDB volta ao núcleo do governo e Kassab fica com Cidades",
+"link": "https://www.estadao.com.br/politica/lula-monta-cozinha-do-planalto-mdb-volta-ao-nucleo-do-governo-e-kassab-fica-com-cidades/",
+"sub": "MDB retorna ao núcleo do governo e Kassab assume Cidades, definindo desenho da Esplanada.",
 "hora": "11/12 19:53",
 "outros": []
 },
@@ -5162,16 +5172,6 @@
 "link": "https://www.estadao.com.br/politica/pt-faz-campanha-para-manter-barchini-no-mec-e-lula-deve-deixar-pasta-na-cota-pessoal/",
 "sub": "Pressão do PT para manter Barchini no MEC define composição da Esplanada e sinaliza espaço da base aliada.",
 "hora": "09/12 19:57",
-"outros": []
-},
-{
-"id": 178,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Incluída por relator em proposta de ajuste fiscal, liberação de cigarro eletrônico contraria evidências de males à saúde",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/incluida-por-relator-em-proposta-de-ajuste-fiscal-liberacao-de-cigarro-eletronico-contraria-evidencias-de-males-a-saude.ghtml",
-"sub": "Pesquisas internacionais mostram que, embora os vapes não contenham todos os produtos químicos perigosos dos cigarros, eles trazem seus próprios riscos. São considerados pelos cientistas tão tão ou mais viciantes que os produtos convencionais, com maior vulnerabilidade para os jovens, cujos cérebros",
-"hora": "09/12 19:50",
 "outros": []
 },
 {
