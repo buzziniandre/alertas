@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 23:33",
+"atualizado": "10/12 23:35",
 "alertas": [
 {
 "id": 563,
@@ -20,12 +20,39 @@
 "hora": "10/12 23:33"
 },
 {
+"id": 567,
+"nota": 9,
+"fonte": "Metrópoles",
+"titulo": "Câmara aprova PEC do ajuste fiscal de Lula em primeiro turno",
+"link": "https://www.metropoles.com/brasil/camara-aprova-pec-do-ajuste-fiscal-de-lula-em-primeiro-turno",
+"sub": "Proposta determina corte de emendas parlamentares e de despesas públicas caso a dívida cresça; texto ainda precisa passar pelo segundo turno",
+"hora": "10/12 23:32"
+},
+{
+"id": 566,
+"nota": 9,
+"fonte": "SBT News",
+"titulo": "Câmara aprova ajuste fiscal com novo limite para gastos do governo",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/camara-aprova-ajuste-fiscal-com-novo-limite-para-gastos-do-governo",
+"sub": "PEC limita a alta anual dos gastos a 1,8% acima da inflação se a dívida crescer mais que a economia; restrição a repasses a estados e municípios foi retirada",
+"hora": "10/12 23:31"
+},
+{
 "id": 561,
 "nota": 8,
 "fonte": "Veja",
 "titulo": "Câmara aprova em primeiro turno PEC do ajuste fiscal",
 "link": "https://veja.abril.com.br/economia/camara-aprova-pec-do-ajuste-fiscal/",
 "sub": "Proposta estabelece mecanismos de contenção de despesas quando a dívida pública cresce em relação ao PIB",
+"hora": "10/12 23:30"
+},
+{
+"id": 565,
+"nota": 9,
+"fonte": "O Globo",
+"titulo": "PEC do ajuste fiscal: veja como votou cada deputado e partido",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/pec-do-ajuste-fiscal-veja-como-votou-cada-deputado-e-partido.ghtml",
+"sub": "A Câmara dos Deputados aprovou nesta quinta-feira a Proposta de Emenda à Constituição (PEC) do Ajuste Fiscal. A proposta cria gatilhos de contenção de gastos sempre que a dívida pública cresce em relação ao PIB e faz parte do pacote de ajuste fiscal do governo. A PEC foi aprovada mais cedo pelo Sena",
 "hora": "10/12 23:30"
 },
 {
