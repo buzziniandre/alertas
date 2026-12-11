@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 18:13",
+"atualizado": "11/12 18:18",
 "alertas": [
 {
 "id": 747,
@@ -115,6 +115,11 @@
 "f": "CNN Brasil",
 "t": "Análise: Ajuste fiscal desfigurado é vitória do fisiologismo",
 "l": "https://www.cnnbrasil.com.br/blogs/thais-heredia/politica/analise-ajuste-fiscal-desfigurado-e-vitoria-do-fisiologismo/"
+},
+{
+"f": "Poder360",
+"t": "Entenda o que muda com a emenda de ajuste fiscal de Lula",
+"l": "https://www.poder360.com.br/poder-congresso/entenda-o-que-muda-com-a-emenda-de-ajuste-fiscal-de-lula/"
 }
 ]
 },
@@ -5526,16 +5531,6 @@
 "link": "https://www.metropoles.com/brasil/ajuste-motta-diz-que-camara-vota-pl-hoje-e-pec-na-5a-caso-senado-a-aprove",
 "sub": "Presidente da Câmara prevê análise do projeto de arrecadação nesta quarta e da proposta de contenção de gastos na quinta-feira",
 "hora": "09/12 18:16",
-"outros": []
-},
-{
-"id": 116,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "CMO aprova texto-base da LDO de 2027 e deixa destaques para quinta",
-"link": "https://www.metropoles.com/brasil/cmo-aprova-texto-base-da-ldo-de-2027-e-deixa-destaques-para-quinta",
-"sub": "Relatório de Eduardo Gomes (PL-TO) mantém meta de superávit de R$ 73,2 bilhões. Texto ainda precisa passar pelo plenário do Congresso",
-"hora": "09/12 18:09",
 "outros": []
 }
 ]
