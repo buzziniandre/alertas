@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 23:08",
+"atualizado": "10/12 23:19",
 "alertas": [
+{
+"id": 558,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Centrão faz manobra para liberar financiamento de campanha por empresas sem limites",
+"link": "https://g1.globo.com/politica/noticia/2026/12/10/centrao-faz-manobra-e-libera-financiamento-de-campanha-por-empresas-sem-limites.ghtml",
+"sub": "Câmara pode aprovar ainda hoje (10/12) PEC de ajuste fiscal que já passou pelo Senado Partidos do Centrão articulam a volta do financiamento privado de campanhas de maneira indiscriminada durante a votação do pacote do ajuste fiscal. A mudança está sendo discutida na Câmara dos Deputados na noite de",
+"hora": "10/12 23:12"
+},
 {
 "id": 557,
 "nota": 7,
