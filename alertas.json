@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 23:35",
+"atualizado": "10/12 23:38",
 "alertas": [
 {
 "id": 563,
@@ -54,6 +54,15 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/10/pec-do-ajuste-fiscal-veja-como-votou-cada-deputado-e-partido.ghtml",
 "sub": "A Câmara dos Deputados aprovou nesta quinta-feira a Proposta de Emenda à Constituição (PEC) do Ajuste Fiscal. A proposta cria gatilhos de contenção de gastos sempre que a dívida pública cresce em relação ao PIB e faz parte do pacote de ajuste fiscal do governo. A PEC foi aprovada mais cedo pelo Sena",
 "hora": "10/12 23:30"
+},
+{
+"id": 568,
+"nota": 9,
+"fonte": "Estadão",
+"titulo": "Câmara aprova em 1º turno PEC que corta 10% de emendas e retoma doações de empresas a campanhas",
+"link": "https://www.estadao.com.br/economia/camara-aprova-em-1-turno-pec-que-corta-10-de-emendas-e-retoma-doacoes-de-empresas-a-campanhas/",
+"sub": "Aprovação em 1º turno de PEC com corte de emendas e retorno de doações privadas impacta risco fiscal.",
+"hora": "10/12 23:29"
 },
 {
 "id": 560,
