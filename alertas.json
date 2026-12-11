@@ -1,6 +1,33 @@
 {
-"atualizado": "11/12 13:46",
+"atualizado": "11/12 13:50",
 "alertas": [
+{
+"id": 699,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Congresso aprova PEC de ajuste fiscal para Lula 4 e reduz economia prevista",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/camara-retoma-votacao-da-pec-do-ajuste-fiscal-acompanhe-ao-vivo.shtml",
+"sub": "Manchete atualizada (antes: “Câmara aprova PEC do ajuste fiscal em segundo turno”). A Câmara dos Deputados aprovou nesta sexta-feira (11) o segundo turno da PEC (proposta de emenda à Constituição) de ajuste fiscal do governo de Luiz Inácio Lula da Silva (PT). Leia mais (12/11/2026 - 10h43)",
+"hora": "11/12 13:50"
+},
+{
+"id": 700,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Câmara aprova PEC do ajuste fiscal, com economia de R$ 70 bi e retomada de financiamento privado de campanha",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/11/camara-votacao-da-pec-do-ajuste-fiscal.ghtml",
+"sub": "Manchete atualizada (antes: “Câmara aprova texto-base da PEC do ajuste fiscal em 2º turno”). A Câmara dos Deputados concluiu a votação da proposta de emenda à Constituição (PEC) do ajuste fiscal, que cria gatilhos de limitação de gastos e corte de benefícios tributários em momentos de aumento da dív",
+"hora": "11/12 13:50"
+},
+{
+"id": 701,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Câmara aprova PEC do ajuste fiscal com corte de R$ 70 bilhões em despesas",
+"link": "https://g1.globo.com/politica/noticia/2026/12/11/camara-pec-ajuste-fiscal-segundo-turno.ghtml",
+"sub": "Manchete atualizada (antes: “Câmara aprova, em segundo turno, texto-base da PEC do ajuste fiscal”). A Câmara dos Deputados aprovou nesta sexta-feira (11) a Proposta de Emenda à Constituição (PEC) do ajuste fiscal, que estabelece medidas de contenção de gastos públicos caso a dívida do governo aument",
+"hora": "11/12 13:50"
+},
 {
 "id": 698,
 "nota": 7,
@@ -74,24 +101,6 @@
 "hora": "11/12 13:01"
 },
 {
-"id": 685,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Câmara aprova PEC do ajuste fiscal em segundo turno",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/camara-retoma-votacao-da-pec-do-ajuste-fiscal-acompanhe-ao-vivo.shtml",
-"sub": "Manchete atualizada (antes: “Câmara começa a discutir segundo turno da PEC do ajuste fiscal; acompanhe ao vivo”). A Câmara dos Deputados aprovou nesta sexta-feira (11) a votação da PEC (proposta de emenda à Constituição) de ajuste fiscal do governo de Luiz Inácio Lula da Silva (PT) em segundo turno.",
-"hora": "11/12 13:01"
-},
-{
-"id": 686,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Câmara aprova texto-base da PEC do ajuste fiscal em 2º turno",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/11/camara-votacao-da-pec-do-ajuste-fiscal.ghtml",
-"sub": "Manchete atualizada (antes: “Câmara conclui votação da PEC do ajuste fiscal em 1º turno e irá analisar 2º turno nesta sexta-feira”). A Câmara dos Deputados concluiu em 2º turno a votação do texto-base da proposta de emenda à Constituição (PEC) do ajuste fiscal, que cria gatilhos de limitação de gast",
-"hora": "11/12 13:01"
-},
-{
 "id": 683,
 "nota": 8,
 "fonte": "SBT News",
@@ -135,15 +144,6 @@
 "link": "https://www.metropoles.com/brasil/camara-aprova-pec-do-ajuste-fiscal",
 "sub": "Proposta estabelece gatilhos para conter despesas públicas, reduz recursos para emendas e prevê mudanças em benefícios fiscais e precatórios",
 "hora": "11/12 12:56"
-},
-{
-"id": 681,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Câmara aprova, em segundo turno, texto-base da PEC do ajuste fiscal",
-"link": "https://g1.globo.com/politica/noticia/2026/12/11/camara-pec-ajuste-fiscal-segundo-turno.ghtml",
-"sub": "A Câmara dos Deputados aprovou nesta sexta-feira (11), em segundo turno, o texto-base da Proposta de Emenda à Constituição (PEC) do ajuste fiscal, que estabelece medidas de contenção de gastos públicos caso a dívida do governo aumente em relação ao tamanho da economia brasileira. Para ser aprovada,",
-"hora": "11/12 12:55"
 },
 {
 "id": 677,
@@ -5148,15 +5148,6 @@
 "link": "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-entra-em-campo-nas-negociacoes-pela-aprovacao-do-pacote-fiscal.shtml",
 "sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco , entrou em campo nas negociações políticas do segundo pacote de medidas fiscais. Leia mais (12/09/2026 - 13h53)",
 "hora": "09/12 13:53"
-},
-{
-"id": 34,
-"nota": 7,
-"fonte": "PlatôBR",
-"titulo": "O que Rui Costa quer com Minas e Energia?",
-"link": "https://platobr.com.br/o-que-rui-costa-quer-com-minas-e-energia",
-"sub": "O mercado de mineração aguarda, com alguma consternação, a confirmação ou não do nome de Rui Costa para o Ministério de Minas e Energia no quarto mandato de Lula. Representantes do setor dizem ser “estranho” o movimento de Rui para garantir a pasta.",
-"hora": "09/12 13:49"
 }
 ]
 }
