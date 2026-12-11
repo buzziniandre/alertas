@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 08:07",
+"atualizado": "11/12 08:27",
 "alertas": [
+{
+"id": 616,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Câmara deve concluir votação da PEC do ajuste fiscal nesta sexta-feira",
+"link": "https://valor.globo.com/politica/noticia/2026/12/11/motta-diz-que-pec-do-ajuste-fiscal-deve-ter-votao-concluda-nesta-sexta-feira.ghtml",
+"sub": "Manchete atualizada (antes: “Motta diz que PEC do ajuste fiscal deve ter votação concluída nesta sexta-feira”). A Câmara dos Deputados retoma na manhã desta sexta-feira (11) a votação da proposta de emenda à Constituição (PEC) do ajuste fiscal. A expectativa, segundo o presidente da Casa, Hugo Motta",
+"hora": "11/12 08:27"
+},
 {
 "id": 615,
 "nota": 7,
