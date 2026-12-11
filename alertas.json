@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 21:15",
+"atualizado": "10/12 21:19",
 "alertas": [
+{
+"id": 542,
+"nota": 8,
+"fonte": "Veja",
+"titulo": "AO VIVO: Câmara analisa PEC do pacote fiscal do governo; acompanhe",
+"link": "https://veja.abril.com.br/economia/camara-pec-do-pacote-fiscal/",
+"sub": "Texto prevê medidas de contenção de despesas e foi alterado por acordo anunciado por Hugo Motta; proposta precisa de 308 votos favoráveis em dois turnos",
+"hora": "10/12 21:16"
+},
 {
 "id": 541,
 "nota": 8,
