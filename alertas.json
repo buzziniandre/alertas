@@ -1,6 +1,16 @@
 {
-"atualizado": "11/12 18:34",
+"atualizado": "11/12 18:36",
 "alertas": [
+{
+"id": 751,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Senador pede para Alcolumbre não promulgar retorno de doação de empresas sem limites",
+"link": "https://veja.abril.com.br/brasil/senador-pede-para-alcolumbre-nao-promulgar-retorno-de-doacao-de-empresas-sem-limites/",
+"sub": "Alessandro Vieira alegou que mudança, imposta pela Câmara, não foi analisada pelo Senado",
+"hora": "11/12 18:35",
+"outros": []
+},
 {
 "id": 750,
 "nota": 7,
@@ -114,6 +124,11 @@
 "f": "Valor",
 "t": "Congresso Nacional promulga emenda constitucional do ajuste fiscal",
 "l": "https://valor.globo.com/politica/noticia/2026/12/11/congresso-nacional-promulga-emenda-constitucional-do-ajuste-fiscal.ghtml"
+},
+{
+"f": "Folha",
+"t": "Deputada do PSOL e OAB capixaba vão ao STF contra emenda do ajuste fiscal",
+"l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/deputada-do-psol-e-oab-capixaba-vao-ao-stf-contra-emenda-do-ajuste-fiscal.shtml"
 }
 ]
 },
@@ -5486,16 +5501,6 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/09/relator-inclui-jabuti-que-libera-cigarros-eletronicos-em-projeto-de-ajuste-fiscal-na-camara.ghtml",
 "sub": "O deputado Claudio Cajado (PP-BA), relator de um projeto do pacote de ajuste fiscal do governo na Câmara, incluiu em seu parecer um dispositivo que libera o comércio de cigarros eletrônicos, conhecidos como vapes, no país. O parlamentar propõe que seja cobrado imposto sobre a venda do produto. A pro",
 "hora": "09/12 18:33",
-"outros": []
-},
-{
-"id": 125,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Lula chama Fonteles, agora cotado para o MEC, para conversa no Alvorada, dizem fontes",
-"link": "https://valor.globo.com/politica/noticia/2026/12/09/lula-chama-fonteles-agora-cotado-para-o-mec-para-conversa-no-alvorada-dizem-fontes.ghtml",
-"sub": "Depois de cancelar compromissos para preservar a voz, o presidente Luiz Inácio Lula da Silva convocou algumas lideranças do PT para conversas reservadas na tarde dessa quarta-feira (9), no Palácio da Alvorada. Foram chamados o líder do PT no Senado, Camilo Santana (CE), cotado para assumir a Casa Ci",
-"hora": "09/12 18:31",
 "outros": []
 }
 ]
