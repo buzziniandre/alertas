@@ -1,6 +1,16 @@
 {
-"atualizado": "11/12 19:54",
+"atualizado": "11/12 19:56",
 "alertas": [
+{
+"id": 761,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Lula marca nova reunião com o Centrão para definir ministérios",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/lula-marca-nova-reuniao-com-centrao-para-definir-ministerios",
+"sub": "Presidente quer mais uma rodada de negociações na próxima semana, após participar de reunião do G20",
+"hora": "11/12 19:53",
+"outros": []
+},
 {
 "id": 760,
 "nota": 7,
