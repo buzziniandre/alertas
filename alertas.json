@@ -1,6 +1,24 @@
 {
-"atualizado": "10/12 23:31",
+"atualizado": "10/12 23:33",
 "alertas": [
+{
+"id": 563,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Câmara aprova texto-base da PEC do ajuste fiscal aprovada pelo Senado; Motta abre a votação do PL",
+"link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+"sub": "Manchete atualizada (antes: “Câmara começa a discutir PEC do ajuste fiscal aprovada pelo Senado”). Câmara aprova texto-base da PEC do ajuste fiscal aprovada pelo Senado; Motta abre a votação do PL Deputados votarão os destaques nesta sexta-feira (11). A Câmara dos Deputados discute a proposta de eme",
+"hora": "10/12 23:33"
+},
+{
+"id": 564,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Câmara aprova texto-base da PEC do ajuste fiscal com corte de emendas",
+"link": "https://www.cnnbrasil.com.br/politica/camara-aprova-pec-do-ajuste-fiscal-com-corte-de-emendas/",
+"sub": "Câmara aprova texto-base da PEC do ajuste fiscal, confirmando avanço na tramitação do pacote de cortes de gastos.",
+"hora": "10/12 23:33"
+},
 {
 "id": 561,
 "nota": 8,
@@ -18,6 +36,15 @@
 "link": "https://economia.uol.com.br/noticias/redacao/2026/12/10/camara-pec-ajuste-fiscal.ghtm",
 "sub": "Plenário da Câmara dos Deputados aprovou hoje em primeiro turno o texto-base da Proposta de Emenda à Constituição (PEC) 26, do ajuste fiscal. Os parlamentares só devem votar amanhã os destaques apre...",
 "hora": "10/12 23:29"
+},
+{
+"id": 562,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Ajuste fiscal: Câmara dos Deputados aprova texto-base da PEC do corte de gastos em primeiro turno",
+"link": "https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-camara-dos-deputados-aprova-pec-do-corte-de-gastos.ghtml",
+"sub": "Senado aprova PEC do Ajuste Fiscal em 2º turno A Câmara dos Deputados aprovou nesta quinta-feira (10) o texto-base da Proposta de Emenda à Constituição (PEC) que corta gastos e promove ajuste fiscal em primeiro turno, placar foi 356 a 116. O presidente da Casa, Hugo Motta (Republicanos-PB), afirmou",
+"hora": "10/12 23:28"
 },
 {
 "id": 559,
@@ -189,15 +216,6 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/10/entenda-ponto-a-ponto-o-projeto-que-taxa-big-techs-e-bancos-e-cobra-ir-de-lci-e-lca.ghtml",
 "sub": "O Senado aprovou nesta quinta-feira o projeto de lei que reúne as medidas de aumento de arrecadação da segunda etapa do ajuste fiscal do governo Lula. O texto já passou pela Câmara, mas voltou para análise dos deputados por conta de mudanças na proposta. O texto cria uma contribuição de 5% sobre a r",
 "hora": "10/12 20:54"
-},
-{
-"id": 536,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Câmara começa a discutir PEC do ajuste fiscal aprovada pelo Senado",
-"link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-"sub": "Manchete atualizada (antes: “Câmara deve votar ainda hoje PEC do ajuste fiscal aprovada pelo Senado”). Câmara começa a discutir PEC do ajuste fiscal aprovada pelo Senado Senadores aprovaram proposta após relator anunciar série de mudanças no texto. Entre elas, a alteração de regras de financiamento ",
-"hora": "10/12 20:42"
 },
 {
 "id": 539,
