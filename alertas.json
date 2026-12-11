@@ -1,6 +1,24 @@
 {
-"atualizado": "10/12 23:28",
+"atualizado": "10/12 23:31",
 "alertas": [
+{
+"id": 561,
+"nota": 8,
+"fonte": "Veja",
+"titulo": "Câmara aprova em primeiro turno PEC do ajuste fiscal",
+"link": "https://veja.abril.com.br/economia/camara-aprova-pec-do-ajuste-fiscal/",
+"sub": "Proposta estabelece mecanismos de contenção de despesas quando a dívida pública cresce em relação ao PIB",
+"hora": "10/12 23:30"
+},
+{
+"id": 560,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Câmara aprova em 1º turno texto-base da PEC do ajuste fiscal",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/10/camara-pec-ajuste-fiscal.ghtm",
+"sub": "Plenário da Câmara dos Deputados aprovou hoje em primeiro turno o texto-base da Proposta de Emenda à Constituição (PEC) 26, do ajuste fiscal. Os parlamentares só devem votar amanhã os destaques apre...",
+"hora": "10/12 23:29"
+},
 {
 "id": 559,
 "nota": 8,
