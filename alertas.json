@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 08:52",
+"atualizado": "11/12 09:16",
 "alertas": [
+{
+"id": 621,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Fachin diz que corte de 30% no ajuste fiscal asfixia o Judiciário",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/11/fachin-diz-que-corte-de-30-no-ajuste-fiscal-asfixia-o-judiciario.ghtm",
+"sub": "presidente do STF (Supremo Tribunal Federal) e do CNJ (Conselho Nacional de Justiça), ministro Edson Fachin, manifestou nesta sexta-feira (11) preocupação com os rumos do ajuste fiscal em tramitação...",
+"hora": "11/12 09:11"
+},
 {
 "id": 620,
 "nota": 8,
