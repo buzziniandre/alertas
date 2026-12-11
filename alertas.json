@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 13:39",
+"atualizado": "11/12 13:41",
 "alertas": [
 {
 "id": 698,
@@ -4925,15 +4925,6 @@
 "hora": "09/12 16:02"
 },
 {
-"id": 27,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Por que Moro poderá nomear a própria esposa para comandar secretaria no PR",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/09/por-que-moro-conseguiu-nomear-esposa-para-secretaria-no-pr.ghtm",
-"sub": "Sergio Moro (PL), governador eleito do Paraná, anunciou que a deputada federal Rosangela Moro (PL), sua esposa, vai comandar a futura Secretaria de Estado das Políticas Sociais Integradas a partir de 2027. A legislação permite a indicação de cônjuges e familiares a cargos políticos em certos casos.",
-"hora": "09/12 16:01"
-},
-{
 "id": 61,
 "nota": 8,
 "fonte": "O Globo",
@@ -5184,15 +5175,6 @@
 "link": "https://valor.globo.com/politica/noticia/2026/12/09/cae-aprova-aliquota-de-referencia-da-cbs-em-105percent-para-2027-sem-alterar-meta-de-arrecadacao.ghtml",
 "sub": "A Comissão de Assuntos Econômicos (CAE) do Senado aprovou, nesta quarta-feira (9), em votação simbólica, a fixação da alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 10,5%, proposta pelo relator, senador Eduardo Braga (MDB-AM). A expectativa é que a resolução seja votada pelo p",
 "hora": "09/12 13:39"
-},
-{
-"id": 26,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Comissão do Senado aprova relatório que fixa CBS em 10,5% para 2027",
-"link": "https://www.metropoles.com/brasil/comissao-do-senado-aprova-relatorio-que-fixa-cbs-em-105-para-2027",
-"sub": "Parecer de Eduardo Braga reduz percentual calculado pelo TCU e altera premissas da reforma tributária para o próximo ano",
-"hora": "09/12 13:34"
 }
 ]
 }
