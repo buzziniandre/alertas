@@ -1,6 +1,16 @@
 {
-"atualizado": "11/12 19:45",
+"atualizado": "11/12 19:49",
 "alertas": [
+{
+"id": 760,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Dino propõe que todos os Poderes sigam regra contra 'pautas-bomba'",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/11/dino-propoe-que-todos-os-poderes-sigam-regra-contra-pautas-bomba.ghtm",
+"sub": "O ministro Flávio Dino, do STF (Supremo Tribunal Federal), propôs que os três Poderes sigam regras mais rígidas à aprovação de medidas com impacto nas contas públicas. A medida foi aventada em seu voto em julgamento contra as chamadas \"pautas-bomba\" do Congresso Nacional.",
+"hora": "11/12 19:47",
+"outros": []
+},
 {
 "id": 759,
 "nota": 7,
