@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 21:01",
+"atualizado": "10/12 21:15",
 "alertas": [
+{
+"id": 541,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Hugo Motta abre discussão da PEC do ajuste fiscal na Câmara",
+"link": "https://valor.globo.com/politica/noticia/2026/12/10/hugo-motta-abre-discusso-da-pec-do-ajuste-fiscal-na-cmara.ghtml",
+"sub": "A Câmara dos Deputados iniciou a discussão da proposta de emenda à Constituição (PEC) do novo ajuste fiscal do governo. A expectativa é de votação no plenário dos dois turnos da proposta na Casa ainda hoje. Mais cedo, os senadores aprovaram a matéria por 66 votos a 8. A decisão ocorreu após o relato",
+"hora": "10/12 21:04"
+},
 {
 "id": 540,
 "nota": 7,
