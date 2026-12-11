@@ -1,5 +1,5 @@
 {
-"atualizado": "10/12 21:43",
+"atualizado": "10/12 21:48",
 "alertas": [
 {
 "id": 548,
@@ -9,6 +9,15 @@
 "link": "https://www.metropoles.com/brasil/pec-fiscal-preve-nova-regra-para-autorizar-pagamento-de-precatorios",
 "sub": "Precatórios são dívidas da União reconhecidas em Justiça em decisões que não cabem mais recurso",
 "hora": "10/12 21:39"
+},
+{
+"id": 549,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Motta anuncia acordo para tirar da PEC do ajuste fiscal trava a repasses para estados e municípios",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/motta-anuncia-acordo-para-tirar-da-pec-do-ajuste-fiscal-trava-a-repasses-para-estados-e-municipios.ghtml",
+"sub": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), anunciou nesta quinta-feira que há acordo para suprimir o trecho que afeta estados e municípios na proposta de emenda à Constituição (PEC) do ajuste fiscal. O texto prevê que, até 2030, as transferências dos fundos de participação d",
+"hora": "10/12 21:34"
 },
 {
 "id": 545,
