@@ -1,6 +1,16 @@
 {
-"atualizado": "11/12 18:48",
+"atualizado": "11/12 18:50",
 "alertas": [
+{
+"id": 754,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Lula sinaliza a MDB aceitar Isnaldo para articulação política e se reúne com Kassab, mas prevê anúncios após G20",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/lula-sinaliza-a-mdb-aceitar-isnaldo-renan-filho-e-jader-filho-como-ministros-mas-diz-que-so-anuncia-apos-g20.shtml",
+"sub": "Manchete atualizada (antes: “Lula sinaliza a MDB aceitar Isnaldo, Renan Filho e Jader Filho como ministros, mas diz que só anuncia após G20”). O presidente Lula ( PT ) indicou a líderes do MDB ter aceitado o nome do deputado Isnaldo Bulhões (AL) para assumir o ministério das Relações Institucionais,",
+"hora": "11/12 18:50",
+"outros": []
+},
 {
 "id": 753,
 "nota": 7,
@@ -201,6 +211,11 @@
 "f": "Poder360",
 "t": "Entenda o que muda com a emenda de ajuste fiscal de Lula",
 "l": "https://www.poder360.com.br/poder-congresso/entenda-o-que-muda-com-a-emenda-de-ajuste-fiscal-de-lula/"
+},
+{
+"f": "Estadão",
+"t": "Qual é a avaliação dos economistas sobre o pacote fiscal do governo aprovado pelo Congresso?",
+"l": "https://www.estadao.com.br/economia/avaliacao-economistas-pacote-fiscal/"
 }
 ]
 },
@@ -231,16 +246,6 @@
 "titulo": "Dani Lima: Alas no STF e STJ lançam restrições a nome de Carvalho na Justiça",
 "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/11/dani-lima-alas-no-stf-e-stj-lancam-restricoes-a-nome-de-carvalho-na-justica.ghtm",
 "sub": "Ministros do STF (Supremo Tribunal Federal) e do STJ (Superior Tribunal de Justiça) passaram a fazer chegar ao Planalto restrições ao nome do advogado Marco Aurélio de Carvalho para o Ministério da Justiça, disse a colunista Daniela Lima no UOL News - 2ª edição, do Canal UOL.",
-"hora": "11/12 17:13",
-"outros": []
-},
-{
-"id": 739,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Lula sinaliza a MDB aceitar Isnaldo, Renan Filho e Jader Filho como ministros, mas diz que só anuncia após G20",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/lula-sinaliza-a-mdb-aceitar-isnaldo-renan-filho-e-jader-filho-como-ministros-mas-diz-que-so-anuncia-apos-g20.shtml",
-"sub": "O presidente Lula ( PT ) indicou a líderes do MDB que aceita as três indicações do partido para compor o primeiro escalão do governo, mas disse que só fará anúncios desses nomes quando voltar da viagem aos Estados Unidos. Ele participará da cúpula do G20, na segunda (14) e na terça-feira (15), em Mi",
 "hora": "11/12 17:13",
 "outros": []
 },
@@ -5452,16 +5457,6 @@
 "link": "https://cbn.globo.com/politica/noticia/2026/12/09/lula-reune-cotados-para-ministerios-do-proximo-mandato-no-palacio-da-alvorada.ghtml",
 "sub": "O presidente Luiz Inácio Lula da Silva está reunido, nesta quarta-feira (9), no Palácio da Alvorada, com nomes cotados para integrar a Esplanada dos Ministérios a partir do próximo ano. Entre os participantes estão Camilo Santana (PT) e Rui Costa (PT), além do governador reeleito do Piauí, Rafael Fo",
 "hora": "09/12 18:53",
-"outros": []
-},
-{
-"id": 134,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "PEC do ajuste fiscal precisa chegar \"redonda\" para votação, diz relator",
-"link": "https://www.cnnbrasil.com.br/politica/pec-do-ajuste-fiscal-precisa-chegar-redonda-para-votacao-diz-relator/",
-"sub": "Relator reforça exigência de texto redondo para votação da PEC do ajuste fiscal.",
-"hora": "09/12 18:49",
 "outros": []
 },
 {
