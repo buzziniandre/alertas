@@ -1,6 +1,24 @@
 {
-"atualizado": "11/12 05:51",
+"atualizado": "11/12 06:02",
 "alertas": [
+{
+"id": 600,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Saiba quais ministros já foram definidos por Lula para o 4º mandato",
+"link": "https://www.poder360.com.br/poder-governo/saiba-quais-ministros-ja-foram-definidos-por-lula-para-o-4o-mandato-4/",
+"sub": "Alckmin e Luiz Carlos Trabuco são os primeiros nomes anunciados; Camilo Santana e Guilherme Boulos devem ser os próximos",
+"hora": "11/12 06:00"
+},
+{
+"id": 599,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Caixa avalia injetar R$ 20 bi no BRB e mais R$ 10 bi como reserva para eventuais perdas",
+"link": "https://c-level.folha.uol.com.br/financas/2026/12/caixa-avalia-injetar-r-20-bi-no-brb-e-mais-r-10-bi-como-reserva-para-eventuais-perdas.shtml",
+"sub": "A Caixa Econômica Federal avalia um aporte de cerca de R$ 20 bilhões para capitalizar o BRB (Banco de Brasília ) e mais R$ 10 bilhões para formar uma reserva financeira destinada à cobertura de eventuais perdas futuras da instituição. Os números estão sendo apurados por técnicos que analisam a viabi",
+"hora": "11/12 06:00"
+},
 {
 "id": 597,
 "nota": 8,
