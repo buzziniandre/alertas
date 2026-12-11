@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 00:15",
+"atualizado": "11/12 00:21",
 "alertas": [
+{
+"id": 563,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto que taxa big techs também",
+"link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+"sub": "Manchete atualizada (antes: “Câmara aprova texto-base da PEC do ajuste fiscal aprovada pelo Senado; Motta abre a votação do PL”). Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto que taxa big techs também Foram 356 votos a favor, 116 contra e três abstenções. Deputados votarã",
+"hora": "11/12 00:21"
+},
 {
 "id": 575,
 "nota": 8,
@@ -72,15 +81,6 @@
 "link": "https://valor.globo.com/politica/noticia/2026/12/10/por-356-votos-a-favor-e-116-contra-cmara-aprova-em-primeiro-turno-pec-do-ajuste-fiscal.ghtml",
 "sub": "A Câmara dos Deputados aprovou em primeiro turno, na noite desta quinta-feira (10), a proposta de emenda à Constituição (PEC) que contempla a segunda etapa do ajuste fiscal proposto pelo governo federal. Foram 356 votos a favor e 116 contra. Mais cedo, os senadores aprovaram a matéria por 66 votos a",
 "hora": "10/12 23:38"
-},
-{
-"id": 563,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Câmara aprova texto-base da PEC do ajuste fiscal aprovada pelo Senado; Motta abre a votação do PL",
-"link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-"sub": "Manchete atualizada (antes: “Câmara começa a discutir PEC do ajuste fiscal aprovada pelo Senado”). Câmara aprova texto-base da PEC do ajuste fiscal aprovada pelo Senado; Motta abre a votação do PL Deputados votarão os destaques nesta sexta-feira (11). A Câmara dos Deputados discute a proposta de eme",
-"hora": "10/12 23:33"
 },
 {
 "id": 564,
