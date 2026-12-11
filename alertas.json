@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 01:17",
+"atualizado": "11/12 02:10",
 "alertas": [
+{
+"id": 580,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Câmara vota alteração na PEC do ajuste fiscal de olho na liberação total de doação de empresas a campanhas",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/11/camara-vota-alteracao-na-pec-do-ajuste-fiscal-de-olho-na-liberacao-total-de-doacao-de-empresas-a-campanhas.ghtml",
+"sub": "A Câmara vota nesta sexta-feira uma alteração ao texto-base da PEC do ajuste fiscal que libera a doação de empresas na campanha eleitoral e retira trava elaborada pelo Senado para essa modalidade de contribuição privada. Durante a tramitação do pacote do governo, os senadores aprovaram texto que abr",
+"hora": "11/12 02:00"
+},
 {
 "id": 579,
 "nota": 8,
