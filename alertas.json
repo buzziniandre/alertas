@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 10:54",
+"atualizado": "11/12 11:14",
 "alertas": [
+{
+"id": 638,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Pautas-bomba: Fachin vota para que STF edite regra para barrar despesas sem compensação",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/11/pautas-bomba-fachin-vota-para-que-stf-edite-regra-para-barrar-despesas-sem-compensacao.ghtml",
+"sub": "O presidente do Supremo Tribunal Federal, Edson Fachin, votou para que a Cote aceita a proposta do decano Gilmar Mendes e edite uma orientação para que sejam consideradas inconstitucionais leis que criem despesas ou renúncias fiscais sem estimativa de impacto e indicação de medidas compensatórias. A",
+"hora": "11/12 11:10"
+},
 {
 "id": 635,
 "nota": 8,
