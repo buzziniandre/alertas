@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 22:08",
+"atualizado": "10/12 22:31",
 "alertas": [
+{
+"id": 553,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Câmara inicia votação do ajuste e deve derrubar trava de repasse a municípios e limite para financiamento privado de campanha",
+"link": "https://valor.globo.com/politica/noticia/2026/12/10/cmara-inicia-votao-do-ajuste-e-deve-derrubar-trava-de-repasse-a-municpios-e-limite-para-financiar-campanha.ghtml",
+"sub": "A Câmara dos Deputados iniciou, na noite desta quinta-feira (10), a discussão da proposta de emenda à Constituição (PEC) do novo ajuste fiscal do governo. A expectativa é de votação dos dois turnos da proposta na Casa ainda hoje. Os parlamentares devem derrubar a trava de repasses da União para esta",
+"hora": "10/12 22:25"
+},
 {
 "id": 550,
 "nota": 8,
