@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 12:04",
+"atualizado": "11/12 12:06",
 "alertas": [
 {
 "id": 660,
@@ -5078,15 +5078,6 @@
 "hora": "09/12 12:17"
 },
 {
-"id": 7,
-"nota": 8,
-"fonte": "Poder360",
-"titulo": "Governo Lula aceita discutir limite de 1,8% para despesas",
-"link": "https://www.poder360.com.br/poder-congresso/governo-lula-aceita-discutir-limite-de-18-para-despesas/",
-"sub": "Líder no Congresso diz que Executivo pode negociar redução para 1,5% no pacote fiscal, preservando programas sociais",
-"hora": "09/12 12:04"
-},
-{
 "id": 10,
 "nota": 7,
 "fonte": "O Globo",
@@ -5103,15 +5094,6 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/09/ajuste-fiscal-acordo-entre-governo-e-congresso-preserva-emendas-individuais-e-de-comissao-e-concentra-corte-nas-de-bancada.ghtml",
 "sub": "Diante da resistência de parlamentares ao novo pacote de ajuste fiscal, o governo do presidente Luiz Inácio Lula da Silva (PT) cedeu à pressão do Congresso e concordou em restringir o corte nas emendas parlamentares. Segundo aliados dos presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senad",
 "hora": "09/12 12:03"
-},
-{
-"id": 8,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Paulo Pimenta entra no páreo pela Previdência no Lula 4",
-"link": "https://www.metropoles.com/colunas/milena-teixeira/paulo-pimenta-entra-no-pareo-pela-previdencia-no-lula-4",
-"sub": "Ex-ministro da Secom, deputado Paulo Pimenta é um dos nomes cotados para assumir ministério no Lula 4",
-"hora": "09/12 12:00"
 }
 ]
 }
