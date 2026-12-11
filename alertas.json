@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 16:31",
+"atualizado": "11/12 16:38",
 "alertas": [
+{
+"id": 733,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Lula deve apresentar primeiros nomes de ministros petistas neste sábado; veja quem são",
+"link": "https://valor.globo.com/politica/noticia/2026/12/11/lula-deve-apresentar-primeiros-nomes-de-ministros-petistas-neste-sabado-veja-quem-sao.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) deverá apresentar novos nomes de ministros para o quarto mandado em uma \"live\" na manhã deste sábado (12). O grupo deverá ser composto todo por petistas, em um gesto do presidente ao próprio partido, que vinha demostrando insatisfação com os avanços do Cen",
+"hora": "11/12 16:33"
+},
 {
 "id": 732,
 "nota": 8,
@@ -5075,15 +5084,6 @@
 "titulo": "Relator da LDO blinda despesas de agências reguladoras das regras de contingenciamento",
 "link": "https://valor.globo.com/politica/noticia/2026/12/09/relator-da-ldo-blinda-despesas-de-agncias-reguladoras-das-regras-de-contingenciamento.ghtml",
 "sub": "O relator do Projeto de Lei de Diretrizes Orçamentárias (PLDO), senador Eduardo Gomes (PL-TO), incluiu no seu parecer as despesas de agências reguladoras, da Embrapa e da defesa agropecuária entre os gastos ressalvados do contingenciamento. A expectativa é que o texto seja aprovado nesta quarta-feir",
-"hora": "09/12 16:33"
-},
-{
-"id": 70,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Assembleia aprova teto de gastos para o governo de MG; texto vai a sanção",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/09/deputados-aprovam-teto-que-limitara-gastos-do-governo-cleitinho.ghtm",
-"sub": "A ALMG (Assembleia Legislativa de Minas Gerais) aprovou hoje (9) o teto de gastos que, se sancionado, limitará o crescimento das despesas a partir do próximo governo, de Cleitinho Azevedo (Republicanos-MG).",
 "hora": "09/12 16:33"
 },
 {
