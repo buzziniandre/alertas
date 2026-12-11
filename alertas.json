@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 07:01",
+"atualizado": "11/12 07:03",
 "alertas": [
+{
+"id": 605,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "A jogada de Lula para conquistar a fidelidade do Centrão no Congresso",
+"link": "https://veja.abril.com.br/brasil/a-jogada-de-lula-para-conquistar-a-fidelidade-do-centrao-no-congresso/",
+"sub": "Petista atrasou a definição dos ministérios, obrigando os partidos a serem fieis nas votações do pacote fiscal nesta semana",
+"hora": "11/12 07:01"
+},
 {
 "id": 604,
 "nota": 8,
