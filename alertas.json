@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 12:54",
+"atualizado": "11/12 12:57",
 "alertas": [
+{
+"id": 679,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Câmara aprova pacote fiscal e libera doações de empresas a campanhas",
+"link": "https://www.poder360.com.br/poder-congresso/camara-aprova-pacote-fiscal-e-libera-doacoes-de-empresas-a-campanhas/",
+"sub": "PEC corta 10% das emendas e 30% do fundo eleitoral se a dívida crescer em relação ao PIB e poupa repasses a Estados e municípios",
+"hora": "11/12 12:56"
+},
 {
 "id": 677,
 "nota": 8,
