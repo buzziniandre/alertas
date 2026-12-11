@@ -1,0 +1,109 @@
+{
+ "periodo": [
+  "10/12 00:00",
+  "11/12 00:00"
+ ],
+ "ciclos": {
+  "total": 0,
+  "falhos": 0,
+  "maior_intervalo_sem_ciclo_bom_min": 1440,
+  "duracao_media_s": null
+ },
+ "eventos": [],
+ "fontes_sem_noticia": [],
+ "lidos_por_fonte": {
+  "CBN": 58,
+  "CNN Brasil": 274,
+  "Estadão": 76,
+  "Folha": 258,
+  "G1": 59,
+  "Metrópoles": 450,
+  "O Globo": 402,
+  "PlatôBR": 14,
+  "Poder360": 129,
+  "SBT News": 76,
+  "UOL": 591,
+  "Valor": 298,
+  "Valor (impresso)": 64,
+  "Veja": 186
+ },
+ "gemini": {
+  "chamadas": 542,
+  "tokens_in": 2619300,
+  "tokens_out": 162857
+ },
+ "alertas": {
+  "total": 0,
+  "fatos_repetidos_sem_aviso": 262
+ },
+ "atraso_alerta_min": {
+  "mediana": null,
+  "p90": null,
+  "max": null,
+  "mais_lentos": []
+ },
+ "atraso_coleta_min": {
+  "CBN": {
+   "mediana": 7.2,
+   "p90": 57.4,
+   "n": 58
+  },
+  "Estadão": {
+   "mediana": 10.9,
+   "p90": 19.1,
+   "n": 76
+  },
+  "Folha": {
+   "mediana": 4.4,
+   "p90": 6.5,
+   "n": 256
+  },
+  "G1": {
+   "mediana": 3.3,
+   "p90": 5.7,
+   "n": 59
+  },
+  "Metrópoles": {
+   "mediana": 3.3,
+   "p90": 6.2,
+   "n": 449
+  },
+  "O Globo": {
+   "mediana": 7.9,
+   "p90": 12.4,
+   "n": 402
+  },
+  "PlatôBR": {
+   "mediana": 0.4,
+   "p90": 1.2,
+   "n": 12
+  },
+  "Poder360": {
+   "mediana": 1.5,
+   "p90": 2.8,
+   "n": 129
+  },
+  "SBT News": {
+   "mediana": 2.4,
+   "p90": 4.2,
+   "n": 76
+  },
+  "UOL": {
+   "mediana": 4.4,
+   "p90": 11.0,
+   "n": 590
+  },
+  "Valor": {
+   "mediana": 5.7,
+   "p90": 9.3,
+   "n": 297
+  },
+  "Veja": {
+   "mediana": 2.3,
+   "p90": 5.5,
+   "n": 186
+  }
+ },
+ "gerado": "2026-12-11 17:02",
+ "texto": "Robô de notícias — saúde de 10/12 00:00 a 11/12 00:00\n\nSem registro de ciclos no período (o monitoramento começou em 11/12/2026) — ou o robô ficou parado.\nCiclos: 0 (0 com problema); maior intervalo sem ciclo bom: 1440 min; duração média None s.\nGemini: 542 chamadas, 2,619,300 tokens de entrada, 162,857 de saída.\nAlertas: 0; fatos repetidos por outros veículos (sem notificação): 262.\n\nERROS E FALHAS\nNenhum.\n\nATRASO (minutos)\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 7.2 / 57.4 (n=58)\n  · Estadão: 10.9 / 19.1 (n=76)\n  · Folha: 4.4 / 6.5 (n=256)\n  · G1: 3.3 / 5.7 (n=59)\n  · Metrópoles: 3.3 / 6.2 (n=449)\n  · O Globo: 7.9 / 12.4 (n=402)\n  · PlatôBR: 0.4 / 1.2 (n=12)\n  · Poder360: 1.5 / 2.8 (n=129)\n  · SBT News: 2.4 / 4.2 (n=76)\n  · UOL: 4.4 / 11.0 (n=590)\n  · Valor: 5.7 / 9.3 (n=297)\n  · Veja: 2.3 / 5.5 (n=186)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
+}
