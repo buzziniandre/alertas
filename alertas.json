@@ -1,6 +1,16 @@
 {
-"atualizado": "11/12 19:21",
+"atualizado": "11/12 19:24",
 "alertas": [
+{
+"id": 757,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Fonteles chega ao MEC com fama de gestor próximo das escolas e desafio de articular redes de ensino",
+"link": "https://www1.folha.uol.com.br/educacao/2026/12/fonteles-chega-ao-mec-com-fama-de-gestor-proximo-das-escolas-e-desafio-de-articular-redes-de-ensino.shtml",
+"sub": "A cada três meses, Rafael Fonteles ( PT ) reúne os diretores regionais de ensino do Piauí para discutir os resultados das escolas e cobrar providências. O governador preside pessoalmente os encontros e acompanha de perto a execução das políticas educacionais. Leia mais (12/11/2026 - 19h20)",
+"hora": "11/12 19:20",
+"outros": []
+},
 {
 "id": 756,
 "nota": 7,
