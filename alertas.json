@@ -1,6 +1,16 @@
 {
-"atualizado": "11/12 17:11",
+"atualizado": "11/12 17:16",
 "alertas": [
+{
+"id": 738,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Dani Lima: Alas no STF e STJ lançam restrições a nome de Carvalho na Justiça",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/11/dani-lima-alas-no-stf-e-stj-lancam-restricoes-a-nome-de-carvalho-na-justica.ghtm",
+"sub": "Ministros do STF (Supremo Tribunal Federal) e do STJ (Superior Tribunal de Justiça) passaram a fazer chegar ao Planalto restrições ao nome do advogado Marco Aurélio de Carvalho para o Ministério da Justiça, disse a colunista Daniela Lima no UOL News - 2ª edição, do Canal UOL.",
+"hora": "11/12 17:13",
+"outros": []
+},
 {
 "id": 737,
 "nota": 7,
@@ -5569,16 +5579,6 @@
 "link": "https://mais.uol.com.br/v/17432508",
 "sub": "egundo a colunista Thais Bilenky, prefeitos lotaram gabinetes de senadores e deputados para fazer pressão contra medidas propostas no pacote fiscal do governo Lula.O UOL News vai ao ar de segunda a s...",
 "hora": "09/12 17:09",
-"outros": []
-},
-{
-"id": 83,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Aliado de Motta tem nome ventilado para presidência da Caixa, dizem fontes",
-"link": "https://valor.globo.com/financas/noticia/2026/12/09/aliado-de-motta-tem-nome-ventilado-para-presidncia-da-caixa-dizem-fontes.ghtml",
-"sub": "O nome do vice-presidente de Governo da Caixa Econômica Federal, Marcos Carvalho, passou a ser ventilado para assumir a presidência da estatal no quarto mandato do presidente Luiz Inácio Lula da Silva (PT). Paraibano, ele é aliado do presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB),",
-"hora": "09/12 17:05",
 "outros": []
 }
 ]
