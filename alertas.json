@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 10:15",
+"atualizado": "11/12 10:20",
 "alertas": [
+{
+"id": 630,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Pacote fiscal pode restringir novos concursos e reajustes para servidores",
+"link": "https://www.metropoles.com/brasil/pacote-fiscal-pode-restringir-novos-concursos-e-reajustes-para-servidores",
+"sub": "PEC diz que quando houver aumento da dívida pública em relação ao PIB, as despesas com pessoal não poderão aumentar acima da inflação",
+"hora": "11/12 10:17"
+},
 {
 "id": 627,
 "nota": 7,
