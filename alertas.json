@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 12:38",
+"atualizado": "11/12 12:43",
 "alertas": [
+{
+"id": 675,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula se reúne com nomes do Centrão em meio à montagem de governo",
+"link": "https://www.metropoles.com/brasil/lula-se-reune-com-nomes-do-centrao-em-meio-a-montagem-de-governo",
+"sub": "Petista recebe, nesta sexta-feira (11/12), nomes do PP e do MDB para avançar na montagem do novo governo",
+"hora": "11/12 12:40"
+},
 {
 "id": 674,
 "nota": 7,
@@ -5130,15 +5139,6 @@
 "link": "https://www.estadao.com.br/economia/felipe-salto-deixa-cargo-economista-chefe-warren-equipe-transicao-fazenda/",
 "sub": "Felipe Salto deixa cargo na Warren para integrar a equipe na Fazenda.",
 "hora": "09/12 12:40"
-},
-{
-"id": 14,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Relator vai propor alíquota de 10,5% para CBS, abaixo do sugerido pelo TCU, diz assessoria",
-"link": "https://mais.uol.com.br/v/17432380",
-"sub": "relator da alíquota de referência da Contribuição sobre Bens e Serviços, Eduardo ?Braga (MDB-AM), vai propor que a alíquota ?do tributo que substituirá outros impostos no âmbito da reforma tributári...",
-"hora": "09/12 12:20"
 }
 ]
 }
