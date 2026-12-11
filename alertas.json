@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 15:04",
+"atualizado": "11/12 15:09",
 "alertas": [
 {
 "id": 718,
@@ -108,6 +108,15 @@
 "link": "https://www.metropoles.com/brasil/alcolumbre-promulgara-pec-do-ajuste-fiscal-nesta-sexta-feira",
 "sub": "Após aprovação em dois turnos pelo Senado e avanço na Câmara, proposta deve ser promulgada pelo presidente do Congresso",
 "hora": "11/12 14:02"
+},
+{
+"id": 719,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "As primeiras impressões do time da Fazenda sobre Trabuco",
+"link": "https://veja.abril.com.br/politica/as-primeiras-impressoes-do-time-da-fazenda-sobre-trabuco/",
+"sub": "Membros da equipe econômica chamam a atenção para a sintonia entre novo ministro e Dario Durigan",
+"hora": "11/12 14:01"
 },
 {
 "id": 706,
