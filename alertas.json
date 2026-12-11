@@ -1,6 +1,16 @@
 {
-"atualizado": "11/12 20:50",
+"atualizado": "11/12 20:52",
 "alertas": [
+{
+"id": 770,
+"nota": 9,
+"fonte": "G1",
+"titulo": "Kassab aceita convite de Lula e será o novo ministro das Cidades",
+"link": "https://g1.globo.com/politica/blog/natuza-nery/post/2026/12/11/kassab-negociacoes-sobre-ministerios-do-governo-lula.ghtml",
+"sub": "Manchete atualizada (antes: “Kassab vai ao Palácio da Alvorada em meio a negociações sobre ministérios do governo Lula”). Montagem de fotos com Gilberto Kassab e Lula. Alesp e Reuters O presidente do PSD, Gilberto Kassab, aceitou o convite de Luiz Inácio Lula da Silva (PT) e será o novo ministro das",
+"hora": "11/12 20:52",
+"outros": []
+},
 {
 "id": 769,
 "nota": 8,
@@ -378,16 +388,6 @@
 "l": "https://www.estadao.com.br/economia/alcolumbre-classifica-senado-como-instituicao-cientifica-e-retira-gastos-da-casa-do-arcabouco-fiscal/"
 }
 ]
-},
-{
-"id": 741,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Kassab vai ao Palácio da Alvorada em meio a negociações sobre ministérios do governo Lula",
-"link": "https://g1.globo.com/politica/blog/natuza-nery/post/2026/12/11/kassab-negociacoes-sobre-ministerios-do-governo-lula.ghtml",
-"sub": "O presidente Nacional do PSD, Gilberto Kassab, e o presidente reeleito Lula (PT). Montagem/g1/Reprodução/GloboNews/Marcelo Camargo/Agência Brasil O presidente do PSD, Gilberto Kassab, foi visto entrando no Palácio da Alvorada, em Brasília, nesta sexta-feira (11). A ida à residência oficial do presid",
-"hora": "11/12 17:42",
-"outros": []
 },
 {
 "id": 740,
@@ -5077,16 +5077,6 @@
 "link": "https://oglobo.globo.com/politica/noticia/2026/12/09/gleisi-vai-assumir-ministerio-do-bolsa-familia-dizem-aliados.ghtml",
 "sub": "Cotada inicialmente para assumir a Secretaria de Comunicação Social (Secom) no novo mandato do presidente Luiz Inácio Lula da Silva, a ex-presidente do PT Gleisi Hoffmann foi escalada para comandar o Ministério do Desenvolvimento Social (MDS), pasta responsável pelo Bolsa Família, de acordo com alia",
 "hora": "09/12 20:51",
-"outros": []
-},
-{
-"id": 200,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Rafael Fonteles é o favorito para assumir Ministério da Educação após ser preterido para Fazenda",
-"link": "https://www1.folha.uol.com.br/educacao/2026/12/rafael-fonteles-e-o-favorito-para-assumir-ministerio-da-educacao-apos-ser-preterido-para-fazenda.shtml",
-"sub": "O governador do Piauí, Rafael Fonteles ( PT ), é o favorito para o Ministério da Educação do próximo mandato do presidente Lula (PT), depois de ter sido preterido para a Fazenda. Leia mais (12/09/2026 - 20h48)",
-"hora": "09/12 20:48",
 "outros": []
 },
 {
