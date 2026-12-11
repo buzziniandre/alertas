@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 12:30",
+"atualizado": "11/12 12:34",
 "alertas": [
+{
+"id": 673,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Câmara conclui votação de PEC do ajuste fiscal e derruba limite para financiamento privado de campanha",
+"link": "https://valor.globo.com/politica/noticia/2026/12/11/camara-derruba-teto-para-financiamento-privado-de-campanhas-eleitorais-da-pec-fiscal.ghtml",
+"sub": "Manchete atualizada (antes: “PEC do ajuste fiscal: Câmara derruba limite para doações de empresas a campanhas eleitorais”). A Câmara dos Deputados derrubou, nesta sexta-feira (11), o limite para doações empresariais a campanhas eleitorais na proposta de emenda à Constituição (PEC) que contempla a se",
+"hora": "11/12 12:34"
+},
 {
 "id": 670,
 "nota": 7,
@@ -8,6 +17,15 @@
 "titulo": "Câmara conclui votação da PEC do ajuste fiscal em 1º turno e irá analisar 2º turno nesta sexta-feira",
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/11/camara-votacao-da-pec-do-ajuste-fiscal.ghtml",
 "sub": "Manchete atualizada (antes: “Câmara retoma votação da PEC do ajuste fiscal”). A Câmara dos Deputados retomou nesta sexta-feira a votação da proposta de emenda à Constituição (PEC) do ajuste fiscal, que cria gatilhos de limitação de gastos e corte de benefícios tributários em momentos de aumento da d",
+"hora": "11/12 12:29"
+},
+{
+"id": 672,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Câmara libera financiamento empresarial de campanhas eleitorais e derruba teto para doações",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/11/camara-libera-financiamento-empresarial-de-campanhas-eleitorais-e-derruba-teto-para-doacoes.htm",
+"sub": "A Câmara dos Deputados liberou nesta sexta-feira, 11, o financiamento empresarial de campanhas eleitorais, ao derrubar, durante a votação de um destaque, as duas restrições impostas pelo Senado às doações de empresas no texto da proposta de emenda à Constituição (PEC) que reúne medidas de contenção",
 "hora": "11/12 12:29"
 },
 {
@@ -38,6 +56,15 @@
 "hora": "11/12 12:24"
 },
 {
+"id": 671,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Câmara aprova em 2º turno PEC do ajuste fiscal e derruba travas a financiamento empresarial",
+"link": "https://www.estadao.com.br/economia/camara-pec-ajuste-fiscal-derruba-travas-financiamento-empresarial/",
+"sub": "Câmara aprova em 2º turno PEC do ajuste fiscal e conclui votação das medidas",
+"hora": "11/12 12:20"
+},
+{
 "id": 666,
 "nota": 8,
 "fonte": "Metrópoles",
@@ -62,15 +89,6 @@
 "titulo": "Fachin e Gilmar votam para barrar leis que criem gastos sem estimar impacto",
 "link": "https://www.metropoles.com/colunas/manoela-alcantara/fachin-e-gilmar-votam-para-barrar-leis-que-criem-gastos-sem-estimar-impacto",
 "sub": "Fachin acolheu proposta de Gilmar para súmula que obriga União, estados, DF e municípios a observarem regras de responsabilidade fiscal",
-"hora": "11/12 12:13"
-},
-{
-"id": 662,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "PEC do ajuste fiscal: Câmara derruba limite para doações de empresas a campanhas eleitorais",
-"link": "https://valor.globo.com/politica/noticia/2026/12/11/camara-derruba-teto-para-financiamento-privado-de-campanhas-eleitorais-da-pec-fiscal.ghtml",
-"sub": "Manchete atualizada (antes: “Câmara derruba teto para financiamento privado de campanhas eleitorais da PEC fiscal”). A Câmara dos Deputados derrubou, nesta sexta-feira (11), o teto para financiamento privado de campanha previsto na proposta de emenda à Constituição (PEC) que contempla a segunda etap",
 "hora": "11/12 12:13"
 },
 {
