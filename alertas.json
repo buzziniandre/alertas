@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 08:50",
+"atualizado": "11/12 08:52",
 "alertas": [
+{
+"id": 620,
+"nota": 8,
+"fonte": "SBT News",
+"titulo": "Relator de projeto fiscal não descarta novo ajuste com tributação do agro",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/relator-de-projeto-fiscal-nao-descarta-novo-ajuste-com-tributacao-do-agro",
+"sub": "Após acordo com a bancada ruralista, texto aplicou cobrança de 5% de IR sobre aplicações financeiras e removeu taxação de alta renda do agronegócio",
+"hora": "11/12 08:48"
+},
 {
 "id": 619,
 "nota": 8,
