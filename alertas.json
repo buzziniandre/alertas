@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 06:15",
+"atualizado": "11/12 06:48",
 "alertas": [
+{
+"id": 603,
+"nota": 8,
+"fonte": "SBT News",
+"titulo": "Câmara deve concluir votação da PEC do ajuste fiscal nesta sexta-feira (11)",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/camara-deve-concluir-votacao-da-pec-do-ajuste-fiscal-nesta-sexta-feira-11",
+"sub": "Ontem os deputados aprovaram a PEC em primeiro turno com 356 votos a favor, 116 contra e três abstenções",
+"hora": "11/12 06:46"
+},
 {
 "id": 602,
 "nota": 7,
