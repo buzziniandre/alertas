@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 13:27",
+"atualizado": "11/12 13:29",
 "alertas": [
+{
+"id": 698,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Aneel propõe redução de 27,7% na tarifa de Itaipu para 2027",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/11/aneel-propoe-reducao-de-277percent-na-tarifa-de-itaipu-para-2027.ghtml",
+"sub": "A área técnica da Agência Nacional de Energia Elétrica (Aneel) recomendou uma redução de 27,7% na tarifa de repasse da energia da hidrelétrica de Itaipu Binacional, a partir de janeiro de 2027, para US$ 12,76 por quilowatt de potência contratada ao mês (kW.mês). A sugestão é que o valor tenha caráte",
+"hora": "11/12 13:22"
+},
 {
 "id": 695,
 "nota": 7,
@@ -5202,15 +5211,6 @@
 "link": "https://sbtnews.sbt.com.br/noticia/economia/comissao-do-senado-aprova-cbs-de-10-5-apos-acordo-com-durigan-e-trabuco",
 "sub": "Percentual é inferior aos 11,3% calculados pelo TCU; Renan Calheiros e Eduardo Braga articulam votação no plenário ainda nesta quarta-feira (9)",
 "hora": "09/12 13:29"
-},
-{
-"id": 21,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Comissão do Senado aprova alíquota de 10,5% para CBS em 2027",
-"link": "https://www.cnnbrasil.com.br/politica/comissao-do-senado-aprova-aliquota-de-105-para-cbs-em-2027/",
-"sub": "Comissão do Senado aprova alíquota de 10,5% para CBS em 2027, avançando na reforma tributária.",
-"hora": "09/12 13:27"
 },
 {
 "id": 24,
