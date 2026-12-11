@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 07:21",
+"atualizado": "11/12 07:32",
 "alertas": [
+{
+"id": 609,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Câmara conclui votação de projeto que taxa big techs e texto vai para sanção presidencial",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/11/camara-conclui-votacao-de-projeto-que-taxa-big-techs-e-texto-vai-para-sancao-presidencial.htm",
+"sub": "11 Dez (Reuters) - A Câmara dos Deputados concluiu na madrugada desta sexta-feira a votação do projeto de ?lei do ajuste fiscal que taxa ?as big techs, e o projeto será enviado agora à sanção presidencial.",
+"hora": "11/12 07:24"
+},
 {
 "id": 608,
 "nota": 7,
