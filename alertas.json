@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 22:36",
+"atualizado": "10/12 22:38",
 "alertas": [
+{
+"id": 556,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Câmara inicia votação de PEC do ajuste, e economia de despesas cai de R$ 78 bi para R$ 70 bi ao ano",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/camara-comeca-a-analisar-pec-do-ajuste-fiscal-apos-desidratacao-em-corte-de-emendas.shtml",
+"sub": "Manchete atualizada (antes: “Câmara inicia votação da PEC do ajuste e excluirá trava a fundos dos estados e municípios”). A Câmara dos Deputados começou a analisar a PEC (proposta de emenda à Constituição) de ajuste fiscal do governo Lula (PT) na noite desta quinta-feira (10), pouco mais de sete hor",
+"hora": "10/12 22:38"
+},
 {
 "id": 555,
 "nota": 7,
@@ -72,15 +81,6 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/10/motta-anuncia-acordo-para-tirar-da-pec-do-ajuste-fiscal-trava-a-repasses-para-estados-e-municipios.ghtml",
 "sub": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), anunciou nesta quinta-feira que há acordo para suprimir o trecho que afeta estados e municípios na proposta de emenda à Constituição (PEC) do ajuste fiscal. O texto prevê que, até 2030, as transferências dos fundos de participação d",
 "hora": "10/12 21:34"
-},
-{
-"id": 545,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Câmara inicia votação da PEC do ajuste e excluirá trava a fundos dos estados e municípios",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/camara-comeca-a-analisar-pec-do-ajuste-fiscal-apos-desidratacao-em-corte-de-emendas.shtml",
-"sub": "Manchete atualizada (antes: “Câmara começa a analisar PEC do ajuste fiscal após desidratação em corte de emendas”). A Câmara dos Deputados começou a analisar a PEC (proposta de emenda à Constituição) de ajuste fiscal do governo Lula (PT) na noite desta quinta-feira (10), horas após o Senado aprovar ",
-"hora": "10/12 21:30"
 },
 {
 "id": 547,
