@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 02:10",
+"atualizado": "11/12 04:11",
 "alertas": [
+{
+"id": 581,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Após aprovação de pacote fiscal, governo ajustará Orçamento de 2027 com cortes de despesas e novas receitas",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/11/apos-aprovacao-de-pacote-fiscal-governo-ajustara-orcamento-de-2027-com-cortes-de-despesas-e-novas-receitas.ghtml",
+"sub": "Após a aprovação do pacote fiscal no Congresso, o governo terá de fazer um novo ajuste no projeto de lei orçamentária anual (PLOA) de 2027 para incluir os cortes de despesas e as novas receitas autorizadas pelos parlamentares. No total, o pacote deve contribuir com cerca de R$ 90 bilhões para melhor",
+"hora": "11/12 04:00"
+},
 {
 "id": 580,
 "nota": 8,
