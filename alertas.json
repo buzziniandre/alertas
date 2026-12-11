@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 00:21",
+"atualizado": "11/12 00:24",
 "alertas": [
 {
 "id": 563,
@@ -27,6 +27,15 @@
 "link": "https://platobr.com.br/marcos-mendes-e-cotado-para-a-equipe-de-trabuco-mas-criticas-ao-pt-devem-ser-empecilho",
 "sub": "Depois que o PlatôBR publicou que a economista Ana Paula Vescovi está a um passo de ser confirmada como secretária-executiva do Ministério da Fazenda, o nome do também economista Marcos Mendes foi citado à reportagem como opção para a equipe econômica do ministro Luiz Carlos Trabuco. Mendes, assim c",
 "hora": "11/12 00:10"
+},
+{
+"id": 577,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Câmara aprova projeto que taxa big techs, bancos e títulos hoje isentos; texto vai à sanção",
+"link": "https://www.estadao.com.br/economia/camara-aprova-projeto-que-taxa-big-techs-bancos-e-titulos-hoje-isentos-texto-vai-a-sancao/",
+"sub": "Aprovação final do projeto de aumento de arrecadação via taxação de big techs e bancos, impactando o cenário fiscal.",
+"hora": "11/12 00:09"
 },
 {
 "id": 573,
