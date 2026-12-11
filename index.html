@@ -69,7 +69,7 @@
 </head>
 <body>
 <header>
-  <h1 id="titulo">Notícias que mexem preço</h1>
+  <h1 id="titulo">Painel de notícias - XP Macro Strategy</h1>
   <small id="atual">carregando…</small>
   <button id="tela" title="Alternar entre as notícias selecionadas pelo robô e todas as últimas de cada jornal">Todas as notícias</button>
   <button id="modo" title="Alternar entre só títulos e detalhado">Detalhado</button>
@@ -255,7 +255,7 @@ const btTela = document.getElementById("tela");
 function aplicarTela(todas) {
   raiz.classList.toggle("todas", todas);
   btTela.textContent = todas ? "Selecionadas" : "Todas as notícias";
-  document.getElementById("titulo").textContent = todas ? "Todas as notícias" : "Notícias que mexem preço";
+  document.getElementById("titulo").textContent = todas ? "Todas as notícias" : "Painel de notícias - XP Macro Strategy";
 }
 aplicarTela(localStorage.getItem("tela") === "todas");
 btTela.onclick = () => { const t = !raiz.classList.contains("todas"); aplicarTela(t); localStorage.setItem("tela", t ? "todas" : "sel"); };
