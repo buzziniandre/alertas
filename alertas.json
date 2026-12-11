@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 10:49",
+"atualizado": "11/12 10:54",
 "alertas": [
 {
 "id": 635,
@@ -9,6 +9,15 @@
 "link": "https://www.cnnbrasil.com.br/blogs/taina-falcao/politica/lula-deve-anunciar-ministerios-do-centrao-na-proxima-semana/",
 "sub": "Anúncio de ministérios do Centrão previsto para a próxima semana avança na montagem da base.",
 "hora": "11/12 10:49"
+},
+{
+"id": 637,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Câmara retoma votação da PEC do ajuste fiscal",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/11/camara-votacao-da-pec-do-ajuste-fiscal.ghtml",
+"sub": "A Câmara dos Deputados retomou nesta sexta-feira a votação da proposta de emenda à Constituição (PEC) do ajuste fiscal, que cria gatilhos de limitação de gastos e corte de benefícios tributários em momentos de aumento da dívida pública. O projeto também muda regras de precatórios e do Benefício de P",
+"hora": "11/12 10:43"
 },
 {
 "id": 636,
