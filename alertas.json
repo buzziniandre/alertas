@@ -1,6 +1,16 @@
 {
-"atualizado": "11/12 17:37",
+"atualizado": "11/12 17:44",
 "alertas": [
+{
+"id": 741,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Kassab vai ao Palácio da Alvorada em meio a negociações sobre ministérios do governo Lula",
+"link": "https://g1.globo.com/politica/blog/natuza-nery/post/2026/12/11/kassab-negociacoes-sobre-ministerios-do-governo-lula.ghtml",
+"sub": "O presidente Nacional do PSD, Gilberto Kassab, e o presidente reeleito Lula (PT). Montagem/g1/Reprodução/GloboNews/Marcelo Camargo/Agência Brasil O presidente do PSD, Gilberto Kassab, foi visto entrando no Palácio da Alvorada, em Brasília, nesta sexta-feira (11). A ida à residência oficial do presid",
+"hora": "11/12 17:42",
+"outros": []
+},
 {
 "id": 740,
 "nota": 8,
@@ -5469,16 +5479,6 @@
 "link": "https://www.estadao.com.br/politica/centrao-quer-volta-do-financiamento-empresarial-a-campanhas-como-compensacao-a-corte-nas-emendas/",
 "sub": "Centrão exige volta do financiamento empresarial de campanhas em troca de cortes em emendas.",
 "hora": "09/12 17:49",
-"outros": []
-},
-{
-"id": 99,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Entidades do setor de tecnologia pedem adiamento da votação da Cide-Digital",
-"link": "https://www.cnnbrasil.com.br/economia/money/tecnologia/entidades-do-setor-de-tecnologia-pedem-adiamento-da-votacao-da-cide-digital/",
-"sub": "Entidades pedem adiamento da Cide-Digital, mantendo pressão sobre o projeto de tributação e impacto fiscal.",
-"hora": "09/12 17:42",
 "outros": []
 },
 {
