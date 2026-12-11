@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 17:55",
+"atualizado": "11/12 17:57",
 "alertas": [
 {
 "id": 745,
@@ -19,6 +19,11 @@
 "f": "Metrópoles",
 "t": "Congresso promulga PEC fiscal com aval a doações de empresas a campanhas",
 "l": "https://www.metropoles.com/brasil/congresso-promulga-pec-fiscal-com-aval-a-doacoes-de-empresas-a-campanhas"
+},
+{
+"f": "UOL",
+"t": "Congresso promulga PEC do ajuste fiscal enviada pelo governo Lula",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/11/promulgacao-pec-ajuste-fiscal-congresso-senado-camara.ghtm"
 },
 {
 "f": "CNN Brasil",
@@ -5495,16 +5500,6 @@
 "link": "https://valor.globo.com/politica/noticia/2026/12/09/cmo-rejeita-destaques-e-aprova-projeto-de-lei-de-diretrizes-orcamentarias-2027.ghtml",
 "sub": "A Comissão Mista de Orçamento (CMO) do Congresso Nacional aprovou o Projeto de Lei de Diretrizes Orçamentárias (PLDO) de 2027. O relator da proposta, senador Eduardo Gomes (PL-TO), incluiu no seu parecer as despesas de agências reguladoras, da Embrapa e da defesa agropecuária entre os gastos ressalv",
 "hora": "09/12 18:04",
-"outros": []
-},
-{
-"id": 107,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Comissão aprova LDO de 2027 com meta fiscal de R$ 73,2 bilhões",
-"link": "https://www.poder360.com.br/poder-congresso/comissao-aprova-ldo-de-2027-com-meta-fiscal-de-r-732-bilhoes/",
-"sub": "Texto amplia mecanismos de contenção de gastos e protege emendas impositivas de contingenciamento adicional; segue ao plenário",
-"hora": "09/12 17:55",
 "outros": []
 },
 {
