@@ -1,6 +1,24 @@
 {
-"atualizado": "11/12 14:05",
+"atualizado": "11/12 14:07",
 "alertas": [
+{
+"id": 708,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Câmara aprova em 2º turno PEC do ajuste fiscal e derruba travas a financiamento empresarial",
+"link": "https://www.estadao.com.br/economia/camara-pec-ajuste-fiscal-derruba-travas-financiamento-empresarial/",
+"sub": "Manchete atualizada (antes: “Câmara conclui votação da PEC do ajuste fiscal e libera doações de empresas a campanhas”).",
+"hora": "11/12 14:07"
+},
+{
+"id": 707,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Alcolumbre promulgará PEC do ajuste fiscal nesta sexta-feira",
+"link": "https://www.metropoles.com/brasil/alcolumbre-promulgara-pec-do-ajuste-fiscal-nesta-sexta-feira",
+"sub": "Após aprovação em dois turnos pelo Senado e avanço na Câmara, proposta deve ser promulgada pelo presidente do Congresso",
+"hora": "11/12 14:02"
+},
 {
 "id": 706,
 "nota": 7,
@@ -234,15 +252,6 @@
 "link": "https://veja.abril.com.br/economia/camara-conclui-votacao-da-pec-do-ajuste-fiscal-e-libera-doacoes-privadas-sem-limites-a-campanhas-eleitorais/",
 "sub": "Manchete atualizada (antes: “Câmara conclui votação da PEC do ajuste fiscal e libera doações privadas sem limites a campanhas eleitorais”). Texto-base passou em primeiro turno por 356 votos a 116; deputados analisam destaques antes da votação final",
 "hora": "11/12 12:24"
-},
-{
-"id": 671,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Câmara aprova em 2º turno PEC do ajuste fiscal e derruba travas a financiamento empresarial",
-"link": "https://www.estadao.com.br/economia/camara-pec-ajuste-fiscal-derruba-travas-financiamento-empresarial/",
-"sub": "Câmara aprova em 2º turno PEC do ajuste fiscal e conclui votação das medidas",
-"hora": "11/12 12:20"
 },
 {
 "id": 666,
