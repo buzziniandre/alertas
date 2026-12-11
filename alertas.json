@@ -1,6 +1,24 @@
 {
-"atualizado": "11/12 12:11",
+"atualizado": "11/12 12:13",
 "alertas": [
+{
+"id": 662,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "PEC do ajuste fiscal: Câmara derruba limite para doações de empresas a campanhas eleitorais",
+"link": "https://valor.globo.com/politica/noticia/2026/12/11/camara-derruba-teto-para-financiamento-privado-de-campanhas-eleitorais-da-pec-fiscal.ghtml",
+"sub": "Manchete atualizada (antes: “Câmara derruba teto para financiamento privado de campanhas eleitorais da PEC fiscal”). A Câmara dos Deputados derrubou, nesta sexta-feira (11), o teto para financiamento privado de campanha previsto na proposta de emenda à Constituição (PEC) que contempla a segunda etap",
+"hora": "11/12 12:13"
+},
+{
+"id": 661,
+"nota": 7,
+"fonte": "G1",
+"titulo": "STF tem dois votos para barrar votação de 'pautas-bomba' pelo Congresso",
+"link": "https://g1.globo.com/politica/noticia/2026/12/11/stf-tem-dois-votos-para-barrar-votacao-de-pautas-bomba-pelo-congresso.ghtml",
+"sub": "O Supremo Tribunal Federal (STF) começou a julgar, nesta sexta-feira (11), uma proposta apresentada pelo ministro Gilmar Mendes para a fixação de uma súmula vinculante voltada a combater as chamadas \"pautas-bomba\" no Congresso. 🔎Uma súmula vinculante funciona como uma regra para uniformizar e formal",
+"hora": "11/12 12:08"
+},
 {
 "id": 660,
 "nota": 7,
@@ -44,15 +62,6 @@
 "titulo": "Ministério dos Idosos: o que fará a nova pasta do governo Lula?",
 "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/11/ministerio-dos-idosos-o-que-fara-a-nova-pasta-do-governo-lula.ghtm",
 "sub": "O presidente Lula (PT) pretende criar um ministério dedicado à população idosa em seu quarto mandato, que começa em janeiro de 2027. A iniciativa busca ampliar as políticas públicas voltadas ao envelhecimento saudável, à qualidade de vida e à garantia dos direitos dessa parcela da população.",
-"hora": "11/12 11:43"
-},
-{
-"id": 657,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Câmara derruba teto para financiamento privado de campanhas eleitorais da PEC fiscal",
-"link": "https://valor.globo.com/politica/noticia/2026/12/11/camara-derruba-teto-para-financiamento-privado-de-campanhas-eleitorais-da-pec-fiscal.ghtml",
-"sub": "A Câmara dos Deputados derrubou, nesta sexta-feira (11), o teto para financiamento privado de campanha previsto na proposta de emenda à Constituição (PEC) que contempla a segunda etapa do ajuste fiscal proposto pelo governo federal. A PEC prevê, entre os gatilhos de contenção de despesas, a redução",
 "hora": "11/12 11:43"
 },
 {
