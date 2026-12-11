@@ -1,6 +1,15 @@
 {
-"atualizado": "10/12 22:38",
+"atualizado": "10/12 23:08",
 "alertas": [
+{
+"id": 557,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Nova taxa sobre big techs proposta pelo governo foi formulada pela Secom e tem digital de Pimenta",
+"link": "https://www.estadao.com.br/economia/nova-taxa-sobre-big-techs-proposta-pelo-governo-foi-formulada-pela-secom-e-tem-digital-de-pimenta/",
+"sub": "Detalhe sobre a origem da proposta de taxação de big techs, reforçando o viés arrecadatório do governo.",
+"hora": "10/12 22:53"
+},
 {
 "id": 556,
 "nota": 8,
