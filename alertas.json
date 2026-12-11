@@ -1,6 +1,24 @@
 {
-"atualizado": "11/12 14:14",
+"atualizado": "11/12 14:16",
 "alertas": [
+{
+"id": 709,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Câmara aprova PEC do ajuste fiscal e permite doações ilimitadas de empresas a campanhas eleitorais",
+"link": "https://valor.globo.com/politica/noticia/2026/12/11/camara-derruba-teto-para-financiamento-privado-de-campanhas-eleitorais-da-pec-fiscal.ghtml",
+"sub": "Manchete atualizada (antes: “Câmara aprova da PEC do ajuste fiscal em 2º turno”). A Câmara dos Deputados aprovou a proposta de emenda à Constituição (PEC) que contempla a segunda etapa do ajuste fiscal proposto pelo governo federal. No primeiro turno, foram 356 a 116 votos. No segundo, o placar foi ",
+"hora": "11/12 14:16"
+},
+{
+"id": 710,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Governo propõe incluir Desenrola, Pé-de-Meia e Pix MEI no Orçamento de 2027",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-incluir-desenrola-pe-de-meia-e-pix-mei-no-orcamento-de-2027/",
+"sub": "Governo propõe incluir programas sociais como Desenrola e Pé-de-Meia no Orçamento de 2027 com impacto fiscal.",
+"hora": "11/12 14:16"
+},
 {
 "id": 708,
 "nota": 7,
@@ -108,15 +126,6 @@
 "link": "https://valor.globo.com/politica/noticia/2026/12/11/lula-se-rene-com-cotados-do-centro-a-ministrios-para-debater-futuro-governo.ghtml",
 "sub": "O presidente Luiz Inácio Lula da Silva está reunido com parlamentares e lideranças do Centrão para organizar a formação do quarto mandato, nesta sexta-feira (11), no Palácio da Alvorada. Há representantes do MDB e do PP, além de cotados do próprio partido. Lula recebe, primeiro, o deputado Baleia Ro",
 "hora": "11/12 13:12"
-},
-{
-"id": 692,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Câmara aprova da PEC do ajuste fiscal em 2º turno",
-"link": "https://valor.globo.com/politica/noticia/2026/12/11/camara-derruba-teto-para-financiamento-privado-de-campanhas-eleitorais-da-pec-fiscal.ghtml",
-"sub": "Manchete atualizada (antes: “Câmara conclui votação da PEC do ajuste fiscal em 1º turno e aprova doações ilimitadas de empresas a campanhas eleitorais”). A Câmara dos Deputados aprovou em votação de segundo turno a proposta de emenda à Constituição (PEC) que contempla a segunda etapa do ajuste fisca",
-"hora": "11/12 13:06"
 },
 {
 "id": 694,
