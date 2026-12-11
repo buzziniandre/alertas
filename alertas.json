@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 12:27",
+"atualizado": "11/12 12:30",
 "alertas": [
+{
+"id": 670,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Câmara conclui votação da PEC do ajuste fiscal em 1º turno e irá analisar 2º turno nesta sexta-feira",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/11/camara-votacao-da-pec-do-ajuste-fiscal.ghtml",
+"sub": "Manchete atualizada (antes: “Câmara retoma votação da PEC do ajuste fiscal”). A Câmara dos Deputados retomou nesta sexta-feira a votação da proposta de emenda à Constituição (PEC) do ajuste fiscal, que cria gatilhos de limitação de gastos e corte de benefícios tributários em momentos de aumento da d",
+"hora": "11/12 12:29"
+},
 {
 "id": 636,
 "nota": 7,
@@ -279,15 +288,6 @@
 "link": "https://www.cnnbrasil.com.br/politica/camara-retoma-analise-da-pec-do-ajuste-fiscal-acompanhe-ao-vivo/",
 "sub": "Câmara vota destaques da PEC do ajuste fiscal nesta sexta-feira após aprovação em 1º turno.",
 "hora": "11/12 10:45"
-},
-{
-"id": 637,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Câmara retoma votação da PEC do ajuste fiscal",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/11/camara-votacao-da-pec-do-ajuste-fiscal.ghtml",
-"sub": "A Câmara dos Deputados retomou nesta sexta-feira a votação da proposta de emenda à Constituição (PEC) do ajuste fiscal, que cria gatilhos de limitação de gastos e corte de benefícios tributários em momentos de aumento da dívida pública. O projeto também muda regras de precatórios e do Benefício de P",
-"hora": "11/12 10:43"
 },
 {
 "id": 634,
