@@ -1,6 +1,78 @@
 {
-"atualizado": "11/12 12:59",
+"atualizado": "11/12 13:01",
 "alertas": [
+{
+"id": 684,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Ajuste fiscal: Câmara aprova em 2º turno a PEC do corte de gastos; ASSISTA",
+"link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+"sub": "Manchete atualizada (antes: “Ajuste fiscal: Câmara aprova financiamento privado de campanhas sem limite de valor e segue com análise de destaques da PEC; ASSISTA”). Ajuste fiscal: Câmara aprova em 2º turno a PEC do corte de gastos; ASSISTA Foram 362 votos a favor, 121 contrários e duas abstenções. P",
+"hora": "11/12 13:01"
+},
+{
+"id": 685,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Câmara aprova PEC do ajuste fiscal em segundo turno",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/camara-retoma-votacao-da-pec-do-ajuste-fiscal-acompanhe-ao-vivo.shtml",
+"sub": "Manchete atualizada (antes: “Câmara começa a discutir segundo turno da PEC do ajuste fiscal; acompanhe ao vivo”). A Câmara dos Deputados aprovou nesta sexta-feira (11) a votação da PEC (proposta de emenda à Constituição) de ajuste fiscal do governo de Luiz Inácio Lula da Silva (PT) em segundo turno.",
+"hora": "11/12 13:01"
+},
+{
+"id": 686,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Câmara aprova texto-base da PEC do ajuste fiscal em 2º turno",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/11/camara-votacao-da-pec-do-ajuste-fiscal.ghtml",
+"sub": "Manchete atualizada (antes: “Câmara conclui votação da PEC do ajuste fiscal em 1º turno e irá analisar 2º turno nesta sexta-feira”). A Câmara dos Deputados concluiu em 2º turno a votação do texto-base da proposta de emenda à Constituição (PEC) do ajuste fiscal, que cria gatilhos de limitação de gast",
+"hora": "11/12 13:01"
+},
+{
+"id": 687,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Câmara aprova da PEC do ajuste fiscal em 2º turno",
+"link": "https://valor.globo.com/politica/noticia/2026/12/11/camara-derruba-teto-para-financiamento-privado-de-campanhas-eleitorais-da-pec-fiscal.ghtml",
+"sub": "Manchete atualizada (antes: “Câmara conclui votação da PEC do ajuste fiscal em 1º turno e aprova doações ilimitadas de empresas a campanhas eleitorais”). A Câmara dos Deputados aprovou em votação de segundo turno a proposta de emenda à Constituição (PEC) que contempla a segunda etapa do ajuste fisca",
+"hora": "11/12 13:01"
+},
+{
+"id": 688,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Câmara aprova em 2° turno texto-base da PEC do ajuste fiscal",
+"link": "https://www.cnnbrasil.com.br/politica/camara-aprova-em-2-turno-pec-do-ajuste-fiscal/",
+"sub": "Câmara aprova em 2º turno o texto-base da PEC do ajuste fiscal.",
+"hora": "11/12 13:01"
+},
+{
+"id": 689,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Fonteles confirma diplomação como governador após ser dado certo para o MEC",
+"link": "https://www.cnnbrasil.com.br/blogs/jussara-soares/politica/fonteles-confirma-diplomacao-como-governador-apos-ser-dado-certo-para-o-mec/",
+"sub": "Fonteles confirma diplomação após especulação para o MEC.",
+"hora": "11/12 13:01"
+},
+{
+"id": 683,
+"nota": 8,
+"fonte": "SBT News",
+"titulo": "Câmara aprova PEC do ajuste fiscal em 2º turno; texto vai à promulgação",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/camara-aprova-pec-do-ajuste-fiscal-em-2-turno-texto-vai-a-promulgacao",
+"sub": "Proposta de emenda à Constituição será promulgada pelo Congresso Nacional em sessão ainda a ser marcada",
+"hora": "11/12 13:00"
+},
+{
+"id": 682,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Câmara aprova em 2º turno da PEC do ajuste fiscal",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/11/camara-vota-2-turno-de-texto-base-e-emendas-da-pec-do-ajuste-fiscal.ghtm",
+"sub": "O Plenário da Câmara dos Deputados aprovou nesta sexta-feira em segundo turno o texto-base da PEC 26/2016 (Proposta de Emenda à Constituição 26 de 2016), a segunda parte do pacote de ajuste fiscal enviado pelo governo do presidente Lula ao Congresso. Os deputados analisaram também destaques que prop",
+"hora": "11/12 12:57"
+},
 {
 "id": 679,
 "nota": 8,
@@ -20,21 +92,21 @@
 "hora": "11/12 12:56"
 },
 {
+"id": 681,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Câmara aprova, em segundo turno, texto-base da PEC do ajuste fiscal",
+"link": "https://g1.globo.com/politica/noticia/2026/12/11/camara-pec-ajuste-fiscal-segundo-turno.ghtml",
+"sub": "A Câmara dos Deputados aprovou nesta sexta-feira (11), em segundo turno, o texto-base da Proposta de Emenda à Constituição (PEC) do ajuste fiscal, que estabelece medidas de contenção de gastos públicos caso a dívida do governo aumente em relação ao tamanho da economia brasileira. Para ser aprovada,",
+"hora": "11/12 12:55"
+},
+{
 "id": 677,
 "nota": 8,
 "fonte": "CNN Brasil",
 "titulo": "Lula recebe líderes do MDB e PP em meio à definição de cargos com centrão",
 "link": "https://www.cnnbrasil.com.br/politica/lula-recebe-lideres-do-mdb-e-pp-em-meio-a-definicao-de-cargos-com-centrao/",
 "sub": "Lula se reúne com líderes do MDB e PP para negociar cargos do Centrão.",
-"hora": "11/12 12:50"
-},
-{
-"id": 678,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Câmara conclui votação da PEC do ajuste fiscal em 1º turno e aprova doações ilimitadas de empresas a campanhas eleitorais",
-"link": "https://valor.globo.com/politica/noticia/2026/12/11/camara-derruba-teto-para-financiamento-privado-de-campanhas-eleitorais-da-pec-fiscal.ghtml",
-"sub": "Manchete atualizada (antes: “Câmara conclui votação de PEC do ajuste fiscal e derruba limite para financiamento privado de campanha”). A Câmara dos Deputados derrubou, nesta sexta-feira (11), o limite para doações empresariais a campanhas eleitorais na proposta de emenda à Constituição (PEC) que con",
 "hora": "11/12 12:50"
 },
 {
@@ -74,15 +146,6 @@
 "hora": "11/12 12:30"
 },
 {
-"id": 670,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Câmara conclui votação da PEC do ajuste fiscal em 1º turno e irá analisar 2º turno nesta sexta-feira",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/11/camara-votacao-da-pec-do-ajuste-fiscal.ghtml",
-"sub": "Manchete atualizada (antes: “Câmara retoma votação da PEC do ajuste fiscal”). A Câmara dos Deputados retomou nesta sexta-feira a votação da proposta de emenda à Constituição (PEC) do ajuste fiscal, que cria gatilhos de limitação de gastos e corte de benefícios tributários em momentos de aumento da d",
-"hora": "11/12 12:29"
-},
-{
 "id": 672,
 "nota": 8,
 "fonte": "UOL",
@@ -90,15 +153,6 @@
 "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/11/camara-libera-financiamento-empresarial-de-campanhas-eleitorais-e-derruba-teto-para-doacoes.htm",
 "sub": "A Câmara dos Deputados liberou nesta sexta-feira, 11, o financiamento empresarial de campanhas eleitorais, ao derrubar, durante a votação de um destaque, as duas restrições impostas pelo Senado às doações de empresas no texto da proposta de emenda à Constituição (PEC) que reúne medidas de contenção",
 "hora": "11/12 12:29"
-},
-{
-"id": 636,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Câmara começa a discutir segundo turno da PEC do ajuste fiscal; acompanhe ao vivo",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/camara-retoma-votacao-da-pec-do-ajuste-fiscal-acompanhe-ao-vivo.shtml",
-"sub": "Manchete atualizada (antes: “Câmara retoma votação da PEC do ajuste fiscal; acompanhe ao vivo”). A Câmara dos Deputados deu início há pouco a discussão em segundo turno da PEC (proposta de emenda à Constituição) de ajuste fiscal do governo de Luiz Inácio Lula da Silva (PT). Leia mais (12/11/2026 - 1",
-"hora": "11/12 12:27"
 },
 {
 "id": 669,
@@ -216,15 +270,6 @@
 "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/11/ministerio-dos-idosos-o-que-fara-a-nova-pasta-do-governo-lula.ghtm",
 "sub": "O presidente Lula (PT) pretende criar um ministério dedicado à população idosa em seu quarto mandato, que começa em janeiro de 2027. A iniciativa busca ampliar as políticas públicas voltadas ao envelhecimento saudável, à qualidade de vida e à garantia dos direitos dessa parcela da população.",
 "hora": "11/12 11:43"
-},
-{
-"id": 652,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Ajuste fiscal: Câmara aprova financiamento privado de campanhas sem limite de valor e segue com análise de destaques da PEC; ASSISTA",
-"link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-"sub": "Manchete atualizada (antes: “Ajuste fiscal: Câmara analisa destaques da PEC do corte de gastos nesta sexta-feira; ASSISTA”). Ajuste fiscal: Câmara aprova financiamento privado de campanhas sem limite de valor e segue com análise de destaques da PEC; ASSISTA Deputados aprovaram a proposta em 1º turno",
-"hora": "11/12 11:42"
 },
 {
 "id": 654,
