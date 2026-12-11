@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 00:24",
+"atualizado": "11/12 00:26",
 "alertas": [
 {
 "id": 563,
@@ -9,6 +9,15 @@
 "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
 "sub": "Manchete atualizada (antes: “Câmara aprova texto-base da PEC do ajuste fiscal aprovada pelo Senado; Motta abre a votação do PL”). Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto que taxa big techs também Foram 356 votos a favor, 116 contra e três abstenções. Deputados votarã",
 "hora": "11/12 00:21"
+},
+{
+"id": 578,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Câmara aprova PL fiscal e rejeita mudanças do Senado sobre bancos e big techs",
+"link": "https://valor.globo.com/politica/noticia/2026/12/11/cmara-aprova-pl-fiscal-e-rejeita-mudanas-do-senado-sobre-bancos-e-big-techs.ghtml",
+"sub": "A Câmara dos Deputados aprovou nesta quinta-feira (10) o projeto de lei (PL) que reúne as medidas de aumento de arrecadação do novo pacote fiscal do governo de Luiz Inácio Lula da Silva (PT). Os deputados rejeitaram duas das principais mudanças promovidas pelo Senado, restabelecendo o texto original",
+"hora": "11/12 00:20"
 },
 {
 "id": 575,
