@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 12:18",
+"atualizado": "11/12 12:20",
 "alertas": [
+{
+"id": 665,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Fachin e Gilmar votam a favor de proposta para barrar \"pautas-bomba\"",
+"link": "https://www.cnnbrasil.com.br/politica/fachin-e-gilmar-votam-a-favor-de-proposta-para-barrar-pautas-bomba/",
+"sub": "Fachin e Gilmar votam a favor de barrar leis com aumento de despesa sem impacto",
+"hora": "11/12 12:20"
+},
 {
 "id": 663,
 "nota": 8,
