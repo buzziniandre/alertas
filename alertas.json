@@ -1,14 +1,14 @@
 {
-"atualizado": "11/12 13:55",
+"atualizado": "11/12 13:57",
 "alertas": [
 {
-"id": 703,
+"id": 705,
 "nota": 7,
 "fonte": "O Globo",
-"titulo": "Câmara aprova texto-base da PEC do ajuste fiscal em 2º turno",
+"titulo": "Câmara aprova PEC do ajuste fiscal, com economia de R$ 70 bi e retomada de financiamento privado de campanha",
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/11/camara-votacao-da-pec-do-ajuste-fiscal.ghtml",
-"sub": "Manchete atualizada (antes: “Câmara aprova PEC do ajuste fiscal, com economia de R$ 70 bi e retomada de financiamento privado de campanha”). A Câmara dos Deputados concluiu em 2º turno a votação do texto-base da proposta de emenda à Constituição (PEC) do ajuste fiscal, que cria gatilhos de limitação",
-"hora": "11/12 13:55"
+"sub": "Manchete atualizada (antes: “Câmara aprova texto-base da PEC do ajuste fiscal em 2º turno”). A Câmara dos Deputados concluiu a votação da proposta de emenda à Constituição (PEC) do ajuste fiscal, que cria gatilhos de limitação de gastos e corte de benefícios tributários em momentos de aumento da dív",
+"hora": "11/12 13:57"
 },
 {
 "id": 702,
@@ -36,6 +36,15 @@
 "link": "https://g1.globo.com/politica/noticia/2026/12/11/camara-pec-ajuste-fiscal-segundo-turno.ghtml",
 "sub": "Manchete atualizada (antes: “Câmara aprova, em segundo turno, texto-base da PEC do ajuste fiscal”). A Câmara dos Deputados aprovou nesta sexta-feira (11) a Proposta de Emenda à Constituição (PEC) do ajuste fiscal, que estabelece medidas de contenção de gastos públicos caso a dívida do governo aument",
 "hora": "11/12 13:50"
+},
+{
+"id": 704,
+"nota": 8,
+"fonte": "CBN",
+"titulo": "Rafael Fonteles diz que vai participar de diplomação para 2º mandato como governador do Piauí",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/11/rafael-fonteles-diz-que-vai-participar-de-diplomacao-para-2o-mandato-como-governador-do-piaui.ghtml",
+"sub": "Convidado pelo presidente Lula para comandar o Ministério da Educação, o governador reeleito do Piauí, Rafael Fonteles, disse nesta sexta-feira (11) que vai participar da cerimônia de diplomação para o segundo mandato no TRE do estado na próxima quarta-feira (16). De acordo com fontes à CBN, Fontele",
+"hora": "11/12 13:42"
 },
 {
 "id": 698,
@@ -5121,33 +5130,6 @@
 "link": "https://oglobo.globo.com/politica/noticia/2026/12/09/aliados-de-lula-descartam-marina-no-meio-ambiente-e-capobianco-e-luciana-santos-sao-cotados-para-assumir-pasta-em-novo-governo.ghtml",
 "sub": "A ex-ministra Marina Silva não voltará ao comando do Ministério do Meio Ambiente no quarto mandato do presidente Luiz Inácio Lula da Silva, avaliam aliados do petista que acompanham as discussões sobre a nova configuração da Esplanada a partir de janeiro. Embora ainda não tenha batido o martelo, ent",
 "hora": "09/12 14:05"
-},
-{
-"id": 37,
-"nota": 7,
-"fonte": "PlatôBR",
-"titulo": "O recado de Hugo Motta antes da votação do PL do ajuste fiscal",
-"link": "https://platobr.com.br/o-recado-de-hugo-motta-antes-da-votacao-do-pl-do-ajuste-fiscal",
-"sub": "O presidente da Câmara, Hugo Motta (Republicanos-PB), defendeu nesta quarta-feira, 9, a aprovação, na véspera, do regime de urgência para votação do projeto de lei que compõe o segundo pacote de ajuste fiscal do governo Lula (PT). A proposta, de autoria do deputado Paulo Pimenta (PT-RS), pode ser vo",
-"hora": "09/12 13:56"
-},
-{
-"id": 35,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Comissão no Senado aprova alíquota de referência da CBS em 10,5%; texto vai ao plenário",
-"link": "https://www.estadao.com.br/economia/senado-fazenda-acordo-aliquota-referencia-cbs/",
-"sub": "Manchete atualizada (antes: “Fazenda e relator no Senado fecham acordo para fixar alíquota de referência da CBS em 10,5%”).",
-"hora": "09/12 13:55"
-},
-{
-"id": 36,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Trabuco entra em campo nas negociações pela aprovação do pacote fiscal",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-entra-em-campo-nas-negociacoes-pela-aprovacao-do-pacote-fiscal.shtml",
-"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco , entrou em campo nas negociações políticas do segundo pacote de medidas fiscais. Leia mais (12/09/2026 - 13h53)",
-"hora": "09/12 13:53"
 }
 ]
 }
