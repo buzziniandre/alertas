@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 08:02",
+"atualizado": "11/12 08:07",
 "alertas": [
+{
+"id": 615,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "PT escancara disputa por Meio Ambiente e pede a Lula comando de ministério",
+"link": "https://www.estadao.com.br/politica/pt-escancara-disputa-por-meio-ambiente-e-pede-a-lula-comando-de-ministerio/",
+"sub": "PT disputa o Ministério do Meio Ambiente na montagem da equipe econômica e ministerial de Lula.",
+"hora": "11/12 08:05"
+},
 {
 "id": 613,
 "nota": 7,
@@ -16,6 +25,15 @@
 "fonte": "Poder360",
 "titulo": "Aneel limita subsídios e cobra excesso dos beneficiários",
 "link": "https://www.poder360.com.br/brasil/aneel-limita-subsidios-e-cobra-excesso-dos-beneficiarios/",
+"sub": "Teto da CDE em 2027 soma R$ 48,7 bi; estimativa indica corte de 52,4% no desconto da geração distribuída",
+"hora": "11/12 07:51"
+},
+{
+"id": 614,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Aneel limita subsídios e cobra excesso dos beneficiários",
+"link": "https://www.poder360.com.br/poder-energia/aneel-limita-subsidios-e-cobra-excesso-dos-beneficiarios/",
 "sub": "Teto da CDE em 2027 soma R$ 48,7 bi; estimativa indica corte de 52,4% no desconto da geração distribuída",
 "hora": "11/12 07:51"
 },
