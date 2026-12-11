@@ -1,6 +1,24 @@
 {
-"atualizado": "11/12 12:45",
+"atualizado": "11/12 12:50",
 "alertas": [
+{
+"id": 677,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Lula recebe líderes do MDB e PP em meio à definição de cargos com centrão",
+"link": "https://www.cnnbrasil.com.br/politica/lula-recebe-lideres-do-mdb-e-pp-em-meio-a-definicao-de-cargos-com-centrao/",
+"sub": "Lula se reúne com líderes do MDB e PP para negociar cargos do Centrão.",
+"hora": "11/12 12:50"
+},
+{
+"id": 678,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Câmara conclui votação da PEC do ajuste fiscal em 1º turno e aprova doações ilimitadas de empresas a campanhas eleitorais",
+"link": "https://valor.globo.com/politica/noticia/2026/12/11/camara-derruba-teto-para-financiamento-privado-de-campanhas-eleitorais-da-pec-fiscal.ghtml",
+"sub": "Manchete atualizada (antes: “Câmara conclui votação de PEC do ajuste fiscal e derruba limite para financiamento privado de campanha”). A Câmara dos Deputados derrubou, nesta sexta-feira (11), o limite para doações empresariais a campanhas eleitorais na proposta de emenda à Constituição (PEC) que con",
+"hora": "11/12 12:50"
+},
 {
 "id": 675,
 "nota": 7,
