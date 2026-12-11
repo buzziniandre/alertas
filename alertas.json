@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 20:12",
+"atualizado": "11/12 20:17",
 "alertas": [
 {
 "id": 765,
@@ -9,6 +9,16 @@
 "link": "https://www1.folha.uol.com.br/poder/2026/12/lula-sinaliza-a-mdb-aceitar-isnaldo-renan-filho-e-jader-filho-como-ministros-mas-diz-que-so-anuncia-apos-g20.shtml",
 "sub": "Manchete atualizada (antes: “Lula sinaliza a MDB aceitar Isnaldo para articulação política e se reúne com Kassab, mas prevê anúncios após G20”). O presidente Lula ( PT ) convidou o ex-prefeito e presidente do PSD , Gilberto Kassab , para chefiar o Ministério das Cidades em seu quarto mandato. Ainda ",
 "hora": "11/12 20:12",
+"outros": []
+},
+{
+"id": 766,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Margareth Menezes diz que aceitaria permanecer no Ministério da Cultura, mas decisão cabe a Lula",
+"link": "https://valor.globo.com/politica/noticia/2026/12/11/margareth-menezes-diz-que-aceitaria-permanecer-no-ministrio-da-cultura-mas-deciso-cabe-a-lula.ghtml",
+"sub": "A ministra da Cultura, Margareth Menezes, afirmou ao Valor, nesta sexta-feira (11), que aceitaria continuar à frente do Ministério da Cultura no próximo mandato do presidente Luiz Inácio Lula da Silva (PT), que se inicia em 5 de janeiro. Questionada sobre a possibilidade de permanecer no cargo, resp",
+"hora": "11/12 20:07",
 "outros": []
 },
 {
@@ -5137,16 +5147,6 @@
 "link": "https://www.metropoles.com/brasil/governo-cede-e-acerta-corte-de-10-nas-emendas-em-pec-do-ajuste-fiscal",
 "sub": "Acordo prevê corte de R$ 5,7 bilhões em 2027 caso a dívida pública cresça em relação ao PIB. Proposta deve ser votado ainda hoje no Senado",
 "hora": "09/12 20:29",
-"outros": []
-},
-{
-"id": 185,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Novo acordo entre Congresso e governo reduz corte de emendas para R$ 5,7 bilhões, dizem fontes",
-"link": "https://valor.globo.com/politica/noticia/2026/12/09/novo-acordo-faz-corte-das-emendas-parlamentares-na-pec-cair-para-r-57-bilhoes-dizem-fontes.ghtml",
-"sub": "Manchete atualizada (antes: “Novo acordo faz corte das emendas parlamentares na PEC cair para R$ 5,7 bilhões, dizem fontes”). Um novo acordo para o avanço da proposta de emenda à Constituição (PEC) do ajuste fiscal no Senado prevê uma queda do corte das emendas parlamentares de 30% para 10%, o que r",
-"hora": "09/12 20:17",
 "outros": []
 },
 {
