@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 07:34",
+"atualizado": "11/12 07:38",
 "alertas": [
 {
 "id": 609,
@@ -233,6 +233,15 @@
 "titulo": "No Senado, governo mostrou que pode pactuar com oposição",
 "link": "https://valor.globo.com/politica/noticia/2026/12/11/no-senado-governo-mostrou-que-pode-pactuar-com-oposicao.ghtml",
 "sub": "O relator do ajuste fiscal pelo lado da despesa, senador Camilo Santana (PT-CE), deu na noite de quarta-feira (9) uma demonstração do pragmatismo com que deve exercer a pasta da Casa Civil, caso seja confirmado no cargo pelo presidente Luiz Inácio Lula da Silva. Entre idas e vindas, o Senado aprovou",
+"hora": "11/12 05:00"
+},
+{
+"id": 611,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Decepção com pacote fiscal eleva ansiedade por equipe de Trabuco",
+"link": "https://valor.globo.com/financas/intraday/post/2026/12/decepcao-fiscal-eleva-ansiedade-por-equipe-de-trabuco.ghtml",
+"sub": "O mercado segue bastante incomodado com o pacote fiscal que tramita no Congresso Nacional e tem se agarrado à ainda desconhecida composição do futuro Ministério da Fazenda para manter expectativas de que algum ajuste fiscal crível de fato sairá do papel. Matéria exclusiva para assinantes. Para ter a",
 "hora": "11/12 05:00"
 },
 {
