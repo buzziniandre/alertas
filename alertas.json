@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 05:34",
+"atualizado": "11/12 05:51",
 "alertas": [
 {
 "id": 597,
@@ -8,6 +8,15 @@
 "titulo": "Carta branca a Trabuco enfrenta primeiro teste com resistência do PT",
 "link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/11/carta-branca-a-trabuco-enfrenta-primeiro-teste-com-resistencia-do-pt.htm",
 "sub": "Apesar de ter recebido carta branca para montar sua equipe, o futuro ministro da Fazenda, Luiz Carlos Trabuco, já enfrenta resistência política a algumas de suas possíveis escolhas. Um dos casos é o da economista Ana Paula Vescovi, cotada para assumir a Secretaria-Executiva da pasta. O cargo é consi",
+"hora": "11/12 05:30"
+},
+{
+"id": 598,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Nova taxação impacta plataformas digitais e big techs; preços podem aumentar 9%",
+"link": "https://www.estadao.com.br/economia/negocios/nova-taxacao-impacta-plataformas-digitais-e-big-techs-precos-podem-aumentar-9/",
+"sub": "Impacto inflacionário da taxação de big techs com alta potencial de preços de serviços digitais.",
 "hora": "11/12 05:30"
 },
 {
