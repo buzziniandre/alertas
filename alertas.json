@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 18:00",
+"atualizado": "11/12 18:06",
 "alertas": [
 {
 "id": 745,
@@ -21,9 +21,19 @@
 "l": "https://www.metropoles.com/brasil/congresso-promulga-pec-fiscal-com-aval-a-doacoes-de-empresas-a-campanhas"
 },
 {
+"f": "O Globo",
+"t": "Congresso promulga e PEC do ajuste fiscal passa a valer",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/11/congresso-promulga-e-pec-do-ajuste-fiscal-passa-a-valer.ghtml"
+},
+{
 "f": "UOL",
 "t": "Congresso promulga PEC do ajuste fiscal enviada pelo governo Lula",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/11/promulgacao-pec-ajuste-fiscal-congresso-senado-camara.ghtm"
+},
+{
+"f": "Estadão",
+"t": "Congresso promulga PEC do ajuste fiscal que libera doações de empresas a campanhas",
+"l": "https://www.estadao.com.br/economia/congresso-promulga-pec-do-ajuste-fiscal-que-libera-doacoes-de-empresas-a-campanhas/"
 },
 {
 "f": "CNN Brasil",
@@ -34,6 +44,16 @@
 "f": "G1",
 "t": "Desidratada em relação ao texto original, PEC do ajuste fiscal é promulgada pelo Congresso",
 "l": "https://g1.globo.com/politica/noticia/2026/12/11/desidratada-em-relacao-ao-texto-original-pec-do-ajuste-fiscal-e-promulgada-pelo-congresso.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Congresso promulga PEC fiscal com corte de emendas e limite de gastos",
+"l": "https://www.poder360.com.br/poder-congresso/congresso-promulga-pec-fiscal-com-corte-de-emendas-e-limite-de-gastos/"
+},
+{
+"f": "SBT News",
+"t": "Congresso promulga PEC do Ajuste Fiscal com nova trava para gastos",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/congresso-promulga-pec-do-ajuste-com-financiamento-de-campanhas-sem-travas"
 }
 ]
 },
@@ -65,7 +85,13 @@
 "link": "https://g1.globo.com/politica/noticia/2026/12/11/congresso-conclui-votacao-do-pacote-fiscal-veja-como-ficaram-a-pec-do-corte-de-gastos-e-o-projeto-que-aumenta-impostos.ghtml",
 "sub": "Senado aprova PEC do Ajuste Fiscal em 2º turno Nos últimos dias, a Câmara dos Deputados e o Senado se debruçaram sobre o pacote de ajuste fiscal proposto pelo governo do presidente Luiz Inácio Lula da Silva (PT) para tentar reequilibrar as contas públicas. A equipe econômica apresentou dois textos:",
 "hora": "11/12 17:45",
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Análise: Ajuste fiscal desfigurado é vitória do fisiologismo",
+"l": "https://www.cnnbrasil.com.br/blogs/thais-heredia/politica/analise-ajuste-fiscal-desfigurado-e-vitoria-do-fisiologismo/"
+}
+]
 },
 {
 "id": 741,
@@ -5488,16 +5514,6 @@
 "outros": []
 },
 {
-"id": 113,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "LDO 2027: Relator recua e mantém congelamento de emendas, mas blinda fundo partidário",
-"link": "https://www.estadao.com.br/economia/congresso-abre-mao-de-calendario-mas-livra-emendas-de-congelamento-para-cumprir-centro-da-meta/",
-"sub": "Manchete atualizada (antes: “Congresso abre mão de calendário, mas livra emendas de congelamento para cumprir centro da meta”).",
-"hora": "09/12 18:05",
-"outros": []
-},
-{
 "id": 115,
 "nota": 8,
 "fonte": "Valor",
@@ -5505,16 +5521,6 @@
 "link": "https://valor.globo.com/politica/noticia/2026/12/09/cmo-rejeita-destaques-e-aprova-projeto-de-lei-de-diretrizes-orcamentarias-2027.ghtml",
 "sub": "A Comissão Mista de Orçamento (CMO) do Congresso Nacional aprovou o Projeto de Lei de Diretrizes Orçamentárias (PLDO) de 2027. O relator da proposta, senador Eduardo Gomes (PL-TO), incluiu no seu parecer as despesas de agências reguladoras, da Embrapa e da defesa agropecuária entre os gastos ressalv",
 "hora": "09/12 18:04",
-"outros": []
-},
-{
-"id": 114,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Ajuste fiscal: prefeitos lotaram gabinetes de senadores e deputados para fazer pressão | Bilenky",
-"link": "https://mais.uol.com.br/v/17432508",
-"sub": "egundo a colunista Thais Bilenky, prefeitos lotaram gabinetes de senadores e deputados para fazer pressão contra medidas propostas no pacote fiscal do governo Lula.O UOL News vai ao ar de segunda a s...",
-"hora": "09/12 17:09",
 "outros": []
 }
 ]
