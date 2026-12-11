@@ -1,6 +1,16 @@
 {
-"atualizado": "11/12 17:04",
+"atualizado": "11/12 17:07",
 "alertas": [
+{
+"id": 736,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Pacote fiscal de Lula inclui benefício a bancos pouco divulgado e levanta questionamentos",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/11/pacote-fiscal-de-lula-inclui-beneficio-a-bancos-pouco-divulgado-e-levanta-questionamentos.htm",
+"sub": "Por Marcela Ayres",
+"hora": "11/12 17:01",
+"outros": []
+},
 {
 "id": 735,
 "nota": 7,
