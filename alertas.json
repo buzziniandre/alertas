@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 00:26",
+"atualizado": "11/12 01:17",
 "alertas": [
+{
+"id": 579,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Câmara aprova PL do ajuste fiscal e mantém tributação de Fiagro",
+"link": "https://www.poder360.com.br/poder-congresso/camara-aprova-pl-do-ajuste-fiscal-e-mantem-tributacao-de-fiagro/",
+"sub": "Deputados mantiveram IR de 5% sobre rendimentos de FIIs e Fiagros; proposta, que também eleva tributos sobre bancos e big techs, segue para sanção presidencial",
+"hora": "11/12 01:14"
+},
 {
 "id": 563,
 "nota": 8,
