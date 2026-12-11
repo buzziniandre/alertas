@@ -1,14 +1,23 @@
 {
-"atualizado": "11/12 12:34",
+"atualizado": "11/12 12:38",
 "alertas": [
+{
+"id": 674,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Câmara aprova financiamento irrestrito de empresários às campanhas eleitorais",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/11/camara-aprova-financiamento-irrestrito-de-empresarios-as-campanhas-eleitorais.ghtml",
+"sub": "A Câmara aprovou nesta sexta-feira (11) o financiamento irrestrito de empresários às campanhas eleitorais. IPCA: inflação registra alta de 0,36% em novembro STF marca para segunda-feira (14) julgamento de ações que questionam regras da escala 5x2 O Centrão (União, PP, PSD, Republicanos, MDB, Federaç",
+"hora": "11/12 12:31"
+},
 {
 "id": 673,
 "nota": 8,
-"fonte": "Valor",
-"titulo": "Câmara conclui votação de PEC do ajuste fiscal e derruba limite para financiamento privado de campanha",
-"link": "https://valor.globo.com/politica/noticia/2026/12/11/camara-derruba-teto-para-financiamento-privado-de-campanhas-eleitorais-da-pec-fiscal.ghtml",
-"sub": "Manchete atualizada (antes: “PEC do ajuste fiscal: Câmara derruba limite para doações de empresas a campanhas eleitorais”). A Câmara dos Deputados derrubou, nesta sexta-feira (11), o limite para doações empresariais a campanhas eleitorais na proposta de emenda à Constituição (PEC) que contempla a se",
-"hora": "11/12 12:34"
+"fonte": "Estadão",
+"titulo": "Veja como votou cada deputado sobre a liberação do financiamento empresarial a campanhas",
+"link": "https://www.estadao.com.br/politica/veja-como-votou-cada-deputado-sobre-a-liberacao-do-financiamento-empresarial-a-campanhas-npr/",
+"sub": "Câmara conclui votação da PEC do ajuste fiscal em 2º turno e derruba teto para doações",
+"hora": "11/12 12:30"
 },
 {
 "id": 670,
