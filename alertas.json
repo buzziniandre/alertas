@@ -1,6 +1,33 @@
 {
-"atualizado": "10/12 23:59",
+"atualizado": "11/12 00:10",
 "alertas": [
+{
+"id": 574,
+"nota": 8,
+"fonte": "PlatôBR",
+"titulo": "Marcos Mendes é cotado para a equipe de Trabuco, mas críticas ao PT devem ser empecilho",
+"link": "https://platobr.com.br/marcos-mendes-e-cotado-para-a-equipe-de-trabuco-mas-criticas-ao-pt-devem-ser-empecilho",
+"sub": "Depois que o PlatôBR publicou que a economista Ana Paula Vescovi está a um passo de ser confirmada como secretária-executiva do Ministério da Fazenda, o nome do também economista Marcos Mendes foi citado à reportagem como opção para a equipe econômica do ministro Luiz Carlos Trabuco. Mendes, assim c",
+"hora": "11/12 00:10"
+},
+{
+"id": 573,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Após mudanças no Senado, Câmara aprova texto-base do projeto taxação das big techs com receita de R$ 18 bilhões para o governo",
+"link": "https://g1.globo.com/politica/noticia/2026/12/11/apos-mudancas-no-senado-camara-aprova-texto-base-do-projeto-taxacao-das-big-techs-com-receita-de-r-18-bilhoes-para-o-governo.ghtml",
+"sub": "Relator no Senado do projeto que taxa big techs faz ajustes no texto A Câmara dos Deputados aprovou nesta quinta-feira (10) o texto-base do projeto de lei que cria uma taxa para as grandes empresas de tecnologia, as chamadas big techs. Com a versão atual do texto, o governo terá uma arrecadação de R",
+"hora": "11/12 00:09"
+},
+{
+"id": 572,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Câmara aprova PL que taxa big techs e bancos em 2ª fase de ajuste fiscal",
+"link": "https://www.metropoles.com/brasil/camara-aprova-pl-que-taxa-big-techs-e-bancos",
+"sub": "Em vitória para o governo, Congresso conclui votação do projeto de lei do ajuste fiscal; estimativa inicial era arrecadar R$ 18 bi em 2027",
+"hora": "11/12 00:06"
+},
 {
 "id": 566,
 "nota": 9,
