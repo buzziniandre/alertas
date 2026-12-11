@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 12:20",
+"atualizado": "11/12 12:22",
 "alertas": [
+{
+"id": 666,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Câmara retira trava a repasses para estados e municípios na PEC fiscal",
+"link": "https://www.metropoles.com/brasil/camara-retira-trava-a-repasses-para-estados-e-municipios-na-pec-fiscal",
+"sub": "Deputados aprovaram mudança que retirou do texto a limitação, até 2030, de repasses da União para fundos ligados a estados e municípios",
+"hora": "11/12 12:20"
+},
 {
 "id": 665,
 "nota": 7,
@@ -8,6 +17,15 @@
 "titulo": "Fachin e Gilmar votam a favor de proposta para barrar \"pautas-bomba\"",
 "link": "https://www.cnnbrasil.com.br/politica/fachin-e-gilmar-votam-a-favor-de-proposta-para-barrar-pautas-bomba/",
 "sub": "Fachin e Gilmar votam a favor de barrar leis com aumento de despesa sem impacto",
+"hora": "11/12 12:20"
+},
+{
+"id": 667,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Câmara conclui votação da PEC do ajuste fiscal e libera doações privadas sem limites a campanhas eleitorais",
+"link": "https://veja.abril.com.br/economia/camara-conclui-votacao-da-pec-do-ajuste-fiscal-e-libera-doacoes-privadas-sem-limites-a-campanhas-eleitorais/",
+"sub": "Texto-base passou em primeiro turno por 356 votos a 116; deputados analisam destaques antes da votação final",
 "hora": "11/12 12:20"
 },
 {
@@ -5094,15 +5112,6 @@
 "link": "https://mais.uol.com.br/v/17432380",
 "sub": "relator da alíquota de referência da Contribuição sobre Bens e Serviços, Eduardo ?Braga (MDB-AM), vai propor que a alíquota ?do tributo que substituirá outros impostos no âmbito da reforma tributári...",
 "hora": "09/12 12:20"
-},
-{
-"id": 11,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Leia a íntegra do relatório de Eduardo Braga que propõe CBS de 10,5%",
-"link": "https://www.poder360.com.br/poder-congresso/cbs-tera-aliquota-de-105-em-2027-leia-a-integra-do-relatorio/",
-"sub": "Relatório de Eduardo Braga propõe reduzir percentual calculado pelo TCU para 2027; CAE vota proposta nesta 4ª feira",
-"hora": "09/12 12:17"
 },
 {
 "id": 12,
