@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 08:36",
+"atualizado": "11/12 08:50",
 "alertas": [
+{
+"id": 619,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Centrão articula retirar limite a doações de empresas para campanhas eleitorais em PEC do ajuste",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/centrao-articula-retirar-limite-a-doacoes-de-empresas-para-campanhas-eleitorais-em-pec-do-ajuste.shtml",
+"sub": "Partidos do centrão na Câmara dos Deputados articulam a volta do financiamento privado para campanhas eleitorais sem um limite, eliminando a restrição às doações de empresas que foram aprovadas pelo Senado nesta quinta-feira (10) junto com a legalização dessas contribuições. Leia mais (12/11/2026 -",
+"hora": "11/12 08:47"
+},
 {
 "id": 618,
 "nota": 7,
