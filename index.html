@@ -334,7 +334,7 @@ if (!("Notification" in window) || Notification.permission === "granted") bt.sty
 bt.onclick = () => Notification.requestPermission().then(p => { if (p === "granted") bt.style.display = "none"; });
 document.addEventListener("visibilitychange", () => { if (!document.hidden) document.title = "Alertas"; });
 carregar();
-setInterval(carregar, 60000);
+setInterval(carregar, 75000);  // 48 leituras/h: folga no limite de 60/h por IP da API
 </script>
 </body>
 </html>
