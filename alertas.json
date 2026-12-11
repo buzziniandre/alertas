@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 13:53",
+"atualizado": "11/12 13:55",
 "alertas": [
+{
+"id": 703,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Câmara aprova texto-base da PEC do ajuste fiscal em 2º turno",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/11/camara-votacao-da-pec-do-ajuste-fiscal.ghtml",
+"sub": "Manchete atualizada (antes: “Câmara aprova PEC do ajuste fiscal, com economia de R$ 70 bi e retomada de financiamento privado de campanha”). A Câmara dos Deputados concluiu em 2º turno a votação do texto-base da proposta de emenda à Constituição (PEC) do ajuste fiscal, que cria gatilhos de limitação",
+"hora": "11/12 13:55"
+},
 {
 "id": 702,
 "nota": 7,
@@ -17,15 +26,6 @@
 "titulo": "Congresso aprova PEC de ajuste fiscal para Lula 4 e reduz economia prevista",
 "link": "https://www1.folha.uol.com.br/mercado/2026/12/camara-retoma-votacao-da-pec-do-ajuste-fiscal-acompanhe-ao-vivo.shtml",
 "sub": "Manchete atualizada (antes: “Câmara aprova PEC do ajuste fiscal em segundo turno”). A Câmara dos Deputados aprovou nesta sexta-feira (11) o segundo turno da PEC (proposta de emenda à Constituição) de ajuste fiscal do governo de Luiz Inácio Lula da Silva (PT). Leia mais (12/11/2026 - 10h43)",
-"hora": "11/12 13:50"
-},
-{
-"id": 700,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Câmara aprova PEC do ajuste fiscal, com economia de R$ 70 bi e retomada de financiamento privado de campanha",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/11/camara-votacao-da-pec-do-ajuste-fiscal.ghtml",
-"sub": "Manchete atualizada (antes: “Câmara aprova texto-base da PEC do ajuste fiscal em 2º turno”). A Câmara dos Deputados concluiu a votação da proposta de emenda à Constituição (PEC) do ajuste fiscal, que cria gatilhos de limitação de gastos e corte de benefícios tributários em momentos de aumento da dív",
 "hora": "11/12 13:50"
 },
 {
