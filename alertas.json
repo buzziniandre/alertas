@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 09:16",
+"atualizado": "11/12 09:18",
 "alertas": [
 {
 "id": 621,
@@ -9,6 +9,15 @@
 "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/11/fachin-diz-que-corte-de-30-no-ajuste-fiscal-asfixia-o-judiciario.ghtm",
 "sub": "presidente do STF (Supremo Tribunal Federal) e do CNJ (Conselho Nacional de Justiça), ministro Edson Fachin, manifestou nesta sexta-feira (11) preocupação com os rumos do ajuste fiscal em tramitação...",
 "hora": "11/12 09:11"
+},
+{
+"id": 622,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Câmara aprova em 1º turno PEC que corta 10% de emendas e retoma doação de empresas a campanhas",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/11/camara-aprova-em-1-turno-pec-que-corta-10-de-emendas-e-retoma-doacao-de-empresas-a-campanhas.htm",
+"sub": "A Câmara dos Deputados aprovou nesta quinta-feira, 10, o texto-base da proposta de emenda à Constituição (PEC) que prevê medidas de contenção de despesas em caso de aumento da dívida pública em proporção do PIB, entre elas o corte de 10% no valor das emendas parlamentares, e abre caminho para a reto",
+"hora": "11/12 09:10"
 },
 {
 "id": 620,
