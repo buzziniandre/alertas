@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 14:21",
+"atualizado": "11/12 14:23",
 "alertas": [
 {
 "id": 711,
@@ -36,6 +36,24 @@
 "link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/11/camara-dos-deputados-conclui-votacao-da-pec-fiscal-que-sera-promulgada-as-17h.htm",
 "sub": "Por Ricardo Brito",
 "hora": "11/12 14:16"
+},
+{
+"id": 714,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Salário mínimo será de R$ 1.743 em 2027; veja o que vai mudar com o novo piso nacional",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/11/salario-minimo-sera-de-r-1743-em-2027-veja-o-que-vai-mudar-com-o-novo-piso-nacional.ghtml",
+"sub": "Com a divulgação da inflação de novembro pelo Instituto Brasileiro de Geografia e Estatística (IBGE), nesta sexta-feira (dia 11), o novo salário mínimo foi definido. Pela regra prevista em lei, o piso nacional deve passar para R$ 1.743 a partir de 1º de janeiro de 2027. O aumento será de R$ 122, um",
+"hora": "11/12 14:13"
+},
+{
+"id": 713,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Salário mínimo deve ser de R$ 1.743 em 2027; veja o que vai mudar com o novo piso nacional",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/11/salario-minimo-deve-ser-de-r-1743-em-2027-veja-o-que-vai-mudar-com-o-novo-piso-nacional.ghtml",
+"sub": "Com a divulgação da inflação de novembro pelo Instituto Brasileiro de Geografia e Estatística (IBGE), nesta sexta-feira (dia 11), o novo salário mínimo foi definido. Pela regra prevista em lei, o piso nacional deve passar para R$ 1.743 a partir de 1º de janeiro de 2027. O aumento será de R$ 122, um",
+"hora": "11/12 14:11"
 },
 {
 "id": 708,
