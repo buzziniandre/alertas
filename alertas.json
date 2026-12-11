@@ -1,6 +1,15 @@
 {
-"atualizado": "11/12 07:08",
+"atualizado": "11/12 07:13",
 "alertas": [
+{
+"id": 607,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "STF inicia julgamento de ação para barrar \"pautas-bomba\" no Congresso",
+"link": "https://www.metropoles.com/brasil/stf-inicia-julgamento-de-acao-para-barrar-pautas-bomba-no-congresso",
+"sub": "Debate envolve criação de súmula vinculante que declara inconstitucionais leis que concedam benefícios fiscais sem compensação financeira",
+"hora": "11/12 07:12"
+},
 {
 "id": 605,
 "nota": 7,
