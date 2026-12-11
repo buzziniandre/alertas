@@ -1,14 +1,34 @@
 {
-"atualizado": "11/12 17:48",
+"atualizado": "11/12 17:51",
 "alertas": [
+{
+"id": 745,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Ao vivo: Congresso promulga PEC do ajuste fiscal de Lula",
+"link": "https://www.poder360.com.br/poder-congresso/ao-vivo-congresso-promulga-pec-do-ajuste-fiscal-de-lula/",
+"sub": "Proposta estabelece mecanismos de contenção de despesas públicas e foi aprovada com alterações nos textos da Câmara e do Senado",
+"hora": "11/12 17:49",
+"outros": []
+},
+{
+"id": 744,
+"nota": 8,
+"fonte": "SBT News",
+"titulo": "Lula recebe líderes do Centrão para discutir ministérios; veja nomes",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/lula-recebe-lideres-do-centrao-para-discutir-ministerios-veja-nomes",
+"sub": "MDB deve chefiar três ministérios; Kassab é cotado para Cidades, Aguinaldo Ribeiro, para o Ministério do Desenvolvimento, Indústria,",
+"hora": "11/12 17:48",
+"outros": []
+},
 {
 "id": 743,
 "nota": 8,
 "fonte": "Metrópoles",
 "titulo": "Lula recebe Kassab, cotado para ministério, e lideranças do PSD no Alvorada",
 "link": "https://www.metropoles.com/brasil/lula-recebe-kassab-cotado-para-ministerio-e-liderancas-do-psd-no-alvorada",
-"sub": "Lula recebe Kassab no Alvorada para tratar de cargos na Esplanada.",
-"hora": "11/12 17:48",
+"sub": "Kassab chegou acompanhado do deputado Domingos Neto, também cotado para integrar a Esplanada dos Ministérios no Lula 4",
+"hora": "11/12 17:46",
 "outros": []
 },
 {
