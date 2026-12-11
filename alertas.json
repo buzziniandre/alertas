@@ -1,6 +1,16 @@
 {
-"atualizado": "11/12 19:26",
+"atualizado": "11/12 19:28",
 "alertas": [
+{
+"id": 759,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Lula vai acomodar PT na Esplanada antes de anunciar nomes do Centrão",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/lula-vai-acomodar-pt-na-esplanada-antes-de-anunciar-nomes-do-centrao",
+"sub": "Ideia do presidente é alocar nomes do partido antes de viagem para o G20, em Miami, para depois distribuir os cargos da base aliada",
+"hora": "11/12 19:27",
+"outros": []
+},
 {
 "id": 757,
 "nota": 8,
@@ -64,6 +74,11 @@
 "f": "Poder360",
 "t": "CMN amplia limite de crédito para Estados e municípios em R$ 1 bi",
 "l": "https://www.poder360.com.br/poder-economia/cmn-amplia-limite-de-credito-para-estados-e-municipios-em-r-1-bi/"
+},
+{
+"f": "Valor",
+"t": "CMN eleva em R$ 1 bi limite de crédito para Estados e municípios em 2026",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/11/cmn-eleva-em-r-1-bi-limite-de-crdito-para-estados-e-municpios-em-2026.ghtml"
 }
 ]
 },
@@ -5272,16 +5287,6 @@
 "link": "https://www.estadao.com.br/economia/relator-libera-producao-de-vapes-para-exportacao-em-projeto-que-taxa-bancos-e-big-techs/",
 "sub": "Relator libera vapes para exportação no pacote fiscal que taxa bancos e big techs.",
 "hora": "09/12 19:23",
-"outros": []
-},
-{
-"id": 161,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Senado aprova alíquota de 10,5% para a CBS da reforma tributária em 2027",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-aliquota-de-105-para-a-cbs-da-reforma-tributaria-em-2027.shtml",
-"sub": "O Senado Federal aprovou nesta quarta-feira (9) a alíquota de 10,5% para a CBS (Contribuição sobre Bens e Serviços), abaixo dos 11,3% definidos pelo TCU (Tribunal de Contas da União) . Leia mais (12/09/2026 - 19h22)",
-"hora": "09/12 19:22",
 "outros": []
 },
 {
