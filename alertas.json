@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 15:22",
+"atualizado": "12/12 15:28",
 "alertas": [
 {
 "id": 848,
@@ -308,6 +308,11 @@
 "f": "Poder360",
 "t": "Lula diz que enviará na 2ª ao Congresso projeto sobre supersalários",
 "l": "https://www.poder360.com.br/poder-governo/lula-diz-que-enviara-na-2a-ao-congresso-projeto-sobre-supersalarios/"
+},
+{
+"f": "UOL",
+"t": "Lula diz que vai mandar projeto sobre supersalários ao Congresso na segunda-feira",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/12/lula-diz-que-vai-mandar-projeto-sobre-supersalarios-ao-congresso-na-segunda-feira.htm"
 }
 ]
 },
@@ -3662,16 +3667,6 @@
 "link": "https://oglobo.globo.com/economia/fabio-graner/post/2026/12/procuradora-da-fazenda-deve-ficar-no-cargo-com-chegada-de-trabuco.ghtml",
 "sub": "A procuradora-geral da Fazenda Nacional, Anelize Almeida, deve permanecer no cargo na gestão do futuro ministro da Fazenda, Luís Carlos Trabuco, que assume a pasta em janeiro. A continuidade é uma das definições em discussão durante a montagem da nova equipe econômica, processo que avançou nas últim",
 "hora": "10/12 15:42",
-"outros": []
-},
-{
-"id": 451,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "PixMEI prevê até R$ 5 mil para pequenos empreendedores a partir de janeiro de 2027",
-"link": "https://tnonline.uol.com.br/noticias/cotidiano/pixmei-preve-ate-r-5-mil-para-pequenos-empreendedores-a-partir-de-janeiro-de-2027-1181019",
-"sub": "programa PixMEI, que prevê o repasse de até R$ 5 mil a microempreendedores individuais sem cobrança de juros ou necessidade de devolução do dinheiro, avançou nesta semana no Congresso Nacional. O Go...",
-"hora": "10/12 15:18",
 "outros": []
 }
 ]
