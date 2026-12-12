@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 13:35",
+"atualizado": "12/12 13:39",
 "alertas": [
 {
 "id": 844,
@@ -10,6 +10,11 @@
 "sub": "O presidente Lula ( PT ) adiou um esperado anúncio de novos ministros que seria feito neste sábado (12) , em transmissão ao vivo que fez com o deputado André Janones (Rede-MG), mas disse que pessoas denunciadas por corrupção serão afastadas imediatamente da gestão. Leia mais (12/12/2026 - 13h24)",
 "hora": "12/12 13:24",
 "outros": [
+{
+"f": "UOL",
+"t": "Lula adia anúncio de ministros e promete afastar acusados por corrupção",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/lula-adia-anuncio-de-ministros-e-promete-afastar-acusados-por-corrupcao.ghtm"
+},
 {
 "f": "Estadão",
 "t": "Lula adia anúncio de ministros para depois da viagem ao G-20; acompanhe ao vivo",
@@ -3774,16 +3779,6 @@
 "link": "https://veja.abril.com.br/politica/lula-espera-centrao-fazer-licao-de-casa-para-anunciar-ministros-do-quarto-mandato/",
 "sub": "Petista deve recompensar legendas de centro por lealdade em votações do pacote fiscal",
 "hora": "10/12 13:42",
-"outros": []
-},
-{
-"id": 430,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Saiba quais impostos foram elevados ou criados pelo PL do ajuste fiscal",
-"link": "https://www.poder360.com.br/poder-economia/saiba-quais-impostos-foram-elevados-ou-criados-pelo-pl-do-ajuste-fiscal/",
-"sub": "Pacote impacta bancos, big techs e títulos incentivados; texto foi aprovado pela Câmara e segue para o Senado",
-"hora": "10/12 13:36",
 "outros": []
 }
 ]
