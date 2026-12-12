@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 17:13",
+"atualizado": "12/12 17:19",
 "alertas": [
 {
 "id": 856,
@@ -445,6 +445,11 @@
 "f": "CNN Brasil",
 "t": "Salário mínimo deve chegar a R$ 1.743 em 2027; entenda o cálculo",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/salario-minimo-deve-chegar-a-r-1-743-em-2027-entenda-o-calculo/"
+},
+{
+"f": "CNN Brasil",
+"t": "Salário mínimo deve ter alta de 7,5% e chegar a R$ 1.743 em 2027",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/salario-minimo-deve-ter-alta-de-75-e-chegar-a-r-1-743-em-2027/"
 }
 ]
 },
@@ -3439,16 +3444,6 @@
 "link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/10/trabuco-anuncia-que-mantera-secretario-da-receita-e-pgfn-na-sua-gestao.htm",
 "sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, decidiu manter a procuradora-geral da Fazenda Nacional, Anelize Lenzi Ruas de Almeida, e o secretário especial da Receita Federal do Brasil, Robinson Barreirinhas, nos cargos na sua gestão à frente da Fazenda no governo Lula 4.",
 "hora": "10/12 17:20",
-"outros": []
-},
-{
-"id": 491,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Debêntures incentivadas ganham atratividade com mudanças tributárias",
-"link": "https://valor.globo.com/financas/noticia/2026/12/10/debentures-incentivadas-ganham-atratividade-com-mudancas-tributarias.ghtml",
-"sub": "A tributação de 5% sobre os rendimentos de títulos bancários (LCI, LCA e LIG) e de certificados de recebíveis imobiliários (CRIs) e do agronegócio (CRAs), até então isentos de Imposto de Renda, prevista no texto aprovado no Senado, poupou as debêntures incentivadas. A manutenção do benefício fiscal",
-"hora": "10/12 17:15",
 "outros": []
 }
 ]
