@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 15:08",
+"atualizado": "12/12 15:15",
 "alertas": [
 {
 "id": 847,
@@ -210,6 +210,11 @@
 "f": "Poder360",
 "t": "Janja anuncia novas atrações para festa da posse de Lula",
 "l": "https://www.poder360.com.br/poder-governo/janja-anuncia-novas-atracoes-para-festa-da-posse-de-lula/"
+},
+{
+"f": "Valor",
+"t": "Janja anuncia Zeca Pagodinho e guitarrista Tom Morello em show da posse de Lula",
+"l": "https://valor.globo.com/politica/noticia/2026/12/12/janja-anuncia-zeca-pagodinho-e-guitarrista-tom-morello-em-show-da-posse-de-lula.ghtml"
 }
 ]
 },
@@ -3667,16 +3672,6 @@
 "link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/10/governo-propoe-incluir-desenrola-pe-de-meia-e-pix-mei-no-orcamento-de-2027.htm",
 "sub": "governo encaminhou uma ofício ao Congresso Nacional um ofício pedindo alterações no Projeto de Lei Orçamentária Anual (PLOA) de 2027 para incluir as promessas de campanha do presidente Luiz Inácio L...",
 "hora": "10/12 15:18",
-"outros": []
-},
-{
-"id": 448,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Senado aprova PEC do ajuste fiscal com economia de R$ 59 bi em 2027",
-"link": "https://economia.uol.com.br/noticias/redacao/2026/12/10/votacao-da-pec-do-ajuste-fiscal-no-senado-2-dia.ghtm",
-"sub": "Manchete atualizada (antes: “Após acordo com oposição, PEC do ajuste fiscal passa no Senado em 1º turno”). Plenário do Senado aprovou nesta quinta-feira (10), em primeiro e segundo turnos, a Proposta de Emenda à Constituição conhecida como PEC do ajuste fiscal. Com as alterações feitas no texto, a e",
-"hora": "10/12 15:13",
 "outros": []
 },
 {
