@@ -1,14 +1,14 @@
 {
-"atualizado": "12/12 10:53",
+"atualizado": "12/12 11:04",
 "alertas": [
 {
-"id": 803,
-"nota": 7,
+"id": 804,
+"nota": 8,
 "fonte": "Folha",
 "titulo": "Cotado para Justiça, advogado critica tentativa de ministros do STF de interferir em escolha de Lula",
 "link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/cotado-para-justica-advogado-critica-tentativa-de-ministros-do-stf-de-interferir-em-escolha-de-lula.shtml",
-"sub": "Cotado para o Ministério da Justiça , o advogado Marco Aurélio Carvalho criticou a atuação de ministros do STF (Supremo Tribunal Federal), que tem atuado nos bastidores para impedir a ida dele para a pasta. Leia mais (12/12/2026 - 10h49)",
-"hora": "12/12 10:49",
+"sub": "Manchete atualizada (antes: “Cotado para Justiça, advogado diz que veto de ministros do STF a escolha de Lula seria 'indignidade'”).",
+"hora": "12/12 11:04",
 "outros": []
 },
 {
@@ -3985,16 +3985,6 @@
 "titulo": "Proposta que flexibiliza DTA de banco passa na Câmara sem alterações e segue para o Senado",
 "link": "https://valor.globo.com/financas/noticia/2026/12/10/proposta-que-flexibiliza-dta-de-banco-passa-na-camara-sem-alteracoes-e-segue-para-o-senado.ghtml",
 "sub": "A proposta que altera o aproveitamento dos chamados ativos fiscais diferidos — DTAs em inglês — foi aprovada nesta quarta sem alteração pela Câmara dos Deputados, junto com o projeto de lei do ajuste fiscal, e agora segue para o Senado. A proposta altera o prazo de aproveitamento de 2032 para até 20",
-"hora": "10/12 11:01",
-"outros": []
-},
-{
-"id": 361,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Alcolumbre fala em \"tentar\" aprovar PEC do ajuste fiscal nesta quinta",
-"link": "https://www.metropoles.com/brasil/alcolumbre-fala-em-tentar-aprovar-pec-do-ajuste-fiscal-nesta-quinta",
-"sub": "Presidente do Senado chegou à Casa junto com o relator do texto, Camilo Santana (PT-CE), na manhã desta quinta (10/12)",
 "hora": "10/12 11:01",
 "outros": []
 },
