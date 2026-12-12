@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 21:26",
+"atualizado": "11/12 21:28",
 "alertas": [
 {
 "id": 774,
@@ -280,7 +280,13 @@
 "link": "https://veja.abril.com.br/economia/pesquisa-reforca-apelo-da-industria-para-adiar-implementacao-da-reforma-tributaria/",
 "sub": "Empresas apontam gargalos e consideram necessário postergar entrada em vigor da CBS por pelo menos seis meses",
 "hora": "11/12 18:04",
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "77% das indústrias querem adiar reforma tributária, diz CNI",
+"l": "https://www.poder360.com.br/reforma-tributaria-2027/77-das-industrias-querem-adiar-reforma-tributaria-diz-cni/"
+}
+]
 },
 {
 "id": 745,
@@ -416,11 +422,6 @@
 "f": "Estadão",
 "t": "Alcolumbre classifica Senado como instituição científica e retira gastos da Casa do arcabouço fiscal",
 "l": "https://www.estadao.com.br/economia/alcolumbre-classifica-senado-como-instituicao-cientifica-e-retira-gastos-da-casa-do-arcabouco-fiscal/"
-},
-{
-"f": "G1",
-"t": "Congresso aprova projeto que cria imposto para big techs e promulga PEC que trava gastos; Câmara libera financiamento de empresas a campanhas",
-"l": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml"
 }
 ]
 },
@@ -4962,16 +4963,6 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/09/relator-inclui-na-pec-fiscal-compensacao-extraordinaria-de-desoneracoes-de-combustiveis.ghtml",
 "sub": "O relator da Proposta de Emenda à Constituição (PEC) do pacote fiscal, senador Camilo Santana (PT-CE), incluiu em seu parecer um dispositivo que constitucionaliza a compensação extraordinária das desonerações de combustíveis que tenham o objetivo de \"mitigar os impactos econômicos causados pelo choq",
 "hora": "09/12 21:22",
-"outros": []
-},
-{
-"id": 221,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Relator da PEC fiscal, Camilo Santana reduz de 30% para 10% corte previsto em emendas parlamentares",
-"link": "https://g1.globo.com/politica/noticia/2026/12/09/relator-da-pec-fiscal-camilo-santana-reduz-de-30percent-para-10percent-corte-previsto-em-emendas-parlamentares.ghtml",
-"sub": "O senador Camilo Santana (PT-CE), relator da Proposta de Emenda à Constituição (PEC) do ajuste fiscal, reduziu de 30% para 10% o corte previsto nas emendas parlamentares em caso de aumento da dívida pública em relação ao Produto Interno Bruto (PIB). A alteração consta do parecer apresentado nesta qu",
-"hora": "09/12 21:21",
 "outros": []
 }
 ]
