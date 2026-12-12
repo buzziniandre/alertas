@@ -1,14 +1,24 @@
 {
-"atualizado": "12/12 04:35",
+"atualizado": "12/12 04:38",
 "alertas": [
+{
+"id": 785,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Lula avança em montagem de governo e deve anunciar novos nomes neste sábado",
+"link": "https://www.metropoles.com/brasil/lula-avanca-em-montagem-de-governo-e-deve-anunciar-novos-nomes-neste-sabado",
+"sub": "Nos últimos dias, presidente recebeu lideranças petistas e deve anunciar novos nomes para a Esplanada dos Ministérios",
+"hora": "12/12 04:30",
+"outros": []
+},
 {
 "id": 784,
 "nota": 7,
 "fonte": "Metrópoles",
 "titulo": "Governo Lula faz cálculos para avaliar impacto de pacote fiscal desidratado",
 "link": "https://www.metropoles.com/brasil/governo-lula-faz-calculos-para-avaliar-impacto-de-pacote-fiscal-desidratado",
-"sub": "Governo avalia impacto fiscal após desidratação do pacote, sinalizando risco de piora nas contas públicas.",
-"hora": "12/12 04:35",
+"sub": "Equipe econômica deve fechar nos próximos dias a revisão de cálculos, após Congresso reduzir corte de emendas e tirar medidas de arrecadação",
+"hora": "12/12 04:30",
 "outros": []
 },
 {
@@ -4374,16 +4384,6 @@
 "link": "https://www.poder360.com.br/poder-congresso/camilo-recua-e-retira-trecho-da-pec-fiscal-que-alterava-regra-da-5-x-2/",
 "sub": "Senador disse que emenda incorporada ao relatório \"buscava dar segurança jurídica a setores específicos da economia\"",
 "hora": "10/12 04:57",
-"outros": []
-},
-{
-"id": 301,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Lula dá a Freixo missão de cuidar de presídios no Ministério dos Direitos Humanos",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/10/lula-da-a-freixo-missao-de-cuidar-de-presidios-no-ministerio-dos-direitos-humanos.ghtml",
-"sub": "Convidado pelo presidente Luiz Inácio Lula da Silva nesta quarta-feira para assumir o Ministério dos Direitos Humanos, o deputado eleito Marcelo Freixo (PT-RJ) recebeu do mandatário a missão de focar a sua atuação na situação dos presídios brasileiros. Lula quer que o novo titular da pasta rode o pa",
-"hora": "10/12 04:30",
 "outros": []
 }
 ]
