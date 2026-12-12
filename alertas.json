@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 07:45",
+"atualizado": "12/12 07:58",
 "alertas": [
 {
 "id": 795,
@@ -29,7 +29,13 @@
 "link": "https://oglobo.globo.com/blogs/fumus-boni-iuris/post/2026/12/a-volta-de-doacoes-de-empresas-nas-eleicoes.ghtml",
 "sub": "Vetado há 11 anos, o financiamento empresarial nas eleições é aprovado pelo Congresso em meio à tramitação do pacote fiscal. Nesta edição, destacamos ainda os novos movimentos do caso Master e o debate sobre a reforma do Código Civil. Inscreva-se na newsletter Fumus Boni Iuris. Congresso aprova volt",
 "hora": "12/12 07:00",
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Doações de empresas a candidatos passaram de R$ 1 bi quando ainda eram permitidas",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/12/doacoes-de-empresas-a-candidatos-passaram-de-r-1-bi-quando-ainda-eram-permitidas.htm"
+}
+]
 },
 {
 "id": 792,
@@ -4244,16 +4250,6 @@
 "link": "https://www.estadao.com.br/economia/governo-prorroga-isencao-tributos-federais-gasolina/",
 "sub": "Governo prorroga isenção de tributos federais sobre a gasolina, com impacto direto na inflação de curto prazo.",
 "hora": "10/12 08:00",
-"outros": []
-},
-{
-"id": 326,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Congresso enfraquece ajuste fiscal e aumenta desafio de Trabuco na Fazenda",
-"link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/10/congresso-enfraquece-ajuste-fiscal-e-aumenta-desafio-de-trabuco-na-fazenda.ghtml",
-"sub": "Em vez de endurecer o ajuste fiscal, como vinha prometendo, o Congresso Nacional reduziu o alcance das medidas propostas pelo governo, tornando mais desafiador o futuro trabalho de Luiz Carlos Trabuco à frente do Ministério da Fazenda. Com as mudanças negociadas por deputados e senadores, o impacto",
-"hora": "10/12 07:54",
 "outros": []
 }
 ]
