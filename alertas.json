@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 21:31",
+"atualizado": "11/12 21:33",
 "alertas": [
 {
 "id": 774,
@@ -39,7 +39,13 @@
 "link": "https://g1.globo.com/politica/blog/natuza-nery/post/2026/12/11/kassab-negociacoes-sobre-ministerios-do-governo-lula.ghtml",
 "sub": "Manchete atualizada (antes: “Kassab vai ao Palácio da Alvorada em meio a negociações sobre ministérios do governo Lula”). Montagem de fotos com Gilberto Kassab e Lula. Alesp e Reuters O presidente do PSD, Gilberto Kassab, aceitou o convite de Luiz Inácio Lula da Silva (PT) e será o novo ministro das",
 "hora": "11/12 20:52",
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Lula escolhe Kassab para assumir Ministério das Cidades",
+"l": "https://www.estadao.com.br/politica/lula-escolhe-kassab-para-assumir-ministerio-das-cidades/"
+}
+]
 },
 {
 "id": 772,
@@ -4943,16 +4949,6 @@
 "link": "https://noticias.uol.com.br/colunas/marcela-mattos/2026/12/09/cotado-a-ministro-lider-do-mdb-faz-aceno-a-petistas-eu-sou-um-deles.htm",
 "sub": "O líder do MDB na Câmara, deputado Isnaldo Bulhões (AL), tenta minimizar a resistência que vem sofrendo de uma ala do PT à sua indicação para assumir a Secretaria de Relações Institucionais (SRI), pasta estratégica para a negociação de cargos e emendas.",
 "hora": "09/12 21:30",
-"outros": []
-},
-{
-"id": 223,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Relator da PEC do Ajuste Fiscal retoma doações de pessoas físicas e jurídicas para campanhas eleitorais",
-"link": "https://g1.globo.com/politica/noticia/2026/12/09/relator-da-pec-do-ajuste-fiscal-retoma-doacoes-de-pessoas-fisicas-e-juridicas-para-campanhas-eleitorais.ghtml",
-"sub": "O relator da proposta de emenda à Constituição (PEC) do ajuste fiscal, senador Camilo Santana (PT-CE), inseriu em seu relatório do texto um artigo permitindo o financiamento eleitoral por pessoas físicas e jurídicas. O texto está sendo analisado nesta quarta-feira (9) pelo Senado Federal. Se aprovad",
-"hora": "09/12 21:26",
 "outros": []
 }
 ]
