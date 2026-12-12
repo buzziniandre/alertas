@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 04:13",
+"atualizado": "12/12 04:35",
 "alertas": [
+{
+"id": 784,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Governo Lula faz cálculos para avaliar impacto de pacote fiscal desidratado",
+"link": "https://www.metropoles.com/brasil/governo-lula-faz-calculos-para-avaliar-impacto-de-pacote-fiscal-desidratado",
+"sub": "Governo avalia impacto fiscal após desidratação do pacote, sinalizando risco de piora nas contas públicas.",
+"hora": "12/12 04:35",
+"outros": []
+},
 {
 "id": 783,
 "nota": 7,
@@ -19,7 +29,13 @@
 "link": "https://www.cnnbrasil.com.br/politica/lula-encaminha-nomes-do-pt-enquanto-define-espaco-do-centrao-na-esplanada/",
 "sub": "Definição de nomes do PT e espaço do Centrão na Esplanada impacta governabilidade e risco fiscal.",
 "hora": "12/12 03:36",
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "No pós-eleição, Lula prioriza reuniões no Alvorada para montar novo governo",
+"l": "https://www.metropoles.com/brasil/no-pos-eleicao-lula-prioriza-reunioes-no-alvorada-para-montar-novo-governo"
+}
+]
 },
 {
 "id": 781,
@@ -144,6 +160,11 @@
 "f": "O Globo",
 "t": "Entidades criticam retorno irrestrito das doações de empresas para campanhas, e tema voltará ao STF",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/12/entidades-criticam-retorno-irrestrito-das-doacoes-de-empresas-para-campanhas-e-tema-voltara-ao-stf.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Entenda como fica o financiamento das campanhas após mudança na PEC fiscal",
+"l": "https://www.metropoles.com/brasil/entenda-como-fica-o-financiamento-das-campanhas-apos-mudanca-na-pec-fiscal"
 }
 ]
 },
