@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 03:23",
+"atualizado": "12/12 03:36",
 "alertas": [
+{
+"id": 782,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Lula encaminha nomes do PT enquanto define espaço do centrão na Esplanada",
+"link": "https://www.cnnbrasil.com.br/politica/lula-encaminha-nomes-do-pt-enquanto-define-espaco-do-centrao-na-esplanada/",
+"sub": "Definição de nomes do PT e espaço do Centrão na Esplanada impacta governabilidade e risco fiscal.",
+"hora": "12/12 03:36",
+"outros": []
+},
 {
 "id": 781,
 "nota": 8,
