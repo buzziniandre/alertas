@@ -1,6 +1,36 @@
 {
-"atualizado": "12/12 05:31",
+"atualizado": "12/12 05:33",
 "alertas": [
+{
+"id": 786,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Adeus à isenção: aplicações antes livres de IR serão taxadas; entenda",
+"link": "https://economia.uol.com.br/mais/ultimas-noticias/2026/12/12/adeus-a-isencao-lca-lci-lig-cra-e-cri-pagarao-5-de-ir-a-partir-de-2027.htm",
+"sub": "nvestimentos ligados aos setores imobiliário e do agronegócio, hoje isentos de Imposto de Renda para pessoas físicas, passarão a ser tributados a partir de 1º de janeiro de 2027. A mudança faz parte ...",
+"hora": "12/12 05:30",
+"outros": []
+},
+{
+"id": 787,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula deve manter Messias na AGU até desfecho sobre futuro de Alcolumbre",
+"link": "https://noticias.uol.com.br/colunas/marcela-mattos/2026/12/12/lula-deve-manter-messias-na-agu-ate-desfecho-sobre-futuro-de-alcolumbre.htm",
+"sub": "O presidente Lula sinalizou a aliados que, ao menos por ora, não pretende fazer mudanças na Advocacia-Geral da União (AGU), chefiada pelo ministro Jorge Messias.",
+"hora": "12/12 05:30",
+"outros": []
+},
+{
+"id": 788,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Emenda de cotado para Turismo pavimentou área onde família constrói resort",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/emenda-de-cotado-para-turismo-asfaltou-regiao-onde-familia-constroi-resort.htm",
+"sub": "rincipal cotado para assumir o Ministério do Turismo, o deputado federal Moses Rodrigues (União-CE) enviou R$ 1,6 milhão em emendas para melhorias de urbanismo no entorno do imóvel em que sua família...",
+"hora": "12/12 05:30",
+"outros": []
+},
 {
 "id": 785,
 "nota": 8,
