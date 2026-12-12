@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 13:28",
+"atualizado": "12/12 13:35",
 "alertas": [
 {
 "id": 844,
@@ -9,7 +9,13 @@
 "link": "https://www1.folha.uol.com.br/poder/2026/12/lula-adia-anuncio-de-novos-ministros-e-diz-que-auxiliar-acusado-de-corrupcao-sera-afastado-imediatamente.shtml",
 "sub": "O presidente Lula ( PT ) adiou um esperado anúncio de novos ministros que seria feito neste sábado (12) , em transmissão ao vivo que fez com o deputado André Janones (Rede-MG), mas disse que pessoas denunciadas por corrupção serão afastadas imediatamente da gestão. Leia mais (12/12/2026 - 13h24)",
 "hora": "12/12 13:24",
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Lula adia anúncio de ministros para depois da viagem ao G-20; acompanhe ao vivo",
+"l": "https://www.estadao.com.br/politica/lula-anuncia-ministros-para-novo-mandato/"
+}
+]
 },
 {
 "id": 843,
@@ -29,13 +35,7 @@
 "link": "https://veja.abril.com.br/politica/lula-adia-anuncio-de-ministros-para-depois-do-g20/",
 "sub": "Presidente viaja para os Estados Unidos nesta segunda-feira",
 "hora": "12/12 13:11",
-"outros": [
-{
-"f": "Estadão",
-"t": "Lula adia anúncio de ministros para depois da viagem ao G-20; acompanhe ao vivo",
-"l": "https://www.estadao.com.br/politica/lula-anuncia-ministros-para-novo-mandato/"
-}
-]
+"outros": []
 },
 {
 "id": 838,
@@ -142,6 +142,11 @@
 "f": "CNN Brasil",
 "t": "Janja anuncia Zeca Pagodinho, Xamã e mais artistas na posse de Lula",
 "l": "https://www.cnnbrasil.com.br/politica/janja-anuncia-zeca-pagodinho-xama-e-mais-artistas-na-posse-de-lula/"
+},
+{
+"f": "Poder360",
+"t": "Janja anuncia cronograma das cerimônias de posse de Lula",
+"l": "https://www.poder360.com.br/poder-governo/janja-anuncia-cronograma-das-cerimonias-de-posse-de-lula/"
 }
 ]
 },
@@ -3779,16 +3784,6 @@
 "link": "https://www.poder360.com.br/poder-economia/saiba-quais-impostos-foram-elevados-ou-criados-pelo-pl-do-ajuste-fiscal/",
 "sub": "Pacote impacta bancos, big techs e títulos incentivados; texto foi aprovado pela Câmara e segue para o Senado",
 "hora": "10/12 13:36",
-"outros": []
-},
-{
-"id": 428,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "A cobrança do setor elétrico a Lula por uma definição sobre Angra 3",
-"link": "https://veja.abril.com.br/brasil/a-cobranca-do-setor-eletrico-a-lula-por-uma-definicao-sobre-angra-3/",
-"sub": "Carta de 12 entidades lideradas por ABDAN e FASE cita prazo de 240 dias do TCU e calcula impacto da desistência em até R$ 25,9 bilhões",
-"hora": "10/12 13:30",
 "outros": []
 }
 ]
