@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 12:17",
+"atualizado": "12/12 12:23",
 "alertas": [
 {
 "id": 829,
@@ -29,7 +29,13 @@
 "link": "https://www.poder360.com.br/poder-economia/nao-aceitaremos-retrocesso-diz-luiz-marinho-sobre-fim-da-6-x-1/",
 "sub": "Ministro do Trabalho afirma que, se necessário, haverá mobilização da sociedade; fala vem após pedido da PGR para adiamento",
 "hora": "12/12 12:01",
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Lula critica empresários e diz que 'não tem porque adiar' fim da 6x1",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/lula-critica-empresarios-fim-escala-6x1.ghtm"
+}
+]
 },
 {
 "id": 826,
@@ -54,6 +60,16 @@
 "f": "G1",
 "t": "Lula fala em 'reforma política' e 'reforma do Judiciário' e diz que enviará projeto contra supersalários",
 "l": "https://g1.globo.com/politica/noticia/2026/12/12/lula-fala-em-reforma-politica-e-reforma-do-judiciario-e-diz-que-enviara-projeto-contra-supersalarios.ghtml"
+},
+{
+"f": "SBT News",
+"t": "Lula diz que enviará projeto contra supersalários ao Congresso na segunda",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-diz-que-enviara-projeto-contra-supersalarios-ao-congresso-na-segunda"
+},
+{
+"f": "Veja",
+"t": "Lula revela quando vai enviar projeto sobre supersalários ao Congresso",
+"l": "https://veja.abril.com.br/politica/lula-revela-quando-vai-enviar-projeto-sobre-supersalarios-ao-congresso/"
 }
 ]
 },
@@ -3868,16 +3884,6 @@
 "link": "https://www.cnnbrasil.com.br/blogs/daniel-rittner/politica/taxacao-sobre-big-techs-deve-atingir-de-15-a-20-plataformas/",
 "sub": "Novos detalhes sobre a taxação de big techs com estimativa de plataformas atingidas.",
 "hora": "10/12 12:29",
-"outros": []
-},
-{
-"id": 386,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Petista Marcelo Ramos defende “correções” em regra sobre fim da 6 X 1",
-"link": "https://www.poder360.com.br/poder-governo/petista-marcelo-ramos-defende-correcoes-em-regra-sobre-fim-da-6-x-1/",
-"sub": "Ex-vice-presidente da Câmara diz que proposta de Camilo Santana no relatório da PEC do ajuste fiscal traz alterações “imprescindíveis” sobre folgas",
-"hora": "10/12 12:21",
 "outros": []
 },
 {
