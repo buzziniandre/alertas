@@ -1,6 +1,26 @@
 {
-"atualizado": "12/12 00:00",
+"atualizado": "12/12 00:05",
 "alertas": [
+{
+"id": 779,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Tarifa hora certa: conta de luz terá cobrança por horário de consumo",
+"link": "https://www.metropoles.com/brasil/tarifa-hora-certa-conta-de-luz-tera-cobranca-por-horario-de-consumo",
+"sub": "Mudança na estrutura tarifária impacta inflação e custos de energia, com reflexos diretos na curva de juros.",
+"hora": "12/12 00:04",
+"outros": []
+},
+{
+"id": 754,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Além de ministério de articulação política, MDB pode ficar com a liderança de governo no Congresso",
+"link": "https://g1.globo.com/politica/noticia/2026/12/12/alem-de-ministerio-de-articulacao-politica-mdb-pode-ficar-com-a-lideranca-de-governo-no-congresso.ghtml",
+"sub": "O líder do MDB na Câmara, Isnaldo Bulhões (MDB-AL), é cotado para a Secretaria de Relações Institucionais da Presidência da República Kayo Magalhães/Câmara dos Deputados Com Isnaldo Bulhões (MDB-AL) cotado para assumir a Secretaria de Relações Institucionais (SRI), o MDB também pode ficar com a lide",
+"hora": "12/12 00:00",
+"outros": []
+},
 {
 "id": 778,
 "nota": 8,
@@ -69,6 +89,16 @@
 "f": "Folha",
 "t": "Corrupção e rebote sobre gasto são riscos de doação empresarial a campanhas, dizem especialistas",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/corrupcao-e-rebote-sobre-gasto-sao-riscos-de-doacao-empresarial-a-campanhas-dizem-especialistas.shtml"
+},
+{
+"f": "G1",
+"t": "Doação de empresas para campanhas: por que STF proibiu em 2015 medida agora retomada pela Câmara",
+"l": "https://g1.globo.com/politica/noticia/2026/12/12/doacao-empresas-stf-entenda.ghtml"
+},
+{
+"f": "G1",
+"t": "Candidato vai voltar a receber doação de empresas? Entenda o que muda com medida aprovada pelo Congresso",
+"l": "https://g1.globo.com/politica/noticia/2026/12/12/candidato-vai-voltar-a-receber-doacao-de-empresas-entenda-o-que-muda-com-medida-aprovada-pelo-congresso.ghtml"
 }
 ]
 },
