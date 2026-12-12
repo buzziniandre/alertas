@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 04:06",
+"atualizado": "12/12 04:13",
 "alertas": [
 {
 "id": 783,
@@ -404,7 +404,13 @@
 "link": "https://www.estadao.com.br/economia/distribuicao-de-recursos-de-big-techs-sera-definida-por-decreto-presidencial-de-lula-diz-governo/",
 "sub": "Governo define que distribuição de recursos de big techs será por decreto de Lula.",
 "hora": "11/12 18:18",
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Especialistas veem risco de judicialização em taxa das big techs",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/12/especialistas-veem-risco-de-judicializacao-em-taxa-das-big-techs.ghtml"
+}
+]
 },
 {
 "id": 747,
@@ -4357,26 +4363,6 @@
 "link": "https://oglobo.globo.com/politica/noticia/2026/12/10/lula-da-a-freixo-missao-de-cuidar-de-presidios-no-ministerio-dos-direitos-humanos.ghtml",
 "sub": "Convidado pelo presidente Luiz Inácio Lula da Silva nesta quarta-feira para assumir o Ministério dos Direitos Humanos, o deputado eleito Marcelo Freixo (PT-RJ) recebeu do mandatário a missão de focar a sua atuação na situação dos presídios brasileiros. Lula quer que o novo titular da pasta rode o pa",
 "hora": "10/12 04:30",
-"outros": []
-},
-{
-"id": 299,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Reforma Tributária: Senado define a alíquota da CBS a menos de um mês da cobrança. Veja o impacto nas empresas",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/reforma-tributaria-senado-define-a-aliquota-da-cbs-a-menos-de-um-mes-da-cobranca-veja-o-impacto-nas-empresas.ghtml",
-"sub": "A 22 dias do início da vigência da Reforma Tributária, o Senado definiu em 10,5% a alíquota de referência da Contribuição sobre Bens e Serviços (CBS) para 2027. A taxa é 0,8 ponto percentual inferior à calculado em outubro pelo Tribunal de Contas da União (TCU), de 11,3%. Míriam Leitão: Alíquota da",
-"hora": "10/12 04:00",
-"outros": []
-},
-{
-"id": 300,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Relator de projeto fiscal mantém mudança em créditos tributários de bancos que deve beneficiar Bradesco e BB",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/relator-de-projeto-fiscal-mantem-mudanca-em-creditos-tributarios-de-bancos-que-deve-beneficiar-bradesco-e-bb.ghtml",
-"sub": "O relator do projeto de lei que compõe o pacote fiscal do governo, deputado Cláudio Cajado (PP-BA), decidiu manter de maneira ampla em seu parecer uma medida que muda as regras de utilização de créditos tributários que os bancos obtêm em caso de inadimplência e pode ter efeito importante no colchão",
-"hora": "10/12 04:00",
 "outros": []
 }
 ]
