@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 20:56",
+"atualizado": "12/12 20:58",
 "alertas": [
+{
+"id": 860,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula prega união em seu 4º mandato: \"Se der errado, todos perdem\"",
+"link": "https://www.metropoles.com/brasil/lula-prega-uniao-em-seu-4o-mandato-se-der-errado-todos-perdem",
+"sub": "Lula fala sobre união e governabilidade no início do quarto mandato, sinalizando coalizão com impacto fiscal.",
+"hora": "12/12 20:58",
+"outros": []
+},
 {
 "id": 841,
 "nota": 8,
