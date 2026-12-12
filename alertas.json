@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 05:49",
+"atualizado": "12/12 06:03",
 "alertas": [
+{
+"id": 790,
+"nota": 8,
+"fonte": "SBT News",
+"titulo": "Aliados esperam que Lula anuncie ministros neste sábado (12)",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/aliados-esperam-que-lula-anuncie-ministros-neste-sabado-12",
+"sub": "Presidente fará live com André Janones; definição dos nomes indicados pelo Centrão deve ficar para depois da cúpula do G20, nos Estados Unidos",
+"hora": "12/12 06:00",
+"outros": []
+},
 {
 "id": 786,
 "nota": 8,
@@ -4284,16 +4294,6 @@
 "link": "https://veja.abril.com.br/politica/com-nova-esplanada-em-montagem-lula-e-alckmin-sao-diplomados-pelo-tse/",
 "sub": "Marcada para 17h, a cerimônia terá aproximadamente mil convidados, entre eles, políticos e membros dos Três Poderes",
 "hora": "10/12 06:01",
-"outros": []
-},
-{
-"id": 315,
-"nota": 8,
-"fonte": "PlatôBR",
-"titulo": "Lula centraliza escolhas e manda recados aos 'pidões' de cargos",
-"link": "https://platobr.com.br/lula-centraliza-escolhas-e-manda-recados-aos-pidoes-de-cargos",
-"sub": "Lula sinalizou aos mais próximos que pretende definir toda a Esplanada antes da posse, em 5 de janeiro de 2027. As confirmações de nomes devem ser aceleradas nos próximos dias.",
-"hora": "10/12 06:00",
 "outros": []
 }
 ]
