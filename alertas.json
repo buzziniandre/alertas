@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 16:57",
+"atualizado": "12/12 16:59",
 "alertas": [
 {
 "id": 854,
@@ -240,6 +240,11 @@
 "f": "Poder360",
 "t": "Lula agradece a Alcolumbre e Motta por aprovação da PEC fiscal",
 "l": "https://www.poder360.com.br/poder-governo/lula-agradece-a-alcolumbre-e-motta-por-aprovacao-da-pec-fiscal/"
+},
+{
+"f": "CBN",
+"t": "'Acabou saindo um ajuste bem tímido': especialista analisa aprovação da PEC do ajuste fiscal",
+"l": "https://cbn.globo.com/politica/entrevista/2026/12/12/acabou-saindo-um-ajuste-bem-timido-especialista-analisa-aprovacao-da-pec-do-ajuste-fiscal.ghtml"
 }
 ]
 },
@@ -3448,16 +3453,6 @@
 "link": "https://www.metropoles.com/brasil/senado-aprova-taxa-de-5-sobre-titulos-como-lci-e-lca-hoje-isentos-de-irpf",
 "sub": "Medida atinge aplicações que financiam os setores imobiliário e agropecuário. Se virar lei, cobrança começará em 2027",
 "hora": "10/12 17:05",
-"outros": []
-},
-{
-"id": 484,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Senado aprova texto-base do PL que cria Cide de 5% sobre faturamento de big techs",
-"link": "https://valor.globo.com/politica/noticia/2026/12/10/senado-aprova-texto-base-do-pl-que-cria-cide-de-5percent-sobre-faturamento-de-big-techs.ghtml",
-"sub": "O plenário do Senado aprovou, por 47 votos a 25, o texto-base do projeto de lei (PL) que reúne medidas de aumento de arrecadação do novo pacote fiscal do governo de Luiz Inácio Lula da Silva (PT). Entre as medidas estão a taxação das big techs, o aumento da tributação sobre os bancos e a cobrança de",
-"hora": "10/12 16:53",
 "outros": []
 }
 ]
