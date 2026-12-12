@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 22:42",
+"atualizado": "11/12 22:44",
 "alertas": [
 {
 "id": 774,
@@ -4618,16 +4618,6 @@
 "outros": []
 },
 {
-"id": 250,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Câmara abre caminho para liberação dos cigarros eletrônicos no Brasil",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/camara-abre-caminho-para-liberacao-dos-cigarros-eletronicos",
-"sub": "Pelo texto, o governo terá 60 dias para regulamentar a fabricação e comercialização dos chamados \"vapes\"",
-"hora": "09/12 23:08",
-"outros": []
-},
-{
 "id": 260,
 "nota": 7,
 "fonte": "Folha",
@@ -4698,16 +4688,6 @@
 "outros": []
 },
 {
-"id": 251,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Câmara aprova texto-base do PL de ajuste fiscal com taxação de big techs",
-"link": "https://economia.uol.com.br/noticias/redacao/2026/12/09/camara-aprova-texto-base-de-projeto-de-ajuste-fiscal.htm",
-"sub": "Manchete atualizada (antes: “Câmara aprova texto-base de projeto de ajuste fiscal”). A Câmara dos Deputados aprovou na noite desta quarta-feira (9) o texto-base projeto de lei (PL) do ajuste fiscal, que integra o pacote apresentado pelo governo Lula (PT) nesta semana para melhorar as contas públicas",
-"hora": "09/12 22:42",
-"outros": []
-},
-{
 "id": 252,
 "nota": 8,
 "fonte": "Metrópoles",
@@ -4715,26 +4695,6 @@
 "link": "https://www.metropoles.com/colunas/andreza-matais/relator-do-ajuste-fiscal-resiste-a-fazenda-para-manter-emenda-bradesco",
 "sub": "Cajado resiste à proposta de Dario de restringir ao agronegócio medida que permite aos bancos usar créditos tributários para abater imposto",
 "hora": "09/12 22:40",
-"outros": []
-},
-{
-"id": 249,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Câmara aprova texto-base de projeto que taxa big techs, aumenta imposto sobre bancos e legaliza vapes: como votaram os deputados",
-"link": "https://g1.globo.com/politica/votacoes-no-congresso/noticia/2026/12/09/camara-aprova-texto-base-de-projeto-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-legaliza-vapes-como-votaram-os-deputados.ghtml",
-"sub": "A Câmara dos Deputados aprovou nesta quarta-feira (9) o texto-base do projeto de lei que faz parte do pacote de ajuste fiscal enviado pelo governo Lula ao Congresso. O projeto ainda pode ter trechos alterados – através de votações sobre pontos do projeto realizadas separadamente. Foram 361 votos a f",
-"hora": "09/12 22:40",
-"outros": []
-},
-{
-"id": 248,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Câmara aprova Cide de 5% sobre big techs e IR para títulos antes isentos",
-"link": "https://valor.globo.com/politica/noticia/2026/12/09/cmara-aprova-cide-de-5-pontos-percentuais-sobre-big-techs-e-ir-para-ttulos-antes-isentos.ghtml",
-"sub": "Em acordo com o governo, a Câmara aprovou, nesta quarta-feira (9) o projeto de lei (PL) que integra o pacote fiscal do Executivo e prevê a criação de uma Contribuição de Intervenção no Domínio Econômico (Cide), com alíquota de 5%, sobre o faturamento das big techs. Foram 361 votos a favor e 122 cont",
-"hora": "09/12 22:38",
 "outros": []
 },
 {
