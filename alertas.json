@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 16:26",
+"atualizado": "12/12 16:33",
 "alertas": [
+{
+"id": 854,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Cleitinho cancela patrocício de estatal para carnaval de Belo Horizonte e descreve medida como 'corte de despesas'",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/12/cleitinho-cancela-patrocicio-de-estatal-para-carnaval-de-belo-horizonte-e-descreve-medida-como-corte-de-despesas.ghtml",
+"sub": "Recém-eleito governador, o senador Cleitinho Azevedo (Republicanos) afirmou neste sábado que removeu o patrocínio de R$ 15 bilhões pagos pela estatal Companhia de Desenvolvimento de Minas Gerais (Codemge) para o financiamento do carnaval de Belo Horizonte em 2027. A medida foi anunciada por ele nas",
+"hora": "12/12 16:25",
+"outros": []
+},
 {
 "id": 853,
 "nota": 7,
@@ -3588,16 +3598,6 @@
 "link": "https://www.poder360.com.br/poder-congresso/pec-do-ajuste-fiscal-aprovada-inclui-fundo-para-infraestrutura/",
 "sub": "Aportes serão feitos exclusivamente pela União e respeitarão o arcabouço fiscal; receitas do pré-sal ficaram de fora",
 "hora": "10/12 16:34",
-"outros": []
-},
-{
-"id": 466,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Ajuste fiscal: tentativa de aliviar Sistema S une governistas e oposição",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/ajuste-fiscal-alivio-para-o-sistema-s-une-governistas-e-oposicao",
-"sub": "Senadores tentaram retirar trecho do projeto que aumenta cobrança sobre entidades voltadas à formação técnica e profissional",
-"hora": "10/12 16:29",
 "outros": []
 },
 {
