@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 10:13",
+"atualizado": "12/12 10:22",
 "alertas": [
 {
 "id": 799,
@@ -135,7 +135,13 @@
 "link": "https://www.estadao.com.br/politica/coluna-do-estadao/stf-suspende-81-julgamentos-por-empate-enquanto-lula-nao-indica-novo-ministro/",
 "sub": "STF suspende julgamentos por empate devido à falta de indicação de novo ministro por Lula.",
 "hora": "12/12 05:30",
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "STF funciona de forma prejudicada sem 11º ministro, diz Fachin",
+"l": "https://www.poder360.com.br/poder-justica/stf-funciona-de-forma-prejudicada-sem-11o-ministro-diz-fachin/"
+}
+]
 },
 {
 "id": 785,
@@ -4005,16 +4011,6 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/10/alcolumbre-diz-que-vai-tentar-votar-pec-do-ajuste-fiscal-nesta-quinta-feira-em-meio-a-impasses-sobre-o-texto.ghtml",
 "sub": "O presidente do Senado, Davi Alcolumbre (União-AP), afirmou na manhã desta quinta-feira que tentará concluir ainda hoje a votação da proposta de emenda à Constituição (PEC) do ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva (PT). A análise foi interrompida durante a madrugada, após",
 "hora": "10/12 10:19",
-"outros": []
-},
-{
-"id": 355,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Relator da PEC do ajuste fiscal recua em proposta que alteraria regras do fim da 6x1: 'vou retirar do relatório'",
-"link": "https://valor.globo.com/politica/noticia/2026/12/10/relator-recua-em-proposta-que-alteraria-regras-do-fim-da-6x1-vou-retirar-do-relatorio.ghtml",
-"sub": "O relator da proposta de emenda à Constituição (PEC) que promove um novo ajuste fiscal, senador Camilo Santana (PT-CE), voltou atrás sobre a alteração das regras do fim da escala de trabalho 6x1, que foi incluída ontem em seu parecer. Ele anunciou, nesta manhã (10), que vai retirar o trecho do texto",
-"hora": "10/12 10:16",
 "outros": []
 }
 ]
