@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 15:30",
+"atualizado": "12/12 15:46",
 "alertas": [
 {
 "id": 849,
@@ -122,6 +122,11 @@
 "f": "Folha",
 "t": "Lula rejeita adiamento da jornada 5x2 e cobra diálogo com empresários",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/lula-rejeita-adiamento-da-jornada-5x2-e-cobra-dialogo-com-empresarios.shtml"
+},
+{
+"f": "UOL",
+"t": "AGU defende no STF regras da escala 5x2 e da jornada de 42 horas",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/12/agu-defende-no-stf-regras-da-escala-5x2-e-da-jornada-de-42-horas.htm"
 }
 ]
 },
@@ -3657,16 +3662,6 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/10/ajuste-fiscal-relator-anuncia-mudancas-em-projeto-que-eleva-receitas-e-texto-deve-voltar-a-camara.ghtml",
 "sub": "O relator do projeto de lei que reúne as medidas de aumento da arrecadação do pacote fiscal, senador Renan Filho (MDB-AL), anunciou nesta quinta-feira três alterações no texto aprovado pela Câmara dos Deputados. As mudanças envolvem a tributação das big techs, o aproveitamento de créditos tributário",
 "hora": "10/12 15:47",
-"outros": []
-},
-{
-"id": 452,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Bancada do agro preserva uso de créditos de PIS e Cofins para pagar CBS",
-"link": "https://www.poder360.com.br/poder-congresso/bancada-do-agro-preserva-uso-de-creditos-de-pis-e-cofins-para-pagar-cbs/",
-"sub": "Restrição poderia afetar exportadoras do agro, que venderam US$ 149,4 bilhões até outubro; texto segue para a Câmara",
-"hora": "10/12 15:43",
 "outros": []
 },
 {
