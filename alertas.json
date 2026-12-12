@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 16:13",
+"atualizado": "12/12 16:24",
 "alertas": [
+{
+"id": 853,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Presidente inaugura estilo 'Lulinha sem freio' e expõe Camilo Santana na live",
+"link": "https://valor.globo.com/politica/noticia/2026/12/12/presidente-inaugura-estilo-lulinha-sem-freio-e-expoe-camilo-santana-na-live.ghtml",
+"sub": "Ao adiar o anúncio de uma leva de ministros prometida para a ‘live’ semanal com o deputado federal André Janones (Rede-MG), o presidente Luiz Inácio Lula da Silva disse que preferia fazê-lo quando voltasse da reunião do G20 nos EUA porque acabaria por causar algumas insatisfações com as quais não te",
+"hora": "12/12 16:17",
+"outros": []
+},
 {
 "id": 852,
 "nota": 7,
@@ -3598,16 +3608,6 @@
 "link": "https://valor.globo.com/politica/noticia/2026/12/10/relator-no-senado-propoe-alteracoes-no-pl-da-cide-sobre-big-techs-e-texto-pode-voltar-a-camara.ghtml",
 "sub": "O relator do projeto de lei que estabelece uma taxação às big techs, senador Renan Filho (MDB-AL), irá fazer três mudanças no conteúdo do texto, o que pode, uma vez aprovadas, fazer com que a matéria retorne à análise da Câmara dos Deputados. A proposição está sendo discutida neste momento pelo plen",
 "hora": "10/12 16:25",
-"outros": []
-},
-{
-"id": 463,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Fonteles começa a consultar \"rafaboys\" para o MEC",
-"link": "https://www.metropoles.com/colunas/milena-teixeira/fonteles-comeca-a-consultar-rafaboys-para-o-mec",
-"sub": "Cotado para o Ministério da Educação, Rafael Fonteles começou a consultar aliados no Piauí, os chamados “rafaboys”",
-"hora": "10/12 16:22",
 "outros": []
 },
 {
