@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 13:22",
+"atualizado": "12/12 13:24",
 "alertas": [
+{
+"id": 843,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Lula adia anúncio de ministros para depois da viagem ao G-20",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/12/lula-adia-anuncio-de-ministros-para-depois-da-viagem-ao-g-20.htm",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) decidiu adiar o anúncio dos ministros que integrarão o quarto mandato. A expectativa era que os nomes fossem confirmados neste sábado, 12, em uma transmissão ao vivo dirigida pelo deputado André Janones (Rede-MG) e compartilhada no canal do próprio preside",
+"hora": "12/12 13:14",
+"outros": []
+},
 {
 "id": 842,
 "nota": 8,
@@ -200,6 +210,11 @@
 "f": "G1",
 "t": "Em live, Lula fala em reforma política e do Judiciário e diz que enviará projeto contra supersalários",
 "l": "https://g1.globo.com/politica/noticia/2026/12/12/lula-live-sabado-anuncio-ministros.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Lula diz que enviará na 2ª ao Congresso projeto sobre supersalários",
+"l": "https://www.poder360.com.br/poder-governo/lula-diz-que-enviara-na-2a-ao-congresso-projeto-sobre-supersalarios/"
 }
 ]
 },
