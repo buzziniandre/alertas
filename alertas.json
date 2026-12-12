@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 10:00",
+"atualizado": "12/12 10:11",
 "alertas": [
+{
+"id": 799,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Emenda de cotado para Turismo no governo Lula beneficia área onde família prepara resort",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/emenda-de-cotado-para-turismo-no-governo-lula-beneficia-area-onde-familia-prepara-resort.shtml",
+"sub": "Principal cotado para assumir o Ministério do Turismo , o deputado federal Moses Rodrigues (União Brasil-CE) enviou R$ 1,6 milhão em emendas para melhorias de urbanismo no entorno do imóvel em que sua família está construindo um megaempreendimento turístico em Umirim (CE). Leia mais (12/12/2026 - 10",
+"hora": "12/12 10:06",
+"outros": []
+},
 {
 "id": 798,
 "nota": 7,
@@ -4005,16 +4015,6 @@
 "link": "https://valor.globo.com/politica/noticia/2026/12/10/relator-recua-em-proposta-que-alteraria-regras-do-fim-da-6x1-vou-retirar-do-relatorio.ghtml",
 "sub": "O relator da proposta de emenda à Constituição (PEC) que promove um novo ajuste fiscal, senador Camilo Santana (PT-CE), voltou atrás sobre a alteração das regras do fim da escala de trabalho 6x1, que foi incluída ontem em seu parecer. Ele anunciou, nesta manhã (10), que vai retirar o trecho do texto",
 "hora": "10/12 10:16",
-"outros": []
-},
-{
-"id": 353,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "Paulo Pimenta deve assumir Ministério da Previdência no Lula 4",
-"link": "https://cbn.globo.com/politica/noticia/2026/12/10/paulo-pimenta-deve-assumir-ministerio-da-previdencia-no-lula-4.ghtml",
-"sub": "O deputado federal Paulo Pimenta, atual líder do governo na Câmara, deve assumir o Ministério da Previdência Social no próximo mandato do presidente Lula. De acordo com fontes do governo ouvidas pela CBN, ele é o principal cotado para substituir o atual ministro, Wolney Queiroz, do PDT. A mudança es",
-"hora": "10/12 10:10",
 "outros": []
 },
 {
