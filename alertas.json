@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 13:55",
+"atualizado": "12/12 13:57",
 "alertas": [
+{
+"id": 834,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Em ironia contra teoria da conspiração, Live com Lula e Janones tem presença de servidor apontado como 'sósia' do presidente",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/12/em-ironia-contra-teoria-da-conspiracao-live-com-lula-e-janones-tem-presenca-de-servidor-apontado-como-sosia-do-presidente.ghtml",
+"sub": "Um funcionário da Presidência da República, Moacir Bortolozo, foi um dos convidados da transmissão semanal feita entre o presidente Lula (PT) e o deputado federal André Janones (Rede-MG) neste objetivo. O objetivo da participação do servidor foi ironizar e mais uma vez desmentir uma teoria da conspi",
+"hora": "12/12 13:49",
+"outros": []
+},
 {
 "id": 846,
 "nota": 8,
@@ -3760,26 +3770,6 @@
 "link": "https://platobr.com.br/ana-paula-vescovi-esta-a-um-passo-de-ser-confirmada-na-equipe-de-trabuco",
 "sub": "A economista Ana Paula Vescovi está a um passo de ser confirmada na equipe de Luiz Carlos Trabuco no Ministério da Fazenda. Ela é cotada para a secretaria-executiva da pasta. Trabuco e Ana Paula têm conversado diariamente. No governo de Michel Temer, ela foi secretária do Tesouro Nacional e secretár",
 "hora": "10/12 14:12",
-"outros": []
-},
-{
-"id": 435,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "CEO do iFood diz estar surpreso com Cide-Digital",
-"link": "https://www.poder360.com.br/poder-economia/ceo-do-ifood-diz-estar-surpreso-com-cide-digital/",
-"sub": "Executivo afirma que empresa foi pega de surpresa com inclusão de plataformas de delivery no texto que avançou na Câmara",
-"hora": "10/12 13:55",
-"outros": []
-},
-{
-"id": 433,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Relator vai restringir mudanças nas regras de ativos fiscais diferidos dos bancos ao crédito rural",
-"link": "https://valor.globo.com/financas/noticia/2026/12/10/relator-vai-restringir-mudancas-nas-regras-de-ativos-fiscais-diferidos-dos-bancos-ao-credito-rural.ghtml",
-"sub": "O relator do projeto de lei (PL) do ajuste fiscal no Senado, Renan Filho (MDB-AL), afirmou nesta quinta-feira (10) que vai restringir as mudanças nas regras de aproveitamento dos chamados ativos fiscais diferidos (DTAs, na sigla em inglês) dos bancos àqueles decorrentes de operações de crédito rural",
-"hora": "10/12 13:45",
 "outros": []
 }
 ]
