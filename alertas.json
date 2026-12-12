@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 08:16",
+"atualizado": "12/12 08:22",
 "alertas": [
 {
 "id": 796,
@@ -4200,26 +4200,6 @@
 "link": "https://economia.uol.com.br/noticias/redacao/2026/12/10/desoneracao-gasolina-e-etanol.ghtm",
 "sub": "O governo federal editou um decreto no final da noite de ontem (9) para prorrogar novamente isençăo de impostos sobre a gasolina e o etanol. A desoneraçăo permanece válida até 31 de dezembro de 2026.",
 "hora": "10/12 08:29",
-"outros": []
-},
-{
-"id": 332,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Debêntures de infraestrutura escapam de taxação em projeto do ajuste fiscal",
-"link": "https://www.cnnbrasil.com.br/infra/debentures-de-infraestrutura-escapam-de-taxacao-em-projeto-do-ajuste-fiscal/",
-"sub": "Debêntures de infraestrutura escapam de taxação no pacote fiscal, alterando escopo do ajuste.",
-"hora": "10/12 08:21",
-"outros": []
-},
-{
-"id": 331,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Camilo se enrolou na relatoria da PEC no Senado",
-"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/camilo-se-enrolou-na-relatoria-da-pec-no-senado.ghtml",
-"sub": "O Senado adiou para a manhã desta quinta-feira a votação da PEC que compõe o novo pacote fiscal do governo. Originalmente, o texto seria votado no início desta madrugada. Mas faltavam votos para o governo aprovar o texto. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da",
-"hora": "10/12 08:09",
 "outros": []
 }
 ]
