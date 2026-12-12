@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 17:39",
+"atualizado": "12/12 17:42",
 "alertas": [
 {
 "id": 856,
@@ -3323,16 +3323,6 @@
 "outros": []
 },
 {
-"id": 502,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Secretário da Receita Federal seguirá no cargo na gestão de Trabuco, segundo Fazenda",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/robinson-barreirinhas-seguira-no-comando-da-receita-federal-na-gestao-de-trabuco-segundo-fazenda.ghtml",
-"sub": "Manchete atualizada (antes: “Robinson Barreirinhas seguirá no comando da Receita Federal na gestão de Trabuco, segundo Fazenda”). O secretário especial da Receita Federal, Robinson Barreirinhas, permanecerá no comando do órgão na gestão de Luiz Carlos Trabuco à frente do Ministério da Fazenda. A inf",
-"hora": "10/12 17:52",
-"outros": []
-},
-{
 "id": 505,
 "nota": 7,
 "fonte": "CNN Brasil",
@@ -3380,16 +3370,6 @@
 "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-mantera-barreirinhas-e-anelize-na-fazenda/",
 "sub": "Trabuco confirma manutenção de Barreirinhas e Anelize na Fazenda, consolidando equipe econômica.",
 "hora": "10/12 17:46",
-"outros": []
-},
-{
-"id": 501,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Relator na Câmara diz que não vai mudar mérito da PEC do ajuste aprovada pelo Senado",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/relator-na-camara-diz-que-nao-vai-mudar-merito-da-pec-do-ajuste-aprovada-pelo-senado.ghtml",
-"sub": "O relator da proposta de emenda à Constituição (PEC) do ajuste fiscal na Câmara dos Deputados, Mauro Benevides Filho (União Brasil-CE), afirmou que não pretende mudar o mérito do texto aprovado pelo Senado nesta quinta-feira. Segundo ele, as questões que levantou foram atendidas nas negociações no S",
-"hora": "10/12 17:35",
 "outros": []
 }
 ]
