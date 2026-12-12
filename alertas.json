@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 19:03",
+"atualizado": "12/12 19:08",
 "alertas": [
 {
 "id": 856,
@@ -86,6 +86,11 @@
 "f": "CNN Brasil",
 "t": "Governo envia ao STF pedido para rejeitar ação que adia o fim da 6x1",
 "l": "https://www.cnnbrasil.com.br/politica/governo-envia-ao-stf-pedido-para-rejeitar-acao-que-adia-o-fim-da-6x1/"
+},
+{
+"f": "G1",
+"t": "AGU defende que STF mantenha data de entrada em vigor da escala 5x2; STF se prepara para julgar pedido de adiamento",
+"l": "https://g1.globo.com/politica/noticia/2026/12/12/agu-defende-que-stf-mantenha-data-de-entrada-em-vigor-da-escala-5x2-stf-se-prepara-para-julgar-pedido-de-adiamento.ghtml"
 }
 ]
 },
@@ -3196,16 +3201,6 @@
 "link": "https://www1.folha.uol.com.br/poder/2026/12/lula-nomeara-gleisi-para-ministerio-do-bolsa-familia-e-reginaldo-lopes-para-secom-dizem-aliados.shtml",
 "sub": "O presidente Lula ( PT ) deve nomear a deputada federal e ex-ministra Gleisi Hoffmann (PT-PR) para chefiar o Ministério do Desenvolvimento Social, em uma mudança de planos. Leia mais (12/10/2026 - 19h05)",
 "hora": "10/12 19:05",
-"outros": []
-},
-{
-"id": 520,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "'Não era jabuti, era elefante', diz ministro de Lula sobre tentativa de líder do PT de alterar 6x1 em pacote de ajuste",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/nao-era-jabuti-era-elefante-diz-ministro-de-lula-sobre-tentativa-de-lider-do-pt-de-alterar-6x1-em-pacote-de-ajuste.shtml",
-"sub": "O ministro do Trabalho, Luiz Marinho , criticou nesta quinta-feira (10) a tentativa de parlamentares de incluir na PEC (proposta de emenda à Constituição) do ajuste fiscal um jabuti que alteraria o fim da escala 6x1 . A emenda, proposta pelo líder do PT no Senado , Camilo Santana (CE), previa que o",
-"hora": "10/12 19:01",
 "outros": []
 }
 ]
