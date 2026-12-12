@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 16:59",
+"atualizado": "12/12 17:04",
 "alertas": [
+{
+"id": 855,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Alcolumbre reconhece Senado como instituição científica e abre caminho para despesas fora do arcabouço",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/alcolumbre-reconhece-senado-como-instituicao-cientifica-e-abre-caminho-para-despesas-fora-do-arcabouco.shtml",
+"sub": "O presidente do Senado , Davi Alcolumbre ( União Brasil -AP), editou um ato para classificar o órgão como uma ICT (Instituição Científica, Tecnológica e de Inovação) pública. A medida abre caminho para o uso de receitas próprias ou oriundas de convênios para bancar despesas fora do limite de gastos",
+"hora": "12/12 17:00",
+"outros": []
+},
 {
 "id": 854,
 "nota": 7,
