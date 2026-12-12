@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 13:57",
+"atualizado": "12/12 14:13",
 "alertas": [
 {
 "id": 834,
@@ -81,7 +81,13 @@
 "link": "https://veja.abril.com.br/politica/lula-diz-que-stf-deveria-arquivar-pedido-de-adiamento-da-escala-5x2-e-que-ligou-para-pgr/",
 "sub": "Manchete atualizada (antes: “Lula diz que STF deveria arquivar pedido de adiamento da escala 5×2 e que ligou para PGR”). STF começa a julgar pedidos para postergar início da redução da jornada de trabalho na segunda-feira, 14",
 "hora": "12/12 13:06",
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Lula rejeita adiamento da jornada 5x2 e cobra diálogo com empresários",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/lula-rejeita-adiamento-da-jornada-5x2-e-cobra-dialogo-com-empresarios.shtml"
+}
+]
 },
 {
 "id": 835,
@@ -3759,16 +3765,6 @@
 "titulo": "Apenas 9 deputados do PL que votaram com Lula estarão na Câmara em 2027",
 "link": "https://www.metropoles.com/colunas/gustavo-zucchi/apenas-9-deputados-do-pl-que-votaram-com-lula-estarao-na-camara-em-2027",
 "sub": "19 deputados do PL votaram pela aprovação do projeto de ajuste fiscal de Lula, desses, nove voltarão para a Câmara em 2027",
-"hora": "10/12 14:12",
-"outros": []
-},
-{
-"id": 436,
-"nota": 9,
-"fonte": "PlatôBR",
-"titulo": "Ana Paula Vescovi está a um passo de ser confirmada na equipe de Trabuco",
-"link": "https://platobr.com.br/ana-paula-vescovi-esta-a-um-passo-de-ser-confirmada-na-equipe-de-trabuco",
-"sub": "A economista Ana Paula Vescovi está a um passo de ser confirmada na equipe de Luiz Carlos Trabuco no Ministério da Fazenda. Ela é cotada para a secretaria-executiva da pasta. Trabuco e Ana Paula têm conversado diariamente. No governo de Michel Temer, ela foi secretária do Tesouro Nacional e secretár",
 "hora": "10/12 14:12",
 "outros": []
 }
