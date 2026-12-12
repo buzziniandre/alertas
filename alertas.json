@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 20:01",
+"atualizado": "12/12 20:07",
 "alertas": [
 {
 "id": 856,
@@ -9,7 +9,13 @@
 "link": "https://www.cnnbrasil.com.br/blogs/taina-falcao/politica/lula-quer-conversar-com-aliados-que-deixarao-vagas-antes-de-anunciar-trocas/",
 "sub": "Lula articula trocas ministeriais e define conversas com aliados antes de novos anúncios.",
 "hora": "12/12 17:10",
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Em evento natalino, Lula defende harmonia e coalizão com partidos",
+"l": "https://www.cnnbrasil.com.br/politica/em-evento-natalino-lula-defende-harmonia-e-coalizao-com-partidos/"
+}
+]
 },
 {
 "id": 855,
@@ -3096,16 +3102,6 @@
 "link": "https://www.metropoles.com/brasil/lula-convida-rafael-fonteles-para-ministerio-da-educacao",
 "sub": "Com a escolha para o comando do MEC, Fonteles ganha força nas discussões sobre o futuro do PT e a sucessão presidencial",
 "hora": "10/12 20:05",
-"outros": []
-},
-{
-"id": 530,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Presidente do PT expõe irritação com Camilo sobre financiamento privado",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/presidente-do-pt-expoe-irritacao-com-camilo-sobre-financiamento-privado",
-"sub": "Edinho Silva afirma que nem o partido nem o Planalto foram informados sobre a inclusão da medida na PEC do Ajuste Fiscal",
-"hora": "10/12 20:03",
 "outros": []
 },
 {
