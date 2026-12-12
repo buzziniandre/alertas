@@ -1,15 +1,21 @@
 {
-"atualizado": "12/12 13:10",
+"atualizado": "12/12 13:13",
 "alertas": [
 {
-"id": 841,
+"id": 842,
 "nota": 8,
-"fonte": "Estadão",
-"titulo": "Lula faz live com Janones e deve divulgar leva de ministros para o novo governo; acompanhe ao vivo",
-"link": "https://www.estadao.com.br/politica/lula-anuncia-ministros-para-novo-mandato/",
-"sub": "Manchete atualizada (antes: “Lula adia anúncio de ministros para depois da viagem ao G-20; acompanhe ao vivo”).",
-"hora": "12/12 13:10",
-"outros": []
+"fonte": "Veja",
+"titulo": "Lula adia anúncio de ministros para depois do G20",
+"link": "https://veja.abril.com.br/politica/lula-adia-anuncio-de-ministros-para-depois-do-g20/",
+"sub": "Presidente viaja para os Estados Unidos nesta segunda-feira",
+"hora": "12/12 13:11",
+"outros": [
+{
+"f": "Estadão",
+"t": "Lula adia anúncio de ministros para depois da viagem ao G-20; acompanhe ao vivo",
+"l": "https://www.estadao.com.br/politica/lula-anuncia-ministros-para-novo-mandato/"
+}
+]
 },
 {
 "id": 840,
@@ -3803,16 +3809,6 @@
 "link": "https://valor.globo.com/politica/noticia/2026/12/10/relator-do-pl-no-senado-vai-restringir-mudanca-em-dtas-ao-agro-e-flexibilizar-taxacao-de-plataformas-de-servicos-essenciais.ghtml",
 "sub": "Aprovada a PEC do ajuste que trata dos cortes de gastos, o Senado se debruçará sobre o PL que trata das receitas. Para evitar que o projeto de lei que trata das receitas no pacote do ajuste fiscal volte à Câmara, o relator, senador Renan Filho (MDB-AL), deve apresentar pelo menos duas alterações de",
 "hora": "10/12 13:12",
-"outros": []
-},
-{
-"id": 421,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Senado aprova PEC com limite ao crescimento de despesas e corte em emendas; texto vai à Câmara",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-apos-acordo-entre-governo-e-oposicao.ghtml",
-"sub": "Manchete atualizada (antes: “Senado aprova PEC que reduz despesas e abre caminho para financiamento empresarial de campanhas”). O Senado aprovou nesta quinta-feira, em dois turnos, a proposta de emenda à Constituição (PEC) do ajuste fiscal após um acordo entre governo e oposição. O texto corta emend",
-"hora": "10/12 13:11",
 "outros": []
 },
 {
