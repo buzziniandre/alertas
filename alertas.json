@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 08:11",
+"atualizado": "12/12 08:16",
 "alertas": [
 {
 "id": 796,
@@ -4213,26 +4213,6 @@
 "outros": []
 },
 {
-"id": 330,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "Governo prorroga desoneração da gasolina e etanol até 31 de dezembro",
-"link": "https://www.cnnbrasil.com.br/economia/governo-prorroga-desoneracao-da-gasolina-e-etanol-ate-31-de-dezembro/",
-"sub": "Governo prorroga desoneração de combustíveis até o fim do ano, impactando projeções de inflação e preços administrados.",
-"hora": "10/12 08:15",
-"outros": []
-},
-{
-"id": 329,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Governo prorroga até 31 de dezembro desoneração da gasolina e do etanol",
-"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/10/governo-prorroga-ate-31-de-dezembro-desoneracao-da-gasolina-e-do-etanol.htm",
-"sub": "SÃO PAULO, 10 Dez (Reuters) - O governo ?prorrogou a desoneração ?da gasolina e do etanol até 31 de ?dezembro, ?de ?acordo com ?decreto publicado no ?Diário Oficial desta quinta-feira.",
-"hora": "10/12 08:12",
-"outros": []
-},
-{
 "id": 331,
 "nota": 7,
 "fonte": "O Globo",
@@ -4240,16 +4220,6 @@
 "link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/camilo-se-enrolou-na-relatoria-da-pec-no-senado.ghtml",
 "sub": "O Senado adiou para a manhã desta quinta-feira a votação da PEC que compõe o novo pacote fiscal do governo. Originalmente, o texto seria votado no início desta madrugada. Mas faltavam votos para o governo aprovar o texto. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da",
 "hora": "10/12 08:09",
-"outros": []
-},
-{
-"id": 328,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Governo prorroga isenção de tributos federais sobre a gasolina até o fim do ano",
-"link": "https://www.estadao.com.br/economia/governo-prorroga-isencao-tributos-federais-gasolina/",
-"sub": "Governo prorroga isenção de tributos federais sobre a gasolina, com impacto direto na inflação de curto prazo.",
-"hora": "10/12 08:00",
 "outros": []
 }
 ]
