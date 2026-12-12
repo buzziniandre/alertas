@@ -1,6 +1,16 @@
 {
-"atualizado": "11/12 21:06",
+"atualizado": "11/12 21:10",
 "alertas": [
+{
+"id": 773,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "STF poderá deliberar sobre a volta do financiamento empresarial de campanha eleitoral, diz Fachin",
+"link": "https://valor.globo.com/politica/noticia/2026/12/11/fachin-diz-que-stf-poder-deliberar-sobre-a-volta-do-financiamento-empresarial-de-campanhas-aprovado-pelo-congresso.ghtml",
+"sub": "Manchete atualizada (antes: “Fachin diz que STF poderá deliberar sobre a volta do financiamento empresarial de campanhas, aprovado pelo Congresso”). O presidente do Supremo Tribunal Federal (STF), Edson Fachin, disse nesta sexta-feira (11) que a Corte poderá deliberar sobre a volta do financiamento ",
+"hora": "11/12 21:10",
+"outros": []
+},
 {
 "id": 771,
 "nota": 7,
@@ -89,16 +99,6 @@
 "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/11/lula-monta-cozinha-do-planalto-mdb-volta-ao-nucleo-do-governo-e-kassab-fica-com-cidades.htm",
 "sub": "presidente Luiz Inácio Lula da Silva terminou de montar a \"cozinha\" do Palácio do Planalto, como ficou conhecido o núcleo de ministros com assento na sede do governo, e também definiu a cota do Cent...",
 "hora": "11/12 20:04",
-"outros": []
-},
-{
-"id": 763,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Fachin diz que STF poderá deliberar sobre a volta do financiamento empresarial de campanhas, aprovado pelo Congresso",
-"link": "https://valor.globo.com/politica/noticia/2026/12/11/fachin-diz-que-stf-poder-deliberar-sobre-a-volta-do-financiamento-empresarial-de-campanhas-aprovado-pelo-congresso.ghtml",
-"sub": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, disse nesta sexta-feira (11) que a Corte poderá deliberar sobre a volta do financiamento empresarial de campanhas eleitorais, aprovado pelo Congresso. Em 2015, a Corte proibiu a doação de empresas para candidatos nas eleições. “Esse é um",
-"hora": "11/12 19:53",
 "outros": []
 },
 {
@@ -5032,16 +5032,6 @@
 "link": "https://valor.globo.com/politica/noticia/2026/12/09/senado-aprova-requerimento-para-que-pec-do-ajuste-fiscal-possa-ser-analisada-diretamente-no-plenario.ghtml",
 "sub": "O Senado aprovou, por 52 votos a 23, o requerimento de calendário especial que permite que a proposta de emenda à Constituição (PEC) do ajuste fiscal seja deliberada diretamente pelo plenário da Casa. O mérito do texto também deve ser discutido e votado nesta quarta-feira (9). A votação do requerime",
 "hora": "09/12 21:09",
-"outros": []
-},
-{
-"id": 210,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Alcolumbre diz que quer votar todo o pacote de ajuste nesta 4ª no Senado",
-"link": "https://www.metropoles.com/brasil/alcolumbre-diz-que-quer-votar-todo-o-pacote-de-ajuste-nesta-4a-no-senado",
-"sub": "Senado começou a analisar PEC que prevê corte em emendas e aguarda aprovação de projeto que aumenta tributos, em análise na Câmara",
-"hora": "09/12 21:05",
 "outros": []
 }
 ]
