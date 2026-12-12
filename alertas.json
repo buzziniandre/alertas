@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 10:38",
+"atualizado": "12/12 10:53",
 "alertas": [
+{
+"id": 803,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Cotado para Justiça, advogado critica tentativa de ministros do STF de interferir em escolha de Lula",
+"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/cotado-para-justica-advogado-critica-tentativa-de-ministros-do-stf-de-interferir-em-escolha-de-lula.shtml",
+"sub": "Cotado para o Ministério da Justiça , o advogado Marco Aurélio Carvalho criticou a atuação de ministros do STF (Supremo Tribunal Federal), que tem atuado nos bastidores para impedir a ida dele para a pasta. Leia mais (12/12/2026 - 10h49)",
+"hora": "12/12 10:49",
+"outros": []
+},
 {
 "id": 802,
 "nota": 8,
@@ -427,7 +437,7 @@
 },
 {
 "f": "Veja",
-"t": "Nos Estados Unidos, Valdemar se encontra com Flávio e Eduardo",
+"t": "O que defenderam Flávio e Eduardo Bolsonaro após encontro com Valdemar nos Estados Unidos",
 "l": "https://veja.abril.com.br/politica/nos-estados-unidos-valdemar-se-encontra-com-flavio-e-eduardo/"
 }
 ]
