@@ -1,6 +1,16 @@
 {
-"atualizado": "11/12 23:04",
+"atualizado": "11/12 23:11",
 "alertas": [
+{
+"id": 777,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Lula convida deputado Domingos Neto para assumir Ministério da Agricultura em 2027",
+"link": "https://www.estadao.com.br/politica/lula-convida-deputado-domingos-neto-para-assumir-ministerio-da-agricultura-em-2027/",
+"sub": "Convite oficial a Domingos Neto para Agricultura consolida negociação com PSD e composição da base ministerial.",
+"hora": "11/12 23:07",
+"outros": []
+},
 {
 "id": 776,
 "nota": 7,
