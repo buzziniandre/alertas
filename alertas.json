@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 20:29",
+"atualizado": "12/12 20:34",
 "alertas": [
+{
+"id": 858,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Corte de 20% de benefícios pode se transformar na medida mais potente da PEC do ajuste fiscal",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/corte-de-20-de-beneficios-pode-se-transformar-na-medida-mais-potente-da-pec-do-ajuste-fiscal.shtml",
+"sub": "A redução de 20% dos benefícios tributários pode se transformar na iniciativa de maior potência fiscal do pacote de ajuste nas contas públicas do governo . O impacto vai depender da velocidade de aplicação da medida pela equipe econômica do quarto mandato do presidente Lula (PT). Leia mais (12/12/20",
+"hora": "12/12 20:30",
+"outros": []
+},
 {
 "id": 857,
 "nota": 7,
@@ -9,7 +19,13 @@
 "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/12/lula-diz-que-quer-um-governo-de-coalizao-e-o-mais-democratico-possivel.htm",
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) disse na noite deste sábado, 12, em Brasília, que está tentando estabelecer um governo de coalizão para seu quarto e último mandato e que governa até com quem \"trabalhou contra\" sua vitória eleitoral. Ele discursou na abertura da primeira edição do Natal d",
 "hora": "12/12 20:19",
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Em clima de Natal, Lula diz que “eleição acabou” e agora quer “coalizão”",
+"l": "https://www.poder360.com.br/poder-governo/em-clima-de-natal-lula-diz-que-eleicao-acabou-e-agora-quer-coalizao/"
+}
+]
 },
 {
 "id": 856,
@@ -3072,16 +3088,6 @@
 "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/10/petistas-contrariam-camilo-e-tentam-derrubar-doacao-privada-de-campanha.ghtm",
 "sub": "A bancada do PT na Câmara pretende tentar derrubar o trecho da PEC do ajuste fiscal que autoriza o financiamento privado de campanhas eleitorais.",
 "hora": "10/12 20:39",
-"outros": []
-},
-{
-"id": 535,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Presidente do PT diz que governo não deu aval a financiamento privado de campanha e defende discutir tema no futuro",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/presidente-do-pt-diz-que-governo-nao-deu-aval-a-financiamento-privado-de-campanha-e-defende-discutir-tema-no-futuro.shtml",
-"sub": "O presidente do PT, Edinho Silva, disse nesta quinta-feira (10) que a volta do financiamento privado de campanhas não teve aval do governo Lula e que o tema deveria ser discutido em outro momento. De acordo com Edinho, o ideal seria debater o assunto em um projeto de reforma política mais ampla. Lei",
-"hora": "10/12 20:29",
 "outros": []
 }
 ]
