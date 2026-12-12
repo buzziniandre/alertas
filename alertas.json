@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 13:15",
+"atualizado": "12/12 13:19",
 "alertas": [
+{
+"id": 840,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Em live, Lula fala em 'reforma política' e 'reforma do Judiciário' e diz que fará vídeos diários de celular",
+"link": "https://g1.globo.com/politica/noticia/2026/12/12/lula-live-sabado-anuncio-ministros.ghtml",
+"sub": "Manchete atualizada (antes: “Em live, Lula fala em 'reforma política' e 'reforma do Judiciário' e adia anúncio de novos ministros”). Lula faz transmissão ao vivo ao lado de Janones Reprodução/Youtube O presidente Luiz Inácio Lula da Silva afirmou neste sábado (12), em transmissão nas redes sociais, ",
+"hora": "12/12 13:19",
+"outros": []
+},
 {
 "id": 842,
 "nota": 8,
@@ -16,16 +26,6 @@
 "l": "https://www.estadao.com.br/politica/lula-anuncia-ministros-para-novo-mandato/"
 }
 ]
-},
-{
-"id": 840,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Em live, Lula fala em 'reforma política' e 'reforma do Judiciário' e adia anúncio de novos ministros",
-"link": "https://g1.globo.com/politica/noticia/2026/12/12/lula-live-sabado-anuncio-ministros.ghtml",
-"sub": "Manchete atualizada (antes: “Ao lado de Janones, Lula diz que fará vídeos diários de celular no novo mandato”). Lula faz transmissão ao vivo ao lado de Janones Reprodução/Youtube O presidente Luiz Inácio Lula da Silva afirmou neste sábado (12), em transmissão nas redes sociais, que pretende fazer um",
-"hora": "12/12 13:08",
-"outros": []
 },
 {
 "id": 838,
@@ -3789,26 +3789,6 @@
 "link": "https://www1.folha.uol.com.br/poder/2026/12/senado-aprova-retomada-de-financiamento-privado-de-campanha-em-pec-do-ajuste-fiscal.shtml",
 "sub": "O Senado aprovou nesta quinta-feira (10) a retomada do financiamento privado de campanhas eleitorais. A medida foi inserida na PEC (proposta de emenda à Constituição) de ajuste fiscal apresentada pelo governo Lula ( PT ) e aprovada pela Casa. O projeto ainda precisa ser aprovado pela Câmara. Leia ma",
 "hora": "10/12 13:21",
-"outros": []
-},
-{
-"id": 425,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Senado conclui aprovação da PEC do ajuste fiscal e texto vai à Câmara dos Deputados",
-"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/10/senado-conclui-aprovacao-da-pec-do-ajuste-fiscal-e-texto-vai-a-camara-dos-deputados.htm",
-"sub": "Por Ricardo Brito",
-"hora": "10/12 13:15",
-"outros": []
-},
-{
-"id": 424,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Relator do PL no Senado vai restringir mudança em DTAs ao agro e flexibilizar taxação de plataformas de serviços essenciais",
-"link": "https://valor.globo.com/politica/noticia/2026/12/10/relator-do-pl-no-senado-vai-restringir-mudanca-em-dtas-ao-agro-e-flexibilizar-taxacao-de-plataformas-de-servicos-essenciais.ghtml",
-"sub": "Aprovada a PEC do ajuste que trata dos cortes de gastos, o Senado se debruçará sobre o PL que trata das receitas. Para evitar que o projeto de lei que trata das receitas no pacote do ajuste fiscal volte à Câmara, o relator, senador Renan Filho (MDB-AL), deve apresentar pelo menos duas alterações de",
-"hora": "10/12 13:12",
 "outros": []
 }
 ]
