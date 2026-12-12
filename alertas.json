@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 17:04",
+"atualizado": "12/12 17:08",
 "alertas": [
 {
 "id": 855,
@@ -3176,16 +3176,6 @@
 "outros": []
 },
 {
-"id": 487,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Mercado Livre critica tributação em e-mail: \"Sufoca quem vende na internet”",
-"link": "https://www.metropoles.com/colunas/grande-angular/mercado-livre-critica-tributacao-em-e-mail-sufoca-quem-vende-na-internet",
-"sub": "Mercado Livre envia e-mail contra imposto de 5% sobre plataformas digitais aprovado no Senado e pede mobilização de usuários",
-"hora": "10/12 18:46",
-"outros": []
-},
-{
 "id": 517,
 "nota": 8,
 "fonte": "UOL",
@@ -3453,16 +3443,6 @@
 "link": "https://veja.abril.com.br/economia/cajado-rejeita-mudancas-do-senado-e-volta-a-brasilia-apos-ligacao-de-hugo-motta/",
 "sub": "Relator do pacote fiscal na Câmara, deputado disse à coluna VEJA Mercado que discorda das alterações feitas pelos senadores e decidiu retornar à capital",
 "hora": "10/12 17:10",
-"outros": []
-},
-{
-"id": 486,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Senado aprova taxa de 5% sobre títulos como LCI e LCA, hoje isentos de IRPF",
-"link": "https://www.metropoles.com/brasil/senado-aprova-taxa-de-5-sobre-titulos-como-lci-e-lca-hoje-isentos-de-irpf",
-"sub": "Medida atinge aplicações que financiam os setores imobiliário e agropecuário. Se virar lei, cobrança começará em 2027",
-"hora": "10/12 17:05",
 "outros": []
 }
 ]
