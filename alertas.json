@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 20:20",
+"atualizado": "12/12 20:29",
 "alertas": [
+{
+"id": 857,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula diz que quer um governo de coalizão e 'o mais democrático possível'",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/12/lula-diz-que-quer-um-governo-de-coalizao-e-o-mais-democratico-possivel.htm",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) disse na noite deste sábado, 12, em Brasília, que está tentando estabelecer um governo de coalizão para seu quarto e último mandato e que governa até com quem \"trabalhou contra\" sua vitória eleitoral. Ele discursou na abertura da primeira edição do Natal d",
+"hora": "12/12 20:19",
+"outros": []
+},
 {
 "id": 856,
 "nota": 7,
@@ -3072,16 +3082,6 @@
 "link": "https://www1.folha.uol.com.br/poder/2026/12/presidente-do-pt-diz-que-governo-nao-deu-aval-a-financiamento-privado-de-campanha-e-defende-discutir-tema-no-futuro.shtml",
 "sub": "O presidente do PT, Edinho Silva, disse nesta quinta-feira (10) que a volta do financiamento privado de campanhas não teve aval do governo Lula e que o tema deveria ser discutido em outro momento. De acordo com Edinho, o ideal seria debater o assunto em um projeto de reforma política mais ampla. Lei",
 "hora": "10/12 20:29",
-"outros": []
-},
-{
-"id": 534,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Marinho chama de 'elefante' mudança na 6x1 incluída na PEC fiscal; relator recuou",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/marinho-chama-de-elefante-mudanca-na-6x1-incluida-na-pec-fiscal-relator-recuou.ghtml",
-"sub": "O ministro do Trabalho e Emprego, Luiz Marinho, criticou nesta quinta-feira a mudança nas regras do fim da escala 6x1 incluída pelo senador Camilo Santana (PT-CE) no relatório da proposta de emenda à Constituição (PEC) do ajuste fiscal. Marinho chamou o dispositivo de \"elefante\", numa referência ao",
-"hora": "10/12 20:21",
 "outros": []
 }
 ]
