@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 12:28",
+"atualizado": "12/12 12:30",
 "alertas": [
 {
 "id": 830,
@@ -9,6 +9,16 @@
 "link": "https://g1.globo.com/politica/noticia/2026/12/12/em-live-com-lula-e-janones-janja-anuncia-atracoes-da-posse-presidencial.ghtml",
 "sub": "Lula faz transmissão ao vivo ao lado de Janones Reprodução/Youtube O presidente Luiz Inácio Lula da Silva abriu uma transmissão ao vivo nas redes sociais, neste sábado (12). A expectativa, confirmada pelo próprio presidente, é de que Lula confirme mais nomes de ministros para o quarto mandato. Duran",
 "hora": "12/12 12:22",
+"outros": []
+},
+{
+"id": 831,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Lula faz live com Janones e deve divulgar leva de ministros para o novo governo",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/12/lula-faz-live-com-janones-e-deve-divulgar-leva-de-ministros-para-o-novo-governo.htm",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) apresenta neste sábado, 12, uma leva de novos ministros que devem compor seu governo a partir de 2027. O anúncio ocorre durante live dirigida pelo deputado André Janones (Rede-MG) e compartilhada no canal do próprio presidente.",
+"hora": "12/12 12:21",
 "outros": []
 },
 {
@@ -3883,16 +3893,6 @@
 "titulo": "Amigo de Janones, Reginaldo Lopes é agora favorito para comandar a Secom",
 "link": "https://www.estadao.com.br/politica/amigo-de-janones-reginaldo-lopes-e-agora-favorito-para-comandar-a-secom/",
 "sub": "Reginaldo Lopes surge como favorito para comandar a Secom na reforma ministerial.",
-"hora": "10/12 12:29",
-"outros": []
-},
-{
-"id": 388,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Taxação sobre big techs deve atingir de 15 a 20 plataformas",
-"link": "https://www.cnnbrasil.com.br/blogs/daniel-rittner/politica/taxacao-sobre-big-techs-deve-atingir-de-15-a-20-plataformas/",
-"sub": "Novos detalhes sobre a taxação de big techs com estimativa de plataformas atingidas.",
 "hora": "10/12 12:29",
 "outros": []
 }
