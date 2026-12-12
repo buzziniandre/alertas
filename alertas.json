@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 10:33",
+"atualizado": "12/12 10:38",
 "alertas": [
+{
+"id": 802,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Ao vivo: Lula faz live com André Janones",
+"link": "https://www.poder360.com.br/poder-governo/ao-vivo-lula-faz-live-com-andre-janones-2/",
+"sub": "Presidente deve aproveitar conversa neste sábado (12.dez) para anunciar novos ministros de seu 4º mandato",
+"hora": "12/12 10:36",
+"outros": []
+},
 {
 "id": 801,
 "nota": 7,
@@ -414,6 +424,11 @@
 "f": "G1",
 "t": "Em encontro com Valdemar, Flávio e Eduardo defendem PL mais ideológico",
 "l": "https://g1.globo.com/politica/noticia/2026/12/12/valdemar-encontra-eduardo-e-flavio-nos-eua-em-meio-a-racha-no-pl.ghtml"
+},
+{
+"f": "Veja",
+"t": "Nos Estados Unidos, Valdemar se encontra com Flávio e Eduardo",
+"l": "https://veja.abril.com.br/politica/nos-estados-unidos-valdemar-se-encontra-com-flavio-e-eduardo/"
 }
 ]
 },
@@ -3981,16 +3996,6 @@
 "link": "https://www.estadao.com.br/economia/fux-cancela-pedido-julgamento-escala-5x2-plenario-fisico/",
 "sub": "Fux retira destaque e STF retoma julgamento sobre o fim da escala 6x1 no Plenário Virtual.",
 "hora": "10/12 10:55",
-"outros": []
-},
-{
-"id": 360,
-"nota": 8,
-"fonte": "Poder360",
-"titulo": "Rui Costa será o ministro de Minas e Energia do Lula 4",
-"link": "https://www.poder360.com.br/poder-governo/rui-costa-sera-o-ministro-de-minas-e-energia-do-lula-4/",
-"sub": "Lula ainda não anunciou porque precisa falar com Silveira; Benedita da Silva vai para o ministério voltado a idosos, e Fonteles, para o MEC",
-"hora": "10/12 10:30",
 "outros": []
 }
 ]
