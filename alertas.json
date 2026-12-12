@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 13:48",
+"atualizado": "12/12 13:55",
 "alertas": [
 {
 "id": 846,
@@ -9,7 +9,13 @@
 "link": "https://www.estadao.com.br/politica/lula-anuncia-ministros-para-novo-mandato/",
 "sub": "Manchete atualizada (antes: “Lula adia anúncio de ministros para depois da viagem ao G-20; acompanhe ao vivo”).",
 "hora": "12/12 13:44",
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Em anticlímax, Lula adia anúncio de ministros para a próxima semana, na volta da viagem aos Estados Unidos",
+"l": "https://valor.globo.com/politica/noticia/2026/12/12/em-anticlmax-lula-adia-anncio-de-ministros-para-a-prxima-semana-na-volta-da-viagem-aos-estados-unidos.ghtml"
+}
+]
 },
 {
 "id": 844,
@@ -157,6 +163,16 @@
 "f": "Poder360",
 "t": "Janja anuncia cronograma das cerimônias de posse de Lula",
 "l": "https://www.poder360.com.br/poder-governo/janja-anuncia-cronograma-das-cerimonias-de-posse-de-lula/"
+},
+{
+"f": "UOL",
+"t": "Tom Morello, do Rage Against the Machine, se apresentará na posse de Lula",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/12/tom-morello-do-rage-against-the-machine-se-apresentara-na-posse-de-lula.htm"
+},
+{
+"f": "UOL",
+"t": "Janja anuncia novas atrações musicais para a posse de Lula em 2027",
+"l": "https://tnonline.uol.com.br/noticias/cotidiano/janja-anuncia-novas-atracoes-musicais-para-a-posse-de-lula-em-2027-1181765"
 }
 ]
 },
@@ -3754,16 +3770,6 @@
 "link": "https://www.poder360.com.br/poder-economia/ceo-do-ifood-diz-estar-surpreso-com-cide-digital/",
 "sub": "Executivo afirma que empresa foi pega de surpresa com inclusão de plataformas de delivery no texto que avançou na Câmara",
 "hora": "10/12 13:55",
-"outros": []
-},
-{
-"id": 432,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Relator da PEC fiscal recua e não vai direcionar mais parte dos recursos para investimentos",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/relator-da-pec-fiscal-recua-e-direciona-economia-da-proposta-apenas-para-melhora-das-contas-publicas.ghtml",
-"sub": "Manchete atualizada (antes: “Relator da PEC fiscal recua e direciona economia da proposta apenas para melhora das contas públicas”). O relator da proposta de emenda à Constituição (PEC) do ajuste fiscal, senador Camilo Santana (PT-CE), recuou de destinar parte da economia obtida com a proposta ao fu",
-"hora": "10/12 13:54",
 "outros": []
 },
 {
