@@ -1,29 +1,19 @@
 {
-"atualizado": "12/12 12:03",
+"atualizado": "12/12 12:05",
 "alertas": [
 {
-"id": 825,
+"id": 827,
 "nota": 8,
 "fonte": "Estadão",
 "titulo": "Lula anuncia leva de ministros para novo mandato; acompanhe ao vivo",
 "link": "https://www.estadao.com.br/politica/lula-anuncia-ministros-para-novo-mandato/",
 "sub": "Manchete atualizada (antes: “Lula faz live com Janones e deve divulgar leva de ministros para o novo governo; acompanhe ao vivo”).",
-"hora": "12/12 12:03",
-"outros": []
-},
-{
-"id": 826,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Lula diz que enviará projeto ao Congresso contra supersalários na segunda",
-"link": "https://www.metropoles.com/brasil/lula-diz-que-enviara-projeto-ao-congresso-contra-supersalarios-na-segunda",
-"sub": "Lula anuncia envio de projeto contra supersalários ao Congresso na próxima segunda-feira.",
-"hora": "12/12 12:03",
+"hora": "12/12 12:05",
 "outros": [
 {
-"f": "CNN Brasil",
-"t": "Lula diz que enviará projeto sobre supersalários na segunda-feira (14)",
-"l": "https://www.cnnbrasil.com.br/politica/lula-diz-que-enviara-projeto-sobre-supersalarios-na-segunda-feira-14/"
+"f": "G1",
+"t": "Ao lado de Janones, Lula diz que fará vídeos diários de celular no novo mandato",
+"l": "https://g1.globo.com/politica/noticia/2026/12/12/lula-live-sabado-anuncio-ministros.ghtml"
 }
 ]
 },
@@ -36,6 +26,27 @@
 "sub": "Ministro do Trabalho afirma que, se necessário, haverá mobilização da sociedade; fala vem após pedido da PGR para adiamento",
 "hora": "12/12 12:01",
 "outros": []
+},
+{
+"id": 826,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Lula diz que enviará projeto ao Congresso contra supersalários na segunda",
+"link": "https://www.metropoles.com/brasil/lula-diz-que-enviara-projeto-ao-congresso-contra-supersalarios-na-segunda",
+"sub": "O presidente afirmou neste sábado (12/12) que enviará ao Congresso Nacional um projeto de lei para acabar com os supersalários",
+"hora": "12/12 12:01",
+"outros": [
+{
+"f": "O Globo",
+"t": "Lula diz que enviará projeto sobre supersalários ao Congresso na segunda-feira",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/12/lula-diz-que-enviara-projeto-sobre-supersalarios-na-proxima-semana.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Lula diz que enviará projeto sobre supersalários na segunda-feira (14)",
+"l": "https://www.cnnbrasil.com.br/politica/lula-diz-que-enviara-projeto-sobre-supersalarios-na-segunda-feira-14/"
+}
+]
 },
 {
 "id": 823,
@@ -65,16 +76,6 @@
 "link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/cotado-para-justica-advogado-critica-tentativa-de-ministros-do-stf-de-interferir-em-escolha-de-lula.shtml",
 "sub": "Manchete atualizada (antes: “Cotado para Justiça, advogado critica tentativa de ministros do STF de interferir em escolha de Lula”). Cotado para o Ministério da Justiça , o advogado Marco Aurélio Carvalho diz que seria uma \"indignidade\" para ministros do STF (Supremo Tribunal Federal) tentar interfe",
 "hora": "12/12 11:39",
-"outros": []
-},
-{
-"id": 805,
-"nota": 9,
-"fonte": "G1",
-"titulo": "Lula faz transmissão ao vivo ao lado de Janones; expectativa é de anúncio de novos ministros",
-"link": "https://g1.globo.com/politica/noticia/2026/12/12/lula-live-sabado-anuncio-ministros.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva abriu uma transmissão ao vivo nas redes sociais, neste sábado (12). A expectativa, anunciada pelo próprio governo, é de que Lula confirme mais nomes de ministros para o quarto mandato. Lula iniciou a transmissão usando óculos escuros, ainda em recuperação do pr",
-"hora": "12/12 11:38",
 "outros": []
 },
 {
