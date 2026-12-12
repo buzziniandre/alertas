@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 10:29",
+"atualizado": "12/12 10:33",
 "alertas": [
+{
+"id": 801,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Ao Centrão, Lula critica fundo eleitoral e concentração de poder nas siglas",
+"link": "https://www.metropoles.com/colunas/gustavo-zucchi/ao-centrao-lula-critica-fundo-eleitoral-e-concentracao-de-poder-nas-siglas",
+"sub": "Em conversas com caciques do Centrão, Lula pediu fim do fundo eleitoral e criticou siglas que mantém comissões provisórias nos estados",
+"hora": "12/12 10:32",
+"outros": []
+},
 {
 "id": 800,
 "nota": 7,
@@ -3981,26 +3991,6 @@
 "link": "https://www.poder360.com.br/poder-governo/rui-costa-sera-o-ministro-de-minas-e-energia-do-lula-4/",
 "sub": "Lula ainda não anunciou porque precisa falar com Silveira; Benedita da Silva vai para o ministério voltado a idosos, e Fonteles, para o MEC",
 "hora": "10/12 10:30",
-"outros": []
-},
-{
-"id": 359,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Expectativa no Congresso é de votar PEC do ajuste fiscal no Senado e na Câmara nesta quinta-feira",
-"link": "https://valor.globo.com/politica/noticia/2026/12/10/expectativa-no-congresso-e-de-votar-pec-do-ajuste-fiscal-no-senado-e-na-camara-nesta-quinta-feira.ghtml",
-"sub": "A expectativa de senadores é de que a votação da proposta de emenda à Constituição (PEC), prevista para começar nesta manhã, seja concluída no Senado e, após, o texto seja encaminhado e votado na Câmara dos Deputados ainda hoje. Leia mais: Os senadores começaram a discutir a proposta na quarta-feira",
-"hora": "10/12 10:27",
-"outros": []
-},
-{
-"id": 358,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Alcolumbre diz que vai 'tentar' votar PEC do ajuste fiscal nesta quinta-feira em meio a impasses sobre o texto",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/alcolumbre-diz-que-vai-tentar-votar-pec-do-ajuste-fiscal-nesta-quinta-feira-em-meio-a-impasses-sobre-o-texto.ghtml",
-"sub": "O presidente do Senado, Davi Alcolumbre (União-AP), afirmou na manhã desta quinta-feira que tentará concluir ainda hoje a votação da proposta de emenda à Constituição (PEC) do ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva (PT). A análise foi interrompida durante a madrugada, após",
-"hora": "10/12 10:19",
 "outros": []
 }
 ]
