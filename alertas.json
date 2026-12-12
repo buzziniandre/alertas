@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 11:27",
+"atualizado": "12/12 11:29",
 "alertas": [
+{
+"id": 817,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Cotado para Justiça, advogado critica tentativa de ministros do STF de interferir em escolha de Lula",
+"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/cotado-para-justica-advogado-critica-tentativa-de-ministros-do-stf-de-interferir-em-escolha-de-lula.shtml",
+"sub": "Manchete atualizada (antes: “Cotado para Justiça, advogado diz que veto de ministros do STF a escolha de Lula seria 'indignidade'”).",
+"hora": "12/12 11:29",
+"outros": []
+},
 {
 "id": 810,
 "nota": 7,
@@ -8,16 +18,6 @@
 "titulo": "Escala 5×2: ministro defende que STF mantenha implementação após manifestação da PGR por adiamento",
 "link": "https://veja.abril.com.br/politica/ministro-defende-que-stf-mantenha-implementacao-da-escala-5x2-apos-manifestacao-do-pgr/",
 "sub": "Manchete atualizada (antes: “Ministro defende que STF mantenha implementação da escala 5×2 após manifestação do PGR”). Procuradoria-Geral da República fez pedido ao Supremo com a justificativa de que há 'dificuldade concreta' para que as empresas se organizem",
-"hora": "12/12 11:27",
-"outros": []
-},
-{
-"id": 816,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Cotado para Justiça, advogado critica tentativa de ministros do STF de interferir em escolha de Lula",
-"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/cotado-para-justica-advogado-critica-tentativa-de-ministros-do-stf-de-interferir-em-escolha-de-lula.shtml",
-"sub": "Manchete atualizada (antes: “Cotado para Justiça, advogado diz que veto de ministros do STF a escolha de Lula seria 'indignidade'”).",
 "hora": "12/12 11:27",
 "outros": []
 },
@@ -307,7 +307,13 @@
 "link": "https://www.estadao.com.br/politica/lula-convida-deputado-domingos-neto-para-assumir-ministerio-da-agricultura-em-2027/",
 "sub": "Convite oficial a Domingos Neto para Agricultura consolida negociação com PSD e composição da base ministerial.",
 "hora": "11/12 23:07",
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Saiba quem é Domingos Neto, novo ministro da Agricultura escolhido por Lula",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/12/saiba-quem-e-domingos-neto-novo-ministro-da-agricultura-escolhido-por-lula.htm"
+}
+]
 },
 {
 "id": 776,
@@ -3926,26 +3932,6 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/10/fachin-deve-marcar-julgamento-virtual-sobre-fim-da-escala-6x1-para-buscar-decisao-antes-do-recesso.ghtml",
 "sub": "O presidente do Supremo Tribunal Federal, Edson Fachin, sinalizou a interlocutores que vai agendar, nos próximos dias, a sessão virtual para retomar o julgamento sobre o fim da escala 6x1. A ideia é a de que o término da sessão ocorra antes do recesso judiciário, que começa no final da próxima seman",
 "hora": "10/12 11:30",
-"outros": []
-},
-{
-"id": 370,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Relator recua e retira trecho sobre escala 5x2 da PEC do ajuste fiscal",
-"link": "https://www.cnnbrasil.com.br/politica/relator-recua-e-retira-trecho-sobre-escala-5x2-da-pec-do-ajuste-fiscal/",
-"sub": "Relator retira trecho sobre escala 5x2 da PEC do ajuste fiscal, alterando o escopo da medida.",
-"hora": "10/12 11:28",
-"outros": []
-},
-{
-"id": 369,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Rafael Fonteles pediu MEC a Lula e deve abrir disputa presidencial com Camilo Santana",
-"link": "https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/rafael-fonteles-pediu-mec-a-lula-e-deve-abrir-disputa-presidencial-com-camilo-santana.shtml",
-"sub": "O governador do Piauí, Rafael Fonteles ( PT -PI), surpreendeu o entorno de Lula ao pedir explicitamente ao presidente para integrar seu próximo governo. Leia mais (12/10/2026 - 11h24)",
-"hora": "10/12 11:24",
 "outros": []
 }
 ]
