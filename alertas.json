@@ -1,6 +1,22 @@
 {
-"atualizado": "12/12 12:48",
+"atualizado": "12/12 12:57",
 "alertas": [
+{
+"id": 833,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Lula diz ter pedido a Camilo que retirasse trecho de PEC do fim da 6 X 1",
+"link": "https://www.poder360.com.br/poder-governo/lula-diz-ter-pedido-a-camilo-que-retirasse-trecho-de-pec-do-fim-da-6-x-1/",
+"sub": "Senador, relator da medida, havia incluído trecho que alterava regras de folgas e encargos trabalhistas",
+"hora": "12/12 12:55",
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Lula diz que ligou para Camilo e pediu retirada de mudança na 5x2 de PEC",
+"l": "https://www.metropoles.com/brasil/lula-diz-que-ligou-para-camilo-e-pediu-retirada-de-mudanca-na-5x2-de-pec"
+}
+]
+},
 {
 "id": 832,
 "nota": 7,
@@ -25,7 +41,23 @@
 "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/janja-confirma-zeca-pagodinho-em-festa-de-posse-sera-com-muita-emocao.htm",
 "sub": "Manchete atualizada (antes: “Janja confirma Zeca Pagodinho em festa de posse: 'Será com muita emoção'”). A primeira-dama Janja confirmou hoje, durante live presidencial, a presença do cantor Zeca Pagodinho na festa de cerimônia da posse do presidente Lula em seu quarto mandato. Janja disse também qu",
 "hora": "12/12 12:39",
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "Zeca Pagodinho é confirmado na posse de Lula",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/zeca-pagodinho-e-confirmado-na-posse-de-lula"
+},
+{
+"f": "Veja",
+"t": "Janja confirma novas atrações para a posse de Lula em Brasília; confira os nomes",
+"l": "https://veja.abril.com.br/politica/janja-confirma-novas-atracoes-para-a-posse-de-lula-em-brasilia-confira-os-nomes/"
+},
+{
+"f": "Folha",
+"t": "Janja estima 500 mil pessoas na posse de Lula e anuncia shows de Zeca Pagodinho e Tom Morello",
+"l": "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/janja-estima-500-mil-pessoas-na-posse-de-lula-e-anuncia-shows-de-zeca-pagodinho-e-tom-morello.shtml"
+}
+]
 },
 {
 "id": 831,
@@ -70,6 +102,11 @@
 "f": "UOL",
 "t": "Lula critica empresários e diz que 'não tem porque adiar' fim da 6x1",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/lula-critica-empresarios-fim-escala-6x1.ghtm"
+},
+{
+"f": "Poder360",
+"t": "Não há necessidade de atrasar, diz Lula sobre fim da 6 X 1",
+"l": "https://www.poder360.com.br/poder-governo/nao-ha-necessidade-de-atrasar-diz-lula-sobre-fim-da-6-x-1/"
 }
 ]
 },
