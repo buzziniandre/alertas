@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 20:59",
+"atualizado": "11/12 21:01",
 "alertas": [
 {
 "id": 771,
@@ -19,6 +19,16 @@
 "link": "https://g1.globo.com/politica/blog/natuza-nery/post/2026/12/11/kassab-negociacoes-sobre-ministerios-do-governo-lula.ghtml",
 "sub": "Manchete atualizada (antes: “Kassab vai ao Palácio da Alvorada em meio a negociações sobre ministérios do governo Lula”). Montagem de fotos com Gilberto Kassab e Lula. Alesp e Reuters O presidente do PSD, Gilberto Kassab, aceitou o convite de Luiz Inácio Lula da Silva (PT) e será o novo ministro das",
 "hora": "11/12 20:52",
+"outros": []
+},
+{
+"id": 772,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Alcolumbre declara o Senado instituição científica e abre caminho para gastos fora do arcabouço fiscal",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/11/alcolumbre-declara-o-senado-instituicao-cientifica-e-abre-caminho-para-gastos-fora-do-arcabouco-fiscal.ghtml",
+"sub": "O Senado passou a se considerar oficialmente uma instituição científica. Em ato assinado em 3 de novembro, o presidente da Casa, Davi Alcolumbre (União-AP), reconheceu o Senado Federal como Instituição Científica, Tecnológica e de Inovação (ICT) pública — a mesma classificação da Fiocruz, da Embrapa",
+"hora": "11/12 20:51",
 "outros": []
 },
 {
@@ -5057,16 +5067,6 @@
 "link": "https://cbn.globo.com/politica/noticia/2026/12/09/governo-e-congresso-chegam-a-acordo-para-cortar-10percent-das-emendas-parlamentares.ghtml",
 "sub": "O senador Camilo Santana (PT-CE), relator da PEC que corta gastos do governo federal, estabeleceu o corte das emendas parlamentares em 10%. O valor é significativamente menor do que os 30% previstos no projeto do Executivo. Dessa forma, se aprovada, o esforço será de redução de R$ 5,7 bilhões em eme",
 "hora": "09/12 20:59",
-"outros": []
-},
-{
-"id": 205,
-"nota": 8,
-"fonte": "Poder360",
-"titulo": "Relator mantém taxação de LCI e LCA em PL de ajuste fiscal",
-"link": "https://www.poder360.com.br/poder-congresso/relator-taxa-lci-e-lca-em-pl-de-ajuste-fiscal/",
-"sub": "Em 4ª versão de relatório, Cláudio Cajado preserva cobrança de IR sobre investimentos e recua na liberação de cigarros eletrônicos",
-"hora": "09/12 20:03",
 "outros": []
 }
 ]
