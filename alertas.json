@@ -1,6 +1,22 @@
 {
-"atualizado": "12/12 15:46",
+"atualizado": "12/12 15:57",
 "alertas": [
+{
+"id": 850,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "AGU pede ao Supremo que rejeite ação sobre o fim da 6 X 1",
+"link": "https://www.poder360.com.br/poder-governo/agu-pede-ao-supremo-que-rejeite-acao-sobre-o-fim-da-6-x-1/",
+"sub": "Governo pede rejeição de pedido da CNI; emenda reduz jornada para 42 horas semanais a partir de 16 de dezembro",
+"hora": "12/12 15:55",
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Governo envia ao STF pedido para rejeitar ação que adia o fim da 6x1",
+"l": "https://www.cnnbrasil.com.br/politica/governo-envia-ao-stf-pedido-para-rejeitar-acao-que-adia-o-fim-da-6x1/"
+}
+]
+},
 {
 "id": 849,
 "nota": 7,
