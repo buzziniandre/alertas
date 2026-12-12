@@ -1,14 +1,24 @@
 {
-"atualizado": "12/12 11:04",
+"atualizado": "12/12 11:07",
 "alertas": [
 {
-"id": 804,
+"id": 806,
 "nota": 8,
 "fonte": "Folha",
 "titulo": "Cotado para Justiça, advogado critica tentativa de ministros do STF de interferir em escolha de Lula",
 "link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/cotado-para-justica-advogado-critica-tentativa-de-ministros-do-stf-de-interferir-em-escolha-de-lula.shtml",
 "sub": "Manchete atualizada (antes: “Cotado para Justiça, advogado diz que veto de ministros do STF a escolha de Lula seria 'indignidade'”).",
-"hora": "12/12 11:04",
+"hora": "12/12 11:07",
+"outros": []
+},
+{
+"id": 805,
+"nota": 9,
+"fonte": "Estadão",
+"titulo": "Lula anuncia leva de ministros para novo mandato; acompanhe ao vivo",
+"link": "https://www.estadao.com.br/politica/lula-anuncia-ministros-para-novo-mandato/",
+"sub": "Lula inicia anúncio oficial de nova leva de ministros para o quarto mandato.",
+"hora": "12/12 11:01",
 "outros": []
 },
 {
@@ -3966,36 +3976,6 @@
 "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/10/gleisi-ministerio-do-bolsa-familia.ghtm",
 "sub": "A deputada federal Gleisi Hoffmann (PT-PR) deve comandar o Ministério do Desenvolvimento e Assistência Social, responsável pelo Bolsa Família, no governo Lula 4. A informação foi confirmada ao UOL por aliados da petista.",
 "hora": "10/12 11:06",
-"outros": []
-},
-{
-"id": 362,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Governo abre crédito de R$ 15,4 bi para subsidiar diesel",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/10/governo-abre-credito-de-r-154-bi-para-subsidiar-diesel.ghtm",
-"sub": "O governo federal abriu crédito extraordinário de R$ 15,4 bilhões para subsidiar produtores e importadores de diesel, segundo a Agência Senado.",
-"hora": "10/12 11:04",
-"outros": []
-},
-{
-"id": 363,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Proposta que flexibiliza DTA de banco passa na Câmara sem alterações e segue para o Senado",
-"link": "https://valor.globo.com/financas/noticia/2026/12/10/proposta-que-flexibiliza-dta-de-banco-passa-na-camara-sem-alteracoes-e-segue-para-o-senado.ghtml",
-"sub": "A proposta que altera o aproveitamento dos chamados ativos fiscais diferidos — DTAs em inglês — foi aprovada nesta quarta sem alteração pela Câmara dos Deputados, junto com o projeto de lei do ajuste fiscal, e agora segue para o Senado. A proposta altera o prazo de aproveitamento de 2032 para até 20",
-"hora": "10/12 11:01",
-"outros": []
-},
-{
-"id": 364,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Fux cancela pedido para levar julgamento sobre escala 5x2 ao plenário físico do STF",
-"link": "https://www.estadao.com.br/economia/fux-cancela-pedido-julgamento-escala-5x2-plenario-fisico/",
-"sub": "Fux retira destaque e STF retoma julgamento sobre o fim da escala 6x1 no Plenário Virtual.",
-"hora": "10/12 10:55",
 "outros": []
 }
 ]
