@@ -1,6 +1,16 @@
 {
-"atualizado": "11/12 23:00",
+"atualizado": "11/12 23:02",
 "alertas": [
+{
+"id": 776,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Motta reivindica indicar presidente da Caixa e repetir acordo feito por governo Lula com Lira",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/motta-reivindica-indicar-presidente-da-caixa-e-repetir-acordo-feito-por-governo-lula-com-lira.shtml",
+"sub": "O presidente da Câmara dos Deputados , Hugo Motta (Republicanos-PB), tem reivindicado a indicação do presidente da Caixa Econômica Federal , repetindo um acordo feito pelo governo no fim de 2023 com o antecessor dele, Arthur Lira (PP-AL), hoje senador eleito. Leia mais (12/11/2026 - 23h00)",
+"hora": "11/12 23:00",
+"outros": []
+},
 {
 "id": 775,
 "nota": 8,
@@ -34,6 +44,11 @@
 "f": "CNN Brasil",
 "t": "STF vai dar palavra final sobre financiamento privado de campanhas",
 "l": "https://www.cnnbrasil.com.br/politica/stf-vai-dar-palavra-final-sobre-financiamento-privado-de-campanhas/"
+},
+{
+"f": "Folha",
+"t": "Corrupção e rebote sobre gasto são riscos de doação empresarial a campanhas, dizem especialistas",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/corrupcao-e-rebote-sobre-gasto-sao-riscos-de-doacao-empresarial-a-campanhas-dizem-especialistas.shtml"
 }
 ]
 },
