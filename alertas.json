@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 16:04",
+"atualizado": "12/12 16:06",
 "alertas": [
+{
+"id": 851,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Bancada do PT na Alesp manifesta apoio a coordenador do Prerrogativas no Ministério da Justiça",
+"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/bancada-do-pt-na-alesp-manifesta-apoio-a-coordenador-do-prerrogativas-no-ministerio-da-justica.shtml",
+"sub": "A bancada do PT na Alesp (Assembleia Legislativa de São Paulo) enviou um ofício ao presidente Lula manifestando apoio ao nome do advogado Marco Aurélio Carvalho como futuro ministro da Justiça. Leia mais (12/12/2026 - 16h03)",
+"hora": "12/12 16:03",
+"outros": []
+},
 {
 "id": 850,
 "nota": 7,
