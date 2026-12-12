@@ -1,24 +1,24 @@
 {
-"atualizado": "12/12 11:25",
+"atualizado": "12/12 11:27",
 "alertas": [
-{
-"id": 815,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Cotado para Justiça, advogado critica tentativa de ministros do STF de interferir em escolha de Lula",
-"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/cotado-para-justica-advogado-critica-tentativa-de-ministros-do-stf-de-interferir-em-escolha-de-lula.shtml",
-"sub": "Manchete atualizada (antes: “Cotado para Justiça, advogado diz que veto de ministros do STF a escolha de Lula seria 'indignidade'”).",
-"hora": "12/12 11:25",
-"outros": []
-},
 {
 "id": 810,
 "nota": 7,
 "fonte": "Veja",
-"titulo": "Ministro defende que STF mantenha implementação da escala 5×2 após manifestação do PGR",
+"titulo": "Escala 5×2: ministro defende que STF mantenha implementação após manifestação da PGR por adiamento",
 "link": "https://veja.abril.com.br/politica/ministro-defende-que-stf-mantenha-implementacao-da-escala-5x2-apos-manifestacao-do-pgr/",
-"sub": "PGR pediu ao STF que adie o início da redução da jornada, marcado para 16 de dezembro",
-"hora": "12/12 11:13",
+"sub": "Manchete atualizada (antes: “Ministro defende que STF mantenha implementação da escala 5×2 após manifestação do PGR”). Procuradoria-Geral da República fez pedido ao Supremo com a justificativa de que há 'dificuldade concreta' para que as empresas se organizem",
+"hora": "12/12 11:27",
+"outros": []
+},
+{
+"id": 816,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Cotado para Justiça, advogado critica tentativa de ministros do STF de interferir em escolha de Lula",
+"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/cotado-para-justica-advogado-critica-tentativa-de-ministros-do-stf-de-interferir-em-escolha-de-lula.shtml",
+"sub": "Manchete atualizada (antes: “Cotado para Justiça, advogado diz que veto de ministros do STF a escolha de Lula seria 'indignidade'”).",
+"hora": "12/12 11:27",
 "outros": []
 },
 {
