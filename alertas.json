@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 04:04",
+"atualizado": "12/12 04:06",
 "alertas": [
+{
+"id": 783,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Governo planeja sobretaxa de 25% a importadores de veículos e preocupa montadoras",
+"link": "https://c-level.folha.uol.com.br/negocios/2026/12/governo-planeja-sobretaxa-de-25-a-importadores-de-veiculos-e-preocupa-montadoras.shtml",
+"sub": "Passados 15 anos da sobretaxa que travou a vinda de carros chineses e sul-coreanos ao Brasil , os importadores de veículos enfrentam problema semelhante. Na próxima semana, o MDIC (Ministério do Desenvolvimento, Indústria, Comércio e Serviços) deve publicar o decreto que define como serão os próximo",
+"hora": "12/12 04:00",
+"outros": []
+},
 {
 "id": 782,
 "nota": 8,
