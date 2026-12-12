@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 12:39",
+"atualizado": "12/12 12:44",
 "alertas": [
 {
 "id": 830,
@@ -3847,26 +3847,6 @@
 "outros": []
 },
 {
-"id": 393,
-"nota": 9,
-"fonte": "Folha",
-"titulo": "Senado aprova em 1º turno PEC do ajuste após desidratação em corte de emendas e recuos do relator",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/senado-retoma-votacao-da-pec-do-ajuste-fiscal-acompanhe-ao-vivo.shtml",
-"sub": "Manchete atualizada (antes: “Senado retoma votação da PEC do ajuste fiscal; acompanhe ao vivo”). O Senado aprovou nesta quinta-feira (10), em primeiro turno, o texto-base da PEC (proposta de emenda à Constituição) de ajuste fiscal do governo Lula (PT), após o Congresso desidratar o corte nas emendas",
-"hora": "10/12 12:43",
-"outros": []
-},
-{
-"id": 396,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Senado retoma votação da PEC do ajuste fiscal",
-"link": "https://sbtnews.sbt.com.br/noticia/economia/senado-adia-votacao-da-pec-do-ajuste-fiscal-para-esta-quinta-10",
-"sub": "Manchete atualizada (antes: “Senado adia votação da PEC do ajuste fiscal para esta quinta (10)”). Divergências sobre o uso de recursos do Fundeb para merenda e transporte escolar levaram ao adiamento da votação para esta quinta (10)",
-"hora": "10/12 12:43",
-"outros": []
-},
-{
 "id": 400,
 "nota": 7,
 "fonte": "O Globo",
@@ -3884,16 +3864,6 @@
 "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/10/amigo-de-janones-reginaldo-lopes-e-agora-favorito-para-comandar-a-secom.htm",
 "sub": "O deputado federal Reginaldo Lopes (PT-MG) é agora o nome favorito para comandar a Secretaria de Comunicação Social da Presidência (Secom), hoje dirigida pelo publicitário Sidônio Palmeira. Lopes é muito próximo do deputado André Janones (Rede-MG), criador do \"Exército do Lula\", canal de WhatsApp qu",
 "hora": "10/12 12:39",
-"outros": []
-},
-{
-"id": 395,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Amigo de Janones, Reginaldo Lopes é agora favorito para comandar a Secom",
-"link": "https://www.estadao.com.br/politica/amigo-de-janones-reginaldo-lopes-e-agora-favorito-para-comandar-a-secom/",
-"sub": "Reginaldo Lopes surge como favorito para comandar a Secom na reforma ministerial.",
-"hora": "10/12 12:29",
 "outros": []
 }
 ]
