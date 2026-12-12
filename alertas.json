@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 18:32",
+"atualizado": "12/12 18:54",
 "alertas": [
 {
 "id": 856,
@@ -19,7 +19,13 @@
 "link": "https://www1.folha.uol.com.br/mercado/2026/12/alcolumbre-reconhece-senado-como-instituicao-cientifica-e-abre-caminho-para-despesas-fora-do-arcabouco.shtml",
 "sub": "O presidente do Senado , Davi Alcolumbre ( União Brasil -AP), editou um ato para classificar o órgão como uma ICT (Instituição Científica, Tecnológica e de Inovação) pública. A medida abre caminho para o uso de receitas próprias ou oriundas de convênios para bancar despesas fora do limite de gastos",
 "hora": "12/12 17:00",
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Alcolumbre reconhece Senado como instituição científica e abre caminho para despesas fora do arcabouço",
+"l": "https://valor.globo.com/politica/noticia/2026/12/12/alcolumbre-reconhece-senado-como-instituicao-cientifica-e-abre-caminho-para-despesas-fora-do-arcabouco.ghtml"
+}
+]
 },
 {
 "id": 854,
@@ -3200,16 +3206,6 @@
 "link": "https://www1.folha.uol.com.br/mercado/2026/12/nao-era-jabuti-era-elefante-diz-ministro-de-lula-sobre-tentativa-de-lider-do-pt-de-alterar-6x1-em-pacote-de-ajuste.shtml",
 "sub": "O ministro do Trabalho, Luiz Marinho , criticou nesta quinta-feira (10) a tentativa de parlamentares de incluir na PEC (proposta de emenda à Constituição) do ajuste fiscal um jabuti que alteraria o fim da escala 6x1 . A emenda, proposta pelo líder do PT no Senado , Camilo Santana (CE), previa que o",
 "hora": "10/12 19:01",
-"outros": []
-},
-{
-"id": 517,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Lula escolhe Rafael Fonteles para MEC e abre disputa por sua sucessão no PT",
-"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/10/lula-escolhe-rafael-fonteles-para-mec-e-abre-disputa-por-sua-sucessao-no-pt.htm",
-"sub": "O presidente Luiz Inácio Lula da Silva convidou o governador reeleito do Piauí, Rafael Fonteles, para assumir o Ministério da Educação. O anúncio será feito por Lula nos próximos dias.",
-"hora": "10/12 18:46",
 "outros": []
 },
 {
