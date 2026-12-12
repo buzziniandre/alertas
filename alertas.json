@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 03:38",
+"atualizado": "12/12 03:51",
 "alertas": [
 {
 "id": 782,
@@ -129,6 +129,11 @@
 "f": "G1",
 "t": "Candidato vai voltar a receber doação de empresas? Entenda o que muda com medida aprovada pelo Congresso",
 "l": "https://g1.globo.com/politica/noticia/2026/12/12/candidato-vai-voltar-a-receber-doacao-de-empresas-entenda-o-que-muda-com-medida-aprovada-pelo-congresso.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Entidades criticam retorno irrestrito das doações de empresas para campanhas, e tema voltará ao STF",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/12/entidades-criticam-retorno-irrestrito-das-doacoes-de-empresas-para-campanhas-e-tema-voltara-ao-stf.ghtml"
 }
 ]
 },
@@ -282,7 +287,13 @@
 "link": "https://www1.folha.uol.com.br/educacao/2026/12/fonteles-chega-ao-mec-com-fama-de-gestor-proximo-das-escolas-e-desafio-de-articular-redes-de-ensino.shtml",
 "sub": "A cada três meses, Rafael Fonteles ( PT ) reúne os diretores regionais de ensino do Piauí para discutir os resultados das escolas e cobrar providências. O governador preside pessoalmente os encontros e acompanha de perto a execução das políticas educacionais. Leia mais (12/11/2026 - 19h20)",
 "hora": "11/12 19:20",
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Ida de Fonteles para o MEC abre debate sobre brecha para ‘terceiro mandato’ no Piauí e antecipa disputa no PT",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/12/ida-de-fonteles-para-o-mec-abre-debate-sobre-brecha-para-terceiro-mandato-no-piaui-e-antecipa-disputa-no-pt.ghtml"
+}
+]
 },
 {
 "id": 758,
@@ -4376,16 +4387,6 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/10/relator-de-projeto-fiscal-mantem-mudanca-em-creditos-tributarios-de-bancos-que-deve-beneficiar-bradesco-e-bb.ghtml",
 "sub": "O relator do projeto de lei que compõe o pacote fiscal do governo, deputado Cláudio Cajado (PP-BA), decidiu manter de maneira ampla em seu parecer uma medida que muda as regras de utilização de créditos tributários que os bancos obtêm em caso de inadimplência e pode ter efeito importante no colchão",
 "hora": "10/12 04:00",
-"outros": []
-},
-{
-"id": 296,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Governo cita parágrafo inexistente da Constituição em PL que cria tributo",
-"link": "https://www.poder360.com.br/poder-governo/governo-cita-paragrafo-inexistente-da-constituicao-em-pl-que-cria-tributo/",
-"sub": "Novo trecho do artigo 149 está na PEC do ajuste fiscal, que não tinha sido votada quando projeto de lei foi protocolado",
-"hora": "10/12 03:47",
 "outros": []
 }
 ]
