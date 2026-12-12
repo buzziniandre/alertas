@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 12:59",
+"atualizado": "12/12 13:01",
 "alertas": [
 {
 "id": 833,
@@ -14,6 +14,11 @@
 "f": "Metrópoles",
 "t": "Lula diz que ligou para Camilo e pediu retirada de mudança na 5x2 de PEC",
 "l": "https://www.metropoles.com/brasil/lula-diz-que-ligou-para-camilo-e-pediu-retirada-de-mudanca-na-5x2-de-pec"
+},
+{
+"f": "CNN Brasil",
+"t": "Liguei para o PGR e disse que não concordo com adiamento da 5x2, diz Lula",
+"l": "https://www.cnnbrasil.com.br/politica/nao-tem-necessidade-nenhuma-de-atrasar-inicio-da-5x2-diz-lula/"
 }
 ]
 },
@@ -56,6 +61,11 @@
 "f": "Folha",
 "t": "Janja estima 500 mil pessoas na posse de Lula e anuncia shows de Zeca Pagodinho e Tom Morello",
 "l": "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/janja-estima-500-mil-pessoas-na-posse-de-lula-e-anuncia-shows-de-zeca-pagodinho-e-tom-morello.shtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Janja anuncia Zeca Pagodinho, Xamã e mais artistas na posse de Lula",
+"l": "https://www.cnnbrasil.com.br/politica/janja-anuncia-zeca-pagodinho-xama-e-mais-artistas-na-posse-de-lula/"
 }
 ]
 },
@@ -67,7 +77,13 @@
 "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/12/lula-faz-live-com-janones-e-deve-divulgar-leva-de-ministros-para-o-novo-governo.htm",
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) apresenta neste sábado, 12, uma leva de novos ministros que devem compor seu governo a partir de 2027. O anúncio ocorre durante live dirigida pelo deputado André Janones (Rede-MG) e compartilhada no canal do próprio presidente.",
 "hora": "12/12 12:21",
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "Lula diz que anunciará ministros após voltar de viagem aos EUA",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-diz-que-anunciara-ministros-apos-voltar-de-viagem-aos-eua"
+}
+]
 },
 {
 "id": 829,
@@ -3807,26 +3823,6 @@
 "link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/petistas-apontam-sequencia-de-injusticas-contra-ministro-da-articulacao-politica.shtml",
 "sub": "Governistas e lideranças do PT têm apontado nos bastidores uma sequência de injustiças contra o atual ministro das Relações Institucionais, José Guimarães , nos últimos meses, culminando com sua provável troca na função pelo líder do MDB, Isnaldo Bulhões (AL). Leia mais (12/10/2026 - 13h00)",
 "hora": "10/12 13:00",
-"outros": []
-},
-{
-"id": 414,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Senado aprova PEC do ajuste fiscal após mudanças no texto; entenda como ficou a proposta",
-"link": "https://g1.globo.com/politica/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-em-primeiro-turno-apos-recuo-sobre-5x2-e-financiamento-de-fundo-de-investimentos.ghtml",
-"sub": "Manchete atualizada (antes: “Senado aprova PEC do ajuste fiscal em primeiro turno após mudanças no texto”). O Senado aprovou nesta quinta-feira (10) a proposta de emenda à Constituição (PEC) do ajuste fiscal, que estabelece medidas para conter o crescimento dos gastos públicos. O texto foi aprovado ",
-"hora": "10/12 12:59",
-"outros": []
-},
-{
-"id": 415,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Senado aprova PEC fiscal após acordo e sem mudanças na 5 X 2",
-"link": "https://www.poder360.com.br/poder-congresso/senado-aprova-pec-do-ajuste-fiscal-em-1o-turno-apos-acordo/",
-"sub": "Manchete atualizada (antes: “Senado aprova PEC do ajuste fiscal em 1º turno após acordo”). Relator fez 10 alterações para assegurar a aprovação sem destaques; flexibilização das regras da escala foi retirada",
-"hora": "10/12 12:59",
 "outros": []
 },
 {
