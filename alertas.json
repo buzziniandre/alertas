@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 12:46",
+"atualizado": "12/12 12:48",
 "alertas": [
 {
 "id": 832,
@@ -9,7 +9,13 @@
 "link": "https://www.poder360.com.br/poder-governo/lula-agradece-alcolumbre-e-motta-por-aprovacao-da-pec-fiscal/",
 "sub": "Ao lado de Janones em live, o presidente diz que não mexerá em “nenhum centavo” dos benefícios sociais do país",
 "hora": "12/12 12:43",
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Lula agradece a Alcolumbre e Motta por aprovação da PEC fiscal",
+"l": "https://www.poder360.com.br/poder-governo/lula-agradece-a-alcolumbre-e-motta-por-aprovacao-da-pec-fiscal/"
+}
+]
 },
 {
 "id": 830,
@@ -3557,16 +3563,6 @@
 "outros": []
 },
 {
-"id": 401,
-"nota": 9,
-"fonte": "Metrópoles",
-"titulo": "Atuação de Camilo na PEC do ajuste fiscal incomoda líderes do Congresso",
-"link": "https://www.metropoles.com/brasil/atuacao-de-camilo-na-pec-do-ajuste-fiscal-incomoda-lideres-do-congresso",
-"sub": "Lideranças da Câmara e do Senado avaliaram que vaivém nas mudanças do parecer criou obstáculos desnecessários à aprovação da proposta",
-"hora": "10/12 14:29",
-"outros": []
-},
-{
 "id": 440,
 "nota": 7,
 "fonte": "Metrópoles",
@@ -3837,16 +3833,6 @@
 "outros": []
 },
 {
-"id": 403,
-"nota": 9,
-"fonte": "CNN Brasil",
-"titulo": "Senado aprova PEC do ajuste com corte em emendas e sem trecho sobre 6x1",
-"link": "https://www.cnnbrasil.com.br/politica/senado-aprova-pec-do-ajuste-com-corte-em-emendas-e-sem-trecho-sobre-6x1/",
-"sub": "Senado aprova PEC do ajuste fiscal com corte de despesas, emendas e sem escala 6x1.",
-"hora": "10/12 12:48",
-"outros": []
-},
-{
 "id": 408,
 "nota": 8,
 "fonte": "O Globo",
@@ -3854,16 +3840,6 @@
 "link": "https://oglobo.globo.com/politica/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-que-abre-caminho-para-retomada-do-financiamento-empresarial-de-campanhas.ghtml",
 "sub": "O Senado aprovou nesta quinta-feira a Proposta de Emenda à Constituição (PEC) do ajuste fiscal que abre caminho para a retomada do financiamento empresarial de campanhas eleitorais, proibido pelo Supremo Tribunal Federal (STF) desde 2015. A medida foi incorporada ao parecer do relator, senador Camil",
 "hora": "10/12 12:48",
-"outros": []
-},
-{
-"id": 404,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Amigo de Janones, Reginaldo Lopes é agora favorito para comandar a Secom",
-"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/10/amigo-de-janones-reginaldo-lopes-e-agora-favorito-para-comandar-a-secom.htm",
-"sub": "O deputado federal Reginaldo Lopes (PT-MG) é agora o nome favorito para comandar a Secretaria de Comunicação Social da Presidência (Secom), hoje dirigida pelo publicitário Sidônio Palmeira. Lopes é muito próximo do deputado André Janones (Rede-MG), criador do \"Exército do Lula\", canal de WhatsApp qu",
-"hora": "10/12 12:39",
 "outros": []
 }
 ]
