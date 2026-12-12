@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 12:44",
+"atualizado": "12/12 12:46",
 "alertas": [
+{
+"id": 832,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Lula agradece Alcolumbre e Motta por aprovação da PEC fiscal",
+"link": "https://www.poder360.com.br/poder-governo/lula-agradece-alcolumbre-e-motta-por-aprovacao-da-pec-fiscal/",
+"sub": "Ao lado de Janones em live, o presidente diz que não mexerá em “nenhum centavo” dos benefícios sociais do país",
+"hora": "12/12 12:43",
+"outros": []
+},
 {
 "id": 830,
 "nota": 8,
@@ -3844,16 +3854,6 @@
 "link": "https://oglobo.globo.com/politica/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-que-abre-caminho-para-retomada-do-financiamento-empresarial-de-campanhas.ghtml",
 "sub": "O Senado aprovou nesta quinta-feira a Proposta de Emenda à Constituição (PEC) do ajuste fiscal que abre caminho para a retomada do financiamento empresarial de campanhas eleitorais, proibido pelo Supremo Tribunal Federal (STF) desde 2015. A medida foi incorporada ao parecer do relator, senador Camil",
 "hora": "10/12 12:48",
-"outros": []
-},
-{
-"id": 400,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "PEC do ajuste fiscal: veja como votou cada senador e partido",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/pec-do-ajuste-fiscal-veja-como-votou-cada-senador-e-partido.ghtml",
-"sub": "O Senado Federal aprovou nesta quinta-feira, por 68 votos a 7, a Proposta de Emenda à Constituição (PEC) que limita a menos de 1,8% acima da inflação o crescimento das despesas do Executivo sujeitas ao arcabouço fiscal quando a dívida pública estiver subindo. Caso seja também aprovada pela Câmara do",
-"hora": "10/12 12:40",
 "outros": []
 },
 {
