@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 21:04",
+"atualizado": "11/12 21:06",
 "alertas": [
 {
 "id": 771,
@@ -406,6 +406,11 @@
 "f": "Estadão",
 "t": "Alcolumbre classifica Senado como instituição científica e retira gastos da Casa do arcabouço fiscal",
 "l": "https://www.estadao.com.br/economia/alcolumbre-classifica-senado-como-instituicao-cientifica-e-retira-gastos-da-casa-do-arcabouco-fiscal/"
+},
+{
+"f": "G1",
+"t": "Congresso aprova projeto que cria imposto para big techs e promulga PEC que trava gastos; Câmara libera financiamento de empresas a campanhas",
+"l": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml"
 }
 ]
 },
@@ -5037,26 +5042,6 @@
 "link": "https://www.metropoles.com/brasil/alcolumbre-diz-que-quer-votar-todo-o-pacote-de-ajuste-nesta-4a-no-senado",
 "sub": "Senado começou a analisar PEC que prevê corte em emendas e aguarda aprovação de projeto que aumenta tributos, em análise na Câmara",
 "hora": "09/12 21:05",
-"outros": []
-},
-{
-"id": 209,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Lula define destino de petistas para esplanada no quarto mandato; Fonteles deve ir para o MEC",
-"link": "https://valor.globo.com/politica/noticia/2026/12/09/lula-prepara-anuncios-de-novos-ministros-para-os-proximos-dias-fonteles-deve-ir-para-o-mec.ghtml",
-"sub": "Manchete atualizada (antes: “Lula prepara anúncios de novos ministros para os próximos dias; Fonteles deve ir para o MEC”). Em meio à pressão do PT, o presidente Luiz Inácio Lula da Silva reservou essa quarta-feira (9) para definir o espaço do partido na futura Esplanada. O mandatário planeja anunci",
-"hora": "09/12 21:05",
-"outros": []
-},
-{
-"id": 208,
-"nota": 8,
-"fonte": "CBN",
-"titulo": "Governo e Congresso chegam a acordo para cortar 10% das emendas parlamentares",
-"link": "https://cbn.globo.com/politica/noticia/2026/12/09/governo-e-congresso-chegam-a-acordo-para-cortar-10percent-das-emendas-parlamentares.ghtml",
-"sub": "O senador Camilo Santana (PT-CE), relator da PEC que corta gastos do governo federal, estabeleceu o corte das emendas parlamentares em 10%. O valor é significativamente menor do que os 30% previstos no projeto do Executivo. Dessa forma, se aprovada, o esforço será de redução de R$ 5,7 bilhões em eme",
-"hora": "09/12 20:59",
 "outros": []
 }
 ]
