@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 09:51",
+"atualizado": "12/12 10:00",
 "alertas": [
+{
+"id": 798,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Lula participa de live neste sábado (12)",
+"link": "https://g1.globo.com/politica/ao-vivo/lula-live-dezembro.ghtml",
+"sub": "Lula participa de live neste sábado (12) Governo está na fase de definição dos ministros que devem compor o próximo mandato. PT deve continuar no comando de Saúde e Educação.",
+"hora": "12/12 09:57",
+"outros": []
+},
 {
 "id": 797,
 "nota": 7,
