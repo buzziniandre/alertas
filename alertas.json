@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 15:00",
+"atualizado": "12/12 15:08",
 "alertas": [
 {
 "id": 847,
@@ -9,7 +9,13 @@
 "link": "https://oglobo.globo.com/politica/noticia/2026/12/12/adiamento-de-anuncio-de-ministros-por-lula-mira-nao-atrapalhar-votacoes-no-congresso.ghtml",
 "sub": "O adiamento do anúncio de novos ministros pelo presidente Luiz Inácio Lula da Silva para depois de sua viagem aos Estados Unidos foi motivado, principalmente, pela falta de uma conversa prévia com os auxiliares que deixarão o governo e pela preocupação em não provocar ruídos políticos durante a últi",
 "hora": "12/12 14:13",
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Federação de partidos do centrão busca espaço no governo Lula em troca de apoio",
+"l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/federacao-de-partidos-do-centrao-busca-espaco-no-governo-lula-em-troca-de-apoio.shtml"
+}
+]
 },
 {
 "id": 834,
@@ -3681,16 +3687,6 @@
 "link": "https://oglobo.globo.com/economia/fabio-graner/noticia/2026/12/10/mudanca-no-pacote-fiscal-aprovado-no-senado-enfraquece-discurso-do-governo-sobre-estimulo-a-investimentos.ghtml",
 "sub": "A mudança no pacote fiscal aprovado no Senado hoje enfraquece o discurso político do governo em torno do mecanismo também como promotor dos investimentos. Ao anunciar as medidas, na segunda-feira, o governo batizou o pacote de Plano do Equilíbrio das Contas, Crescimento Econômico e Incentivo ao Inve",
 "hora": "10/12 15:07",
-"outros": []
-},
-{
-"id": 447,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "PEC do ajuste fiscal abre brecha para governo protelar pagamento de precatórios na área da Previdência",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/pec-do-ajuste-fiscal-abre-brecha-para-governo-protelar-pagamento-de-precatorios-na-area-da-previdencia.ghtml",
-"sub": "A Proposta de Emenda à Constituição (PEC) do ajuste fiscal, aprovada pelo Senado nesta quinta-feira, dá margem ao governo federal para rediscutir e protelar o pagamento de precatórios a beneficiários do INSS. Precatórios são valores devidos pela administração pública em casos já analisados pela Just",
-"hora": "10/12 14:59",
 "outros": []
 }
 ]
