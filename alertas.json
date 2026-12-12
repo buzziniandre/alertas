@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 00:34",
+"atualizado": "12/12 01:11",
 "alertas": [
 {
 "id": 780,
@@ -4565,16 +4565,6 @@
 "titulo": "Senado adia votação da PEC do ajuste fiscal do governo Lula para 5ª",
 "link": "https://www.metropoles.com/brasil/senado-pec-do-ajuste-fiscal-do-governo-lula",
 "sub": "Adiamento ocorreu após divergências sobre mudanças feitas pelo relator no parecer. Alcolumbre marcou nova sessão para as 10h",
-"hora": "10/12 01:10",
-"outros": []
-},
-{
-"id": 273,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Governo e Congresso acertam corte menor em emendas em PEC do ajuste, mas votação é adiada",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/novo-acordo-entre-congresso-e-governo-reduz-corte-em-emendas-a-um-terco-da-proposta-original.shtml",
-"sub": "Manchete atualizada (antes: “Novo acordo entre Congresso e governo reduz corte em emendas a um terço da proposta original”). O Congresso Nacional e o governo de Luiz Inácio Lula da Silva ( PT ) acertaram um corte menor de emendas parlamentares, de cerca de R$ 5,7 bilhões, como parte do esforço do Le",
 "hora": "10/12 01:10",
 "outros": []
 },
