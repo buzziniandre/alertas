@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 14:21",
+"atualizado": "12/12 14:24",
 "alertas": [
 {
 "id": 847,
@@ -199,6 +199,11 @@
 "f": "UOL",
 "t": "Janja anuncia novas atrações musicais para a posse de Lula em 2027",
 "l": "https://tnonline.uol.com.br/noticias/cotidiano/janja-anuncia-novas-atracoes-musicais-para-a-posse-de-lula-em-2027-1181765"
+},
+{
+"f": "Poder360",
+"t": "Janja anuncia novas atrações para festa da posse de Lula",
+"l": "https://www.poder360.com.br/poder-governo/janja-anuncia-novas-atracoes-para-festa-da-posse-de-lula/"
 }
 ]
 },
@@ -3756,16 +3761,6 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/10/governo-prorroga-desoneracao-de-etanol-e-gasolina-ate-o-final-de-2026.ghtml",
 "sub": "O governo do presidente Luiz Inácio Lula da Silva prorrogou nesta quinta-feira a desoneração da gasolina e do etanol até 31 de dezembro. O impacto da medida, segundo o Ministério da Fazenda, é de R$ 2,44 bilhões. A prorrogação foi feita via Medida Provisória (MP) publicada no Diário Oficial da União",
 "hora": "10/12 14:27",
-"outros": []
-},
-{
-"id": 439,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Senado aprova PEC do ajuste fiscal após retirada de pontos polêmicos sobre fundo de investimentos",
-"link": "https://valor.globo.com/politica/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-em-primeiro-turno.ghtml",
-"sub": "Manchete atualizada (antes: “Senado aprova PEC do ajuste fiscal em primeiro turno”). O plenário do Senado aprovou nesta quinta-feira (10) em dois turnos a proposta de emenda à Constituição (PEC) que promove um novo ajuste fiscal, por 66 votos a favor e 8 contra. A aprovação ocorreu após o relator re",
-"hora": "10/12 14:23",
 "outros": []
 }
 ]
