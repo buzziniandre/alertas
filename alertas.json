@@ -1,6 +1,36 @@
 {
-"atualizado": "12/12 13:03",
+"atualizado": "12/12 13:06",
 "alertas": [
+{
+"id": 834,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Lula faz live com Janones e deve divulgar leva de ministros para o novo governo; acompanhe ao vivo",
+"link": "https://www.estadao.com.br/politica/lula-anuncia-ministros-para-novo-mandato/",
+"sub": "Manchete atualizada (antes: “Lula adia anúncio de ministros para depois da viagem ao G-20; acompanhe ao vivo”).",
+"hora": "12/12 13:06",
+"outros": []
+},
+{
+"id": 835,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Lula adia anúncio de ministros do 4º mandato para depois da viagem ao G20",
+"link": "https://www.metropoles.com/brasil/lula-adia-anuncio-de-ministros-do-4o-mandato-para-depois-da-viagem-ao-g20",
+"sub": "Adiantamento ou adiamento do anúncio de ministros altera calendário político e fiscal.",
+"hora": "12/12 13:06",
+"outros": []
+},
+{
+"id": 836,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Lula reage ao pedido de adiamento da escala 5×2 feito pela PGR e revela ligação a Gonet",
+"link": "https://veja.abril.com.br/politica/lula-diz-que-stf-deveria-arquivar-pedido-de-adiamento-da-escala-5x2-e-que-ligou-para-pgr/",
+"sub": "Manchete atualizada (antes: “Lula diz que STF deveria arquivar pedido de adiamento da escala 5×2 e que ligou para PGR”). STF começa a julgar pedidos para postergar início da redução da jornada de trabalho na segunda-feira, 14",
+"hora": "12/12 13:06",
+"outros": []
+},
 {
 "id": 833,
 "nota": 7,
@@ -82,11 +112,6 @@
 "f": "SBT News",
 "t": "Lula diz que anunciará ministros após voltar de viagem aos EUA",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/lula-diz-que-anunciara-ministros-apos-voltar-de-viagem-aos-eua"
-},
-{
-"f": "Estadão",
-"t": "Lula faz live com Janones e deve divulgar leva de ministros para o novo governo; acompanhe ao vivo",
-"l": "https://www.estadao.com.br/politica/lula-anuncia-ministros-para-novo-mandato/"
 }
 ]
 },
@@ -3798,36 +3823,6 @@
 "link": "https://g1.globo.com/politica/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-como-votaram-os-senadores.ghtml",
 "sub": "Senado e Câmara Jornal Nacional/ Reprodução O Senado Federal aprovou em primeiro turno, nesta quinta-feira (10), a proposta de emenda à Constituição (PEC) do ajuste fiscal, que estabelece medidas para conter o crescimento dos gastos públicos. O texto foi aprovado após o relator, senador Camilo Santa",
 "hora": "10/12 13:05",
-"outros": []
-},
-{
-"id": 417,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Pimenta é chamado por Lula em meio a articulações pela Previdência",
-"link": "https://www.metropoles.com/colunas/milena-teixeira/lula-convoca-pimenta-ao-alvorada-e-ex-ministro-pode-assumir-a-previdencia",
-"sub": "Manchete atualizada (antes: “Lula convoca Pimenta ao Alvorada, e ex-ministro pode assumir a Previdência”). Além de Pimenta na Previdência, Lula negocia nomes do PT para ministérios como Minas e Energia, Educação e Casa Civil",
-"hora": "10/12 13:02",
-"outros": []
-},
-{
-"id": 418,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Petistas apontam sequência de injustiças contra ministro da articulação política",
-"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/petistas-apontam-sequencia-de-injusticas-contra-ministro-da-articulacao-politica.shtml",
-"sub": "Governistas e lideranças do PT têm apontado nos bastidores uma sequência de injustiças contra o atual ministro das Relações Institucionais, José Guimarães , nos últimos meses, culminando com sua provável troca na função pelo líder do MDB, Isnaldo Bulhões (AL). Leia mais (12/10/2026 - 13h00)",
-"hora": "10/12 13:00",
-"outros": []
-},
-{
-"id": 416,
-"nota": 8,
-"fonte": "CBN",
-"titulo": "Com mudanças, Senado aprova em 1º turno texto da PEC do ajuste fiscal",
-"link": "https://cbn.globo.com/politica/noticia/2026/12/10/com-mudancas-senado-aprova-em-1o-turno-texto-da-pec-do-ajuste-fiscal.ghtml",
-"sub": "O Senado aprovou, em primeiro turno, por 68 votos a favor e 7 contra, a proposta de emenda à Constituição que limita o crescimento real dos gastos do Executivo a menos de 1,8%. Entre as mudanças, o senador Camilo Santana manteve o corte de 30% no Fundo Eleitoral e a possibilidade de financiamento pr",
-"hora": "10/12 12:55",
 "outros": []
 }
 ]
