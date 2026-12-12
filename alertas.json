@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 00:11",
+"atualizado": "12/12 00:14",
 "alertas": [
+{
+"id": 780,
+"nota": 8,
+"fonte": "PlatôBR",
+"titulo": "Os nomes que Lula deve anunciar para a Esplanada no quarto mandato",
+"link": "https://platobr.com.br/os-nomes-que-lula-deve-anunciar-para-a-esplanada-no-quarto-mandato",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) deve aproveitar a live que fará neste sábado, 12, com o deputado André Janones (Rede-MG) para anunciar a primeira leva de ministros de seu quarto mandato. Segundo fontes do governo, a expectativa é que até dez nomes sejam apresentados durante a transmissão",
+"hora": "12/12 00:12",
+"outros": []
+},
 {
 "id": 779,
 "nota": 7,
