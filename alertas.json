@@ -1,16 +1,6 @@
 {
-"atualizado": "12/12 13:19",
+"atualizado": "12/12 13:22",
 "alertas": [
-{
-"id": 840,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Em live, Lula fala em 'reforma política' e 'reforma do Judiciário' e diz que fará vídeos diários de celular",
-"link": "https://g1.globo.com/politica/noticia/2026/12/12/lula-live-sabado-anuncio-ministros.ghtml",
-"sub": "Manchete atualizada (antes: “Em live, Lula fala em 'reforma política' e 'reforma do Judiciário' e adia anúncio de novos ministros”). Lula faz transmissão ao vivo ao lado de Janones Reprodução/Youtube O presidente Luiz Inácio Lula da Silva afirmou neste sábado (12), em transmissão nas redes sociais, ",
-"hora": "12/12 13:19",
-"outros": []
-},
 {
 "id": 842,
 "nota": 8,
@@ -205,6 +195,11 @@
 "f": "Veja",
 "t": "Lula revela quando vai enviar projeto sobre supersalários ao Congresso",
 "l": "https://veja.abril.com.br/politica/lula-revela-quando-vai-enviar-projeto-sobre-supersalarios-ao-congresso/"
+},
+{
+"f": "G1",
+"t": "Em live, Lula fala em reforma política e do Judiciário e diz que enviará projeto contra supersalários",
+"l": "https://g1.globo.com/politica/noticia/2026/12/12/lula-live-sabado-anuncio-ministros.ghtml"
 }
 ]
 },
