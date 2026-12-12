@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 06:49",
+"atualizado": "12/12 06:54",
 "alertas": [
+{
+"id": 792,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Lula deve anunciar 10 ministros em live com Janones",
+"link": "https://www.poder360.com.br/poder-governo/lula-deve-anunciar-10-ministros-em-live-com-janones/",
+"sub": "Presidente realiza live ao lado de Janones; chefe do Executivo já anunciou Trabuco e Alckmin para seu próximo governo",
+"hora": "12/12 06:52",
+"outros": []
+},
 {
 "id": 791,
 "nota": 7,
@@ -4244,16 +4254,6 @@
 "link": "https://g1.globo.com/politica/noticia/2026/12/10/pec-do-ajuste-fiscal-preve-fundo-que-funciona-como-super-ministerio-e-pode-receber-ate-r-20-bi-em-2027.ghtml",
 "sub": "A proposta de emenda à Constituição (PEC) do ajuste fiscal, que começou a ser analisada no Senado na quarta-feira (9), cria o Fundo de Investimentos Estruturantes, que pode receber até cerca de R$ 20 bilhões em 2027, segundo cálculo com base em estimativas do próprio governo. Com recursos para inves",
 "hora": "10/12 07:24",
-"outros": []
-},
-{
-"id": 321,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Camilo recua em proposta da PEC do ajuste fiscal que alteraria escala 5x2",
-"link": "https://economia.uol.com.br/noticias/redacao/2026/12/10/camilo-recua-em-proposta-da-pec-do-ajuste-fiscal-que-alterararia-escala-5x2.ghtm",
-"sub": "O senador Camilo Santana (PT-CE), relator da PEC (Proposta de Emenda à Constituição) do ajuste fiscal, voltou atrás e avisou que vai retirar do seu texto no parecer o trecho que alteraria a recém-aprovada emenda constitucional que acabou com a escala de trabalho 6x1.",
-"hora": "10/12 06:49",
 "outros": []
 }
 ]
