@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 21:35",
+"atualizado": "11/12 21:39",
 "alertas": [
 {
 "id": 774,
@@ -19,7 +19,13 @@
 "link": "https://valor.globo.com/politica/noticia/2026/12/11/fachin-diz-que-stf-poder-deliberar-sobre-a-volta-do-financiamento-empresarial-de-campanhas-aprovado-pelo-congresso.ghtml",
 "sub": "Manchete atualizada (antes: “Fachin diz que STF poderá deliberar sobre a volta do financiamento empresarial de campanhas, aprovado pelo Congresso”). O presidente do Supremo Tribunal Federal (STF), Edson Fachin, disse nesta sexta-feira (11) que a Corte poderá deliberar sobre a volta do financiamento ",
 "hora": "11/12 21:10",
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "STF vai dar palavra final sobre financiamento privado de campanhas",
+"l": "https://www.cnnbrasil.com.br/politica/stf-vai-dar-palavra-final-sobre-financiamento-privado-de-campanhas/"
+}
+]
 },
 {
 "id": 771,
@@ -4929,16 +4935,6 @@
 "link": "https://oglobo.globo.com/economia/fabio-graner/post/2026/12/parecer-decepciona-no-corte-de-emendas-mas-avanca-em-controle-geral-de-gastos-para-todos-poderes-e-na-limitacao-gastos-com-pessoal.ghtml",
 "sub": "O parecer sobre a proposta de emenda constitucional de ajuste fiscal decepciona ao limitar a 10% o corte de emendas parlamentares, uma redução de R$5,7 bilhões nesse gasto, um terço da proposta original do governo. O parecer do senador Camilo Santana, porém, tem alguns avanços fiscais, como a extens",
 "hora": "09/12 21:35",
-"outros": []
-},
-{
-"id": 225,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Cigarro eletrônico: relator retira autorização para venda no Brasil, mas mantém brecha para futura regulamentação",
-"link": "https://valor.globo.com/politica/noticia/2026/12/09/cigarro-eletronico-relator-retira-autorizacao-para-venda-no-brasil-mas-mantem-brecha-para-futura-regulamentacao.ghtml",
-"sub": "Após a inclusão no projeto de lei (PL) que integra o pacote fiscal do governo de um dispositivo que prevê a regulamentação dos cigarros eletrônicos com a tributação pelo Imposto Seletivo (IS), o relator da proposta, deputado Cláudio Cajado (PP-BA) mudou versões e o assunto foi alvo de vaivém em dife",
-"hora": "09/12 21:33",
 "outros": []
 }
 ]
