@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 17:08",
+"atualizado": "12/12 17:10",
 "alertas": [
+{
+"id": 856,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula quer conversar com aliados que deixarão vagas antes de anunciar trocas",
+"link": "https://www.cnnbrasil.com.br/blogs/taina-falcao/politica/lula-quer-conversar-com-aliados-que-deixarao-vagas-antes-de-anunciar-trocas/",
+"sub": "Lula articula trocas ministeriais e define conversas com aliados antes de novos anúncios.",
+"hora": "12/12 17:10",
+"outros": []
+},
 {
 "id": 855,
 "nota": 7,
@@ -430,7 +440,13 @@
 "link": "https://www.poder360.com.br/poder-economia/salario-minimo-em-2027-deve-ser-de-r-1-743-entenda-o-calculo/",
 "sub": "Valor fica acima dos R$ 1.741 previstos no PLOA (Projeto de Lei Orçamentária Anual), encaminhado ao Congresso em agosto",
 "hora": "12/12 11:54",
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Salário mínimo deve chegar a R$ 1.743 em 2027; entenda o cálculo",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/salario-minimo-deve-chegar-a-r-1-743-em-2027-entenda-o-calculo/"
+}
+]
 },
 {
 "id": 821,
