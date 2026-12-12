@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 16:06",
+"atualizado": "12/12 16:13",
 "alertas": [
+{
+"id": 852,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lira sonda base de Lula sobre apoio a Tereza Cristina na eleição do Senado",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/lira-sonda-base-de-lula-sobre-apoio-a-tereza-cristina-na-eleicao-do-senado.htm",
+"sub": "Arthur Lira (PP-AL) tem sondado a base do governo Lula no Senado sobre um eventual apoio à candidatura de Tereza Cristina (PP-MS) à Presidência da Casa. Os alvos são parlamentares que mantêm uma relação mais distante com Davi Alcolumbre (União-AP) e o consideram pouco confiável.",
+"hora": "12/12 16:09",
+"outros": []
+},
 {
 "id": 851,
 "nota": 7,
@@ -3608,16 +3618,6 @@
 "link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/pt-de-minas-tambem-quer-um-ministerio.ghtml",
 "sub": "O PT de Minas, que entregou uma virada a Lula nas últimas eleições, também quer uma vaga na composição do ministério. Ganha força o nome do deputado federal Reginaldo Lopes, coautor da PEC que acaba com a escala 6x1. Ele deve ir para a Secom.",
 "hora": "10/12 16:14",
-"outros": []
-},
-{
-"id": 462,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Adiar reforma tributária custaria R$ 65,5 bi, diz Receita",
-"link": "https://www.poder360.com.br/poder-economia/adiar-reforma-tributaria-custaria-r-655-bi-diz-receita/",
-"sub": "Confederações empresariais pediram ao STF prazo de 90 dias depois da fixação de alíquota para iniciar cobrança da CBS",
-"hora": "10/12 16:10",
 "outros": []
 },
 {
