@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 23:33",
+"atualizado": "11/12 23:42",
 "alertas": [
 {
 "id": 777,
@@ -126,7 +126,13 @@
 "link": "https://valor.globo.com/politica/noticia/2026/12/11/flavio-se-reune-com-valdemar-nos-eua-e-cobra-mais-protagonismo-da-ala-bolsonarista-no-comando-do-pl.ghtml",
 "sub": "O presidente nacional do Partido Liberal (PL), Valdemar Costa Neto, se reuniu, nesta sexta-feira (11), nos Estados Unidos, com o senador Flávio Bolsonaro (PL-RJ) e o ex-deputado federal Eduardo Bolsonaro. O encontro ocorreu em meio a uma crise interna na sigla, marcada por divergências entre a famíl",
 "hora": "11/12 20:29",
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Flávio e Eduardo Bolsonaro encontram Valdemar nos EUA e pedem comando de órgão do PL",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/flavio-e-eduardo-bolsonaro-encontram-valdemar-nos-eua-e-pedem-comando-de-orgao-do-pl.shtml"
+}
+]
 },
 {
 "id": 765,
@@ -4630,16 +4636,6 @@
 "link": "https://g1.globo.com/politica/noticia/2026/12/09/camara-rejeita-legalizacao-de-cigarros-eletronicos-apos-resistencia-de-partidos.ghtml",
 "sub": "Câmara aprova texto-base de projeto de ajuste fiscal O plenário da Câmara dos Deputados rejeitou o trecho do projeto de taxação das big techs que liberava os cigarros eletrônicos e vapes no Brasil. Com isso, o governo perde até R$ 13,7 bilhões de arrecadação em 2027. Em 4 anos, R$ 58 bilhões. O rela",
 "hora": "09/12 23:41",
-"outros": []
-},
-{
-"id": 262,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Saiba como cada deputado votou no PL do pacote fiscal",
-"link": "https://www.poder360.com.br/poder-congresso/saiba-como-cada-deputado-votou-no-pl-do-pacote-fiscal/",
-"sub": "Relatório de Cláudio Cajado tributa títulos hoje isentos e cria regras sanitárias para vapes; segue para o Senado",
-"hora": "09/12 23:40",
 "outros": []
 }
 ]
