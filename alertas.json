@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 01:11",
+"atualizado": "12/12 01:14",
 "alertas": [
 {
 "id": 780,
@@ -4359,16 +4359,6 @@
 "outros": []
 },
 {
-"id": 275,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "Congresso deve concluir hoje votação da segunda etapa do ajuste fiscal",
-"link": "https://www.cnnbrasil.com.br/politica/congresso-deve-concluir-hoje-votacao-da-segunda-etapa-do-ajuste-fiscal/",
-"sub": "Adiamento da votação da PEC do ajuste no Senado com mudanças no corte de emendas e escala 6x1.",
-"hora": "10/12 03:56",
-"outros": []
-},
-{
 "id": 296,
 "nota": 7,
 "fonte": "Poder360",
@@ -4539,16 +4529,6 @@
 "outros": []
 },
 {
-"id": 277,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Após impasse sobre destaques, Senado adia para hoje votação da PEC fiscal",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/09/senado-discute-proposta-pec-do-ajuste-fiscal-apos-acordo-que-reduz-corte-de-emendas.ghtml",
-"sub": "Manchete atualizada (antes: “Senado discute proposta PEC do ajuste fiscal, após acordo que reduz corte de emendas”). Após um dia de intensa articulação entre integrantes do governo federal e líderes no Congresso, o Senado adiou a votação da proposta de emenda à Constituição (PEC) que limita a menos ",
-"hora": "10/12 01:12",
-"outros": []
-},
-{
 "id": 278,
 "nota": 8,
 "fonte": "UOL",
@@ -4556,26 +4536,6 @@
 "link": "https://economia.uol.com.br/noticias/redacao/2026/12/10/senado-pec-ajuste-fiscal.htm",
 "sub": "Senado Federal adiou na madrugada desta quinta-feira (10) a votação da PEC do Ajuste Fiscal após mais de quatro horas de debate em plenário. O recuo ocorreu diante de uma crise aberta entre a própri...",
 "hora": "10/12 01:12",
-"outros": []
-},
-{
-"id": 276,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Senado adia votação da PEC do ajuste fiscal do governo Lula para 5ª",
-"link": "https://www.metropoles.com/brasil/senado-pec-do-ajuste-fiscal-do-governo-lula",
-"sub": "Adiamento ocorreu após divergências sobre mudanças feitas pelo relator no parecer. Alcolumbre marcou nova sessão para as 10h",
-"hora": "10/12 01:10",
-"outros": []
-},
-{
-"id": 274,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Ajuste fiscal: Senado adia votação da PEC que prevê limite menor para crescimento das despesas",
-"link": "https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-senado-adia-votacao-da-pec-que-preve-limite-menor-para-crescimento-das-despesas.ghtml",
-"sub": "O Senado adiou para a manhã desta quinta-feira (10) a votação da Proposta de Emenda à Constituição (PEC) que compõe o novo pacote fiscal do governo, com ações de contenção de gastos. O principal instrumento da PEC é um novo limite para o crescimento das despesas, de 1,8% ao ano, além da inflação, ca",
-"hora": "10/12 01:06",
 "outros": []
 }
 ]
