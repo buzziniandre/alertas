@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 22:30",
+"atualizado": "11/12 22:32",
 "alertas": [
 {
 "id": 774,
@@ -4758,16 +4758,6 @@
 "outros": []
 },
 {
-"id": 243,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Câmara aprova texto-base de projeto do pacote fiscal que taxa big techs",
-"link": "https://veja.abril.com.br/economia/camara-aprova-texto-base-de-projeto-do-pacote-fiscal-que-taxa-big-techs/",
-"sub": "Proposta passou com 361 votos a favor e 122 contra. Relator tirou do texto taxação do agro",
-"hora": "09/12 22:29",
-"outros": []
-},
-{
 "id": 253,
 "nota": 7,
 "fonte": "Estadão",
@@ -4775,16 +4765,6 @@
 "link": "https://www.estadao.com.br/economia/camara-aprova-texto-base-de-projeto-que-tributa-bancos-e-big-techs-e-cobra-ir-de-lci-e-lca/",
 "sub": "Aprovação na Câmara de projeto com tributação de bancos e big techs no pacote fiscal.",
 "hora": "09/12 22:21",
-"outros": []
-},
-{
-"id": 242,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "PEC do corte de gastos retoma financiamento privado de campanhas",
-"link": "https://cbn.globo.com/politica/noticia/2026/12/09/pec-do-corte-de-gastos-retoma-financiamento-privado-de-campanhas.ghtml",
-"sub": "O parecer do senador Camilo Santana (PT-CE) à PEC do corte de gastos modificou o texto do governo e incorporou a possibilidade da retomada do financiamento privado de campanhas por empresas. As doações empresariais estão proibidas desde 2015. O texto está em votação no Senado. No parecer, o relator",
-"hora": "09/12 22:06",
 "outros": []
 }
 ]
