@@ -1,6 +1,52 @@
 {
-"atualizado": "12/12 12:01",
+"atualizado": "12/12 12:03",
 "alertas": [
+{
+"id": 825,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Lula anuncia leva de ministros para novo mandato; acompanhe ao vivo",
+"link": "https://www.estadao.com.br/politica/lula-anuncia-ministros-para-novo-mandato/",
+"sub": "Manchete atualizada (antes: “Lula faz live com Janones e deve divulgar leva de ministros para o novo governo; acompanhe ao vivo”).",
+"hora": "12/12 12:03",
+"outros": []
+},
+{
+"id": 826,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Lula diz que enviará projeto ao Congresso contra supersalários na segunda",
+"link": "https://www.metropoles.com/brasil/lula-diz-que-enviara-projeto-ao-congresso-contra-supersalarios-na-segunda",
+"sub": "Lula anuncia envio de projeto contra supersalários ao Congresso na próxima segunda-feira.",
+"hora": "12/12 12:03",
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Lula diz que enviará projeto sobre supersalários na segunda-feira (14)",
+"l": "https://www.cnnbrasil.com.br/politica/lula-diz-que-enviara-projeto-sobre-supersalarios-na-segunda-feira-14/"
+}
+]
+},
+{
+"id": 824,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "“Não aceitaremos retrocesso”, diz Luiz Marinho sobre fim da 6 X 1",
+"link": "https://www.poder360.com.br/poder-economia/nao-aceitaremos-retrocesso-diz-luiz-marinho-sobre-fim-da-6-x-1/",
+"sub": "Ministro do Trabalho afirma que, se necessário, haverá mobilização da sociedade; fala vem após pedido da PGR para adiamento",
+"hora": "12/12 12:01",
+"outros": []
+},
+{
+"id": 823,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Taxação das big techs pode encarecer delivery e não alcança assinatura de serviços de IA e nuvem",
+"link": "https://c-level.folha.uol.com.br/negocios/2026/12/taxacao-das-big-techs-pode-encarecer-delivery-e-nao-alcanca-assinatura-de-servicos-de-ia-e-nuvem.shtml",
+"sub": "Compras em marketplaces e pedidos de comida e corridas por aplicativo podem ficar mais caros com a taxação das big techs aprovada pelo Congresso na quinta-feira (10). Leia mais (12/12/2026 - 12h00)",
+"hora": "12/12 12:00",
+"outros": []
+},
 {
 "id": 822,
 "nota": 7,
@@ -22,6 +68,16 @@
 "outros": []
 },
 {
+"id": 805,
+"nota": 9,
+"fonte": "G1",
+"titulo": "Lula faz transmissão ao vivo ao lado de Janones; expectativa é de anúncio de novos ministros",
+"link": "https://g1.globo.com/politica/noticia/2026/12/12/lula-live-sabado-anuncio-ministros.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva abriu uma transmissão ao vivo nas redes sociais, neste sábado (12). A expectativa, anunciada pelo próprio governo, é de que Lula confirme mais nomes de ministros para o quarto mandato. Lula iniciou a transmissão usando óculos escuros, ainda em recuperação do pr",
+"hora": "12/12 11:38",
+"outros": []
+},
+{
 "id": 810,
 "nota": 7,
 "fonte": "Veja",
@@ -30,22 +86,6 @@
 "sub": "Manchete atualizada (antes: “Ministro defende que STF mantenha implementação da escala 5×2 após manifestação do PGR”). Procuradoria-Geral da República fez pedido ao Supremo com a justificativa de que há 'dificuldade concreta' para que as empresas se organizem",
 "hora": "12/12 11:27",
 "outros": []
-},
-{
-"id": 805,
-"nota": 9,
-"fonte": "Estadão",
-"titulo": "Lula anuncia leva de ministros para novo mandato; acompanhe ao vivo",
-"link": "https://www.estadao.com.br/politica/lula-anuncia-ministros-para-novo-mandato/",
-"sub": "Lula inicia anúncio oficial de nova leva de ministros para o quarto mandato.",
-"hora": "12/12 11:01",
-"outros": [
-{
-"f": "G1",
-"t": "Lula faz transmissão ao vivo ao lado de Janones; expectativa é de anúncio de novos ministros",
-"l": "https://g1.globo.com/politica/noticia/2026/12/12/lula-live-sabado-anuncio-ministros.ghtml"
-}
-]
 },
 {
 "id": 802,
@@ -3848,26 +3888,6 @@
 "link": "https://www.metropoles.com/brasil/apos-retirada-de-jabuti-do-petroleo-pl-votara-a-favor-da-pec-do-ajuste",
 "sub": "Manchete atualizada (antes: “Após retirada de \"jabuti\" do petróleo, PL votará a favor da PEC do ajuste”). Rogério Marinho confirmou apoio da bancada após Camilo Santana sinalizar a retirada de dispositivo sobre receitas do petróleo",
 "hora": "10/12 12:06",
-"outros": []
-},
-{
-"id": 381,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Relator anuncia ajustes na PEC do ajuste fiscal",
-"link": "https://g1.globo.com/politica/noticia/2026/12/10/relator-anuncia-ajustes-na-pec-do-ajuste-fiscal.ghtml",
-"sub": "Relator anuncia ajustes na PEC do ajuste fiscal, alterando escopo do pacote.",
-"hora": "10/12 11:57",
-"outros": []
-},
-{
-"id": 380,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "PEC do ajuste fiscal: relator muda texto e exclui 'jabuti' que permitia manobra com recursos do petróleo",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/pec-do-ajuste-fiscal-novo-texto.ghtml",
-"sub": "O Senado retomou nesta quinta-feira a votação da proposta de emenda à Constituição (PEC) do ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva (PT), após uma sessão que se estendeu até a madrugada e terminou sem acordo entre os parlamentares. Para destravar a análise da matéria, o rela",
-"hora": "10/12 11:53",
 "outros": []
 }
 ]
