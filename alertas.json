@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 05:33",
+"atualizado": "12/12 05:49",
 "alertas": [
 {
 "id": 786,
@@ -28,6 +28,16 @@
 "titulo": "Emenda de cotado para Turismo pavimentou área onde família constrói resort",
 "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/emenda-de-cotado-para-turismo-asfaltou-regiao-onde-familia-constroi-resort.htm",
 "sub": "rincipal cotado para assumir o Ministério do Turismo, o deputado federal Moses Rodrigues (União-CE) enviou R$ 1,6 milhão em emendas para melhorias de urbanismo no entorno do imóvel em que sua família...",
+"hora": "12/12 05:30",
+"outros": []
+},
+{
+"id": 789,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "STF suspende 81 julgamentos por empate enquanto Lula não indica novo ministro",
+"link": "https://www.estadao.com.br/politica/coluna-do-estadao/stf-suspende-81-julgamentos-por-empate-enquanto-lula-nao-indica-novo-ministro/",
+"sub": "STF suspende julgamentos por empate devido à falta de indicação de novo ministro por Lula.",
 "hora": "12/12 05:30",
 "outros": []
 },
@@ -4284,16 +4294,6 @@
 "link": "https://platobr.com.br/lula-centraliza-escolhas-e-manda-recados-aos-pidoes-de-cargos",
 "sub": "Lula sinalizou aos mais próximos que pretende definir toda a Esplanada antes da posse, em 5 de janeiro de 2027. As confirmações de nomes devem ser aceleradas nos próximos dias.",
 "hora": "10/12 06:00",
-"outros": []
-},
-{
-"id": 314,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Cotados para ministérios de Lula pedem que aliados evitem ‘forçar a barra’ na defesa de seus nomes",
-"link": "https://www.estadao.com.br/politica/coluna-do-estadao/cotados-para-ministerios-de-lula-pedem-que-aliados-evitem-forcar-a-barra-na-defesa-de-seus-nomes/",
-"sub": "Bastidor da montagem do ministério de Lula com orientação para aliados sobre a disputa por pastas.",
-"hora": "10/12 05:30",
 "outros": []
 }
 ]
