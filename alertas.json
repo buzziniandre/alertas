@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 13:39",
+"atualizado": "12/12 13:42",
 "alertas": [
+{
+"id": 845,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Lula adia anúncio de ministros para depois da viagem ao G-20; acompanhe ao vivo",
+"link": "https://www.estadao.com.br/politica/lula-anuncia-ministros-para-novo-mandato/",
+"sub": "Manchete atualizada (antes: “Lula adia anúncios de ministros e diz que só confirmará nomes após retornar de viagem aos EUA”).",
+"hora": "12/12 13:41",
+"outros": []
+},
 {
 "id": 844,
 "nota": 8,
@@ -14,11 +24,6 @@
 "f": "UOL",
 "t": "Lula adia anúncio de ministros e promete afastar acusados por corrupção",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/lula-adia-anuncio-de-ministros-e-promete-afastar-acusados-por-corrupcao.ghtm"
-},
-{
-"f": "Estadão",
-"t": "Lula adia anúncio de ministros para depois da viagem ao G-20; acompanhe ao vivo",
-"l": "https://www.estadao.com.br/politica/lula-anuncia-ministros-para-novo-mandato/"
 }
 ]
 },
