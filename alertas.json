@@ -1,5 +1,5 @@
 {
-"atualizado": "11/12 21:19",
+"atualizado": "11/12 21:22",
 "alertas": [
 {
 "id": 773,
@@ -4945,16 +4945,6 @@
 "outros": []
 },
 {
-"id": 217,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "PEC corta só 10% de emendas, mantém teto do gasto em 1,8% e volta com doação privada a campanhas",
-"link": "https://www.estadao.com.br/economia/pec-do-ajuste-fiscal-vai-cortar-so-10-de-emendas-e-manter-teto-de-alta-do-gasto-em-18-ao-ano/",
-"sub": "Manchete atualizada (antes: “PEC do ajuste fiscal vai cortar só 10% de emendas e manter teto de alta do gasto em 1,8% ao ano”).",
-"hora": "09/12 21:22",
-"outros": []
-},
-{
 "id": 222,
 "nota": 8,
 "fonte": "O Globo",
@@ -4992,26 +4982,6 @@
 "link": "https://mais.uol.com.br/v/17432604",
 "sub": "lenário do Senado aprovou o calendário especial de tramitação da PEC do ajuste fiscal, enviada pelo governo ao Congresso, por 52 votos a favor e 23, contra.#canaluol #uol #política #noticias #senado ...",
 "hora": "09/12 21:20",
-"outros": []
-},
-{
-"id": 218,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Lula convida Marcelo Freixo para comandar Direitos Humanos",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/09/lula-freixo-ministerio-direitos-humanos.ghtm",
-"sub": "O presidente Lula (PT) convidou o deputado eleito Marcelo Freixo (PT-RJ) para assumir o ministério dos Direitos Humanos.",
-"hora": "09/12 21:19",
-"outros": []
-},
-{
-"id": 216,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "PEC do ajuste retoma financiamento privado de campanhas para compensar corte em fundo eleitoral",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/pec-do-ajuste-retoma-financiamento-privado-de-campanhas-para-compensar-corte-em-fundo-eleitoral.shtml",
-"sub": "A PEC (proposta de emenda à Constituição) de ajuste fiscal proposta pelo governo Lula (PT) propõe a retomada do financiamento privado de campanhas quando houver crescimento da dívida pública e, consequentemente, corte no fundo eleitoral. Leia mais (12/09/2026 - 21h17)",
-"hora": "09/12 21:17",
 "outros": []
 }
 ]
