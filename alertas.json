@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 13:01",
+"atualizado": "12/12 13:03",
 "alertas": [
 {
 "id": 833,
@@ -82,18 +82,13 @@
 "f": "SBT News",
 "t": "Lula diz que anunciará ministros após voltar de viagem aos EUA",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/lula-diz-que-anunciara-ministros-apos-voltar-de-viagem-aos-eua"
-}
-]
 },
 {
-"id": 829,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Lula faz live com Janones e deve divulgar leva de ministros para o novo governo; acompanhe ao vivo",
-"link": "https://www.estadao.com.br/politica/lula-anuncia-ministros-para-novo-mandato/",
-"sub": "Manchete atualizada (antes: “Lula anuncia leva de ministros para novo mandato; acompanhe ao vivo”).",
-"hora": "12/12 12:10",
-"outros": []
+"f": "Estadão",
+"t": "Lula faz live com Janones e deve divulgar leva de ministros para o novo governo; acompanhe ao vivo",
+"l": "https://www.estadao.com.br/politica/lula-anuncia-ministros-para-novo-mandato/"
+}
+]
 },
 {
 "id": 827,
