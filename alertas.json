@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 01:25",
+"atualizado": "12/12 01:40",
 "alertas": [
 {
 "id": 780,
@@ -4469,16 +4469,6 @@
 "outros": []
 },
 {
-"id": 284,
-"nota": 7,
-"fonte": "PlatôBR",
-"titulo": "Senado vira a madrugada, não fecha acordo e adia votação da PEC do ajuste fiscal",
-"link": "https://platobr.com.br/senado-vira-a-madrugada-nao-fecha-acordo-e-adia-votacao-da-pec-do-ajuste-fiscal",
-"sub": "O Senado adiou para quinta-feira, 10, a votação da PEC (Proposta de Emenda à Constituição) que integra o novo pacote de ajuste fiscal do governo Lula (PT). O adiamento ocorreu em razão do avançar da sessão, que já durava há mais de sete horas, passando a madrugada e da falta de consenso entre senado",
-"hora": "10/12 01:39",
-"outros": []
-},
-{
 "id": 286,
 "nota": 8,
 "fonte": "Estadão",
@@ -4486,16 +4476,6 @@
 "link": "https://www.estadao.com.br/economia/relator-tira-uso-de-fundeb-para-transporte-e-alimentacao-e-votacao-da-pec-do-ajuste-e-adiada/",
 "sub": "Relator retira Fundeb de texto da PEC fiscal e votação é adiada, mantendo impasse no Senado.",
 "hora": "10/12 01:35",
-"outros": []
-},
-{
-"id": 283,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Alcolumbre cancela sessão do Congresso desta quinta para dar lugar à votação da PEC do ajuste fiscal",
-"link": "https://valor.globo.com/politica/noticia/2026/12/10/alcolumbre-cancela-sessao-do-congresso-desta-quinta-para-dar-lugar-a-votacao-da-pec-do-ajuste-fiscal.ghtml",
-"sub": "O presidente do Senado, Davi Alcolumbre (União-AP), adiou para a manhã desta quinta-feira (10) a deliberação do texto-base e dos destaques da proposta de emenda à Constituição (PEC) que promove um novo ajuste fiscal. A postergação da discussão aconteceu após uma falta de acordo entre os senadores. O",
-"hora": "10/12 01:34",
 "outros": []
 }
 ]
