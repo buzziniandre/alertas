@@ -1,21 +1,25 @@
 {
-"atualizado": "12/12 12:05",
+"atualizado": "12/12 12:08",
 "alertas": [
 {
-"id": 827,
+"id": 828,
 "nota": 8,
 "fonte": "Estadão",
 "titulo": "Lula anuncia leva de ministros para novo mandato; acompanhe ao vivo",
 "link": "https://www.estadao.com.br/politica/lula-anuncia-ministros-para-novo-mandato/",
 "sub": "Manchete atualizada (antes: “Lula faz live com Janones e deve divulgar leva de ministros para o novo governo; acompanhe ao vivo”).",
-"hora": "12/12 12:05",
-"outros": [
+"hora": "12/12 12:08",
+"outros": []
+},
 {
-"f": "G1",
-"t": "Ao lado de Janones, Lula diz que fará vídeos diários de celular no novo mandato",
-"l": "https://g1.globo.com/politica/noticia/2026/12/12/lula-live-sabado-anuncio-ministros.ghtml"
-}
-]
+"id": 827,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Ao lado de Janones, Lula diz que fará vídeos diários de celular no novo mandato",
+"link": "https://g1.globo.com/politica/noticia/2026/12/12/lula-live-sabado-anuncio-ministros.ghtml",
+"sub": "Manchete atualizada (antes: “Lula faz transmissão ao vivo ao lado de Janones; expectativa é de anúncio de novos ministros”). Lula faz transmissão ao vivo ao lado de Janones Reprodução/Youtube O presidente Luiz Inácio Lula da Silva abriu uma transmissão ao vivo nas redes sociais, neste sábado (12). A",
+"hora": "12/12 12:05",
+"outros": []
 },
 {
 "id": 824,
@@ -45,6 +49,11 @@
 "f": "CNN Brasil",
 "t": "Lula diz que enviará projeto sobre supersalários na segunda-feira (14)",
 "l": "https://www.cnnbrasil.com.br/politica/lula-diz-que-enviara-projeto-sobre-supersalarios-na-segunda-feira-14/"
+},
+{
+"f": "G1",
+"t": "Lula fala em 'reforma política' e 'reforma do Judiciário' e diz que enviará projeto contra supersalários",
+"l": "https://g1.globo.com/politica/noticia/2026/12/12/lula-fala-em-reforma-politica-e-reforma-do-judiciario-e-diz-que-enviara-projeto-contra-supersalarios.ghtml"
 }
 ]
 },
@@ -3879,16 +3888,6 @@
 "link": "https://oglobo.globo.com/politica/noticia/2026/12/10/lula-chama-paulo-pimenta-para-reuniao-no-alvorada-e-deputado-se-aproxima-de-assumir-ministerio-da-previdencia.ghtml",
 "sub": "O presidente Luiz Inácio Lula da Silva chamou o deputado federal Paulo Pimenta (PT-RS) para uma reunião no Palácio da Alvorada nesta quinta-feira, em um movimento que aproxima o parlamentar do comando do Ministério da Previdência Social. Pimenta é cotado para substituir Wolney Queiroz (PDT) à frente",
 "hora": "10/12 12:08",
-"outros": []
-},
-{
-"id": 383,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "PEC do ajuste fiscal: PL votará a favor após retirada de jabuti do petróleo",
-"link": "https://www.metropoles.com/brasil/apos-retirada-de-jabuti-do-petroleo-pl-votara-a-favor-da-pec-do-ajuste",
-"sub": "Manchete atualizada (antes: “Após retirada de \"jabuti\" do petróleo, PL votará a favor da PEC do ajuste”). Rogério Marinho confirmou apoio da bancada após Camilo Santana sinalizar a retirada de dispositivo sobre receitas do petróleo",
-"hora": "10/12 12:06",
 "outros": []
 }
 ]
