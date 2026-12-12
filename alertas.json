@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 15:28",
+"atualizado": "12/12 15:30",
 "alertas": [
+{
+"id": 849,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Lula teria convidado Domingos Neto para o Ministério da Agricultura",
+"link": "https://valor.globo.com/agronegocios/noticia/2026/12/12/lula-teria-convidado-domingos-neto-para-o-ministerio-da-agricultura.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva teria convidado o deputado federal Domingos Neto (PSD-CE) para assumir o comando do Ministério da Agricultura e Pecuária a partir de janeiro. A informação foi divulgada pelo Broadcast Agro/Estadão. Até o momento, porém, não houve confirmação pública do convite.",
+"hora": "12/12 15:22",
+"outros": []
+},
 {
 "id": 848,
 "nota": 7,
