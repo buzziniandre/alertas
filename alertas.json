@@ -1,14 +1,14 @@
 {
-"atualizado": "12/12 11:34",
+"atualizado": "12/12 11:36",
 "alertas": [
 {
-"id": 819,
-"nota": 8,
+"id": 820,
+"nota": 7,
 "fonte": "Folha",
 "titulo": "Cotado para Justiça, advogado critica tentativa de ministros do STF de interferir em escolha de Lula",
 "link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/cotado-para-justica-advogado-critica-tentativa-de-ministros-do-stf-de-interferir-em-escolha-de-lula.shtml",
 "sub": "Manchete atualizada (antes: “Cotado para Justiça, advogado diz que veto de ministros do STF a escolha de Lula seria 'indignidade'”).",
-"hora": "12/12 11:34",
+"hora": "12/12 11:36",
 "outros": []
 },
 {
@@ -3902,16 +3902,6 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/10/senado-retoma-votacao-da-pec-do-ajuste-fiscal-apos-impasse-sobre-mudancas-no-texto-e-destinacao-de-recursos.ghtml",
 "sub": "O Senado retomou nesta quinta-feira a votação da proposta de emenda à Constituição (PEC) do ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva (PT), após uma sessão que se estendeu até a madrugada e terminou sem acordo entre os parlamentares. Para destravar a análise da matéria, o rela",
 "hora": "10/12 11:35",
-"outros": []
-},
-{
-"id": 371,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Camilo Santana deve retirar da PEC \"jabuti fiscal\" com recursos do petróleo",
-"link": "https://www.metropoles.com/brasil/camilo-santana-deve-retirar-da-pec-jabuti-fiscal-com-recursos-do-petroleo",
-"sub": "Com a decisão de Santana de suprimir definitivamente o dispositivo, o governo tenta destravar a tramitação da PEC no Senado",
-"hora": "10/12 11:33",
 "outros": []
 },
 {
