@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 23:35",
+"atualizado": "12/12 23:37",
 "alertas": [
 {
 "id": 864,
@@ -2852,16 +2852,6 @@
 "outros": []
 },
 {
-"id": 566,
-"nota": 9,
-"fonte": "SBT News",
-"titulo": "Ajuste fiscal: Câmara aprova texto-base da PEC do limite de gastos",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/camara-aprova-ajuste-fiscal-com-novo-limite-para-gastos-do-governo",
-"sub": "Manchete atualizada (antes: “Câmara aprova ajuste fiscal com novo limite para gastos do governo”). PEC limita a alta anual dos gastos a 1,8% acima da inflação se a dívida crescer mais que a economia; restrição a repasses a estados e municípios foi retirada",
-"hora": "10/12 23:51",
-"outros": []
-},
-{
 "id": 571,
 "nota": 8,
 "fonte": "O Globo",
@@ -2889,26 +2879,6 @@
 "link": "https://valor.globo.com/politica/noticia/2026/12/10/por-356-votos-a-favor-e-116-contra-cmara-aprova-em-primeiro-turno-pec-do-ajuste-fiscal.ghtml",
 "sub": "A Câmara dos Deputados aprovou em primeiro turno, na noite desta quinta-feira (10), a proposta de emenda à Constituição (PEC) que contempla a segunda etapa do ajuste fiscal proposto pelo governo federal. Foram 356 votos a favor e 116 contra. Mais cedo, os senadores aprovaram a matéria por 66 votos a",
 "hora": "10/12 23:38",
-"outros": []
-},
-{
-"id": 567,
-"nota": 9,
-"fonte": "Metrópoles",
-"titulo": "Câmara aprova PEC do ajuste fiscal de Lula em primeiro turno",
-"link": "https://www.metropoles.com/brasil/camara-aprova-pec-do-ajuste-fiscal-de-lula-em-primeiro-turno",
-"sub": "Proposta determina corte de emendas parlamentares e de despesas públicas caso a dívida cresça; texto ainda precisa passar pelo segundo turno",
-"hora": "10/12 23:32",
-"outros": []
-},
-{
-"id": 565,
-"nota": 9,
-"fonte": "O Globo",
-"titulo": "PEC do ajuste fiscal: veja como votou cada deputado e partido",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/pec-do-ajuste-fiscal-veja-como-votou-cada-deputado-e-partido.ghtml",
-"sub": "A Câmara dos Deputados aprovou nesta quinta-feira a Proposta de Emenda à Constituição (PEC) do Ajuste Fiscal. A proposta cria gatilhos de contenção de gastos sempre que a dívida pública cresce em relação ao PIB e faz parte do pacote de ajuste fiscal do governo. A PEC foi aprovada mais cedo pelo Sena",
-"hora": "10/12 23:30",
 "outros": []
 },
 {
