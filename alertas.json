@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 23:54",
+"atualizado": "13/12 00:01",
 "alertas": [
+{
+"id": 865,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Ajuste fiscal mira concessões de benefícios sociais por decisão judicial; entenda",
+"link": "https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-mira-concessoes-de-beneficios-sociais-por-decisao-judicial-entenda.ghtml",
+"sub": "Fachada do prédio do INSS, em Brasília INSS/Divulgação Mais de um em cada cinco novos Benefícios de Prestação Continuada (BPC) concedidos em 2026 foi resultado de decisão judicial. Apesar de ainda representar uma parcela expressiva do total, a proporção de concessões por determinação da Justiça caiu",
+"hora": "13/12 00:00",
+"outros": []
+},
 {
 "id": 864,
 "nota": 7,
@@ -2849,16 +2859,6 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/11/stf-inicia-hoje-julgamento-de-sumula-contra-pautas-bomba.ghtml",
 "sub": "O Supremo Tribunal Federal (STF) inicia nesta sexta-feira o julgamento da proposta de súmula vinculante que tenta barrar as chamadas pautas-bomba — projetos que criam despesas ou reduzem receitas sem indicar de onde sairá o dinheiro. A análise será no plenário virtual: os ministros poderão registrar",
 "hora": "11/12 00:00",
-"outros": []
-},
-{
-"id": 571,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Ajuste fiscal: Câmara aprova projeto que taxa big techs e aumenta tributo de bancos",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/ajuste-fiscal-camara-aprova-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos.ghtml",
-"sub": "A Câmara aprovou, na noite desta quinta-feira, o texto-base do projeto de lei que reúne as medidas de aumento da arrecadação do novo pacote de ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva (PT). Agora, o texto segue para a sanção presidencial. A proposta prevê a criação de uma con",
-"hora": "10/12 23:50",
 "outros": []
 }
 ]
