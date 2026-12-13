@@ -1,5 +1,5 @@
 {
-"atualizado": "13/12 19:22",
+"atualizado": "13/12 19:24",
 "alertas": [
 {
 "id": 876,
@@ -1297,22 +1297,6 @@
 "sub": "Ideia do presidente é alocar nomes do partido antes de viagem para o G20, em Miami, para depois distribuir os cargos da base aliada",
 "hora": "11/12 19:27",
 "outros": []
-},
-{
-"id": 757,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Fonteles chega ao MEC com fama de gestor próximo das escolas e desafio de articular redes de ensino",
-"link": "https://www1.folha.uol.com.br/educacao/2026/12/fonteles-chega-ao-mec-com-fama-de-gestor-proximo-das-escolas-e-desafio-de-articular-redes-de-ensino.shtml",
-"sub": "A cada três meses, Rafael Fonteles ( PT ) reúne os diretores regionais de ensino do Piauí para discutir os resultados das escolas e cobrar providências. O governador preside pessoalmente os encontros e acompanha de perto a execução das políticas educacionais. Leia mais (12/11/2026 - 19h20)",
-"hora": "11/12 19:20",
-"outros": [
-{
-"f": "O Globo",
-"t": "Ida de Fonteles para o MEC abre debate sobre brecha para ‘terceiro mandato’ no Piauí e antecipa disputa no PT",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/12/ida-de-fonteles-para-o-mec-abre-debate-sobre-brecha-para-terceiro-mandato-no-piaui-e-antecipa-disputa-no-pt.ghtml"
-}
-]
 },
 {
 "id": 758,
