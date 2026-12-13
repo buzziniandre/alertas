@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 23:19",
+"atualizado": "12/12 23:26",
 "alertas": [
+{
+"id": 864,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Natal no Alvorada vira palco para Lula acenar ao centrão e ampliar base",
+"link": "https://www.cnnbrasil.com.br/politica/natal-no-alvorada-vira-palco-para-lula-acenar-ao-centrao-e-ampliar-base/",
+"sub": "Lula articula ampliação da base e acena ao centrão para composição do novo governo, impactando governabilidade fiscal.",
+"hora": "12/12 23:26",
+"outros": []
+},
 {
 "id": 862,
 "nota": 8,
