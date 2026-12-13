@@ -1,5 +1,5 @@
 {
-"atualizado": "13/12 17:27",
+"atualizado": "13/12 17:49",
 "alertas": [
 {
 "id": 876,
@@ -1546,47 +1546,6 @@
 "sub": "MDB deve chefiar três ministérios; Kassab é cotado para Cidades, Aguinaldo Ribeiro, para o Ministério do Desenvolvimento, Indústria,",
 "hora": "11/12 17:48",
 "outros": []
-},
-{
-"id": 743,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Lula recebe Kassab, cotado para ministério, e lideranças do PSD no Alvorada",
-"link": "https://www.metropoles.com/brasil/lula-recebe-kassab-cotado-para-ministerio-e-liderancas-do-psd-no-alvorada",
-"sub": "Kassab chegou acompanhado do deputado Domingos Neto, também cotado para integrar a Esplanada dos Ministérios no Lula 4",
-"hora": "11/12 17:46",
-"outros": []
-},
-{
-"id": 742,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Congresso conclui votação do pacote fiscal; veja como ficaram a PEC do corte de gastos e o projeto que aumenta impostos",
-"link": "https://g1.globo.com/politica/noticia/2026/12/11/congresso-conclui-votacao-do-pacote-fiscal-veja-como-ficaram-a-pec-do-corte-de-gastos-e-o-projeto-que-aumenta-impostos.ghtml",
-"sub": "Senado aprova PEC do Ajuste Fiscal em 2º turno Nos últimos dias, a Câmara dos Deputados e o Senado se debruçaram sobre o pacote de ajuste fiscal proposto pelo governo do presidente Luiz Inácio Lula da Silva (PT) para tentar reequilibrar as contas públicas. A equipe econômica apresentou dois textos:",
-"hora": "11/12 17:45",
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Análise: Ajuste fiscal desfigurado é vitória do fisiologismo",
-"l": "https://www.cnnbrasil.com.br/blogs/thais-heredia/politica/analise-ajuste-fiscal-desfigurado-e-vitoria-do-fisiologismo/"
-},
-{
-"f": "Poder360",
-"t": "Entenda o que muda com a emenda de ajuste fiscal de Lula",
-"l": "https://www.poder360.com.br/poder-congresso/entenda-o-que-muda-com-a-emenda-de-ajuste-fiscal-de-lula/"
-},
-{
-"f": "Estadão",
-"t": "Qual é a avaliação dos economistas sobre o pacote fiscal do governo aprovado pelo Congresso?",
-"l": "https://www.estadao.com.br/economia/avaliacao-economistas-pacote-fiscal/"
-},
-{
-"f": "Estadão",
-"t": "Alcolumbre classifica Senado como instituição científica e retira gastos da Casa do arcabouço fiscal",
-"l": "https://www.estadao.com.br/economia/alcolumbre-classifica-senado-como-instituicao-cientifica-e-retira-gastos-da-casa-do-arcabouco-fiscal/"
-}
-]
 }
 ]
 }
