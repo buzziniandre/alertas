@@ -1,6 +1,26 @@
 {
-"atualizado": "13/12 12:00",
+"atualizado": "13/12 12:02",
 "alertas": [
+{
+"id": 874,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Lobby de empresas vê volta de doações eleitorais como instrumento para ampliar influência no Congresso",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/lobby-de-empresas-ve-volta-de-doacoes-eleitorais-como-instrumento-para-ampliar-influencia-no-congresso.shtml",
+"sub": "A votação do dispositivo que libera a volta de doações de empresas para campanhas políticas mobilizou o lobby de representantes da iniciativa privada durante a tramitação do pacote fiscal no Congresso Nacional na última semana. O financiamento privado é visto por esses setores como uma forma de ampl",
+"hora": "13/12 12:00",
+"outros": []
+},
+{
+"id": 875,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Prestes a perder Previdência, PDT diz que pasta foi 'só desgaste'",
+"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/prestes-a-perder-previdencia-pdt-diz-que-pasta-foi-so-desgaste.shtml",
+"sub": "O PDT deve perder o comando do Ministério da Previdência Social no próximo governo de Luiz Inácio Lula da Silva, mas não tem se queixado disso, nem busca reverter a decisão. Leia mais (12/13/2026 - 12h00)",
+"hora": "13/12 12:00",
+"outros": []
+},
 {
 "id": 873,
 "nota": 7,
@@ -74,6 +94,11 @@
 "f": "PlatôBR",
 "t": "Congresso reabre disputa com STF sobre financiamento privado de campanhas",
 "l": "https://platobr.com.br/congresso-reabre-disputa-com-stf-sobre-financiamento-privado-de-campanhas"
+},
+{
+"f": "Folha",
+"t": "Uma segunda chance para o financiamento privado",
+"l": "https://www1.folha.uol.com.br/colunas/lara-mesquita/2026/12/uma-segunda-chance-para-o-financiamento-privado.shtml"
 }
 ]
 },
@@ -2170,16 +2195,6 @@
 "link": "https://www.poder360.com.br/poder-congresso/camara-retira-trava-e-libera-doacoes-de-empresas-a-campanhas-eleitorais/",
 "sub": "Texto mantém financiamento público de campanhas e autoriza contribuições empresariais sem teto constitucional",
 "hora": "11/12 12:02",
-"outros": []
-},
-{
-"id": 659,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Diretora do Fundo Nacional de Segurança diz que novo ministério trará mais projeção e recursos para o órgão",
-"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/diretora-do-fundo-nacional-de-seguranca-diz-que-novo-ministerio-trara-mais-projecao-e-recursos-para-o-orgao.shtml",
-"sub": "Diretora do Fundo Nacional de Segurança Pública, Camila Pintarelli diz que a criação de um ministério específico para a área, a ser chefiado por Geraldo Alckmin, dará mais projeção ao tema e pode ajudar no aumento do orçamento para o aparelhamento das polícias em todo o país. Leia mais (12/11/2026 -",
-"hora": "11/12 11:57",
 "outros": []
 }
 ]
