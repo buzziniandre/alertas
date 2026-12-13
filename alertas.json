@@ -1,5 +1,5 @@
 {
-"atualizado": "13/12 17:51",
+"atualizado": "13/12 18:09",
 "alertas": [
 {
 "id": 876,
@@ -1434,22 +1434,6 @@
 "sub": "Presidente da sigla é cotado para assumir o Ministério das Cidades no 4º mandato do petista; partido também negocia o comando da Agricultura",
 "hora": "11/12 18:12",
 "outros": []
-},
-{
-"id": 746,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Pesquisa reforça apelo da indústria para adiar implementação da reforma tributária",
-"link": "https://veja.abril.com.br/economia/pesquisa-reforca-apelo-da-industria-para-adiar-implementacao-da-reforma-tributaria/",
-"sub": "Empresas apontam gargalos e consideram necessário postergar entrada em vigor da CBS por pelo menos seis meses",
-"hora": "11/12 18:04",
-"outros": [
-{
-"f": "Poder360",
-"t": "77% das indústrias querem adiar reforma tributária, diz CNI",
-"l": "https://www.poder360.com.br/reforma-tributaria-2027/77-das-industrias-querem-adiar-reforma-tributaria-diz-cni/"
-}
-]
 }
 ]
 }
