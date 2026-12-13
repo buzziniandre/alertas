@@ -1,5 +1,5 @@
 {
-"atualizado": "13/12 19:05",
+"atualizado": "13/12 19:22",
 "alertas": [
 {
 "id": 876,
@@ -126,7 +126,13 @@
 "link": "https://oglobo.globo.com/politica/noticia/2026/12/13/esplanada-em-banho-maria-os-motivos-que-levaram-lula-a-adiar-anuncio-de-novos-ministros-antes-de-viagem-aos-eua.ghtml",
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) adiou para depois de sua viagem aos Estados Unidos o anúncio de novos ministros para o quarto mandato. Embora tenha passado a semana em reunião com futuros integrantes da Esplanada e presidentes de partidos, o petista decidiu não revelar nomes ontem pela f",
 "hora": "13/12 03:30",
-"outros": []
+"outros": [
+{
+"f": "CBN",
+"t": "Lula adia anúncio de novos ministros para depois da cúpula do G20",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/13/lula-adia-anuncio-de-novos-ministros-para-depois-da-cupula-do-g20.ghtml"
+}
+]
 },
 {
 "id": 865,
@@ -1316,16 +1322,6 @@
 "link": "https://oglobo.globo.com/politica/noticia/2026/12/11/aliados-de-lula-sinalizam-veto-a-pomini-indicado-pelo-republicanos-ao-ministerio-de-portos.ghtml",
 "sub": "Aliados do presidente Luiz Inácio Lula da Silva (PT) sinalizaram à cúpula do Republicanos o veto à indicação de Anderson Pomini, presidente do porto de Santos, para o primeiro escalão do petista a partir do próximo ano, segundo relatos de quatro pessoas a par das conversas. Pomini foi indicado pelo",
 "hora": "11/12 19:17",
-"outros": []
-},
-{
-"id": 756,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Pacote falha em seu principal objetivo, e Trabuco terá de recuperar espaço ocupado por Moretti",
-"link": "https://www.estadao.com.br/economia/alvaro-gribel/pacote-falha-em-seu-principal-objetivo-e-trabuco-tera-de-recuperar-espaco-ocupado-por-moretti/",
-"sub": "Avaliação sobre o pacote fiscal e o desafio do futuro ministro Trabuco em recuperar espaço de Moretti.",
-"hora": "11/12 19:03",
 "outros": []
 }
 ]
