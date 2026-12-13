@@ -1,5 +1,5 @@
 {
-"atualizado": "13/12 11:27",
+"atualizado": "13/12 11:31",
 "alertas": [
 {
 "id": 873,
@@ -2288,26 +2288,6 @@
 "outros": []
 },
 {
-"id": 642,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Cotado para Secom, deputado Reginaldo Lopes se reúne com Lula em Brasília",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/11/cotado-para-secom-reginaldo-lopes-se-reune-com-lula-em-brasilia.ghtm",
-"sub": "O presidente Lula (PT) recebe na manhã de hoje o deputado federal Reginaldo Lopes (PT-MG), cotado para assumir a Secom (Secretaria de Comunicação Social) no quarto mandato do petista. O parlamentar está no Palácio da Alvorada, em Brasília.",
-"hora": "11/12 11:26",
-"outros": []
-},
-{
-"id": 640,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Câmara aprova financiamento de campanhas eleitorais por empresas 11 anos após proibição",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/camara-aprova-financiamento-de-campanhas-eleitorais-por-empresas-11-anos-apos-proibicao.shtml",
-"sub": "Onze anos após as denúncias de corrupção reveladas pela operação Lava Jato causarem a proibição das doações de empresas para campanhas políticas, a Câmara dos Deputados aprovou nesta sexta (11) a volta do financiamento empresarial das eleições. O texto recebeu o voto favorável de 358 deputados, ante",
-"hora": "11/12 11:24",
-"outros": []
-},
-{
 "id": 643,
 "nota": 8,
 "fonte": "O Globo",
@@ -2315,16 +2295,6 @@
 "link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-favorito-para-ocupar-o-ministerio-da-justica.ghtml",
 "sub": "Coordenador-geral do Prerrogativas, filiado ao PT desde os 16 anos e bastante próximo de Lula, Marco Aurélio de Carvalho, avançou várias casas para ser nomeado ministro da Justiça. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
 "hora": "11/12 11:24",
-"outros": []
-},
-{
-"id": 641,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "STF começa a julgar proposta de Gilmar Mendes para conter pautas-bomba",
-"link": "https://valor.globo.com/politica/noticia/2026/12/11/stf-comea-a-julgar-proposta-de-gilmar-mendes-para-conter-pautas-bomba.ghtml",
-"sub": "O plenário do Supremo Tribunal Federal (STF) começou a julgar nesta sexta-feira (11) a proposta do ministro Gilmar Mendes que busca conter as chamadas “pautas-bomba”, iniciativas que criam ou aumentam gastos sem indicação de custeio ou que resultem em renúncia de receita. A análise é feita virtualme",
-"hora": "11/12 11:23",
 "outros": []
 }
 ]
