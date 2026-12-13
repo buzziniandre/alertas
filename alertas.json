@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 22:08",
+"atualizado": "12/12 22:33",
 "alertas": [
 {
 "id": 861,
@@ -9,7 +9,13 @@
 "link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/oab-questiona-pec-do-ajuste-no-stf-e-fala-em-calote-de-precatorios-e-de-direitos-previdenciarios.shtml",
 "sub": "A OAB acionou o STF (Supremo Tribunal Federal) contra a PEC do ajuste fiscal aprovada pelo Congresso Nacional . Leia mais (12/12/2026 - 21h00)",
 "hora": "12/12 21:00",
-"outros": []
+"outros": [
+{
+"f": "G1",
+"t": "Ajuste fiscal: OAB questiona no STF novas regras para precatórios e ações previdenciárias",
+"l": "https://g1.globo.com/politica/noticia/2026/12/12/ajuste-fiscal-oab-questiona-no-stf-novas-regras-para-precatorios-e-acoes-previdenciarias.ghtml"
+}
+]
 },
 {
 "id": 860,
@@ -2983,16 +2989,6 @@
 "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/10/fachin-se-reune-com-trabuco-e-diz-que-fiscal-precisa-respeitar-equilibrio-institucional.ghtml",
 "sub": "O ministro Edson Fachin, presidente do Supremo Tribunal Federal (STF), se reuniu com o futuro ministro da Fazenda, Luiz Carlos Trabuco, o atual, Dário Durigan, e o ministro do Planejamento, Bruno Moretti, para tratar do ajuste fiscal e da colaboração que o Judiciário vem sendo cobrado a dar. Ao blog",
 "hora": "10/12 22:34",
-"outros": []
-},
-{
-"id": 553,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Câmara inicia votação do ajuste e deve derrubar trava de repasse a municípios e limite para financiamento privado de campanha",
-"link": "https://valor.globo.com/politica/noticia/2026/12/10/cmara-inicia-votao-do-ajuste-e-deve-derrubar-trava-de-repasse-a-municpios-e-limite-para-financiar-campanha.ghtml",
-"sub": "A Câmara dos Deputados iniciou, na noite desta quinta-feira (10), a discussão da proposta de emenda à Constituição (PEC) do novo ajuste fiscal do governo. A expectativa é de votação dos dois turnos da proposta na Casa ainda hoje. Os parlamentares devem derrubar a trava de repasses da União para esta",
-"hora": "10/12 22:25",
 "outros": []
 }
 ]
