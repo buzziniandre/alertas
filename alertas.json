@@ -1,6 +1,16 @@
 {
-"atualizado": "13/12 06:26",
+"atualizado": "13/12 06:35",
 "alertas": [
+{
+"id": 870,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Carros importados podem ficar inviáveis no Brasil em 2027 com nova taxação",
+"link": "https://www.cnnbrasil.com.br/blogs/jorge-moraes/auto/carros-importados-podem-ficar-inviaveis-no-brasil-em-2027-com-nova-taxacao/",
+"sub": "Nova taxação em 2027 afeta importados, impactando preços e inflação esperada.",
+"hora": "13/12 06:35",
+"outros": []
+},
 {
 "id": 869,
 "nota": 7,
