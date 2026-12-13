@@ -1,5 +1,5 @@
 {
-"atualizado": "13/12 13:59",
+"atualizado": "13/12 14:05",
 "alertas": [
 {
 "id": 874,
@@ -171,6 +171,11 @@
 "f": "G1",
 "t": "Ajuste fiscal: OAB questiona no STF novas regras para precatórios e ações previdenciárias",
 "l": "https://g1.globo.com/politica/noticia/2026/12/12/ajuste-fiscal-oab-questiona-no-stf-novas-regras-para-precatorios-e-acoes-previdenciarias.ghtml"
+},
+{
+"f": "Poder360",
+"t": "OAB aciona STF contra emenda constitucional do ajuste fiscal",
+"l": "https://www.poder360.com.br/poder-justica/oab-aciona-stf-contra-emenda-constitucional-do-ajuste-fiscal/"
 }
 ]
 },
@@ -1901,16 +1906,6 @@
 "link": "https://veja.abril.com.br/politica/as-primeiras-impressoes-do-time-da-fazenda-sobre-trabuco/",
 "sub": "Membros da equipe econômica chamam a atenção para a sintonia entre novo ministro e Dario Durigan",
 "hora": "11/12 14:01",
-"outros": []
-},
-{
-"id": 706,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Motta manobra para liberar doações de empresas e manda PEC à promulgação mesmo após Câmara alterá-la",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/motta-manobra-para-liberar-doacoes-de-empresas-e-manda-pec-a-promulgacao-mesmo-apos-camara-altera-la.shtml",
-"sub": "O presidente da Câmara dos Deputados , Hugo Motta (Republicanos-PB), fez uma manobra legislativa e enviou à promulgação a PEC (Proposta de Emenda à Constituição ) do novo ajuste fiscal enviada pelo governo com a volta do financiamento empresarial de campanhas eleitorais. Leia mais (12/11/2026 - 13h5",
-"hora": "11/12 13:58",
 "outros": []
 }
 ]
