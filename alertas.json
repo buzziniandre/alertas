@@ -1,6 +1,16 @@
 {
-"atualizado": "13/12 08:08",
+"atualizado": "13/12 08:10",
 "alertas": [
+{
+"id": 871,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "O novo articulador político do governo Lula e o corte de gastos do Judiciário",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-novo-articulador-politico-do-governo-lula-e-o-corte-de-gastos-do-judiciario.ghtml",
+"sub": "Futuro ministro da Secretaria de Relações Institucionais, o deputado federal Isnaldo Bulhões (MDB-AL) ainda não assumiu o posto, mas já tem dito que está disposto a procurar a cúpula do Judiciário para que eles também \"cortem na própria carne\", em meio à desidratação do ajuste fiscal. Matéria exclus",
+"hora": "13/12 08:00",
+"outros": []
+},
 {
 "id": 870,
 "nota": 7,
@@ -192,6 +202,11 @@
 "f": "Valor",
 "t": "Alcolumbre reconhece Senado como instituição científica e abre caminho para despesas fora do arcabouço",
 "l": "https://valor.globo.com/politica/noticia/2026/12/12/alcolumbre-reconhece-senado-como-instituicao-cientifica-e-abre-caminho-para-despesas-fora-do-arcabouco.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Pacote fiscal avança, mas grupos de pressão seguem atuando para não perder espaço no Orçamento",
+"l": "https://oglobo.globo.com/economia/fabio-graner/post/2026/12/pacote-fiscal-avanca-mas-grupos-de-pressao-seguem-atuando-para-nao-perder-espaco-no-orcamento.ghtml"
 }
 ]
 },
