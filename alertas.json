@@ -1,14 +1,24 @@
 {
-"atualizado": "12/12 20:58",
+"atualizado": "12/12 21:02",
 "alertas": [
+{
+"id": 861,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "OAB questiona PEC do ajuste no STF e fala em calote de precatórios e de direitos previdenciários",
+"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/oab-questiona-pec-do-ajuste-no-stf-e-fala-em-calote-de-precatorios-e-de-direitos-previdenciarios.shtml",
+"sub": "A OAB acionou o STF (Supremo Tribunal Federal) contra a PEC do ajuste fiscal aprovada pelo Congresso Nacional . Leia mais (12/12/2026 - 21h00)",
+"hora": "12/12 21:00",
+"outros": []
+},
 {
 "id": 860,
 "nota": 7,
 "fonte": "Metrópoles",
 "titulo": "Lula prega união em seu 4º mandato: \"Se der errado, todos perdem\"",
 "link": "https://www.metropoles.com/brasil/lula-prega-uniao-em-seu-4o-mandato-se-der-errado-todos-perdem",
-"sub": "Lula fala sobre união e governabilidade no início do quarto mandato, sinalizando coalizão com impacto fiscal.",
-"hora": "12/12 20:58",
+"sub": "Declaração do presidente Lula ocorreu durante inauguração do evento natalino aberto ao público no Palácio da Alvorada, neste sábado (12/12)",
+"hora": "12/12 20:57",
 "outros": []
 },
 {
@@ -3088,16 +3098,6 @@
 "link": "https://valor.globo.com/politica/noticia/2026/12/10/hugo-motta-abre-discusso-da-pec-do-ajuste-fiscal-na-cmara.ghtml",
 "sub": "A Câmara dos Deputados iniciou a discussão da proposta de emenda à Constituição (PEC) do novo ajuste fiscal do governo. A expectativa é de votação no plenário dos dois turnos da proposta na Casa ainda hoje. Mais cedo, os senadores aprovaram a matéria por 66 votos a 8. A decisão ocorreu após o relato",
 "hora": "10/12 21:04",
-"outros": []
-},
-{
-"id": 540,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Entenda, ponto a ponto, o projeto que taxa big techs e bancos e cobra IR de LCI e LCA",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/10/entenda-ponto-a-ponto-o-projeto-que-taxa-big-techs-e-bancos-e-cobra-ir-de-lci-e-lca.ghtml",
-"sub": "O Senado aprovou nesta quinta-feira o projeto de lei que reúne as medidas de aumento de arrecadação da segunda etapa do ajuste fiscal do governo Lula. O texto já passou pela Câmara, mas voltou para análise dos deputados por conta de mudanças na proposta. O texto cria uma contribuição de 5% sobre a r",
-"hora": "10/12 20:54",
 "outros": []
 }
 ]
