@@ -1,5 +1,5 @@
 {
-"atualizado": "13/12 08:53",
+"atualizado": "13/12 09:18",
 "alertas": [
 {
 "id": 872,
@@ -238,6 +238,11 @@
 "f": "UOL",
 "t": "Cleitinho anuncia corte de patrocínio de R$ 15 milhões para carnaval de Belo Horizonte",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/12/cleitinho-anuncia-corte-de-patrocinio-de-r-15-milhoes-para-carnaval-de-belo-horizonte.htm"
+},
+{
+"f": "CBN",
+"t": "Prefeitura de BH garante Carnaval 2027 após Cleitinho anunciar corte de patrocínio",
+"l": "https://cbn.globo.com/belo-horizonte/noticia/2026/12/13/prefeitura-de-bh-garante-carnaval-2027-apos-cleitinho-anunciar-corte-de-patrocinio.ghtml"
 }
 ]
 },
@@ -366,6 +371,11 @@
 "f": "CNN Brasil",
 "t": "Lula embarca para o G20, nos Estados Unidos, neste domingo (13)",
 "l": "https://www.cnnbrasil.com.br/politica/lula-embarca-para-o-g20-nos-estados-unidos-neste-domingo-13/"
+},
+{
+"f": "G1",
+"t": "Lula embarca neste domingo para o G20 nos EUA; presidente terá reuniões com Xi Jinping e sindicalistas americanos",
+"l": "https://g1.globo.com/politica/noticia/2026/12/13/lula-embarca-neste-domingo-para-o-g20-nos-eua-presidente-tera-reunioes-com-xi-jinping-e-sindicalistas-americanos.ghtml"
 }
 ]
 },
@@ -2439,16 +2449,6 @@
 "link": "https://www.poder360.com.br/poder-justica/fachin-marca-julgamento-do-fim-da-escala-6-x-1-para-2a-feira/",
 "sub": "Julgamento será no plenário virtual e segue até 3ª feira (15.dez), um dia antes do início da transição para a nova jornada",
 "hora": "11/12 09:26",
-"outros": []
-},
-{
-"id": 621,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Fachin diz que corte de 30% no ajuste fiscal asfixia o Judiciário",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/11/fachin-diz-que-corte-de-30-no-ajuste-fiscal-asfixia-o-judiciario.ghtm",
-"sub": "presidente do STF (Supremo Tribunal Federal) e do CNJ (Conselho Nacional de Justiça), ministro Edson Fachin, manifestou nesta sexta-feira (11) preocupação com os rumos do ajuste fiscal em tramitação...",
-"hora": "11/12 09:11",
 "outros": []
 },
 {
