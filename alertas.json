@@ -1,5 +1,5 @@
 {
-"atualizado": "13/12 13:05",
+"atualizado": "13/12 13:08",
 "alertas": [
 {
 "id": 874,
@@ -69,7 +69,13 @@
 "link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/tereza-cristina-sinaliza-disposicao-para-negociar-apoio-do-governo-a-presidencia-do-senado.ghtml",
 "sub": "Os dois lados vão negar, até porque os entendimentos estão muito embrionários, mas Tereza Cristina já sinalizou que topa uma conversa com emissários do governo para um apoio em sua candidatura à presidência do Senado. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da maté",
 "hora": "13/12 06:21",
-"outros": []
+"outros": [
+{
+"f": "Veja",
+"t": "O trunfo do PL para convencer Tereza Cristina a desistir da disputa no Senado",
+"l": "https://veja.abril.com.br/politica/o-trunfo-do-pl-para-convencer-tereza-cristina-a-desistir-da-disputa-no-senado/"
+}
+]
 },
 {
 "id": 868,
@@ -1990,16 +1996,6 @@
 "link": "https://valor.globo.com/politica/noticia/2026/12/11/lula-se-rene-com-cotados-do-centro-a-ministrios-para-debater-futuro-governo.ghtml",
 "sub": "O presidente Luiz Inácio Lula da Silva está reunido com parlamentares e lideranças do Centrão para organizar a formação do quarto mandato, nesta sexta-feira (11), no Palácio da Alvorada. Há representantes do MDB e do PP, além de cotados do próprio partido. Lula recebe, primeiro, o deputado Baleia Ro",
 "hora": "11/12 13:12",
-"outros": []
-},
-{
-"id": 694,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Fonteles diz que será diplomado governador após ser dado como certo no MEC",
-"link": "https://www.cnnbrasil.com.br/blogs/jussara-soares/politica/fonteles-confirma-diplomacao-como-governador-apos-ser-dado-certo-para-o-mec/",
-"sub": "Manchete atualizada (antes: “Fonteles confirma diplomação como governador após ser dado certo para o MEC”).",
-"hora": "11/12 13:06",
 "outros": []
 }
 ]
