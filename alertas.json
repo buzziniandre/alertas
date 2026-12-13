@@ -1,6 +1,16 @@
 {
-"atualizado": "12/12 22:40",
+"atualizado": "12/12 23:02",
 "alertas": [
+{
+"id": 862,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Congresso negocia pautas de interesse próprio no fim da legislatura",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/congresso-negocia-pautas-de-interesse-proprio-no-fim-da-legislatura.shtml",
+"sub": "O Congresso Nacional aprovou na sexta-feira (11) a PEC do ajuste fiscal do governo Lula (PT) com o corte nas emendas parlamentares reduzido a um terço, o fundo partidário fora dos cortes e a volta das doações de empresas a campanhas, proibidas desde 2015. Leia mais (12/12/2026 - 23h00)",
+"hora": "12/12 23:00",
+"outros": []
+},
 {
 "id": 861,
 "nota": 7,
