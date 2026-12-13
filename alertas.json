@@ -1,5 +1,5 @@
 {
-"atualizado": "13/12 03:41",
+"atualizado": "13/12 04:12",
 "alertas": [
 {
 "id": 866,
@@ -291,6 +291,11 @@
 "f": "Valor",
 "t": "Em anticlímax, Lula adia anúncio de ministros para a próxima semana, na volta da viagem aos Estados Unidos",
 "l": "https://valor.globo.com/politica/noticia/2026/12/12/em-anticlmax-lula-adia-anncio-de-ministros-para-a-prxima-semana-na-volta-da-viagem-aos-estados-unidos.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Lula embarca para o G20, nos Estados Unidos, neste domingo (13)",
+"l": "https://www.cnnbrasil.com.br/politica/lula-embarca-para-o-g20-nos-estados-unidos-neste-domingo-13/"
 }
 ]
 },
@@ -2779,16 +2784,6 @@
 "link": "https://oglobo.globo.com/politica/noticia/2026/12/11/favorito-para-a-articulacao-politica-de-lula-reforca-negociacao-para-liberacao-total-de-doacao-de-empresas-a-campanhas.ghtml",
 "sub": "Líder do MDB na Câmara e favorito para assumir a articulação política no próximo mandato de Luiz Inácio Lula da Silva, Isnaldo Bulhões (AL) reforçou na quinta-feira a articulação do Centrão para alterar a PEC do ajuste fiscal e aprovar uma liberação total do financiamento de campanha por empresas. A",
 "hora": "11/12 04:30",
-"outros": []
-},
-{
-"id": 581,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Após aprovação de pacote fiscal, governo ajustará Orçamento de 2027 com cortes de despesas e novas receitas",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/11/apos-aprovacao-de-pacote-fiscal-governo-ajustara-orcamento-de-2027-com-cortes-de-despesas-e-novas-receitas.ghtml",
-"sub": "Após a aprovação do pacote fiscal no Congresso, o governo terá de fazer um novo ajuste no projeto de lei orçamentária anual (PLOA) de 2027 para incluir os cortes de despesas e as novas receitas autorizadas pelos parlamentares. No total, o pacote deve contribuir com cerca de R$ 90 bilhões para melhor",
-"hora": "11/12 04:00",
 "outros": []
 }
 ]
