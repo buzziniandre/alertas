@@ -1,6 +1,16 @@
 {
-"atualizado": "13/12 04:12",
+"atualizado": "13/12 04:39",
 "alertas": [
+{
+"id": 867,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Em 24 horas, Congresso reabre duto de dinheiro das empresas para a política",
+"link": "https://oglobo.globo.com/blogs/bernardo-mello-franco/coluna/2026/12/em-24-horas-congresso-reabre-duto-de-dinheiro-das-empresas-para-a-politica.ghtml",
+"sub": "O Centrão aproveitou o ajuste fiscal para aprovar um jabuti bilionário: a volta do financiamento empresarial de campanhas. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "13/12 04:30",
+"outros": []
+},
 {
 "id": 866,
 "nota": 8,
@@ -425,6 +435,11 @@
 "f": "CBN",
 "t": "'Acabou saindo um ajuste bem tímido': especialista analisa aprovação da PEC do ajuste fiscal",
 "l": "https://cbn.globo.com/politica/entrevista/2026/12/12/acabou-saindo-um-ajuste-bem-timido-especialista-analisa-aprovacao-da-pec-do-ajuste-fiscal.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Servidores, educação e investimentos: o que muda com o pacote fiscal",
+"l": "https://www.metropoles.com/brasil/servidores-educacao-e-investimentos-o-que-muda-com-o-pacote-fiscal"
 }
 ]
 },
@@ -2773,16 +2788,6 @@
 "titulo": "Saiba quais são os nomes mais cotados para sucessão do Itamaraty no Lula 4",
 "link": "https://www.metropoles.com/brasil/saiba-quais-sao-os-nomes-mais-cotados-para-sucessao-do-itamaraty-no-lula-4",
 "sub": "Embora Lula ainda não tenha batido o martelo, bastidores em Brasília já ventilam nomes e desenham estrutura para o novo Itamaraty",
-"hora": "11/12 04:30",
-"outros": []
-},
-{
-"id": 582,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Favorito para a articulação política de Lula reforça negociação para liberação total de doação de empresas a campanhas",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/11/favorito-para-a-articulacao-politica-de-lula-reforca-negociacao-para-liberacao-total-de-doacao-de-empresas-a-campanhas.ghtml",
-"sub": "Líder do MDB na Câmara e favorito para assumir a articulação política no próximo mandato de Luiz Inácio Lula da Silva, Isnaldo Bulhões (AL) reforçou na quinta-feira a articulação do Centrão para alterar a PEC do ajuste fiscal e aprovar uma liberação total do financiamento de campanha por empresas. A",
 "hora": "11/12 04:30",
 "outros": []
 }
