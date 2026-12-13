@@ -1,5 +1,5 @@
 {
-"atualizado": "13/12 00:01",
+"atualizado": "13/12 00:12",
 "alertas": [
 {
 "id": 865,
@@ -2822,32 +2822,12 @@
 "outros": []
 },
 {
-"id": 574,
-"nota": 8,
-"fonte": "PlatôBR",
-"titulo": "Marcos Mendes é cotado para a equipe de Trabuco, mas críticas ao PT devem ser empecilho",
-"link": "https://platobr.com.br/marcos-mendes-e-cotado-para-a-equipe-de-trabuco-mas-criticas-ao-pt-devem-ser-empecilho",
-"sub": "Depois que o PlatôBR publicou que a economista Ana Paula Vescovi está a um passo de ser confirmada como secretária-executiva do Ministério da Fazenda, o nome do também economista Marcos Mendes foi citado à reportagem como opção para a equipe econômica do ministro Luiz Carlos Trabuco. Mendes, assim c",
-"hora": "11/12 00:10",
-"outros": []
-},
-{
 "id": 577,
 "nota": 8,
 "fonte": "Estadão",
 "titulo": "Câmara aprova projeto que taxa big techs, bancos e títulos hoje isentos; texto vai à sanção",
 "link": "https://www.estadao.com.br/economia/camara-aprova-projeto-que-taxa-big-techs-bancos-e-titulos-hoje-isentos-texto-vai-a-sancao/",
 "sub": "Aprovação final do projeto de aumento de arrecadação via taxação de big techs e bancos, impactando o cenário fiscal.",
-"hora": "11/12 00:09",
-"outros": []
-},
-{
-"id": 573,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Após mudanças no Senado, Câmara aprova texto-base do projeto taxação das big techs com receita de R$ 18 bilhões para o governo",
-"link": "https://g1.globo.com/politica/noticia/2026/12/11/apos-mudancas-no-senado-camara-aprova-texto-base-do-projeto-taxacao-das-big-techs-com-receita-de-r-18-bilhoes-para-o-governo.ghtml",
-"sub": "Relator no Senado do projeto que taxa big techs faz ajustes no texto A Câmara dos Deputados aprovou nesta quinta-feira (10) o texto-base do projeto de lei que cria uma taxa para as grandes empresas de tecnologia, as chamadas big techs. Com a versão atual do texto, o governo terá uma arrecadação de R",
 "hora": "11/12 00:09",
 "outros": []
 },
