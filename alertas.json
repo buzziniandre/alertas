@@ -1,5 +1,5 @@
 {
-"atualizado": "13/12 13:30",
+"atualizado": "13/12 13:52",
 "alertas": [
 {
 "id": 874,
@@ -356,6 +356,11 @@
 "f": "O Globo",
 "t": "Escala 5x2: AGU defende no STF regras editadas pelo governo e se opõe a adiar nova jornada",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/13/escala-5x2-agu-defende-no-stf-regras-editadas-pelo-governo-e-se-opoe-a-adiar-nova-jornada.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "AGU rejeita adiamento e pede ao STF que mantenha regras para escala 5x2",
+"l": "https://www.metropoles.com/brasil/agu-rejeita-adiamento-e-pede-ao-stf-que-mantenha-regras-para-escala-5x2"
 }
 ]
 },
@@ -1926,26 +1931,6 @@
 "link": "https://economia.uol.com.br/noticias/redacao/2026/12/11/camara-vota-2-turno-de-texto-base-e-emendas-da-pec-do-ajuste-fiscal.ghtm",
 "sub": "Manchete atualizada (antes: “Câmara aprova em 2º turno PEC do ajuste fiscal e conclui tramitação”). Plenário da Câmara dos Deputados aprovou nesta sexta-feira em segundo turno o texto-base da PEC 26/2026 (Proposta de Emenda à Constituição 26 de 2026) a segunda parte do pacote de ajuste fiscal envi..",
 "hora": "11/12 13:52",
-"outros": []
-},
-{
-"id": 699,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Congresso aprova PEC de ajuste fiscal para Lula 4 e reduz economia prevista",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/camara-retoma-votacao-da-pec-do-ajuste-fiscal-acompanhe-ao-vivo.shtml",
-"sub": "Manchete atualizada (antes: “Câmara aprova PEC do ajuste fiscal em segundo turno”). A Câmara dos Deputados aprovou nesta sexta-feira (11) o segundo turno da PEC (proposta de emenda à Constituição) de ajuste fiscal do governo de Luiz Inácio Lula da Silva (PT). Leia mais (12/11/2026 - 10h43)",
-"hora": "11/12 13:50",
-"outros": []
-},
-{
-"id": 701,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Câmara aprova PEC do ajuste fiscal com corte de R$ 70 bilhões em despesas",
-"link": "https://g1.globo.com/politica/noticia/2026/12/11/camara-pec-ajuste-fiscal-segundo-turno.ghtml",
-"sub": "Manchete atualizada (antes: “Câmara aprova, em segundo turno, texto-base da PEC do ajuste fiscal”). A Câmara dos Deputados aprovou nesta sexta-feira (11) a Proposta de Emenda à Constituição (PEC) do ajuste fiscal, que estabelece medidas de contenção de gastos públicos caso a dívida do governo aument",
-"hora": "11/12 13:50",
 "outros": []
 },
 {
