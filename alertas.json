@@ -1,6 +1,16 @@
 {
-"atualizado": "13/12 09:26",
+"atualizado": "13/12 09:28",
 "alertas": [
+{
+"id": 873,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "O partido que não deve ter mais nenhum ministro no Lula 4",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-partido-que-nao-deve-ter-mais-nenhum-ministro-no-lula-4.ghtml",
+"sub": "Hoje com dois ministros, Wolney Queiroz (Previdência) e Waldez Góes (Desenvolvimento Regional), o PDT tende a não comandar nenhuma pasta no governo Lula 4. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "13/12 09:20",
+"outros": []
+},
 {
 "id": 872,
 "nota": 7,
@@ -2439,16 +2449,6 @@
 "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/11/stf-comeca-a-julgar-proposta-para-barrar-pautas-bomba-no-congresso.ghtm",
 "sub": "STF (Supremo Tribunal Federal) começa a julgar nesta sexta-feira (11) uma proposta do ministro Gilmar Mendes para estabelecer regras mais rígidas à aprovação de medidas com impacto nas contas públic...",
 "hora": "11/12 09:43",
-"outros": []
-},
-{
-"id": 624,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Fachin marca julgamento do fim da escala 6 X 1 para 2ª feira",
-"link": "https://www.poder360.com.br/poder-justica/fachin-marca-julgamento-do-fim-da-escala-6-x-1-para-2a-feira/",
-"sub": "Julgamento será no plenário virtual e segue até 3ª feira (15.dez), um dia antes do início da transição para a nova jornada",
-"hora": "11/12 09:26",
 "outros": []
 }
 ]
