@@ -1,5 +1,5 @@
 {
-"atualizado": "13/12 18:25",
+"atualizado": "13/12 18:34",
 "alertas": [
 {
 "id": 876,
@@ -1388,32 +1388,6 @@
 "sub": "Alessandro Vieira alegou que mudança, imposta pela Câmara, não foi analisada pelo Senado",
 "hora": "11/12 18:35",
 "outros": []
-},
-{
-"id": 750,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Dino propõe medida para exigir que tribunais cumpram Lei de Responsabilidade Fiscal",
-"link": "https://www.estadao.com.br/economia/dino-propoe-medida-para-exigir-que-tribunais-cumpram-lei-de-responsabilidade-fiscal/",
-"sub": "Dino propõe medida para exigir cumprimento da LRF por tribunais, com impacto fiscal relevante.",
-"hora": "11/12 18:26",
-"outros": []
-},
-{
-"id": 749,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Distribuição de recursos de big techs será definida por decreto presidencial de Lula, diz governo",
-"link": "https://www.estadao.com.br/economia/distribuicao-de-recursos-de-big-techs-sera-definida-por-decreto-presidencial-de-lula-diz-governo/",
-"sub": "Governo define que distribuição de recursos de big techs será por decreto de Lula.",
-"hora": "11/12 18:18",
-"outros": [
-{
-"f": "O Globo",
-"t": "Especialistas veem risco de judicialização em taxa das big techs",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/12/especialistas-veem-risco-de-judicializacao-em-taxa-das-big-techs.ghtml"
-}
-]
 }
 ]
 }
