@@ -1,217 +1,194 @@
 {
  "periodo": [
-  "11/12 00:00",
-  "12/12 00:00"
+  "12/12 00:00",
+  "13/12 00:00"
  ],
  "ciclos": {
-  "total": 184,
+  "total": 647,
   "falhos": 0,
-  "maior_intervalo_sem_ciclo_bom_min": 1023,
-  "duracao_media_s": 16
+  "maior_intervalo_sem_ciclo_bom_min": 4,
+  "duracao_media_s": 14
  },
  "eventos": [
   {
    "tipo": "fonte",
+   "fonte": "Valor (impresso)",
+   "n": 647,
+   "de": "00:00",
+   "ate": "23:59",
+   "exemplo": "https://valor.globo.com/impresso/20261212/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261212/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  },
+  {
+   "tipo": "fonte_vazia",
+   "fonte": "Valor (impresso)",
+   "n": 647,
+   "de": "00:00",
+   "ate": "23:59",
+   "exemplo": "https://valor.globo.com/impresso/{data}/"
+  },
+  {
+   "tipo": "fonte",
    "fonte": "Veja",
-   "n": 66,
-   "de": "17:02",
-   "ate": "23:35",
+   "n": 118,
+   "de": "06:00",
+   "ate": "20:53",
    "exemplo": "https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   },
   {
    "tipo": "gemini",
    "fonte": "gemini-flash-lite-latest",
-   "n": 38,
-   "de": "20:57",
-   "ate": "23:56",
-   "exemplo": "HTTP 429"
+   "n": 47,
+   "de": "00:02",
+   "ate": "12:54",
+   "exemplo": "The read operation timed out"
   },
   {
    "tipo": "gemini",
    "fonte": "gemini-3.5-flash-lite",
-   "n": 31,
-   "de": "21:44",
-   "ate": "23:56",
+   "n": 41,
+   "de": "00:02",
+   "ate": "04:55",
    "exemplo": "HTTP 429"
+  },
+  {
+   "tipo": "fonte",
+   "fonte": "UOL",
+   "n": 15,
+   "de": "00:41",
+   "ate": "22:53",
+   "exemplo": "https://rss.uol.com.br/feed/noticias.xml: The read operation timed out"
   },
   {
    "tipo": "telegram",
    "fonte": "getUpdates",
-   "n": 27,
-   "de": "22:14",
-   "ate": "22:14",
-   "exemplo": "Too Many Requests: retry after 5"
+   "n": 11,
+   "de": "22:13",
+   "ate": "22:13",
+   "exemplo": "Bad Gateway"
   },
   {
    "tipo": "fonte",
+   "fonte": "Folha",
+   "n": 6,
+   "de": "14:33",
+   "ate": "14:35",
+   "exemplo": "https://feeds.folha.uol.com.br/poder/rss091.xml: [Errno 101] Network is unreachable"
+  },
+  {
+   "tipo": "fonte_vazia",
    "fonte": "UOL",
-   "n": 4,
-   "de": "18:27",
-   "ate": "22:35",
-   "exemplo": "https://rss.uol.com.br/feed/noticias.xml: The read operation timed out"
-  },
-  {
-   "tipo": "fonte",
-   "fonte": "Valor",
    "n": 3,
-   "de": "19:31",
-   "ate": "22:19",
-   "exemplo": "https://valor.globo.com/rss/valor/: timed out"
-  },
-  {
-   "tipo": "fonte",
-   "fonte": "Valor (impresso)",
-   "n": 2,
-   "de": "19:38",
-   "ate": "19:40",
-   "exemplo": "https://valor.globo.com/impresso/20261211/: timed out"
-  },
-  {
-   "tipo": "fonte_vazia",
-   "fonte": "UOL",
-   "n": 2,
-   "de": "19:21",
-   "ate": "22:44",
+   "de": "05:13",
+   "ate": "17:21",
    "exemplo": "https://rss.uol.com.br/feed/noticias.xml"
-  },
-  {
-   "tipo": "fonte_vazia",
-   "fonte": "Valor (impresso)",
-   "n": 2,
-   "de": "19:38",
-   "ate": "19:40",
-   "exemplo": "https://valor.globo.com/impresso/{data}/"
-  },
-  {
-   "tipo": "fonte",
-   "fonte": "G1",
-   "n": 1,
-   "de": "19:31",
-   "ate": "19:31",
-   "exemplo": "https://g1.globo.com/rss/g1/politica/: timed out"
-  },
-  {
-   "tipo": "fonte",
-   "fonte": "O Globo",
-   "n": 1,
-   "de": "19:31",
-   "ate": "19:31",
-   "exemplo": "https://oglobo.globo.com/rss/oglobo: timed out"
-  },
-  {
-   "tipo": "github",
-   "fonte": "alertas.json",
-   "n": 1,
-   "de": "18:54",
-   "ate": "18:54",
-   "exemplo": "Server error '500 Internal Server Error' for url 'https://api.github.com/repos/buzziniandre/alertas/contents/alertas.json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
   }
  ],
- "fontes_sem_noticia": [],
+ "fontes_sem_noticia": [
+  "Valor (impresso)"
+ ],
  "lidos_por_fonte": {
-  "CBN": 59,
-  "CNN Brasil": 240,
-  "Estadão": 71,
-  "Folha": 238,
-  "G1": 51,
-  "Metrópoles": 416,
-  "O Globo": 355,
-  "PlatôBR": 10,
-  "Poder360": 92,
-  "SBT News": 79,
-  "UOL": 504,
-  "Valor": 260,
-  "Valor (impresso)": 5,
-  "Veja": 215
+  "CBN": 23,
+  "CNN Brasil": 156,
+  "Estadão": 18,
+  "Folha": 146,
+  "G1": 22,
+  "Metrópoles": 193,
+  "O Globo": 167,
+  "PlatôBR": 4,
+  "Poder360": 94,
+  "SBT News": 37,
+  "UOL": 207,
+  "Valor": 48,
+  "Veja": 67
  },
  "gemini": {
-  "chamadas": 578,
-  "tokens_in": 2884260,
-  "tokens_out": 157284
+  "chamadas": 407,
+  "tokens_in": 1939179,
+  "tokens_out": 71725
  },
  "alertas": {
-  "total": 184,
-  "fatos_repetidos_sem_aviso": 16
+  "total": 86,
+  "fatos_repetidos_sem_aviso": 21
  },
  "atraso_alerta_min": {
-  "mediana": 3.6758318066596987,
-  "p90": 11.044986474514008,
-  "max": 158.59777191082637,
+  "mediana": 1.6577707409858704,
+  "p90": 8.611407387256623,
+  "max": 19.27489547332128,
   "mais_lentos": [
    {
-    "min": 159,
-    "fonte": "Valor",
-    "titulo": "Decepção com pacote fiscal eleva ansiedade por equipe de Trabuco"
-   },
-   {
-    "min": 68,
-    "fonte": "Veja",
-    "titulo": "As primeiras impressões do time da Fazenda sobre Trabuco"
-   },
-   {
-    "min": 22,
+    "min": 19,
     "fonte": "Estadão",
-    "titulo": "Nova taxação impacta plataformas digitais e big techs; preços podem aumentar 9%"
+    "titulo": "STF suspende 81 julgamentos por empate enquanto Lula não indica novo ministro"
+   },
+   {
+    "min": 18,
+    "fonte": "Estadão",
+    "titulo": "Lula diz tentar incluir na equipe de governo adversários que ‘trabalharam contra’ a sua reeleição"
+   },
+   {
+    "min": 11,
+    "fonte": "O Globo",
+    "titulo": "O prêmio de consolação de José Guimarães após ser desalojado do Planalto"
    }
   ]
  },
  "atraso_coleta_min": {
   "CBN": {
-   "mediana": 6.9,
-   "p90": 22.4,
-   "n": 59
+   "mediana": 7.8,
+   "p90": 25.0,
+   "n": 22
   },
   "Estadão": {
-   "mediana": 10.4,
-   "p90": 23.5,
-   "n": 71
+   "mediana": 14.9,
+   "p90": 23.1,
+   "n": 18
   },
   "Folha": {
    "mediana": 4.4,
-   "p90": 5.9,
-   "n": 238
+   "p90": 6.3,
+   "n": 146
   },
   "G1": {
-   "mediana": 4.0,
-   "p90": 6.0,
-   "n": 51
+   "mediana": 4.6,
+   "p90": 5.0,
+   "n": 22
   },
   "O Globo": {
-   "mediana": 8.3,
-   "p90": 12.0,
-   "n": 355
+   "mediana": 8.1,
+   "p90": 11.2,
+   "n": 167
   },
   "PlatôBR": {
-   "mediana": 0.5,
-   "p90": 1.4,
-   "n": 9
+   "mediana": 1.2,
+   "p90": 1.9,
+   "n": 4
   },
   "Poder360": {
-   "mediana": 1.6,
-   "p90": 4.7,
-   "n": 92
+   "mediana": 1.8,
+   "p90": 8.7,
+   "n": 94
   },
   "SBT News": {
-   "mediana": 2.7,
-   "p90": 4.8,
-   "n": 79
+   "mediana": 2.6,
+   "p90": 4.9,
+   "n": 37
   },
   "UOL": {
-   "mediana": 4.6,
-   "p90": 11.8,
-   "n": 504
+   "mediana": 5.8,
+   "p90": 12.2,
+   "n": 206
   },
   "Valor": {
-   "mediana": 6.0,
-   "p90": 8.3,
-   "n": 260
+   "mediana": 6.5,
+   "p90": 8.9,
+   "n": 48
   },
   "Veja": {
-   "mediana": 2.0,
-   "p90": 4.7,
-   "n": 215
+   "mediana": 1.9,
+   "p90": 4.5,
+   "n": 67
   }
  },
- "gerado": "2026-12-12 06:45",
- "texto": "Robô de notícias — saúde de 11/12 00:00 a 12/12 00:00\n\nCiclos: 184 (0 com problema); maior intervalo sem ciclo bom: 1023 min; duração média 16 s.\nGemini: 578 chamadas, 2,884,260 tokens de entrada, 157,284 de saída.\nAlertas: 184; fatos repetidos por outros veículos (sem notificação): 16.\n\nERROS E FALHAS\n- fonte não respondeu — Veja: 66x (17:02–23:35). Ex.: https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- Gemini recusou — gemini-flash-lite-latest: 38x (20:57–23:56). Ex.: HTTP 429\n- Gemini recusou — gemini-3.5-flash-lite: 31x (21:44–23:56). Ex.: HTTP 429\n- Telegram — getUpdates: 27x (22:14–22:14). Ex.: Too Many Requests: retry after 5\n- fonte não respondeu — UOL: 4x (18:27–22:35). Ex.: https://rss.uol.com.br/feed/noticias.xml: The read operation timed out\n- fonte não respondeu — Valor: 3x (19:31–22:19). Ex.: https://valor.globo.com/rss/valor/: timed out\n- fonte não respondeu — Valor (impresso): 2x (19:38–19:40). Ex.: https://valor.globo.com/impresso/20261211/: timed out\n- fonte respondeu sem notícias — UOL: 2x (19:21–22:44). Ex.: https://rss.uol.com.br/feed/noticias.xml\n- fonte respondeu sem notícias — Valor (impresso): 2x (19:38–19:40). Ex.: https://valor.globo.com/impresso/{data}/\n- fonte não respondeu — G1: 1x (19:31–19:31). Ex.: https://g1.globo.com/rss/g1/politica/: timed out\n- fonte não respondeu — O Globo: 1x (19:31–19:31). Ex.: https://oglobo.globo.com/rss/oglobo: timed out\n- gravação no GitHub — alertas.json: 1x (18:54–18:54). Ex.: Server error '500 Internal Server Error' for url 'https://api.github.com/repos/buzziniandre/alertas/contents/alertas.json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500\n\nATRASO (minutos)\nDo horário de publicação ao alerta: mediana 4, 90% até 11, máximo 159.\n  · 159 min — Valor: Decepção com pacote fiscal eleva ansiedade por equipe de Trabuco\n  · 68 min — Veja: As primeiras impressões do time da Fazenda sobre Trabuco\n  · 22 min — Estadão: Nova taxação impacta plataformas digitais e big techs; preços podem aumentar 9%\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 6.9 / 22.4 (n=59)\n  · Estadão: 10.4 / 23.5 (n=71)\n  · Folha: 4.4 / 5.9 (n=238)\n  · G1: 4.0 / 6.0 (n=51)\n  · O Globo: 8.3 / 12.0 (n=355)\n  · PlatôBR: 0.5 / 1.4 (n=9)\n  · Poder360: 1.6 / 4.7 (n=92)\n  · SBT News: 2.7 / 4.8 (n=79)\n  · UOL: 4.6 / 11.8 (n=504)\n  · Valor: 6.0 / 8.3 (n=260)\n  · Veja: 2.0 / 4.7 (n=215)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
+ "gerado": "2026-12-13 06:46",
+ "texto": "Robô de notícias — saúde de 12/12 00:00 a 13/12 00:00\n\nCiclos: 647 (0 com problema); maior intervalo sem ciclo bom: 4 min; duração média 14 s.\nGemini: 407 chamadas, 1,939,179 tokens de entrada, 71,725 de saída.\nAlertas: 86; fatos repetidos por outros veículos (sem notificação): 21.\n\nERROS E FALHAS\n- fonte não respondeu — Valor (impresso): 647x (00:00–23:59). Ex.: https://valor.globo.com/impresso/20261212/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261212/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n- fonte respondeu sem notícias — Valor (impresso): 647x (00:00–23:59). Ex.: https://valor.globo.com/impresso/{data}/\n- fonte não respondeu — Veja: 118x (06:00–20:53). Ex.: https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- Gemini recusou — gemini-flash-lite-latest: 47x (00:02–12:54). Ex.: The read operation timed out\n- Gemini recusou — gemini-3.5-flash-lite: 41x (00:02–04:55). Ex.: HTTP 429\n- fonte não respondeu — UOL: 15x (00:41–22:53). Ex.: https://rss.uol.com.br/feed/noticias.xml: The read operation timed out\n- Telegram — getUpdates: 11x (22:13–22:13). Ex.: Bad Gateway\n- fonte não respondeu — Folha: 6x (14:33–14:35). Ex.: https://feeds.folha.uol.com.br/poder/rss091.xml: [Errno 101] Network is unreachable\n- fonte respondeu sem notícias — UOL: 3x (05:13–17:21). Ex.: https://rss.uol.com.br/feed/noticias.xml\n- Fontes sem nenhuma notícia no período: Valor (impresso)\n\nATRASO (minutos)\nDo horário de publicação ao alerta: mediana 2, 90% até 9, máximo 19.\n  · 19 min — Estadão: STF suspende 81 julgamentos por empate enquanto Lula não indica novo ministro\n  · 18 min — Estadão: Lula diz tentar incluir na equipe de governo adversários que ‘trabalharam contra’ a sua reeleição\n  · 11 min — O Globo: O prêmio de consolação de José Guimarães após ser desalojado do Planalto\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 7.8 / 25.0 (n=22)\n  · Estadão: 14.9 / 23.1 (n=18)\n  · Folha: 4.4 / 6.3 (n=146)\n  · G1: 4.6 / 5.0 (n=22)\n  · O Globo: 8.1 / 11.2 (n=167)\n  · PlatôBR: 1.2 / 1.9 (n=4)\n  · Poder360: 1.8 / 8.7 (n=94)\n  · SBT News: 2.6 / 4.9 (n=37)\n  · UOL: 5.8 / 12.2 (n=206)\n  · Valor: 6.5 / 8.9 (n=48)\n  · Veja: 1.9 / 4.5 (n=67)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
 }
