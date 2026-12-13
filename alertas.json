@@ -1,5 +1,5 @@
 {
-"atualizado": "13/12 20:50",
+"atualizado": "13/12 20:53",
 "alertas": [
 {
 "id": 876,
@@ -1155,22 +1155,6 @@
 "sub": "Republicanos indica Murilo Galdino para o Ministério da Pesca, avançando na composição ministerial.",
 "hora": "11/12 20:53",
 "outros": []
-},
-{
-"id": 770,
-"nota": 9,
-"fonte": "G1",
-"titulo": "Kassab aceita convite de Lula e será o novo ministro das Cidades",
-"link": "https://g1.globo.com/politica/blog/natuza-nery/post/2026/12/11/kassab-negociacoes-sobre-ministerios-do-governo-lula.ghtml",
-"sub": "Manchete atualizada (antes: “Kassab vai ao Palácio da Alvorada em meio a negociações sobre ministérios do governo Lula”). Montagem de fotos com Gilberto Kassab e Lula. Alesp e Reuters O presidente do PSD, Gilberto Kassab, aceitou o convite de Luiz Inácio Lula da Silva (PT) e será o novo ministro das",
-"hora": "11/12 20:52",
-"outros": [
-{
-"f": "Estadão",
-"t": "Lula escolhe Kassab para assumir Ministério das Cidades",
-"l": "https://www.estadao.com.br/politica/lula-escolhe-kassab-para-assumir-ministerio-das-cidades/"
-}
-]
 },
 {
 "id": 772,
