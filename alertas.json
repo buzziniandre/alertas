@@ -1,5 +1,5 @@
 {
-"atualizado": "12/12 23:02",
+"atualizado": "12/12 23:04",
 "alertas": [
 {
 "id": 862,
@@ -8,6 +8,16 @@
 "titulo": "Congresso negocia pautas de interesse próprio no fim da legislatura",
 "link": "https://www1.folha.uol.com.br/poder/2026/12/congresso-negocia-pautas-de-interesse-proprio-no-fim-da-legislatura.shtml",
 "sub": "O Congresso Nacional aprovou na sexta-feira (11) a PEC do ajuste fiscal do governo Lula (PT) com o corte nas emendas parlamentares reduzido a um terço, o fundo partidário fora dos cortes e a volta das doações de empresas a campanhas, proibidas desde 2015. Leia mais (12/12/2026 - 23h00)",
+"hora": "12/12 23:00",
+"outros": []
+},
+{
+"id": 863,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Governo federal terá de revisar mais de 218 mil contratos com valor de R$ 538 bi devido à reforma tributária",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-federal-tera-de-revisar-mais-de-218-mil-contratos-com-valor-de-r-538-bi-devido-a-reforma-tributaria.shtml",
+"sub": "Mais de 218 mil contratos de prestação de serviços e fornecimento de bens ao governo federal, incluindo limpeza, vigilância, manutenção predial e tecnologia, terão seus valores revisados devido à reforma tributária , que prevê alíquota reduzida de 6,3% para compras governamentais. Leia mais (12/12/2",
 "hora": "12/12 23:00",
 "outros": []
 },
