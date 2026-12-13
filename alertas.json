@@ -1,5 +1,5 @@
 {
-"atualizado": "13/12 07:01",
+"atualizado": "13/12 07:06",
 "alertas": [
 {
 "id": 870,
@@ -269,6 +269,11 @@
 "f": "Valor",
 "t": "AGU defende que STF mantenha data de entrada em vigor da escala 5x2",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/12/agu-defende-que-stf-mantenha-data-de-entrada-em-vigor-da-escala-5x2.ghtml"
+},
+{
+"f": "CBN",
+"t": "AGU pede ao STF que mantenha início da escala 5x2 na quarta-feira (16)",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/13/agu-pede-ao-stf-que-mantenha-inicio-da-escala-5x2-na-quarta-feira-16.ghtml"
 }
 ]
 },
@@ -2569,16 +2574,6 @@
 "link": "https://www.metropoles.com/brasil/stf-inicia-julgamento-de-acao-para-barrar-pautas-bomba-no-congresso",
 "sub": "Debate envolve criação de súmula vinculante que declara inconstitucionais leis que concedam benefícios fiscais sem compensação financeira",
 "hora": "11/12 07:12",
-"outros": []
-},
-{
-"id": 605,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "A jogada de Lula para conquistar a fidelidade do Centrão no Congresso",
-"link": "https://veja.abril.com.br/brasil/a-jogada-de-lula-para-conquistar-a-fidelidade-do-centrao-no-congresso/",
-"sub": "Petista atrasou a definição dos ministérios, obrigando os partidos a serem fieis nas votações do pacote fiscal nesta semana",
-"hora": "11/12 07:01",
 "outros": []
 },
 {
