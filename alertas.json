@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 09:51",
+"atualizado": "14/12 10:00",
 "alertas": [
 {
 "id": 903,
@@ -63,6 +63,11 @@
 {
 "f": "Metrópoles",
 "t": "Moraes vota e acompanha Dino pelo início da escala 5x2 em 16 de dezembro",
+"l": "https://www.metropoles.com/colunas/manoela-alcantara/stf-vota-inicio-da-escala-5x2-em-16-de-dezembro"
+},
+{
+"f": "Metrópoles",
+"t": "Moraes vota e acompanha Dino pelo início da escala 5x2 em 16 de dezembro",
 "l": "https://www.metropoles.com/brasil/moraes-vota-e-acompanha-dino-pelo-inicio-da-escala-5x2-em-16-de-dezembro"
 },
 {
@@ -84,6 +89,16 @@
 "f": "Folha",
 "t": "Moraes acompanha Dino por manter fim da escala 6x1 nesta quarta (16)",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/stf-comeca-a-julgar-em-plenario-virtual-regras-de-transicao-da-escala-5x2.shtml"
+},
+{
+"f": "CBN",
+"t": "STF tem dois votos para manter início da escala 5x2 na quarta-feira",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/14/stf-tem-dois-votos-para-manter-inicio-da-escala-5x2-na-quarta-feira.ghtml"
+},
+{
+"f": "Folha",
+"t": "No fim da 6x1, Brasil ignorou os dados",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/no-fim-da-6x1-brasil-ignorou-os-dados.shtml"
 }
 ]
 },
@@ -1209,16 +1224,6 @@
 "link": "https://www1.folha.uol.com.br/poder/2026/12/emenda-de-cotado-para-turismo-no-governo-lula-beneficia-area-onde-familia-prepara-resort.shtml",
 "sub": "Principal cotado para assumir o Ministério do Turismo , o deputado federal Moses Rodrigues (União Brasil-CE) enviou R$ 1,6 milhão em emendas para melhorias de urbanismo no entorno do imóvel em que sua família está construindo um megaempreendimento turístico em Umirim (CE). Leia mais (12/12/2026 - 10",
 "hora": "12/12 10:06",
-"outros": []
-},
-{
-"id": 798,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Lula participa de live neste sábado (12)",
-"link": "https://g1.globo.com/politica/ao-vivo/lula-live-dezembro.ghtml",
-"sub": "Lula participa de live neste sábado (12) Governo está na fase de definição dos ministros que devem compor o próximo mandato. PT deve continuar no comando de Saúde e Educação.",
-"hora": "12/12 09:57",
 "outros": []
 }
 ]
