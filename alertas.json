@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 04:07",
+"atualizado": "14/12 04:16",
 "alertas": [
+{
+"id": 881,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Após aprovar ajuste fiscal, Congresso pode restabelecer reajustes a servidores do Judiciário e Legislativo antes do recesso",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/14/apos-aprovar-ajuste-fiscal-congresso-pode-restabelecer-reajustes-a-servidores-do-judiciario-e-legislativo-antes-do-recesso.ghtml",
+"sub": "Dias após aprovar um pacote de ajuste fiscal que prevê mecanismos de contenção das despesas com pessoal dos três Poderes, o Congresso Nacional deve derrubar vetos do presidente Luiz Inácio Lula da Silva (PT) a aumentos salariais de servidores do Judiciário, do Senado, do Tribunal de Contas da União",
+"hora": "14/12 04:01",
+"outros": []
+},
 {
 "id": 880,
 "nota": 7,
@@ -59,7 +69,13 @@
 "link": "https://www1.folha.uol.com.br/poder/2026/12/lobby-de-empresas-ve-volta-de-doacoes-eleitorais-como-instrumento-para-ampliar-influencia-no-congresso.shtml",
 "sub": "A votação do dispositivo que libera a volta de doações de empresas para campanhas políticas mobilizou o lobby de representantes da iniciativa privada durante a tramitação do pacote fiscal no Congresso Nacional na última semana. O financiamento privado é visto por esses setores como uma forma de ampl",
 "hora": "13/12 12:00",
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Volta do financiamento privado de campanha não é irrestrita, diz relator da PEC",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/14/volta-do-financiamento-privado-de-campanha-nao-e-irrestrita-diz-relator-da-pec.ghtml"
+}
+]
 },
 {
 "id": 875,
