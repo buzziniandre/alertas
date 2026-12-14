@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 17:05",
+"atualizado": "14/12 17:11",
 "alertas": [
 {
 "id": 948,
@@ -171,6 +171,16 @@
 "f": "Folha",
 "t": "Cármen e Moraes seguem Dino, e STF tem 3 votos a 0 por manter fim da escala 6x1 nesta quarta (16)",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/stf-comeca-a-julgar-em-plenario-virtual-regras-de-transicao-da-escala-5x2.shtml"
+},
+{
+"f": "UOL",
+"t": "Escala 5x2 começa na quarta (16); veja o que muda e o que está em discussão",
+"l": "https://economiareal.uol.com.br/noticia/economia/escala-5x2-comeca-na-quarta-16-veja-o-que-muda-e-o-que-esta-em-discussao-2336"
+},
+{
+"f": "CBN",
+"t": "Análise: transição para escala 5x2 gera impasses sobre jornada e pagamento de horas extras",
+"l": "https://cbn.globo.com/politica/entrevista/2026/12/14/analise-transicao-para-escala-5x2-gera-impasses-sobre-jornada-e-pagamento-de-horas-extras.ghtml"
 }
 ]
 },
@@ -1284,22 +1294,6 @@
 "f": "Poder360",
 "t": "Em clima de Natal, Lula diz que “eleição acabou” e agora quer “coalizão”",
 "l": "https://www.poder360.com.br/poder-governo/em-clima-de-natal-lula-diz-que-eleicao-acabou-e-agora-quer-coalizao/"
-}
-]
-},
-{
-"id": 856,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Lula quer conversar com aliados que deixarão vagas antes de anunciar trocas",
-"link": "https://www.cnnbrasil.com.br/blogs/taina-falcao/politica/lula-quer-conversar-com-aliados-que-deixarao-vagas-antes-de-anunciar-trocas/",
-"sub": "Lula articula trocas ministeriais e define conversas com aliados antes de novos anúncios.",
-"hora": "12/12 17:10",
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Em evento natalino, Lula defende harmonia e coalizão com partidos",
-"l": "https://www.cnnbrasil.com.br/politica/em-evento-natalino-lula-defende-harmonia-e-coalizao-com-partidos/"
 }
 ]
 }
