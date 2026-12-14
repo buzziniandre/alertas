@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 08:43",
+"atualizado": "14/12 09:14",
 "alertas": [
+{
+"id": 897,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Por que Lula só anuncia ministros depois de destravar votações no Congresso",
+"link": "https://www.metropoles.com/colunas/matheus-leitao/por-que-lula-so-anuncia-ministros-depois-de-destravar-votacoes-no-congresso",
+"sub": "Anúncio fica para depois do G20 para novo teste; até lá, partidos e deputados convidados votam Orçamento, bets, supersalários e marco da IA",
+"hora": "14/12 09:12",
+"outros": []
+},
 {
 "id": 896,
 "nota": 7,
@@ -115,7 +125,13 @@
 "link": "https://valor.globo.com/brasil/noticia/2026/12/14/dino-antecipa-voto-e-rejeita-adiar-fim-da-escala-6x1.ghtml",
 "sub": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), antecipou ontem (13) seu voto nas ações que questionam a implementação da escala 5x2 e se manifestou contra o adiamento da entrada em vigor do novo regime de trabalho, prevista para a próxima quarta-feira (16). Matéria exclusiva para assinan",
 "hora": "14/12 05:00",
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Fim da escala 6x1: Com voto de Dino contra o adiamento do início da escala, STF retoma julgamento sobre jornada de trabalho",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/14/stf-6x1.ghtml"
+}
+]
 },
 {
 "id": 888,
@@ -205,6 +221,11 @@
 "f": "CBN",
 "t": "STF retoma julgamento de ações que questionam transição para a escala de trabalho 5x2 no país",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/14/stf-retoma-julgamento-de-acoes-que-questionam-transicao-para-a-escala-de-trabalho-5x2-no-pais.ghtml"
+},
+{
+"f": "Veja",
+"t": "O que está em jogo no julgamento da escala 5×2 no STF em cinco respostas",
+"l": "https://veja.abril.com.br/economia/5-respostas-sobre-o-julgamento-da-5x2-no-stf/"
 }
 ]
 },
