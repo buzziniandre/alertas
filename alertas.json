@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 18:16",
+"atualizado": "14/12 18:19",
 "alertas": [
+{
+"id": 954,
+"nota": 8,
+"fonte": "PlatôBR",
+"titulo": "Trabuco mantém aberta a porta que Durigan fechou para o BRB",
+"link": "https://platobr.com.br/trabuco-mantem-aberta-a-porta-que-durigan-fechou-para-o-brb",
+"sub": "A participação do futuro ministro da Fazenda, Luiz Carlos Trabuco, por videoconferência, na reunião entre a governadora do Distrito Federal, C (PP), e o atual titular da pasta, Dario Durigan, na tarde desta segunda-feira, 14, devolveu algum otimismo à comitiva do governo distrital. Pouco antes do en",
+"hora": "14/12 18:19",
+"outros": []
+},
 {
 "id": 953,
 "nota": 8,
@@ -54,6 +64,11 @@
 "f": "Metrópoles",
 "t": "Celina agradece a Lula e Durigan após reunião sobre BRB: \"Solução em dias\".",
 "l": "https://www.metropoles.com/distrito-federal/celina-agradece-a-lula-e-durigan-apos-reuniao-sobre-brb-solucao-em-dias"
+},
+{
+"f": "Estadão",
+"t": "Celina diz que solução ao BRB será encaminhada ‘em poucos dias’, após reunião com Durigan e Trabuco",
+"l": "https://www.estadao.com.br/economia/celina-diz-que-solucao-ao-brb-sera-encaminhada-em-poucos-dias-apos-reuniao-com-durigan-e-trabuco/"
 }
 ]
 },
