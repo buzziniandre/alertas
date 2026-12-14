@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 18:59",
+"atualizado": "14/12 19:30",
 "alertas": [
+{
+"id": 960,
+"nota": 8,
+"fonte": "Veja",
+"titulo": "Fazenda tenta limitar supersalários em até 25% acima do teto",
+"link": "https://veja.abril.com.br/politica/fazenda-tenta-limitar-supersalarios-em-ate-25-acima-do-teto/",
+"sub": "Porposta de corte em penduricalhos do funcionalismo deve ocorrer até terça-feira, 15",
+"hora": "14/12 19:30",
+"outros": []
+},
 {
 "id": 959,
 "nota": 8,
@@ -211,7 +221,13 @@
 "link": "https://www.estadao.com.br/economia/orcamento-2027-congresso-calcula-ganho-de-r-15-bilhoes-em-receitas-com-projeto-de-ajuste-fiscal/",
 "sub": "Manchete atualizada (antes: “Orçamento 2027: Congresso calcula ganho de R$ 15 bilhões em receitas com projeto de ajuste fiscal”).",
 "hora": "14/12 16:13",
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Comissão do Congresso eleva em R$ 15,1 bi receita do Orçamento de 2027 após pacote fiscal",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/14/comissao-do-congresso-eleva-em-r-151-bi-receita-do-orcamento-de-2027-apos-pacote-fiscal.ghtml"
+}
+]
 },
 {
 "id": 942,
