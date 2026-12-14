@@ -1,14 +1,14 @@
 {
-"atualizado": "14/12 15:53",
+"atualizado": "14/12 15:57",
 "alertas": [
 {
-"id": 932,
+"id": 933,
 "nota": 7,
 "fonte": "Estadão",
 "titulo": "Orçamento 2027: Congresso calcula ganho de R$ 15 bilhões em receitas com projeto de ajuste fiscal",
 "link": "https://www.estadao.com.br/economia/orcamento-2027-congresso-calcula-ganho-de-r-15-bilhoes-em-receitas-com-projeto-de-ajuste-fiscal/",
 "sub": "Manchete atualizada (antes: “Orçamento 2027: Comissão aprova relatório de receitas com R$ 15 bi a mais após projeto de ajuste”).",
-"hora": "14/12 15:53",
+"hora": "14/12 15:57",
 "outros": []
 },
 {
@@ -1227,47 +1227,6 @@
 "sub": "A bancada do PT na Alesp (Assembleia Legislativa de São Paulo) enviou um ofício ao presidente Lula manifestando apoio ao nome do advogado Marco Aurélio Carvalho como futuro ministro da Justiça. Leia mais (12/12/2026 - 16h03)",
 "hora": "12/12 16:03",
 "outros": []
-},
-{
-"id": 850,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "AGU pede ao Supremo que rejeite ação sobre o fim da 6 X 1",
-"link": "https://www.poder360.com.br/poder-governo/agu-pede-ao-supremo-que-rejeite-acao-sobre-o-fim-da-6-x-1/",
-"sub": "Governo pede rejeição de pedido da CNI; emenda reduz jornada para 42 horas semanais a partir de 16 de dezembro",
-"hora": "12/12 15:55",
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Governo envia ao STF pedido para rejeitar ação que adia o fim da 6x1",
-"l": "https://www.cnnbrasil.com.br/politica/governo-envia-ao-stf-pedido-para-rejeitar-acao-que-adia-o-fim-da-6x1/"
-},
-{
-"f": "G1",
-"t": "AGU defende que STF mantenha data de entrada em vigor da escala 5x2; STF se prepara para julgar pedido de adiamento",
-"l": "https://g1.globo.com/politica/noticia/2026/12/12/agu-defende-que-stf-mantenha-data-de-entrada-em-vigor-da-escala-5x2-stf-se-prepara-para-julgar-pedido-de-adiamento.ghtml"
-},
-{
-"f": "Valor",
-"t": "AGU defende que STF mantenha data de entrada em vigor da escala 5x2",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/12/agu-defende-que-stf-mantenha-data-de-entrada-em-vigor-da-escala-5x2.ghtml"
-},
-{
-"f": "CBN",
-"t": "AGU pede ao STF que mantenha início da escala 5x2 na quarta-feira (16)",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/13/agu-pede-ao-stf-que-mantenha-inicio-da-escala-5x2-na-quarta-feira-16.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Escala 5x2: AGU defende no STF regras editadas pelo governo e se opõe a adiar nova jornada",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/13/escala-5x2-agu-defende-no-stf-regras-editadas-pelo-governo-e-se-opoe-a-adiar-nova-jornada.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "AGU rejeita adiamento e pede ao STF que mantenha regras para escala 5x2",
-"l": "https://www.metropoles.com/brasil/agu-rejeita-adiamento-e-pede-ao-stf-que-mantenha-regras-para-escala-5x2"
-}
-]
 }
 ]
 }
