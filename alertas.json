@@ -1,36 +1,15 @@
 {
-"atualizado": "14/12 15:51",
+"atualizado": "14/12 15:53",
 "alertas": [
 {
-"id": 912,
+"id": 932,
 "nota": 7,
 "fonte": "Estadão",
 "titulo": "Orçamento 2027: Congresso calcula ganho de R$ 15 bilhões em receitas com projeto de ajuste fiscal",
 "link": "https://www.estadao.com.br/economia/orcamento-2027-congresso-calcula-ganho-de-r-15-bilhoes-em-receitas-com-projeto-de-ajuste-fiscal/",
 "sub": "Manchete atualizada (antes: “Orçamento 2027: Comissão aprova relatório de receitas com R$ 15 bi a mais após projeto de ajuste”).",
-"hora": "14/12 15:51",
-"outros": [
-{
-"f": "UOL",
-"t": "Orçamento de 2027 ganha R$ 15,1 bilhões em receita após pacote fiscal",
-"l": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/14/orcamento-de-2027-ganha-r-151-bilhoes-em-receita-apos-pacote-fiscal.htm"
-},
-{
-"f": "Folha",
-"t": "Relatório do Orçamento inclui R$ 15 bi em receitas extras após pacote; governo previa R$ 22 bi",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/relatorio-do-orcamento-inclui-r-15-bi-em-receitas-extras-apos-pacote-governo-previa-r-22-bi.shtml"
-},
-{
-"f": "Metrópoles",
-"t": "Orçamento 2027: comissão reduz previsão de ganhos com ajuste fiscal de Lula",
-"l": "https://www.metropoles.com/brasil/orcamento-2027-comissao-reduz-previsao-de-ganhos-com-ajuste-fiscal-de-lula"
-},
-{
-"f": "Valor",
-"t": "Comissão do Orçamento aprova relatório que eleva em R$ 15,1 bi previsão da arrecadação em 2027",
-"l": "https://valor.globo.com/politica/noticia/2026/12/14/comissao-do-orcamento-aprova-relatorio-que-eleva-em-r-151-bi-previsao-da-arrecadacao-em-2027.ghtml"
-}
-]
+"hora": "14/12 15:53",
+"outros": []
 },
 {
 "id": 929,
@@ -149,6 +128,37 @@
 "sub": "Fernanda Machiaveli deve seguir à frente do Desenvolvimento Agrário no novo mandato.",
 "hora": "14/12 14:25",
 "outros": []
+},
+{
+"id": 912,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Orçamento de 2027 ganha R$ 15,1 bilhões em receita após pacote fiscal",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/14/orcamento-de-2027-ganha-r-151-bilhoes-em-receita-apos-pacote-fiscal.htm",
+"sub": "O Orçamento de 2027 terá um reforço de R$ 15,1 bilhões na arrecadação em virtude do projeto de lei do pacote de ajuste fiscal aprovado pelo Congresso Nacional na semana passada. A estimativa foi apresentada hoje pelo relator da receita do Projeto de Lei Orçamentária Anual (PLOA) de 2027, deputado Ne",
+"hora": "14/12 13:57",
+"outros": [
+{
+"f": "Folha",
+"t": "Relatório do Orçamento inclui R$ 15 bi em receitas extras após pacote; governo previa R$ 22 bi",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/relatorio-do-orcamento-inclui-r-15-bi-em-receitas-extras-apos-pacote-governo-previa-r-22-bi.shtml"
+},
+{
+"f": "Metrópoles",
+"t": "Orçamento 2027: comissão reduz previsão de ganhos com ajuste fiscal de Lula",
+"l": "https://www.metropoles.com/brasil/orcamento-2027-comissao-reduz-previsao-de-ganhos-com-ajuste-fiscal-de-lula"
+},
+{
+"f": "Valor",
+"t": "Comissão do Orçamento aprova relatório que eleva em R$ 15,1 bi previsão da arrecadação em 2027",
+"l": "https://valor.globo.com/politica/noticia/2026/12/14/comissao-do-orcamento-aprova-relatorio-que-eleva-em-r-151-bi-previsao-da-arrecadacao-em-2027.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Comissão eleva em R$ 15 bi previsão de arrecadação do Orçamento para 2027",
+"l": "https://www.cnnbrasil.com.br/politica/comissao-eleva-em-r-15-bi-previsao-de-arrecadacao-do-orcamento-para-2027/"
+}
+]
 },
 {
 "id": 920,
