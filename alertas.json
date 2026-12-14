@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 13:05",
+"atualizado": "14/12 13:07",
 "alertas": [
 {
 "id": 919,
@@ -1124,16 +1124,6 @@
 ]
 },
 {
-"id": 834,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Em ironia contra teoria da conspiração, Live com Lula e Janones tem presença de servidor apontado como 'sósia' do presidente",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/12/em-ironia-contra-teoria-da-conspiracao-live-com-lula-e-janones-tem-presenca-de-servidor-apontado-como-sosia-do-presidente.ghtml",
-"sub": "Um funcionário da Presidência da República, Moacir Bortolozo, foi um dos convidados da transmissão semanal feita entre o presidente Lula (PT) e o deputado federal André Janones (Rede-MG) neste objetivo. O objetivo da participação do servidor foi ironizar e mais uma vez desmentir uma teoria da conspi",
-"hora": "12/12 13:49",
-"outros": []
-},
-{
 "id": 846,
 "nota": 8,
 "fonte": "Estadão",
@@ -1208,37 +1198,6 @@
 "link": "https://www.poder360.com.br/poder-governo/lula-ainda-negocia-ministerios-e-desiste-de-anunciar-escolhidos/",
 "sub": "Presidente iria dizer neste sábado quem iria para a Esplanada, mas como não fechou negociação com todos os partidos preferiu deixar para semana que vem, quando voltar da cúpula do G20",
 "hora": "12/12 13:06",
-"outros": []
-},
-{
-"id": 836,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Lula reage ao pedido de adiamento da escala 5×2 feito pela PGR e revela ligação a Gonet",
-"link": "https://veja.abril.com.br/politica/lula-diz-que-stf-deveria-arquivar-pedido-de-adiamento-da-escala-5x2-e-que-ligou-para-pgr/",
-"sub": "Manchete atualizada (antes: “Lula diz que STF deveria arquivar pedido de adiamento da escala 5×2 e que ligou para PGR”). STF começa a julgar pedidos para postergar início da redução da jornada de trabalho na segunda-feira, 14",
-"hora": "12/12 13:06",
-"outros": [
-{
-"f": "Folha",
-"t": "Lula rejeita adiamento da jornada 5x2 e cobra diálogo com empresários",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/lula-rejeita-adiamento-da-jornada-5x2-e-cobra-dialogo-com-empresarios.shtml"
-},
-{
-"f": "UOL",
-"t": "AGU defende no STF regras da escala 5x2 e da jornada de 42 horas",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/12/agu-defende-no-stf-regras-da-escala-5x2-e-da-jornada-de-42-horas.htm"
-}
-]
-},
-{
-"id": 835,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Lula adia anúncio de ministros do 4º mandato para depois da viagem ao G20",
-"link": "https://www.metropoles.com/brasil/lula-adia-anuncio-de-ministros-do-4o-mandato-para-depois-da-viagem-ao-g20",
-"sub": "Presidente afirmou que ainda está conversando com partidos e só fará anuncio dos nomes após voltar de viagem",
-"hora": "12/12 13:03",
 "outros": []
 },
 {
