@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 18:50",
+"atualizado": "14/12 18:52",
 "alertas": [
+{
+"id": 958,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Pacote fiscal prevę 'Desenrola para bancos' e pode impactar ajuste",
+"link": "https://economia.uol.com.br/colunas/mariana-barbosa/2026/12/14/lei-do-ajuste-fiscal-preve-desenrola-para-bancos.htm",
+"sub": "Um artigo sobre compensaçăo de crédito tributário de bancos aprovado na nova lei do ajuste fiscal ? que aguarda sançăo presidencial ? tem potencial de reduzir os efeitos do pacote, dizem fontes do mercado financeiro.",
+"hora": "14/12 18:50",
+"outros": []
+},
 {
 "id": 957,
 "nota": 7,
