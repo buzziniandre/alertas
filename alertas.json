@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 09:25",
+"atualizado": "14/12 09:32",
 "alertas": [
+{
+"id": 901,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "O papel do petróleo na reforma da Previdência elogiada por Trabuco",
+"link": "https://veja.abril.com.br/economia/o-papel-do-petroleo-na-reforma-da-previdencia-elogiada-por-trabuco/",
+"sub": "Estudo citado pelo futuro ministro da Fazenda prevê o uso de royalties e de imóveis da União para financiar a transição para a capitalização",
+"hora": "14/12 09:30",
+"outros": []
+},
 {
 "id": 898,
 "nota": 7,
@@ -28,7 +38,17 @@
 {
 "f": "Metrópoles",
 "t": "Moraes vota e acompanha Dino pelo início da escala 5x2 em 16 de dezembro",
+"l": "https://www.metropoles.com/brasil/stf-vota-inicio-da-escala-5x2-em-16-de-dezembro"
+},
+{
+"f": "Metrópoles",
+"t": "Moraes vota e acompanha Dino pelo início da escala 5x2 em 16 de dezembro",
 "l": "https://www.metropoles.com/brasil/moraes-vota-e-acompanha-dino-pelo-inicio-da-escala-5x2-em-16-de-dezembro"
+},
+{
+"f": "Poder360",
+"t": "Moraes acompanha Dino para manter fim da 6 X 1 a partir de 4ª",
+"l": "https://www.poder360.com.br/poder-justica/moraes-acompanha-dino-para-manter-fim-da-6-x-1-a-partir-de-4a/"
 }
 ]
 },
