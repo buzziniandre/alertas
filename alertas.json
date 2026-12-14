@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 09:14",
+"atualizado": "14/12 09:18",
 "alertas": [
+{
+"id": 898,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Fim da escala 6x1: Moraes acompanha Dino no STF e vota contra adiamento do início da escala; placar é de 2x0",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/14/stf-6x1.ghtml",
+"sub": "Manchete atualizada (antes: “Fim da escala 6x1: Com voto de Dino contra o adiamento do início da escala, STF retoma julgamento sobre jornada de trabalho”). O Supremo Tribunal Federal (STF) retoma nesta segunda-feira o julgamento de quatro ações sobre o fim da escala de trabalho 6x1. A Corte analisa ",
+"hora": "14/12 09:18",
+"outros": []
+},
 {
 "id": 897,
 "nota": 7,
@@ -127,9 +137,9 @@
 "hora": "14/12 05:00",
 "outros": [
 {
-"f": "O Globo",
-"t": "Fim da escala 6x1: Com voto de Dino contra o adiamento do início da escala, STF retoma julgamento sobre jornada de trabalho",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/14/stf-6x1.ghtml"
+"f": "G1",
+"t": "Moraes acompanha Dino e STF tem 2x0 para manter regras de implementação da escala 5x2",
+"l": "https://g1.globo.com/politica/noticia/2026/12/14/julgamento-5x2-stf.ghtml"
 }
 ]
 },
@@ -226,6 +236,11 @@
 "f": "Veja",
 "t": "O que está em jogo no julgamento da escala 5×2 no STF em cinco respostas",
 "l": "https://veja.abril.com.br/economia/5-respostas-sobre-o-julgamento-da-5x2-no-stf/"
+},
+{
+"f": "CNN Brasil",
+"t": "STF retoma julgamento sobre regras de transição para a escala 5x2",
+"l": "https://www.cnnbrasil.com.br/politica/stf-julga-acoes-transicao-escala-5x2/"
 }
 ]
 },
