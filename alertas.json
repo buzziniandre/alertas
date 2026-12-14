@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 06:54",
+"atualizado": "14/12 07:09",
 "alertas": [
 {
 "id": 894,
@@ -190,6 +190,11 @@
 "f": "Veja",
 "t": "STF terá semana decisiva com julgamento de temas que dividem a Corte",
 "l": "https://veja.abril.com.br/brasil/stf-tera-semana-decisiva-com-julgamento-de-temas-que-dividem-a-corte/"
+},
+{
+"f": "CBN",
+"t": "STF retoma julgamento de ações que questionam transição para a escala de trabalho 5x2 no país",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/14/stf-retoma-julgamento-de-acoes-que-questionam-transicao-para-a-escala-de-trabalho-5x2-no-pais.ghtml"
 }
 ]
 },
@@ -1118,22 +1123,6 @@
 "sub": "Prestes a ser substituído por Isnaldo Bulhões na Secretaria de Relações Institucionais da Presidência, José Guimarães deverá sair do Palácio do Planalto e retornar para o Ceará, onde ganhará uma secretaria estadual no governo de Elmano de Freitas. Matéria exclusiva para assinantes. Para ter acesso c",
 "hora": "12/12 07:07",
 "outros": []
-},
-{
-"id": 793,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "A volta de doações de empresas nas eleições",
-"link": "https://oglobo.globo.com/blogs/fumus-boni-iuris/post/2026/12/a-volta-de-doacoes-de-empresas-nas-eleicoes.ghtml",
-"sub": "Vetado há 11 anos, o financiamento empresarial nas eleições é aprovado pelo Congresso em meio à tramitação do pacote fiscal. Nesta edição, destacamos ainda os novos movimentos do caso Master e o debate sobre a reforma do Código Civil. Inscreva-se na newsletter Fumus Boni Iuris. Congresso aprova volt",
-"hora": "12/12 07:00",
-"outros": [
-{
-"f": "UOL",
-"t": "Doações de empresas a candidatos passaram de R$ 1 bi quando ainda eram permitidas",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/12/doacoes-de-empresas-a-candidatos-passaram-de-r-1-bi-quando-ainda-eram-permitidas.htm"
-}
-]
 }
 ]
 }
