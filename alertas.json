@@ -1,19 +1,34 @@
 {
-"atualizado": "14/12 09:23",
+"atualizado": "14/12 09:25",
 "alertas": [
 {
 "id": 898,
 "nota": 7,
 "fonte": "O Globo",
-"titulo": "Fim da escala 6x1: Com voto de Dino contra o adiamento do início da escala, STF retoma julgamento sobre jornada de trabalho",
+"titulo": "Fim da escala 6x1: Moraes acompanha Dino no STF e vota contra adiamento do início da escala; placar é de 2x0",
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/14/stf-6x1.ghtml",
-"sub": "Manchete atualizada (antes: “Fim da escala 6x1: Moraes acompanha Dino no STF e vota contra adiamento do início da escala; placar é de 2x0”). O Supremo Tribunal Federal (STF) retoma nesta segunda-feira o julgamento de quatro ações sobre o fim da escala de trabalho 6x1. A Corte analisa se a nova escal",
-"hora": "14/12 09:23",
+"sub": "Manchete atualizada (antes: “Fim da escala 6x1: Com voto de Dino contra o adiamento do início da escala, STF retoma julgamento sobre jornada de trabalho”). O Supremo Tribunal Federal (STF) retoma nesta segunda-feira o julgamento de quatro ações sobre o fim da escala de trabalho 6x1. A Corte analisa ",
+"hora": "14/12 09:25",
 "outros": [
+{
+"f": "SBT News",
+"t": "Moraes acompanha Dino e STF tem 2 x 0 para manter calendário do fim da 6x1",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/julgamento-stf-calendario-fim-da-6x1"
+},
 {
 "f": "CNN Brasil",
 "t": "STF tem 2 a 0 a favor do início da escala 5x2 em 16 de dezembro",
 "l": "https://www.cnnbrasil.com.br/politica/stf-julga-acoes-transicao-escala-5x2/"
+},
+{
+"f": "UOL",
+"t": "Moraes acompanha Dino e vota para transição à 5x2 começar na quarta-feira",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/moraes-acompanha-dino-e-vota-para-transicao-a-5x2-comecar-na-quarta-feira.ghtm"
+},
+{
+"f": "Metrópoles",
+"t": "Moraes vota e acompanha Dino pelo início da escala 5x2 em 16 de dezembro",
+"l": "https://www.metropoles.com/brasil/moraes-vota-e-acompanha-dino-pelo-inicio-da-escala-5x2-em-16-de-dezembro"
 }
 ]
 },
@@ -25,6 +40,16 @@
 "link": "https://www.metropoles.com/colunas/matheus-leitao/jeito-mineiro-de-reginaldo-lopes-pode-ajudar-a-comunicacao-de-lula",
 "sub": "Favorito para a Secom, deputado de Bom Sucesso traz no currículo a Lei de Acesso à Informação, o fim da 6x1 e a fama de saber ouvir",
 "hora": "14/12 09:21",
+"outros": []
+},
+{
+"id": 900,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Lula deve enviar ao Congresso nesta segunda (14) projeto para acabar com supersalários no serviço público",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/14/lula-deve-enviar-ao-congresso-nesta-segunda-14-projeto-para-acabar-com-supersalarios-no-servico-publico.ghtml",
+"sub": "O presidente Lula afirmou que vai enviar ao Congresso Nacional, nesta segunda-feira, um projeto de lei para acabar com os chamados supersalários no serviço público. A proposta mira os pagamentos extras, conhecidos como penduricalhos, que fazem a remuneração de servidores ultrapassar o limite previst",
+"hora": "14/12 09:13",
 "outros": []
 },
 {
