@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 11:57",
+"atualizado": "14/12 12:03",
 "alertas": [
 {
 "id": 913,
@@ -1273,88 +1273,6 @@
 "l": "https://sbtnews.sbt.com.br/noticia/politica/lula-diz-que-anunciara-ministros-apos-voltar-de-viagem-aos-eua"
 }
 ]
-},
-{
-"id": 824,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "“Não aceitaremos retrocesso”, diz Luiz Marinho sobre fim da 6 X 1",
-"link": "https://www.poder360.com.br/poder-economia/nao-aceitaremos-retrocesso-diz-luiz-marinho-sobre-fim-da-6-x-1/",
-"sub": "Ministro do Trabalho afirma que, se necessário, haverá mobilização da sociedade; fala vem após pedido da PGR para adiamento",
-"hora": "12/12 12:01",
-"outros": [
-{
-"f": "UOL",
-"t": "Lula critica empresários e diz que 'não tem porque adiar' fim da 6x1",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/lula-critica-empresarios-fim-escala-6x1.ghtm"
-},
-{
-"f": "Poder360",
-"t": "Não há necessidade de atrasar, diz Lula sobre fim da 6 X 1",
-"l": "https://www.poder360.com.br/poder-governo/nao-ha-necessidade-de-atrasar-diz-lula-sobre-fim-da-6-x-1/"
-}
-]
-},
-{
-"id": 826,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Lula diz que enviará projeto ao Congresso contra supersalários na segunda",
-"link": "https://www.metropoles.com/brasil/lula-diz-que-enviara-projeto-ao-congresso-contra-supersalarios-na-segunda",
-"sub": "O presidente afirmou neste sábado (12/12) que enviará ao Congresso Nacional um projeto de lei para acabar com os supersalários",
-"hora": "12/12 12:01",
-"outros": [
-{
-"f": "O Globo",
-"t": "Lula diz que enviará projeto sobre supersalários ao Congresso na segunda-feira",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/12/lula-diz-que-enviara-projeto-sobre-supersalarios-na-proxima-semana.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Lula diz que enviará projeto sobre supersalários na segunda-feira (14)",
-"l": "https://www.cnnbrasil.com.br/politica/lula-diz-que-enviara-projeto-sobre-supersalarios-na-segunda-feira-14/"
-},
-{
-"f": "G1",
-"t": "Lula fala em 'reforma política' e 'reforma do Judiciário' e diz que enviará projeto contra supersalários",
-"l": "https://g1.globo.com/politica/noticia/2026/12/12/lula-fala-em-reforma-politica-e-reforma-do-judiciario-e-diz-que-enviara-projeto-contra-supersalarios.ghtml"
-},
-{
-"f": "SBT News",
-"t": "Lula diz que enviará projeto contra supersalários ao Congresso na segunda",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-diz-que-enviara-projeto-contra-supersalarios-ao-congresso-na-segunda"
-},
-{
-"f": "Veja",
-"t": "Lula revela quando vai enviar projeto sobre supersalários ao Congresso",
-"l": "https://veja.abril.com.br/politica/lula-revela-quando-vai-enviar-projeto-sobre-supersalarios-ao-congresso/"
-},
-{
-"f": "G1",
-"t": "Em live, Lula fala em reforma política e do Judiciário e diz que enviará projeto contra supersalários",
-"l": "https://g1.globo.com/politica/noticia/2026/12/12/lula-live-sabado-anuncio-ministros.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Lula diz que enviará na 2ª ao Congresso projeto sobre supersalários",
-"l": "https://www.poder360.com.br/poder-governo/lula-diz-que-enviara-na-2a-ao-congresso-projeto-sobre-supersalarios/"
-},
-{
-"f": "UOL",
-"t": "Lula diz que vai mandar projeto sobre supersalários ao Congresso na segunda-feira",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/12/lula-diz-que-vai-mandar-projeto-sobre-supersalarios-ao-congresso-na-segunda-feira.htm"
-}
-]
-},
-{
-"id": 823,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Taxação das big techs pode encarecer delivery e não alcança assinatura de serviços de IA e nuvem",
-"link": "https://c-level.folha.uol.com.br/negocios/2026/12/taxacao-das-big-techs-pode-encarecer-delivery-e-nao-alcanca-assinatura-de-servicos-de-ia-e-nuvem.shtml",
-"sub": "Compras em marketplaces e pedidos de comida e corridas por aplicativo podem ficar mais caros com a taxação das big techs aprovada pelo Congresso na quinta-feira (10). Leia mais (12/12/2026 - 12h00)",
-"hora": "12/12 12:00",
-"outros": []
 },
 {
 "id": 828,
