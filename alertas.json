@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 19:32",
+"atualizado": "14/12 19:50",
 "alertas": [
+{
+"id": 962,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Alckmin reúne Hugo e Alcolumbre para discutir projeto sobre supersalários",
+"link": "https://www.cnnbrasil.com.br/politica/alckmin-reune-hugo-e-alcolumbre-para-discutir-projeto-sobre-supersalarios/",
+"sub": "Alckmin negocia projeto contra supersalários com líderes do Congresso, gerando impacto fiscal relevante",
+"hora": "14/12 19:50",
+"outros": []
+},
 {
 "id": 960,
 "nota": 8,
@@ -139,6 +149,11 @@
 "f": "Estadão",
 "t": "Celina diz que solução ao BRB será encaminhada ‘em poucos dias’, após reunião com Durigan e Trabuco",
 "l": "https://www.estadao.com.br/economia/celina-diz-que-solucao-ao-brb-sera-encaminhada-em-poucos-dias-apos-reuniao-com-durigan-e-trabuco/"
+},
+{
+"f": "CNN Brasil",
+"t": "Após reunião na Fazenda, Celina indica solução sobre BRB em “poucos dias”",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/apos-reuniao-na-fazenda-celina-indica-solucao-sobre-brb-em-poucos-dias/"
 }
 ]
 },
