@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 18:14",
+"atualizado": "14/12 18:16",
 "alertas": [
+{
+"id": 953,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Lula convida presidente do partido de Tarcísio de Freitas para ministério",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/lula-convida-presidente-do-partido-de-tarcisio-de-freitas-para-ministerio.shtml",
+"sub": "O presidente Lula ( PT ) convidou o deputado federal e presidente do Republicanos , Marcos Pereira (SP), para ser ministro de Portos e Aeroportos de seu governo. Ele ainda não deu uma resposta definitiva ao convite, segundo relataram à Folha pessoas a par da discussão. Leia mais (12/14/2026 - 18h13)",
+"hora": "14/12 18:13",
+"outros": []
+},
 {
 "id": 952,
 "nota": 7,
