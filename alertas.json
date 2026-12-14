@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 15:15",
+"atualizado": "14/12 15:19",
 "alertas": [
 {
 "id": 929,
@@ -8,7 +8,7 @@
 "titulo": "Cármen Lúcia segue Dino e vota para manter início da escala 5x2 nesta quarta-feira; placar está 3x0",
 "link": "https://www.estadao.com.br/economia/dino-antecipa-voto-e-propoe-manter-inicio-da-5x2-no-dia-16-com-jornada-de-8h24-durante-transicao/",
 "sub": "Manchete atualizada (antes: “Moraes segue Dino e vota para manter início da 5x2 no dia 16, com jornada de 8h24 durante transição”).",
-"hora": "14/12 15:15",
+"hora": "14/12 15:17",
 "outros": []
 },
 {
@@ -19,6 +19,26 @@
 "link": "https://www.poder360.com.br/reforma-tributaria-2027/cashback-da-cbs-dara-desconto-de-ate-r-37-em-contas/",
 "sub": "Benefício será aplicado nas faturas de luz, água, esgoto, gás e telecomunicações a partir de janeiro de 2027",
 "hora": "14/12 15:13",
+"outros": []
+},
+{
+"id": 931,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Governo decide que Lei Rouanet e Lei do Audiovisual ficarão de fora do corte de gastos da lei do ajuste",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/governo-decide-que-lei-rouanet-e-lei-do-audiovisual-ficarao-de-fora-do-corte-de-gastos-da-lei-do-ajuste.ghtml",
+"sub": "Numa reunião realizada hoje no Ministério do Planejamento, Margareth Menezes obteve a aprovação de um pleito do Ministério da Cultura: a Lei Rouanet e a Lei do Audiovisual — de incentivo fiscal voltada para a produção cinematográfica — ficarão de fora dos cortes e travas de gastos da lei do ajuste f",
+"hora": "14/12 15:11",
+"outros": []
+},
+{
+"id": 930,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Fernanda Machiaveli deve permanecer à frente do MDA, apesar de pressão do MST",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/14/fernanda-machiaveli-deve-permanecer-a-frente-do-mda-apesar-de-pressao-do-mst.htm",
+"sub": "A ministra do Desenvolvimento Agrário e Agricultura Familiar (MDA), Fernanda Machiaveli, deve permanecer à frente da pasta no governo Lula 4. Em meio à montagem da Esplanada dos Ministérios do quarto mandato do presidente Lula, Machiaveli teve seu nome indicado pelo Partido dos Trabalhadores (PT).",
+"hora": "14/12 15:11",
 "outros": []
 },
 {
