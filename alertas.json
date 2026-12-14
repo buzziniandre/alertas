@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 16:13",
+"atualizado": "14/12 16:24",
 "alertas": [
 {
 "id": 941,
@@ -8,6 +8,16 @@
 "titulo": "Orçamento 2027: Comissão aprova relatório de receitas com R$ 15 bi a mais após projeto de ajuste",
 "link": "https://www.estadao.com.br/economia/orcamento-2027-congresso-calcula-ganho-de-r-15-bilhoes-em-receitas-com-projeto-de-ajuste-fiscal/",
 "sub": "Manchete atualizada (antes: “Orçamento 2027: Congresso calcula ganho de R$ 15 bilhões em receitas com projeto de ajuste fiscal”).",
+"hora": "14/12 16:13",
+"outros": []
+},
+{
+"id": 942,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Cotado para ministério, Isnaldo mantém no gabinete com salário de R$ 23 mil assessor que fechou acordo com MP para devolver dinheiro desviado",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/14/cotado-para-ministerio-isnaldo-mantem-no-gabinete-com-salario-de-r-23-mil-assessor-que-fechou-acordo-com-mp-para-devolver-dinheiro-desviado.ghtml",
+"sub": "Cotado para comandar o ministério responsável pela articulação política do novo governo de Luiz Inácio Lula da Silva, o líder do MDB na Câmara, Isnaldo Bulhões (AL), mantém no gabinete com salário de R$ 23 mil um assessor que se comprometeu com o Ministério Público (MP) a devolver dinheiro desviado",
 "hora": "14/12 16:13",
 "outros": []
 },
@@ -54,6 +64,11 @@
 "f": "G1",
 "t": "Salários de juízes aumentaram em 23 tribunais após decisão do STF sobre penduricalhos, diz estudo",
 "l": "https://g1.globo.com/politica/noticia/2026/12/14/salarios-de-juizes-aumentaram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-diz-estudo.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Judiciário remaneja penduricalhos após decisão do STF sobre supersalários e amplia remuneração em 23 tribunais, diz estudo",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/14/judiciario-remaneja-penduricalhos-apos-decisao-do-stf-sobre-supersalarios-e-amplia-remuneracao-em-23-tribunais-diz-estudo.ghtml"
 }
 ]
 },
@@ -1253,16 +1268,6 @@
 "l": "https://cbn.globo.com/belo-horizonte/noticia/2026/12/13/prefeitura-de-bh-garante-carnaval-2027-apos-cleitinho-anunciar-corte-de-patrocinio.ghtml"
 }
 ]
-},
-{
-"id": 853,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Presidente inaugura estilo 'Lulinha sem freio' e expõe Camilo Santana na live",
-"link": "https://valor.globo.com/politica/noticia/2026/12/12/presidente-inaugura-estilo-lulinha-sem-freio-e-expoe-camilo-santana-na-live.ghtml",
-"sub": "Ao adiar o anúncio de uma leva de ministros prometida para a ‘live’ semanal com o deputado federal André Janones (Rede-MG), o presidente Luiz Inácio Lula da Silva disse que preferia fazê-lo quando voltasse da reunião do G20 nos EUA porque acabaria por causar algumas insatisfações com as quais não te",
-"hora": "12/12 16:17",
-"outros": []
 }
 ]
 }
