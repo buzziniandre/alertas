@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 15:03",
+"atualizado": "14/12 15:08",
 "alertas": [
 {
 "id": 925,
@@ -7,8 +7,18 @@
 "fonte": "Metrópoles",
 "titulo": "Podemos pede ministério a Lula e espera resposta ainda nesta semana",
 "link": "https://www.metropoles.com/brasil/podemos-pede-ministerio-a-lula-e-espera-resposta-ainda-nesta-semana",
-"sub": "Podemos cobra definição de Lula sobre ministério e mantém pressão na montagem da Esplanada",
-"hora": "14/12 15:03",
+"sub": "Dirigentes se reuniram com Lula na semana passada. Partido já chegou a um entendimento com Planalto sobre cargos em outros escalões",
+"hora": "14/12 15:02",
+"outros": []
+},
+{
+"id": 926,
+"nota": 8,
+"fonte": "Veja",
+"titulo": "STF tem placar de três votos a zero para manter início da escala 5×2 nesta semana",
+"link": "https://veja.abril.com.br/brasil/stf-tem-placar-de-tres-votos-a-zero-para-manter-inicio-da-escala-5x2-nesta-semana/",
+"sub": "Alexandre de Moraes e Cármen Lúcia acompanharam voto do relator, Flávio Dino, que preserva calendário aprovado pelo Congresso",
+"hora": "14/12 14:57",
 "outros": []
 },
 {
