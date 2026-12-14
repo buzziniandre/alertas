@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 10:34",
+"atualizado": "14/12 10:38",
 "alertas": [
 {
 "id": 908,
@@ -9,7 +9,13 @@
 "link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/durigan-diz-que-solucao-para-o-brb-nao-e-aquisicao-pela-caixa.ghtml",
 "sub": "O ministro Dario Durigan disse que a solução para o BRB não será a aquisição do banco pela Caixa. O ministro disse que a Caixa já tem estudos concluídos que apontam que a federalização não é o caminho. Durigan se encontra às 16h com a governado do Distrito Federal, Celina Leão. - A Caixa Econômica F",
 "hora": "14/12 10:24",
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "Fazenda descarta compra do BRB pela Caixa e busca alternativas",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/fazenda-descarta-compra-do-brb-pela-caixa-e-busca-alternativas"
+}
+]
 },
 {
 "id": 906,
@@ -175,6 +181,11 @@
 "f": "G1",
 "t": "Governo deve encaminhar projeto para combater supersalários ao Congresso nesta segunda, diz ministro",
 "l": "https://g1.globo.com/politica/noticia/2026/12/14/durigan-diz-que-governo-deve-encaminhar-projeto-para-combater-supersalarios-ao-congresso-nesta-segunda.ghtml"
+},
+{
+"f": "Valor",
+"t": "Durigan diz que Fazenda deve encaminhar nesta segunda-feira projeto para limitar supersalários",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/14/durigan-diz-que-fazenda-deve-encaminhar-nesta-segunda-feira-projeto-para-limitar-supersalarios.ghtml"
 }
 ]
 },
@@ -1245,16 +1256,6 @@
 "link": "https://veja.abril.com.br/politica/ministro-defende-que-stf-mantenha-implementacao-da-escala-5x2-apos-manifestacao-do-pgr/",
 "sub": "Manchete atualizada (antes: “Ministro defende que STF mantenha implementação da escala 5×2 após manifestação do PGR”). Procuradoria-Geral da República fez pedido ao Supremo com a justificativa de que há 'dificuldade concreta' para que as empresas se organizem",
 "hora": "12/12 11:27",
-"outros": []
-},
-{
-"id": 802,
-"nota": 8,
-"fonte": "Poder360",
-"titulo": "Ao vivo: Lula faz live com André Janones",
-"link": "https://www.poder360.com.br/poder-governo/ao-vivo-lula-faz-live-com-andre-janones-2/",
-"sub": "Presidente deve aproveitar conversa neste sábado (12.dez) para anunciar novos ministros de seu 4º mandato",
-"hora": "12/12 10:36",
 "outros": []
 }
 ]
