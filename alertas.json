@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 11:12",
+"atualizado": "14/12 11:16",
 "alertas": [
 {
 "id": 910,
@@ -521,7 +521,13 @@
 "link": "https://oglobo.globo.com/politica/noticia/2026/12/14/a-frente-da-seguranca-publica-alckmin-preve-secretarias-de-dados-e-integracao-com-estados-e-prepara-mudancas-em-presidios.ghtml",
 "sub": "O futuro ministro da Segurança, Geraldo Alckmin (PSB), pretende aproximar o governo federal dos estados na gestão da área e avalia uma reestruturação interna. Segundo pessoas a par das conversas, o desenho inicial do ministério prevê duas novas secretarias nacionais: uma responsável pela interlocuçã",
 "hora": "14/12 03:30",
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Alckmin ouve gestores e diretores de polícias por “raio-x” na Segurança",
+"l": "https://www.cnnbrasil.com.br/blogs/elijonasmaia/politica/alckmin-ouve-gestores-e-diretores-de-policias-por-raio-x-na-seguranca/"
+}
+]
 },
 {
 "id": 877,
@@ -1327,16 +1333,6 @@
 "link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/cotado-para-justica-advogado-critica-tentativa-de-ministros-do-stf-de-interferir-em-escolha-de-lula.shtml",
 "sub": "Manchete atualizada (antes: “Cotado para Justiça, advogado critica tentativa de ministros do STF de interferir em escolha de Lula”). Cotado para o Ministério da Justiça , o advogado Marco Aurélio Carvalho diz que seria uma \"indignidade\" para ministros do STF (Supremo Tribunal Federal) tentar interfe",
 "hora": "12/12 11:39",
-"outros": []
-},
-{
-"id": 810,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Escala 5×2: ministro defende que STF mantenha implementação após manifestação da PGR por adiamento",
-"link": "https://veja.abril.com.br/politica/ministro-defende-que-stf-mantenha-implementacao-da-escala-5x2-apos-manifestacao-do-pgr/",
-"sub": "Manchete atualizada (antes: “Ministro defende que STF mantenha implementação da escala 5×2 após manifestação do PGR”). Procuradoria-Geral da República fez pedido ao Supremo com a justificativa de que há 'dificuldade concreta' para que as empresas se organizem",
-"hora": "12/12 11:27",
 "outros": []
 }
 ]
