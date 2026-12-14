@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 10:11",
+"atualizado": "14/12 10:16",
 "alertas": [
+{
+"id": 906,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Indicação do Republicanos para Esplanada enfrenta resistência do Planalto",
+"link": "https://www.cnnbrasil.com.br/blogs/taina-falcao/politica/indicacao-do-republicanos-para-esplanada-enfrenta-resistencia-do-planalto/",
+"sub": "Resistência do Planalto à indicação do Republicanos gera nova indefinição na montagem da Esplanada e calendário de votações.",
+"hora": "14/12 10:16",
+"outros": []
+},
 {
 "id": 905,
 "nota": 8,
@@ -140,7 +150,13 @@
 "link": "https://cbn.globo.com/politica/noticia/2026/12/14/lula-deve-enviar-ao-congresso-nesta-segunda-14-projeto-para-acabar-com-supersalarios-no-servico-publico.ghtml",
 "sub": "O presidente Lula afirmou que vai enviar ao Congresso Nacional, nesta segunda-feira, um projeto de lei para acabar com os chamados supersalários no serviço público. A proposta mira os pagamentos extras, conhecidos como penduricalhos, que fazem a remuneração de servidores ultrapassar o limite previst",
 "hora": "14/12 09:13",
-"outros": []
+"outros": [
+{
+"f": "G1",
+"t": "Governo deve encaminhar projeto para combater supersalários ao Congresso nesta segunda, diz ministro",
+"l": "https://g1.globo.com/politica/noticia/2026/12/14/durigan-diz-que-governo-deve-encaminhar-projeto-para-combater-supersalarios-ao-congresso-nesta-segunda.ghtml"
+}
+]
 },
 {
 "id": 897,
