@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 11:32",
+"atualizado": "14/12 11:36",
 "alertas": [
+{
+"id": 913,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Mercado reduz projeção de deficit primário para R$ 52,8 bi em 2026",
+"link": "https://www.poder360.com.br/poder-economia/mercado-reduz-projecao-de-deficit-primario-para-r-528-bi-em-2026/",
+"sub": "Estimativa era de R$ 53,4 bi; para 2027, projeção de rombo nas contas públicas caiu de R$ 45,3 bilhões para R$ 34,7 bilhões",
+"hora": "14/12 11:34",
+"outros": []
+},
 {
 "id": 912,
 "nota": 7,
