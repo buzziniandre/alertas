@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 15:08",
+"atualizado": "14/12 15:12",
 "alertas": [
+{
+"id": 927,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Cármen Lúcia segue Dino e vota para manter início da escala 5x2 nesta quarta-feira; placar está 3x0",
+"link": "https://www.estadao.com.br/economia/dino-antecipa-voto-e-propoe-manter-inicio-da-5x2-no-dia-16-com-jornada-de-8h24-durante-transicao/",
+"sub": "Manchete atualizada (antes: “Moraes segue Dino e vota para manter início da 5x2 no dia 16, com jornada de 8h24 durante transição”).",
+"hora": "14/12 15:12",
+"outros": []
+},
 {
 "id": 925,
 "nota": 7,
@@ -19,7 +29,13 @@
 "link": "https://veja.abril.com.br/brasil/stf-tem-placar-de-tres-votos-a-zero-para-manter-inicio-da-escala-5x2-nesta-semana/",
 "sub": "Alexandre de Moraes e Cármen Lúcia acompanharam voto do relator, Flávio Dino, que preserva calendário aprovado pelo Congresso",
 "hora": "14/12 14:57",
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Apenas 1% das contratações de outubro foram no regime de 42 horas semanais, aponta Firjan",
+"l": "https://www.estadao.com.br/economia/contratacoes-outubro-regime-42-horas-semanais-firjan/"
+}
+]
 },
 {
 "id": 924,
