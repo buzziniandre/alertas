@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 18:19",
+"atualizado": "14/12 18:32",
 "alertas": [
+{
+"id": 955,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Motta e Alcolumbre se reúnem com Alckmin para discutir texto do supersalários",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/14/motta-e-alcolumbre-se-reunem-com-alckmin-para-discutir-texto-do-supersalarios.ghtml",
+"sub": "Os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União Brasil-AP), se reúnem nesta segunda-feira com o vice-presidente, Geraldo Alckmin, para discutir o projeto de supersalários do funcionalismo público. Alckmin está como presidente em exercício, na ausência de L",
+"hora": "14/12 18:26",
+"outros": []
+},
 {
 "id": 954,
 "nota": 8,
@@ -135,6 +145,11 @@
 "f": "Folha",
 "t": "Ex-dono da Reag diz à PF ter emprestado US$ 100 mil para filha de Jaques Wagner",
 "l": "https://c-level.folha.uol.com.br/financas/2026/12/ex-dono-da-reag-diz-a-pf-ter-emprestado-us-100-mil-para-filha-de-jaques-wagner.shtml"
+},
+{
+"f": "UOL",
+"t": "Daniela Lima: Jaques Wagner se tornou verdadeira dor de cabeça para Lula",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/daniela-lima-jaques-wagner-se-tornou-verdadeira-dor-de-cabeca-para-lula.ghtm"
 }
 ]
 },
