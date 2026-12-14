@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 13:14",
+"atualizado": "14/12 13:26",
 "alertas": [
 {
 "id": 919,
@@ -364,6 +364,11 @@
 "f": "Valor",
 "t": "Industrial AI: IFS quer provar que produtividade não exige mais gente",
 "l": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/14/industrial-ai-ifs-quer-provar-que-produtividade-nao-exige-mais-gente-1.ghtml"
+},
+{
+"f": "UOL",
+"t": "Escala 5x2: por que trabalhador poderá fazer 8h24 por dia sem hora extra?",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/14/escala-5x2-por-que-trabalhador-podera-fazer-8h24-por-dia-sem-hora-extra.ghtm"
 }
 ]
 },
@@ -1159,16 +1164,6 @@
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/lula-adia-anuncio-de-ministros-e-promete-afastar-acusados-por-corrupcao.ghtm"
 }
 ]
-},
-{
-"id": 843,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Lula adia anúncio de ministros para depois da viagem ao G-20",
-"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/12/lula-adia-anuncio-de-ministros-para-depois-da-viagem-ao-g-20.htm",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) decidiu adiar o anúncio dos ministros que integrarão o quarto mandato. A expectativa era que os nomes fossem confirmados neste sábado, 12, em uma transmissão ao vivo dirigida pelo deputado André Janones (Rede-MG) e compartilhada no canal do próprio preside",
-"hora": "12/12 13:14",
-"outros": []
 }
 ]
 }
