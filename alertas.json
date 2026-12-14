@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 11:18",
+"atualizado": "14/12 11:32",
 "alertas": [
+{
+"id": 912,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Orçamento 2027: Congresso calcula ganho de R$ 15 bilhões em receitas com projeto de ajuste fiscal",
+"link": "https://www.estadao.com.br/economia/orcamento-2027-congresso-calcula-ganho-de-r-15-bilhoes-em-receitas-com-projeto-de-ajuste-fiscal/",
+"sub": "Congresso calcula ganho de R$ 15 bilhões em receitas com projeto de ajuste fiscal no Orçamento de 2027.",
+"hora": "14/12 11:26",
+"outros": []
+},
 {
 "id": 911,
 "nota": 8,
@@ -231,6 +241,11 @@
 "f": "UOL",
 "t": "STF tem 2 a 0 para manter início da escala 5x2 nesta quarta-feira",
 "l": "https://tnonline.uol.com.br/noticias/cotidiano/stf-tem-2-a-0-para-manter-inicio-da-escala-5x2-nesta-quarta-feira-1181949"
+},
+{
+"f": "Valor",
+"t": "Industrial AI: IFS quer provar que produtividade não exige mais gente",
+"l": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/14/industrial-ai-ifs-quer-provar-que-produtividade-nao-exige-mais-gente-1.ghtml"
 }
 ]
 },
@@ -272,6 +287,21 @@
 "f": "O Globo",
 "t": "Governo deve enviar nesta segunda projeto contra supersalários, diz ministro da Fazenda",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/14/governo-deve-enviar-nesta-segunda-projeto-contra-supersalarios-diz-ministro-da-fazenda.ghtml"
+},
+{
+"f": "Veja",
+"t": "Durigan afirma que governo deve encaminhar projeto de combate aos supersalários ainda hoje",
+"l": "https://veja.abril.com.br/politica/durigan-afirma-que-governo-deve-encaminhar-projeto-de-combate-aos-supersalarios-ainda-hoje/"
+},
+{
+"f": "UOL",
+"t": "Governo envia hoje ao Congresso projeto contra supersalários, diz Durigan",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/14/ministro-preve-envio-de-projeto-contra-supersalarios-nesta-segunda.ghtm"
+},
+{
+"f": "Metrópoles",
+"t": "Durigan diz que supersalários \"incomodam\" governo e confirma envio de PL",
+"l": "https://www.metropoles.com/brasil/durigan-diz-que-governo-envia-nesta-segunda-texto-contra-supersalarios"
 }
 ]
 },
