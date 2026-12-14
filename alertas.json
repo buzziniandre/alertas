@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 17:39",
+"atualizado": "14/12 17:45",
 "alertas": [
+{
+"id": 951,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Lula prepara novo órgão no governo sob o comando de Miriam Belchior",
+"link": "https://oglobo.globo.com/blogs/bela-megale/post/2026/12/lula-prepara-novo-orgao-no-governo-sob-o-comando-de-miriam-belchior.ghtml",
+"sub": "Atual ministra-chefe da Casa Civil, Miriam Belchior deve seguir no primeiro escalão do governo Lula em seu quarto mandato. Segundo aliados do presidente, está sendo desenhada uma nova estrutura no Executivo que deve ser comandada pela ministra. Matéria exclusiva para assinantes. Para ter acesso comp",
+"hora": "14/12 17:40",
+"outros": []
+},
 {
 "id": 950,
 "nota": 8,
@@ -9,7 +19,13 @@
 "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/crise-do-brb-governadora-do-df-se-reune-com-durigan-e-trabuco-e-fala-em-convergencia-e-solucao-definitiva.ghtml",
 "sub": "A governadora reeleita do Distrito Federal, Celina Leão (PP), se reuniu nesta segunda-feira (14) com o ministro da Fazenda, Dario Durigan, e com o futuro ministro Luiz Carlos Trabuco para tratar das possíveis saídas para a crise do Banco de Brasília. Em uma fala rápida após o encontro, Celina Leão e",
 "hora": "14/12 17:31",
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Após reunião com Durigan e Trabuco, governadora do DF diz que vai encaminhar ‘solução’ para BRB em poucos dias",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/14/apos-reuniao-com-durigan-e-trabuco-governadora-do-df-diz-que-vai-encaminhar-solucao-para-brb-em-poucos-dias.ghtml"
+}
+]
 },
 {
 "id": 949,
