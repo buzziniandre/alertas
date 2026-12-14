@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 14:27",
+"atualizado": "14/12 14:36",
 "alertas": [
+{
+"id": 922,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Lula oferece Portos e Aeroportos a Marcos Pereira, que não deve aceitar",
+"link": "https://www.poder360.com.br/poder-partidos-politicos/lula-oferece-portos-e-aeroportos-a-marcos-pereira-que-nao-deve-aceitar/",
+"sub": "Presidente do Republicanos foi convidado para ministério depois que o nome indicado por ele não foi bem recebido",
+"hora": "14/12 14:35",
+"outros": []
+},
 {
 "id": 921,
 "nota": 8,
@@ -54,6 +64,11 @@
 "f": "Estadão",
 "t": "Plano de saúde dos servidores federais em crise aportou em Master, Fictor, BRB e Digimais",
 "l": "https://www.estadao.com.br/economia/plano-saude-servidores-federais-aportes-master-fictor-brb-digimais/"
+},
+{
+"f": "Metrópoles",
+"t": "CNJ determina que tribunais mantenham dinheiro no BRB e institui transição",
+"l": "https://www.metropoles.com/colunas/grande-angular/cnj-determina-que-tribunais-mantenham-dinheiro-no-brb-e-institui-transicao"
 }
 ]
 },
@@ -635,7 +650,13 @@
 "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/congresso-vota-nesta-semana-orcamento-de-2027-com-medidas-de-ajuste-fiscal/",
 "sub": "Votação do Orçamento de 2027 com ajuste fiscal movimenta juros e câmbio nesta semana.",
 "hora": "14/12 04:18",
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Ajuste fiscal não admite exceções",
+"l": "https://www1.folha.uol.com.br/colunas/cecilia-machado/2026/12/ajuste-fiscal-nao-admite-excecoes.shtml"
+}
+]
 },
 {
 "id": 881,
