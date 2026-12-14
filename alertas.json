@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 19:54",
+"atualizado": "14/12 20:30",
 "alertas": [
 {
 "id": 963,
@@ -266,6 +266,11 @@
 "f": "O Globo",
 "t": "Comissão do Congresso eleva em R$ 15,1 bi receita do Orçamento de 2027 após pacote fiscal",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/14/comissao-do-congresso-eleva-em-r-151-bi-receita-do-orcamento-de-2027-apos-pacote-fiscal.ghtml"
+},
+{
+"f": "SBT News",
+"t": "Ajuste fiscal: comissão prevê aumento de R$ 15,1 bilhões na arrecadação",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/ajuste-fiscal-cmo-preve-aumento-de-r-15-1-bilhoes-na-arrecadacao"
 }
 ]
 },
@@ -337,6 +342,11 @@
 "f": "Metrópoles",
 "t": "STF impõe limites, mas remuneração de juízes cresce em 23 tribunais do país",
 "l": "https://www.metropoles.com/brasil/stf-impoe-limites-mas-remuneracao-de-juizes-cresce-em-23-tribunais-do-pais"
+},
+{
+"f": "UOL",
+"t": "Salários de juízes aumentaram em 23 tribunais após STF limitar penduricalhos",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/14/salarios-de-juizes-aumentaram-em-23-tribunais-apos-stf-limitar-penduricalhos.htm"
 }
 ]
 },
@@ -1472,22 +1482,6 @@
 "sub": "A redução de 20% dos benefícios tributários pode se transformar na iniciativa de maior potência fiscal do pacote de ajuste nas contas públicas do governo . O impacto vai depender da velocidade de aplicação da medida pela equipe econômica do quarto mandato do presidente Lula (PT). Leia mais (12/12/20",
 "hora": "12/12 20:30",
 "outros": []
-},
-{
-"id": 857,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Lula diz que quer um governo de coalizão e 'o mais democrático possível'",
-"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/12/lula-diz-que-quer-um-governo-de-coalizao-e-o-mais-democratico-possivel.htm",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) disse na noite deste sábado, 12, em Brasília, que está tentando estabelecer um governo de coalizão para seu quarto e último mandato e que governa até com quem \"trabalhou contra\" sua vitória eleitoral. Ele discursou na abertura da primeira edição do Natal d",
-"hora": "12/12 20:19",
-"outros": [
-{
-"f": "Poder360",
-"t": "Em clima de Natal, Lula diz que “eleição acabou” e agora quer “coalizão”",
-"l": "https://www.poder360.com.br/poder-governo/em-clima-de-natal-lula-diz-que-eleicao-acabou-e-agora-quer-coalizao/"
-}
-]
 }
 ]
 }
