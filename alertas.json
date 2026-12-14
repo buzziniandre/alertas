@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 04:16",
+"atualizado": "14/12 04:18",
 "alertas": [
+{
+"id": 882,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Congresso vota nesta semana Orçamento de 2027 com medidas de ajuste fiscal",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/congresso-vota-nesta-semana-orcamento-de-2027-com-medidas-de-ajuste-fiscal/",
+"sub": "Votação do Orçamento de 2027 com ajuste fiscal movimenta juros e câmbio nesta semana.",
+"hora": "14/12 04:18",
+"outros": []
+},
 {
 "id": 881,
 "nota": 7,
