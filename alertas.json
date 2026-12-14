@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 10:38",
+"atualizado": "14/12 10:54",
 "alertas": [
+{
+"id": 909,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Lula acomodará Gleisi no Desenvolvimento Social e Pimenta na Previdência",
+"link": "https://www.metropoles.com/brasil/lula-acomodara-gleisi-no-desenvolvimento-social-e-pimenta-na-previdencia",
+"sub": "Novos nomes confirmados para ministerios na Esplanada.",
+"hora": "14/12 10:54",
+"outros": []
+},
 {
 "id": 908,
 "nota": 7,
@@ -14,6 +24,21 @@
 "f": "SBT News",
 "t": "Fazenda descarta compra do BRB pela Caixa e busca alternativas",
 "l": "https://sbtnews.sbt.com.br/noticia/economia/fazenda-descarta-compra-do-brb-pela-caixa-e-busca-alternativas"
+},
+{
+"f": "Estadão",
+"t": "Durigan diz que Caixa concluiu estudos sobre BRB e que ‘caminho não é a aquisição’",
+"l": "https://www.estadao.com.br/economia/durigan-caixa-estudos-brb-caminho-nao-e-aquisicao/"
+},
+{
+"f": "O Globo",
+"t": "Ministro da Fazenda descarta federalização do BRB",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/14/ministro-da-fazenda-descarta-federalizacao-do-brb.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Durigan: Caminho para BRB não passa por compra pela Caixa ou federalização",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/durigan-caminho-para-brb-nao-passa-por-compra-pela-caixa-ou-federalizacao/"
 }
 ]
 },
@@ -75,7 +100,13 @@
 "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/14/lula-adiou-anuncio-de-nova-equipe-por-indefinicoes-de-ultima-hora-como-nos-ministros-do-republicanos.ghtml",
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) decidiu adiar o anúncio de nomes da sua equipe do quarto mandato por indefinições de última hora. Entre os aliados da Frente Ampla e Centrão, por exemplo, falta definir os ministros do Republicanos. O partido está dividido sobre a indicação para Portos e A",
 "hora": "14/12 09:40",
-"outros": []
+"outros": [
+{
+"f": "PlatôBR",
+"t": "Ao adiar anúncios, Lula deixa expostos indicados para o quarto mandato",
+"l": "https://platobr.com.br/ao-adiar-anuncios-lula-deixa-expostos-indicados-para-o-quarto-mandato"
+}
+]
 },
 {
 "id": 901,
@@ -186,6 +217,16 @@
 "f": "Valor",
 "t": "Durigan diz que Fazenda deve encaminhar nesta segunda-feira projeto para limitar supersalários",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/14/durigan-diz-que-fazenda-deve-encaminhar-nesta-segunda-feira-projeto-para-limitar-supersalarios.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Governo vai enviar projeto contra supersalários ao Congresso nesta segunda-feira, diz Durigan",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/14/governo-vai-enviar-projeto-contra-supersalarios-ao-congresso-nesta-segunda-feira-diz-durigan.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Governo deve enviar nesta segunda projeto contra supersalários, diz ministro da Fazenda",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/14/governo-deve-enviar-nesta-segunda-projeto-contra-supersalarios-diz-ministro-da-fazenda.ghtml"
 }
 ]
 },
@@ -419,6 +460,11 @@
 "f": "Veja",
 "t": "A corrida das empresas contra o relógio pelo fim da escala 6×1",
 "l": "https://veja.abril.com.br/economia/a-corrida-das-empresas-contra-o-relogio-pelo-fim-da-escala-6x1/"
+},
+{
+"f": "UOL",
+"t": "Plenário virtual do STF tem fim da 6x1, marco temporal e mulheres nas Forças Armadas",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/stf-pode-retomar-caso-moraes-e-julgar-acoes-sobre-jornada-6x1.ghtm"
 }
 ]
 },
