@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 17:00",
+"atualizado": "14/12 17:05",
 "alertas": [
 {
 "id": 948,
@@ -49,7 +49,13 @@
 "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/14/fundador-da-reag-diz-em-delacao-que-jaques-wagner-recebia-propina-mensal-afirma-site.htm",
 "sub": "O fundador da Reag, João Carlos Mansur, afirmou em delação à Polícia Federal que o senador Jaques Wagner (PT-BA) recebia propina mensalmente pela criação do Credcesta, cartão utilizado pelo Banco Master para cobrar crédito consignado na Bahia. A informação é do portal UOL.",
 "hora": "14/12 16:39",
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Ex-dono da Reag diz à PF ter emprestado US$ 100 mil para filha de Jaques Wagner",
+"l": "https://c-level.folha.uol.com.br/financas/2026/12/ex-dono-da-reag-diz-a-pf-ter-emprestado-us-100-mil-para-filha-de-jaques-wagner.shtml"
+}
+]
 },
 {
 "id": 943,
@@ -1294,27 +1300,6 @@
 "f": "CNN Brasil",
 "t": "Em evento natalino, Lula defende harmonia e coalizão com partidos",
 "l": "https://www.cnnbrasil.com.br/politica/em-evento-natalino-lula-defende-harmonia-e-coalizao-com-partidos/"
-}
-]
-},
-{
-"id": 855,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Alcolumbre reconhece Senado como instituição científica e abre caminho para despesas fora do arcabouço",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/alcolumbre-reconhece-senado-como-instituicao-cientifica-e-abre-caminho-para-despesas-fora-do-arcabouco.shtml",
-"sub": "O presidente do Senado , Davi Alcolumbre ( União Brasil -AP), editou um ato para classificar o órgão como uma ICT (Instituição Científica, Tecnológica e de Inovação) pública. A medida abre caminho para o uso de receitas próprias ou oriundas de convênios para bancar despesas fora do limite de gastos",
-"hora": "12/12 17:00",
-"outros": [
-{
-"f": "Valor",
-"t": "Alcolumbre reconhece Senado como instituição científica e abre caminho para despesas fora do arcabouço",
-"l": "https://valor.globo.com/politica/noticia/2026/12/12/alcolumbre-reconhece-senado-como-instituicao-cientifica-e-abre-caminho-para-despesas-fora-do-arcabouco.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Pacote fiscal avança, mas grupos de pressão seguem atuando para não perder espaço no Orçamento",
-"l": "https://oglobo.globo.com/economia/fabio-graner/post/2026/12/pacote-fiscal-avanca-mas-grupos-de-pressao-seguem-atuando-para-nao-perder-espaco-no-orcamento.ghtml"
 }
 ]
 }
