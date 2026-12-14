@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 10:27",
+"atualizado": "14/12 10:34",
 "alertas": [
+{
+"id": 908,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Durigan diz que solução para o BRB não é aquisição pela Caixa",
+"link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/durigan-diz-que-solucao-para-o-brb-nao-e-aquisicao-pela-caixa.ghtml",
+"sub": "O ministro Dario Durigan disse que a solução para o BRB não será a aquisição do banco pela Caixa. O ministro disse que a Caixa já tem estudos concluídos que apontam que a federalização não é o caminho. Durigan se encontra às 16h com a governado do Distrito Federal, Celina Leão. - A Caixa Econômica F",
+"hora": "14/12 10:24",
+"outros": []
+},
 {
 "id": 906,
 "nota": 7,
@@ -1245,16 +1255,6 @@
 "link": "https://www.poder360.com.br/poder-governo/ao-vivo-lula-faz-live-com-andre-janones-2/",
 "sub": "Presidente deve aproveitar conversa neste sábado (12.dez) para anunciar novos ministros de seu 4º mandato",
 "hora": "12/12 10:36",
-"outros": []
-},
-{
-"id": 801,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Ao Centrão, Lula critica fundo eleitoral e concentração de poder nas siglas",
-"link": "https://www.metropoles.com/colunas/gustavo-zucchi/ao-centrao-lula-critica-fundo-eleitoral-e-concentracao-de-poder-nas-siglas",
-"sub": "Em conversas com caciques do Centrão, Lula pediu fim do fundo eleitoral e criticou siglas que mantém comissões provisórias nos estados",
-"hora": "12/12 10:32",
 "outros": []
 }
 ]
