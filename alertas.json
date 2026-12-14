@@ -1,5 +1,5 @@
 {
-"atualizado": "13/12 21:02",
+"atualizado": "13/12 21:11",
 "alertas": [
 {
 "id": 876,
@@ -1104,47 +1104,6 @@
 "sub": "Lula convida Kassab para Cidades e Domingos Neto para Agricultura, avançando na composição com o PSD.",
 "hora": "11/12 21:24",
 "outros": []
-},
-{
-"id": 773,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "STF poderá deliberar sobre a volta do financiamento empresarial de campanha eleitoral, diz Fachin",
-"link": "https://valor.globo.com/politica/noticia/2026/12/11/fachin-diz-que-stf-poder-deliberar-sobre-a-volta-do-financiamento-empresarial-de-campanhas-aprovado-pelo-congresso.ghtml",
-"sub": "Manchete atualizada (antes: “Fachin diz que STF poderá deliberar sobre a volta do financiamento empresarial de campanhas, aprovado pelo Congresso”). O presidente do Supremo Tribunal Federal (STF), Edson Fachin, disse nesta sexta-feira (11) que a Corte poderá deliberar sobre a volta do financiamento ",
-"hora": "11/12 21:10",
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "STF vai dar palavra final sobre financiamento privado de campanhas",
-"l": "https://www.cnnbrasil.com.br/politica/stf-vai-dar-palavra-final-sobre-financiamento-privado-de-campanhas/"
-},
-{
-"f": "Folha",
-"t": "Corrupção e rebote sobre gasto são riscos de doação empresarial a campanhas, dizem especialistas",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/corrupcao-e-rebote-sobre-gasto-sao-riscos-de-doacao-empresarial-a-campanhas-dizem-especialistas.shtml"
-},
-{
-"f": "G1",
-"t": "Doação de empresas para campanhas: por que STF proibiu em 2015 medida agora retomada pela Câmara",
-"l": "https://g1.globo.com/politica/noticia/2026/12/12/doacao-empresas-stf-entenda.ghtml"
-},
-{
-"f": "G1",
-"t": "Candidato vai voltar a receber doação de empresas? Entenda o que muda com medida aprovada pelo Congresso",
-"l": "https://g1.globo.com/politica/noticia/2026/12/12/candidato-vai-voltar-a-receber-doacao-de-empresas-entenda-o-que-muda-com-medida-aprovada-pelo-congresso.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Entidades criticam retorno irrestrito das doações de empresas para campanhas, e tema voltará ao STF",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/12/entidades-criticam-retorno-irrestrito-das-doacoes-de-empresas-para-campanhas-e-tema-voltara-ao-stf.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Entenda como fica o financiamento das campanhas após mudança na PEC fiscal",
-"l": "https://www.metropoles.com/brasil/entenda-como-fica-o-financiamento-das-campanhas-apos-mudanca-na-pec-fiscal"
-}
-]
 }
 ]
 }
