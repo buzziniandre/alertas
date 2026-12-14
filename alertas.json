@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 15:24",
+"atualizado": "14/12 15:31",
 "alertas": [
 {
 "id": 929,
@@ -246,6 +246,16 @@
 "f": "UOL",
 "t": "Orçamento de 2027 ganha R$ 15,1 bilhões em receita após pacote fiscal",
 "l": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/14/orcamento-de-2027-ganha-r-151-bilhoes-em-receita-apos-pacote-fiscal.htm"
+},
+{
+"f": "Folha",
+"t": "Relatório do Orçamento inclui R$ 15 bi em receitas extras após pacote; governo previa R$ 22 bi",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/relatorio-do-orcamento-inclui-r-15-bi-em-receitas-extras-apos-pacote-governo-previa-r-22-bi.shtml"
+},
+{
+"f": "Metrópoles",
+"t": "Orçamento 2027: comissão reduz previsão de ganhos com ajuste fiscal de Lula",
+"l": "https://www.metropoles.com/brasil/orcamento-2027-comissao-reduz-previsao-de-ganhos-com-ajuste-fiscal-de-lula"
 }
 ]
 },
@@ -1243,16 +1253,6 @@
 "l": "https://www.metropoles.com/brasil/agu-rejeita-adiamento-e-pede-ao-stf-que-mantenha-regras-para-escala-5x2"
 }
 ]
-},
-{
-"id": 849,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Lula teria convidado Domingos Neto para o Ministério da Agricultura",
-"link": "https://valor.globo.com/agronegocios/noticia/2026/12/12/lula-teria-convidado-domingos-neto-para-o-ministerio-da-agricultura.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva teria convidado o deputado federal Domingos Neto (PSD-CE) para assumir o comando do Ministério da Agricultura e Pecuária a partir de janeiro. A informação foi divulgada pelo Broadcast Agro/Estadão. Até o momento, porém, não houve confirmação pública do convite.",
-"hora": "12/12 15:22",
-"outros": []
 }
 ]
 }
