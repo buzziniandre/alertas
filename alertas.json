@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 13:32",
+"atualizado": "14/12 13:45",
 "alertas": [
 {
 "id": 920,
@@ -7,8 +7,8 @@
 "fonte": "Metrópoles",
 "titulo": "Lula convida Marcos Pereira, do Republicanos, para Portos e Aeroportos",
 "link": "https://www.metropoles.com/brasil/lula-convida-marcos-pereira-do-republicanos-para-portos-e-aeroportos",
-"sub": "Lula convida Marcos Pereira para Portos e Aeroportos na composição da Esplanada",
-"hora": "14/12 13:32",
+"sub": "Presidente do Republicanos pediu tempo para avaliar convite. Impasse envolve veto do Planalto à indicação de Anderson Pomini",
+"hora": "14/12 13:31",
 "outros": []
 },
 {
@@ -1125,37 +1125,6 @@
 "f": "Folha",
 "t": "Federação de partidos do centrão busca espaço no governo Lula em troca de apoio",
 "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/federacao-de-partidos-do-centrao-busca-espaco-no-governo-lula-em-troca-de-apoio.shtml"
-}
-]
-},
-{
-"id": 846,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Lula adia anúncios de ministros e diz que só confirmará nomes após retornar de viagem aos EUA",
-"link": "https://www.estadao.com.br/politica/lula-anuncia-ministros-para-novo-mandato/",
-"sub": "Manchete atualizada (antes: “Lula adia anúncio de ministros para depois da viagem ao G-20; acompanhe ao vivo”).",
-"hora": "12/12 13:44",
-"outros": [
-{
-"f": "Valor",
-"t": "Em anticlímax, Lula adia anúncio de ministros para a próxima semana, na volta da viagem aos Estados Unidos",
-"l": "https://valor.globo.com/politica/noticia/2026/12/12/em-anticlmax-lula-adia-anncio-de-ministros-para-a-prxima-semana-na-volta-da-viagem-aos-estados-unidos.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Lula embarca para o G20, nos Estados Unidos, neste domingo (13)",
-"l": "https://www.cnnbrasil.com.br/politica/lula-embarca-para-o-g20-nos-estados-unidos-neste-domingo-13/"
-},
-{
-"f": "G1",
-"t": "Lula embarca neste domingo para o G20 nos EUA; presidente terá reuniões com Xi Jinping e sindicalistas americanos",
-"l": "https://g1.globo.com/politica/noticia/2026/12/13/lula-embarca-neste-domingo-para-o-g20-nos-eua-presidente-tera-reunioes-com-xi-jinping-e-sindicalistas-americanos.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Lula embarca para a cúpula de líderes do G20, em Miami",
-"l": "https://www.metropoles.com/mundo/lula-embarca-para-a-cupula-de-lideres-do-g20-em-miami"
 }
 ]
 }
