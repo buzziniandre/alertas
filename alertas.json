@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 11:40",
+"atualizado": "14/12 11:57",
 "alertas": [
 {
 "id": 913,
@@ -9,7 +9,13 @@
 "link": "https://www.poder360.com.br/poder-economia/mercado-reduz-projecao-de-deficit-primario-para-r-528-bi-em-2026/",
 "sub": "Estimativa era de R$ 53,4 bi; para 2027, projeção de rombo nas contas públicas caiu de R$ 45,3 bilhões para R$ 34,7 bilhões",
 "hora": "14/12 11:34",
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Mercado prevê déficit primário de R$ 52,79 bilhões em 2026, segundo Prisma Fiscal",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/14/mercado-preve-deficit-primario-de-r-5279-bilhoes-em-2026-segundo-prisma-fiscal.ghtml"
+}
+]
 },
 {
 "id": 912,
@@ -39,7 +45,13 @@
 "link": "https://www.estadao.com.br/economia/governo-lula-nao-deve-socorrer-brb-apos-avaliacao-da-caixa-e-surpreende-cupula-do-distrito-federal/",
 "sub": "Governo decide nao socorrer o BRB apos avaliacao da Caixa, elevando risco fiscal e sistemico local.",
 "hora": "14/12 11:04",
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Em vez de federalização, Durigan cita \"outros caminhos\" para solução do BRB",
+"l": "https://www.metropoles.com/brasil/em-vez-de-federalizacao-durigan-cita-outros-caminhos-para-solucao-do-brb"
+}
+]
 },
 {
 "id": 909,
@@ -1353,27 +1365,6 @@
 "sub": "Anúncio oficial de novos ministros do governo Lula 4 afeta expectativas fiscais e políticas.",
 "hora": "12/12 12:00",
 "outros": []
-},
-{
-"id": 822,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Salário mínimo em 2027 deve ser de R$ 1.743; entenda o cálculo",
-"link": "https://www.poder360.com.br/poder-economia/salario-minimo-em-2027-deve-ser-de-r-1-743-entenda-o-calculo/",
-"sub": "Valor fica acima dos R$ 1.741 previstos no PLOA (Projeto de Lei Orçamentária Anual), encaminhado ao Congresso em agosto",
-"hora": "12/12 11:54",
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Salário mínimo deve chegar a R$ 1.743 em 2027; entenda o cálculo",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/salario-minimo-deve-chegar-a-r-1-743-em-2027-entenda-o-calculo/"
-},
-{
-"f": "CNN Brasil",
-"t": "Salário mínimo deve ter alta de 7,5% e chegar a R$ 1.743 em 2027",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/salario-minimo-deve-ter-alta-de-75-e-chegar-a-r-1-743-em-2027/"
-}
-]
 }
 ]
 }
