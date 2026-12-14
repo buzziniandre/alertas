@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 16:24",
+"atualizado": "14/12 16:33",
 "alertas": [
+{
+"id": 943,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Chefe do Republicanos mira outro ministério para entrar no governo Lula",
+"link": "https://www.metropoles.com/colunas/gustavo-zucchi/chefe-do-republicanos-mira-outro-ministerio-para-entrar-no-governo-lula",
+"sub": "Presidente do Republicanos, Marcos Pereira indicou para aliados que gostaria de assumir Indústria e Comércio para virar ministro de Lula",
+"hora": "14/12 16:32",
+"outros": []
+},
 {
 "id": 941,
 "nota": 7,
@@ -69,6 +79,11 @@
 "f": "O Globo",
 "t": "Judiciário remaneja penduricalhos após decisão do STF sobre supersalários e amplia remuneração em 23 tribunais, diz estudo",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/14/judiciario-remaneja-penduricalhos-apos-decisao-do-stf-sobre-supersalarios-e-amplia-remuneracao-em-23-tribunais-diz-estudo.ghtml"
+},
+{
+"f": "UOL",
+"t": "Salários de juízes sobem em tribunais mesmo após STF cortar penduricalhos",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/salarios-de-juizes-sobem-em-tribunais-mesmo-apos-stf-cortar-penduricalhos.ghtm"
 }
 ]
 },
@@ -1240,32 +1255,6 @@
 "f": "O Globo",
 "t": "Pacote fiscal avança, mas grupos de pressão seguem atuando para não perder espaço no Orçamento",
 "l": "https://oglobo.globo.com/economia/fabio-graner/post/2026/12/pacote-fiscal-avanca-mas-grupos-de-pressao-seguem-atuando-para-nao-perder-espaco-no-orcamento.ghtml"
-}
-]
-},
-{
-"id": 854,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Cleitinho cancela patrocício de estatal para carnaval de Belo Horizonte e descreve medida como 'corte de despesas'",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/12/cleitinho-cancela-patrocicio-de-estatal-para-carnaval-de-belo-horizonte-e-descreve-medida-como-corte-de-despesas.ghtml",
-"sub": "Recém-eleito governador, o senador Cleitinho Azevedo (Republicanos) afirmou neste sábado que removeu o patrocínio de R$ 15 bilhões pagos pela estatal Companhia de Desenvolvimento de Minas Gerais (Codemge) para o financiamento do carnaval de Belo Horizonte em 2027. A medida foi anunciada por ele nas",
-"hora": "12/12 16:25",
-"outros": [
-{
-"f": "Poder360",
-"t": "Cleitinho corta patrocínio de R$ 15 mi de estatal ao Carnaval de BH",
-"l": "https://www.poder360.com.br/poder-brasil/cleitinho-corta-patrocinio-de-r-15-mi-de-estatal-ao-carnaval-de-bh/"
-},
-{
-"f": "UOL",
-"t": "Cleitinho anuncia corte de patrocínio de R$ 15 milhões para carnaval de Belo Horizonte",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/12/cleitinho-anuncia-corte-de-patrocinio-de-r-15-milhoes-para-carnaval-de-belo-horizonte.htm"
-},
-{
-"f": "CBN",
-"t": "Prefeitura de BH garante Carnaval 2027 após Cleitinho anunciar corte de patrocínio",
-"l": "https://cbn.globo.com/belo-horizonte/noticia/2026/12/13/prefeitura-de-bh-garante-carnaval-2027-apos-cleitinho-anunciar-corte-de-patrocinio.ghtml"
 }
 ]
 }
