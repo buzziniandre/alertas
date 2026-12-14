@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 06:03",
+"atualizado": "14/12 06:12",
 "alertas": [
 {
 "id": 894,
@@ -8,6 +8,16 @@
 "titulo": "Lula quer usar dinheiro de big techs com jornalismo, mas não explica",
 "link": "https://www.poder360.com.br/poder-governo/lula-quer-usar-dinheiro-de-big-techs-com-jornalismo-mas-nao-explica/",
 "sub": "PL do ajuste fiscal diz que recursos arrecadados com a Cide-Digital poderão ser usados para a \"promoção da sustentabilidade econômica do jornalismo\", só que não está claro quem decide nem quais veículos receberiam algum aporte",
+"hora": "14/12 06:00",
+"outros": []
+},
+{
+"id": 895,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Governo estuda derrubar teto de 12% nos juros do crédito imobiliário com recursos da poupança",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/14/governo-estuda-derrubar-teto-de-12percent-nos-juros-do-credito-imobiliario-com-recursos-da-poupanca.ghtml",
+"sub": "O governo estuda derrubar a regra que limita a 12% ao ano os juros do crédito imobiliário em operações realizadas com recursos da poupança. Segundo interlocutores, essa deve ser a recomendação da Fazenda depois de ouvir as preocupações do setor financeiro e das construtoras com a implementação integ",
 "hora": "14/12 06:00",
 "outros": []
 },
