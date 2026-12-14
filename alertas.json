@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 16:51",
+"atualizado": "14/12 16:58",
 "alertas": [
+{
+"id": 947,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Com o retorno de Marina Silva indefinido, PT entra na disputa pelo comando do Ministério do Meio Ambiente",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/14/com-o-retorno-de-marina-silva-indefinido-pt-entra-na-disputa-pelo-comando-do-ministerio-do-meio-ambiente.ghtml",
+"sub": "A incerteza sobre o retorno de Marina Silva ao Ministério do Meio Ambiente abriu uma frente de disputa pelo comando da pasta no próximo governo do presidente Luiz Inácio Lula da Silva. Um ofício enviado ao chefe do Executivo pela Secretaria Nacional do PT responsável pelo campo ambiental, na semana",
+"hora": "14/12 16:52",
+"outros": []
+},
 {
 "id": 946,
 "nota": 7,
@@ -114,6 +124,11 @@
 "f": "UOL",
 "t": "Salários de juízes sobem em tribunais mesmo após STF cortar penduricalhos",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/salarios-de-juizes-sobem-em-tribunais-mesmo-apos-stf-cortar-penduricalhos.ghtm"
+},
+{
+"f": "Metrópoles",
+"t": "STF impõe limites, mas remuneração de juízes cresce em 23 tribunais do país",
+"l": "https://www.metropoles.com/brasil/stf-impoe-limites-mas-remuneracao-de-juizes-cresce-em-23-tribunais-do-pais"
 }
 ]
 },
