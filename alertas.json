@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 12:45",
+"atualizado": "14/12 12:47",
 "alertas": [
 {
 "id": 915,
@@ -101,6 +101,11 @@
 "f": "Metrópoles",
 "t": "Em vez de federalização, Durigan cita \"outros caminhos\" para solução do BRB",
 "l": "https://www.metropoles.com/brasil/em-vez-de-federalizacao-durigan-cita-outros-caminhos-para-solucao-do-brb"
+},
+{
+"f": "Metrópoles",
+"t": "Celina diz que negociação com governo federal sobre BRB está “muito bem encaminhada”",
+"l": "https://www.metropoles.com/colunas/grande-angular/celina-diz-que-negociacao-com-governo-federal-sobre-brb-esta-muito-bem-encaminhada"
 }
 ]
 },
@@ -1239,32 +1244,6 @@
 "f": "CNN Brasil",
 "t": "Liguei para o PGR e disse que não concordo com adiamento da 5x2, diz Lula",
 "l": "https://www.cnnbrasil.com.br/politica/nao-tem-necessidade-nenhuma-de-atrasar-inicio-da-5x2-diz-lula/"
-}
-]
-},
-{
-"id": 832,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Lula agradece Alcolumbre e Motta por aprovação da PEC fiscal",
-"link": "https://www.poder360.com.br/poder-governo/lula-agradece-alcolumbre-e-motta-por-aprovacao-da-pec-fiscal/",
-"sub": "Ao lado de Janones em live, o presidente diz que não mexerá em “nenhum centavo” dos benefícios sociais do país",
-"hora": "12/12 12:43",
-"outros": [
-{
-"f": "Poder360",
-"t": "Lula agradece a Alcolumbre e Motta por aprovação da PEC fiscal",
-"l": "https://www.poder360.com.br/poder-governo/lula-agradece-a-alcolumbre-e-motta-por-aprovacao-da-pec-fiscal/"
-},
-{
-"f": "CBN",
-"t": "'Acabou saindo um ajuste bem tímido': especialista analisa aprovação da PEC do ajuste fiscal",
-"l": "https://cbn.globo.com/politica/entrevista/2026/12/12/acabou-saindo-um-ajuste-bem-timido-especialista-analisa-aprovacao-da-pec-do-ajuste-fiscal.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Servidores, educação e investimentos: o que muda com o pacote fiscal",
-"l": "https://www.metropoles.com/brasil/servidores-educacao-e-investimentos-o-que-muda-com-o-pacote-fiscal"
 }
 ]
 }
