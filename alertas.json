@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 10:00",
+"atualizado": "14/12 10:05",
 "alertas": [
+{
+"id": 904,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Podemos deve ter nova reunião com Lula para negociar ministério",
+"link": "https://www.cnnbrasil.com.br/blogs/taina-falcao/politica/podemos-deve-ter-nova-reuniao-com-lula-para-negociar-ministerio/",
+"sub": "Reunião de Lula com o Podemos avança na negociação de cargos e montagem do ministério.",
+"hora": "14/12 10:05",
+"outros": []
+},
 {
 "id": 903,
 "nota": 8,
@@ -347,6 +357,11 @@
 "f": "Veja",
 "t": "O que está em jogo no julgamento da escala 5×2 no STF em cinco respostas",
 "l": "https://veja.abril.com.br/economia/5-respostas-sobre-o-julgamento-da-5x2-no-stf/"
+},
+{
+"f": "Veja",
+"t": "A corrida das empresas contra o relógio pelo fim da escala 6×1",
+"l": "https://veja.abril.com.br/economia/a-corrida-das-empresas-contra-o-relogio-pelo-fim-da-escala-6x1/"
 }
 ]
 },
