@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 16:33",
+"atualizado": "14/12 16:47",
 "alertas": [
+{
+"id": 944,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "OAB questiona no STF regras do ajuste fiscal para precatórios e INSS",
+"link": "https://www.cnnbrasil.com.br/politica/oab-questiona-no-stf-regras-do-ajuste-fiscal-para-precatorios-e-inss/",
+"sub": "OAB questiona no STF regras do ajuste fiscal para precatórios e INSS, gerando risco fiscal potencial.",
+"hora": "14/12 16:46",
+"outros": []
+},
 {
 "id": 943,
 "nota": 8,
@@ -300,6 +310,11 @@
 "f": "Metrópoles",
 "t": "CNJ determina que tribunais mantenham dinheiro no BRB e institui transição",
 "l": "https://www.metropoles.com/colunas/grande-angular/cnj-determina-que-tribunais-mantenham-dinheiro-no-brb-e-institui-transicao"
+},
+{
+"f": "O Globo",
+"t": "A abacaxi do BRB pode acabar caindo no colo do Ministério da Fazenda",
+"l": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/a-abacaxi-do-brb-pode-acabar-caindo-no-colo-do-ministerio-da-fazenda.ghtml"
 }
 ]
 },
