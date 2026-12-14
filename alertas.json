@@ -1,14 +1,14 @@
 {
-"atualizado": "14/12 16:02",
+"atualizado": "14/12 16:04",
 "alertas": [
 {
-"id": 937,
+"id": 939,
 "nota": 7,
 "fonte": "Estadão",
 "titulo": "Orçamento 2027: Congresso calcula ganho de R$ 15 bilhões em receitas com projeto de ajuste fiscal",
 "link": "https://www.estadao.com.br/economia/orcamento-2027-congresso-calcula-ganho-de-r-15-bilhoes-em-receitas-com-projeto-de-ajuste-fiscal/",
 "sub": "Manchete atualizada (antes: “Orçamento 2027: Comissão aprova relatório de receitas com R$ 15 bi a mais após projeto de ajuste”).",
-"hora": "14/12 16:02",
+"hora": "14/12 16:04",
 "outros": []
 },
 {
@@ -39,6 +39,22 @@
 "link": "https://www1.folha.uol.com.br/poder/2026/12/salarios-de-juizes-subiram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-aponta-estudo.shtml",
 "sub": "A média remuneratória dos juízes aumentou em ao menos 23 tribunais após a decisão do STF (Supremo Tribunal Federal) de limitar o pagamento de penduricalhos a determinados benefícios. Leia mais (12/14/2026 - 16h00)",
 "hora": "14/12 16:00",
+"outros": [
+{
+"f": "G1",
+"t": "Salários de juízes aumentaram em 23 tribunais após decisão do STF sobre penduricalhos, diz estudo",
+"l": "https://g1.globo.com/politica/noticia/2026/12/14/salarios-de-juizes-aumentaram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-diz-estudo.ghtml"
+}
+]
+},
+{
+"id": 938,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Presidentes de partidos resistem à investida de Lula",
+"link": "https://oglobo.globo.com/blogs/vera-magalhaes/coluna/2026/12/presidentes-de-partidos-resistem-a-investida-de-lula.ghtml",
+"sub": "Lula adotou uma estratégia arrojada para tentar obter maior índice de fidelidade de votações de partidos do Centrão no quarto mandato: abolir intermediários e convidar diretamente presidentes de partidos para serem ministros. A ideia, que, se bem sucedida, poderia de fato representar uma guinada na",
+"hora": "14/12 15:58",
 "outros": []
 },
 {
