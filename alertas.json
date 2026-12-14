@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 06:01",
+"atualizado": "14/12 06:03",
 "alertas": [
+{
+"id": 894,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Lula quer usar dinheiro de big techs com jornalismo, mas não explica",
+"link": "https://www.poder360.com.br/poder-governo/lula-quer-usar-dinheiro-de-big-techs-com-jornalismo-mas-nao-explica/",
+"sub": "PL do ajuste fiscal diz que recursos arrecadados com a Cide-Digital poderão ser usados para a \"promoção da sustentabilidade econômica do jornalismo\", só que não está claro quem decide nem quais veículos receberiam algum aporte",
+"hora": "14/12 06:00",
+"outros": []
+},
 {
 "id": 893,
 "nota": 7,
@@ -155,6 +165,21 @@
 "f": "UOL",
 "t": "Adiar escala 5x2 em casos específicos é 'legítimo', diz presidente da CUT",
 "l": "https://economia.uol.com.br/colunas/carlos-juliano-barros/2026/12/14/adiar-escala-5x2-em-casos-especificos-e-legitimo-diz-presidente-da-cut.htm"
+},
+{
+"f": "SBT News",
+"t": "STF retoma julgamento sobre fim da escala 6x1 nesta segunda (14)",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/stf-retoma-julgamento-sobre-fim-da-escala-6x1-nesta-segunda-14"
+},
+{
+"f": "Poder360",
+"t": "Saiba o que muda com o fim da 6 X 1 na 4ª feira",
+"l": "https://www.poder360.com.br/poder-economia/saiba-o-que-muda-com-o-fim-da-6-x-1-na-4a-feira/"
+},
+{
+"f": "Veja",
+"t": "STF terá semana decisiva com julgamento de temas que dividem a Corte",
+"l": "https://veja.abril.com.br/brasil/stf-tera-semana-decisiva-com-julgamento-de-temas-que-dividem-a-corte/"
 }
 ]
 },
@@ -1108,16 +1133,6 @@
 "link": "https://www.poder360.com.br/poder-governo/lula-deve-anunciar-10-ministros-em-live-com-janones/",
 "sub": "Presidente realiza live ao lado de Janones; chefe do Executivo já anunciou Trabuco e Alckmin para seu próximo governo",
 "hora": "12/12 06:52",
-"outros": []
-},
-{
-"id": 790,
-"nota": 8,
-"fonte": "SBT News",
-"titulo": "Aliados esperam que Lula anuncie ministros neste sábado (12)",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/aliados-esperam-que-lula-anuncie-ministros-neste-sabado-12",
-"sub": "Presidente fará live com André Janones; definição dos nomes indicados pelo Centrão deve ficar para depois da cúpula do G20, nos Estados Unidos",
-"hora": "12/12 06:00",
 "outros": []
 }
 ]
