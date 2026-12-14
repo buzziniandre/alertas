@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 16:47",
+"atualizado": "14/12 16:49",
 "alertas": [
 {
 "id": 944,
@@ -9,6 +9,16 @@
 "link": "https://www.cnnbrasil.com.br/politica/oab-questiona-no-stf-regras-do-ajuste-fiscal-para-precatorios-e-inss/",
 "sub": "OAB questiona no STF regras do ajuste fiscal para precatórios e INSS, gerando risco fiscal potencial.",
 "hora": "14/12 16:46",
+"outros": []
+},
+{
+"id": 945,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Fundador da Reag diz em delação que Jaques Wagner recebia propina mensal, afirma site",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/14/fundador-da-reag-diz-em-delacao-que-jaques-wagner-recebia-propina-mensal-afirma-site.htm",
+"sub": "O fundador da Reag, João Carlos Mansur, afirmou em delação à Polícia Federal que o senador Jaques Wagner (PT-BA) recebia propina mensalmente pela criação do Credcesta, cartão utilizado pelo Banco Master para cobrar crédito consignado na Bahia. A informação é do portal UOL.",
+"hora": "14/12 16:39",
 "outros": []
 },
 {
