@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 09:32",
+"atualizado": "14/12 09:47",
 "alertas": [
+{
+"id": 902,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Lula adiou anúncio de nova equipe por indefinições de última hora, como nos ministros do Republicanos",
+"link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/14/lula-adiou-anuncio-de-nova-equipe-por-indefinicoes-de-ultima-hora-como-nos-ministros-do-republicanos.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) decidiu adiar o anúncio de nomes da sua equipe do quarto mandato por indefinições de última hora. Entre os aliados da Frente Ampla e Centrão, por exemplo, falta definir os ministros do Republicanos. O partido está dividido sobre a indicação para Portos e A",
+"hora": "14/12 09:40",
+"outros": []
+},
 {
 "id": 901,
 "nota": 7,
@@ -49,6 +59,16 @@
 "f": "Poder360",
 "t": "Moraes acompanha Dino para manter fim da 6 X 1 a partir de 4ª",
 "l": "https://www.poder360.com.br/poder-justica/moraes-acompanha-dino-para-manter-fim-da-6-x-1-a-partir-de-4a/"
+},
+{
+"f": "Veja",
+"t": "Moraes acompanha Dino e STF tem dois votos para manter início da escala 5×2 nesta semana",
+"l": "https://veja.abril.com.br/brasil/moraes-acompanha-dino-e-stf-tem-dois-votos-para-manter-inicio-da-escala-5x2-nesta-semana/"
+},
+{
+"f": "G1",
+"t": "Moraes acompanha Dino para manter prazo de implementação da escala 5x2; placar é 2x0",
+"l": "https://g1.globo.com/politica/noticia/2026/12/14/julgamento-5x2-stf.ghtml"
 }
 ]
 },
@@ -90,7 +110,13 @@
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/14/empresas-vao-pagar-mais-ou-menos-imposto-com-a-nova-cbs.ghtml",
 "sub": "Manchete atualizada (antes: “Empresas vão pagar mais ou menos imposto com a nova CBS?”). A menos de 20 dias da maior mudança no sistema de impostos do país em décadas, empresas acumulam dúvidas sobre o impacto da Contribuição sobre Bens e Serviços (CBS) em suas estruturas de custos. A definição pelo",
 "hora": "14/12 07:59",
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Reforma tributária: quem pagará a nova CBS e quem ficará de fora?",
+"l": "https://www.estadao.com.br/economia/duquesa-de-tax/reforma-tributaria-quem-pagara-nova-cbs/"
+}
+]
 },
 {
 "id": 894,
@@ -196,13 +222,7 @@
 "link": "https://valor.globo.com/brasil/noticia/2026/12/14/dino-antecipa-voto-e-rejeita-adiar-fim-da-escala-6x1.ghtml",
 "sub": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), antecipou ontem (13) seu voto nas ações que questionam a implementação da escala 5x2 e se manifestou contra o adiamento da entrada em vigor do novo regime de trabalho, prevista para a próxima quarta-feira (16). Matéria exclusiva para assinan",
 "hora": "14/12 05:00",
-"outros": [
-{
-"f": "G1",
-"t": "Moraes acompanha Dino e STF tem 2x0 para manter regras de implementação da escala 5x2",
-"l": "https://g1.globo.com/politica/noticia/2026/12/14/julgamento-5x2-stf.ghtml"
-}
-]
+"outros": []
 },
 {
 "id": 888,
