@@ -1,14 +1,24 @@
 {
-"atualizado": "14/12 15:12",
+"atualizado": "14/12 15:15",
 "alertas": [
 {
-"id": 927,
+"id": 929,
 "nota": 7,
 "fonte": "Estadão",
 "titulo": "Cármen Lúcia segue Dino e vota para manter início da escala 5x2 nesta quarta-feira; placar está 3x0",
 "link": "https://www.estadao.com.br/economia/dino-antecipa-voto-e-propoe-manter-inicio-da-5x2-no-dia-16-com-jornada-de-8h24-durante-transicao/",
 "sub": "Manchete atualizada (antes: “Moraes segue Dino e vota para manter início da 5x2 no dia 16, com jornada de 8h24 durante transição”).",
-"hora": "14/12 15:12",
+"hora": "14/12 15:15",
+"outros": []
+},
+{
+"id": 928,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Cashback da CBS dará desconto de até R$ 37 em contas",
+"link": "https://www.poder360.com.br/reforma-tributaria-2027/cashback-da-cbs-dara-desconto-de-ate-r-37-em-contas/",
+"sub": "Benefício será aplicado nas faturas de luz, água, esgoto, gás e telecomunicações a partir de janeiro de 2027",
+"hora": "14/12 15:13",
 "outros": []
 },
 {
