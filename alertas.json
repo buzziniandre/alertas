@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 20:43",
+"atualizado": "14/12 20:49",
 "alertas": [
+{
+"id": 965,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Ipea: tarifa zero em todo o Brasil pode custar R$ 102,4 bi por ano",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/ipea-tarifa-zero-em-todo-o-brasil-pode-custar-r-102-4-bi-por-ano",
+"sub": "Gratuidade aos fins de semana e feriados custaria R$ 15,5 bi, acima dos R$ 12 bi previstos em PEC; autores defendem divisão entre União, estados e municípios",
+"hora": "14/12 20:48",
+"outros": []
+},
 {
 "id": 964,
 "nota": 8,
@@ -9,7 +19,23 @@
 "link": "https://www.metropoles.com/colunas/manoela-alcantara/agu-pede-a-fachin-que-afastamento-de-andrei-da-pf-seja-julgado-em-plenario",
 "sub": "Manchete atualizada (antes: “AGU pede a Fachin que afastamento de Andrei da PF seja julgado em plenário”). AGU pede decisão urgente de Fachin antes do julgamento marcado para esta terça-feira (15/12) na Segunda Turma do Supremo",
 "hora": "14/12 20:43",
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "AGU pede a Fachin que impeça 2ª Turma de julgar afastamento de Andrei da PF",
+"l": "https://www.metropoles.com/colunas/manoela-alcantara/agu-pede-a-fachin-que-impeca-2a-turma-de-julgar-afastamento-de-andrei-da-pf"
+},
+{
+"f": "Valor",
+"t": "AGU quer tirar da Segunda Turma do STF análise sobre afastamento de Andrei do comando da PF",
+"l": "https://valor.globo.com/politica/noticia/2026/12/14/agu-quer-tirar-da-segunda-turma-do-stf-analise-sobre-afastamento-de-andrei-do-comando-da-pf.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "AGU aciona Fachin para evitar novo afastamento da cúpula da PF",
+"l": "https://www.cnnbrasil.com.br/politica/agu-aciona-fachin-para-evitar-novo-afastamento-da-cupula-da-pf/"
+}
+]
 },
 {
 "id": 963,
