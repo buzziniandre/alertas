@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 18:46",
+"atualizado": "14/12 18:50",
 "alertas": [
+{
+"id": 957,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Exclusivo: CMN pode votar nesta semana adiamento de novas regras de financiamento imobiliário, dizem fontes",
+"link": "https://valor.globo.com/financas/noticia/2026/12/14/exclusivo-cmn-pode-votar-nesta-semana-adiamento-de-novas-regras-de-financiamento-imobiliario-dizem-fontes.ghtml",
+"sub": "O Conselho Monetário Nacional (CMN) pode votar na próxima quinta-feira o adiamento em um ano das novas regras de financiamento imobiliário, que estão previstas para entrar em vigor em 2027. O setor bancário tem negociado com o governo e o Banco Central (BC) a proposta. Segundo o Valor apurou, o BC é",
+"hora": "14/12 18:47",
+"outros": []
+},
 {
 "id": 956,
 "nota": 7,
