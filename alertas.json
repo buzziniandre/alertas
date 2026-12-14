@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 05:34",
+"atualizado": "14/12 05:50",
 "alertas": [
 {
 "id": 892,
@@ -1109,22 +1109,6 @@
 "sub": "Presidente fará live com André Janones; definição dos nomes indicados pelo Centrão deve ficar para depois da cúpula do G20, nos Estados Unidos",
 "hora": "12/12 06:00",
 "outros": []
-},
-{
-"id": 789,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "STF suspende 81 julgamentos por empate enquanto Lula não indica novo ministro",
-"link": "https://www.estadao.com.br/politica/coluna-do-estadao/stf-suspende-81-julgamentos-por-empate-enquanto-lula-nao-indica-novo-ministro/",
-"sub": "STF suspende julgamentos por empate devido à falta de indicação de novo ministro por Lula.",
-"hora": "12/12 05:30",
-"outros": [
-{
-"f": "Poder360",
-"t": "STF funciona de forma prejudicada sem 11º ministro, diz Fachin",
-"l": "https://www.poder360.com.br/poder-justica/stf-funciona-de-forma-prejudicada-sem-11o-ministro-diz-fachin/"
-}
-]
 }
 ]
 }
