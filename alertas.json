@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 20:34",
+"atualizado": "14/12 20:43",
 "alertas": [
+{
+"id": 964,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "AGU pede a Fachin que impeça 2ª Turma de julgar afastamento de Andrei da PF",
+"link": "https://www.metropoles.com/colunas/manoela-alcantara/agu-pede-a-fachin-que-afastamento-de-andrei-da-pf-seja-julgado-em-plenario",
+"sub": "Manchete atualizada (antes: “AGU pede a Fachin que afastamento de Andrei da PF seja julgado em plenário”). AGU pede decisão urgente de Fachin antes do julgamento marcado para esta terça-feira (15/12) na Segunda Turma do Supremo",
+"hora": "14/12 20:43",
+"outros": []
+},
 {
 "id": 963,
 "nota": 8,
