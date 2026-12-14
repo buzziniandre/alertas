@@ -1,14 +1,24 @@
 {
-"atualizado": "14/12 10:54",
+"atualizado": "14/12 11:12",
 "alertas": [
+{
+"id": 910,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Governo Lula não deve socorrer BRB após avaliação da Caixa e surpreende cúpula do Distrito Federal",
+"link": "https://www.estadao.com.br/economia/governo-lula-nao-deve-socorrer-brb-apos-avaliacao-da-caixa-e-surpreende-cupula-do-distrito-federal/",
+"sub": "Governo decide nao socorrer o BRB apos avaliacao da Caixa, elevando risco fiscal e sistemico local.",
+"hora": "14/12 11:04",
+"outros": []
+},
 {
 "id": 909,
 "nota": 8,
 "fonte": "Metrópoles",
 "titulo": "Lula acomodará Gleisi no Desenvolvimento Social e Pimenta na Previdência",
 "link": "https://www.metropoles.com/brasil/lula-acomodara-gleisi-no-desenvolvimento-social-e-pimenta-na-previdencia",
-"sub": "Novos nomes confirmados para ministerios na Esplanada.",
-"hora": "14/12 10:54",
+"sub": "Após fracassarem na disputa pelo Senado nas eleições deste ano, petistas devem ganhar espaço no primeiro escalão do governo",
+"hora": "14/12 10:51",
 "outros": []
 },
 {
@@ -39,6 +49,26 @@
 "f": "CNN Brasil",
 "t": "Durigan: Caminho para BRB não passa por compra pela Caixa ou federalização",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/durigan-caminho-para-brb-nao-passa-por-compra-pela-caixa-ou-federalizacao/"
+},
+{
+"f": "UOL",
+"t": "Durigan descarta compra do BRB pela Caixa",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/14/durigan-descarta-compra-do-brb-pela-caixa.ghtm"
+},
+{
+"f": "Folha",
+"t": "Ministro da Fazenda rejeita compra do BRB pela Caixa como solução para crise",
+"l": "https://c-level.folha.uol.com.br/financas/2026/12/ministro-da-fazenda-rejeita-compra-do-brb-pela-caixa-como-solucao-para-crise.shtml"
+},
+{
+"f": "Metrópoles",
+"t": "Caixa conclui estudos e não deve adquirir BRB, diz Durigan",
+"l": "https://www.metropoles.com/brasil/caixa-conclui-estudos-e-nao-deve-adquirir-brb-diz-durigan"
+},
+{
+"f": "Metrópoles",
+"t": "Durigan e Celina vão se reunir nesta segunda para tratar do BRB",
+"l": "https://www.metropoles.com/colunas/grande-angular/durigan-e-celina-vao-se-reunir-nesta-segunda-para-tratar-do-brb"
 }
 ]
 },
@@ -186,6 +216,11 @@
 "f": "Folha",
 "t": "No fim da 6x1, Brasil ignorou os dados",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/no-fim-da-6x1-brasil-ignorou-os-dados.shtml"
+},
+{
+"f": "UOL",
+"t": "STF tem 2 a 0 para manter início da escala 5x2 nesta quarta-feira",
+"l": "https://tnonline.uol.com.br/noticias/cotidiano/stf-tem-2-a-0-para-manter-inicio-da-escala-5x2-nesta-quarta-feira-1181949"
 }
 ]
 },
