@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 17:18",
+"atualizado": "14/12 17:39",
 "alertas": [
+{
+"id": 950,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Crise do BRB: governadora do DF se reúne com Durigan e Trabuco e fala em 'convergência' por 'solução definitiva'",
+"link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/crise-do-brb-governadora-do-df-se-reune-com-durigan-e-trabuco-e-fala-em-convergencia-e-solucao-definitiva.ghtml",
+"sub": "A governadora reeleita do Distrito Federal, Celina Leão (PP), se reuniu nesta segunda-feira (14) com o ministro da Fazenda, Dario Durigan, e com o futuro ministro Luiz Carlos Trabuco para tratar das possíveis saídas para a crise do Banco de Brasília. Em uma fala rápida após o encontro, Celina Leão e",
+"hora": "14/12 17:31",
+"outros": []
+},
 {
 "id": 949,
 "nota": 7,
