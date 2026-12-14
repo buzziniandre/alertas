@@ -1,6 +1,26 @@
 {
-"atualizado": "14/12 03:37",
+"atualizado": "14/12 03:43",
 "alertas": [
+{
+"id": 878,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "O que esperar de Rafael Fonteles no MEC",
+"link": "https://oglobo.globo.com/brasil/antonio-gois/coluna/2026/12/o-que-esperar-de-rafael-fonteles-no-mec.ghtml",
+"sub": "Caso confirmada, a escolha de Rafael Fonteles para o MEC poderá ser interpretada como um sinal de que o governador do Piauí, almejando voos políticos mais altos, procurará se cacifar como potencial candidato à Presidência da República em 2030. Casos de políticos que renunciam ao Executivo estadual o",
+"hora": "14/12 03:30",
+"outros": []
+},
+{
+"id": 879,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "À frente da Segurança Pública, Alckmin prevê secretarias de dados e integração com estados e prepara mudanças em presídios",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/14/a-frente-da-seguranca-publica-alckmin-preve-secretarias-de-dados-e-integracao-com-estados-e-prepara-mudancas-em-presidios.ghtml",
+"sub": "O futuro ministro da Segurança, Geraldo Alckmin (PSB), pretende aproximar o governo federal dos estados na gestão da área e avalia uma reestruturação interna. Segundo pessoas a par das conversas, o desenho inicial do ministério prevê duas novas secretarias nacionais: uma responsável pela interlocuçã",
+"hora": "14/12 03:30",
+"outros": []
+},
 {
 "id": 877,
 "nota": 8,
