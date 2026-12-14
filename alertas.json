@@ -1,6 +1,22 @@
 {
-"atualizado": "14/12 12:34",
+"atualizado": "14/12 12:45",
 "alertas": [
+{
+"id": 915,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Ministro da Fazenda descarta socorro ao BRB; governo do DF é pego de surpresa",
+"link": "https://veja.abril.com.br/brasil/apos-analise-da-caixa-ministro-da-fazenda-descarta-socorro-ao-brb/",
+"sub": "Manchete atualizada (antes: “Após análise da Caixa, ministro da Fazenda descarta socorro ao BRB”). Caixa Econômica Federal avaliava federalizar o banco distrital",
+"hora": "14/12 12:45",
+"outros": [
+{
+"f": "Estadão",
+"t": "Plano de saúde dos servidores federais em crise aportou em Master, Fictor, BRB e Digimais",
+"l": "https://www.estadao.com.br/economia/plano-saude-servidores-federais-aportes-master-fictor-brb-digimais/"
+}
+]
+},
 {
 "id": 916,
 "nota": 8,
@@ -19,16 +35,6 @@
 "link": "https://oglobo.globo.com/politica/noticia/2026/12/14/lula-convida-marcos-pereira-para-ministerio-de-portos-e-aeroportos-na-cota-do-republicanos-apos-veto-a-pomini-dizem-aliados.ghtml",
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) convidou o presidente do Republicanos, Marcos Pereira (SP), para integrar o seu governo a partir do próximo ano, segundo relatos de três aliados que acompanham as conversas. O convite ocorreu após aliados do petista indicarem veto ao nome de Anderson Pomin",
 "hora": "14/12 12:22",
-"outros": []
-},
-{
-"id": 915,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Após análise da Caixa, ministro da Fazenda descarta socorro ao BRB",
-"link": "https://veja.abril.com.br/brasil/apos-analise-da-caixa-ministro-da-fazenda-descarta-socorro-ao-brb/",
-"sub": "Caixa Econômica Federal avaliava federalizar o banco distrital",
-"hora": "14/12 12:17",
 "outros": []
 },
 {
