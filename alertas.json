@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 17:45",
+"atualizado": "14/12 18:14",
 "alertas": [
+{
+"id": 952,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Marco Aurélio, do Prerrogativas, vira favorito para Ministério da Justiça, dizem aliados de Lula",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/marco-aurelio-do-prerrogativas-vira-favorito-para-ministerio-da-justica-dizem-aliados-de-lula.shtml",
+"sub": "Aliados do presidente Lula (PT) apontam o advogado Marco Aurélio de Carvalho como favorito para assumir o Ministério da Justiça. Segundo interlocutores, Lula avalia o nome do coordenador do grupo Prerrogativas para assumir a pasta após seu desmembramento para a criação do Ministério da Segurança Púb",
+"hora": "14/12 18:10",
+"outros": []
+},
 {
 "id": 951,
 "nota": 8,
@@ -24,6 +34,16 @@
 "f": "O Globo",
 "t": "Após reunião com Durigan e Trabuco, governadora do DF diz que vai encaminhar ‘solução’ para BRB em poucos dias",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/14/apos-reuniao-com-durigan-e-trabuco-governadora-do-df-diz-que-vai-encaminhar-solucao-para-brb-em-poucos-dias.ghtml"
+},
+{
+"f": "Valor",
+"t": "Após reunião com Durigan e Trabuco, Celina Leão diz que 'solução definitiva' para o BRB está encaminhada",
+"l": "https://valor.globo.com/financas/noticia/2026/12/14/apos-reuniao-com-durigan-e-trabuco-celina-leao-diz-que-solucao-definitiva-para-o-brb-esta-encaminhada.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Celina agradece a Lula e Durigan após reunião sobre BRB: \"Solução em dias\".",
+"l": "https://www.metropoles.com/distrito-federal/celina-agradece-a-lula-e-durigan-apos-reuniao-sobre-brb-solucao-em-dias"
 }
 ]
 },
