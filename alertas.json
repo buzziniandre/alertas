@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 19:30",
+"atualizado": "14/12 19:32",
 "alertas": [
 {
 "id": 960,
@@ -9,6 +9,16 @@
 "link": "https://veja.abril.com.br/politica/fazenda-tenta-limitar-supersalarios-em-ate-25-acima-do-teto/",
 "sub": "Porposta de corte em penduricalhos do funcionalismo deve ocorrer até terça-feira, 15",
 "hora": "14/12 19:30",
+"outros": []
+},
+{
+"id": 961,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Alckmin se reúne com Motta e Alcolumbre para discutir projeto contra supersalários",
+"link": "https://g1.globo.com/politica/noticia/2026/12/14/alckmin-se-reune-com-motta-e-alcolumbre-para-discutir-projeto-contra-supersalarios.ghtml",
+"sub": "O presidente em exercício Geraldo Alckmin (PSB) se re nesta segunda-feira (14) com o presidente do Senado, Davi Alcolumbre (União-AP), e com o presidente, da Câmara, Hugo Motta (Republicanos-PB), para discutir o projeto contra os chamados supersalários – remunerações de servidores públicos que ultra",
+"hora": "14/12 19:26",
 "outros": []
 },
 {
