@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 18:52",
+"atualizado": "14/12 18:59",
 "alertas": [
+{
+"id": 959,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Alexandre Silveira terá conversa com Lula antes de saída de Minas e Energia",
+"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/alexandre-silveira-tera-conversa-com-lula-antes-de-saida-de-minas-e-energia.shtml",
+"sub": "O ministro de Minas e Energia, Alexandre Silveira (PSD), ainda deve ter uma conversa com Lula (PT) nesta semana antes de o presidente anunciar se petista Rui Costa comandará a pasta no ano que vem. Leia mais (12/14/2026 - 18h56)",
+"hora": "14/12 18:56",
+"outros": []
+},
 {
 "id": 958,
 "nota": 7,
