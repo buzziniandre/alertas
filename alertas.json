@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 05:04",
+"atualizado": "14/12 05:06",
 "alertas": [
 {
 "id": 890,
@@ -78,6 +78,16 @@
 "titulo": "Presidente inaugura estilo ‘Lulinha sem freio’",
 "link": "https://valor.globo.com/politica/noticia/2026/12/14/presidente-inaugura-estilo-lulinha-sem-freio.ghtml",
 "sub": "Ao adiar o anúncio de uma leva de ministros prometida para a “live” semanal com o deputado federal André Janones (Rede-MG), o presidente Luiz Inácio Lula da Silva disse que preferia fazê-lo quando voltasse da reunião do G20 nos EUA porque acabaria por causar algumas insatisfações com as quais não te",
+"hora": "14/12 05:00",
+"outros": []
+},
+{
+"id": 891,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Projeção de superávit primário efetivo no Orçamento de 2027 deve ficar acima de R$ 30 bilhões",
+"link": "https://oglobo.globo.com/economia/fabio-graner/noticia/2026/12/14/projecao-de-superavit-primario-efetivo-no-orcamento-de-2027-deve-ficar-acima-de-r-30-bilhoes.ghtml",
+"sub": "O Congresso Nacional deve votar nessa semana o projeto de lei orçamentária anual (PLOA) de 2027, após a aprovação das medidas fiscais aprovadas desde novembro. As contas preliminares do governo apontavam que o saldo positivo das contas federais projetado para o próximo ano deve subir de R$ 18,6 bilh",
 "hora": "14/12 05:00",
 "outros": []
 },
