@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 03:43",
+"atualizado": "14/12 03:52",
 "alertas": [
+{
+"id": 880,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "STF começa a analisar hoje se mantém início da 5x2 no dia 16 de dezembro",
+"link": "https://www.cnnbrasil.com.br/politica/stf-comeca-a-analisar-hoje-se-mantem-inicio-da-5x2-no-dia-16-de-dezembro/",
+"sub": "STF analisa data de início da escala 5x2, gerando impacto sobre custos corporativos.",
+"hora": "14/12 03:52",
+"outros": []
+},
 {
 "id": 878,
 "nota": 8,
