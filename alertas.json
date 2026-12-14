@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 12:19",
+"atualizado": "14/12 12:27",
 "alertas": [
+{
+"id": 916,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Lula diz a Centrão que vai bater martelo sobre futuro de Silveira após G20",
+"link": "https://www.metropoles.com/colunas/milena-teixeira/lula-diz-a-centrao-que-vai-bater-martelo-sobre-futuro-de-silveira-apos-g20",
+"sub": "Lula deixou para depois da viagem a decisão sobre o futuro de Alexandre Silveira, atual chefe do Ministério de Minas e Energia",
+"hora": "14/12 12:26",
+"outros": []
+},
 {
 "id": 915,
 "nota": 7,
@@ -1229,62 +1239,6 @@
 "f": "Metrópoles",
 "t": "Servidores, educação e investimentos: o que muda com o pacote fiscal",
 "l": "https://www.metropoles.com/brasil/servidores-educacao-e-investimentos-o-que-muda-com-o-pacote-fiscal"
-}
-]
-},
-{
-"id": 830,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Posse de Lula terá Zeca Pagodinho e artistas internacionais; veja a lista",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/janja-confirma-zeca-pagodinho-em-festa-de-posse-sera-com-muita-emocao.htm",
-"sub": "Manchete atualizada (antes: “Janja confirma Zeca Pagodinho em festa de posse: 'Será com muita emoção'”). A primeira-dama Janja confirmou hoje, durante live presidencial, a presença do cantor Zeca Pagodinho na festa de cerimônia da posse do presidente Lula em seu quarto mandato. Janja disse também qu",
-"hora": "12/12 12:39",
-"outros": [
-{
-"f": "SBT News",
-"t": "Zeca Pagodinho é confirmado na posse de Lula",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/zeca-pagodinho-e-confirmado-na-posse-de-lula"
-},
-{
-"f": "Veja",
-"t": "Janja confirma novas atrações para a posse de Lula em Brasília; confira os nomes",
-"l": "https://veja.abril.com.br/politica/janja-confirma-novas-atracoes-para-a-posse-de-lula-em-brasilia-confira-os-nomes/"
-},
-{
-"f": "Folha",
-"t": "Janja estima 500 mil pessoas na posse de Lula e anuncia shows de Zeca Pagodinho e Tom Morello",
-"l": "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/janja-estima-500-mil-pessoas-na-posse-de-lula-e-anuncia-shows-de-zeca-pagodinho-e-tom-morello.shtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Janja anuncia Zeca Pagodinho, Xamã e mais artistas na posse de Lula",
-"l": "https://www.cnnbrasil.com.br/politica/janja-anuncia-zeca-pagodinho-xama-e-mais-artistas-na-posse-de-lula/"
-},
-{
-"f": "Poder360",
-"t": "Janja anuncia cronograma das cerimônias de posse de Lula",
-"l": "https://www.poder360.com.br/poder-governo/janja-anuncia-cronograma-das-cerimonias-de-posse-de-lula/"
-},
-{
-"f": "UOL",
-"t": "Tom Morello, do Rage Against the Machine, se apresentará na posse de Lula",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/12/tom-morello-do-rage-against-the-machine-se-apresentara-na-posse-de-lula.htm"
-},
-{
-"f": "UOL",
-"t": "Janja anuncia novas atrações musicais para a posse de Lula em 2027",
-"l": "https://tnonline.uol.com.br/noticias/cotidiano/janja-anuncia-novas-atracoes-musicais-para-a-posse-de-lula-em-2027-1181765"
-},
-{
-"f": "Poder360",
-"t": "Janja anuncia novas atrações para festa da posse de Lula",
-"l": "https://www.poder360.com.br/poder-governo/janja-anuncia-novas-atracoes-para-festa-da-posse-de-lula/"
-},
-{
-"f": "Valor",
-"t": "Janja anuncia Zeca Pagodinho e guitarrista Tom Morello em show da posse de Lula",
-"l": "https://valor.globo.com/politica/noticia/2026/12/12/janja-anuncia-zeca-pagodinho-e-guitarrista-tom-morello-em-show-da-posse-de-lula.ghtml"
 }
 ]
 },
