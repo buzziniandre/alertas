@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 14:36",
+"atualizado": "14/12 14:43",
 "alertas": [
+{
+"id": 924,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Mendonça vota por ampliar limite de gastos da DPU em R$ 2,4 bilhões",
+"link": "https://www.metropoles.com/colunas/manoela-alcantara/mendonca-vota-por-ampliar-limite-de-gastos-da-dpu-em-r-24-bilhoes",
+"sub": "Acordo prevê aumento gradual de R$ 400 milhões por ano, entre 2027 e 2032, para ampliar a atuação da Defensoria Pública da União",
+"hora": "14/12 14:41",
+"outros": []
+},
 {
 "id": 922,
 "nota": 8,
@@ -19,6 +29,16 @@
 "link": "https://www.poder360.com.br/poder-governo/lula-tira-conselho-de-minerais-criticos-do-centrao-e-deixa-com-pt/",
 "sub": "Decreto transfere para Minas e Energia de Rui Costa estrutura que estava com Ministério da Indústria, que ficará com o PP",
 "hora": "14/12 14:26",
+"outros": []
+},
+{
+"id": 923,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Fernanda Machiaveli deve permanecer à frente do Desenvolvimento Agrário, apesar de pressão do MST",
+"link": "https://www.estadao.com.br/politica/fernanda-machiaveli-deve-permanecer-a-frente-do-desenvolvimento-agrario-apesar-de-pressao-do-mst/",
+"sub": "Fernanda Machiaveli deve seguir à frente do Desenvolvimento Agrário no novo mandato.",
+"hora": "14/12 14:25",
 "outros": []
 },
 {
@@ -348,11 +368,6 @@
 "hora": "14/12 09:25",
 "outros": [
 {
-"f": "SBT News",
-"t": "Moraes acompanha Dino e STF tem 2 x 0 para manter calendário do fim da 6x1",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/julgamento-stf-calendario-fim-da-6x1"
-},
-{
 "f": "CNN Brasil",
 "t": "STF tem 2 a 0 a favor do início da escala 5x2 em 16 de dezembro",
 "l": "https://www.cnnbrasil.com.br/politica/stf-julga-acoes-transicao-escala-5x2/"
@@ -366,11 +381,6 @@
 "f": "Metrópoles",
 "t": "Moraes vota e acompanha Dino pelo início da escala 5x2 em 16 de dezembro",
 "l": "https://www.metropoles.com/brasil/stf-vota-inicio-da-escala-5x2-em-16-de-dezembro"
-},
-{
-"f": "Metrópoles",
-"t": "Moraes vota e acompanha Dino pelo início da escala 5x2 em 16 de dezembro",
-"l": "https://www.metropoles.com/colunas/manoela-alcantara/stf-vota-inicio-da-escala-5x2-em-16-de-dezembro"
 },
 {
 "f": "Metrópoles",
@@ -421,6 +431,16 @@
 "f": "UOL",
 "t": "Escala 5x2: por que trabalhador poderá fazer 8h24 por dia sem hora extra?",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/14/escala-5x2-por-que-trabalhador-podera-fazer-8h24-por-dia-sem-hora-extra.ghtm"
+},
+{
+"f": "Valor",
+"t": "Moraes acompanha Dino e vota para manter fim da escala 6x1 nesta quarta",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/14/moraes-acompanha-dino-e-vota-para-manter-fim-da-escala-6x1-nesta-quarta.ghtml"
+},
+{
+"f": "SBT News",
+"t": "STF tem 3 x 0 para manter calendário do fim da 6x1",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/julgamento-stf-calendario-fim-da-6x1"
 }
 ]
 },
