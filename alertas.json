@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 10:16",
+"atualizado": "14/12 10:22",
 "alertas": [
 {
 "id": 906,
@@ -9,6 +9,16 @@
 "link": "https://www.cnnbrasil.com.br/blogs/taina-falcao/politica/indicacao-do-republicanos-para-esplanada-enfrenta-resistencia-do-planalto/",
 "sub": "Resistência do Planalto à indicação do Republicanos gera nova indefinição na montagem da Esplanada e calendário de votações.",
 "hora": "14/12 10:16",
+"outros": []
+},
+{
+"id": 907,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Imposto do pecado estreia com cara de IPI e modelo final sai em 2027",
+"link": "https://www.metropoles.com/colunas/matheus-leitao/imposto-do-pecado-estreia-com-cara-de-ipi-e-modelo-final-sai-em-2027",
+"sub": "Pacote fiscal absorveu MP e PEC do Seletivo, e lei deve ser sancionada sem vetos nesse ponto. Receita e Trabuco preparam novo projeto",
+"hora": "14/12 10:15",
 "outros": []
 },
 {
