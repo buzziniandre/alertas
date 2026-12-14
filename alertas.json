@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 15:19",
+"atualizado": "14/12 15:24",
 "alertas": [
 {
 "id": 929,
@@ -9,7 +9,13 @@
 "link": "https://www.estadao.com.br/economia/dino-antecipa-voto-e-propoe-manter-inicio-da-5x2-no-dia-16-com-jornada-de-8h24-durante-transicao/",
 "sub": "Manchete atualizada (antes: “Moraes segue Dino e vota para manter início da 5x2 no dia 16, com jornada de 8h24 durante transição”).",
 "hora": "14/12 15:17",
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Cármen e Moraes seguem Dino, e STF tem 3 votos a 0 por manter fim da escala 6x1 nesta quarta (16)",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/stf-comeca-a-julgar-em-plenario-virtual-regras-de-transicao-da-escala-5x2.shtml"
+}
+]
 },
 {
 "id": 928,
@@ -75,7 +81,13 @@
 "link": "https://www.metropoles.com/colunas/manoela-alcantara/mendonca-vota-por-ampliar-limite-de-gastos-da-dpu-em-r-24-bilhoes",
 "sub": "Acordo prevê aumento gradual de R$ 400 milhões por ano, entre 2027 e 2032, para ampliar a atuação da Defensoria Pública da União",
 "hora": "14/12 14:41",
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Mendonça e Fachin votam por ampliar teto de gastos da DPU em R$ 2,4 bi",
+"l": "https://www.cnnbrasil.com.br/politica/mendonca-e-fachin-votam-por-ampliar-teto-de-gastos-da-dpu-em-r-24-bi/"
+}
+]
 },
 {
 "id": 922,
@@ -115,7 +127,13 @@
 "link": "https://www.metropoles.com/brasil/lula-convida-marcos-pereira-do-republicanos-para-portos-e-aeroportos",
 "sub": "Presidente do Republicanos pediu tempo para avaliar convite. Impasse envolve veto do Planalto à indicação de Anderson Pomini",
 "hora": "14/12 13:31",
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Lula quer Marcos Pereira no Ministério de Portos e Aeroportos",
+"l": "https://www.cnnbrasil.com.br/blogs/taina-falcao/politica/lula-quer-marcos-pereira-no-ministerio-de-portos-e-aeroportos/"
+}
+]
 },
 {
 "id": 919,
@@ -469,11 +487,6 @@
 "l": "https://g1.globo.com/politica/noticia/2026/12/14/julgamento-5x2-stf.ghtml"
 },
 {
-"f": "Folha",
-"t": "Moraes acompanha Dino por manter fim da escala 6x1 nesta quarta (16)",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/stf-comeca-a-julgar-em-plenario-virtual-regras-de-transicao-da-escala-5x2.shtml"
-},
-{
 "f": "CBN",
 "t": "STF tem dois votos para manter início da escala 5x2 na quarta-feira",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/14/stf-tem-dois-votos-para-manter-inicio-da-escala-5x2-na-quarta-feira.ghtml"
@@ -507,6 +520,11 @@
 "f": "SBT News",
 "t": "STF tem 3 x 0 para manter calendário do fim da 6x1",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/julgamento-stf-calendario-fim-da-6x1"
+},
+{
+"f": "Metrópoles",
+"t": "Cármen, Moraes e Dino votam pelo início da escala 5x2 nesta quarta (16/12)",
+"l": "https://www.metropoles.com/colunas/manoela-alcantara/stf-vota-inicio-da-escala-5x2-em-16-de-dezembro"
 }
 ]
 },
@@ -1234,16 +1252,6 @@
 "link": "https://valor.globo.com/agronegocios/noticia/2026/12/12/lula-teria-convidado-domingos-neto-para-o-ministerio-da-agricultura.ghtml",
 "sub": "O presidente Luiz Inácio Lula da Silva teria convidado o deputado federal Domingos Neto (PSD-CE) para assumir o comando do Ministério da Agricultura e Pecuária a partir de janeiro. A informação foi divulgada pelo Broadcast Agro/Estadão. Até o momento, porém, não houve confirmação pública do convite.",
 "hora": "12/12 15:22",
-"outros": []
-},
-{
-"id": 848,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Lula diz que afastará do governo quem tiver ‘qualquer denúncia de corrupção’",
-"link": "https://veja.abril.com.br/politica/lula-diz-que-afastara-do-governo-quem-tiver-qualquer-denuncia-de-corrupcao/",
-"sub": "Presidente ainda conversa com partidos aliados antes de anunciar ministérios",
-"hora": "12/12 15:21",
 "outros": []
 }
 ]
