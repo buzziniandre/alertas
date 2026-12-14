@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 05:30",
+"atualizado": "14/12 05:34",
 "alertas": [
 {
 "id": 892,
@@ -7,7 +7,7 @@
 "fonte": "Metrópoles",
 "titulo": "Lula sonda presidente do Podemos para a próxima Esplanada",
 "link": "https://www.metropoles.com/colunas/milena-teixeira/lula-mira-mais-uma-cacique-do-centrao-e-sonda-chefe-do-podemos-para-lula-4",
-"sub": "Lula sonda líder partidário para a Esplanada, avançando na montagem do ministério e definição política.",
+"sub": "Presidente sondou Renata Abreu para comandar o Ministério do Empreendedorismo durante reunião com o Podemos, na sexta-feira, no Alvorada",
 "hora": "14/12 05:30",
 "outros": []
 },
@@ -39,7 +39,13 @@
 "link": "https://valor.globo.com/impresso/noticia/2026/12/14/entrada-em-vigor-da-cbs-deflagra-guerra-comercial-entre-empresas.ghtml",
 "sub": "A definição da alíquota da Contribuição Social sobre Bens e Serviços (CBS) em 10,5% acelerou a corrida das empresas para reavaliar contratos, ajustar cláusulas com fornecedores e calcular o preço líquido dos produtos e serviços, sem a tributação, já que agora os impostos serão cobrados por fora e nã",
 "hora": "14/12 05:00",
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Reforma tributária: o que sua empresa precisa fazer para se adaptar",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/14/reforma-tributaria-o-que-sua-empresa-precisa-fazer-para-se-adaptar.ghtm"
+}
+]
 },
 {
 "id": 885,
@@ -129,7 +135,18 @@
 "link": "https://www.cnnbrasil.com.br/politica/stf-comeca-a-analisar-hoje-se-mantem-inicio-da-5x2-no-dia-16-de-dezembro/",
 "sub": "STF analisa data de início da escala 5x2, gerando impacto sobre custos corporativos.",
 "hora": "14/12 03:52",
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Escala 5x2: veja regras para salário, folgas e plantões",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/14/escala-5x2-comeca-nesta-semana-veja-regras-para-salario-folgas-e-plantoes.htm"
+},
+{
+"f": "UOL",
+"t": "Adiar escala 5x2 em casos específicos é 'legítimo', diz presidente da CUT",
+"l": "https://economia.uol.com.br/colunas/carlos-juliano-barros/2026/12/14/adiar-escala-5x2-em-casos-especificos-e-legitimo-diz-presidente-da-cut.htm"
+}
+]
 },
 {
 "id": 878,
@@ -1091,36 +1108,6 @@
 "link": "https://sbtnews.sbt.com.br/noticia/politica/aliados-esperam-que-lula-anuncie-ministros-neste-sabado-12",
 "sub": "Presidente fará live com André Janones; definição dos nomes indicados pelo Centrão deve ficar para depois da cúpula do G20, nos Estados Unidos",
 "hora": "12/12 06:00",
-"outros": []
-},
-{
-"id": 786,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Adeus à isenção: aplicações antes livres de IR serão taxadas; entenda",
-"link": "https://economia.uol.com.br/mais/ultimas-noticias/2026/12/12/adeus-a-isencao-lca-lci-lig-cra-e-cri-pagarao-5-de-ir-a-partir-de-2027.htm",
-"sub": "nvestimentos ligados aos setores imobiliário e do agronegócio, hoje isentos de Imposto de Renda para pessoas físicas, passarão a ser tributados a partir de 1º de janeiro de 2027. A mudança faz parte ...",
-"hora": "12/12 05:30",
-"outros": []
-},
-{
-"id": 787,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Lula deve manter Messias na AGU até desfecho sobre futuro de Alcolumbre",
-"link": "https://noticias.uol.com.br/colunas/marcela-mattos/2026/12/12/lula-deve-manter-messias-na-agu-ate-desfecho-sobre-futuro-de-alcolumbre.htm",
-"sub": "O presidente Lula sinalizou a aliados que, ao menos por ora, não pretende fazer mudanças na Advocacia-Geral da União (AGU), chefiada pelo ministro Jorge Messias.",
-"hora": "12/12 05:30",
-"outros": []
-},
-{
-"id": 788,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Emenda de cotado para Turismo pavimentou área onde família constrói resort",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/emenda-de-cotado-para-turismo-asfaltou-regiao-onde-familia-constroi-resort.htm",
-"sub": "rincipal cotado para assumir o Ministério do Turismo, o deputado federal Moses Rodrigues (União-CE) enviou R$ 1,6 milhão em emendas para melhorias de urbanismo no entorno do imóvel em que sua família...",
-"hora": "12/12 05:30",
 "outros": []
 },
 {
