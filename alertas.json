@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 13:45",
+"atualizado": "14/12 14:23",
 "alertas": [
 {
 "id": 920,
@@ -75,7 +75,13 @@
 "link": "https://www1.folha.uol.com.br/poder/2026/12/lula-tem-dificuldade-para-abrigar-aliados-no-governo-e-anteve-desgaste-com-anuncio-de-ministros.shtml",
 "sub": "O presidente Lula ( PT ) enfrenta dificuldades para abrigar alguns aliados no primeiro escalão do governo , relatam fontes próximas ao petista. A avaliação de integrantes do grupo político do chefe do Executivo e do próprio Lula é que a escalação dos ministros será motivo de desgaste. Leia mais (12/",
 "hora": "14/12 12:00",
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Ministros intensificam articulações para manter cargos no governo Lula",
+"l": "https://www.cnnbrasil.com.br/politica/ministros-intensificam-articulacoes-para-manter-cargos-no-governo-lula/"
+}
+]
 },
 {
 "id": 913,
@@ -106,7 +112,13 @@
 "link": "https://www.estadao.com.br/economia/orcamento-2027-congresso-calcula-ganho-de-r-15-bilhoes-em-receitas-com-projeto-de-ajuste-fiscal/",
 "sub": "Congresso calcula ganho de R$ 15 bilhões em receitas com projeto de ajuste fiscal no Orçamento de 2027.",
 "hora": "14/12 11:26",
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Orçamento de 2027 ganha R$ 15,1 bilhões em receita após pacote fiscal",
+"l": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/14/orcamento-de-2027-ganha-r-151-bilhoes-em-receita-apos-pacote-fiscal.htm"
+}
+]
 },
 {
 "id": 911,
@@ -217,6 +229,11 @@
 "f": "CBN",
 "t": "Durigan descarta compra do BRB pela Caixa Econômica",
 "l": "https://cbn.globo.com/economia/noticia/2026/12/14/durigan-descarta-compra-do-brb-pela-caixa-economica.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Depois de calcular o tamanho do rombo, governo descarta federalizar o BRB",
+"l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/depois-de-calcular-o-tamanho-do-rombo-governo-descarta-federalizar-o-brb.ghtml"
 }
 ]
 },
@@ -1111,22 +1128,6 @@
 "sub": "Presidente ainda conversa com partidos aliados antes de anunciar ministérios",
 "hora": "12/12 15:21",
 "outros": []
-},
-{
-"id": 847,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Adiamento de anúncio de ministros por Lula mira não atrapalhar votações no Congresso",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/12/adiamento-de-anuncio-de-ministros-por-lula-mira-nao-atrapalhar-votacoes-no-congresso.ghtml",
-"sub": "O adiamento do anúncio de novos ministros pelo presidente Luiz Inácio Lula da Silva para depois de sua viagem aos Estados Unidos foi motivado, principalmente, pela falta de uma conversa prévia com os auxiliares que deixarão o governo e pela preocupação em não provocar ruídos políticos durante a últi",
-"hora": "12/12 14:13",
-"outros": [
-{
-"f": "Folha",
-"t": "Federação de partidos do centrão busca espaço no governo Lula em troca de apoio",
-"l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/federacao-de-partidos-do-centrao-busca-espaco-no-governo-lula-em-troca-de-apoio.shtml"
-}
-]
 }
 ]
 }
