@@ -1,14 +1,30 @@
 {
-"atualizado": "14/12 09:18",
+"atualizado": "14/12 09:23",
 "alertas": [
 {
 "id": 898,
 "nota": 7,
 "fonte": "O Globo",
-"titulo": "Fim da escala 6x1: Moraes acompanha Dino no STF e vota contra adiamento do início da escala; placar é de 2x0",
+"titulo": "Fim da escala 6x1: Com voto de Dino contra o adiamento do início da escala, STF retoma julgamento sobre jornada de trabalho",
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/14/stf-6x1.ghtml",
-"sub": "Manchete atualizada (antes: “Fim da escala 6x1: Com voto de Dino contra o adiamento do início da escala, STF retoma julgamento sobre jornada de trabalho”). O Supremo Tribunal Federal (STF) retoma nesta segunda-feira o julgamento de quatro ações sobre o fim da escala de trabalho 6x1. A Corte analisa ",
-"hora": "14/12 09:18",
+"sub": "Manchete atualizada (antes: “Fim da escala 6x1: Moraes acompanha Dino no STF e vota contra adiamento do início da escala; placar é de 2x0”). O Supremo Tribunal Federal (STF) retoma nesta segunda-feira o julgamento de quatro ações sobre o fim da escala de trabalho 6x1. A Corte analisa se a nova escal",
+"hora": "14/12 09:23",
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "STF tem 2 a 0 a favor do início da escala 5x2 em 16 de dezembro",
+"l": "https://www.cnnbrasil.com.br/politica/stf-julga-acoes-transicao-escala-5x2/"
+}
+]
+},
+{
+"id": 899,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Jeito mineiro de Reginaldo Lopes pode ajudar a comunicação de Lula",
+"link": "https://www.metropoles.com/colunas/matheus-leitao/jeito-mineiro-de-reginaldo-lopes-pode-ajudar-a-comunicacao-de-lula",
+"sub": "Favorito para a Secom, deputado de Bom Sucesso traz no currículo a Lei de Acesso à Informação, o fim da 6x1 e a fama de saber ouvir",
+"hora": "14/12 09:21",
 "outros": []
 },
 {
@@ -236,11 +252,6 @@
 "f": "Veja",
 "t": "O que está em jogo no julgamento da escala 5×2 no STF em cinco respostas",
 "l": "https://veja.abril.com.br/economia/5-respostas-sobre-o-julgamento-da-5x2-no-stf/"
-},
-{
-"f": "CNN Brasil",
-"t": "STF retoma julgamento sobre regras de transição para a escala 5x2",
-"l": "https://www.cnnbrasil.com.br/politica/stf-julga-acoes-transicao-escala-5x2/"
 }
 ]
 },
