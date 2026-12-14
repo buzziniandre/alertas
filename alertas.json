@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 20:52",
+"atualizado": "14/12 20:56",
 "alertas": [
+{
+"id": 966,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "AGU pede a Fachin que afastamento de Andrei da PF seja julgado pelo plenário do STF",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/agu-pede-a-fachin-que-afastamento-de-andrei-da-pf-seja-julgado-pelo-plenario-do-stf.shtml",
+"sub": "A AGU (Advocacia-Geral da União) pediu nesta segunda-feira (14) ao presidente do STF (Supremo Tribunal Federal), Edson Fachin , que o afastamento do diretor-geral da Polícia Federal , Andrei Rodrigues , e do diretor de Inteligência, Leandro Almada, seja julgado pelo plenário da corte, e não pela Seg",
+"hora": "14/12 20:53",
+"outros": []
+},
 {
 "id": 965,
 "nota": 7,
