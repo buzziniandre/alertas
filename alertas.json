@@ -1,14 +1,44 @@
 {
-"atualizado": "14/12 15:57",
+"atualizado": "14/12 16:02",
 "alertas": [
 {
-"id": 933,
+"id": 937,
 "nota": 7,
 "fonte": "Estadão",
 "titulo": "Orçamento 2027: Congresso calcula ganho de R$ 15 bilhões em receitas com projeto de ajuste fiscal",
 "link": "https://www.estadao.com.br/economia/orcamento-2027-congresso-calcula-ganho-de-r-15-bilhoes-em-receitas-com-projeto-de-ajuste-fiscal/",
 "sub": "Manchete atualizada (antes: “Orçamento 2027: Comissão aprova relatório de receitas com R$ 15 bi a mais após projeto de ajuste”).",
-"hora": "14/12 15:57",
+"hora": "14/12 16:02",
+"outros": []
+},
+{
+"id": 936,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Decisão do STF sobre supersalários gera remanejamento de penduricalhos, aponta estudo",
+"link": "https://veja.abril.com.br/brasil/decisao-do-stf-sobre-supersalarios-gera-remanejamento-de-penduricalhos-aponta-estudo/",
+"sub": "Levantamento que compara contracheques antes e depois do julgamento no Supremo mostra que 23 tribunais registraram aumento nas remunerações de magistrados",
+"hora": "14/12 16:01",
+"outros": []
+},
+{
+"id": 935,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "96,7% dos juízes ainda recebem acima do teto, diz estudo",
+"link": "https://www.poder360.com.br/poder-justica/967-dos-juizes-ainda-recebem-acima-do-teto-diz-estudo/",
+"sub": "Decisão do STF falha em frear supersalários; outras verbas compensam corte de R$ 731 milhões",
+"hora": "14/12 16:00",
+"outros": []
+},
+{
+"id": 934,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Salários de juízes subiram em 23 tribunais após decisão do STF sobre penduricalhos, aponta estudo",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/salarios-de-juizes-subiram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-aponta-estudo.shtml",
+"sub": "A média remuneratória dos juízes aumentou em ao menos 23 tribunais após a decisão do STF (Supremo Tribunal Federal) de limitar o pagamento de penduricalhos a determinados benefícios. Leia mais (12/14/2026 - 16h00)",
+"hora": "14/12 16:00",
 "outros": []
 },
 {
