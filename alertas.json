@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 11:16",
+"atualizado": "14/12 11:18",
 "alertas": [
+{
+"id": 911,
+"nota": 8,
+"fonte": "Veja",
+"titulo": "PT mobiliza militância para ‘bombardear’ o Banco Central",
+"link": "https://veja.abril.com.br/politica/pt-mobiliza-militancia-para-bombardear-o-banco-central/",
+"sub": "Movimento coordenado com centrais sindicais critica a autoridade monetária e defende redução forçada dos juros",
+"hora": "14/12 11:17",
+"outros": []
+},
 {
 "id": 910,
 "nota": 8,
