@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 14:20",
+"atualizado": "15/12 14:29",
 "alertas": [
+{
+"id": 1043,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Orçamento do MCMV deve ficar entre R$ 194 bi e R$ 195 bi em 2027, diz ministro das Cidades",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/15/orcamento-do-mcmv-deve-ficar-entre-r-194-bi-e-r-195-bi-em-2027-diz-ministro-das-cidades.ghtml",
+"sub": "No primeiro ano do novo mandato do presidente Luiz Inácio Lula da Silva (PT), a expectativa do ministro das Cidades, Vladimir Lima, é de que o orçamento total do programa Minha Casa, Minha Vida (MCMV) fique entre R$ 194 bilhões e R$ 195 bilhões. Neste ano, por enquanto, foi destinado o valor recorde",
+"hora": "15/12 14:26",
+"p": 1797355585,
+"outros": []
+},
 {
 "id": 1042,
 "nota": 7,
@@ -431,6 +442,11 @@
 "f": "Estadão",
 "t": "Pacote fiscal não freia dívida, que passará de 100% do PIB, diz estudo de consultoria da Câmara",
 "l": "https://www.estadao.com.br/economia/pacote-fiscal-nao-freia-divida-que-passara-de-100-do-pib-diz-estudo-de-consultoria-da-camara/"
+},
+{
+"f": "UOL",
+"t": "Governo retira R$ 2 bi do Pé-de-Meia para criar novo fundo de investimento",
+"l": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/15/governo-retira-r-2-bi-do-pe-de-meia-para-criar-novo-fundo-de-investimento.htm"
 }
 ]
 },
