@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 15:26",
+"atualizado": "15/12 15:29",
 "alertas": [
+{
+"id": 1053,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Lula criticou Trump em reunião com México e Canadá",
+"link": "https://www.poder360.com.br/poder-governo/lula-criticou-trump-em-reuniao-com-mexico-e-canada/",
+"sub": "Com Claudia Sheinbaum e Mark Carney, petista contestou o tarifaço norte-americano e defendeu diversificação de parceiros",
+"hora": "15/12 15:27",
+"p": 1797359240,
+"outros": []
+},
 {
 "id": 1052,
 "nota": 7,
@@ -10,7 +21,18 @@
 "sub": "A comissão mista que analisa a medida provisória (MP) do Desenrola 3.0 aprovou a proposta nesta terça-feira (15). Com a aprovação, a matéria poderá ser apreciada pelos plenários da Câmara dos Deputados e do Senado. A expectativa é que o Congresso aprove o texto até sexta-feira (18). O Desenrola é um",
 "hora": "15/12 15:20",
 "p": 1797358820,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Comissão aprova MP do Desenrola Brasil 3.0 com inclusão de MEIs",
+"l": "https://www.metropoles.com/brasil/comissao-aprova-mp-do-desenrola-brasil-3-0-com-inclusao-de-meis"
+},
+{
+"f": "Metrópoles",
+"t": "Camilo Santana diz que aprovação do Desenrola é prioridade pro governo",
+"l": "https://www.metropoles.com/brasil/camilo-santana-diz-que-aprovacao-do-desenrola-e-prioridade-pro-governo"
+}
+]
 },
 {
 "id": 1051,
@@ -174,6 +196,11 @@
 "f": "UOL",
 "t": "Brasil, Canadá e México anunciam aliança em meio a tensões com governo Trump",
 "l": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/15/brasil-canada-e-mexico-anunciam-alianca-em-meio-a-tensoes-com-governo-trump.htm"
+},
+{
+"f": "UOL",
+"t": "Brasil e Canadá vão negociar acordo de comércio entre os dois países",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/15/brasil-e-canada-vao-negociar-acordo-de-comercio-entre-os-dois-paises.htm"
 }
 ]
 },
@@ -401,6 +428,11 @@
 "f": "O Globo",
 "t": "Governo aguarda retorno de Lula para enviar projeto dos supersalários ao Congresso, e votação deve ficar para 2027",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/15/governo-aguarda-retorno-de-lula-para-enviar-projeto-dos-supersalarios-ao-congresso-e-votacao-deve-ficar-para-2027.ghtml"
+},
+{
+"f": "UOL",
+"t": "Camilo Santana: Mesmo que protocolado, projeto sobre supersalários deve ser votado só em 2027",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/15/camilo-santana-mesmo-que-protocolado-projeto-sobre-supersalarios-deve-ser-votado-so-em-2027.htm"
 }
 ]
 },
