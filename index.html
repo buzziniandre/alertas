@@ -66,6 +66,15 @@
   .escuro #filtro button.on { background: #3a5f8f; border-color: #3a5f8f; }
   #filtro button.off { opacity: .55; text-decoration: line-through; }
   #falhas { margin-left: auto; color: var(--dia); }
+  /* busca e nota mínima (15/12/2026) */
+  #ferr { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; padding: 6px 16px 0; font-size: 13px;
+          background: var(--cartao); }
+  #ferr input, #ferr select { font: inherit; padding: 3px 8px; border: 1px solid var(--botao-borda); border-radius: 4px;
+                              background: var(--fundo); color: var(--texto); }
+  #busca { width: 280px; max-width: 70vw; }
+  .todas #rotnota { display: none; }
+  .lin.abx { opacity: .72; } .a.abx { opacity: .8; }
+  .vazio { color: var(--dia); padding: 20px 6px; }
   /* mesmo fato em outros veículos (11/12/2026): não notificou; abre embaixo do alerta */
   .mv { font-size: 12px; color: var(--link); cursor: pointer; margin-left: 6px; white-space: nowrap; }
   .outros { padding: 2px 0 6px 186px; font-size: 13px; border-bottom: 1px solid var(--botao-borda); }
@@ -83,6 +92,12 @@
   <button id="notif">Ativar avisos</button>
 </header>
 <div id="aviso"></div>
+<div id="ferr">
+  <input id="busca" type="search" placeholder="🔍 Buscar (título, subtítulo, jornal)…" autocomplete="off">
+  <label id="rotnota" title="Padrão 7 (o corte do robô). Abaixo de 7 entram notícias das últimas 24h que não foram ao Telegram.">
+    Nota mínima <select id="notamin"><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select>
+  </label>
+</div>
 <div id="filtro"></div>
 <main id="lista"></main>
 <main id="painel"></main>
@@ -108,18 +123,39 @@ function texto(a) {  // mesmo formato do Telegram, para copiar para WhatsApp/Blo
   return `${a.nota} - ${a.hora.slice(6)} - ${a.fonte} - ${a.titulo}` + (a.sub ? `\n\n${a.sub}` : "") + `\n\n${a.link}`;
 }
 
+// ---- busca e nota mínima (15/12/2026): nota padrão 7 = corte do robô; abaixo disso entram as "quase" (5-6, 24h) ----
+const semAcento = s => (s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+let termos = [];
+// todas as palavras, cada uma no início de uma palavra do texto ("pec" acha "PEC", não "especial"); sem acento nem maiúscula
+const casa = txt => { const x = " " + semAcento(txt).replace(/[^\p{L}\p{N}]+/gu, " ");
+                      return termos.every(t => x.includes(" " + t)); };
+let notaMin = +(localStorage.getItem("notamin") || 7);
+const dataHora = p => new Date(p * 1000).toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit" }) + " " +
+                      new Date(p * 1000).toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
+function selecionadas(d) {
+  const abaixo = notaMin < 7 ? (d.quase || []).filter(q => q.n >= notaMin).map(q => ({ id: "q" + q.l, nota: q.n,
+    fonte: q.f, titulo: q.t, link: q.l, sub: q.s, hora: dataHora(q.p), p: q.p, outros: [], abx: true })) : [];
+  const pHora = h => { const [dd, mm, hh, mi] = h.split(/[\/ :]/).map(Number), y = new Date().getFullYear();
+                      return new Date(mm > new Date().getMonth() + 1 ? y - 1 : y, mm - 1, dd, hh, mi) / 1000; };
+  return [...d.alertas.map(a => a.p ? a : { ...a, p: pHora(a.hora) }), ...abaixo]
+    .filter(a => a.nota >= notaMin && mostra(a.fonte) && casa(`${a.titulo} ${a.sub || ""} ${a.fonte}`))
+    .sort((a, b) => (b.p || 0) - (a.p || 0));
+}
+
 function desenhar(d) {
   document.getElementById("atual").textContent = "atualizado " + d.atualizado + via;
   const lista = document.getElementById("lista");
   lista.replaceChildren();
   let dia = "";
   const compacto = raiz.classList.contains("compacto");
-  for (const a of d.alertas.filter(a => mostra(a.fonte))) {
+  const sel = selecionadas(d);
+  if (!sel.length) lista.append(el("div", "vazio", termos.length ? "Nada encontrado." : "Nenhuma notícia com esses filtros."));
+  for (const a of sel) {
     if (a.hora.slice(0, 5) !== dia) { dia = a.hora.slice(0, 5); lista.append(el("div", "dia", dia)); }
-    const novo = !primeira && !vistos.has(a.id) ? " novo" : "";
+    const novo = (!primeira && !vistos.has(a.id) ? " novo" : "") + (a.abx ? " abx" : "");
     if (compacto) {  // só o título; o subtítulo aparece ao passar o mouse
       const c = el("div", "lin" + novo);
-      c.title = a.sub || "";
+      c.title = (a.abx ? "não virou alerta (abaixo do corte do robô)\n" : "") + (a.sub || "");
       const t = el("a", "", a.titulo);
       t.href = a.link; t.target = "_blank"; t.rel = "noopener";
       const b = el("button", "", "⧉");
@@ -225,8 +261,9 @@ function desenharPainel() {
   }
   const alertados = new Set((ultimo ? ultimo.alertas : []).map(a => a.link));
   const itens = Object.entries(painelDados).filter(([f]) => mostra(f))
-    .flatMap(([f, l]) => l.map(i => ({ ...i, f }))).sort((a, b) => b.p - a.p);
+    .flatMap(([f, l]) => l.map(i => ({ ...i, f }))).filter(i => casa(`${i.t} ${i.f}`)).sort((a, b) => b.p - a.p);
   box.replaceChildren();
+  if (!itens.length) box.append(el("div", "vazio", termos.length ? "Nada encontrado." : "Nenhuma notícia com esses filtros."));
   let dia = "";
   for (const it of itens) {
     if (diaDe(it.p) !== dia) { dia = diaDe(it.p); box.append(el("div", "dia", dia)); }
@@ -250,7 +287,8 @@ async function carregar() {
     // 11/12/2026: avisa se o robô parou de gravar e mostra fontes com falha na última hora
     const parado = d.ts ? (Date.now() / 1000 - d.ts) / 60 : 0;
     montarFiltro(new Set([...Object.keys(painelDados || {}), ...d.alertas.map(a => a.fonte)]));
-    const novos = d.alertas.filter(a => !vistos.has(a.id) && mostra(a.fonte));
+    const sel = selecionadas(d);
+    const novos = sel.filter(a => !vistos.has(a.id));
     desenhar(d);
     desenharPainel();
     if (!primeira && novos.length && Notification.permission === "granted") {
@@ -260,8 +298,7 @@ async function carregar() {
       }
       document.title = `(${novos.length}) Alertas`;
     }
-    d.alertas.forEach(a => vistos.add(a.id));
-    localStorage.setItem("vistos", JSON.stringify([...vistos].slice(-500)));
+    marcarVistos(d);
     primeira = false;
     const av = document.getElementById("aviso");
     av.textContent = parado > 10 ? `⚠️ O robô não atualiza há ${Math.round(parado)} min (último: ${d.atualizado}).` : "";
@@ -276,6 +313,20 @@ async function carregar() {
     av.style.display = "block";
   }
 }
+
+function marcarVistos(d) {  // o que está na tela (com os filtros atuais) não avisa de novo
+  selecionadas(d).forEach(a => vistos.add(a.id));
+  d.alertas.forEach(a => vistos.add(a.id));
+  localStorage.setItem("vistos", JSON.stringify([...vistos].slice(-2500)));
+}
+const cxBusca = document.getElementById("busca"), cxNota = document.getElementById("notamin");
+cxBusca.addEventListener("input", () => { termos = semAcento(cxBusca.value).split(/[^\p{L}\p{N}]+/u).filter(Boolean); redesenhar(); });
+cxNota.value = String(notaMin);
+cxNota.onchange = () => {
+  notaMin = +cxNota.value; localStorage.setItem("notamin", notaMin);
+  if (ultimo) marcarVistos(ultimo);  // ao baixar a nota, as que já estavam lá não viram aviso nem "novo"
+  redesenhar();
+};
 
 // tema: escolha salva no navegador; sem escolha, segue o modo do Windows
 const raiz = document.documentElement, btTema = document.getElementById("tema");
