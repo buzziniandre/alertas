@@ -1,6 +1,16 @@
 {
-"atualizado": "15/12 08:18",
+"atualizado": "15/12 08:29",
 "alertas": [
+{
+"id": 998,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Alexandre Silveira tem padrinho forte e insistente, mas não o bastante para mantê-lo no MME",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/alexandre-silveira-tem-padrinho-forte-e-insistente-mas-nao-o-bastante-para-mante-lo-no-mme.ghtml",
+"sub": "Como Lula ainda não anunciou oficialmente Rui Costa no Ministério de Minas e Energia do seu quarto governo, o lobby pró-Alexandre de Silveira mantem-se ativo. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "15/12 08:23",
+"outros": []
+},
 {
 "id": 997,
 "nota": 7,
@@ -9,7 +19,38 @@
 "link": "https://economia.uol.com.br/noticias/redacao/2026/12/15/ata-283-reuniao-do-copom.ghtm",
 "sub": "BC (Banco Central) divulgou hoje (15) a ata com as motivações para a segunda manutenção consecutiva da taxa básica de juros no patamar de 13,75% ao ano. No documento, os diretores da autoridade mone...",
 "hora": "15/12 08:16",
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "BC defende firmeza e serenidade na condução dos juros para reancorar expectativas de mercado",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/15/bc-defende-firmeza-e-serenidade-na-conducao-dos-juros-para-reancorar-expectativas-de-mercado.htm"
+},
+{
+"f": "Valor",
+"t": "Manhã no mercado: Ata do Copom, julgamento da escala 5x2 e PPI dos EUA devem guiar ativos",
+"l": "https://valor.globo.com/financas/noticia/2026/12/15/manha-no-mercado-ata-do-copom-julgamento-da-escala-5x2-e-ppi-dos-eua-devem-guiar-ativos.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Copom defende firmeza para conter inflação e necessidade de juro restritivo",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/copom-defende-firmeza-para-conter-inflacao-e-necessidade-de-juro-restritivo/"
+},
+{
+"f": "Veja",
+"t": "Copom reconhece desaceleração da economia, mas diz que riscos fiscais podem elevar juro neutro",
+"l": "https://veja.abril.com.br/economia/copom-reconhece-desaceleracao-da-economia-mas-diz-que-riscos-fiscais-podem-elevar-juro-neutro/"
+},
+{
+"f": "Metrópoles",
+"t": "BC: Copom vê inflação resistente em período longo, mas não sinaliza juros",
+"l": "https://www.metropoles.com/brasil/copom-ve-inflacao-resistente-em-periodo-mais-longo-mas-nao-sinaliza-juros"
+},
+{
+"f": "G1",
+"t": "BC aponta crescimento nas estimativas de inflação, volta a pregar firmeza e aponta percepção de desaceleração mais rápida do PIB",
+"l": "https://g1.globo.com/economia/noticia/2026/12/15/banco-central-aponta-crescimento-nas-estimativas-de-inflacao-e-volta-a-pregar-firmeza-para-conter-as-pressoes.ghtml"
+}
+]
 },
 {
 "id": 996,
