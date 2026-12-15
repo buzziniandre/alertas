@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 23:26",
+"atualizado": "15/12 00:01",
 "alertas": [
 {
 "id": 976,
@@ -131,6 +131,11 @@
 "f": "SBT News",
 "t": "AGU pede que STF julgue afastamento de chefe da PF no plenário",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/agu-pede-que-stf-julgue-afastamento-de-chefe-da-pf-no-plenario"
+},
+{
+"f": "Poder360",
+"t": "AGU pede que plenário do STF julgue afastamento de diretores da PF",
+"l": "https://www.poder360.com.br/poder-justica/agu-pede-que-plenario-do-stf-julgue-afastamento-de-diretores-da-pf/"
 }
 ]
 },
@@ -1599,16 +1604,6 @@
 "l": "https://cbn.globo.com/politica/noticia/2026/12/13/lula-adia-anuncio-de-novos-ministros-para-depois-da-cupula-do-g20.ghtml"
 }
 ]
-},
-{
-"id": 865,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Ajuste fiscal mira concessões de benefícios sociais por decisão judicial; entenda",
-"link": "https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-mira-concessoes-de-beneficios-sociais-por-decisao-judicial-entenda.ghtml",
-"sub": "Fachada do prédio do INSS, em Brasília INSS/Divulgação Mais de um em cada cinco novos Benefícios de Prestação Continuada (BPC) concedidos em 2026 foi resultado de decisão judicial. Apesar de ainda representar uma parcela expressiva do total, a proporção de concessões por determinação da Justiça caiu",
-"hora": "13/12 00:00",
-"outros": []
 }
 ]
 }
