@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 11:45",
+"atualizado": "15/12 11:56",
 "alertas": [
+{
+"id": 1018,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Luciana Santos entra no radar para substituir Marina Silva no Lula IV",
+"link": "https://www.metropoles.com/colunas/andreza-matais/luciana-santos-entra-no-radar-para-substituir-marina-silva-no-lula-iv",
+"sub": "Com 11 deputados eleitos, PCdoB tem espaço garantido no quarto mandato do petista e pode migrar da Ciência e Tecnologia para o Meio Ambiente",
+"hora": "15/12 11:55",
+"p": 1797346534,
+"outros": []
+},
 {
 "id": 1017,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), afirmou nesta terça-feira, 15, que não deve haver tempo hábil para uma eventual votação sobre supersalários ainda neste ano, ainda que o governo federal encaminhe um projeto a respeito do tema ao Congresso Nacional nesta semana.",
 "hora": "15/12 11:35",
 "p": 1797345300,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Motta diz que governo ainda avalia envio de projeto para barrar supersalários e que ‘vai ficar difícil’ votar texto neste ano",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/motta-diz-que-governo-ainda-avalia-envio-de-projeto-para-barrar-supersalarios-e-que-vai-ficar-dificil-votar-texto-neste-ano.ghtml"
+}
+]
 },
 {
 "id": 1016,
@@ -272,14 +289,14 @@
 "l": "https://www.metropoles.com/colunas/manoela-alcantara/pf-aponta-atuacao-de-ibaneis-em-negocios-do-brb-master-e-suposta-propina"
 },
 {
-"f": "Veja",
-"t": "A contradição do Supremo envolvendo os gabinetes de Moraes e Mendonça",
-"l": "https://veja.abril.com.br/politica/a-contradicao-do-supremo-envolvendo-os-gabinetes-de-moraes-e-mendonca/"
+"f": "O Globo",
+"t": "Caso Master: PF mira Ibaneis em nova operação sobre fraudes em banco de Vorcaro e apura negociação com BRB",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/15/caso-master-pf-faz-nova-operacao-sobre-fraudes-em-banco-e-vorcaro-1.ghtml"
 },
 {
-"f": "Metrópoles",
-"t": "Operação Compliance Zero: escritório de advocacia de Ibaneis é alvo da PF",
-"l": "https://www.metropoles.com/distrito-federal/operacao-compliance-zero-escritorio-de-advocacia-de-ibaneis-e-alvo-da-pf"
+"f": "O Globo",
+"t": "Operação que mira Ibaneis aponta indícios de que BRB financiou compra de suas próprias ações pelo Master",
+"l": "https://oglobo.globo.com/blogs/bela-megale/post/2026/12/operacao-que-mira-ibaneis-aponta-indicios-de-que-brb-financiou-compra-de-suas-proprias-acoes-pelo-master.ghtml"
 }
 ]
 },
