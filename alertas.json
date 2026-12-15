@@ -1,5 +1,5 @@
 {
-"atualizado": "15/12 15:38",
+"atualizado": "15/12 15:40",
 "alertas": [
 {
 "id": 1055,
@@ -10,6 +10,17 @@
 "sub": "Fim da escala 6x1 pode elevar tarifa de ônibus de SP em até R$ 1,04, pressionando custos locais e inflação.",
 "hora": "15/12 15:38",
 "p": 1797359909,
+"outros": []
+},
+{
+"id": 1056,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Comissão do Congresso adia votação do Orçamento enquanto parlamentares negociam emendas e como incorporar ajuste fiscal",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/15/comissao-do-congresso-adia-votacao-do-orcamento-enquanto-parlamentares-negociam-emendas-e-como-incorporar-ajuste-fiscal.ghtml",
+"sub": "A Comissão Mista de Orçamento (CMO) do Congresso Nacional adiou para quinta-feira a votação do Orçamento de 2027 em meio às negociações sobre ajustes nas emendas parlamentares e a incorporação dos efeitos do pacote fiscal do governo do presidente Luiz Inácio Lula da Silva (PT). O presidente do coleg",
+"hora": "15/12 15:38",
+"p": 1797359895,
 "outros": []
 },
 {
