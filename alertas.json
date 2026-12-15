@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 21:54",
+"atualizado": "14/12 21:56",
 "alertas": [
 {
 "id": 969,
@@ -9,6 +9,16 @@
 "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/14/paulo-pimenta-alckmin-vai-conversar-com-lula-sobre-encaminhamento-de-pl-dos-supersalarios.htm",
 "sub": "Os líderes do Governo na Câmara, Paulo Pimenta (PT-RS), e no Congresso, Randolfe Rodrigues (PT-AP), afirmaram nesta segunda-feira, 14, que o Executivo ainda avalia quando enviará o projeto de lei que acaba com os supersalários no funcionalismo público ao Congresso",
 "hora": "14/12 21:45",
+"outros": []
+},
+{
+"id": 970,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Reunião na Fazenda sobre BRB nesta terça terá presença de Galípolo, presidentes da Caixa e do FGC",
+"link": "https://www.estadao.com.br/economia/reuniao-na-fazenda-sobre-brb-nesta-terca-tera-presenca-de-galipolo-presidentes-da-caixa-e-do-fgc/",
+"sub": "Reunião de alto nível na Fazenda com Galípolo e FGC sinaliza busca por solução sistêmica para o BRB.",
+"hora": "14/12 21:31",
 "outros": []
 },
 {
@@ -374,6 +384,11 @@
 "f": "SBT News",
 "t": "Ajuste fiscal: comissão prevê aumento de R$ 15,1 bilhões na arrecadação",
 "l": "https://sbtnews.sbt.com.br/noticia/economia/ajuste-fiscal-cmo-preve-aumento-de-r-15-1-bilhoes-na-arrecadacao"
+},
+{
+"f": "Valor",
+"t": "Comissão do Orçamento aprova aumento de R$ 15,1 bilhões na receita para 2027",
+"l": "https://valor.globo.com/politica/noticia/2026/12/14/comissao-do-orcamento-aprova-relatorio-que-eleva-em-r-151-bi-previsao-da-arrecadacao-em-2027.ghtml"
 }
 ]
 },
@@ -609,11 +624,6 @@
 "f": "Metrópoles",
 "t": "Orçamento 2027: comissão reduz previsão de ganhos com ajuste fiscal de Lula",
 "l": "https://www.metropoles.com/brasil/orcamento-2027-comissao-reduz-previsao-de-ganhos-com-ajuste-fiscal-de-lula"
-},
-{
-"f": "Valor",
-"t": "Comissão do Orçamento aprova relatório que eleva em R$ 15,1 bi previsão da arrecadação em 2027",
-"l": "https://valor.globo.com/politica/noticia/2026/12/14/comissao-do-orcamento-aprova-relatorio-que-eleva-em-r-151-bi-previsao-da-arrecadacao-em-2027.ghtml"
 },
 {
 "f": "CNN Brasil",
