@@ -1,6 +1,16 @@
 {
-"atualizado": "15/12 08:36",
+"atualizado": "15/12 08:38",
 "alertas": [
+{
+"id": 1000,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Margareth soma nova vitória no Congresso e fortalece presença no Lula 4",
+"link": "https://www.metropoles.com/colunas/milena-teixeira/margareth-ganha-reforco-na-corrida-pela-esplanada",
+"sub": "Manchete atualizada (antes: “Margareth Menezes ganha novo trunfo para ficar no governo Lula”). Aliados avaliam que aprovação do PL do streaming foi bem recebida por Lula e fortalece a ministra na disputa pela permanência no cargo",
+"hora": "15/12 08:38",
+"outros": []
+},
 {
 "id": 999,
 "nota": 7,
