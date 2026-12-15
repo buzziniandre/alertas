@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 22:34",
+"atualizado": "14/12 23:03",
 "alertas": [
 {
 "id": 974,
@@ -17,9 +17,15 @@
 "fonte": "Metrópoles",
 "titulo": "Com voto de Gilmar, STF tem 4 a 0 para manter início da 5x2 na 4ª (16/12)",
 "link": "https://www.metropoles.com/brasil/com-voto-de-gilmar-stf-tem-4-a-0-para-manter-inicio-da-5x2-na-4a-16-12",
-"sub": "Voto de Gilmar consolida maioria para início da escala 5x2, com impacto relevante em custos de trabalho e inflação.",
+"sub": "Ministros votam para manter início da transição para a nova jornada de trabalho nesta quarta-feira (16/12). Julgamento termina na terça",
 "hora": "14/12 22:34",
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "STF tem 4 votos a 0 por manter fim da escala 6x1 nesta quarta (16)",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/stf-comeca-a-julgar-em-plenario-virtual-regras-de-transicao-da-escala-5x2.shtml"
+}
+]
 },
 {
 "id": 972,
@@ -177,6 +183,11 @@
 "f": "O Globo",
 "t": "Alckmin fará consultas antes do envio de projeto de supersalários prometido por Lula, diz líder do governo",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/14/alckmin-fara-consultas-antes-do-envio-de-projeto-de-supersalarios-prometido-por-lula-diz-lider-do-governo.ghtml"
+},
+{
+"f": "Valor",
+"t": "Alckmin se reúne com Motta e Alcolumbre para discutir supersalários",
+"l": "https://valor.globo.com/politica/noticia/2026/12/14/alckmin-se-reune-com-motta-e-alcolumbre-para-discutir-supersalarios.ghtml"
 }
 ]
 },
@@ -238,7 +249,13 @@
 "link": "https://www.metropoles.com/colunas/milena-teixeira/alckmin-e-alcolumbre-se-reunem-por-votacao-do-orcamento-de-2027",
 "sub": "Com Lula nos Estados Unidos, Alckmin assume agenda política e discute com Alcolumbre os últimos projetos do ano",
 "hora": "14/12 18:45",
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Alckmin reúne Motta e Alcolumbre para destravar Orçamento até 5ª feira",
+"l": "https://www.poder360.com.br/poder-congresso/alckmin-reune-motta-e-alcolumbre-para-destravar-orcamento-ate-5a-feira/"
+}
+]
 },
 {
 "id": 955,
@@ -359,7 +376,13 @@
 "link": "https://www.metropoles.com/colunas/andreza-matais/beneficio-aos-bancos-aprovado-pela-camara-coloca-lula-em-saia-justa",
 "sub": "Fazenda e Senado defendem restringir a medida ao agro; sanção que amplia para todos os créditos tributários poderá ficar a cargo de Alckmin",
 "hora": "14/12 16:58",
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Brasil não estabelece critérios para destinar recursos da Cide Digital ao jornalismo, ao contrário de outros países",
+"l": "https://c-level.folha.uol.com.br/negocios/2026/12/brasil-nao-estabelece-criterios-para-destinar-recursos-da-cide-digital-ao-jornalismo-ao-contrario-de-outros-paises.shtml"
+}
+]
 },
 {
 "id": 947,
@@ -389,7 +412,13 @@
 "link": "https://www.cnnbrasil.com.br/politica/oab-questiona-no-stf-regras-do-ajuste-fiscal-para-precatorios-e-inss/",
 "sub": "OAB questiona no STF regras do ajuste fiscal para precatórios e INSS, gerando risco fiscal potencial.",
 "hora": "14/12 16:46",
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "PEC permite a governo adiar pagamentos de precatórios, e críticos falam em 'fura-fila' para concessionárias",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/pec-permite-a-governo-adiar-pagamentos-de-precatorios-e-criticos-falam-em-fura-fila-para-concessionarias.shtml"
+}
+]
 },
 {
 "id": 945,
@@ -548,11 +577,6 @@
 "sub": "Manchete atualizada (antes: “Moraes segue Dino e vota para manter início da 5x2 no dia 16, com jornada de 8h24 durante transição”).",
 "hora": "14/12 15:17",
 "outros": [
-{
-"f": "Folha",
-"t": "Cármen e Moraes seguem Dino, e STF tem 3 votos a 0 por manter fim da escala 6x1 nesta quarta (16)",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/stf-comeca-a-julgar-em-plenario-virtual-regras-de-transicao-da-escala-5x2.shtml"
-},
 {
 "f": "UOL",
 "t": "Escala 5x2 começa na quarta (16); veja o que muda e o que está em discussão",
@@ -1584,16 +1608,6 @@
 "link": "https://www.cnnbrasil.com.br/politica/natal-no-alvorada-vira-palco-para-lula-acenar-ao-centrao-e-ampliar-base/",
 "sub": "Lula articula ampliação da base e acena ao centrão para composição do novo governo, impactando governabilidade fiscal.",
 "hora": "12/12 23:26",
-"outros": []
-},
-{
-"id": 862,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Congresso negocia pautas de interesse próprio no fim da legislatura",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/congresso-negocia-pautas-de-interesse-proprio-no-fim-da-legislatura.shtml",
-"sub": "O Congresso Nacional aprovou na sexta-feira (11) a PEC do ajuste fiscal do governo Lula (PT) com o corte nas emendas parlamentares reduzido a um terço, o fundo partidário fora dos cortes e a volta das doações de empresas a campanhas, proibidas desde 2015. Leia mais (12/12/2026 - 23h00)",
-"hora": "12/12 23:00",
 "outros": []
 },
 {
