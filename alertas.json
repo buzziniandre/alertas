@@ -1,5 +1,5 @@
 {
-"atualizado": "15/12 05:00",
+"atualizado": "15/12 05:07",
 "alertas": [
 {
 "id": 984,
@@ -8,6 +8,46 @@
 "titulo": "Tarcísio pode deixar Republicanos se Marcos Pereira virar ministro de Lula",
 "link": "https://www.metropoles.com/colunas/gustavo-zucchi/tarcisio-pode-deixar-republicanos-se-marcos-pereira-virar-ministro-de-lula",
 "sub": "Membros do Republicanos dizem que Marcos Pereira quer ministério “grande” que compense possível saída de Tarcísio de Freitas do partido",
+"hora": "15/12 05:00",
+"outros": []
+},
+{
+"id": 988,
+"nota": 8,
+"fonte": "Valor (impresso)",
+"titulo": "Lula convida presidente do Republicanos para Portos",
+"link": "https://valor.globo.com/politica/noticia/2026/12/15/lula-convida-presidente-do-republicanos-para-portos.ghtml",
+"sub": "Após vetar o primeiro nome indicado pelo partido, o presidente Luiz Inácio Lula da Silva convidou o presidente nacional do Republicanos e deputado reeleito Marcos Pereira (SP) para assumir a Secretaria de Portos e Aeroportos no próximo governo. O Republicanos é o partido do governador reeleito de Sã",
+"hora": "15/12 05:00",
+"outros": []
+},
+{
+"id": 985,
+"nota": 8,
+"fonte": "Valor (impresso)",
+"titulo": "Durigan descarta compra do BRB pela Caixa",
+"link": "https://valor.globo.com/impresso/noticia/2026/12/15/durigan-descarta-compra-do-brb-pela-caixa.ghtml",
+"sub": "O ministro da Fazenda, Dario Durigan, descartou a possibilidade de a Caixa Econômica Federal comprar o Banco de Brasília (BRB). Ele afirmou que a Caixa concluiu os estudos técnicos e que não haverá federalização. “O caminho não é a aquisição pela Caixa.” Como o Valor noticiou, a Caixa poderia ter de",
+"hora": "15/12 05:00",
+"outros": []
+},
+{
+"id": 986,
+"nota": 7,
+"fonte": "Valor (impresso)",
+"titulo": "Presidente estuda nomear comandante do Exército para GSI",
+"link": "https://valor.globo.com/politica/noticia/2026/12/15/presidente-estuda-nomear-comandante-do-exercito-para-gsi.ghtml",
+"sub": "Como forma de preservar o clima de distensão na relação com as Forças Armadas, o presidente Luiz Inácio Lula da Silva estuda nomear o atual comandante do Exército, general Tomás Ribeiro Paiva, para o comando do Gabinete de Segurança Institucional (GSI) em seu próximo mandato. Defensor de maior previ",
+"hora": "15/12 05:00",
+"outros": []
+},
+{
+"id": 987,
+"nota": 7,
+"fonte": "Valor (impresso)",
+"titulo": "Bancos e fintechs divergem sobre portabilidade de beneficiário do INSS",
+"link": "https://valor.globo.com/financas/noticia/2026/12/15/bancos-e-fintechs-divergem-sobre-portabilidade-de-beneficiario-do-inss.ghtml",
+"sub": "A Comissão Mista que analisa a Medida Provisória (MP) 1.393, com mudanças nas regras do Desenrola, deve votar o texto nesta terça-feira, com uma emenda que altera normas de portabilidade de benefícios do INSS. Em julho de 2027 entraria em vigor uma norma que permitiria a portabilidade dos benefícios",
 "hora": "15/12 05:00",
 "outros": []
 },
