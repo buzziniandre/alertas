@@ -1,6 +1,16 @@
 {
-"atualizado": "15/12 06:52",
+"atualizado": "15/12 07:06",
 "alertas": [
+{
+"id": 994,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Dança das cadeiras na CVM após embate com a Fazenda",
+"link": "https://oglobo.globo.com/blogs/capital/post/2026/12/danca-das-cadeiras-na-cvm-apos-embate-com-a-fazenda.ghtml",
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "15/12 07:00",
+"outros": []
+},
 {
 "id": 993,
 "nota": 7,
