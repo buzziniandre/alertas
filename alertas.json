@@ -1,15 +1,26 @@
 {
-"atualizado": "15/12 12:45",
+"atualizado": "15/12 12:48",
 "alertas": [
+{
+"id": 1028,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "'Absolutamente contra o Republicanos assumir ministério no governo federal', diz Tarcísio",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/15/absolutamente-contra-o-republicanos-assumir-ministerio-no-governo-federal-diz-tarcisio.ghtml",
+"sub": "Manchete atualizada (antes: “'Absolutamente contra', diz Tarcísio sobre possibilidade de presidente do Republicanos assumir pasta no governo Lula”). O governador de São Paulo, Tarcísio de Freitas (Republicanos), afirmou nesta terça-feira (15) que é \"absolutamente contra\" o presidente de seu partido,",
+"hora": "15/12 12:48",
+"p": 1797349684,
+"outros": []
+},
 {
 "id": 1027,
 "nota": 7,
-"fonte": "O Globo",
-"titulo": "'Absolutamente contra', diz Tarcísio sobre possibilidade de presidente do Republicanos assumir pasta no governo Lula",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/15/absolutamente-contra-o-republicanos-assumir-ministerio-no-governo-federal-diz-tarcisio.ghtml",
-"sub": "Manchete atualizada (antes: “'Absolutamente contra o Republicanos assumir ministério no governo federal', diz Tarcísio”). O governador de São Paulo, Tarcísio de Freitas (Republicanos), afirmou nesta terça-feira (15) que é \"absolutamente contra\" o presidente de seu partido, Marcos Pereira, assumir qu",
-"hora": "15/12 12:45",
-"p": 1797349542,
+"fonte": "Valor",
+"titulo": "'Sou absolutamente contra o Republicanos assumir ministério', diz Tarcísio",
+"link": "https://valor.globo.com/politica/noticia/2026/12/15/sou-absolutamente-contra-o-republicanos-assumir-ministerio-diz-tarcisio.ghtml",
+"sub": "O governador de São Paulo, Tarcísio de Freitas (Republicanos), afirmou nesta terça-feira (15) ser “absolutamente contra” seu partido assumir um ministério no governo do presidente Luiz Inácio Lula da Silva (PT). Depois do convite feito por Lula para o presidente nacional da legenda, Marcos Pereira,",
+"hora": "15/12 12:42",
+"p": 1797349354,
 "outros": []
 },
 {
