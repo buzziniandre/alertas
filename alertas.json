@@ -1,6 +1,28 @@
 {
-"atualizado": "15/12 18:22",
+"atualizado": "15/12 18:38",
 "alertas": [
+{
+"id": 1091,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Lula tenta atrair cúpula de centro-direita em estratégia para desidratar apoio a Tarcísio",
+"link": "https://www.estadao.com.br/politica/vera-rosa/lula-tenta-atrair-cupula-de-centro-direita-em-estrategia-para-desidratar-apoio-a-tarcisio/",
+"sub": "Aproximação de Lula com centro-direita altera forças políticas e afeta votações fiscais no Congresso.",
+"hora": "15/12 18:22",
+"p": 1797369750,
+"outros": []
+},
+{
+"id": 1090,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Alcolumbre sinaliza votação de PEC que acaba com reeleição de presidente e fixa mandatos de 5 anos",
+"link": "https://www.estadao.com.br/politica/alcolumbre-sinaliza-votacao-de-pec-que-acaba-com-reeleicao-de-presidente-e-fixa-mandatos-de-5-anos/",
+"sub": "Alcolumbre sinaliza votação expressa da PEC do fim da reeleição e mandatos de cinco anos.",
+"hora": "15/12 18:19",
+"p": 1797369544,
+"outros": []
+},
 {
 "id": 1089,
 "nota": 7,
@@ -70,6 +92,11 @@
 "f": "CNN Brasil",
 "t": "No G20, Lula critica guerra no Irã e relata custos de R$ 86 bi ao Brasil",
 "l": "https://www.cnnbrasil.com.br/internacional/no-g20-lula-critica-guerra-no-ira-e-relata-custos-de-r-86-bi-ao-brasil/"
+},
+{
+"f": "CBN",
+"t": "Casa Branca divulga carta do G20 sem assinatura do Brasil",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/15/casa-branca-divulga-carta-do-g20-sem-assinatura-do-brasil.ghtml"
 }
 ]
 },
