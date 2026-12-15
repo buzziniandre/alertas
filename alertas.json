@@ -1,6 +1,28 @@
 {
-"atualizado": "15/12 15:29",
+"atualizado": "15/12 15:38",
 "alertas": [
+{
+"id": 1055,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Fim da escala 6x1 pode elevar tarifa de ônibus de SP em até R$ 1,04",
+"link": "https://www.cnnbrasil.com.br/infra/fim-da-escala-6x1-pode-elevar-tarifa-de-onibus-de-sp-em-ate-r-104/",
+"sub": "Fim da escala 6x1 pode elevar tarifa de ônibus de SP em até R$ 1,04, pressionando custos locais e inflação.",
+"hora": "15/12 15:38",
+"p": 1797359909,
+"outros": []
+},
+{
+"id": 1054,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Comissão aprova relatório do Desenrola 3.0 com jabuti para prorrogar Gás do Povo até 2031",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/comissao-aprova-relatorio-do-desenrola-30-com-jabuti-para-prorrogar-gas-do-povo-ate-2031.shtml",
+"sub": "O relatório da terceira edição do programa Desenrola foi aprovado nesta terça-feira (15) em comissão especial do Congresso Nacional com a previsão da prorrogação do programa Gás do Povo até 2031. A renovação foi proposta em outra medida provisória , mas entrou neste relatório a pedido do governo. Le",
+"hora": "15/12 15:36",
+"p": 1797359760,
+"outros": []
+},
 {
 "id": 1053,
 "nota": 7,
@@ -24,13 +46,18 @@
 "outros": [
 {
 "f": "Metrópoles",
+"t": "Camilo Santana diz que aprovação do Desenrola é prioridade pro governo",
+"l": "https://www.metropoles.com/brasil/camilo-santana-diz-que-aprovacao-do-desenrola-e-prioridade-pro-governo"
+},
+{
+"f": "Metrópoles",
 "t": "Comissão aprova MP do Desenrola Brasil 3.0 com inclusão de MEIs",
 "l": "https://www.metropoles.com/brasil/comissao-aprova-mp-do-desenrola-brasil-3-0-com-inclusao-de-meis"
 },
 {
-"f": "Metrópoles",
-"t": "Camilo Santana diz que aprovação do Desenrola é prioridade pro governo",
-"l": "https://www.metropoles.com/brasil/camilo-santana-diz-que-aprovacao-do-desenrola-e-prioridade-pro-governo"
+"f": "UOL",
+"t": "Comissão aprova relatório do Desenrola 3.0 para limpar nomes de endividados",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/15/comissao-relatorio-desenrola-30-limpar-nomes-endividados.ghtm"
 }
 ]
 },
@@ -482,6 +509,11 @@
 "f": "CNN Brasil",
 "t": "Difícil ter tempo hábil para votar neste ano, diz Hugo sobre supersalários",
 "l": "https://www.cnnbrasil.com.br/politica/dificil-ter-tempo-habil-para-votar-neste-ano-diz-hugo-sobre-supersalarios/"
+},
+{
+"f": "Estadão",
+"t": "Camilo Santana diz que projeto sobre supersalários só dever ser votado em 2027",
+"l": "https://www.estadao.com.br/politica/camilo-santana-diz-que-projeto-sobre-supersalarios-so-dever-ser-votado-em-2027/"
 }
 ]
 },
