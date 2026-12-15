@@ -1,6 +1,16 @@
 {
-"atualizado": "15/12 08:10",
+"atualizado": "15/12 08:12",
 "alertas": [
+{
+"id": 996,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Governo define correção pelo IPCA de valores da reforma tributária",
+"link": "https://www.poder360.com.br/reforma-tributaria-2027/governo-define-correcao-pelo-ipca-de-valores-da-reforma-tributaria/",
+"sub": "Medida estabelece que 10 tipos de valores usados nos regulamentos da CBS e do IBS serão atualizados com base na variação do IPCA",
+"hora": "15/12 08:10",
+"outros": []
+},
 {
 "id": 995,
 "nota": 7,
@@ -14,6 +24,11 @@
 "f": "G1",
 "t": "Como Lula negocia com vizinhos de Trump para 'driblar' efeitos do tarifaço dos EUA",
 "l": "https://g1.globo.com/economia/noticia/2026/12/15/como-lula-negocia-com-vizinhos-de-trump-para-driblar-efeitos-do-tarifaco-dos-eua.ghtml"
+},
+{
+"f": "UOL",
+"t": "Governo cria grupo de trabalho para propor retaliação a tarifaço dos EUA",
+"l": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/15/camex-cria-grupo-de-trabalho-para-propor-medidas-de-retaliacao-a-tarifaco-dos-eua.htm"
 },
 {
 "f": "Metrópoles",
