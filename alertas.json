@@ -1,5 +1,5 @@
 {
-"atualizado": "15/12 16:17",
+"atualizado": "15/12 16:19",
 "alertas": [
 {
 "id": 1065,
@@ -7,9 +7,31 @@
 "fonte": "Metrópoles",
 "titulo": "STF forma maioria para manter início da escala 5x2 nesta quarta",
 "link": "https://www.metropoles.com/colunas/manoela-alcantara/stf-conclui-nesta-terca-julgamento-sobre-regra-de-transicao-para-escala-5x2",
-"sub": "Manchete atualizada (antes: “STF tem placar de 5 a 0 para escala 5x2 começar nesta quarta (16/12)”).",
-"hora": "15/12 16:17",
-"p": 1797362251,
+"sub": "Manchete atualizada (antes: “STF conclui nesta terça julgamento sobre regra de transição para escala 5x2”). A previsão é que o julgamento sobre as regras da implementação da escala 5x2 termine nesta terça, às 23h59. Ministros votam virtualmente",
+"hora": "15/12 16:19",
+"p": 1797362385,
+"outros": [
+{
+"f": "CBN",
+"t": "STF forma maioria para manter início da escala 5x2 nesta quarta-feira (16)",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/15/stf-forma-maioria-para-manter-inicio-da-escala-5x2-nesta-quarta-feira-16.ghtml"
+},
+{
+"f": "UOL",
+"t": "STF tem maioria para transição à escala 5x2 começar na quarta-feira",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/stf-tem-maioria-para-transicao-a-escala-5x2-comecar-na-quarta-feira.ghtm"
+}
+]
+},
+{
+"id": 1066,
+"nota": 7,
+"fonte": "G1",
+"titulo": "STF forma maioria para que implementação da escala 5x2 comece na quarta-feira",
+"link": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
+"sub": "Manchete atualizada (antes: “Julgamento no STF sobre prazo para implementação da escala 5x2 termina nesta terça-feira; placar é de 3x0 por início na quarta”). Fachada do Supremo Tribunal Federal (STF) Fellipe Sampaio/STF O Supremo Tribunal Federal (STF) formou maioria para manter as decisões do mini",
+"hora": "15/12 16:19",
+"p": 1797362385,
 "outros": []
 },
 {
@@ -1445,11 +1467,6 @@
 "f": "O Globo",
 "t": "Fim da escala 6x1:entenda o que muda para empregadores de babás, cuidadores e empregadas domésticas",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/15/fim-da-escala-6x1entenda-o-que-muda-para-empregadores-de-babas-cuidadores-e-empregadas-domesticas.ghtml"
-},
-{
-"f": "G1",
-"t": "Julgamento no STF sobre prazo para implementação da escala 5x2 termina nesta terça-feira; placar é de 3x0 por início na quarta",
-"l": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml"
 },
 {
 "f": "Poder360",
