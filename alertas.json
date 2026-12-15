@@ -1,5 +1,5 @@
 {
-"atualizado": "15/12 04:04",
+"atualizado": "15/12 04:39",
 "alertas": [
 {
 "id": 982,
@@ -106,6 +106,11 @@
 "f": "Folha",
 "t": "Atuação de Viviane Barci para Master dependia de aval de Moraes, indica diálogo",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/atuacao-de-viviane-barci-para-master-dependia-de-aval-de-moraes-indica-dialogo.shtml"
+},
+{
+"f": "Metrópoles",
+"t": "Master cita bloqueios do STF para não pagar custas em ações de aposentados",
+"l": "https://www.metropoles.com/colunas/manoela-alcantara/master-cita-bloqueios-do-stf-para-nao-pagar-custas-em-acoes-de-aposentados"
 }
 ]
 },
@@ -157,6 +162,11 @@
 "f": "CNN Brasil",
 "t": "STF conclui hoje análise da 5x2 a um dia da transição para nova jornada",
 "l": "https://www.cnnbrasil.com.br/politica/stf-conclui-hoje-analise-da-5x2-a-um-dia-da-transicao-para-nova-jornada/"
+},
+{
+"f": "Metrópoles",
+"t": "STF conclui nesta terça julgamento sobre regra de transição para escala 5x2",
+"l": "https://www.metropoles.com/colunas/manoela-alcantara/stf-conclui-nesta-terca-julgamento-sobre-regra-de-transicao-para-escala-5x2"
 }
 ]
 },
@@ -1695,27 +1705,6 @@
 "sub": "Caciques do PSB dizem que Lula deverá indicar Elias Rosa para Defesa com intuito de fazer parceria com Geraldo Alckmin na Segurança Pública",
 "hora": "13/12 05:00",
 "outros": []
-},
-{
-"id": 867,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Em 24 horas, Congresso reabre duto de dinheiro das empresas para a política",
-"link": "https://oglobo.globo.com/blogs/bernardo-mello-franco/coluna/2026/12/em-24-horas-congresso-reabre-duto-de-dinheiro-das-empresas-para-a-politica.ghtml",
-"sub": "O Centrão aproveitou o ajuste fiscal para aprovar um jabuti bilionário: a volta do financiamento empresarial de campanhas. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "13/12 04:30",
-"outros": [
-{
-"f": "PlatôBR",
-"t": "Congresso reabre disputa com STF sobre financiamento privado de campanhas",
-"l": "https://platobr.com.br/congresso-reabre-disputa-com-stf-sobre-financiamento-privado-de-campanhas"
-},
-{
-"f": "Folha",
-"t": "Uma segunda chance para o financiamento privado",
-"l": "https://www1.folha.uol.com.br/colunas/lara-mesquita/2026/12/uma-segunda-chance-para-o-financiamento-privado.shtml"
-}
-]
 }
 ]
 }
