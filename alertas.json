@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 16:24",
+"atualizado": "15/12 16:28",
 "alertas": [
+{
+"id": 1069,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Governo é contra pauta-bomba de reajuste do Simples e tenta barrar medida",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/15/equipe-economica-e-contra-pauta-bomba-de-reajuste-do-simples-nacional.htm",
+"sub": "Manchete atualizada (antes: “Equipe econômica é contra pauta-bomba de reajuste do Simples Nacional”). A inclusão do projeto de lei que reajusta as faixas de faturamento do Simples Nacional na pauta de votação da Câmara dos Deputados foi uma pressão do Congresso Nacional. A equipe econômica do presid",
+"hora": "15/12 16:28",
+"p": 1797362921,
+"outros": []
+},
 {
 "id": 1065,
 "nota": 7,
@@ -49,7 +60,13 @@
 "sub": "Resultado assegura início da transição para a escala 5x2 e redução da jornada semanal para 42 horas a partir de quarta-feira (16)",
 "hora": "15/12 16:19",
 "p": 1797362356,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Maioria no STF acompanha Dino em decisão sobre fim da escala 6x1",
+"l": "https://valor.globo.com/legislacao/noticia/2026/12/15/maioria-no-stf-acompanha-dino-em-deciso-sobre-fim-da-escala-6x1.ghtml"
+}
+]
 },
 {
 "id": 1067,
@@ -233,17 +250,6 @@
 "outros": []
 },
 {
-"id": 1051,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Equipe econômica é contra pauta-bomba de reajuste do Simples Nacional",
-"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/15/equipe-economica-e-contra-pauta-bomba-de-reajuste-do-simples-nacional.htm",
-"sub": "A inclusão do projeto de lei que reajusta as faixas de faturamento do Simples Nacional foi uma pressão do Congresso Nacional e a equipe econômica do presidente Luiz Inácio Lula da Silba é contra a aprovação da proposta, segundo apurou a coluna com duas fontes do governo.",
-"hora": "15/12 15:14",
-"p": 1797358499,
-"outros": []
-},
-{
 "id": 1050,
 "nota": 7,
 "fonte": "Poder360",
@@ -399,6 +405,11 @@
 "f": "UOL",
 "t": "Brasil e Canadá vão negociar acordo de comércio entre os dois países",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/15/brasil-e-canada-vao-negociar-acordo-de-comercio-entre-os-dois-paises.htm"
+},
+{
+"f": "UOL",
+"t": "Brasil, México e Canadá anunciam parceria estratégica no G20",
+"l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/15/brasil-mexico-e-canada-anunciam-parceria-estrategica-no-g20.htm"
 }
 ]
 },
