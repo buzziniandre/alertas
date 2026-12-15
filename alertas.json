@@ -1,5 +1,5 @@
 {
-"atualizado": "15/12 12:38",
+"atualizado": "15/12 12:41",
 "alertas": [
 {
 "id": 1024,
@@ -10,6 +10,17 @@
 "sub": "Negociações e articulações continuam para definir acomodação de Marina Silva na Esplanada do novo governo.",
 "hora": "15/12 12:38",
 "p": 1797349128,
+"outros": []
+},
+{
+"id": 1025,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Governadora e presidente do BRB deixam reunião na Fazenda sem dar entrevista",
+"link": "https://valor.globo.com/financas/noticia/2026/12/15/governadora-e-presidente-do-brb-deixam-reuniao-na-fazenda-sem-dar-entrevista.ghtml",
+"sub": "A governadora do Distrito Federal, Celina Leão (PP), e o presidente do Banco de Brasília (BRB), Nelson Antônio de Souza, deixaram o Ministério da Fazenda sem conceder entrevista. Eles participaram de reunião para tratar de soluções para a crise do banco regional nesta terça-feira (15). O futuro mini",
+"hora": "15/12 12:35",
+"p": 1797348900,
 "outros": []
 },
 {
