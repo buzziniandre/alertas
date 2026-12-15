@@ -1,6 +1,28 @@
 {
-"atualizado": "15/12 15:40",
+"atualizado": "15/12 15:43",
 "alertas": [
+{
+"id": 1058,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Comissão Mista aprova MP do Desenrola 3.0 e exclui portabilidade automática de benefício do INSS",
+"link": "https://valor.globo.com/financas/noticia/2026/12/15/comissao-mista-do-congresso-aprova-mp-do-desenrola-30.ghtml",
+"sub": "Manchete atualizada (antes: “Comissão Mista do Congresso aprova MP do Desenrola 3.0”). A comissão mista que analisa a medida provisória (MP) do Desenrola 3.0 aprovou a proposta nesta terça-feira (15). Com a aprovação, a matéria poderá ser apreciada pelos plenários da Câmara dos Deputados e do Senado",
+"hora": "15/12 15:43",
+"p": 1797360181,
+"outros": []
+},
+{
+"id": 1057,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "CNI reduz projeção de avanço do PIB do Brasil em 2027 para 0,5%",
+"link": "https://www.metropoles.com/brasil/cni-reduz-projecao-de-avanco-do-pib-do-brasil-em-2027-para-05",
+"sub": "A estimativa anterior era de um avanço de 1,6%. Governo federal acredita em crescimento de 1,8% na atividade econômica no próximo ano",
+"hora": "15/12 15:40",
+"p": 1797360053,
+"outros": []
+},
 {
 "id": 1055,
 "nota": 7,
@@ -35,31 +57,15 @@
 "outros": []
 },
 {
-"id": 1053,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Lula criticou Trump em reunião com México e Canadá",
-"link": "https://www.poder360.com.br/poder-governo/lula-criticou-trump-em-reuniao-com-mexico-e-canada/",
-"sub": "Com Claudia Sheinbaum e Mark Carney, petista contestou o tarifaço norte-americano e defendeu diversificação de parceiros",
-"hora": "15/12 15:27",
-"p": 1797359240,
-"outros": []
-},
-{
 "id": 1052,
 "nota": 7,
-"fonte": "Valor",
-"titulo": "Comissão Mista do Congresso aprova MP do Desenrola 3.0",
-"link": "https://valor.globo.com/financas/noticia/2026/12/15/comissao-mista-do-congresso-aprova-mp-do-desenrola-30.ghtml",
-"sub": "A comissão mista que analisa a medida provisória (MP) do Desenrola 3.0 aprovou a proposta nesta terça-feira (15). Com a aprovação, a matéria poderá ser apreciada pelos plenários da Câmara dos Deputados e do Senado. A expectativa é que o Congresso aprove o texto até sexta-feira (18). O Desenrola é um",
-"hora": "15/12 15:20",
-"p": 1797358820,
+"fonte": "Metrópoles",
+"titulo": "Camilo Santana diz que aprovação do Desenrola é prioridade pro governo",
+"link": "https://www.metropoles.com/brasil/camilo-santana-diz-que-aprovacao-do-desenrola-e-prioridade-pro-governo",
+"sub": "Líder do PT no Senado afirmou acreditar que deputados votarão a medida provisória ainda nesta terça-feira (15/12)",
+"hora": "15/12 15:27",
+"p": 1797359271,
 "outros": [
-{
-"f": "Metrópoles",
-"t": "Camilo Santana diz que aprovação do Desenrola é prioridade pro governo",
-"l": "https://www.metropoles.com/brasil/camilo-santana-diz-que-aprovacao-do-desenrola-e-prioridade-pro-governo"
-},
 {
 "f": "Metrópoles",
 "t": "Comissão aprova MP do Desenrola Brasil 3.0 com inclusão de MEIs",
@@ -71,6 +77,17 @@
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/15/comissao-relatorio-desenrola-30-limpar-nomes-endividados.ghtm"
 }
 ]
+},
+{
+"id": 1053,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Lula criticou Trump em reunião com México e Canadá",
+"link": "https://www.poder360.com.br/poder-governo/lula-criticou-trump-em-reuniao-com-mexico-e-canada/",
+"sub": "Com Claudia Sheinbaum e Mark Carney, petista contestou o tarifaço norte-americano e defendeu diversificação de parceiros",
+"hora": "15/12 15:27",
+"p": 1797359240,
+"outros": []
 },
 {
 "id": 1051,
