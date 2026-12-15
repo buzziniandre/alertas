@@ -1,6 +1,16 @@
 {
-"atualizado": "15/12 07:06",
+"atualizado": "15/12 07:14",
 "alertas": [
+{
+"id": 995,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Governo cria grupo para propor contramedidas a tarifas dos EUA",
+"link": "https://www.poder360.com.br/poder-governo/governo-cria-grupo-para-propor-contramedidas-a-tarifas-dos-eua/",
+"sub": "Resolução do Comitê Executivo de Gestão da Câmara de Comércio Exterior foi publicada nesta 3ª feira (15.dez) no “Diário Oficial da União”",
+"hora": "15/12 07:12",
+"outros": []
+},
 {
 "id": 994,
 "nota": 8,
