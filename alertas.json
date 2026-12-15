@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 10:12",
+"atualizado": "15/12 10:18",
 "alertas": [
+{
+"id": 1011,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Cid critica Febraban e Galípolo e defende política de valorização do real",
+"link": "https://www.poder360.com.br/poder-congresso/cid-critica-febraban-e-galipolo-e-defende-politica-de-valorizacao-do-real/",
+"sub": "Em artigo, senador do PSB propôs elevar o IOF, limitar o total de reservas internacionais e oferecer garantia cambial a investidores",
+"hora": "15/12 10:16",
+"p": 1797340619,
+"outros": []
+},
 {
 "id": 1008,
 "nota": 7,
@@ -32,7 +43,13 @@
 "sub": "O governo do presidente Luiz Inácio Lula da Silva propôs uma redução de R$ 17,9 bilhões em gastos no Orçamento de 2027 após a aprovação da Proposta de Emenda à Constituição (PEC). O corte vai atingir os programas Pé-de-Meia universitário, Farmácia Popular e o Novo Programa de Aceleração do Crescimen",
 "hora": "15/12 10:03",
 "p": 1797339813,
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Pacote fiscal não freia dívida, que passará de 100% do PIB, diz estudo de consultoria da Câmara",
+"l": "https://www.estadao.com.br/economia/pacote-fiscal-nao-freia-divida-que-passara-de-100-do-pib-diz-estudo-de-consultoria-da-camara/"
+}
+]
 },
 {
 "id": 1007,
@@ -113,6 +130,11 @@
 "f": "Poder360",
 "t": "Relembre a relação de Ibaneis com Vorcaro",
 "l": "https://www.poder360.com.br/poder-justica/relembre-a-relacao-de-ibaneis-com-vorcaro/"
+},
+{
+"f": "G1",
+"t": "PGR aponta suspeita de que Ibaneis recebeu dinheiro vivo de operador ligado a Vorcaro",
+"l": "https://g1.globo.com/politica/blog/camila-bomfim/post/2026/12/15/pgr-aponta-suspeita-de-que-ibaneis-recebeu-dinheiro-vivo-de-operador-ligado-a-vorcaro.ghtml"
 }
 ]
 },
