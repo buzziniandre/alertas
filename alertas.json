@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 21:58",
+"atualizado": "14/12 22:13",
 "alertas": [
+{
+"id": 972,
+"nota": 8,
+"fonte": "CBN",
+"titulo": "Governo recua e pode deixar projeto de combate aos supersalários para 2027",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/14/governo-recua-e-pode-deixar-projeto-de-combate-aos-supersalarios-para-2027.ghtml",
+"sub": "Após divergências em relação ao texto, o governo desistiu de enviar um projeto de combate aos supersalários nesta segunda-feira e já cogita voltar a tratar do tema somente no ano que vem. O presidente em exercício, Geraldo Alckmin, está fazendo uma rodada de conversas com os Poderes e se reuniu com",
+"hora": "14/12 22:05",
+"outros": []
+},
 {
 "id": 969,
 "nota": 7,
