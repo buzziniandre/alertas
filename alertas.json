@@ -1,6 +1,16 @@
 {
-"atualizado": "15/12 06:35",
+"atualizado": "15/12 06:52",
 "alertas": [
+{
+"id": 993,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "STF conclui nesta terça (15) julgamento que decide se mantém data para início da escala 5x2",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/15/stf-conclui-nesta-terca-15-julgamento-que-decide-se-mantem-data-para-inicio-da-escala-5x2.ghtml",
+"sub": "O Supremo Tribunal Federal deve concluir nesta terça-feira (15) o julgamento que vai decidir se mantém para esta quarta-feira (16) o início da escala 5x2. Com o voto do ministro Gilmar Mendes, o placar está em quatro a zero pela manutenção do calendário aprovado pelo Congresso. Os ministros Alexandr",
+"hora": "15/12 06:42",
+"outros": []
+},
 {
 "id": 992,
 "nota": 7,
