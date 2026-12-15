@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 18:38",
+"atualizado": "15/12 18:49",
 "alertas": [
+{
+"id": 1092,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Governo estima que rombo no BRB chega a quase R$ 30 bilhões",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-estima-que-rombo-no-brb-chega-a-quase-r-30-bilhoes/",
+"sub": "Estimativa de rombo de R$ 30 bi no BRB sinaliza risco fiscal e necessidade de aporte da União.",
+"hora": "15/12 18:49",
+"p": 1797371341,
+"outros": []
+},
 {
 "id": 1091,
 "nota": 7,
@@ -252,7 +263,13 @@
 "sub": "Primeira etapa garante duas folgas semanais e reduz jornada máxima para 42 horas, sem corte de salário; limite cairá para 40 horas em dezembro de 2027",
 "hora": "15/12 16:55",
 "p": 1797364555,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Escala 5x2 passa a valer a partir desta quarta-feira (16). Entenda mudanças",
+"l": "https://www.metropoles.com/brasil/escala-5x2-passa-a-valer-a-partir-desta-quarta-feira-16-entenda-mudancas"
+}
+]
 },
 {
 "id": 1072,
