@@ -1,5 +1,5 @@
 {
-"atualizado": "15/12 06:15",
+"atualizado": "15/12 06:26",
 "alertas": [
 {
 "id": 992,
@@ -1775,22 +1775,6 @@
 "sub": "Nova taxação em 2027 afeta importados, impactando preços e inflação esperada.",
 "hora": "13/12 06:35",
 "outros": []
-},
-{
-"id": 869,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Tereza Cristina sinaliza disposição para negociar apoio do governo à presidência do Senado",
-"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/tereza-cristina-sinaliza-disposicao-para-negociar-apoio-do-governo-a-presidencia-do-senado.ghtml",
-"sub": "Os dois lados vão negar, até porque os entendimentos estão muito embrionários, mas Tereza Cristina já sinalizou que topa uma conversa com emissários do governo para um apoio em sua candidatura à presidência do Senado. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da maté",
-"hora": "13/12 06:21",
-"outros": [
-{
-"f": "Veja",
-"t": "O trunfo do PL para convencer Tereza Cristina a desistir da disputa no Senado",
-"l": "https://veja.abril.com.br/politica/o-trunfo-do-pl-para-convencer-tereza-cristina-a-desistir-da-disputa-no-senado/"
-}
-]
 }
 ]
 }
