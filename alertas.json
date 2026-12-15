@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 15:56",
+"atualizado": "15/12 16:03",
 "alertas": [
+{
+"id": 1061,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Ex-secretário nacional de Segurança defende que Coaf integre Ministério da Justiça",
+"link": "https://valor.globo.com/politica/noticia/2026/12/15/ex-secretrio-nacional-de-segurana-defende-que-coaf-integre-ministrio-da-justia.ghtml",
+"sub": "O ex-secretário de Segurança Pública do Ministério de Justiça e Segurança Pública (MJSP) Mário Luiz Sarrubbo defendeu nesta terça-feira que, com a criação do Ministério da Segurança, o Conselho de Controle de Atividades Financeiras (Coaf) passe a integrar o Ministério da Justiça. Segundo ele, a muda",
+"hora": "15/12 15:59",
+"p": 1797361171,
+"outros": []
+},
 {
 "id": 1059,
 "nota": 7,
@@ -102,6 +113,11 @@
 "f": "O Globo",
 "t": "Comissão do Congresso aprova MP do novo Desenrola e Câmara deve votar texto ainda nesta terça-feira",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/15/comissao-do-congresso-aprova-mp-do-novo-desenrola-e-camara-deve-votar-texto-ainda-nesta-terca-feira.ghtml"
+},
+{
+"f": "Estadão",
+"t": "MP do Desenrola é aprovada na Comissão Mista e entra na pauta da Câmara desta terça-feira",
+"l": "https://www.estadao.com.br/economia/mp-do-desenrola-e-aprovada-na-comissao-mista-e-entra-na-pauta-da-camara-desta-terca-feira/"
 }
 ]
 },
