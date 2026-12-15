@@ -1,5 +1,5 @@
 {
-"atualizado": "15/12 15:47",
+"atualizado": "15/12 15:52",
 "alertas": [
 {
 "id": 1059,
@@ -10,6 +10,17 @@
 "sub": "Indicado pelo PP para o próximo governo, Aguinaldo Ribeiro tem recepção mais favorável entre representantes do empresariado",
 "hora": "15/12 15:46",
 "p": 1797360410,
+"outros": []
+},
+{
+"id": 1060,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Governo ainda define o que fica dentro e fora do teto em projeto contra supersalários",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/15/governo-ainda-define-o-que-fica-dentro-e-fora-do-teto-em-projeto-contra-supersalarios.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva deve bater o martelo, na volta da viagem aos Estados Unidos, sobre as regras do projeto de lei para limitar supersalários no serviço público. De acordo com auxiliares, falta afinar detalhes sobre o que entra ou não no teto, hoje de R$ 46.366,19 mensais. Embora",
+"hora": "15/12 15:44",
+"p": 1797360243,
 "outros": []
 },
 {
