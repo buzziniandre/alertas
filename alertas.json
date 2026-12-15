@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 21:25",
+"atualizado": "14/12 21:54",
 "alertas": [
+{
+"id": 969,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Paulo Pimenta: Alckmin vai conversar com Lula sobre encaminhamento de PL dos supersalários",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/14/paulo-pimenta-alckmin-vai-conversar-com-lula-sobre-encaminhamento-de-pl-dos-supersalarios.htm",
+"sub": "Os líderes do Governo na Câmara, Paulo Pimenta (PT-RS), e no Congresso, Randolfe Rodrigues (PT-AP), afirmaram nesta segunda-feira, 14, que o Executivo ainda avalia quando enviará o projeto de lei que acaba com os supersalários no funcionalismo público ao Congresso",
+"hora": "14/12 21:45",
+"outros": []
+},
 {
 "id": 968,
 "nota": 8,
@@ -252,6 +262,11 @@
 "f": "Metrópoles",
 "t": "Celina volta a se reunir com Durigan nesta 3ª para discutir futuro do BRB",
 "l": "https://www.metropoles.com/distrito-federal/celina-volta-a-se-reunir-com-durigan-nesta-3a-para-discutir-futuro-do-brb"
+},
+{
+"f": "Valor",
+"t": "PGR deve deixar para 2027 análise de relatórios sobre ministros do STF citados no caso Master",
+"l": "https://valor.globo.com/politica/noticia/2026/12/14/analise-da-pgr-sobre-relatorios-do-caso-master-com-citacoes-a-ministros-do-stf-deve-ficar-para-fevereiro.ghtml"
 }
 ]
 },
@@ -323,6 +338,11 @@
 "f": "UOL",
 "t": "Daniela Lima: Jaques Wagner se tornou verdadeira dor de cabeça para Lula",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/daniela-lima-jaques-wagner-se-tornou-verdadeira-dor-de-cabeca-para-lula.ghtm"
+},
+{
+"f": "Poder360",
+"t": "Fundador da Reag cita em delação propina a Jaques Wagner, que nega",
+"l": "https://www.poder360.com.br/poder-congresso/fundador-da-reag-cita-em-delacao-propina-a-jaques-wagner-que-nega/"
 }
 ]
 },
