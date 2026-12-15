@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 11:22",
+"atualizado": "15/12 11:45",
 "alertas": [
+{
+"id": 1017,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Vai ser difícil ter tempo hábil para votar neste ano, diz Motta sobre supersalários",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/15/vai-ser-dificil-ter-tempo-habil-para-votar-neste-ano-diz-motta-sobre-supersalarios.htm",
+"sub": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), afirmou nesta terça-feira, 15, que não deve haver tempo hábil para uma eventual votação sobre supersalários ainda neste ano, ainda que o governo federal encaminhe um projeto a respeito do tema ao Congresso Nacional nesta semana.",
+"hora": "15/12 11:35",
+"p": 1797345300,
+"outros": []
+},
 {
 "id": 1016,
 "nota": 7,
@@ -21,7 +32,13 @@
 "sub": "Autoridades se encontram no Ministério da Fazenda, na manhã desta terça-feira (15/12), e discutem possíveis caminhos para salvar o banco",
 "hora": "15/12 10:58",
 "p": 1797343135,
-"outros": []
+"outros": [
+{
+"f": "Veja",
+"t": "O mal-estar provocado por ministro de Lula no governo do Distrito Federal",
+"l": "https://veja.abril.com.br/politica/o-mal-estar-provocado-por-ministro-de-lula-no-governo-do-distrito-federal/"
+}
+]
 },
 {
 "id": 1014,
@@ -93,7 +110,13 @@
 "sub": "A equipe do presidente Lula (PT) avalia que, com a morte do cacique Raoni, os olhos do mundo se voltam mais uma vez para o Brasil e, com isso, assessores presidenciais voltaram a defender o nome de Marina Silva para reassumir o Ministério do Meio Ambiente. Em reunião realizada para discutir nomes pa",
 "hora": "15/12 10:07",
 "p": 1797340038,
-"outros": []
+"outros": [
+{
+"f": "Veja",
+"t": "Com ritual fúnebre kayapó, corpo de Raoni é velado em aldeia às margens do rio Xingu",
+"l": "https://veja.abril.com.br/brasil/com-ritual-funebre-kayapo-corpo-de-raoni-e-velado-em-aldeia-as-margens-do-rio-xingu/"
+}
+]
 },
 {
 "id": 1009,
@@ -143,7 +166,13 @@
 "sub": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, reagiu nesta terça-feira (15) às cobranças de parlamentares para incluir o Judiciário em medidas de cortes de gastos. Em nota, Fachin afirmou que o aprimoramento das regras de remuneração da magistratura deve ser discutido em diá",
 "hora": "15/12 09:53",
 "p": 1797339238,
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "Fachin reafirma compromisso do STF com responsabilidade fiscal",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/fachin-reafirma-compromisso-do-stf-com-responsabilidade-fiscal"
+}
+]
 },
 {
 "id": 1004,
@@ -236,6 +265,21 @@
 "f": "Veja",
 "t": "Vídeo mostra maços de dólares e reais dentro de mochila em nova operação sobre Master",
 "l": "https://veja.abril.com.br/brasil/video-mostra-macos-de-dolares-e-reais-dentro-de-mochila-em-nova-operacao-sobre-master/"
+},
+{
+"f": "Metrópoles",
+"t": "PF aponta atuação de Ibaneis em negócios do BRB/Master e suposta propina",
+"l": "https://www.metropoles.com/colunas/manoela-alcantara/pf-aponta-atuacao-de-ibaneis-em-negocios-do-brb-master-e-suposta-propina"
+},
+{
+"f": "Veja",
+"t": "A contradição do Supremo envolvendo os gabinetes de Moraes e Mendonça",
+"l": "https://veja.abril.com.br/politica/a-contradicao-do-supremo-envolvendo-os-gabinetes-de-moraes-e-mendonca/"
+},
+{
+"f": "Metrópoles",
+"t": "Operação Compliance Zero: escritório de advocacia de Ibaneis é alvo da PF",
+"l": "https://www.metropoles.com/distrito-federal/operacao-compliance-zero-escritorio-de-advocacia-de-ibaneis-e-alvo-da-pf"
 }
 ]
 },
@@ -394,6 +438,11 @@
 "f": "Metrópoles",
 "t": "Lula critica uso do comércio como arma (bem na cara de Trump)",
 "l": "https://www.metropoles.com/blog-do-noblat/lula-critica-uso-do-comercio-como-arma-bem-na-cara-de-trump"
+},
+{
+"f": "O Globo",
+"t": "Brasil, Canadá e México articulam aliança comercial e de segurança em meio a tensões com Trump, diz agência",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/brasil-canada-e-mexico-articulam-alianca-comercial-e-de-seguranca-em-meio-a-tensoes-com-trump-diz-agencia.ghtml"
 }
 ]
 },
@@ -482,6 +531,16 @@
 "f": "Veja",
 "t": "A reação de Fachin ao projeto do governo sobre corte nos supersalários",
 "l": "https://veja.abril.com.br/politica/a-reacao-de-fachin-ao-projeto-do-governo-sobre-corte-nos-supersalarios/"
+},
+{
+"f": "Valor",
+"t": "Fachin fala em responsabilidade fiscal e pede diálogo institucional em meio à discussão sobre supersalários",
+"l": "https://valor.globo.com/politica/noticia/2026/12/15/fachin-fala-em-responsabilidade-fiscal-e-pede-dialogo-institucional-em-meio-a-discussao-sobre-supersalarios.ghtml"
+},
+{
+"f": "Veja",
+"t": "O balde de água fria de Motta nos planos do governo sobre projeto do fim dos supersalários",
+"l": "https://veja.abril.com.br/politica/o-balde-de-agua-fria-de-motta-nos-planos-do-governo-sobre-projeto-do-fim-dos-supersalarios/"
 }
 ]
 },
