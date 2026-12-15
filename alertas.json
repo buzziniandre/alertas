@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 09:29",
+"atualizado": "15/12 09:36",
 "alertas": [
+{
+"id": 1002,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "PF faz busca e apreensão contra Ibaneis Rocha em nova fase da operação sobre Banco Master",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/15/pf-faz-busca-e-apreensao-contra-ibaneis-rocha-em-nova-fase-da-operacao-sobre-banco-master.htm",
+"sub": "Por Ricardo Brito e Rodrigo Viga Gaier",
+"hora": "15/12 09:28",
+"p": 1797337707,
+"outros": []
+},
 {
 "id": 1000,
 "nota": 7,
