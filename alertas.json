@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 19:50",
+"atualizado": "15/12 20:06",
 "alertas": [
+{
+"id": 1097,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Lula escolhe Paulo Pimenta para o Ministério da Previdência",
+"link": "https://www.poder360.com.br/poder-governo/lula-escolhe-paulo-pimenta-para-o-ministerio-da-previdencia/",
+"sub": "Petista substituirá Wolney Queiroz em uma pasta marcada por desgaste político após fraudes no INSS no 3º mandato",
+"hora": "15/12 19:49",
+"p": 1797374980,
+"outros": []
+},
 {
 "id": 1096,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "O Senado Federal aprovou nesta terça-feira (15) um que amplia a Lei da Reciprocidade Econômica e permite que o governo responda a tarifaços também com restrições a capitais, contratos públicos e concessões de empresas do país ou bloco responsável. O texto cria o marco legal da política industrial, t",
 "hora": "15/12 19:47",
 "p": 1797374841,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Presidente mexicana Sheinbaum diz que pacto com Canadá e Brasil não pretende se opor aos EUA",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/15/presidente-mexicana-sheinbaum-diz-que-pacto-com-canada-e-brasil-nao-pretende-se-opor-aos-eua.htm"
+}
+]
 },
 {
 "id": 1095,
@@ -198,11 +215,6 @@
 },
 {
 "f": "G1",
-"t": "G20: Trump exalta seu próprio governo e defende tarifaço após cúpula de líderes nos EUA",
-"l": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml"
-},
-{
-"f": "G1",
 "t": "Brasil não assina declaração do G20 divulgada pelos EUA e diz que governo Trump omitiu temas",
 "l": "https://g1.globo.com/mundo/noticia/2026/12/15/brasil-nao-aparece-em-declaracao-do-g20.ghtml"
 },
@@ -230,6 +242,16 @@
 "f": "Poder360",
 "t": "Brasil diz não reconhecer declaração final do G20 divulgada pelos EUA",
 "l": "https://www.poder360.com.br/poder-governo/brasil-diz-nao-reconhecer-declaracao-final-do-g20-divulgada-pelos-eua/"
+},
+{
+"f": "SBT News",
+"t": "Brasil critica condução do G20 pelos EUA e rejeita declaração final",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/brasil-critica-conducao-do-g20-pelos-eua-e-rejeita-declaracao-final"
+},
+{
+"f": "G1",
+"t": "DAQUI A POUCO: Lula faz balanço sobre o G20",
+"l": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml"
 }
 ]
 },
