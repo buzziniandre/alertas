@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 19:39",
+"atualizado": "15/12 19:50",
 "alertas": [
+{
+"id": 1096,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Senado aprova projeto que amplia formas de retaliação a países que adotarem medidas contra o Brasil",
+"link": "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-amplia-formas-de-retaliacao-a-paises-que-adotarem-medidas-contra-o-brasil.ghtml",
+"sub": "O Senado Federal aprovou nesta terça-feira (15) um que amplia a Lei da Reciprocidade Econômica e permite que o governo responda a tarifaços também com restrições a capitais, contratos públicos e concessões de empresas do país ou bloco responsável. O texto cria o marco legal da política industrial, t",
+"hora": "15/12 19:47",
+"p": 1797374841,
+"outros": []
+},
 {
 "id": 1095,
 "nota": 7,
@@ -21,7 +32,13 @@
 "sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, mantém conversas com o atual secretário-executivo da pasta, Rogério Ceron, sobre sua permanência no cargo, disse fonte a par do assunto. Além disso, Trabuco recebeu o economista Bráulio Borges no escritório do Ministério da Fazenda em São Paulo para",
 "hora": "15/12 18:54",
 "p": 1797371680,
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Grupo minoritário do PT também quer indicar ministro no Lula 4; saiba quem",
+"l": "https://www.estadao.com.br/politica/coluna-do-estadao/grupo-minoritario-do-pt-tambem-quer-indicar-ministro-no-lula-4-saiba-quem/"
+}
+]
 },
 {
 "id": 1093,
@@ -54,6 +71,11 @@
 "f": "Metrópoles",
 "t": "Master: 920 prêmios de loteria podem ter ocultado movimentação de dinheiro",
 "l": "https://www.metropoles.com/colunas/grande-angular/master-920-premios-de-loteria-podem-ter-ocultado-movimentacao-de-dinheiro"
+},
+{
+"f": "O Globo",
+"t": "Fux e Toffoli dão recados sobre credibilidade do STF em meio ao desgaste com caso Master",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/15/fux-e-toffoli-dao-recados-sobre-credibilidade-do-stf-em-meio-ao-desgaste-com-caso-master.ghtml"
 }
 ]
 },
@@ -203,6 +225,11 @@
 "f": "UOL",
 "t": "Brasil não reconhece documento divulgado pela presidência do G20 como declaração dos líderes",
 "l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/15/brasil-nao-reconhece-documento-divulgado-pela-presidencia-do-g20-como-declaracao-dos-lideres.htm"
+},
+{
+"f": "Poder360",
+"t": "Brasil diz não reconhecer declaração final do G20 divulgada pelos EUA",
+"l": "https://www.poder360.com.br/poder-governo/brasil-diz-nao-reconhecer-declaracao-final-do-g20-divulgada-pelos-eua/"
 }
 ]
 },
@@ -374,6 +401,11 @@
 "f": "UOL",
 "t": "Escala 5x2 começa nesta quarta (16) para todos os trabalhadores após confirmação do STF",
 "l": "https://tnonline.uol.com.br/noticias/cotidiano/escala-5x2-comeca-nesta-quarta-16-para-todos-os-trabalhadores-apos-confirmacao-do-stf-1182465"
+},
+{
+"f": "CNN Brasil",
+"t": "5x2 entra em vigor com dúvidas e insegurança jurídica, diz CNI",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/5x2-entra-em-vigor-com-duvidas-e-inseguranca-juridica-diz-cni/"
 }
 ]
 },
@@ -612,7 +644,13 @@
 "sub": "Manchete atualizada (antes: “Comissão Mista do Congresso aprova MP do Desenrola 3.0”). A comissão mista que analisa a medida provisória (MP) do Desenrola 3.0 aprovou a proposta nesta terça-feira (15). Com a aprovação, a matéria poderá ser apreciada pelos plenários da Câmara dos Deputados e do Senado",
 "hora": "15/12 15:43",
 "p": 1797360181,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Comissão aprova Desenrola 3.0 e amplia compra de dívidas pela União",
+"l": "https://www.poder360.com.br/poder-congresso/comissao-aprova-desenrola-3-0-e-amplia-compra-de-dividas-pela-uniao/"
+}
+]
 },
 {
 "id": 1057,
