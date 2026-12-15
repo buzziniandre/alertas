@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 17:53",
+"atualizado": "15/12 17:57",
 "alertas": [
+{
+"id": 1083,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Mudança aprovada no Congresso pode cortar 300 mil vagas do Senai",
+"link": "https://tnonline.uol.com.br/noticias/cotidiano/mudanca-aprovada-no-congresso-pode-cortar-300-mil-vagas-do-senai-1182441",
+"sub": "ma mudança aprovada pelo Congresso Nacional no pacote de ajuste fiscal poderá eliminar 300 mil vagas gratuitas em cursos de curta duração do Serviço Nacional de Aprendizagem Industrial (Senai) a part...",
+"hora": "15/12 17:48",
+"p": 1797367713,
+"outros": []
+},
 {
 "id": 1081,
 "nota": 7,
@@ -59,6 +70,11 @@
 "f": "Poder360",
 "t": "Congresso diz que não há tempo para votar supersalários em 2026",
 "l": "https://www.poder360.com.br/poder-congresso/congresso-diz-que-nao-ha-tempo-para-votar-supersalarios-em-2026/"
+},
+{
+"f": "SBT News",
+"t": "Com calendário apertado, projeto dos supersalários deve ficar para 2027",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/com-calendario-apertado-projeto-dos-supersalarios-deve-ficar-para-2027"
 }
 ]
 },
