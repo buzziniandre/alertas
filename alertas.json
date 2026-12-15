@@ -1,6 +1,16 @@
 {
-"atualizado": "15/12 05:21",
+"atualizado": "15/12 05:51",
 "alertas": [
+{
+"id": 990,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Ajuste fiscal: governo enviará projeto de lei para combater supersalários",
+"link": "https://www.metropoles.com/brasil/ajuste-fiscal-governo-enviara-projeto-de-lei-para-combater-supersalarios",
+"sub": "Governo enviará projeto de lei para combater supersalários, com impacto fiscal relevante para o ajuste.",
+"hora": "15/12 05:51",
+"outros": []
+},
 {
 "id": 984,
 "nota": 8,
