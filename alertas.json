@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 20:50",
+"atualizado": "15/12 20:54",
 "alertas": [
+{
+"id": 1100,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "O duro recado que o ex-chefe da OMC ouviu do governo Trump sobre o tarifaço.",
+"link": "https://www.metropoles.com/colunas/grande-angular/o-duro-recado-que-o-ex-chefe-da-omc-ouviu-do-governo-trump-sobre-o-tarifaco",
+"sub": "Integrantes do governo Trump disseram a Roberto Azevêdo que negociação do tarifaço seria unilateral, sem contrapartidas dos EUA",
+"hora": "15/12 20:53",
+"p": 1797378806,
+"outros": []
+},
 {
 "id": 1099,
 "nota": 7,
@@ -512,6 +523,11 @@
 "f": "Metrópoles",
 "t": "5x2: após maioria no STF, Fux diverge e vota para adiar início da escala",
 "l": "https://www.metropoles.com/colunas/manoela-alcantara/5x2-apos-maioria-no-stf-fux-diverge-e-vota-para-adiar-inicio-da-escala"
+},
+{
+"f": "Metrópoles",
+"t": "STF tem placar de 8 a 1 a favor do início da escala 5x2 nesta quarta-feira",
+"l": "https://www.metropoles.com/colunas/manoela-alcantara/stf-tem-placar-de-8-a-1-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira"
 }
 ]
 },
