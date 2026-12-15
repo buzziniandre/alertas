@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 22:13",
+"atualizado": "14/12 22:28",
 "alertas": [
 {
 "id": 972,
@@ -9,6 +9,16 @@
 "link": "https://cbn.globo.com/politica/noticia/2026/12/14/governo-recua-e-pode-deixar-projeto-de-combate-aos-supersalarios-para-2027.ghtml",
 "sub": "Após divergências em relação ao texto, o governo desistiu de enviar um projeto de combate aos supersalários nesta segunda-feira e já cogita voltar a tratar do tema somente no ano que vem. O presidente em exercício, Geraldo Alckmin, está fazendo uma rodada de conversas com os Poderes e se reuniu com",
 "hora": "14/12 22:05",
+"outros": []
+},
+{
+"id": 973,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Gol negocia empréstimo de ao menos R$ 2 bilhões com o governo",
+"link": "https://www.estadao.com.br/economia/coluna-da-broad/gol-negocia-emprestimo-de-ao-menos-r-2-bilhoes-com-o-governo/",
+"sub": "Negociação de empréstimo bilionário do governo para companhia aérea impacta risco fiscal e contas públicas.",
+"hora": "14/12 22:00",
 "outros": []
 },
 {
@@ -24,6 +34,11 @@
 "f": "Metrópoles",
 "t": "Supersalários: governo vai esperar consultas de Alckmin para enviar projeto",
 "l": "https://www.metropoles.com/brasil/supersalarios-governo-vai-esperar-consultas-de-alckmin-para-enviar-projeto"
+},
+{
+"f": "Estadão",
+"t": "Alckmin vai conversar com Lula sobre projeto de combate aos supersalários, dizem líderes do governo",
+"l": "https://www.estadao.com.br/economia/alckmin-vai-conversar-com-lula-sobre-projeto-de-combate-aos-supersalarios-dizem-lideres-do-governo/"
 }
 ]
 },
