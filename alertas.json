@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 18:11",
+"atualizado": "15/12 18:18",
 "alertas": [
+{
+"id": 1088,
+"nota": 9,
+"fonte": "Valor",
+"titulo": "Governo propõe cortar R$ 17,8 bi nas despesas previstas no Orçamento de 2027",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/15/governo-propoe-cortar-r-178-bi-nas-despesas-previstas-no-orcamento-de-2027.ghtml",
+"sub": "O governo propõe reduzir em R$ 17,8 bilhões as despesas previstas na versão inicial do Projeto de Lei Orçamentária Anual (PLOA) de 2027, após a aprovação da proposta de emenda à Constituição (PEC) do ajuste fiscal. As mudanças foram detalhadas em ofício encaminhado pelo ministro do Planejamento e Or",
+"hora": "15/12 18:13",
+"p": 1797369181,
+"outros": []
+},
 {
 "id": 1087,
 "nota": 7,
@@ -71,7 +82,13 @@
 "sub": "O presidente do Senado , Davi Alcolumbre ( União Brasil -AP), indicou que a Casa deve votar, ainda nesta semana, a PEC (proposta de emenda à Constituição) que acaba com a reeleição para cargos do Executivo a partir de 2028 e unifica as eleições municipais e nacionais a partir de 2034, estabelecendo",
 "hora": "15/12 17:48",
 "p": 1797367680,
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "Alcolumbre sinaliza votar PEC que acaba com reeleição ainda neste ano",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/alcolumbre-sinaliza-votar-pec-que-acaba-com-reeleicao-ainda-neste-ano"
+}
+]
 },
 {
 "id": 1082,
