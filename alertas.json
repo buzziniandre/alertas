@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 09:58",
+"atualizado": "15/12 10:09",
 "alertas": [
+{
+"id": 1008,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula escolhe Paulo Pimenta para Ministério da Previdência, dizem aliados",
+"link": "https://www.cnnbrasil.com.br/politica/lula-escolhe-paulo-pimenta-para-ministerio-da-previdencia-dizem-aliados/",
+"sub": "Aliados apontam escolha de Paulo Pimenta para o Ministério da Previdência na montagem do governo.",
+"hora": "15/12 10:09",
+"p": 1797340184,
+"outros": []
+},
 {
 "id": 1007,
 "nota": 7,
