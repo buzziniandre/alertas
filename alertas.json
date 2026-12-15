@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 13:53",
+"atualizado": "15/12 13:57",
 "alertas": [
+{
+"id": 1038,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Tarcísio diz ser 'absolutamente contra' presidente do Republicanos assumir ministério no governo Lula",
+"link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/tarcisio-diz-ser-absolutamente-contra-presidente-do-republicanos-assumir-ministerio-no-governo-lula.ghtml",
+"sub": "O governador de São Paulo, Tarcísio de Freitas (Republicanos), em coletiva de imprensa no Palácio dos Bandeirantes em 16/12/2025. Paulo Guereta/GESP O governador de São Paulo, Tarcísio de Freitas (Republicanos), afirmou nesta terça-feira (15) que é \"absolutamente contra\" a possibilidade de o preside",
+"hora": "15/12 13:55",
+"p": 1797353747,
+"outros": []
+},
 {
 "id": 1037,
 "nota": 7,
