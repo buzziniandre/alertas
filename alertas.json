@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 13:14",
+"atualizado": "15/12 13:41",
 "alertas": [
+{
+"id": 1035,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Motta inclui na pauta desta terça-feira projeto que aumenta teto de faturamento do Simples",
+"link": "https://valor.globo.com/politica/noticia/2026/12/15/motta-inclui-na-pauta-desta-terca-feira-projeto-que-aumenta-teto-de-faturamento-do-simples.ghtml",
+"sub": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), incluiu na pauta de votação desta terça-feira (15) o projeto de lei complementar (PLP) que amplia o teto de faturamento do Simples Nacional. Como antecipou o Valor, a expectativa era que a proposta fosse analisada nesta semana, ante",
+"hora": "15/12 13:34",
+"p": 1797352483,
+"outros": []
+},
 {
 "id": 1034,
 "nota": 7,
@@ -32,7 +43,13 @@
 "sub": "Proposta transfere recursos do Orçamento da Justiça Eleitoral para o do Executivo; autor do texto nega intenção de ampliar repasses",
 "hora": "15/12 13:06",
 "p": 1797350796,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Projeto que pode aumentar fundo partidário é pleito do TSE, diz autor",
+"l": "https://noticias.uol.com.br/colunas/marcela-mattos/2026/12/15/projeto-que-pode-aumentar-fundo-partidario-e-pleito-do-tse-diz-autor.htm"
+}
+]
 },
 {
 "id": 1030,
@@ -76,7 +93,13 @@
 "sub": "O governador de São Paulo, Tarcísio de Freitas (Republicanos), afirmou nesta terça-feira (15) ser “absolutamente contra” seu partido assumir um ministério no governo do presidente Luiz Inácio Lula da Silva (PT). Depois do convite feito por Lula para o presidente nacional da legenda, Marcos Pereira,",
 "hora": "15/12 12:42",
 "p": 1797349354,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Tarcísio diz que não gostaria de ver líder do Republicanos no governo Lula",
+"l": "https://www.metropoles.com/sao-paulo/tarcisio-diz-que-nao-gostaria-de-ver-lider-do-republicanos-no-governo-lula"
+}
+]
 },
 {
 "id": 1026,
