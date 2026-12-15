@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 20:58",
+"atualizado": "14/12 21:03",
 "alertas": [
+{
+"id": 967,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Trabuco já despacha do prédio do Ministério da Fazenda em São Paulo",
+"link": "https://www.metropoles.com/colunas/bruno-luiz/trabuco-ja-despacha-do-predio-do-ministerio-da-fazenda-em-sao-paulo",
+"sub": "Futuro titular do Ministério da Fazenda, Trabuco despachou hoje do prédio da pasta na Avenida Paulista, em São Paulo",
+"hora": "14/12 21:02",
+"outros": []
+},
 {
 "id": 966,
 "nota": 8,
@@ -1477,27 +1487,6 @@
 "sub": "Mais de 218 mil contratos de prestação de serviços e fornecimento de bens ao governo federal, incluindo limpeza, vigilância, manutenção predial e tecnologia, terão seus valores revisados devido à reforma tributária , que prevê alíquota reduzida de 6,3% para compras governamentais. Leia mais (12/12/2",
 "hora": "12/12 23:00",
 "outros": []
-},
-{
-"id": 861,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "OAB questiona PEC do ajuste no STF e fala em calote de precatórios e de direitos previdenciários",
-"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/oab-questiona-pec-do-ajuste-no-stf-e-fala-em-calote-de-precatorios-e-de-direitos-previdenciarios.shtml",
-"sub": "A OAB acionou o STF (Supremo Tribunal Federal) contra a PEC do ajuste fiscal aprovada pelo Congresso Nacional . Leia mais (12/12/2026 - 21h00)",
-"hora": "12/12 21:00",
-"outros": [
-{
-"f": "G1",
-"t": "Ajuste fiscal: OAB questiona no STF novas regras para precatórios e ações previdenciárias",
-"l": "https://g1.globo.com/politica/noticia/2026/12/12/ajuste-fiscal-oab-questiona-no-stf-novas-regras-para-precatorios-e-acoes-previdenciarias.ghtml"
-},
-{
-"f": "Poder360",
-"t": "OAB aciona STF contra emenda constitucional do ajuste fiscal",
-"l": "https://www.poder360.com.br/poder-justica/oab-aciona-stf-contra-emenda-constitucional-do-ajuste-fiscal/"
-}
-]
 }
 ]
 }
