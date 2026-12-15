@@ -1,15 +1,15 @@
 {
-"atualizado": "15/12 12:48",
+"atualizado": "15/12 12:50",
 "alertas": [
 {
-"id": 1028,
+"id": 1029,
 "nota": 7,
 "fonte": "O Globo",
-"titulo": "'Absolutamente contra o Republicanos assumir ministério no governo federal', diz Tarcísio",
+"titulo": "'Absolutamente contra', diz Tarcísio sobre possibilidade de presidente do Republicanos assumir pasta no governo Lula",
 "link": "https://oglobo.globo.com/politica/noticia/2026/12/15/absolutamente-contra-o-republicanos-assumir-ministerio-no-governo-federal-diz-tarcisio.ghtml",
-"sub": "Manchete atualizada (antes: “'Absolutamente contra', diz Tarcísio sobre possibilidade de presidente do Republicanos assumir pasta no governo Lula”). O governador de São Paulo, Tarcísio de Freitas (Republicanos), afirmou nesta terça-feira (15) que é \"absolutamente contra\" o presidente de seu partido,",
-"hora": "15/12 12:48",
-"p": 1797349684,
+"sub": "Manchete atualizada (antes: “'Absolutamente contra o Republicanos assumir ministério no governo federal', diz Tarcísio”). O governador de São Paulo, Tarcísio de Freitas (Republicanos), afirmou nesta terça-feira (15) que é \"absolutamente contra\" o presidente de seu partido, Marcos Pereira, assumir qu",
+"hora": "15/12 12:50",
+"p": 1797349828,
 "outros": []
 },
 {
@@ -630,6 +630,11 @@
 "f": "Folha",
 "t": "Presidente da CNI se queixa de mudança para 5x2 no Natal e sugere motivação política no STF",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/presidente-da-cni-se-queixa-de-mudanca-para-5x2-no-natal-e-sugere-motivacao-politica-no-stf.shtml"
+},
+{
+"f": "UOL",
+"t": "Escala 5x2 começa amanhã? O que ainda está em julgamento no STF",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/15/escala-5x2-comeca-amanha-o-que-ainda-esta-em-julgamento-no-stf.ghtm"
 }
 ]
 },
