@@ -1,5 +1,5 @@
 {
-"atualizado": "15/12 09:01",
+"atualizado": "15/12 09:29",
 "alertas": [
 {
 "id": 1000,
@@ -103,6 +103,21 @@
 "f": "O Globo",
 "t": "BC cita percepção do mercado de desaceleração mais rápida do PIB em ata do Copom, mas aponta riscos locais e externos para inflação",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/15/bc-divulga-ata-do-copom-que-explica-manutencao-da-selic-em-1375percent-pela-2a-vez-seguida.ghtml"
+},
+{
+"f": "Valor",
+"t": "Para BC, 'desaceleração mais rápida' da atividade ganha peso entre agentes econômicos",
+"l": "https://valor.globo.com/financas/noticia/2026/12/15/para-bc-desaceleracao-mais-rapida-da-atividade-ganha-peso-entre-agentes-economicos.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Copom repete recado e mantém indicação de juros altos por mais tempo",
+"l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/copom-repete-recado-e-mantem-indicacao-de-juros-altos-por-mais-tempo.ghtml"
+},
+{
+"f": "CBN",
+"t": "Copom reforça necessidade de manter juros elevados por mais tempo para conter inflação",
+"l": "https://cbn.globo.com/economia/noticia/2026/12/15/copom-reforca-necessidade-de-manter-juros-elevados-por-mais-tempo-para-conter-inflacao.ghtml"
 }
 ]
 },
@@ -175,7 +190,13 @@
 "sub": "O Supremo Tribunal Federal deve concluir nesta terça-feira (15) o julgamento que vai decidir se mantém para esta quarta-feira (16) o início da escala 5x2. Com o voto do ministro Gilmar Mendes, o placar está em quatro a zero pela manutenção do calendário aprovado pelo Congresso. Os ministros Alexandr",
 "hora": "15/12 06:42",
 "p": 1797327772,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Jornada caiu para 42 horas: veja o cálculo da hora extra",
+"l": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/15/jornada-caiu-para-42-horas-veja-o-calculo-da-hora-extra-1.ghtml"
+}
+]
 },
 {
 "id": 992,
@@ -252,6 +273,11 @@
 "f": "PlatôBR",
 "t": "As derrapadas de Durigan que deram fôlego para Celina nas negociações sobre o futuro do BRB",
 "l": "https://platobr.com.br/as-derrapadas-de-durigan-que-deram-folego-para-celina-nas-negociacoes-sobre-o-futuro-do-brb"
+},
+{
+"f": "Valor",
+"t": "Sem a Caixa, quais são as opções para o BRB?",
+"l": "https://valor.globo.com/financas/noticia/2026/12/15/sem-a-caixa-quais-sao-as-opcoes-para-o-brb.ghtml"
 }
 ]
 },
@@ -479,6 +505,11 @@
 "f": "Poder360",
 "t": "STF tem 5 votos a 0 para manter fim da 6 X 1 na 4ª",
 "l": "https://www.poder360.com.br/poder-justica/stf-tem-5-votos-a-0-para-manter-fim-da-6-x-1-na-4a/"
+},
+{
+"f": "Valor",
+"t": "Zanin vota com Dino para manter fim da escala 6x1 na quarta-feira; STF deve concluir julgamento hoje",
+"l": "https://valor.globo.com/legislacao/noticia/2026/12/15/zanin-vota-com-dino-para-manter-fim-da-escala-6x1-na-quarta-feira-stf-deve-concluir-julgamento-hoje.ghtml"
 }
 ]
 },
@@ -665,6 +696,11 @@
 "f": "Valor",
 "t": "Alckmin se reúne com Motta e Alcolumbre para discutir supersalários",
 "l": "https://valor.globo.com/politica/noticia/2026/12/14/alckmin-se-reune-com-motta-e-alcolumbre-para-discutir-supersalarios.ghtml"
+},
+{
+"f": "PlatôBR",
+"t": "O que falta para o governo enviar ao Congresso o projeto que corta supersalários",
+"l": "https://platobr.com.br/o-que-falta-para-o-governo-enviar-ao-congresso-o-projeto-que-corta-supersalarios"
 }
 ]
 },
@@ -2045,17 +2081,6 @@
 "sub": "O PDT deve perder o comando do Ministério da Previdência Social no próximo governo de Luiz Inácio Lula da Silva, mas não tem se queixado disso, nem busca reverter a decisão. Leia mais (12/13/2026 - 12h00)",
 "hora": "13/12 12:00",
 "p": 1797174000,
-"outros": []
-},
-{
-"id": 873,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "O partido que não deve ter mais nenhum ministro no Lula 4",
-"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-partido-que-nao-deve-ter-mais-nenhum-ministro-no-lula-4.ghtml",
-"sub": "Hoje com dois ministros, Wolney Queiroz (Previdência) e Waldez Góes (Desenvolvimento Regional), o PDT tende a não comandar nenhuma pasta no governo Lula 4. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "13/12 09:20",
-"p": 1797164400,
 "outros": []
 }
 ]
