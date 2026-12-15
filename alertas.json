@@ -1,5 +1,5 @@
 {
-"atualizado": "15/12 15:52",
+"atualizado": "15/12 15:56",
 "alertas": [
 {
 "id": 1059,
@@ -97,6 +97,11 @@
 "f": "UOL",
 "t": "Comissão aprova relatório do Desenrola 3.0 para limpar nomes de endividados",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/15/comissao-relatorio-desenrola-30-limpar-nomes-endividados.ghtm"
+},
+{
+"f": "O Globo",
+"t": "Comissão do Congresso aprova MP do novo Desenrola e Câmara deve votar texto ainda nesta terça-feira",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/comissao-do-congresso-aprova-mp-do-novo-desenrola-e-camara-deve-votar-texto-ainda-nesta-terca-feira.ghtml"
 }
 ]
 },
@@ -2951,17 +2956,6 @@
 "sub": "A escolha do governador do Piauí, Rafael Fonteles (PT), como futuro ministro da Educação gerou resistência e atritos dentro do governo. Leia mais (12/13/2026 - 23h00)",
 "hora": "13/12 23:00",
 "p": 1797213600,
-"outros": []
-},
-{
-"id": 876,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Aguinaldo quer destravar marco da IA em gesto ao governo Lula",
-"link": "https://www.poder360.com.br/poder-congresso/aguinaldo-quer-destravar-marco-da-ia-em-gesto-ao-governo-lula/",
-"sub": "Relator da medida na Câmara é cotado para assumir o ministério do Desenvolvimento, Indústria e Comércio; tema é caro ao PT e ao presidente Lula",
-"hora": "13/12 15:55",
-"p": 1797188157,
 "outros": []
 }
 ]
