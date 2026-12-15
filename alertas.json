@@ -1,5 +1,5 @@
 {
-"atualizado": "15/12 14:47",
+"atualizado": "15/12 14:50",
 "alertas": [
 {
 "id": 1044,
@@ -10,6 +10,17 @@
 "sub": "O governo de Luiz Inácio Lula da Silva (PT) e o Banco Central avaliam adiar as mudanças no crédito imobiliário previstas para 2027 após um pedido do setor, afirmou nesta terça-feira (15) o ministro das Cidades, Vladimir Lima. Leia mais (12/15/2026 - 14h45)",
 "hora": "15/12 14:45",
 "p": 1797356700,
+"outros": []
+},
+{
+"id": 1045,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Orçamento do MCMV em 2027 deve ficar entre R$ 194 bi e R$ 195 bi, diz ministro das Cidades",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/15/oramento-do-mcmv-em-2027-deve-ficar-entre-r-194-bi-e-r-195-bi-diz-ministro-das-cidades.ghtml",
+"sub": "No primeiro ano do novo mandato do presidente Luiz Inácio Lula da Silva, a expectativa do ministro das Cidades, Vladimir Lima, é de que o orçamento total do Programa Minha Casa, Minha Vida (MCMV) fique entre R$ 194 bilhões e R$ 195 bilhões. Neste ano, por enquanto, foi destinado o recorde de cerca d",
+"hora": "15/12 14:41",
+"p": 1797356502,
 "outros": []
 },
 {
