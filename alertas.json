@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 23:03",
+"atualizado": "14/12 23:05",
 "alertas": [
+{
+"id": 976,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Lula convida presidente do Republicanos, partido de Tarcísio, para assumir ministério no 4º mandato",
+"link": "https://valor.globo.com/politica/noticia/2026/12/14/lula-convida-presidente-do-republicanos-partido-de-tarcisio-para-assumir-ministerio-no-4o-mandato.ghtml",
+"sub": "Após vetar o primeiro nome indicado pelo partido, o presidente Luiz Inácio Lula da Silva convidou o presidente nacional do Republicanos e deputado reeleito Marcos Pereira (SP) para assumir a Secretaria de Portos e Aeroportos no próximo governo. O Republicanos é o partido do governador reeleito de Sã",
+"hora": "14/12 22:57",
+"outros": []
+},
 {
 "id": 974,
 "nota": 8,
@@ -1608,16 +1618,6 @@
 "link": "https://www.cnnbrasil.com.br/politica/natal-no-alvorada-vira-palco-para-lula-acenar-ao-centrao-e-ampliar-base/",
 "sub": "Lula articula ampliação da base e acena ao centrão para composição do novo governo, impactando governabilidade fiscal.",
 "hora": "12/12 23:26",
-"outros": []
-},
-{
-"id": 863,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Governo federal terá de revisar mais de 218 mil contratos com valor de R$ 538 bi devido à reforma tributária",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-federal-tera-de-revisar-mais-de-218-mil-contratos-com-valor-de-r-538-bi-devido-a-reforma-tributaria.shtml",
-"sub": "Mais de 218 mil contratos de prestação de serviços e fornecimento de bens ao governo federal, incluindo limpeza, vigilância, manutenção predial e tecnologia, terão seus valores revisados devido à reforma tributária , que prevê alíquota reduzida de 6,3% para compras governamentais. Leia mais (12/12/2",
-"hora": "12/12 23:00",
 "outros": []
 }
 ]
