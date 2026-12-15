@@ -1,5 +1,5 @@
 {
-"atualizado": "14/12 21:56",
+"atualizado": "14/12 21:58",
 "alertas": [
 {
 "id": 969,
@@ -9,6 +9,22 @@
 "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/14/paulo-pimenta-alckmin-vai-conversar-com-lula-sobre-encaminhamento-de-pl-dos-supersalarios.htm",
 "sub": "Os líderes do Governo na Câmara, Paulo Pimenta (PT-RS), e no Congresso, Randolfe Rodrigues (PT-AP), afirmaram nesta segunda-feira, 14, que o Executivo ainda avalia quando enviará o projeto de lei que acaba com os supersalários no funcionalismo público ao Congresso",
 "hora": "14/12 21:45",
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Supersalários: governo vai esperar consultas de Alckmin para enviar projeto",
+"l": "https://www.metropoles.com/brasil/supersalarios-governo-vai-esperar-consultas-de-alckmin-para-enviar-projeto"
+}
+]
+},
+{
+"id": 971,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Reunião na Fazenda sobre BRB nesta terça terá presença de Galípolo, presidentes da Caixa e do FGC",
+"link": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/14/reuniao-na-fazenda-sobre-brb-amanha-tera-presenca-de-galipolo-presidentes-da-caixa-e-do-fgc.htm",
+"sub": "reunião desta terça-feira, 15, para tratar do Banco de Brasília (BRB), entre o ministro da Fazenda, Dario Durigan, e a governadora do Distrito Federal, Celina Leão (PP), terá também as presenças do ...",
+"hora": "14/12 21:40",
 "outros": []
 },
 {
