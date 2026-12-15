@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 10:59",
+"atualizado": "15/12 11:22",
 "alertas": [
+{
+"id": 1016,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "O ‘date’ decisivo entre Lula e aliado de primeira hora para concluir desenho da nova Esplanada",
+"link": "https://veja.abril.com.br/politica/o-date-decisivo-entre-lula-e-aliado-de-primeira-hora-para-concluir-desenho-da-nova-esplanada/",
+"sub": "Petista deve se reunir com ministro Alexandre Silveira assim que retornar de viagem internacional",
+"hora": "15/12 11:21",
+"p": 1797344492,
+"outros": []
+},
 {
 "id": 1015,
 "nota": 8,
@@ -32,7 +43,13 @@
 "sub": "Por Bernardo Caram",
 "hora": "15/12 10:31",
 "p": 1797341492,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Plano de tolerância zero com infiéis é desafio para Lula",
+"l": "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/plano-de-tolerancia-zero-com-infieis-e-desafio-para-lula.shtml"
+}
+]
 },
 {
 "id": 1012,
@@ -191,9 +208,34 @@
 "l": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/caso-master-pf-amplia-investigacao-e-cumpre-11-mandados-de-busca-em-nova-fase-da-compliance-zero/"
 },
 {
+"f": "UOL",
+"t": "Vorcaro usava joias, malas e lotéricas para pagar propina a Ibaneis, diz PF",
+"l": "https://noticias.uol.com.br/colunas/cezar-feitoza/2026/12/15/vorcaro-usava-joias-malas-e-lotericas-para-pagar-propina-a-ibaneis-diz-pf.htm"
+},
+{
 "f": "CNN Brasil",
 "t": "O que se sabe sobre a relação de Ibaneis com Vorcaro e o Banco Master",
 "l": "https://www.cnnbrasil.com.br/politica/o-que-se-sabe-sobre-a-relacao-de-ibaneis-com-vorcaro-e-o-banco-master/"
+},
+{
+"f": "Folha",
+"t": "PF pediu buscas contra Ibaneis em agosto, mas operação só saiu em dezembro",
+"l": "https://c-level.folha.uol.com.br/financas/2026/12/pf-pediu-buscas-contra-ibaneis-em-agosto-mas-operacao-so-saiu-em-dezembro.shtml"
+},
+{
+"f": "Metrópoles",
+"t": "Veja a cronologia da operação da PF contra Ibaneis Rocha",
+"l": "https://www.metropoles.com/colunas/mirelle-pinheiro/pf-pediu-buscas-contra-ibaneis-ao-stf-ha-quatro-meses"
+},
+{
+"f": "CNN Brasil",
+"t": "Vorcaro usou aviões para enviar dinheiro em espécie a Ibaneis, diz PF",
+"l": "https://www.cnnbrasil.com.br/blogs/larissa-rodrigues/politica/vorcaro-usou-avioes-para-enviar-dinheiro-em-especie-a-ibaneis-diz-pf/"
+},
+{
+"f": "Veja",
+"t": "Vídeo mostra maços de dólares e reais dentro de mochila em nova operação sobre Master",
+"l": "https://veja.abril.com.br/brasil/video-mostra-macos-de-dolares-e-reais-dentro-de-mochila-em-nova-operacao-sobre-master/"
 }
 ]
 },
@@ -435,6 +477,11 @@
 "f": "UOL",
 "t": "Discussão sobre salários exige diálogo prévio entre os três Poderes, diz Fachin em nota",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/15/discussao-sobre-salarios-exige-dialogo-previo-entre-os-tres-poderes-diz-fachin-em-nota.htm"
+},
+{
+"f": "Veja",
+"t": "A reação de Fachin ao projeto do governo sobre corte nos supersalários",
+"l": "https://veja.abril.com.br/politica/a-reacao-de-fachin-ao-projeto-do-governo-sobre-corte-nos-supersalarios/"
 }
 ]
 },
