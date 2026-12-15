@@ -1,6 +1,16 @@
 {
-"atualizado": "15/12 04:39",
+"atualizado": "15/12 05:00",
 "alertas": [
+{
+"id": 984,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Tarcísio pode deixar Republicanos se Marcos Pereira virar ministro de Lula",
+"link": "https://www.metropoles.com/colunas/gustavo-zucchi/tarcisio-pode-deixar-republicanos-se-marcos-pereira-virar-ministro-de-lula",
+"sub": "Membros do Republicanos dizem que Marcos Pereira quer ministério “grande” que compense possível saída de Tarcísio de Freitas do partido",
+"hora": "15/12 05:00",
+"outros": []
+},
 {
 "id": 982,
 "nota": 8,
@@ -1695,16 +1705,6 @@
 "l": "https://veja.abril.com.br/politica/o-trunfo-do-pl-para-convencer-tereza-cristina-a-desistir-da-disputa-no-senado/"
 }
 ]
-},
-{
-"id": 868,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "PSB vê Lula montando \"dobradinha\" com Alckmin e Elias Rosa",
-"link": "https://www.metropoles.com/colunas/gustavo-zucchi/psb-ve-lula-montando-dobradinha-com-alckmin-e-elias-rosa",
-"sub": "Caciques do PSB dizem que Lula deverá indicar Elias Rosa para Defesa com intuito de fazer parceria com Geraldo Alckmin na Segurança Pública",
-"hora": "13/12 05:00",
-"outros": []
 }
 ]
 }
