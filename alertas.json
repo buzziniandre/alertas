@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 18:06",
+"atualizado": "15/12 18:09",
 "alertas": [
+{
+"id": 1086,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Tarcísio se opõe a Republicanos no governo Lula e expõe racha na sigla",
+"link": "https://www.poder360.com.br/poder-partidos-politicos/tarcisio-se-opoe-a-republicanos-no-governo-lula-e-expoe-racha-na-sigla/",
+"sub": "Governador afirma que eleitorado conservador espera coerência; bancada na Câmara deu aval à ida de Marcos Pereira, presidente da sigla, ao Ministério de Portos e Aeroportos",
+"hora": "15/12 18:06",
+"p": 1797368792,
+"outros": []
+},
 {
 "id": 1085,
 "nota": 7,
@@ -21,7 +32,13 @@
 "sub": "Manchete atualizada (antes: “Sem assinatura do Brasil, Casa Branca divulga texto final sobre G20”). A Casa Branca divulgou nesta terça-feira (15), ao fim da cúpula de líderes do G20 , em Doral, na Flórida, uma declaração final sem a assinatura do Brasil. O documento foi endossado pelos demais integr",
 "hora": "15/12 18:02",
 "p": 1797368539,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "No G20, Lula critica guerra no Irã e relata custos de R$ 86 bi ao Brasil",
+"l": "https://www.cnnbrasil.com.br/internacional/no-g20-lula-critica-guerra-no-ira-e-relata-custos-de-r-86-bi-ao-brasil/"
+}
+]
 },
 {
 "id": 1083,
@@ -119,6 +136,11 @@
 "f": "UOL",
 "t": "BRB investiu dinheiro no Master para Master comprar ações do BRB, mostra PF",
 "l": "https://noticias.uol.com.br/colunas/cezar-feitoza/2026/12/15/brb-investiu-dinheiro-no-master-para-master-comprar-acoes-do-brb-mostra-pf.htm"
+},
+{
+"f": "CNN Brasil",
+"t": "Gonet avalia denúncia unificada contra Vorcaro em 2027",
+"l": "https://www.cnnbrasil.com.br/blogs/luisa-martins/politica/gonet-avalia-denuncia-unificada-contra-vorcaro-em-2027/"
 }
 ]
 },
