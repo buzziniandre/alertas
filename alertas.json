@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 15:17",
+"atualizado": "15/12 15:26",
 "alertas": [
+{
+"id": 1052,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Comissão Mista do Congresso aprova MP do Desenrola 3.0",
+"link": "https://valor.globo.com/financas/noticia/2026/12/15/comissao-mista-do-congresso-aprova-mp-do-desenrola-30.ghtml",
+"sub": "A comissão mista que analisa a medida provisória (MP) do Desenrola 3.0 aprovou a proposta nesta terça-feira (15). Com a aprovação, a matéria poderá ser apreciada pelos plenários da Câmara dos Deputados e do Senado. A expectativa é que o Congresso aprove o texto até sexta-feira (18). O Desenrola é um",
+"hora": "15/12 15:20",
+"p": 1797358820,
+"outros": []
+},
 {
 "id": 1051,
 "nota": 7,
@@ -180,6 +191,11 @@
 "f": "Folha",
 "t": "Tarcísio diz ser 'absolutamente contra' seu partido assumir cargo no governo Lula",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/tarcisio-diz-ser-absolutamente-contra-seu-partido-assumir-cargo-no-governo-lula.shtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Tarcísio diz ser \"absolutamente contra\" Marcos Pereira no governo Lula 4",
+"l": "https://www.cnnbrasil.com.br/politica/tarcisio-diz-ser-absolutamente-contra-marcos-pereira-no-governo-lula-4/"
 }
 ]
 },
