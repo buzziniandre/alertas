@@ -1,5 +1,5 @@
 {
-"atualizado": "15/12 16:10",
+"atualizado": "15/12 16:12",
 "alertas": [
 {
 "id": 1063,
@@ -22,6 +22,23 @@
 "hora": "15/12 16:07",
 "p": 1797361620,
 "outros": []
+},
+{
+"id": 1064,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Escala 5x2: STF forma maioria para manter calendário de implementação da nova jornada",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/15/escala-5x2-stf-forma-maioria-para-manter-calendario-de-implementacao-da-nova-jornada.ghtml",
+"sub": "O Supremo Tribunal Federal (STF) formou maioria para manter o cronograma de implementação da escala de trabalho 5x2 conforme aprovado pelo Congresso Nacional. Cinco ministros acompanharam o voto do ministro Flávio Dino. Pelo entendimento, a nova escala de trabalho, que prevê dois dias de descanso se",
+"hora": "15/12 16:06",
+"p": 1797361595,
+"outros": [
+{
+"f": "O Globo",
+"t": "Escala 5x2: STF forma maioria para para nova jornada a partir desta quarta-feira; entenda ponto a ponto a decisão",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/escala-5x2-stf-forma-maioria-para-para-nova-jornada-a-partir-desta-quarta-feira-entenda-ponto-a-ponto-a-decisao.ghtml"
+}
+]
 },
 {
 "id": 1061,
