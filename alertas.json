@@ -1,6 +1,28 @@
 {
-"atualizado": "15/12 17:35",
+"atualizado": "15/12 17:44",
 "alertas": [
+{
+"id": 1080,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Marcos Pereira descarta consultar Tarcísio sobre convite para integrar governo Lula",
+"link": "https://oglobo.globo.com/blogs/bela-megale/post/2026/12/marcos-pereira-descarta-consultar-tarcisio-sobre-convite-para-integrar-governo-lula.ghtml",
+"sub": "Pressionado por Tarcísio de Freitas a recusar o convite de Lula para integrar seu próximo governo, o presidente do Republicanos, deputado federal Marcos Pereira (SP), não tem planos de conversar com o governador de São Paulo sobre sua decisão. Matéria exclusiva para assinantes. Para ter acesso compl",
+"hora": "15/12 17:41",
+"p": 1797367310,
+"outros": []
+},
+{
+"id": 1079,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Alcolumbre sinaliza votação a toque de caixa da PEC do fim da reeleição e pede entendimento entre líderes",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/15/alcolumbre-sinaliza-votacao-a-toque-de-caixa-da-pec-do-fim-da-reeleicao-e-pede-entendimento-entre-lideres.ghtml",
+"sub": "O presidente do Senado, Davi Alcolumbre (União-AP), decidiu levar à votação nesta última semana de trabalhos legislativos antes do recesso parlamentar a Proposta de Emenda à Constituição (PEC) que acaba com a reeleição para cargos do Executivo, estabelece mandatos de cinco anos e unifica as eleições",
+"hora": "15/12 17:39",
+"p": 1797367170,
+"outros": []
+},
 {
 "id": 1077,
 "nota": 7,
@@ -27,7 +49,18 @@
 "sub": "Com a compra do BRB pela Caixa Econômica Federal descartada pelo ministro da Fazenda, Dario Durigan, o governo de Celina Leão (PP) passou a discutir outros modelos de socorro ao banco, com o endosso do próximo titular da pasta, Luiz Carlos Trabuco. Uma das possibilidades é um empréstimo da Caixa ao",
 "hora": "15/12 17:31",
 "p": 1797366660,
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Caso Master: Ibaneis pediu que BRB usasse patrocínio como ‘moeda de troca’, diz PF",
+"l": "https://www.estadao.com.br/politica/coluna-do-estadao/caso-master-ibaneis-pediu-que-brb-usasse-patrocinio-como-moeda-de-troca-diz-pf/"
+},
+{
+"f": "UOL",
+"t": "BRB investiu dinheiro no Master para Master comprar ações do BRB, mostra PF",
+"l": "https://noticias.uol.com.br/colunas/cezar-feitoza/2026/12/15/brb-investiu-dinheiro-no-master-para-master-comprar-acoes-do-brb-mostra-pf.htm"
+}
+]
 },
 {
 "id": 1076,
@@ -230,7 +263,13 @@
 "sub": "Presidente nacional do partido do governador de São Paulo pode ser ministro de Portos e Aeroportos do governo petista",
 "hora": "15/12 16:09",
 "p": 1797361754,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Último dia da escala 6x1: veja o que muda a partir de amanhã",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/ultimo-dia-da-escala-6x1-veja-o-que-muda-a-partir-de-amanha.ghtml"
+}
+]
 },
 {
 "id": 1062,
@@ -346,7 +385,13 @@
 "sub": "O relatório da terceira edição do programa Desenrola foi aprovado nesta terça-feira (15) em comissão especial do Congresso Nacional com a previsão da prorrogação do programa Gás do Povo até 2031. A renovação foi proposta em outra medida provisória , mas entrou neste relatório a pedido do governo. Le",
 "hora": "15/12 15:36",
 "p": 1797359760,
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "Comissão aprova texto que cria Desenrola 3.0 e prorroga Gás do Povo",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/comissao-aprova-texto-que-cria-desenrola-3-0-e-prorroga-gas-do-povo"
+}
+]
 },
 {
 "id": 1052,
