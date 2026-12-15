@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 10:18",
+"atualizado": "15/12 10:23",
 "alertas": [
+{
+"id": 1012,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Governo define correção pela inflação de valores ligados a novos tributos",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/governo-define-correcao-pela-inflacao-de-valores-de-novos-tributos.ghtm",
+"sub": "O governo federal estabeleceu a correção pelo IPCA (Índice Nacional de Preços ao Consumidor Amplo) de dez tipos de valores usados nos regulamentos dos novos tributos CBS (Contribuição sobre Bens e Serviços) e IBS (Imposto sobre Bens e Serviços), criados pela reforma tributária.",
+"hora": "15/12 10:21",
+"p": 1797340910,
+"outros": []
+},
 {
 "id": 1011,
 "nota": 7,
