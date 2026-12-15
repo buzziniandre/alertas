@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 09:36",
+"atualizado": "15/12 09:38",
 "alertas": [
+{
+"id": 1003,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Kassab sinaliza que aceita convite para Ministério das Cidades",
+"link": "https://www.cnnbrasil.com.br/blogs/gustavo-uribe/politica/kassab-sinaliza-que-aceita-convite-para-ministerio-das-cidades/",
+"sub": "Kassab sinaliza aceitação para assumir o Ministério das Cidades, avançando na composição ministerial.",
+"hora": "15/12 09:38",
+"p": 1797338331,
+"outros": []
+},
 {
 "id": 1002,
 "nota": 8,
@@ -10,7 +21,13 @@
 "sub": "Por Ricardo Brito e Rodrigo Viga Gaier",
 "hora": "15/12 09:28",
 "p": 1797337707,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "PF adiou operação à espera da volta de Ibaneis, que está em fazenda no Piauí",
+"l": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/pf-adiou-operacao-a-espera-da-volta-de-ibaneis-que-esta-em-fazenda-no-piaui.ghtml"
+}
+]
 },
 {
 "id": 1000,
