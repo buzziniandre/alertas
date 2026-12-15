@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 10:43",
+"atualizado": "15/12 10:59",
 "alertas": [
+{
+"id": 1015,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Celina, Trabuco, Durigan e presidente da Caixa reúnem-se para tratar do BRB",
+"link": "https://www.metropoles.com/colunas/grande-angular/galipolo-celina-trabuco-durigan-e-presidente-da-caixa-reunem-se-para-tratar-do-brb",
+"sub": "Autoridades se encontram no Ministério da Fazenda, na manhã desta terça-feira (15/12), e discutem possíveis caminhos para salvar o banco",
+"hora": "15/12 10:58",
+"p": 1797343135,
+"outros": []
+},
 {
 "id": 1014,
 "nota": 8,
@@ -173,6 +184,16 @@
 "f": "O Globo",
 "t": "Propina para Ibaneis vinha de São Paulo em aviões operados por Vorcaro, diz PF",
 "l": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/propina-para-ibaneis-vinha-de-sao-paulo-em-avioes-operados-por-vorcaro-diz-pf.ghtml"
+},
+{
+"f": "Estadão",
+"t": "PF faz buscas contra Ibaneis e suspeita que ex-governador recebeu propina de operador de Vorcaro",
+"l": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/caso-master-pf-amplia-investigacao-e-cumpre-11-mandados-de-busca-em-nova-fase-da-compliance-zero/"
+},
+{
+"f": "CNN Brasil",
+"t": "O que se sabe sobre a relação de Ibaneis com Vorcaro e o Banco Master",
+"l": "https://www.cnnbrasil.com.br/politica/o-que-se-sabe-sobre-a-relacao-de-ibaneis-com-vorcaro-e-o-banco-master/"
 }
 ]
 },
@@ -409,6 +430,11 @@
 "f": "PlatôBR",
 "t": "'Sem punição, farra dos supersalários vai continuar', diz ex-relator",
 "l": "https://platobr.com.br/sem-punicao-farra-dos-supersalarios-vai-continuar-diz-ex-relator"
+},
+{
+"f": "UOL",
+"t": "Discussão sobre salários exige diálogo prévio entre os três Poderes, diz Fachin em nota",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/15/discussao-sobre-salarios-exige-dialogo-previo-entre-os-tres-poderes-diz-fachin-em-nota.htm"
 }
 ]
 },
