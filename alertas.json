@@ -1,6 +1,39 @@
 {
-"atualizado": "15/12 09:49",
+"atualizado": "15/12 09:58",
 "alertas": [
+{
+"id": 1007,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula mira presidentes de partido para Esplanada por fidelidade no Congresso",
+"link": "https://www.cnnbrasil.com.br/politica/lula-mira-presidentes-de-partido-para-esplanada-por-fidelidade-no-congresso/",
+"sub": "Lula mira presidentes de partidos para a Esplanada para assegurar fidelidade na votação de pautas fiscais no Congresso.",
+"hora": "15/12 09:58",
+"p": 1797339535,
+"outros": []
+},
+{
+"id": 1006,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Análise: Desaceleração ganha força no diagnóstico do BC, mas ainda não muda cálculo dos juros",
+"link": "https://valor.globo.com/financas/noticia/2026/12/15/analise-desaceleracao-ganha-forca-no-diagnostico-do-bc-mas-ainda-nao-muda-calculo-dos-juros.ghtml",
+"sub": "O Banco Central (BC) destaca que a atividade econômica está se desacelerando mais rápido do que o esperado pelo mercado, mas ainda não chegou ao ponto de concluir que esse ambiente vá de fato limitar os efeitos inflacionários do conjunto de choques que atingem a economia. Matéria exclusiva para assi",
+"hora": "15/12 09:56",
+"p": 1797339368,
+"outros": []
+},
+{
+"id": 1005,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Fachin reage a cobranças de parlamentares para incluir Judiciário em cortes de gastos",
+"link": "https://g1.globo.com/politica/noticia/2026/12/15/fachin-reage-a-cobrancas-de-parlamentares-para-incluir-judiciario-em-cortes-de-gastos.ghtml",
+"sub": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, reagiu nesta terça-feira (15) às cobranças de parlamentares para incluir o Judiciário em medidas de cortes de gastos. Em nota, Fachin afirmou que o aprimoramento das regras de remuneração da magistratura deve ser discutido em diá",
+"hora": "15/12 09:53",
+"p": 1797339238,
+"outros": []
+},
 {
 "id": 1004,
 "nota": 8,
@@ -554,6 +587,11 @@
 "f": "Valor",
 "t": "Zanin vota com Dino para manter fim da escala 6x1 na quarta-feira; STF deve concluir julgamento hoje",
 "l": "https://valor.globo.com/legislacao/noticia/2026/12/15/zanin-vota-com-dino-para-manter-fim-da-escala-6x1-na-quarta-feira-stf-deve-concluir-julgamento-hoje.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Escala 5x2: Zanin acompanha relator, e STF tem cinco votos para manter o início da nova jornada de trabalho na quarta-feira",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/escala-5x2-zanin-acompanha-relator-e-stf-tem-cinco-votos-para-manter-o-inicio-da-nova-jornada-de-trabalho-na-quarta-feira.ghtml"
 }
 ]
 },
