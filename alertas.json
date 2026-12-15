@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 16:12",
+"atualizado": "15/12 16:17",
 "alertas": [
+{
+"id": 1065,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "STF forma maioria para manter início da escala 5x2 nesta quarta",
+"link": "https://www.metropoles.com/colunas/manoela-alcantara/stf-conclui-nesta-terca-julgamento-sobre-regra-de-transicao-para-escala-5x2",
+"sub": "Manchete atualizada (antes: “STF tem placar de 5 a 0 para escala 5x2 começar nesta quarta (16/12)”).",
+"hora": "15/12 16:17",
+"p": 1797362251,
+"outros": []
+},
 {
 "id": 1063,
 "nota": 7,
@@ -1449,11 +1460,6 @@
 "f": "CNN Brasil",
 "t": "STF conclui hoje análise da 5x2 a um dia da transição para nova jornada",
 "l": "https://www.cnnbrasil.com.br/politica/stf-conclui-hoje-analise-da-5x2-a-um-dia-da-transicao-para-nova-jornada/"
-},
-{
-"f": "Metrópoles",
-"t": "STF tem placar de 5 a 0 para escala 5x2 começar nesta quarta (16/12)",
-"l": "https://www.metropoles.com/colunas/manoela-alcantara/stf-conclui-nesta-terca-julgamento-sobre-regra-de-transicao-para-escala-5x2"
 },
 {
 "f": "SBT News",
