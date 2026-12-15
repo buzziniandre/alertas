@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 15:15",
+"atualizado": "15/12 15:17",
 "alertas": [
+{
+"id": 1051,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Equipe econômica é contra pauta-bomba de reajuste do Simples Nacional",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/15/equipe-economica-e-contra-pauta-bomba-de-reajuste-do-simples-nacional.htm",
+"sub": "A inclusão do projeto de lei que reajusta as faixas de faturamento do Simples Nacional foi uma pressão do Congresso Nacional e a equipe econômica do presidente Luiz Inácio Lula da Silba é contra a aprovação da proposta, segundo apurou a coluna com duas fontes do governo.",
+"hora": "15/12 15:14",
+"p": 1797358499,
+"outros": []
+},
 {
 "id": 1050,
 "nota": 7,
