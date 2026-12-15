@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 16:57",
+"atualizado": "15/12 17:06",
 "alertas": [
+{
+"id": 1074,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Hugo Motta pauta ampliação do Simples, e Fazenda tenta barrar perda de R$ 50 bilhões por ano",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/hugo-motta-pauta-ampliacao-do-simples-e-fazenda-tenta-barrar-perda-de-r-50-bilhoes-por-ano.shtml",
+"sub": "A Câmara dos Deputados incluiu na pauta desta terça-feira (15) o projeto que amplia os limites de faturamento para empresas se enquadrarem no Simples Nacional, apesar da resistência do Ministério da Fazenda à medida. A equipe econômica tenta segurar o avanço da matéria, diante do impacto estimado su",
+"hora": "15/12 17:01",
+"p": 1797364860,
+"outros": []
+},
 {
 "id": 1073,
 "nota": 7,
@@ -47,6 +58,11 @@
 "f": "Folha",
 "t": "CUT se prepara para ir à Justiça contra empresas que não adotarem fim da escala 6x1",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/cut-se-prepara-para-ir-a-justica-contra-empresas-que-nao-adotarem-fim-da-escala-6x1.shtml"
+},
+{
+"f": "Valor",
+"t": "Escala 5x2: veja quando começa a nova jornada de trabalho",
+"l": "https://valor.globo.com/legislacao/noticia/2026/12/15/escala-5x2-veja-quando-comeca-a-nova-jornada-de-trabalho.ghtml"
 }
 ]
 },
