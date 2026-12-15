@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 17:11",
+"atualizado": "15/12 17:31",
 "alertas": [
+{
+"id": 1078,
+"nota": 8,
+"fonte": "PlatôBR",
+"titulo": "As alternativas do BRB e os ativos que Celina tenta colocar sobre a mesa",
+"link": "https://platobr.com.br/as-alternativas-do-brb-e-os-ativos-que-celina-tenta-colocar-sobre-a-mesa",
+"sub": "Com a compra do BRB pela Caixa Econômica Federal descartada pelo ministro da Fazenda, Dario Durigan, o governo de Celina Leão (PP) passou a discutir outros modelos de socorro ao banco, com o endosso do próximo titular da pasta, Luiz Carlos Trabuco. Uma das possibilidades é um empréstimo da Caixa ao",
+"hora": "15/12 17:31",
+"p": 1797366660,
+"outros": []
+},
 {
 "id": 1077,
 "nota": 7,
@@ -113,6 +124,16 @@
 "f": "PlatôBR",
 "t": "STF forma maioria e abre caminho para a implementação da escala 5x2",
 "l": "https://platobr.com.br/stf-forma-maioria-e-abre-caminho-para-a-implementacao-da-escala-5x2"
+},
+{
+"f": "O Globo",
+"t": "De mudanças nos horários à inteligência artificial: como empresas se preparam para o fim da escala 6x1",
+"l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/de-mudancas-nos-horarios-a-inteligencia-artificial-como-empresas-se-preparam-para-o-fim-da-escala-6x1.ghtml"
+},
+{
+"f": "UOL",
+"t": "Dani Lima: Maioria no STF sobre 5x2 é vitória da classe trabalhadora",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/dani-lima-maioria-no-stf-sobre-5x2-e-vitoria-da-classe-trabalhadora.ghtm"
 }
 ]
 },
