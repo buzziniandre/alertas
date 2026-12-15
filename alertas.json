@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 17:09",
+"atualizado": "15/12 17:11",
 "alertas": [
+{
+"id": 1077,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Alcolumbre diz que não há tempo para votar fim dos supersalários neste ano",
+"link": "https://valor.globo.com/politica/noticia/2026/12/15/alcolumbre-diz-que-nao-ha-tempo-para-votar-fim-dos-supersalarios-neste-ano.ghtml",
+"sub": "O presidente do Senado, Davi Alcolumbre (União-AP), afirmou nesta terça-feira (15) que \"não dá tempo\" de votar um projeto que trata do fim dos supersalários ainda neste ano, caso ele seja enviado pelo Planalto ao Congresso nessa semana. Na noite desta segunda-feira (14), o vice-presidente Geraldo Al",
+"hora": "15/12 17:07",
+"p": 1797365225,
+"outros": []
+},
 {
 "id": 1076,
 "nota": 7,
