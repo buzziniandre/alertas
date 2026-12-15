@@ -1,6 +1,16 @@
 {
-"atualizado": "15/12 08:12",
+"atualizado": "15/12 08:18",
 "alertas": [
+{
+"id": 997,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Ata do Copom vê desaceleração econômica insuficiente para corte de juros",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/15/ata-283-reuniao-do-copom.ghtm",
+"sub": "BC (Banco Central) divulgou hoje (15) a ata com as motivações para a segunda manutenção consecutiva da taxa básica de juros no patamar de 13,75% ao ano. No documento, os diretores da autoridade mone...",
+"hora": "15/12 08:16",
+"outros": []
+},
 {
 "id": 996,
 "nota": 7,
