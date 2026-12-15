@@ -1,6 +1,16 @@
 {
-"atualizado": "15/12 06:02",
+"atualizado": "15/12 06:15",
 "alertas": [
+{
+"id": 992,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Plenário do STF: saiba quais ações estão na pauta desta 3ª feira",
+"link": "https://www.poder360.com.br/poder-justica/plenario-do-stf-saiba-quais-acoes-estao-na-pauta-desta-3a-feira-3/",
+"sub": "Supremo julga ações sobre escala 5 X 2 e Lei da Dosimetria; Sergio Moro depõe em ação movida por Gilmar Mendes",
+"hora": "15/12 06:15",
+"outros": []
+},
 {
 "id": 991,
 "nota": 7,
