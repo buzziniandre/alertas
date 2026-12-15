@@ -1,6 +1,28 @@
 {
-"atualizado": "15/12 12:41",
+"atualizado": "15/12 12:45",
 "alertas": [
+{
+"id": 1027,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "'Absolutamente contra', diz Tarcísio sobre possibilidade de presidente do Republicanos assumir pasta no governo Lula",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/15/absolutamente-contra-o-republicanos-assumir-ministerio-no-governo-federal-diz-tarcisio.ghtml",
+"sub": "Manchete atualizada (antes: “'Absolutamente contra o Republicanos assumir ministério no governo federal', diz Tarcísio”). O governador de São Paulo, Tarcísio de Freitas (Republicanos), afirmou nesta terça-feira (15) que é \"absolutamente contra\" o presidente de seu partido, Marcos Pereira, assumir qu",
+"hora": "15/12 12:45",
+"p": 1797349542,
+"outros": []
+},
+{
+"id": 1026,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Podemos conta com aumento de bancada para negociar espaço no governo Lula",
+"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/podemos-conta-com-aumento-de-bancada-para-negociar-espaco-no-governo-lula.shtml",
+"sub": "Embora o Podemos tenha eleito 27 deputados em outubro, a direção do partido contabiliza que a bancada terá 34 parlamentares na próxima legislatura --contando sete ex-membros de partidos que não atingiram a cláusula de barreira e podem migrar para a sigla-- e tem usado o número para buscar mais espaç",
+"hora": "15/12 12:42",
+"p": 1797349320,
+"outros": []
+},
 {
 "id": 1024,
 "nota": 7,
@@ -32,17 +54,6 @@
 "sub": "O governo federal honrou R$ 972,27 milhões em garantias de empréstimos contratados por Estados e municípios em novembro, mas que não foram pagos. Os números foram divulgados nesta terça-feira (15) pela Secretaria do Tesouro Nacional no Relatório Mensal de Garantias Honradas pela União (RMGH) referen",
 "hora": "15/12 12:28",
 "p": 1797348522,
-"outros": []
-},
-{
-"id": 1022,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "'Absolutamente contra o Republicanos assumir ministério no governo federal', diz Tarcísio",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/15/absolutamente-contra-o-republicanos-assumir-ministerio-no-governo-federal-diz-tarcisio.ghtml",
-"sub": "O governador de São Paulo, Tarcísio de Freitas (Republicanos), afirmou nesta terça-feira (15) que é \"absolutamente contra\" o presidente de seu partido, Marcos Pereira, assumir qualquer cargo no governo federal. Como mostrou o GLOBO, o presidente Lula (PT) convidou o dirigente partidário para ser tit",
-"hora": "15/12 12:23",
-"p": 1797348198,
 "outros": []
 },
 {
