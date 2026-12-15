@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 10:23",
+"atualizado": "15/12 10:37",
 "alertas": [
+{
+"id": 1013,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Felipe Salto será formalizado assessor da Fazenda na transição, cargo no Tesouro segue indefinido, dizem fontes",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/15/felipe-salto-sera-formalizado-assessor-da-fazenda-na-transicao-cargo-no-tesouro-segue-indefinido-dizem-fontes.htm",
+"sub": "Por Bernardo Caram",
+"hora": "15/12 10:31",
+"p": 1797341492,
+"outros": []
+},
 {
 "id": 1012,
 "nota": 7,
@@ -146,6 +157,11 @@
 "f": "G1",
 "t": "PGR aponta suspeita de que Ibaneis recebeu dinheiro vivo de operador ligado a Vorcaro",
 "l": "https://g1.globo.com/politica/blog/camila-bomfim/post/2026/12/15/pgr-aponta-suspeita-de-que-ibaneis-recebeu-dinheiro-vivo-de-operador-ligado-a-vorcaro.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Propina para Ibaneis vinha de São Paulo em aviões operados por Vorcaro, diz PF",
+"l": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/propina-para-ibaneis-vinha-de-sao-paulo-em-avioes-operados-por-vorcaro-diz-pf.ghtml"
 }
 ]
 },
@@ -663,6 +679,11 @@
 "f": "O Globo",
 "t": "Escala 5x2: Zanin acompanha relator, e STF tem cinco votos para manter o início da nova jornada de trabalho na quarta-feira",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/15/escala-5x2-zanin-acompanha-relator-e-stf-tem-cinco-votos-para-manter-o-inicio-da-nova-jornada-de-trabalho-na-quarta-feira.ghtml"
+},
+{
+"f": "Folha",
+"t": "STF tem cinco votos contra adiamento da nova escala 5x2; Zanin acompanha relator",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/stf-tem-cinco-votos-contra-adiamento-da-nova-escala-5x2-zanin-acompanha-relator.shtml"
 }
 ]
 },
