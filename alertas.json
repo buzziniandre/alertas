@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 15:01",
+"atualizado": "15/12 15:06",
 "alertas": [
+{
+"id": 1049,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Aliados veem pouca chance de Marcos Pereira aceitar ministério de Lula",
+"link": "https://www.metropoles.com/brasil/aliados-veem-pouca-chance-de-marcos-pereira-aceitar-ministerio-de-lula",
+"sub": "Integrantes do partido avaliam que entrada de presidente da sigla na Esplanada criaria clima ruim com Tarcísio de Freitas",
+"hora": "15/12 15:04",
+"p": 1797357840,
+"outros": []
+},
 {
 "id": 1048,
 "nota": 7,
