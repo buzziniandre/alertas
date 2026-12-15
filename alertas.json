@@ -1,5 +1,5 @@
 {
-"atualizado": "15/12 11:56",
+"atualizado": "15/12 12:03",
 "alertas": [
 {
 "id": 1018,
@@ -26,6 +26,11 @@
 "f": "O Globo",
 "t": "Motta diz que governo ainda avalia envio de projeto para barrar supersalários e que ‘vai ficar difícil’ votar texto neste ano",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/15/motta-diz-que-governo-ainda-avalia-envio-de-projeto-para-barrar-supersalarios-e-que-vai-ficar-dificil-votar-texto-neste-ano.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Motta admite não haver \"tempo hábil\" para discutir supersalários este ano",
+"l": "https://www.metropoles.com/brasil/motta-admite-nao-haver-tempo-habil-para-discutir-supersalarios-este-ano"
 }
 ]
 },
@@ -2393,34 +2398,6 @@
 "sub": "Relator da medida na Câmara é cotado para assumir o ministério do Desenvolvimento, Indústria e Comércio; tema é caro ao PT e ao presidente Lula",
 "hora": "13/12 15:55",
 "p": 1797188157,
-"outros": []
-},
-{
-"id": 874,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Lobby de empresas vê volta de doações eleitorais como instrumento para ampliar influência no Congresso",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/lobby-de-empresas-ve-volta-de-doacoes-eleitorais-como-instrumento-para-ampliar-influencia-no-congresso.shtml",
-"sub": "A votação do dispositivo que libera a volta de doações de empresas para campanhas políticas mobilizou o lobby de representantes da iniciativa privada durante a tramitação do pacote fiscal no Congresso Nacional na última semana. O financiamento privado é visto por esses setores como uma forma de ampl",
-"hora": "13/12 12:00",
-"p": 1797174000,
-"outros": [
-{
-"f": "O Globo",
-"t": "Volta do financiamento privado de campanha não é irrestrita, diz relator da PEC",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/14/volta-do-financiamento-privado-de-campanha-nao-e-irrestrita-diz-relator-da-pec.ghtml"
-}
-]
-},
-{
-"id": 875,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Prestes a perder Previdência, PDT diz que pasta foi 'só desgaste'",
-"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/prestes-a-perder-previdencia-pdt-diz-que-pasta-foi-so-desgaste.shtml",
-"sub": "O PDT deve perder o comando do Ministério da Previdência Social no próximo governo de Luiz Inácio Lula da Silva, mas não tem se queixado disso, nem busca reverter a decisão. Leia mais (12/13/2026 - 12h00)",
-"hora": "13/12 12:00",
-"p": 1797174000,
 "outros": []
 }
 ]
