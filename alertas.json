@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 16:35",
+"atualizado": "15/12 16:37",
 "alertas": [
+{
+"id": 1071,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Maioria no STF vota para fim da escala 6x1 começar a valer nessa quarta-feira",
+"link": "https://valor.globo.com/legislacao/noticia/2026/12/15/maioria-no-stf-acompanha-dino-em-deciso-sobre-fim-da-escala-6x1.ghtml",
+"sub": "Manchete atualizada (antes: “Maioria no STF acompanha Dino em decisão sobre fim da escala 6x1”). Seis dos dez ministros do Supremo Tribunal Federal (STF) seguiram o voto do ministro Flávio Dino para que o fim da escala 6x1 já tenha efeitos a partir de amanhã. O julgamento está sendo realizado no Ple",
+"hora": "15/12 16:37",
+"p": 1797363456,
+"outros": []
+},
 {
 "id": 1070,
 "nota": 7,
@@ -72,11 +83,6 @@
 "hora": "15/12 16:19",
 "p": 1797362356,
 "outros": [
-{
-"f": "Valor",
-"t": "Maioria no STF acompanha Dino em decisão sobre fim da escala 6x1",
-"l": "https://valor.globo.com/legislacao/noticia/2026/12/15/maioria-no-stf-acompanha-dino-em-deciso-sobre-fim-da-escala-6x1.ghtml"
-},
 {
 "f": "G1",
 "t": "Escala 5x2 começa a valer amanhã: veja perguntas e respostas sobre as novas regras",
