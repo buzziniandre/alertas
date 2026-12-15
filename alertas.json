@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 17:57",
+"atualizado": "15/12 18:02",
 "alertas": [
+{
+"id": 1084,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Brasil não assina texto final sobre G20 divulgado pela Casa Branca",
+"link": "https://www1.folha.uol.com.br/mundo/2026/12/sem-assinatura-do-brasil-casa-branca-divulga-texto-final-sobre-g20.shtml",
+"sub": "Manchete atualizada (antes: “Sem assinatura do Brasil, Casa Branca divulga texto final sobre G20”). A Casa Branca divulgou nesta terça-feira (15), ao fim da cúpula de líderes do G20 , em Doral, na Flórida, uma declaração final sem a assinatura do Brasil. O documento foi endossado pelos demais integr",
+"hora": "15/12 18:02",
+"p": 1797368539,
+"outros": []
+},
 {
 "id": 1083,
 "nota": 7,
