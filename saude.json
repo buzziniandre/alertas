@@ -1,10 +1,10 @@
 {
  "periodo": [
-  "13/12 00:00",
-  "14/12 00:00"
+  "14/12 00:00",
+  "15/12 00:00"
  ],
  "ciclos": {
-  "total": 655,
+  "total": 653,
   "falhos": 0,
   "maior_intervalo_sem_ciclo_bom_min": 3,
   "duracao_media_s": 12
@@ -12,183 +12,207 @@
  "eventos": [
   {
    "tipo": "fonte",
-   "fonte": "Valor (impresso)",
-   "n": 655,
-   "de": "00:01",
-   "ate": "23:58",
-   "exemplo": "https://valor.globo.com/impresso/20261213/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261213/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
-  },
-  {
-   "tipo": "fonte_vazia",
-   "fonte": "Valor (impresso)",
-   "n": 655,
-   "de": "00:01",
-   "ate": "23:58",
-   "exemplo": "https://valor.globo.com/impresso/{data}/"
-  },
-  {
-   "tipo": "fonte",
    "fonte": "Veja",
-   "n": 60,
-   "de": "00:03",
-   "ate": "21:11",
+   "n": 201,
+   "de": "06:14",
+   "ate": "20:58",
    "exemplo": "https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   },
   {
    "tipo": "fonte",
-   "fonte": "UOL",
-   "n": 17,
-   "de": "02:40",
-   "ate": "23:34",
-   "exemplo": "https://rss.uol.com.br/feed/noticias.xml: The read operation timed out"
+   "fonte": "Valor (impresso)",
+   "n": 141,
+   "de": "00:00",
+   "ate": "05:04",
+   "exemplo": "https://valor.globo.com/impresso/20261214/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261214/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  },
+  {
+   "tipo": "fonte_vazia",
+   "fonte": "Valor (impresso)",
+   "n": 141,
+   "de": "00:00",
+   "ate": "05:04",
+   "exemplo": "https://valor.globo.com/impresso/{data}/"
+  },
+  {
+   "tipo": "gemini",
+   "fonte": "gemini-flash-lite-latest",
+   "n": 95,
+   "de": "06:03",
+   "ate": "23:59",
+   "exemplo": "Invalid \\uXXXX escape: line 1 column 82 (char 81)"
+  },
+  {
+   "tipo": "gemini",
+   "fonte": "gemini-3.5-flash-lite",
+   "n": 71,
+   "de": "06:03",
+   "ate": "23:59",
+   "exemplo": "HTTP 503"
   },
   {
    "tipo": "telegram",
    "fonte": "getUpdates",
-   "n": 12,
+   "n": 16,
    "de": "22:14",
    "ate": "22:14",
    "exemplo": "Bad Gateway"
   },
   {
-   "tipo": "gemini",
-   "fonte": "gemini-flash-lite-latest",
-   "n": 4,
-   "de": "10:06",
-   "ate": "22:15",
-   "exemplo": "HTTP 503"
+   "tipo": "fonte",
+   "fonte": "UOL",
+   "n": 10,
+   "de": "00:46",
+   "ate": "20:34",
+   "exemplo": "https://rss.uol.com.br/feed/noticias.xml: The read operation timed out"
   },
   {
    "tipo": "fonte",
-   "fonte": "Estadão",
-   "n": 3,
-   "de": "14:29",
-   "ate": "22:46",
-   "exemplo": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/politica/coluna-do-estadao/: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010)"
+   "fonte": "CNN Brasil",
+   "n": 4,
+   "de": "09:44",
+   "ate": "21:36",
+   "exemplo": "https://www.cnnbrasil.com.br/ultimas-noticias/: Client error '403 Forbidden' for url 'https://www.cnnbrasil.com.br/ultimas-noticias/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+  },
+  {
+   "tipo": "fonte_vazia",
+   "fonte": "CNN Brasil",
+   "n": 4,
+   "de": "09:44",
+   "ate": "21:36",
+   "exemplo": "https://www.cnnbrasil.com.br/ultimas-noticias/"
   },
   {
    "tipo": "fonte_vazia",
    "fonte": "UOL",
-   "n": 2,
-   "de": "07:39",
-   "ate": "08:47",
+   "n": 4,
+   "de": "00:19",
+   "ate": "15:35",
    "exemplo": "https://rss.uol.com.br/feed/noticias.xml"
   },
   {
    "tipo": "fonte",
-   "fonte": "CBN",
+   "fonte": "Estadão",
+   "n": 2,
+   "de": "22:30",
+   "ate": "22:30",
+   "exemplo": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/politica/: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010)"
+  },
+  {
+   "tipo": "fonte",
+   "fonte": "Metrópoles",
    "n": 1,
-   "de": "16:31",
-   "ate": "16:31",
-   "exemplo": "https://cbn.globo.com/rss/cbn: Client error '400 Bad Request' for url 'https://cbn.globo.com/rss/cbn'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+   "de": "21:49",
+   "ate": "21:49",
+   "exemplo": "https://www.metropoles.com/feed: _ssl.c:993: The handshake operation timed out"
   }
  ],
  "fontes_sem_noticia": [
   "Valor (impresso)"
  ],
  "lidos_por_fonte": {
-  "CBN": 13,
-  "CNN Brasil": 117,
-  "Estadão": 19,
-  "Folha": 130,
-  "G1": 17,
-  "Metrópoles": 159,
-  "O Globo": 214,
-  "PlatôBR": 4,
-  "Poder360": 77,
-  "SBT News": 33,
-  "UOL": 172,
-  "Valor": 30,
-  "Veja": 60
+  "CBN": 54,
+  "CNN Brasil": 251,
+  "Estadão": 70,
+  "Folha": 209,
+  "G1": 38,
+  "Metrópoles": 410,
+  "O Globo": 344,
+  "PlatôBR": 9,
+  "Poder360": 110,
+  "SBT News": 87,
+  "UOL": 519,
+  "Valor": 272,
+  "Veja": 179
  },
  "gemini": {
-  "chamadas": 376,
-  "tokens_in": 1601240,
-  "tokens_out": 58523
+  "chamadas": 531,
+  "tokens_in": 2659309,
+  "tokens_out": 162867
  },
  "alertas": {
-  "total": 13,
-  "fatos_repetidos_sem_aviso": 1
+  "total": 99,
+  "fatos_repetidos_sem_aviso": 20
  },
  "atraso_alerta_min": {
-  "mediana": 2.206061653296153,
-  "p90": 10.293246634801228,
-  "max": 11.902021459738414,
+  "mediana": 2.538644278049469,
+  "p90": 11.720081881682079,
+  "max": 28.03126093149185,
   "mais_lentos": [
    {
-    "min": 12,
-    "fonte": "O Globo",
-    "titulo": "Esplanada em banho-maria: os motivos que levaram Lula a adiar anúncio de novos ministros antes de viagem aos EUA"
+    "min": 28,
+    "fonte": "Estadão",
+    "titulo": "Gol negocia empréstimo de ao menos R$ 2 bilhões com o governo"
    },
    {
-    "min": 10,
-    "fonte": "O Globo",
-    "titulo": "O novo articulador político do governo Lula e o corte de gastos do Judiciário"
+    "min": 25,
+    "fonte": "Estadão",
+    "titulo": "Reunião na Fazenda sobre BRB nesta terça terá presença de Galípolo, presidentes da Caixa e do FGC"
    },
    {
-    "min": 9,
-    "fonte": "O Globo",
-    "titulo": "Em 24 horas, Congresso reabre duto de dinheiro das empresas para a política"
+    "min": 19,
+    "fonte": "UOL",
+    "titulo": "Reunião na Fazenda sobre BRB nesta terça terá presença de Galípolo, presidentes da Caixa e do FGC"
    }
   ]
  },
  "atraso_coleta_min": {
   "CBN": {
-   "mediana": 11.7,
-   "p90": 18.8,
-   "n": 13
+   "mediana": 7.9,
+   "p90": 13.7,
+   "n": 54
   },
   "Estadão": {
-   "mediana": 8.3,
-   "p90": 27.1,
-   "n": 19
+   "mediana": 17.4,
+   "p90": 26.8,
+   "n": 70
   },
   "Folha": {
-   "mediana": 4.0,
-   "p90": 6.0,
-   "n": 130
+   "mediana": 4.6,
+   "p90": 6.2,
+   "n": 209
   },
   "G1": {
-   "mediana": 3.6,
-   "p90": 5.9,
-   "n": 17
+   "mediana": 3.9,
+   "p90": 7.0,
+   "n": 38
   },
   "O Globo": {
-   "mediana": 7.6,
-   "p90": 11.9,
-   "n": 214
+   "mediana": 7.9,
+   "p90": 12.1,
+   "n": 344
   },
   "PlatôBR": {
-   "mediana": 0.7,
-   "p90": 1.6,
-   "n": 4
+   "mediana": 0.6,
+   "p90": 1.4,
+   "n": 9
   },
   "Poder360": {
-   "mediana": 1.8,
-   "p90": 23.2,
-   "n": 77
+   "mediana": 1.6,
+   "p90": 2.5,
+   "n": 110
   },
   "SBT News": {
    "mediana": 2.6,
-   "p90": 4.1,
-   "n": 33
+   "p90": 4.0,
+   "n": 87
   },
   "UOL": {
-   "mediana": 6.0,
-   "p90": 13.5,
-   "n": 172
+   "mediana": 4.3,
+   "p90": 11.7,
+   "n": 518
   },
   "Valor": {
-   "mediana": 5.9,
-   "p90": 9.4,
-   "n": 30
+   "mediana": 5.2,
+   "p90": 8.5,
+   "n": 272
   },
   "Veja": {
-   "mediana": 1.5,
-   "p90": 3.5,
-   "n": 60
+   "mediana": 2.5,
+   "p90": 7.9,
+   "n": 179
   }
  },
- "gerado": "2026-12-14 06:45",
- "texto": "Robô de notícias — saúde de 13/12 00:00 a 14/12 00:00\n\nCiclos: 655 (0 com problema); maior intervalo sem ciclo bom: 3 min; duração média 12 s.\nGemini: 376 chamadas, 1,601,240 tokens de entrada, 58,523 de saída.\nAlertas: 13; fatos repetidos por outros veículos (sem notificação): 1.\n\nERROS E FALHAS\n- fonte não respondeu — Valor (impresso): 655x (00:01–23:58). Ex.: https://valor.globo.com/impresso/20261213/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261213/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n- fonte respondeu sem notícias — Valor (impresso): 655x (00:01–23:58). Ex.: https://valor.globo.com/impresso/{data}/\n- fonte não respondeu — Veja: 60x (00:03–21:11). Ex.: https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- fonte não respondeu — UOL: 17x (02:40–23:34). Ex.: https://rss.uol.com.br/feed/noticias.xml: The read operation timed out\n- Telegram — getUpdates: 12x (22:14–22:14). Ex.: Bad Gateway\n- Gemini recusou — gemini-flash-lite-latest: 4x (10:06–22:15). Ex.: HTTP 503\n- fonte não respondeu — Estadão: 3x (14:29–22:46). Ex.: https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/politica/coluna-do-estadao/: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010)\n- fonte respondeu sem notícias — UOL: 2x (07:39–08:47). Ex.: https://rss.uol.com.br/feed/noticias.xml\n- fonte não respondeu — CBN: 1x (16:31–16:31). Ex.: https://cbn.globo.com/rss/cbn: Client error '400 Bad Request' for url 'https://cbn.globo.com/rss/cbn'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400\n- Fontes sem nenhuma notícia no período: Valor (impresso)\n\nATRASO (minutos)\nDo horário de publicação ao alerta: mediana 2, 90% até 10, máximo 12.\n  · 12 min — O Globo: Esplanada em banho-maria: os motivos que levaram Lula a adiar anúncio de novos ministros antes de viagem aos EUA\n  · 10 min — O Globo: O novo articulador político do governo Lula e o corte de gastos do Judiciário\n  · 9 min — O Globo: Em 24 horas, Congresso reabre duto de dinheiro das empresas para a política\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 11.7 / 18.8 (n=13)\n  · Estadão: 8.3 / 27.1 (n=19)\n  · Folha: 4.0 / 6.0 (n=130)\n  · G1: 3.6 / 5.9 (n=17)\n  · O Globo: 7.6 / 11.9 (n=214)\n  · PlatôBR: 0.7 / 1.6 (n=4)\n  · Poder360: 1.8 / 23.2 (n=77)\n  · SBT News: 2.6 / 4.1 (n=33)\n  · UOL: 6.0 / 13.5 (n=172)\n  · Valor: 5.9 / 9.4 (n=30)\n  · Veja: 1.5 / 3.5 (n=60)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
+ "gerado": "2026-12-15 06:46",
+ "texto": "Robô de notícias — saúde de 14/12 00:00 a 15/12 00:00\n\nCiclos: 653 (0 com problema); maior intervalo sem ciclo bom: 3 min; duração média 12 s.\nGemini: 531 chamadas, 2,659,309 tokens de entrada, 162,867 de saída.\nAlertas: 99; fatos repetidos por outros veículos (sem notificação): 20.\n\nERROS E FALHAS\n- fonte não respondeu — Veja: 201x (06:14–20:58). Ex.: https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- fonte não respondeu — Valor (impresso): 141x (00:00–05:04). Ex.: https://valor.globo.com/impresso/20261214/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261214/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n- fonte respondeu sem notícias — Valor (impresso): 141x (00:00–05:04). Ex.: https://valor.globo.com/impresso/{data}/\n- Gemini recusou — gemini-flash-lite-latest: 95x (06:03–23:59). Ex.: Invalid \\uXXXX escape: line 1 column 82 (char 81)\n- Gemini recusou — gemini-3.5-flash-lite: 71x (06:03–23:59). Ex.: HTTP 503\n- Telegram — getUpdates: 16x (22:14–22:14). Ex.: Bad Gateway\n- fonte não respondeu — UOL: 10x (00:46–20:34). Ex.: https://rss.uol.com.br/feed/noticias.xml: The read operation timed out\n- fonte não respondeu — CNN Brasil: 4x (09:44–21:36). Ex.: https://www.cnnbrasil.com.br/ultimas-noticias/: Client error '403 Forbidden' for url 'https://www.cnnbrasil.com.br/ultimas-noticias/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- fonte respondeu sem notícias — CNN Brasil: 4x (09:44–21:36). Ex.: https://www.cnnbrasil.com.br/ultimas-noticias/\n- fonte respondeu sem notícias — UOL: 4x (00:19–15:35). Ex.: https://rss.uol.com.br/feed/noticias.xml\n- fonte não respondeu — Estadão: 2x (22:30–22:30). Ex.: https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/politica/: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010)\n- fonte não respondeu — Metrópoles: 1x (21:49–21:49). Ex.: https://www.metropoles.com/feed: _ssl.c:993: The handshake operation timed out\n- Fontes sem nenhuma notícia no período: Valor (impresso)\n\nATRASO (minutos)\nDo horário de publicação ao alerta: mediana 3, 90% até 12, máximo 28.\n  · 28 min — Estadão: Gol negocia empréstimo de ao menos R$ 2 bilhões com o governo\n  · 25 min — Estadão: Reunião na Fazenda sobre BRB nesta terça terá presença de Galípolo, presidentes da Caixa e do FGC\n  · 19 min — UOL: Reunião na Fazenda sobre BRB nesta terça terá presença de Galípolo, presidentes da Caixa e do FGC\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 7.9 / 13.7 (n=54)\n  · Estadão: 17.4 / 26.8 (n=70)\n  · Folha: 4.6 / 6.2 (n=209)\n  · G1: 3.9 / 7.0 (n=38)\n  · O Globo: 7.9 / 12.1 (n=344)\n  · PlatôBR: 0.6 / 1.4 (n=9)\n  · Poder360: 1.6 / 2.5 (n=110)\n  · SBT News: 2.6 / 4.0 (n=87)\n  · UOL: 4.3 / 11.7 (n=518)\n  · Valor: 5.2 / 8.5 (n=272)\n  · Veja: 2.5 / 7.9 (n=179)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
 }
