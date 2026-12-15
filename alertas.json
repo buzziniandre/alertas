@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 14:57",
+"atualizado": "15/12 14:59",
 "alertas": [
+{
+"id": 1046,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Ruas afirma que vai implementar teto de gastos no Rio a partir de 2027",
+"link": "https://valor.globo.com/politica/noticia/2026/12/15/ruas-afirma-que-vai-implementar-teto-de-gastos-no-rio-a-partir-de-2027.ghtml",
+"sub": "O governador eleito do Rio, Douglas Ruas, disse nesta terça-feira (15) que pretende implantar os mecanismos necessários para que o Estado tenha um teto de gastos, de modo que as despesas não cresçam acima da receita. Segundo ele, o maior erro cometido pelas administrações anteriores foi o de permiti",
+"hora": "15/12 14:56",
+"p": 1797357408,
+"outros": []
+},
 {
 "id": 1028,
 "nota": 7,
