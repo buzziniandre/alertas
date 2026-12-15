@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 18:09",
+"atualizado": "15/12 18:11",
 "alertas": [
+{
+"id": 1087,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Senado pode votar PEC do fim da reeleição nesta terça-feira",
+"link": "https://veja.abril.com.br/brasil/senado-pode-votar-pec-do-fim-da-reeleicao-nesta-terca-feira/",
+"sub": "Se o texto for aprovado pelos senadores, a matéria vai para a Câmara dos Deputados",
+"hora": "15/12 18:10",
+"p": 1797369019,
+"outros": []
+},
 {
 "id": 1086,
 "nota": 7,
