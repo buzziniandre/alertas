@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 18:49",
+"atualizado": "15/12 18:55",
 "alertas": [
+{
+"id": 1093,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Alcolumbre quer votar fim da reeleição ainda nesta semana",
+"link": "https://www.poder360.com.br/poder-congresso/alcolumbre-quer-votar-fim-da-reeleicao-ainda-nesta-semana/",
+"sub": "MDB pediu inclusão da PEC na pauta; texto já passou pela CCJ e afeta presidentes, governadores e prefeitos",
+"hora": "15/12 18:54",
+"p": 1797371679,
+"outros": []
+},
 {
 "id": 1092,
 "nota": 8,
@@ -108,6 +119,16 @@
 "f": "CBN",
 "t": "Casa Branca divulga carta do G20 sem assinatura do Brasil",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/15/casa-branca-divulga-carta-do-g20-sem-assinatura-do-brasil.ghtml"
+},
+{
+"f": "SBT News",
+"t": "Brasil recusou declaração do G20 por omissão sobre clima, dizem fontes",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/brasil-recusou-declaracao-do-g20-por-omissao-sobre-clima-dizem-fontes"
+},
+{
+"f": "G1",
+"t": "Trump discursa após encerramento da cúpula do G20; ASSISTA",
+"l": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml"
 }
 ]
 },
