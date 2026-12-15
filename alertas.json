@@ -1,6 +1,16 @@
 {
-"atualizado": "15/12 02:06",
+"atualizado": "15/12 03:33",
 "alertas": [
+{
+"id": 981,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Lula avança em negociação com 'Centrão à direita', e convite ao Republicanos esbarra em 'fator Tarcísio'",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/15/lula-avanca-em-negociacao-com-centrao-a-direita-e-convite-ao-republicanos-esbarra-em-fator-tarcisio.ghtml",
+"sub": "Diante de resistências e atritos entre aliados, o presidente Luiz Inácio Lula da Silva (PT) tenta fechar uma negociação para atrair nomes do Centrão mais ligados à direita. A ideia é reservar espaço na Esplanada e garantir uma base mais alinhada ao longo do próximo mandato. Ao buscar uma aliança mai",
+"hora": "15/12 03:30",
+"outros": []
+},
 {
 "id": 980,
 "nota": 7,
