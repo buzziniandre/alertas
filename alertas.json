@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 09:38",
+"atualizado": "15/12 09:49",
 "alertas": [
+{
+"id": 1004,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Lula conversará com Silveira sobre seu destino no governo federal",
+"link": "https://www.cnnbrasil.com.br/blogs/gustavo-uribe/politica/lula-conversara-com-silveira-sobre-seu-destino-no-governo-federal/",
+"sub": "Lula conversará com Alexandre Silveira sobre seu futuro no governo, sinalizando mudanças na equipe ministerial.",
+"hora": "15/12 09:49",
+"p": 1797338996,
+"outros": []
+},
 {
 "id": 1003,
 "nota": 7,
@@ -26,6 +37,11 @@
 "f": "O Globo",
 "t": "PF adiou operação à espera da volta de Ibaneis, que está em fazenda no Piauí",
 "l": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/pf-adiou-operacao-a-espera-da-volta-de-ibaneis-que-esta-em-fazenda-no-piaui.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "PF aponta que Ibaneis conduziu tratativa com Vorcaro e interferiu no BRB",
+"l": "https://www.metropoles.com/colunas/manoela-alcantara/pf-aponta-que-ibaneis-conduziu-tratativa-com-vorcaro-e-interferiu-no-brb"
 }
 ]
 },
