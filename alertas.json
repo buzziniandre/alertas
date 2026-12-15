@@ -1,6 +1,16 @@
 {
-"atualizado": "15/12 03:42",
+"atualizado": "15/12 04:01",
 "alertas": [
+{
+"id": 982,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Lula liberou R$ 124 milhões em emendas para bolsonaristas votarem ajuste",
+"link": "https://www.metropoles.com/colunas/andreza-matais/lula-liberou-r-124-milhoes-em-emendas-para-bolsonaristas-votarem-ajuste",
+"sub": "PL dos bolsonaristas foi o partido com mais emendas empenhadas na semana passada; governo aumentou ritmo dos empenhos em 77%",
+"hora": "15/12 04:00",
+"outros": []
+},
 {
 "id": 981,
 "nota": 8,
@@ -132,6 +142,11 @@
 "f": "Poder360",
 "t": "Em voto, Gilmar diz que fim da 6 X 1 “não comporta solução linear”",
 "l": "https://www.poder360.com.br/poder-justica/em-voto-gilmar-diz-que-fim-da-6-x-1-nao-comporta-solucao-linear/"
+},
+{
+"f": "CNN Brasil",
+"t": "STF conclui hoje análise da 5x2 a um dia da transição para nova jornada",
+"l": "https://www.cnnbrasil.com.br/politica/stf-conclui-hoje-analise-da-5x2-a-um-dia-da-transicao-para-nova-jornada/"
 }
 ]
 },
