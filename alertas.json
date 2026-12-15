@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 13:00",
+"atualizado": "15/12 13:07",
 "alertas": [
+{
+"id": 1032,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Câmara deve votar mudança que facilita aumento do Fundo Partidário",
+"link": "https://www.poder360.com.br/poder-congresso/camara-deve-votar-mudanca-que-facilita-aumento-do-fundo-partidario/",
+"sub": "Proposta transfere recursos do Orçamento da Justiça Eleitoral para o do Executivo; autor do texto nega intenção de ampliar repasses",
+"hora": "15/12 13:06",
+"p": 1797350796,
+"outros": []
+},
 {
 "id": 1030,
 "nota": 7,
