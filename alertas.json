@@ -1,5 +1,5 @@
 {
-"atualizado": "15/12 05:07",
+"atualizado": "15/12 05:21",
 "alertas": [
 {
 "id": 984,
@@ -49,6 +49,16 @@
 "link": "https://valor.globo.com/financas/noticia/2026/12/15/bancos-e-fintechs-divergem-sobre-portabilidade-de-beneficiario-do-inss.ghtml",
 "sub": "A Comissão Mista que analisa a Medida Provisória (MP) 1.393, com mudanças nas regras do Desenrola, deve votar o texto nesta terça-feira, com uma emenda que altera normas de portabilidade de benefícios do INSS. Em julho de 2027 entraria em vigor uma norma que permitiria a portabilidade dos benefícios",
 "hora": "15/12 05:00",
+"outros": []
+},
+{
+"id": 989,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "CMO eleva em mais R$ 15,1 bilhões previsão de receita para 2027",
+"link": "https://www.poder360.com.br/poder-congresso/cmo-eleva-em-mais-r-151-bilhoes-previsao-de-receita-para-2027/",
+"sub": "Taxação de empresas de tecnologia deve render R$ 7 bilhões no ano que vem",
+"hora": "15/12 04:32",
 "outros": []
 },
 {
