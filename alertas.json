@@ -1,6 +1,28 @@
 {
-"atualizado": "15/12 13:57",
+"atualizado": "15/12 14:09",
 "alertas": [
+{
+"id": 1039,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Aliados avaliam que Marcos Pereira rejeitará convite de Lula a ministério",
+"link": "https://www.cnnbrasil.com.br/politica/aliados-avaliam-que-marcos-pereira-rejeitara-convite-de-lula-a-ministerio/",
+"sub": "Aliados avaliam recusa de Marcos Pereira ao convite de Lula, alterando o desenho da Esplanada e a articulação política.",
+"hora": "15/12 14:09",
+"p": 1797354549,
+"outros": []
+},
+{
+"id": 1040,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Em reação a Trump, Brasil, México e Canadá anunciam parceria comercial",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/lula-carney-e-sheinbaum-se-reunem-e-defendem-ambiente-comercial-justo",
+"sub": "Manchete atualizada (antes: “Lula, Carney e Sheinbaum se reúnem e defendem \"ambiente comercial justo\"”). Líderes lançaram marco de cooperação que abrange minerais críticos, segurança alimentar, mudanças climáticas e combate ao crime organizado",
+"hora": "15/12 14:09",
+"p": 1797354549,
+"outros": []
+},
 {
 "id": 1038,
 "nota": 7,
@@ -10,7 +32,13 @@
 "sub": "O governador de São Paulo, Tarcísio de Freitas (Republicanos), em coletiva de imprensa no Palácio dos Bandeirantes em 16/12/2025. Paulo Guereta/GESP O governador de São Paulo, Tarcísio de Freitas (Republicanos), afirmou nesta terça-feira (15) que é \"absolutamente contra\" a possibilidade de o preside",
 "hora": "15/12 13:55",
 "p": 1797353747,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Tarcísio diz ser 'absolutamente contra' seu partido assumir cargo no governo Lula",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/tarcisio-diz-ser-absolutamente-contra-seu-partido-assumir-cargo-no-governo-lula.shtml"
+}
+]
 },
 {
 "id": 1037,
