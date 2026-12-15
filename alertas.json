@@ -1,6 +1,26 @@
 {
-"atualizado": "14/12 22:28",
+"atualizado": "14/12 22:34",
 "alertas": [
+{
+"id": 974,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Federalização é descartada e situação do BRB se complica",
+"link": "https://valor.globo.com/financas/noticia/2026/12/14/caminho-para-brb-nao-e-aquisicao-pela-caixa-diz-durigan.ghtml",
+"sub": "Manchete atualizada (antes: “Caminho para o Banco de Brasília não é aquisição pela Caixa, diz Durigan”).",
+"hora": "14/12 22:34",
+"outros": []
+},
+{
+"id": 975,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Com voto de Gilmar, STF tem 4 a 0 para manter início da 5x2 na 4ª (16/12)",
+"link": "https://www.metropoles.com/brasil/com-voto-de-gilmar-stf-tem-4-a-0-para-manter-inicio-da-5x2-na-4a-16-12",
+"sub": "Voto de Gilmar consolida maioria para início da escala 5x2, com impacto relevante em custos de trabalho e inflação.",
+"hora": "14/12 22:34",
+"outros": []
+},
 {
 "id": 972,
 "nota": 8,
