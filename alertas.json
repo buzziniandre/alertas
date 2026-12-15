@@ -1,6 +1,28 @@
 {
-"atualizado": "15/12 20:32",
+"atualizado": "15/12 20:50",
 "alertas": [
+{
+"id": 1099,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Com prorrogação do Gás do Povo, Câmara aprova texto-base de MP que cria o Desenrola Brasil 3.0",
+"link": "https://g1.globo.com/politica/noticia/2026/12/15/com-prorrogacao-do-gas-do-povo-camara-aprova-mp-que-cria-o-desenrola-brasil-30.ghtml",
+"sub": "Desenrola Divulgação A Câmara dos Deputados aprovou nesta terça-feira (15) o texto-base da medida provisória que cria o programa Desenrola Brasil 3.0. Os parlamentares ainda analisam os chamados destaques, trechos específicos do texto que podem ser alterados. 🔎O Desenrola 3.0 é voltado para dívidas",
+"hora": "15/12 20:44",
+"p": 1797378286,
+"outros": [
+{
+"f": "O Globo",
+"t": "Câmara aprova MP do novo Desenrola e texto vai ao Senado",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/camara-aprova-mp-do-novo-desenrola-e-texto-vai-ao-senado.ghtml"
+},
+{
+"f": "UOL",
+"t": "Câmara aprova texto-base do Desenrola 3.0, que limpa o nome de endividados",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/15/camara-aprova-desenrola-30-perdao-dividas.ghtm"
+}
+]
+},
 {
 "id": 1098,
 "nota": 7,
@@ -10,7 +32,23 @@
 "sub": "O Senado aprovou nesta terça-feira (15) um projeto que torna permanentes os incentivos fiscais à indústria da reciclagem e amplia a dedução do Imposto de Renda para empresas.",
 "hora": "15/12 20:30",
 "p": 1797377419,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Senado aprova projeto que torna permanentes incentivos fiscais à indústria da reciclagem",
+"l": "https://oglobo.globo.com/brasil/noticia/2026/12/15/senado-aprova-projeto-que-torna-permanentes-incentivos-fiscais-a-industria-da-reciclagem.ghtml"
+},
+{
+"f": "Valor",
+"t": "Câmara amplia benefícios tributários à reciclagem e antecipa recursos do Fundo Social para saúde e educação",
+"l": "https://valor.globo.com/politica/noticia/2026/12/15/cmara-amplia-benefcios-tributrios-reciclagem-e-antecipa-recursos-do-fundo-social-para-sade-e-educao.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Câmara aprova PLP da reciclagem com R$ 1,54 bi em “jabutis”",
+"l": "https://www.poder360.com.br/poder-congresso/camara-aprova-plp-da-reciclagem-com-r-154-bi-em-jabutis/"
+}
+]
 },
 {
 "id": 1097,
@@ -37,6 +75,16 @@
 "f": "UOL",
 "t": "Presidente mexicana Sheinbaum diz que pacto com Canadá e Brasil não pretende se opor aos EUA",
 "l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/15/presidente-mexicana-sheinbaum-diz-que-pacto-com-canada-e-brasil-nao-pretende-se-opor-aos-eua.htm"
+},
+{
+"f": "UOL",
+"t": "Senado amplia formas de retaliação a países que adotarem medidas contra o Brasil",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/senado-amplia-formas-de-retaliacao-a-paises-que-adotarem-medidas-contra-o-brasil.ghtm"
+},
+{
+"f": "UOL",
+"t": "Após acordo, Trump diz não precisar de México e Canadá, mas não cita Brasil",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/15/apos-acordo-trump-diz-nao-precisar-de-mexico-e-canada-mas-nao-cita-brasil.ghtm"
 }
 ]
 },
@@ -260,8 +308,13 @@
 "l": "https://sbtnews.sbt.com.br/noticia/politica/brasil-critica-conducao-do-g20-pelos-eua-e-rejeita-declaracao-final"
 },
 {
+"f": "CBN",
+"t": "Brasil não assina a declaração do G20 pela Casa Branca",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/15/brasil-nao-assina-a-declaracao-do-g20-pela-casa-branca.ghtml"
+},
+{
 "f": "G1",
-"t": "DAQUI A POUCO: Lula faz balanço sobre o G20",
+"t": "Lula faz balanço sobre o G20; ASSISTA",
 "l": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml"
 }
 ]
@@ -379,6 +432,16 @@
 "f": "CNN Brasil",
 "t": "Gonet avalia denúncia unificada contra Vorcaro em 2027",
 "l": "https://www.cnnbrasil.com.br/blogs/luisa-martins/politica/gonet-avalia-denuncia-unificada-contra-vorcaro-em-2027/"
+},
+{
+"f": "CNN Brasil",
+"t": "Mendonça pede parecer da PGR sobre R$ 2,2 bi disputados por Master e BRB",
+"l": "https://www.cnnbrasil.com.br/politica/mendonca-pede-parecer-da-pgr-sobre-r-22-bi-disputados-por-master-e-brb/"
+},
+{
+"f": "Poder360",
+"t": "Veja fotos e vídeo de busca e apreensão contra Ibaneis",
+"l": "https://www.poder360.com.br/poder-justica/veja-fotos-e-video-de-busca-e-apreensao-contra-ibaneis/"
 }
 ]
 },
