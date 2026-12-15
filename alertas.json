@@ -1,6 +1,28 @@
 {
-"atualizado": "15/12 12:24",
+"atualizado": "15/12 12:36",
 "alertas": [
+{
+"id": 1023,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Tesouro honra em novembro R$ 972,3 milhões em dívidas garantidas pela União",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/15/tesouro-honra-em-novembro-r-9723-milhes-em-dvidas-garantidas-pela-unio.ghtml",
+"sub": "O governo federal honrou R$ 972,27 milhões em garantias de empréstimos contratados por Estados e municípios em novembro, mas que não foram pagos. Os números foram divulgados nesta terça-feira (15) pela Secretaria do Tesouro Nacional no Relatório Mensal de Garantias Honradas pela União (RMGH) referen",
+"hora": "15/12 12:28",
+"p": 1797348522,
+"outros": []
+},
+{
+"id": 1022,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "'Absolutamente contra o Republicanos assumir ministério no governo federal', diz Tarcísio",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/15/absolutamente-contra-o-republicanos-assumir-ministerio-no-governo-federal-diz-tarcisio.ghtml",
+"sub": "O governador de São Paulo, Tarcísio de Freitas (Republicanos), afirmou nesta terça-feira (15) que é \"absolutamente contra\" o presidente de seu partido, Marcos Pereira, assumir qualquer cargo no governo federal. Como mostrou o GLOBO, o presidente Lula (PT) convidou o dirigente partidário para ser tit",
+"hora": "15/12 12:23",
+"p": 1797348198,
+"outros": []
+},
 {
 "id": 1021,
 "nota": 7,
@@ -70,6 +92,11 @@
 "f": "Metrópoles",
 "t": "Motta admite não haver \"tempo hábil\" para discutir supersalários este ano",
 "l": "https://www.metropoles.com/brasil/motta-admite-nao-haver-tempo-habil-para-discutir-supersalarios-este-ano"
+},
+{
+"f": "CNN Brasil",
+"t": "Difícil ter tempo hábil para votar neste ano, diz Hugo sobre supersalários",
+"l": "https://www.cnnbrasil.com.br/politica/dificil-ter-tempo-habil-para-votar-neste-ano-diz-hugo-sobre-supersalarios/"
 }
 ]
 },
@@ -364,7 +391,13 @@
 "sub": "A Petrobras recebeu R$ 9,7 bilhões do governo federal como pagamento por novos repasses dos programas de ajuda financeira para óleo diesel e gasolina.",
 "hora": "15/12 08:33",
 "p": 1797334407,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Os números da atuação do STF no caso Master: 123 atos judiciais e 41 audiências",
+"l": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/os-numeros-da-atuacao-do-stf-no-caso-master-123-atos-judiciais-e-41-audiencias.ghtml"
+}
+]
 },
 {
 "id": 998,
@@ -504,6 +537,11 @@
 "f": "O Globo",
 "t": "Brasil, Canadá e México articulam aliança comercial e de segurança em meio a tensões com Trump, diz agência",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/15/brasil-canada-e-mexico-articulam-alianca-comercial-e-de-seguranca-em-meio-a-tensoes-com-trump-diz-agencia.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Alvos do tarifaço de Trump, Brasil e Canadá abrem negociação comercial e selam parceria com México",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/alvos-do-tarifaco-de-trump-brasil-e-canada-abrem-negociacao-comercial-e-selam-parceria-com-mexico.ghtml"
 }
 ]
 },
@@ -543,6 +581,11 @@
 "f": "Valor",
 "t": "Jornada caiu para 42 horas: veja o cálculo da hora extra",
 "l": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/15/jornada-caiu-para-42-horas-veja-o-calculo-da-hora-extra-1.ghtml"
+},
+{
+"f": "Folha",
+"t": "Presidente da CNI se queixa de mudança para 5x2 no Natal e sugere motivação política no STF",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/presidente-da-cni-se-queixa-de-mudanca-para-5x2-no-natal-e-sugere-motivacao-politica-no-stf.shtml"
 }
 ]
 },
