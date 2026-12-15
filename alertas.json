@@ -1,6 +1,16 @@
 {
-"atualizado": "15/12 05:51",
+"atualizado": "15/12 06:02",
 "alertas": [
+{
+"id": 991,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Benefício a bancos pode reduzir em R$ 15 bi pagamento de impostos",
+"link": "https://www.poder360.com.br/poder-economia/beneficio-a-bancos-pode-reduzir-em-r-15-bi-pagamento-de-impostos/",
+"sub": "Medidas fiscais aprovadas no Congresso terão ganho reduzido com aumento na dedução de créditos tributários por calote em dívida",
+"hora": "15/12 06:00",
+"outros": []
+},
 {
 "id": 990,
 "nota": 7,
@@ -9,7 +19,13 @@
 "link": "https://www.metropoles.com/brasil/ajuste-fiscal-governo-enviara-projeto-de-lei-para-combater-supersalarios",
 "sub": "Governo enviará projeto de lei para combater supersalários, com impacto fiscal relevante para o ajuste.",
 "hora": "15/12 05:51",
-"outros": []
+"outros": [
+{
+"f": "PlatôBR",
+"t": "'Sem punição, farra dos supersalários vai continuar', diz ex-relator",
+"l": "https://platobr.com.br/sem-punicao-farra-dos-supersalarios-vai-continuar-diz-ex-relator"
+}
+]
 },
 {
 "id": 984,
