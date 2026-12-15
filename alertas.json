@@ -1,5 +1,5 @@
 {
-"atualizado": "15/12 16:19",
+"atualizado": "15/12 16:22",
 "alertas": [
 {
 "id": 1065,
@@ -32,6 +32,23 @@
 "sub": "Manchete atualizada (antes: “Julgamento no STF sobre prazo para implementação da escala 5x2 termina nesta terça-feira; placar é de 3x0 por início na quarta”). Fachada do Supremo Tribunal Federal (STF) Fellipe Sampaio/STF O Supremo Tribunal Federal (STF) formou maioria para manter as decisões do mini",
 "hora": "15/12 16:19",
 "p": 1797362385,
+"outros": [
+{
+"f": "UOL",
+"t": "STF forma maioria e escala 5x2 começa nesta quarta (16); veja o que muda",
+"l": "https://economiareal.uol.com.br/noticia/economia/stf-forma-maioria-e-escala-5x2-comeca-nesta-quarta-16-veja-o-que-muda-2340"
+}
+]
+},
+{
+"id": 1067,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Motta sinaliza a aliados que pode votar elevação do teto do Simples",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/15/motta-sinaliza-a-aliados-que-pode-votar-elevacao-do-teto-do-simples.ghtml",
+"sub": "O presidente da Câmara, Hugo Motta (Republicanos-PB), sinalizou a líderes aliados que deve pautar o projeto de lei complementar que eleva o teto do Simples, o sistema tributário das micro e pequenas empresas. A equipe econômica tenta evitar que isso aconteça por temer uma perda de receitas de grande",
+"hora": "15/12 16:15",
+"p": 1797362156,
 "outros": []
 },
 {
