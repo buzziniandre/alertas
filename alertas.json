@@ -1,5 +1,5 @@
 {
-"atualizado": "15/12 16:22",
+"atualizado": "15/12 16:24",
 "alertas": [
 {
 "id": 1065,
@@ -39,6 +39,17 @@
 "l": "https://economiareal.uol.com.br/noticia/economia/stf-forma-maioria-e-escala-5x2-comeca-nesta-quarta-16-veja-o-que-muda-2340"
 }
 ]
+},
+{
+"id": 1068,
+"nota": 8,
+"fonte": "SBT News",
+"titulo": "STF forma maioria para manter calendário do fim da 6x1",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/stf-forma-maioria-para-manter-calendario-do-fim-da-6x1",
+"sub": "Resultado assegura início da transição para a escala 5x2 e redução da jornada semanal para 42 horas a partir de quarta-feira (16)",
+"hora": "15/12 16:19",
+"p": 1797362356,
+"outros": []
 },
 {
 "id": 1067,
