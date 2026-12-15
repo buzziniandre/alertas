@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 19:00",
+"atualizado": "15/12 19:39",
 "alertas": [
+{
+"id": 1095,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Início da reforma tributária pode ficar para abril de 2027",
+"link": "https://www.poder360.com.br/poder-economia/inicio-da-reforma-tributaria-pode-ficar-para-abril-de-2027/",
+"sub": "Advogado tributarista Heleno Torres defende aprovação de PEC ou decisão do STF para mudar início da cobrança da CBS",
+"hora": "15/12 19:38",
+"p": 1797374326,
+"outros": []
+},
 {
 "id": 1094,
 "nota": 8,
@@ -38,7 +49,13 @@
 "sub": "Estimativa de rombo de R$ 30 bi no BRB sinaliza risco fiscal e necessidade de aporte da União.",
 "hora": "15/12 18:49",
 "p": 1797371341,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Master: 920 prêmios de loteria podem ter ocultado movimentação de dinheiro",
+"l": "https://www.metropoles.com/colunas/grande-angular/master-920-premios-de-loteria-podem-ter-ocultado-movimentacao-de-dinheiro"
+}
+]
 },
 {
 "id": 1091,
@@ -143,9 +160,49 @@
 "l": "https://sbtnews.sbt.com.br/noticia/mundo/brasil-recusou-declaracao-do-g20-por-omissao-sobre-clima-dizem-fontes"
 },
 {
+"f": "Folha",
+"t": "Lero-lero no G20",
+"l": "https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/lero-lero-no-g20.shtml"
+},
+{
+"f": "Veja",
+"t": "Brasil não assina declaração final do G20 divulgada pelos EUA de Donald Trump",
+"l": "https://veja.abril.com.br/mundo/brasil-nao-assina-declaracao-final-do-g20-divulgada-pelos-eua-de-donald-trump/"
+},
+{
+"f": "UOL",
+"t": "Brasil não assina declaração do G20 (comunicado)",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/15/brasil-nao-assina-declaracao-do-g20-comunicado.htm"
+},
+{
 "f": "G1",
-"t": "Trump discursa após encerramento da cúpula do G20; ASSISTA",
+"t": "G20: Trump exalta seu próprio governo e defende tarifaço após cúpula de líderes nos EUA",
 "l": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml"
+},
+{
+"f": "G1",
+"t": "Brasil não assina declaração do G20 divulgada pelos EUA e diz que governo Trump omitiu temas",
+"l": "https://g1.globo.com/mundo/noticia/2026/12/15/brasil-nao-aparece-em-declaracao-do-g20.ghtml"
+},
+{
+"f": "Veja",
+"t": "Governo Lula explica por que não assinou declaração do G20 divulgada pelos EUA",
+"l": "https://veja.abril.com.br/mundo/governo-lula-explica-por-que-nao-assinou-declaracao-do-g20-divulgada-pelos-eua/"
+},
+{
+"f": "Valor",
+"t": "Itamaraty diz não reconhecer declaração do G20, porque esbarra 'em pontos com os quais não era possível concordar’",
+"l": "https://valor.globo.com/mundo/noticia/2026/12/15/itamaraty-diz-nao-reconhecer-declaracao-do-g20-pois-esbarra-em-pontos-com-os-quais-nao-era-possivel-concordar.ghtml"
+},
+{
+"f": "PlatôBR",
+"t": "Os motivos que levaram o Brasil a não assinar a declaração do G20",
+"l": "https://platobr.com.br/os-motivos-que-levaram-o-brasil-a-nao-assinar-a-declaracao-do-g20"
+},
+{
+"f": "UOL",
+"t": "Brasil não reconhece documento divulgado pela presidência do G20 como declaração dos líderes",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/15/brasil-nao-reconhece-documento-divulgado-pela-presidencia-do-g20-como-declaracao-dos-lideres.htm"
 }
 ]
 },
@@ -158,7 +215,13 @@
 "sub": "ma mudança aprovada pelo Congresso Nacional no pacote de ajuste fiscal poderá eliminar 300 mil vagas gratuitas em cursos de curta duração do Serviço Nacional de Aprendizagem Industrial (Senai) a part...",
 "hora": "15/12 17:48",
 "p": 1797367713,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "CNI manda carta a Lula com pedido de veto sobre recursos do Sistema S",
+"l": "https://www.cnnbrasil.com.br/blogs/daniel-rittner/politica/cni-manda-carta-a-lula-com-pedido-de-veto-sobre-recursos-do-sistema-s/"
+}
+]
 },
 {
 "id": 1081,
@@ -306,6 +369,11 @@
 "f": "Metrópoles",
 "t": "Escala 5x2 passa a valer a partir desta quarta-feira (16). Entenda mudanças",
 "l": "https://www.metropoles.com/brasil/escala-5x2-passa-a-valer-a-partir-desta-quarta-feira-16-entenda-mudancas"
+},
+{
+"f": "UOL",
+"t": "Escala 5x2 começa nesta quarta (16) para todos os trabalhadores após confirmação do STF",
+"l": "https://tnonline.uol.com.br/noticias/cotidiano/escala-5x2-comeca-nesta-quarta-16-para-todos-os-trabalhadores-apos-confirmacao-do-stf-1182465"
 }
 ]
 },
