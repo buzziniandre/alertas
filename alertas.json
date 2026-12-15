@@ -1,6 +1,16 @@
 {
-"atualizado": "14/12 21:03",
+"atualizado": "14/12 21:25",
 "alertas": [
+{
+"id": 968,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Orçamento 2027: Governo propõe reduzir verbas de Pé-de-Meia, Farmácia Popular e custeio após PEC",
+"link": "https://www.estadao.com.br/economia/orcamento-2027-governo-propoe-reduzir-verbas-de-pe-de-meia-farmacia-popular-e-custeio-apos-pec/",
+"sub": "Governo propõe cortes em programas sociais para viabilizar Orçamento 2027, sinalizando esforço fiscal concreto.",
+"hora": "14/12 21:15",
+"outros": []
+},
 {
 "id": 967,
 "nota": 7,
@@ -19,7 +29,13 @@
 "link": "https://www1.folha.uol.com.br/poder/2026/12/agu-pede-a-fachin-que-afastamento-de-andrei-da-pf-seja-julgado-pelo-plenario-do-stf.shtml",
 "sub": "A AGU (Advocacia-Geral da União) pediu nesta segunda-feira (14) ao presidente do STF (Supremo Tribunal Federal), Edson Fachin , que o afastamento do diretor-geral da Polícia Federal , Andrei Rodrigues , e do diretor de Inteligência, Leandro Almada, seja julgado pelo plenário da corte, e não pela Seg",
 "hora": "14/12 20:53",
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "AGU pede que STF julgue afastamento de chefe da PF no plenário",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/agu-pede-que-stf-julgue-afastamento-de-chefe-da-pf-no-plenario"
+}
+]
 },
 {
 "id": 965,
@@ -75,7 +91,13 @@
 "link": "https://www.cnnbrasil.com.br/politica/alckmin-reune-hugo-e-alcolumbre-para-discutir-projeto-sobre-supersalarios/",
 "sub": "Alckmin negocia projeto contra supersalários com líderes do Congresso, gerando impacto fiscal relevante",
 "hora": "14/12 19:50",
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Alckmin fará consultas antes do envio de projeto de supersalários prometido por Lula, diz líder do governo",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/14/alckmin-fara-consultas-antes-do-envio-de-projeto-de-supersalarios-prometido-por-lula-diz-lider-do-governo.ghtml"
+}
+]
 },
 {
 "id": 960,
@@ -225,6 +247,11 @@
 "f": "Metrópoles",
 "t": "Trabuco acompanha negociação do Ministério da Fazenda com GDF sobre BRB",
 "l": "https://www.metropoles.com/colunas/grande-angular/trabuco-acompanha-negociacao-do-ministerio-da-fazenda-com-gdf-sobre-brb"
+},
+{
+"f": "Metrópoles",
+"t": "Celina volta a se reunir com Durigan nesta 3ª para discutir futuro do BRB",
+"l": "https://www.metropoles.com/distrito-federal/celina-volta-a-se-reunir-com-durigan-nesta-3a-para-discutir-futuro-do-brb"
 }
 ]
 },
