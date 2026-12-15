@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 16:37",
+"atualizado": "15/12 16:48",
 "alertas": [
+{
+"id": 1072,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Os novos nomes cotados para a equipe de Trabuco para Fazenda",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/15/os-novos-nomes-cotados-para-a-equipe-de-trabuco-para-fazenda.ghtml",
+"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, ainda não concluiu a formação de sua equipe e avalia nomes para compor o primeiro escalão da pasta. Entre as possibilidades estão o atual ministro dos Transportes, George Santoro, o economista do FGV Ibre Bruno Borges e a permanência do atual secret",
+"hora": "15/12 16:39",
+"p": 1797363546,
+"outros": []
+},
 {
 "id": 1071,
 "nota": 7,
@@ -10,7 +21,23 @@
 "sub": "Manchete atualizada (antes: “Maioria no STF acompanha Dino em decisão sobre fim da escala 6x1”). Seis dos dez ministros do Supremo Tribunal Federal (STF) seguiram o voto do ministro Flávio Dino para que o fim da escala 6x1 já tenha efeitos a partir de amanhã. O julgamento está sendo realizado no Ple",
 "hora": "15/12 16:37",
 "p": 1797363456,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "STF forma maioria para manter início da escala 5x2 na quarta-feira",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/15/stf-forma-maioria-para-manter-inicio-da-escala-5x2-na-quarta-feira.htm"
+},
+{
+"f": "Veja",
+"t": "Maioria no STF mantém início da transição do fim da escala 6×1 nesta quarta",
+"l": "https://veja.abril.com.br/brasil/maioria-no-stf-mantem-inicio-da-transicao-do-fim-da-escala-6x1-nesta-quarta/"
+},
+{
+"f": "Folha",
+"t": "CUT se prepara para ir à Justiça contra empresas que não adotarem fim da escala 6x1",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/cut-se-prepara-para-ir-a-justica-contra-empresas-que-nao-adotarem-fim-da-escala-6x1.shtml"
+}
+]
 },
 {
 "id": 1070,
@@ -257,6 +284,11 @@
 "f": "Estadão",
 "t": "MP do Desenrola é aprovada na Comissão Mista e entra na pauta da Câmara desta terça-feira",
 "l": "https://www.estadao.com.br/economia/mp-do-desenrola-e-aprovada-na-comissao-mista-e-entra-na-pauta-da-camara-desta-terca-feira/"
+},
+{
+"f": "G1",
+"t": "Comissão do Congresso aprova medida provisória que cria o Desenrola Brasil 3.0",
+"l": "https://g1.globo.com/politica/noticia/2026/12/15/comissao-do-congresso-aprova-medida-provisoria-que-cria-o-desenrola-brasil-30.ghtml"
 }
 ]
 },
