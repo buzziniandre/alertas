@@ -1,5 +1,5 @@
 {
-"atualizado": "15/12 12:55",
+"atualizado": "15/12 13:00",
 "alertas": [
 {
 "id": 1030,
@@ -10,6 +10,17 @@
 "sub": "Potencial candidato à presidência da República em 2030, Tarcísio de Freitas é contra adesão do partido à base aliada do petista",
 "hora": "15/12 12:54",
 "p": 1797350094,
+"outros": []
+},
+{
+"id": 1031,
+"nota": 8,
+"fonte": "CBN",
+"titulo": "Cúpula econômica e governo do DF se reúnem para discutir crise no BRB",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/15/cupula-economica-e-governo-do-df-se-reunem-para-discutir-crise-no-brb.ghtml",
+"sub": "A governadora do Distrito Federal, Celina Leão (PP) e o ministro da Fazenda, Dario Durigan, se reuniram nesta terça-feira (15) em Brasília para discutir alternativas para solucionar a crise financeira do Banco de Brasília. O encontro aconteceu no Ministério da Fazenda, contou com a participação do p",
+"hora": "15/12 12:54",
+"p": 1797350043,
 "outros": []
 },
 {
