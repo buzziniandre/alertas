@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 12:06",
+"atualizado": "15/12 12:24",
 "alertas": [
+{
+"id": 1021,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Líder do Republicanos na Câmara diz que bancada se sente ‘contemplada’ com eventual ida de Marcos Pereira ao governo Lula",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/15/lider-do-republicanos-na-camara-diz-que-bancada-se-sente-contemplada-com-eventual-ida-de-marcos-pereira-ao-governo-lula.ghtml",
+"sub": "O líder do Republicanos na Câmara, Augusto Coutinho (PE), afirmou nesta terça-feira que a bancada do partido se sente “totalmente contemplada” com a possibilidade de o presidente da sigla, Marcos Pereira (SP), assumir o Ministério de Portos e Aeroportos no quarto mandato do presidente Luiz Inácio Lu",
+"hora": "15/12 12:16",
+"p": 1797347804,
+"outros": []
+},
 {
 "id": 1019,
 "nota": 7,
@@ -10,6 +21,23 @@
 "sub": "O presidente da Câmara dos Deputados , Hugo Motta ( Republicanos -PB), indicou que a proposta do governo de Luiz Inácio Lula da Silva (PT) que limita os supersalários não deve ser votada neste ano. Leia mais (12/15/2026 - 12h02)",
 "hora": "15/12 12:02",
 "p": 1797346920,
+"outros": [
+{
+"f": "Valor",
+"t": "Supersalários: Motta diz que governo Lula ainda avalia se enviará projeto ao Congresso",
+"l": "https://valor.globo.com/politica/noticia/2026/12/15/supersalarios-motta-diz-que-governo-lula-ainda-avalia-se-enviara-projeto-ao-congresso.ghtml"
+}
+]
+},
+{
+"id": 1020,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Em missão dada por Lula, Domingos Neto terá de reconstruir pontes com bancada do agro",
+"link": "https://www.estadao.com.br/politica/em-missao-dada-por-lula-domingos-neto-tera-de-reconstruir-pontes-com-bancada-do-agro/",
+"sub": "Domingos Neto assume missão para reconstruir pontes com a bancada do agro, impactando articulação para pautas fiscais no Congresso.",
+"hora": "15/12 12:00",
+"p": 1797346800,
 "outros": []
 },
 {
