@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 10:37",
+"atualizado": "15/12 10:43",
 "alertas": [
+{
+"id": 1014,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Trabuco participa de reunião sobre futuro do BRB de forma remota",
+"link": "https://valor.globo.com/financas/noticia/2026/12/15/trabuco-participa-de-reuniao-sobre-futuro-do-brb-de-forma-remota.ghtml",
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "15/12 10:42",
+"p": 1797342175,
+"outros": []
+},
 {
 "id": 1013,
 "nota": 7,
@@ -559,7 +570,13 @@
 "sub": "Governadora do DF, Celina Leão, em reunião com o ministro da Fazenda, Dario Durigan, na segunda (14) Washington Costa/MF O ministro da Fazenda, Dario Durigan, e a governadora do Distrito Federal, Celina Leão (PP), voltam a se reunir em Brasília na manhã desta terça-feira (15) com um único assunto na",
 "hora": "15/12 00:00",
 "p": 1797303601,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Servidores do BRB fazem manifestação e pedem ajuda do governo federal.",
+"l": "https://www.metropoles.com/colunas/grande-angular/servidores-do-brb-fazem-manifestacao-e-pedem-ajuda-do-governo-federal"
+}
+]
 },
 {
 "id": 977,
