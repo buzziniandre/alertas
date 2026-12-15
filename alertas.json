@@ -1,6 +1,28 @@
 {
-"atualizado": "15/12 16:03",
+"atualizado": "15/12 16:10",
 "alertas": [
+{
+"id": 1063,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Adesão do Republicanos a Lula desmoraliza projeto presidencial de Tarcísio, dizem aliados",
+"link": "https://veja.abril.com.br/brasil/adesao-do-republicanos-a-lula-desmoraliza-projeto-presidencial-de-tarcisio-dizem-aliados/",
+"sub": "Presidente nacional do partido do governador de São Paulo pode ser ministro de Portos e Aeroportos do governo petista",
+"hora": "15/12 16:09",
+"p": 1797361754,
+"outros": []
+},
+{
+"id": 1062,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Ceron é cotado para seguir no cargo de nº 2 da Fazenda, dizem aliados de Trabuco",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/ceron-e-cotado-para-seguir-no-cargo-de-no-2-da-fazenda-dizem-aliados-de-trabuco.shtml",
+"sub": "O nome do secretário-executivo do Ministério da Fazenda , Rogério Ceron, é cotado para seguir no cargo na equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco . Leia mais (12/15/2026 - 16h07)",
+"hora": "15/12 16:07",
+"p": 1797361620,
+"outros": []
+},
 {
 "id": 1061,
 "nota": 7,
