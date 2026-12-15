@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 16:28",
+"atualizado": "15/12 16:35",
 "alertas": [
+{
+"id": 1070,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "STF forma maioria para manter início da escala 5x2 nesta quarta-feira",
+"link": "https://www.estadao.com.br/economia/dino-antecipa-voto-e-propoe-manter-inicio-da-5x2-no-dia-16-com-jornada-de-8h24-durante-transicao/",
+"sub": "Manchete atualizada (antes: “Cármen Lúcia segue Dino e vota para manter início da escala 5x2 nesta quarta-feira; placar está 3x0”).",
+"hora": "15/12 16:35",
+"p": 1797363320,
+"outros": []
+},
 {
 "id": 1069,
 "nota": 7,
@@ -65,6 +76,11 @@
 "f": "Valor",
 "t": "Maioria no STF acompanha Dino em decisão sobre fim da escala 6x1",
 "l": "https://valor.globo.com/legislacao/noticia/2026/12/15/maioria-no-stf-acompanha-dino-em-deciso-sobre-fim-da-escala-6x1.ghtml"
+},
+{
+"f": "G1",
+"t": "Escala 5x2 começa a valer amanhã: veja perguntas e respostas sobre as novas regras",
+"l": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/escala-5x2-duvidas.ghtml"
 }
 ]
 },
@@ -1943,6 +1959,23 @@
 ]
 },
 {
+"id": 929,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Escala 5x2 começa na quarta (16); veja o que muda e o que está em discussão",
+"link": "https://economiareal.uol.com.br/noticia/economia/escala-5x2-comeca-na-quarta-16-veja-o-que-muda-e-o-que-esta-em-discussao-2336",
+"sub": "Jornada cai de 44 para 42 horas e trabalhador ganha segunda folga; Supremo julga até terça (15) as regras de transição questionadas por empresas",
+"hora": "14/12 16:54",
+"p": 1797278040,
+"outros": [
+{
+"f": "CBN",
+"t": "Análise: transição para escala 5x2 gera impasses sobre jornada e pagamento de horas extras",
+"l": "https://cbn.globo.com/politica/entrevista/2026/12/14/analise-transicao-para-escala-5x2-gera-impasses-sobre-jornada-e-pagamento-de-horas-extras.ghtml"
+}
+]
+},
+{
 "id": 947,
 "nota": 7,
 "fonte": "O Globo",
@@ -2137,28 +2170,6 @@
 "hora": "14/12 15:58",
 "p": 1797274716,
 "outros": []
-},
-{
-"id": 929,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Cármen Lúcia segue Dino e vota para manter início da escala 5x2 nesta quarta-feira; placar está 3x0",
-"link": "https://www.estadao.com.br/economia/dino-antecipa-voto-e-propoe-manter-inicio-da-5x2-no-dia-16-com-jornada-de-8h24-durante-transicao/",
-"sub": "Manchete atualizada (antes: “Moraes segue Dino e vota para manter início da 5x2 no dia 16, com jornada de 8h24 durante transição”).",
-"hora": "14/12 15:17",
-"p": 1797272243,
-"outros": [
-{
-"f": "UOL",
-"t": "Escala 5x2 começa na quarta (16); veja o que muda e o que está em discussão",
-"l": "https://economiareal.uol.com.br/noticia/economia/escala-5x2-comeca-na-quarta-16-veja-o-que-muda-e-o-que-esta-em-discussao-2336"
-},
-{
-"f": "CBN",
-"t": "Análise: transição para escala 5x2 gera impasses sobre jornada e pagamento de horas extras",
-"l": "https://cbn.globo.com/politica/entrevista/2026/12/14/analise-transicao-para-escala-5x2-gera-impasses-sobre-jornada-e-pagamento-de-horas-extras.ghtml"
-}
-]
 },
 {
 "id": 928,
