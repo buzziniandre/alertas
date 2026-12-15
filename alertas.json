@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 16:48",
+"atualizado": "15/12 16:57",
 "alertas": [
+{
+"id": 1073,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Escala 5x2 começa amanhã (16) com aval da maioria do STF; veja o que muda",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/escala-5x2-comeca-amanha-16-com-aval-da-maioria-do-stf-veja-o-que-muda",
+"sub": "Primeira etapa garante duas folgas semanais e reduz jornada máxima para 42 horas, sem corte de salário; limite cairá para 40 horas em dezembro de 2027",
+"hora": "15/12 16:55",
+"p": 1797364555,
+"outros": []
+},
 {
 "id": 1072,
 "nota": 8,
@@ -48,7 +59,13 @@
 "sub": "Manchete atualizada (antes: “Cármen Lúcia segue Dino e vota para manter início da escala 5x2 nesta quarta-feira; placar está 3x0”).",
 "hora": "15/12 16:35",
 "p": 1797363320,
-"outros": []
+"outros": [
+{
+"f": "PlatôBR",
+"t": "STF forma maioria e abre caminho para a implementação da escala 5x2",
+"l": "https://platobr.com.br/stf-forma-maioria-e-abre-caminho-para-a-implementacao-da-escala-5x2"
+}
+]
 },
 {
 "id": 1069,
@@ -486,6 +503,11 @@
 "f": "CNN Brasil",
 "t": "Tarcísio diz ser \"absolutamente contra\" Marcos Pereira no governo Lula 4",
 "l": "https://www.cnnbrasil.com.br/politica/tarcisio-diz-ser-absolutamente-contra-marcos-pereira-no-governo-lula-4/"
+},
+{
+"f": "UOL",
+"t": "Tarcísio diz ser 'absolutamente contra' ter Marcos Pereira no governo Lula",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/tarcisio-rejeita-que-presidente-de-seu-partido-seja-ministro-de-lula.ghtm"
 }
 ]
 },
