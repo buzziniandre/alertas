@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 14:59",
+"atualizado": "15/12 15:01",
 "alertas": [
+{
+"id": 1048,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Republicanos apoia Marcos Pereira em ministério, mas dirigente resiste",
+"link": "https://www.poder360.com.br/poder-congresso/republicanos-apoia-marcos-pereira-em-ministerio-mas-dirigente-resiste/",
+"sub": "Bancada defende composição com o Planalto, mas relação com Tarcísio de Freitas dificulta ida a Portos e Aeroportos",
+"hora": "15/12 14:59",
+"p": 1797357568,
+"outros": []
+},
 {
 "id": 1046,
 "nota": 7,
@@ -21,6 +32,17 @@
 "sub": "'Absolutamente contra', disse o governador de São Paulo",
 "hora": "15/12 14:55",
 "p": 1797357357,
+"outros": []
+},
+{
+"id": 1047,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Marcos Pereira deve consultar bancada para debater espaço do Republicanos no governo após Tarcísio criticar composição",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/15/marcos-pereira-deve-consultar-bancada-para-debater-espaco-do-republicanos-no-governo-apos-tarcisio-criticar-composicao.ghtml",
+"sub": "O presidente nacional do Republicanos, Marcos Pereira (SP), deve consultar integrantes da bancada do partido na Câmara após o retorno do presidente Luiz Inácio Lula da Silva (PT) dos Estados Unidos para discutir os próximos passos da legenda, segundo três interlocutores ouvidos pelo GLOBO. As conver",
+"hora": "15/12 14:52",
+"p": 1797357162,
 "outros": []
 },
 {
@@ -325,6 +347,11 @@
 "f": "Valor",
 "t": "Supersalários: Motta diz que governo Lula ainda avalia se enviará projeto ao Congresso",
 "l": "https://valor.globo.com/politica/noticia/2026/12/15/supersalarios-motta-diz-que-governo-lula-ainda-avalia-se-enviara-projeto-ao-congresso.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Governo aguarda retorno de Lula para enviar projeto dos supersalários ao Congresso, e votação deve ficar para 2027",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/governo-aguarda-retorno-de-lula-para-enviar-projeto-dos-supersalarios-ao-congresso-e-votacao-deve-ficar-para-2027.ghtml"
 }
 ]
 },
@@ -502,6 +529,11 @@
 "f": "UOL",
 "t": "Governo retira R$ 2 bi do Pé-de-Meia para criar novo fundo de investimento",
 "l": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/15/governo-retira-r-2-bi-do-pe-de-meia-para-criar-novo-fundo-de-investimento.htm"
+},
+{
+"f": "Estadão",
+"t": "Pé-de-Meia, Farmácia Popular, saúde indígena e PAC: onde o governo propôs reduzir orçamento em 2027",
+"l": "https://www.estadao.com.br/economia/pe-de-meia-farmacia-popular-saude-indigena-e-pac-onde-o-governo-propos-reduzir-orcamento-em-2027/"
 }
 ]
 },
