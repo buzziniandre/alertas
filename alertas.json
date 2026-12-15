@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 20:06",
+"atualizado": "15/12 20:32",
 "alertas": [
+{
+"id": 1098,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Senado amplia dedução do IR e torna permanente incentivo à reciclagem",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/senado-amplia-deducao-do-ir-e-torna-permanente-incentivo-a-reciclagem.ghtm",
+"sub": "O Senado aprovou nesta terça-feira (15) um projeto que torna permanentes os incentivos fiscais à indústria da reciclagem e amplia a dedução do Imposto de Renda para empresas.",
+"hora": "15/12 20:30",
+"p": 1797377419,
+"outros": []
+},
 {
 "id": 1097,
 "nota": 7,
@@ -428,6 +439,16 @@
 "f": "CNN Brasil",
 "t": "5x2 entra em vigor com dúvidas e insegurança jurídica, diz CNI",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/5x2-entra-em-vigor-com-duvidas-e-inseguranca-juridica-diz-cni/"
+},
+{
+"f": "Estadão",
+"t": "Escala 5x2 começa no Brasil com desafios jurídicos, falta de mão de obra e aumento de custos",
+"l": "https://www.estadao.com.br/economia/escala-5x2-comeca-no-brasil-com-desafios-juridicos-falta-de-mao-de-obra-e-aumento-de-custos/"
+},
+{
+"f": "Metrópoles",
+"t": "5x2: após maioria no STF, Fux diverge e vota para adiar início da escala",
+"l": "https://www.metropoles.com/colunas/manoela-alcantara/5x2-apos-maioria-no-stf-fux-diverge-e-vota-para-adiar-inicio-da-escala"
 }
 ]
 },
@@ -440,7 +461,13 @@
 "sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, ainda não concluiu a formação de sua equipe e avalia nomes para compor o primeiro escalão da pasta. Entre as possibilidades estão o atual ministro dos Transportes, George Santoro, o economista do FGV Ibre Bruno Borges e a permanência do atual secret",
 "hora": "15/12 16:39",
 "p": 1797363546,
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "O reverso da fortuna: Trabuco assume Fazenda com confiança do mercado abalada e risco fiscal elevado",
+"l": "https://www.estadao.com.br/economia/fabio-alves/o-reverso-da-fortuna-trabuco-assume-fazenda-com-confianca-do-mercado-abalada-e-risco-fiscal-elevado/"
+}
+]
 },
 {
 "id": 1071,
