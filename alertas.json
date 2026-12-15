@@ -1,5 +1,5 @@
 {
-"atualizado": "15/12 07:14",
+"atualizado": "15/12 08:10",
 "alertas": [
 {
 "id": 995,
@@ -9,7 +9,18 @@
 "link": "https://www.poder360.com.br/poder-governo/governo-cria-grupo-para-propor-contramedidas-a-tarifas-dos-eua/",
 "sub": "Resolução do Comitê Executivo de Gestão da Câmara de Comércio Exterior foi publicada nesta 3ª feira (15.dez) no “Diário Oficial da União”",
 "hora": "15/12 07:12",
-"outros": []
+"outros": [
+{
+"f": "G1",
+"t": "Como Lula negocia com vizinhos de Trump para 'driblar' efeitos do tarifaço dos EUA",
+"l": "https://g1.globo.com/economia/noticia/2026/12/15/como-lula-negocia-com-vizinhos-de-trump-para-driblar-efeitos-do-tarifaco-dos-eua.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Lula critica uso do comércio como arma (bem na cara de Trump)",
+"l": "https://www.metropoles.com/blog-do-noblat/lula-critica-uso-do-comercio-como-arma-bem-na-cara-de-trump"
+}
+]
 },
 {
 "id": 994,
@@ -95,7 +106,13 @@
 "link": "https://valor.globo.com/impresso/noticia/2026/12/15/durigan-descarta-compra-do-brb-pela-caixa.ghtml",
 "sub": "O ministro da Fazenda, Dario Durigan, descartou a possibilidade de a Caixa Econômica Federal comprar o Banco de Brasília (BRB). Ele afirmou que a Caixa concluiu os estudos técnicos e que não haverá federalização. “O caminho não é a aquisição pela Caixa.” Como o Valor noticiou, a Caixa poderia ter de",
 "hora": "15/12 05:00",
-"outros": []
+"outros": [
+{
+"f": "PlatôBR",
+"t": "As derrapadas de Durigan que deram fôlego para Celina nas negociações sobre o futuro do BRB",
+"l": "https://platobr.com.br/as-derrapadas-de-durigan-que-deram-folego-para-celina-nas-negociacoes-sobre-o-futuro-do-brb"
+}
+]
 },
 {
 "id": 986,
@@ -160,6 +177,11 @@
 "f": "CNN Brasil",
 "t": "Lula tenta conter desgaste antes de anunciar novos ministros",
 "l": "https://www.cnnbrasil.com.br/politica/lula-tenta-conter-desgaste-antes-de-anunciar-novos-ministros/"
+},
+{
+"f": "UOL",
+"t": "Lula escala presidentes do centrão para o 4º mandato",
+"l": "https://noticias.uol.com.br/colunas/josias-de-souza/2026/12/15/lula-escala-presidentes-do-centrao-para-o-4-mandato.htm"
 }
 ]
 },
@@ -237,6 +259,11 @@
 "f": "Metrópoles",
 "t": "Master cita bloqueios do STF para não pagar custas em ações de aposentados",
 "l": "https://www.metropoles.com/colunas/manoela-alcantara/master-cita-bloqueios-do-stf-para-nao-pagar-custas-em-acoes-de-aposentados"
+},
+{
+"f": "O Globo",
+"t": "Situação do BRB se deteriora, mas 'não representa risco sistêmico'",
+"l": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/situacao-do-brb-se-deteriora-mas-nao-representa-risco-sistemico.ghtml"
 }
 ]
 },
@@ -1784,16 +1811,6 @@
 "link": "https://veja.abril.com.br/politica/a-cereja-do-bolo-da-onda-de-traicoes-na-disputa-entre-alcolumbre-rogerio-marinho-e-tereza-cristina/",
 "sub": "Frase de Tancredo Neves ilustra cenário de contas infladas e promessas que superam o número de parlamentares na Casa",
 "hora": "13/12 08:43",
-"outros": []
-},
-{
-"id": 871,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "O novo articulador político do governo Lula e o corte de gastos do Judiciário",
-"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-novo-articulador-politico-do-governo-lula-e-o-corte-de-gastos-do-judiciario.ghtml",
-"sub": "Futuro ministro da Secretaria de Relações Institucionais, o deputado federal Isnaldo Bulhões (MDB-AL) ainda não assumiu o posto, mas já tem dito que está disposto a procurar a cúpula do Judiciário para que eles também \"cortem na própria carne\", em meio à desidratação do ajuste fiscal. Matéria exclus",
-"hora": "13/12 08:00",
 "outros": []
 }
 ]
