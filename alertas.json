@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 15:06",
+"atualizado": "15/12 15:15",
 "alertas": [
+{
+"id": 1050,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "PEC da Tarifa Zero custará mais do que governo estimou, diz Ipea",
+"link": "https://www.poder360.com.br/poder-economia/pec-da-tarifa-zero-custara-mais-do-que-governo-estimou-diz-ipea/",
+"sub": "O custo anual do transporte gratuito aos fins de semana deve ser de R$ 13,55 bilhões a R$ 15,49 bilhões, projeta estudo",
+"hora": "15/12 15:14",
+"p": 1797358452,
+"outros": []
+},
 {
 "id": 1049,
 "nota": 7,
