@@ -1,5 +1,5 @@
 {
-"atualizado": "15/12 17:51",
+"atualizado": "15/12 17:53",
 "alertas": [
 {
 "id": 1081,
@@ -10,6 +10,17 @@
 "sub": "O presidente do Senado , Davi Alcolumbre ( União Brasil -AP), indicou que a Casa deve votar, ainda nesta semana, a PEC (proposta de emenda à Constituição) que acaba com a reeleição para cargos do Executivo a partir de 2028 e unifica as eleições municipais e nacionais a partir de 2034, estabelecendo",
 "hora": "15/12 17:48",
 "p": 1797367680,
+"outros": []
+},
+{
+"id": 1082,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Alcolumbre sinaliza votar fim da reeleição nesta semana e cogita sessão na sexta",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/15/alcolumbre-sinaliza-votar-fim-da-reeleicao-nesta-semana-e-cogita-sessao-na-sexta.htm",
+"sub": "O presidente do Senado, Davi Alcolumbre (União-AP), defendeu nesta terça-feira, 15, a votação, ainda nesta semana, do fim da reeleição para presidente da República, governadores e prefeitos. Segundo ele, a intenção é pautar o tema hoje, 15, mas que, se necessário, poderá convocar sessão na sexta-fei",
+"hora": "15/12 17:42",
+"p": 1797367320,
 "outros": []
 },
 {
