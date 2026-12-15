@@ -1,5 +1,5 @@
 {
-"atualizado": "15/12 08:38",
+"atualizado": "15/12 08:47",
 "alertas": [
 {
 "id": 1000,
@@ -41,11 +41,6 @@
 "hora": "15/12 08:16",
 "outros": [
 {
-"f": "UOL",
-"t": "BC defende firmeza e serenidade na condução dos juros para reancorar expectativas de mercado",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/15/bc-defende-firmeza-e-serenidade-na-conducao-dos-juros-para-reancorar-expectativas-de-mercado.htm"
-},
-{
 "f": "Valor",
 "t": "Manhã no mercado: Ata do Copom, julgamento da escala 5x2 e PPI dos EUA devem guiar ativos",
 "l": "https://valor.globo.com/financas/noticia/2026/12/15/manha-no-mercado-ata-do-copom-julgamento-da-escala-5x2-e-ppi-dos-eua-devem-guiar-ativos.ghtml"
@@ -79,6 +74,21 @@
 "f": "Veja",
 "t": "Copom alerta para risco fiscal em meio à desaceleração da economia",
 "l": "https://veja.abril.com.br/economia/copom-reconhece-desaceleracao-da-economia-mas-diz-que-riscos-fiscais-podem-elevar-juro-neutro/"
+},
+{
+"f": "SBT News",
+"t": "BC vê necessidade de juros altos por mais tempo apesar de desaceleração",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/bc-ve-necessidade-de-juros-altos-por-mais-tempo-apesar-de-desaceleracao"
+},
+{
+"f": "UOL",
+"t": "BC aponta atividade em desaceleração, mas defende firmeza na condução dos juros para reancorar expectativas",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/15/bc-defende-firmeza-e-serenidade-na-conducao-dos-juros-para-reancorar-expectativas-de-mercado.htm"
+},
+{
+"f": "Valor",
+"t": "Para BC, inflação pressionada exige política monetária em carácter restritivo",
+"l": "https://valor.globo.com/financas/noticia/2026/12/15/para-bc-inflacao-pressionada-exige-politica-monetaria-em-caracter-restritivo.ghtml"
 }
 ]
 },
@@ -398,11 +408,6 @@
 "l": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml"
 },
 {
-"f": "SBT News",
-"t": "STF deve concluir julgamento da escala 5x2 nesta terça",
-"l": "https://sbtnews.sbt.com.br/noticia/brasil/stf-deve-concluir-julgamento-da-escala-5x2-nesta-terca"
-},
-{
 "f": "Poder360",
 "t": "Em voto, Gilmar diz que fim da 6 X 1 “não comporta solução linear”",
 "l": "https://www.poder360.com.br/poder-justica/em-voto-gilmar-diz-que-fim-da-6-x-1-nao-comporta-solucao-linear/"
@@ -414,8 +419,13 @@
 },
 {
 "f": "Metrópoles",
-"t": "STF conclui nesta terça julgamento sobre regra de transição para escala 5x2",
+"t": "STF tem placar de 5 a 0 para escala 5x2 começar nesta quarta (16/12)",
 "l": "https://www.metropoles.com/colunas/manoela-alcantara/stf-conclui-nesta-terca-julgamento-sobre-regra-de-transicao-para-escala-5x2"
+},
+{
+"f": "SBT News",
+"t": "STF tem 5 a 0 para manter transição do fim da escala 6x1",
+"l": "https://sbtnews.sbt.com.br/noticia/brasil/stf-deve-concluir-julgamento-da-escala-5x2-nesta-terca"
 }
 ]
 },
@@ -1897,16 +1907,6 @@
 "link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-partido-que-nao-deve-ter-mais-nenhum-ministro-no-lula-4.ghtml",
 "sub": "Hoje com dois ministros, Wolney Queiroz (Previdência) e Waldez Góes (Desenvolvimento Regional), o PDT tende a não comandar nenhuma pasta no governo Lula 4. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
 "hora": "13/12 09:20",
-"outros": []
-},
-{
-"id": 872,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "A ‘cereja do bolo’ da onda de traições na disputa entre Alcolumbre, Rogério Marinho e Tereza Cristina",
-"link": "https://veja.abril.com.br/politica/a-cereja-do-bolo-da-onda-de-traicoes-na-disputa-entre-alcolumbre-rogerio-marinho-e-tereza-cristina/",
-"sub": "Frase de Tancredo Neves ilustra cenário de contas infladas e promessas que superam o número de parlamentares na Casa",
-"hora": "13/12 08:43",
 "outros": []
 }
 ]
