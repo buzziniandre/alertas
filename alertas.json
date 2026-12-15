@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 12:36",
+"atualizado": "15/12 12:38",
 "alertas": [
+{
+"id": 1024,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula ainda busca posição para Marina Silva no novo governo",
+"link": "https://www.cnnbrasil.com.br/blogs/isabel-mega/politica/lula-ainda-busca-posicao-para-marina-silva-no-novo-governo/",
+"sub": "Negociações e articulações continuam para definir acomodação de Marina Silva na Esplanada do novo governo.",
+"hora": "15/12 12:38",
+"p": 1797349128,
+"outros": []
+},
 {
 "id": 1023,
 "nota": 7,
