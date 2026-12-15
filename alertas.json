@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 12:03",
+"atualizado": "15/12 12:06",
 "alertas": [
+{
+"id": 1019,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Proposta do governo Lula para limitar supersalários deve ficar para ano que vem, indica Motta",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/proposta-do-governo-lula-para-limitar-supersalarios-deve-ficar-para-ano-que-vem-indica-motta.shtml",
+"sub": "O presidente da Câmara dos Deputados , Hugo Motta ( Republicanos -PB), indicou que a proposta do governo de Luiz Inácio Lula da Silva (PT) que limita os supersalários não deve ser votada neste ano. Leia mais (12/15/2026 - 12h02)",
+"hora": "15/12 12:02",
+"p": 1797346920,
+"outros": []
+},
 {
 "id": 1018,
 "nota": 7,
