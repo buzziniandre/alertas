@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 09:56",
+"atualizado": "16/12 10:02",
 "alertas": [
+{
+"id": 1148,
+"nota": 7,
+"fonte": "PlatôBR",
+"titulo": "Homenagem a senador do PSD reforça cotação para a Apex",
+"link": "https://platobr.com.br/homenagem-a-senador-do-psd-reforca-cotacao-para-a-apex",
+"sub": "O senador Nelsinho Trad (PSD-MS) é cotado para comandar a Apex no quarto mandato de Lula. Nelsinho presidiu a Comissão de Relações Exteriores e Defesa Nacional (CRE) em dois períodos ao longo do mandato.",
+"hora": "16/12 10:01",
+"p": 1797426060,
+"outros": []
+},
 {
 "id": 1146,
 "nota": 8,
