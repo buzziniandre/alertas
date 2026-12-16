@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 17:55",
+"atualizado": "16/12 18:02",
 "alertas": [
+{
+"id": 1200,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Deputados aprovam reajustes para funcionários da Câmara e da DPU",
+"link": "https://www.poder360.com.br/poder-congresso/deputados-aprovam-reajustes-para-funcionarios-da-camara-e-da-dpu/",
+"sub": "Casa Baixa terá aumento acumulado de 21,55% até 2030; mudanças na Defensoria Pública devem custar R$ 56,2 milhões em 3 anos",
+"hora": "16/12 18:01",
+"p": 1797454896,
+"outros": []
+},
 {
 "id": 1199,
 "nota": 7,
@@ -98,7 +109,13 @@
 "sub": "A Câmara dos Deputados aprovou, nesta quarta-feira, 16, um projeto de lei que promove reajuste escalonado das remunerações de servidores efetivos, dos cargos de comissão e das funções de confiança da Defensoria Pública da União (DPU). A proposta também cria 91 cargos em comissão. A matéria vai ao Se",
 "hora": "16/12 16:15",
 "p": 1797448500,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Câmara aprova reajustes e 91 cargos; propostas vão ao Senado",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/camara-aprova-reajustes-e-91-cargos-propostas-vao-ao-senado.ghtm"
+}
+]
 },
 {
 "id": 1190,
