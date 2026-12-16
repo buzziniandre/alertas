@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 14:41",
+"atualizado": "16/12 14:45",
 "alertas": [
 {
 "id": 1179,
@@ -4127,34 +4127,6 @@
 "l": "https://www.estadao.com.br/economia/contratacoes-outubro-regime-42-horas-semanais-firjan/"
 }
 ]
-},
-{
-"id": 924,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Mendonça vota por ampliar limite de gastos da DPU em R$ 2,4 bilhões",
-"link": "https://www.metropoles.com/colunas/manoela-alcantara/mendonca-vota-por-ampliar-limite-de-gastos-da-dpu-em-r-24-bilhoes",
-"sub": "Acordo prevê aumento gradual de R$ 400 milhões por ano, entre 2027 e 2032, para ampliar a atuação da Defensoria Pública da União",
-"hora": "14/12 14:41",
-"p": 1797270088,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Mendonça e Fachin votam por ampliar teto de gastos da DPU em R$ 2,4 bi",
-"l": "https://www.cnnbrasil.com.br/politica/mendonca-e-fachin-votam-por-ampliar-teto-de-gastos-da-dpu-em-r-24-bi/"
-}
-]
-},
-{
-"id": 923,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Fernanda Machiaveli deve permanecer à frente do Desenvolvimento Agrário, apesar de pressão do MST",
-"link": "https://www.estadao.com.br/politica/fernanda-machiaveli-deve-permanecer-a-frente-do-desenvolvimento-agrario-apesar-de-pressao-do-mst/",
-"sub": "Fernanda Machiaveli deve seguir à frente do Desenvolvimento Agrário no novo mandato.",
-"hora": "14/12 14:25",
-"p": 1797269111,
-"outros": []
 }
 ]
 }
