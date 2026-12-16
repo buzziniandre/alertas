@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 13:07",
+"atualizado": "16/12 13:18",
 "alertas": [
+{
+"id": 1167,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Alerj vota nesta quarta aumento de 64% do salário do governador em meio a déficit bilionário",
+"link": "https://www.estadao.com.br/politica/alerj-vota-nesta-quarta-aumento-de-64-do-salario-do-governador-em-meio-a-deficit-bilionario-npr/",
+"sub": "Alerj vota aumento de 64% para o governador em meio a déficit bilionário, gerando risco fiscal subnacional.",
+"hora": "16/12 13:05",
+"p": 1797437128,
+"outros": []
+},
 {
 "id": 1165,
 "nota": 7,
