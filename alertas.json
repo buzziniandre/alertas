@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 13:36",
+"atualizado": "16/12 13:46",
 "alertas": [
+{
+"id": 1172,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Convidado para o MEC, Fonteles participará de diplomação para novo mandato no Piauí",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/16/convidado-para-o-mec-fonteles-participara-de-diplomacao-para-novo-mandato-no-piaui.ghtml",
+"sub": "Convidado pelo presidente Luiz Inácio Lula da Silva para comandar o Ministério da Educação, Rafael Fonteles será diplomado nesta quarta-feira para um novo mandato como governador do Piauí. Caso seja confirmado na Esplanada, ele terá que renunciar ao mandato para o qual foi reeleito em outubro no pri",
+"hora": "16/12 13:42",
+"p": 1797439323,
+"outros": []
+},
 {
 "id": 1170,
 "nota": 7,
@@ -76,7 +87,13 @@
 "sub": "Um bloco formado por 15 partidos anunciou hoje apoio à reeleição de Hugo Motta (Republicanos-PB) à presidência da Câmara dos Deputados. A soma das bancadas dessas legendas chega a 366 deputados, número superior aos 257 votos necessários para garantir a reeleição. Motta reúne o respaldo de PP, União",
 "hora": "16/12 12:38",
 "p": 1797435535,
-"outros": []
+"outros": [
+{
+"f": "CBN",
+"t": "Hugo Motta recebe apoio de 15 partidos para tentar reeleição à presidência da Câmara",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/16/hugo-motta-recebe-apoio-de-15-partidos-para-tentar-reeleicao-a-presidencia-da-camara.ghtml"
+}
+]
 },
 {
 "id": 1164,
