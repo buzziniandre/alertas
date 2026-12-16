@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 10:11",
+"atualizado": "16/12 10:16",
 "alertas": [
 {
 "id": 1151,
@@ -167,6 +167,11 @@
 "f": "O Globo",
 "t": "Governo sanciona projeto do ajuste fiscal que taxa big techs e aumenta tributo de banco",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/16/governo-sanciona-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-aumenta-tributo-de-banco.ghtml"
+},
+{
+"f": "Valor",
+"t": "Alckmin sanciona sem vetos PL do ajuste fiscal",
+"l": "https://valor.globo.com/politica/noticia/2026/12/16/alckmin-sanciona-sem-vetos-pl-do-ajuste-fiscal.ghtml"
 }
 ]
 },
@@ -4065,17 +4070,6 @@
 "l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/depois-de-calcular-o-tamanho-do-rombo-governo-descarta-federalizar-o-brb.ghtml"
 }
 ]
-},
-{
-"id": 906,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Indicação do Republicanos para Esplanada enfrenta resistência do Planalto",
-"link": "https://www.cnnbrasil.com.br/blogs/taina-falcao/politica/indicacao-do-republicanos-para-esplanada-enfrenta-resistencia-do-planalto/",
-"sub": "Resistência do Planalto à indicação do Republicanos gera nova indefinição na montagem da Esplanada e calendário de votações.",
-"hora": "14/12 10:16",
-"p": 1797254177,
-"outros": []
 },
 {
 "id": 907,
