@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 18:47",
+"atualizado": "16/12 18:51",
 "alertas": [
 {
 "id": 1207,
@@ -10,7 +10,13 @@
 "sub": "Texto estabelece novas medidas para prevenir e coibir práticas anticompetitivas no mercado",
 "hora": "16/12 18:45",
 "p": 1797457511,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "PL das big techs: Senado aprova regulação econômica dos mercados digitais",
+"l": "https://mais.uol.com.br/v/17433461"
+}
+]
 },
 {
 "id": 1206,
@@ -4080,17 +4086,6 @@
 "sub": "Um artigo sobre compensaçăo de crédito tributário de bancos aprovado na nova lei do ajuste fiscal ? que aguarda sançăo presidencial ? tem potencial de reduzir os efeitos do pacote, dizem fontes do mercado financeiro.",
 "hora": "14/12 18:50",
 "p": 1797285004,
-"outros": []
-},
-{
-"id": 957,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Exclusivo: CMN pode votar nesta semana adiamento de novas regras de financiamento imobiliário, dizem fontes",
-"link": "https://valor.globo.com/financas/noticia/2026/12/14/exclusivo-cmn-pode-votar-nesta-semana-adiamento-de-novas-regras-de-financiamento-imobiliario-dizem-fontes.ghtml",
-"sub": "O Conselho Monetário Nacional (CMN) pode votar na próxima quinta-feira o adiamento em um ano das novas regras de financiamento imobiliário, que estão previstas para entrar em vigor em 2027. O setor bancário tem negociado com o governo e o Banco Central (BC) a proposta. Segundo o Valor apurou, o BC é",
-"hora": "14/12 18:47",
-"p": 1797284820,
 "outros": []
 }
 ]
