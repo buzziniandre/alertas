@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 14:49",
+"atualizado": "16/12 14:56",
 "alertas": [
+{
+"id": 1183,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Relator do PL que regulamenta a atuação de 'big techs' sugere que Senado aprove texto da Câmara",
+"link": "https://valor.globo.com/politica/noticia/2026/12/16/relator-do-pl-que-regulamenta-a-atuacao-de-big-techs-sugere-que-senado-aprove-texto-da-camara.ghtml",
+"sub": "O relator do projeto de lei que regulamenta mercados digitais e a atuação de \"big techs\", senador Veneziano Vital do Rêgo (MDB-PB), manteve o texto aprovado pela Câmara dos Deputados para a deliberação do tema pelo plenário do Senado Federal nesta quarta-feira (16). Se for aprovada sem mudanças, a m",
+"hora": "16/12 14:52",
+"p": 1797443537,
+"outros": []
+},
 {
 "id": 1181,
 "nota": 7,
@@ -10,6 +21,17 @@
 "sub": "Presidente deve aproveitar cerimônia no Palácio do Planalto para oficializar a permanência do ministro no quarto mandato",
 "hora": "16/12 14:47",
 "p": 1797443276,
+"outros": []
+},
+{
+"id": 1182,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Governo indica veto à ampliação do Simples sem compensação fiscal",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/16/governo-indica-veto-ampliao-do-simples-sem-compensao-fiscal.ghtml",
+"sub": "O governo federal deverá vetar, por inconstitucionalidade, a ampliação do limite de faturamento das empresas enquadradas no Simples Nacional caso a medida seja aprovada pelo Congresso Nacional sem compensação pela perda de arrecadação, apurou o Valor. O relator da proposta, deputado Jorge Goetten (R",
+"hora": "16/12 14:45",
+"p": 1797443158,
 "outros": []
 },
 {
