@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 20:52",
+"atualizado": "16/12 20:56",
 "alertas": [
+{
+"id": 1223,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Senado aprova manutenção de créditos tributários para Santas Casas e Apaes, em derrota para governo",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-manutencao-de-creditos-tributarios-para-santas-casas-e-apaes-em-derrota-para-governo.shtml",
+"sub": "O Senado derrotou o governo em votação nesta quarta-feira (16) e aprovou um projeto de lei complementar mantendo a imunidade tributária para Santas Casas, Apaes e outras entidades filantrópicas e beneficentes nas áreas de saúde, educação e assistência social. Leia mais (12/16/2026 - 20h52)",
+"hora": "16/12 20:52",
+"p": 1797465120,
+"outros": []
+},
 {
 "id": 1221,
 "nota": 7,
