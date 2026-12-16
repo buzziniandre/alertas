@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 04:36",
+"atualizado": "16/12 05:05",
 "alertas": [
 {
 "id": 1123,
@@ -296,7 +296,13 @@
 "sub": "Manchete atualizada (antes: “STF forma maioria para manter início da escala 5x2 nesta quarta-feira”).",
 "hora": "15/12 22:50",
 "p": 1797385803,
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "Escala 5x2 começa a valer nesta quarta (16): veja perguntas e respostas",
+"l": "https://sbtnews.sbt.com.br/noticia/brasil/escala-5x2-comeca-a-valer-nesta-quarta-16-veja-perguntas-e-respostas"
+}
+]
 },
 {
 "id": 1104,
@@ -3924,100 +3930,6 @@
 "sub": "Presidente sondou Renata Abreu para comandar o Ministério do Empreendedorismo durante reunião com o Podemos, na sexta-feira, no Alvorada",
 "hora": "14/12 05:30",
 "p": 1797237004,
-"outros": []
-},
-{
-"id": 890,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Após pacote, Congresso concentra esforços no Orçamento",
-"link": "https://valor.globo.com/politica/noticia/2026/12/14/apos-pacote-congresso-concentra-esforcos-no-orcamento.ghtml",
-"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "14/12 05:00",
-"p": 1797235201,
-"outros": []
-},
-{
-"id": 883,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Saldo da votação do ajuste aumenta pressão sobre Trabuco",
-"link": "https://valor.globo.com/politica/noticia/2026/12/14/saldo-da-votacao-do-ajuste-aumenta-pressao-sobre-trabuco.ghtml",
-"sub": "A “desidratação” que o pacote de ajuste fiscal sofreu esta semana no Congresso Nacional mostra que nem o Legislativo, nem o Executivo querem adotar as medidas que o mercado considera essenciais para estabilizar a dívida pública e baixar os juros. Isso aumenta a pressão sobre o futuro ministro da Faz",
-"hora": "14/12 05:00",
-"p": 1797235200,
-"outros": []
-},
-{
-"id": 884,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Entrada em vigor da CBS deflagra ‘guerra comercial’ entre empresas",
-"link": "https://valor.globo.com/impresso/noticia/2026/12/14/entrada-em-vigor-da-cbs-deflagra-guerra-comercial-entre-empresas.ghtml",
-"sub": "A definição da alíquota da Contribuição Social sobre Bens e Serviços (CBS) em 10,5% acelerou a corrida das empresas para reavaliar contratos, ajustar cláusulas com fornecedores e calcular o preço líquido dos produtos e serviços, sem a tributação, já que agora os impostos serão cobrados por fora e nã",
-"hora": "14/12 05:00",
-"p": 1797235200,
-"outros": [
-{
-"f": "UOL",
-"t": "Reforma tributária: o que sua empresa precisa fazer para se adaptar",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/14/reforma-tributaria-o-que-sua-empresa-precisa-fazer-para-se-adaptar.ghtm"
-}
-]
-},
-{
-"id": 885,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Congresso se concentra para aprovação de orçamento 2027",
-"link": "https://valor.globo.com/impresso/noticia/2026/12/14/congresso-se-concentra-para-aprovacao-de-orcamento-2027.ghtml",
-"sub": "Após aprovar o pacote de ajuste fiscal do governo, composto de uma proposta de emenda à Constituição (PEC) que visa a reduzir despesas e um projeto de lei destinado ao aumento de receitas, o Congresso deve concentrar esforços nesta semana para votar o orçamento de 2027 antes do recesso parlamentar -",
-"hora": "14/12 05:00",
-"p": 1797235200,
-"outros": []
-},
-{
-"id": 886,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Na volta dos EUA, Lula deve conversar com partidos para definir Esplanada",
-"link": "https://valor.globo.com/politica/noticia/2026/12/14/na-volta-dos-eua-lula-deve-conversar-com-partidos-para-definir-esplanada.ghtml",
-"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "14/12 05:00",
-"p": 1797235200,
-"outros": []
-},
-{
-"id": 887,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Dino antecipa voto e rejeita adiar fim da escala 6x1",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/14/dino-antecipa-voto-e-rejeita-adiar-fim-da-escala-6x1.ghtml",
-"sub": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), antecipou ontem (13) seu voto nas ações que questionam a implementação da escala 5x2 e se manifestou contra o adiamento da entrada em vigor do novo regime de trabalho, prevista para a próxima quarta-feira (16). Matéria exclusiva para assinan",
-"hora": "14/12 05:00",
-"p": 1797235200,
-"outros": []
-},
-{
-"id": 888,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Reforma provoca 'guerra comercial' entre empresas",
-"link": "https://valor.globo.com/legislacao/noticia/2026/12/14/reforma-provoca-guerra-comercial-entre-empresas.ghtml",
-"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "14/12 05:00",
-"p": 1797235200,
-"outros": []
-},
-{
-"id": 889,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Presidente inaugura estilo ‘Lulinha sem freio’",
-"link": "https://valor.globo.com/politica/noticia/2026/12/14/presidente-inaugura-estilo-lulinha-sem-freio.ghtml",
-"sub": "Ao adiar o anúncio de uma leva de ministros prometida para a “live” semanal com o deputado federal André Janones (Rede-MG), o presidente Luiz Inácio Lula da Silva disse que preferia fazê-lo quando voltasse da reunião do G20 nos EUA porque acabaria por causar algumas insatisfações com as quais não te",
-"hora": "14/12 05:00",
-"p": 1797235200,
 "outros": []
 },
 {
