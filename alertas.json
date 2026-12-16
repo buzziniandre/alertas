@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 18:15",
+"atualizado": "16/12 18:17",
 "alertas": [
 {
 "id": 1200,
@@ -373,6 +373,11 @@
 "f": "CNN Brasil",
 "t": "Alerj aprova aumento e salário do governador vai para R$ 36 mil",
 "l": "https://www.cnnbrasil.com.br/politica/alerj-aprova-aumento-de-646-no-salario-do-governador/"
+},
+{
+"f": "O Globo",
+"t": "Alerj aprova aumento de 64% no salário do alto escalão do Executivo; governador passará a receber R$ 36 mil, mas Ruas diz que 'abrirá mão' do valor",
+"l": "https://oglobo.globo.com/rio/noticia/2026/12/16/alerj-aprova-aumento-de-64percent-no-salario-do-alto-escalao-do-executivo-governador-passara-a-receber-r-36-mil-mas-ruas-diz-que-abrira-mao-do-valor.ghtml"
 }
 ]
 },
@@ -4027,17 +4032,6 @@
 "sub": "A participação do futuro ministro da Fazenda, Luiz Carlos Trabuco, por videoconferência, na reunião entre a governadora do Distrito Federal, C (PP), e o atual titular da pasta, Dario Durigan, na tarde desta segunda-feira, 14, devolveu algum otimismo à comitiva do governo distrital. Pouco antes do en",
 "hora": "14/12 18:19",
 "p": 1797283140,
-"outros": []
-},
-{
-"id": 953,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Lula convida presidente do partido de Tarcísio de Freitas para ministério",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/lula-convida-presidente-do-partido-de-tarcisio-de-freitas-para-ministerio.shtml",
-"sub": "O presidente Lula ( PT ) convidou o deputado federal e presidente do Republicanos , Marcos Pereira (SP), para ser ministro de Portos e Aeroportos de seu governo. Ele ainda não deu uma resposta definitiva ao convite, segundo relataram à Folha pessoas a par da discussão. Leia mais (12/14/2026 - 18h13)",
-"hora": "14/12 18:13",
-"p": 1797282780,
 "outros": []
 }
 ]
