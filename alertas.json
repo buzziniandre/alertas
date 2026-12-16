@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 17:13",
+"atualizado": "16/12 17:15",
 "alertas": [
 {
 "id": 1194,
@@ -10,6 +10,17 @@
 "sub": "O Questionário Pré-Copom (QPC) deste mês, série de perguntas que o Banco Central faz ao mercado financeiro antes da sua reunião para decidir a taxa básica de juros, mostrou uma melhora substancial no cenário de resultado primário projetado para o governo central no próximo ano. O cenário dos analist",
 "hora": "16/12 17:09",
 "p": 1797451745,
+"outros": []
+},
+{
+"id": 1195,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Relator defende combater 'pejotização' como compensação a aumento do limite do Simples Nacional",
+"link": "https://valor.globo.com/politica/noticia/2026/12/16/relator-defende-combater-pejotizacao-como-compensacao-a-aumento-do-limite-do-simples-nacional.ghtml",
+"sub": "Uma das medidas em discussão para compensar a renúncia fiscal decorrente da ampliação dos limites do Simples Nacional é o endurecimento das regras para combater a “pejotização”. O projeto que aumenta o limite de faturamento está na pauta da Câmara dos Deputados. A alternativa em discussão é vista co",
+"hora": "16/12 17:04",
+"p": 1797451468,
 "outros": []
 },
 {
