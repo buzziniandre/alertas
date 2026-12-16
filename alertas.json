@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 07:47",
+"atualizado": "16/12 08:01",
 "alertas": [
 {
 "id": 1139,
@@ -4083,23 +4083,6 @@
 "hora": "14/12 09:12",
 "p": 1797250359,
 "outros": []
-},
-{
-"id": 896,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Reforma Tributária: nova alíquota de CBS vai de 3,15% a 10,50%, entenda impacto por setor",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/14/empresas-vao-pagar-mais-ou-menos-imposto-com-a-nova-cbs.ghtml",
-"sub": "Manchete atualizada (antes: “Empresas vão pagar mais ou menos imposto com a nova CBS?”). A menos de 20 dias da maior mudança no sistema de impostos do país em décadas, empresas acumulam dúvidas sobre o impacto da Contribuição sobre Bens e Serviços (CBS) em suas estruturas de custos. A definição pelo",
-"hora": "14/12 07:59",
-"p": 1797245957,
-"outros": [
-{
-"f": "Estadão",
-"t": "Reforma tributária: quem pagará a nova CBS e quem ficará de fora?",
-"l": "https://www.estadao.com.br/economia/duquesa-de-tax/reforma-tributaria-quem-pagara-nova-cbs/"
-}
-]
 }
 ]
 }
