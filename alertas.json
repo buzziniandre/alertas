@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 14:38",
+"atualizado": "16/12 14:41",
 "alertas": [
+{
+"id": 1179,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Quatro petroleiros estão em chamas no Estreito de Ormuz, diz Guarda Revolucionária do Irã",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/16/quatro-petroleiros-estao-em-chamas-no-estreito-deormuz-diz-guarda-revolucionaria-do-ira.htm",
+"sub": "DUBAI, 16 Dez (Reuters) - Quatro petroleiros ?estão em ?chamas no Estreito de Ormuz após ?sofrerem ?explosões, ?informou a ?Guarda Revolucionária ?do Irã em um comunicado ?divulgado pela mídia ?estatal ?nesta quarta-feira.",
+"hora": "16/12 14:36",
+"p": 1797442614,
+"outros": []
+},
 {
 "id": 1178,
 "nota": 7,
