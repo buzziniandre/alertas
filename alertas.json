@@ -1,6 +1,28 @@
 {
-"atualizado": "16/12 05:31",
+"atualizado": "16/12 05:33",
 "alertas": [
+{
+"id": 1131,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Governo libera R$ 1,5 bi em verbas na saúde para atender Congresso",
+"link": "https://noticias.uol.com.br/colunas/natalia-portinari/2026/12/16/governo-libera-r-15-bi-em-verbas-na-saude-para-atender-congresso.htm",
+"sub": "O governo Lula liberou R$ 1,5 bilhão de verbas extras na saúde para azeitar a relação com o Congresso Nacional no final do ano.",
+"hora": "16/12 05:30",
+"p": 1797409800,
+"outros": []
+},
+{
+"id": 1132,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "17º salário, aulas com IA: como a educação no PI pode levar Fonteles ao MEC",
+"link": "https://noticias.uol.com.br/colunas/carlos-madeiro/2026/12/16/17-salario-aulas-de-ia-como-case-da-educacao-no-pi-levou-fonteles-ao-mec.htm",
+"sub": "Os prêmios na área de educação e o bom desempenho dos alunos nas avaliações de ensino explicam porque governador Rafael Fonteles (PT) é o favorito do presidente Lula, mesmo abrindo mão do segundo mandato, para assumir o MEC (Ministério da Educação) a partir de janeiro.",
+"hora": "16/12 05:30",
+"p": 1797409800,
+"outros": []
+},
 {
 "id": 1126,
 "nota": 8,
