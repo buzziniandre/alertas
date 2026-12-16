@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 12:41",
+"atualizado": "16/12 12:43",
 "alertas": [
 {
 "id": 1165,
@@ -10,6 +10,17 @@
 "sub": "Confirmação de indicação para ministério de infraestrutura, relevante para a composição da base aliada e governabilidade.",
 "hora": "16/12 12:41",
 "p": 1797435678,
+"outros": []
+},
+{
+"id": 1166,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Hugo Motta conquista apoio de 15 partidos para reeleição à presidência da Câmara e isola PL",
+"link": "https://valor.globo.com/politica/noticia/2026/12/16/hugo-motta-conquista-apoio-de-15-partidos-para-reeleio-presidncia-da-cmara-e-isola-pl.ghtml",
+"sub": "Um bloco formado por 15 partidos anunciou hoje apoio à reeleição de Hugo Motta (Republicanos-PB) à presidência da Câmara dos Deputados. A soma das bancadas dessas legendas chega a 366 deputados, número superior aos 257 votos necessários para garantir a reeleição. Motta reúne o respaldo de PP, União",
+"hora": "16/12 12:38",
+"p": 1797435535,
 "outros": []
 },
 {
