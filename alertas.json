@@ -1,5 +1,5 @@
 {
-"atualizado": "15/12 23:50",
+"atualizado": "15/12 23:52",
 "alertas": [
 {
 "id": 1110,
@@ -10,6 +10,17 @@
 "sub": "Manchete atualizada (antes: “Câmara aproveita brecha em PEC do ajuste fiscal e aprova projeto que aumenta gastos sem compensação”).",
 "hora": "15/12 23:50",
 "p": 1797389402,
+"outros": []
+},
+{
+"id": 1111,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Lula negocia Portos e Pesca com o Republicanos para 2027",
+"link": "https://www.poder360.com.br/poder-governo/lula-negocia-portos-e-pesca-com-o-republicanos-para-2027/",
+"sub": "Acordo final para o 4º mandato será definido após retorno do presidente da cúpula do G20, nos Estados Unidos",
+"hora": "15/12 23:49",
+"p": 1797389392,
 "outros": []
 },
 {
@@ -58,6 +69,11 @@
 "f": "Folha",
 "t": "STF conclui julgamento e decide manter início da nova escala 5x2 nesta quarta-feira",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/stf-tem-cinco-votos-contra-adiamento-da-nova-escala-5x2-zanin-acompanha-relator.shtml"
+},
+{
+"f": "Folha",
+"t": "Veja o que muda para trabalhadores e empregadores com o fim da escala 6x1",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-para-trabalhadores-e-empregadores-com-o-fim-da-escala-6x1.shtml"
 }
 ]
 },
@@ -708,11 +724,6 @@
 "f": "SBT News",
 "t": "STF mantém início da 5x2 nesta quarta (16) por 8 votos a 2",
 "l": "https://sbtnews.sbt.com.br/noticia/brasil/stf-deve-concluir-julgamento-da-escala-5x2-nesta-terca"
-},
-{
-"f": "Folha",
-"t": "Veja o que muda para trabalhadores e empregadores com o fim da escala 6x1",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-para-trabalhadores-e-empregadores-com-o-fim-da-escala-6x1.shtml"
 }
 ]
 },
