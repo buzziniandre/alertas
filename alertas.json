@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 20:27",
+"atualizado": "16/12 20:29",
 "alertas": [
+{
+"id": 1220,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Governo tenta acordo com a Câmara para adiar projeto que aumenta teto do Simples",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/16/governo-tenta-acordo-com-a-camara-para-adiar-projeto-que-aumenta-teto-do-simples.ghtml",
+"sub": "O governo de Luiz Inácio Lula da Silva está tentando um acordo com a Câmara dos Deputados para adiar a deliberação do projeto que trata do aumento do teto de faturamento do Simples. Em reunião de líderes nesta quarta-feira, a decisão foi pela votação do texto ainda nesta semana. O relator da propost",
+"hora": "16/12 20:24",
+"p": 1797463457,
+"outros": []
+},
 {
 "id": 1218,
 "nota": 7,
@@ -32,7 +43,13 @@
 "sub": "A Câmara de Comércio Exterior (Camex) prorrogou, por mais dois meses, a cobrança do imposto de 12% sobre a exportação de óleos brutos de petróleo ou de minerais betuminosos. 🔎O Comitê-Executivo de Gestão (Gecex) é o órgão da Câmara de Comércio Exterior (Camex) responsável por decisões sobre medidas",
 "hora": "16/12 20:12",
 "p": 1797462746,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Governo prorroga por 2 meses imposto sobre exportação de petróleo",
+"l": "https://www.poder360.com.br/poder-economia/governo-prorroga-por-2-meses-imposto-sobre-exportacao-de-petroleo/"
+}
+]
 },
 {
 "id": 1216,
