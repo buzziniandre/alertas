@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 16:15",
+"atualizado": "16/12 16:24",
 "alertas": [
+{
+"id": 1191,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Câmara aprova aumento de salários de funcionários da Defensoria Pública da União (DPU)",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/16/camara-aprova-aumento-de-salarios-de-funcionarios-da-defensoria-publica-da-uniao-dpu.htm",
+"sub": "A Câmara dos Deputados aprovou, nesta quarta-feira, 16, um projeto de lei que promove reajuste escalonado das remunerações de servidores efetivos, dos cargos de comissão e das funções de confiança da Defensoria Pública da União (DPU). A proposta também cria 91 cargos em comissão. A matéria vai ao Se",
+"hora": "16/12 16:15",
+"p": 1797448500,
+"outros": []
+},
 {
 "id": 1190,
 "nota": 7,
@@ -87,7 +98,13 @@
 "sub": "O relator do projeto de lei que regulamenta mercados digitais e a atuação de \"big techs\", senador Veneziano Vital do Rêgo (MDB-PB), manteve o texto aprovado pela Câmara dos Deputados para a deliberação do tema pelo plenário do Senado Federal nesta quarta-feira (16). Se for aprovada sem mudanças, a m",
 "hora": "16/12 14:52",
 "p": 1797443537,
-"outros": []
+"outros": [
+{
+"f": "G1",
+"t": "Senado vota nesta quarta regulamentação econômica das big techs, sem moderação de conteúdo",
+"l": "https://g1.globo.com/politica/noticia/2026/12/16/senado-vota-nesta-quarta-regulamentacao-economica-das-big-techs-sem-moderacao-de-conteudo.ghtml"
+}
+]
 },
 {
 "id": 1181,
