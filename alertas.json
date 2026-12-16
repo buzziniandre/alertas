@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 21:06",
+"atualizado": "15/12 21:46",
 "alertas": [
+{
+"id": 1102,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Congresso pode votar ‘pautas-bomba’ sobre as contas públicas e conta de luz após ajuste fiscal",
+"link": "https://www.estadao.com.br/economia/congresso-pode-votar-pautas-bomba-sobre-as-contas-publicas-e-conta-de-luz-apos-ajuste-fiscal/",
+"sub": "Congresso sinaliza votação de pautas-bomba fiscais, elevando risco de descontrole das contas públicas e pressão sobre juros.",
+"hora": "15/12 21:36",
+"p": 1797381405,
+"outros": []
+},
 {
 "id": 1101,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "Projeto preserva incentivos à cultura e ao esporte, aumenta benefícios tributários e dispensa a compensação das perdas de arrecadação",
 "hora": "15/12 21:04",
 "p": 1797379445,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Câmara aprova projeto sobre catadores com R$ 1,5 bilhão em \"jabutis\"",
+"l": "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-sobre-catadores-com-r-15-bilhao-em-jabutis/"
+}
+]
 },
 {
 "id": 1100,
@@ -39,14 +56,29 @@
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/15/camara-aprova-mp-do-novo-desenrola-e-texto-vai-ao-senado.ghtml"
 },
 {
-"f": "UOL",
-"t": "Câmara aprova texto-base do Desenrola 3.0, que limpa o nome de endividados",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/15/camara-aprova-desenrola-30-perdao-dividas.ghtm"
-},
-{
 "f": "CNN Brasil",
 "t": "Câmara aprova \"Desenrola 3.0\" para renegociação de dívidas",
 "l": "https://www.cnnbrasil.com.br/politica/camara-aprova-desenrola-3-0-para-renegociacao-de-dividas/"
+},
+{
+"f": "UOL",
+"t": "Câmara aprova o Desenrola 3.0, que limpa o nome de pessoas físicas e MEIs",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/15/camara-aprova-desenrola-30-perdao-dividas.ghtm"
+},
+{
+"f": "Poder360",
+"t": "Câmara aprova Desenrola 3.0 com novas regras para compra de dívidas",
+"l": "https://www.poder360.com.br/poder-congresso/camara-aprova-desenrola-3-0-com-novas-regras-para-compra-de-dividas/"
+},
+{
+"f": "Metrópoles",
+"t": "Câmara aprova MP do Desenrola 3.0 com R$ 15 bilhões para renegociar dívidas",
+"l": "https://www.metropoles.com/brasil/camara-aprova-mp-do-desenrola-3-0-com-r-15-bilhoes-para-renegociar-dividas"
+},
+{
+"f": "Valor",
+"t": "Deputados rejeitam destaques e aprovam projeto de lei do Desenrola 3.0",
+"l": "https://valor.globo.com/financas/noticia/2026/12/15/deputados-rejeitam-destaques-e-aprovam-projeto-de-lei-do-desenrola-30.ghtml"
 }
 ]
 },
@@ -179,6 +211,21 @@
 "f": "O Globo",
 "t": "Fux e Toffoli dão recados sobre credibilidade do STF em meio ao desgaste com caso Master",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/15/fux-e-toffoli-dao-recados-sobre-credibilidade-do-stf-em-meio-ao-desgaste-com-caso-master.ghtml"
+},
+{
+"f": "PlatôBR",
+"t": "Damares quer mais do que a devolução do dinheiro no caso BRB",
+"l": "https://platobr.com.br/damares-quer-mais-do-que-a-devolucao-do-dinheiro-no-caso-brb"
+},
+{
+"f": "Metrópoles",
+"t": "Master/BRB: PF cita suposta contrapartida a empresários laranjas de Vorcaro",
+"l": "https://www.metropoles.com/colunas/grande-angular/master-brb-pf-cita-suposta-contrapartida-a-empresarios-laranjas-de-vorcaro"
+},
+{
+"f": "Valor",
+"t": "Fachin ouve PGR sobre pedido de investigação que pode atingir Mendonça",
+"l": "https://valor.globo.com/politica/noticia/2026/12/15/fachin-da-andamento-a-pedido-de-investigacao-de-instituto-ligado-a-andre-mendonca.ghtml"
 }
 ]
 },
@@ -346,9 +393,9 @@
 "l": "https://cbn.globo.com/politica/noticia/2026/12/15/brasil-nao-assina-a-declaracao-do-g20-pela-casa-branca.ghtml"
 },
 {
-"f": "G1",
-"t": "Lula faz balanço sobre o G20; ASSISTA",
-"l": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml"
+"f": "Poder360",
+"t": "África do Sul chama veto no G20 de ação punitiva de Trump",
+"l": "https://www.poder360.com.br/poder-internacional/africa-do-sul-chama-veto-no-g20-de-acao-punitiva-de-trump/"
 }
 ]
 },
@@ -550,6 +597,16 @@
 "f": "Metrópoles",
 "t": "STF tem placar de 8 a 1 a favor do início da escala 5x2 nesta quarta-feira",
 "l": "https://www.metropoles.com/colunas/manoela-alcantara/stf-tem-placar-de-8-a-1-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira"
+},
+{
+"f": "Valor",
+"t": "STF: Fachin e Fux divergem e Nunes Marques acompanha a maioria sobre fim da escala 6x1",
+"l": "https://valor.globo.com/legislacao/noticia/2026/12/15/stf-fachin-e-fux-divergem-e-nunes-marques-acompanha-a-maioria-sobre-fim-da-escala-6x1.ghtml"
+},
+{
+"f": "Folha",
+"t": "STF forma maioria contra adiamento da nova escala 5x2",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/stf-tem-cinco-votos-contra-adiamento-da-nova-escala-5x2-zanin-acompanha-relator.shtml"
 }
 ]
 },
@@ -2197,11 +2254,6 @@
 "f": "O Globo",
 "t": "Escala 5x2: Zanin acompanha relator, e STF tem cinco votos para manter o início da nova jornada de trabalho na quarta-feira",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/15/escala-5x2-zanin-acompanha-relator-e-stf-tem-cinco-votos-para-manter-o-inicio-da-nova-jornada-de-trabalho-na-quarta-feira.ghtml"
-},
-{
-"f": "Folha",
-"t": "STF tem cinco votos contra adiamento da nova escala 5x2; Zanin acompanha relator",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/stf-tem-cinco-votos-contra-adiamento-da-nova-escala-5x2-zanin-acompanha-relator.shtml"
 }
 ]
 },
