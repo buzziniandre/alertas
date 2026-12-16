@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 09:47",
+"atualizado": "16/12 09:49",
 "alertas": [
+{
+"id": 1146,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Governo quer retirar R$ 1 bilhão do Farmácia Popular do Orçamento de 2027",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-quer-retirar-r-1-bilhao-do-farmacia-popular-do-orcamento-de-2027/",
+"sub": "Governo planeja retirar R$ 1 bi do Farmácia Popular no Orçamento de 2027, gerando alívio fiscal e debate sobre corte de despesas.",
+"hora": "16/12 09:49",
+"p": 1797425375,
+"outros": []
+},
 {
 "id": 1145,
 "nota": 7,
