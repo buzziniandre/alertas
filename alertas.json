@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 18:55",
+"atualizado": "16/12 19:00",
 "alertas": [
+{
+"id": 1211,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula é contra PEC que acaba com a reeleição, diz líder do PT no Senado",
+"link": "https://www.metropoles.com/brasil/lula-e-contra-pec-que-acaba-com-a-reeleicao-diz-lider-do-pt-no-senado",
+"sub": "Senador Camilo Santana revelou ao Metrópoles a posição de Lula sobre a PEC após reunião com o presidente no Palácio da Alvorada",
+"hora": "16/12 18:56",
+"p": 1797458209,
+"outros": []
+},
 {
 "id": 1210,
 "nota": 8,
@@ -4109,17 +4120,6 @@
 "sub": "O presidente em exercício Geraldo Alckmin (PSB) se re nesta segunda-feira (14) com o presidente do Senado, Davi Alcolumbre (União-AP), e com o presidente, da Câmara, Hugo Motta (Republicanos-PB), para discutir o projeto contra os chamados supersalários – remunerações de servidores públicos que ultra",
 "hora": "14/12 19:26",
 "p": 1797287187,
-"outros": []
-},
-{
-"id": 959,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Alexandre Silveira terá conversa com Lula antes de saída de Minas e Energia",
-"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/alexandre-silveira-tera-conversa-com-lula-antes-de-saida-de-minas-e-energia.shtml",
-"sub": "O ministro de Minas e Energia, Alexandre Silveira (PSD), ainda deve ter uma conversa com Lula (PT) nesta semana antes de o presidente anunciar se petista Rui Costa comandará a pasta no ano que vem. Leia mais (12/14/2026 - 18h56)",
-"hora": "14/12 18:56",
-"p": 1797285360,
 "outros": []
 }
 ]
