@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 10:09",
+"atualizado": "16/12 10:11",
 "alertas": [
+{
+"id": 1151,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Brasil avalia retaliação aos EUA com big techs e minerais críticos",
+"link": "https://www.cnnbrasil.com.br/blogs/daniel-rittner/economia/money/macroeconomia/brasil-avalia-retaliacao-aos-eua-com-big-techs-e-minerais-criticos/",
+"sub": "Brasil avalia retaliação aos EUA com big techs e minerais críticos, gerando tensão comercial bilateral.",
+"hora": "16/12 10:11",
+"p": 1797426692,
+"outros": []
+},
 {
 "id": 1148,
 "nota": 7,
@@ -114,6 +125,11 @@
 "f": "CNN Brasil",
 "t": "Toffoli nega adiamento de nova fase da reforma tributaria",
 "l": "https://www.cnnbrasil.com.br/blogs/gustavo-uribe/politica/toffoli-nega-adiamento-de-nova-fase-da-reforma-tributaria/"
+},
+{
+"f": "Folha",
+"t": "Toffoli nega ações e mantém cronograma para início da reforma tributária",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/toffoli-nega-acoes-e-mantem-cronograma-para-inicio-da-reforma-tributaria.shtml"
 }
 ]
 },
