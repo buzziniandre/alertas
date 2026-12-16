@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 18:51",
+"atualizado": "16/12 18:53",
 "alertas": [
 {
 "id": 1207,
@@ -28,6 +28,34 @@
 "hora": "16/12 18:41",
 "p": 1797457294,
 "outros": []
+},
+{
+"id": 1209,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Lula avalia entregar o Meio Ambiente para o PCdoB; Dani Lima: 'Não é prudente isolar Marina Silva'",
+"link": "https://mais.uol.com.br/v/17433462",
+"sub": "ula avalia mover o PC do B para o Ministério do Meio Ambiente na montagem do novo governo. O presidente também estuda manter no Desenvolvimento Agrário a atual ministra, que tem sido alvo de críticas...",
+"hora": "16/12 18:40",
+"p": 1797457232,
+"outros": []
+},
+{
+"id": 1208,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Câmara altera texto do Senado e volta a prever punição a bancos que recusarem serviços a políticos investigados",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/16/camara-altera-texto-do-senado-e-volta-a-prever-punicao-a-bancos-que-recusarem-servicos-a-politicos-investigados.ghtml",
+"sub": "A Câmara aprovou nesta quarta-feira o projeto de lei, por 410 votos a 19, que prevê punições a instituições financeiras que negarem serviços a pessoas politicamente expostas (PEPs) exclusivamente em razão dessa condição. A Casa alterou o texto do Senado para retomar as punições para bancos que se ne",
+"hora": "16/12 18:39",
+"p": 1797457191,
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Câmara aprova punição a bancos que negarem conta ou crédito a políticos",
+"l": "https://www.metropoles.com/brasil/camara-aprova-punicao-a-bancos-que-negarem-conta-ou-credito-a-politicos"
+}
+]
 },
 {
 "id": 1205,
@@ -4075,17 +4103,6 @@
 "sub": "O ministro de Minas e Energia, Alexandre Silveira (PSD), ainda deve ter uma conversa com Lula (PT) nesta semana antes de o presidente anunciar se petista Rui Costa comandará a pasta no ano que vem. Leia mais (12/14/2026 - 18h56)",
 "hora": "14/12 18:56",
 "p": 1797285360,
-"outros": []
-},
-{
-"id": 958,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Pacote fiscal prevę 'Desenrola para bancos' e pode impactar ajuste",
-"link": "https://economia.uol.com.br/colunas/mariana-barbosa/2026/12/14/lei-do-ajuste-fiscal-preve-desenrola-para-bancos.htm",
-"sub": "Um artigo sobre compensaçăo de crédito tributário de bancos aprovado na nova lei do ajuste fiscal ? que aguarda sançăo presidencial ? tem potencial de reduzir os efeitos do pacote, dizem fontes do mercado financeiro.",
-"hora": "14/12 18:50",
-"p": 1797285004,
 "outros": []
 }
 ]
