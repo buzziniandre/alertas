@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 12:36",
+"atualizado": "16/12 12:41",
 "alertas": [
+{
+"id": 1165,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Republicanos deve indicar Marcos Jorge para Portos e Aeroportos",
+"link": "https://www.cnnbrasil.com.br/blogs/daniel-rittner/infra/republicanos-deve-indicar-marcos-jorge-para-portos-e-aeroportos/",
+"sub": "Confirmação de indicação para ministério de infraestrutura, relevante para a composição da base aliada e governabilidade.",
+"hora": "16/12 12:41",
+"p": 1797435678,
+"outros": []
+},
 {
 "id": 1164,
 "nota": 7,
