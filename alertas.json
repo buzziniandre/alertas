@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 19:09",
+"atualizado": "16/12 19:23",
 "alertas": [
+{
+"id": 1214,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Custo do ônibus vai subir R$ 1 bilhão com escala 5x2, e tarifa em São Paulo deve ter reajuste, diz Nunes",
+"link": "https://www1.folha.uol.com.br/cotidiano/2026/12/custo-do-onibus-vai-subir-r-1-bilhao-com-escala-5x2-e-tarifa-em-sao-paulo-deve-ter-reajuste-diz-nunes.shtml",
+"sub": "O prefeito de São Paulo, Ricardo Nunes (MDB) , afirmou que os custos do transporte de ônibus da capital paulista devem aumentar em cerca de R$ 1 bilhão com o início da escala 5x2 , que passou a ser aplicada nesta quarta-feira (16). Leia mais (12/16/2026 - 19h19)",
+"hora": "16/12 19:19",
+"p": 1797459540,
+"outros": []
+},
 {
 "id": 1213,
 "nota": 7,
@@ -43,7 +54,18 @@
 "sub": "Aprovação de R$ 56,4 bilhões em subsídios elétricos impacta diretamente o fiscal e as expectativas de inflação para 2027.",
 "hora": "16/12 18:55",
 "p": 1797458153,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Aneel aprova orçamento de R$ 56,4 bi para subsídios ao setor elétrico, em 2027",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/16/aneel-aprova-orcamento-de-r-564-bi-para-subsidios-ao-setor-eletrico-em-2027.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Políticas para setor elétrico custarão R$ 48 bi aos consumidores em 2027",
+"l": "https://www.poder360.com.br/poder-energia/politicas-para-setor-eletrico-custarao-r-48-bi-aos-consumidores-em-2027/"
+}
+]
 },
 {
 "id": 1207,
@@ -59,6 +81,11 @@
 "f": "UOL",
 "t": "PL das big techs: Senado aprova regulação econômica dos mercados digitais",
 "l": "https://mais.uol.com.br/v/17433461"
+},
+{
+"f": "UOL",
+"t": "PL das big techs: Senado aprova regulação econômica sem moderação de conteúdo das redes sociais",
+"l": "https://mais.uol.com.br/v/17433481"
 }
 ]
 },
@@ -71,7 +98,18 @@
 "sub": "A Agência Nacional de Energia Elétrica (Aneel) aprovou, nesta quarta-feira (16), uma redução de 27,7% na tarifa de repasse da energia da hidrelétrica de Itaipu, para 2027. O valor passará dos atuais US$ 17,66 para US$ 12,76 por quilowatt-mês e terá caráter provisório, em razão da falta de um novo ac",
 "hora": "16/12 18:41",
 "p": 1797457294,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Aneel reduz tarifa de Itaipu enquanto Brasil e Paraguai negociam custos",
+"l": "https://www.poder360.com.br/poder-energia/aneel-reduz-tarifa-de-itaipu-enquanto-brasil-e-paraguai-negociam-custos/"
+},
+{
+"f": "UOL",
+"t": "Tarifa de Itaipu cai 27,7% em 2027, mas valor é provisório",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/16/tarifa-de-itaipu-cai-277-em-2027-mas-valor-e-provisorio.ghtm"
+}
+]
 },
 {
 "id": 1209,
@@ -103,6 +141,21 @@
 "f": "Poder360",
 "t": "Câmara aprova projeto que proíbe banco de recusar conta a políticos",
 "l": "https://www.poder360.com.br/poder-congresso/camara-aprova-projeto-que-proibe-banco-de-recusar-conta-a-politicos/"
+},
+{
+"f": "SBT News",
+"t": "Câmara aprova punir bancos que negam contas a políticos, incluindo réus",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/camara-aprova-punir-bancos-que-negam-contas-a-politicos-incluindo-reus"
+},
+{
+"f": "UOL",
+"t": "Câmara inclui investigados em PL que pune banco por 'discriminar' políticos",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/16/camara-analisa-pl-discriminacao-de-bancos-a-politicos-investigados.htm"
+},
+{
+"f": "Valor",
+"t": "Câmara aprova projeto que pune bancos por discriminação contra pessoa politicamente exposta",
+"l": "https://valor.globo.com/financas/noticia/2026/12/16/cmara-aprova-projeto-que-pune-bancos-por-discriminao-contra-pessoa-politicamente-exposta.ghtml"
 }
 ]
 },
