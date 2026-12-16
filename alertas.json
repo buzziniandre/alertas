@@ -1,6 +1,23 @@
 {
-"atualizado": "15/12 22:28",
+"atualizado": "15/12 22:47",
 "alertas": [
+{
+"id": 1105,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "STF mantém início da escala de trabalho 5x2 para esta quarta-feira",
+"link": "https://www.estadao.com.br/economia/dino-antecipa-voto-e-propoe-manter-inicio-da-5x2-no-dia-16-com-jornada-de-8h24-durante-transicao/",
+"sub": "Manchete atualizada (antes: “STF forma maioria para manter início da escala 5x2 nesta quarta-feira”).",
+"hora": "15/12 22:47",
+"p": 1797385670,
+"outros": [
+{
+"f": "Metrópoles",
+"t": "STF conclui julgamento e, por maioria, mantém início da 5x2 nesta 4ª (16)",
+"l": "https://www.metropoles.com/colunas/manoela-alcantara/stf-placar-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira"
+}
+]
+},
 {
 "id": 1104,
 "nota": 8,
@@ -101,6 +118,11 @@
 "f": "Valor",
 "t": "Deputados rejeitam destaques e aprovam projeto de lei do Desenrola 3.0",
 "l": "https://valor.globo.com/financas/noticia/2026/12/15/deputados-rejeitam-destaques-e-aprovam-projeto-de-lei-do-desenrola-30.ghtml"
+},
+{
+"f": "Estadão",
+"t": "Câmara aprova MP do Desenrola 3, que prorroga Gás do Povo até 2031; texto vai ao Senado",
+"l": "https://www.estadao.com.br/economia/mp-do-desenrola-e-aprovada-na-comissao-mista-e-entra-na-pauta-da-camara-desta-terca-feira/"
 }
 ]
 },
@@ -637,6 +659,28 @@
 ]
 },
 {
+"id": 1070,
+"nota": 7,
+"fonte": "PlatôBR",
+"titulo": "STF forma maioria e abre caminho para a implementação da escala 5x2",
+"link": "https://platobr.com.br/stf-forma-maioria-e-abre-caminho-para-a-implementacao-da-escala-5x2",
+"sub": "O STF (Supremo Tribunal Federal) formou maioria nesta terça-feira, 15, pela manutenção das regras de transição da escala 6x1 para o modelo 5x2. Os ministros Alexandre de Moraes, Cármen Lúcia, Cristiano Zanin, Dias Toffoli e Gilmar Mendes acompanharam o relator, Flávio Dino, pela entrada em vigor da",
+"hora": "15/12 16:50",
+"p": 1797364200,
+"outros": [
+{
+"f": "O Globo",
+"t": "De mudanças nos horários à inteligência artificial: como empresas se preparam para o fim da escala 6x1",
+"l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/de-mudancas-nos-horarios-a-inteligencia-artificial-como-empresas-se-preparam-para-o-fim-da-escala-6x1.ghtml"
+},
+{
+"f": "UOL",
+"t": "Dani Lima: Maioria no STF sobre 5x2 é vitória da classe trabalhadora",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/dani-lima-maioria-no-stf-sobre-5x2-e-vitoria-da-classe-trabalhadora.ghtm"
+}
+]
+},
+{
 "id": 1072,
 "nota": 8,
 "fonte": "O Globo",
@@ -682,33 +726,6 @@
 "f": "Valor",
 "t": "Escala 5x2: veja quando começa a nova jornada de trabalho",
 "l": "https://valor.globo.com/legislacao/noticia/2026/12/15/escala-5x2-veja-quando-comeca-a-nova-jornada-de-trabalho.ghtml"
-}
-]
-},
-{
-"id": 1070,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "STF forma maioria para manter início da escala 5x2 nesta quarta-feira",
-"link": "https://www.estadao.com.br/economia/dino-antecipa-voto-e-propoe-manter-inicio-da-5x2-no-dia-16-com-jornada-de-8h24-durante-transicao/",
-"sub": "Manchete atualizada (antes: “Cármen Lúcia segue Dino e vota para manter início da escala 5x2 nesta quarta-feira; placar está 3x0”).",
-"hora": "15/12 16:35",
-"p": 1797363320,
-"outros": [
-{
-"f": "PlatôBR",
-"t": "STF forma maioria e abre caminho para a implementação da escala 5x2",
-"l": "https://platobr.com.br/stf-forma-maioria-e-abre-caminho-para-a-implementacao-da-escala-5x2"
-},
-{
-"f": "O Globo",
-"t": "De mudanças nos horários à inteligência artificial: como empresas se preparam para o fim da escala 6x1",
-"l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/de-mudancas-nos-horarios-a-inteligencia-artificial-como-empresas-se-preparam-para-o-fim-da-escala-6x1.ghtml"
-},
-{
-"f": "UOL",
-"t": "Dani Lima: Maioria no STF sobre 5x2 é vitória da classe trabalhadora",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/dani-lima-maioria-no-stf-sobre-5x2-e-vitoria-da-classe-trabalhadora.ghtm"
 }
 ]
 },
@@ -832,11 +849,6 @@
 "f": "O Globo",
 "t": "Escala 5x2: STF forma maioria para para nova jornada a partir desta quarta-feira; entenda ponto a ponto a decisão",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/15/escala-5x2-stf-forma-maioria-para-para-nova-jornada-a-partir-desta-quarta-feira-entenda-ponto-a-ponto-a-decisao.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "STF tem placar de 8 a 1 a favor do início da escala 5x2 nesta quarta-feira",
-"l": "https://www.metropoles.com/colunas/manoela-alcantara/stf-placar-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira"
 },
 {
 "f": "Folha",
@@ -969,11 +981,6 @@
 "f": "O Globo",
 "t": "Comissão do Congresso aprova MP do novo Desenrola e Câmara deve votar texto ainda nesta terça-feira",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/15/comissao-do-congresso-aprova-mp-do-novo-desenrola-e-camara-deve-votar-texto-ainda-nesta-terca-feira.ghtml"
-},
-{
-"f": "Estadão",
-"t": "MP do Desenrola é aprovada na Comissão Mista e entra na pauta da Câmara desta terça-feira",
-"l": "https://www.estadao.com.br/economia/mp-do-desenrola-e-aprovada-na-comissao-mista-e-entra-na-pauta-da-camara-desta-terca-feira/"
 },
 {
 "f": "G1",
