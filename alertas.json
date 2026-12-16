@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 11:33",
+"atualizado": "16/12 11:38",
 "alertas": [
 {
 "id": 1156,
@@ -54,7 +54,13 @@
 "sub": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), rejeitou nesta quarta-feira pedidos para adiar o início da cobrança dos novos tributos sobre o consumo criados pela reforma tributária, previsto para janeiro de 2027. O ministro solicitou que a decisão seja ainda submetida ao colegiado em s",
 "hora": "16/12 10:14",
 "p": 1797426895,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Toffoli mantém cronograma da reforma tributária",
+"l": "https://www.poder360.com.br/poder-justica/toffoli-mantem-cronograma-da-reforma-tributaria/"
+}
+]
 },
 {
 "id": 1151,
@@ -3983,28 +3989,6 @@
 "f": "CNN Brasil",
 "t": "Ministros intensificam articulações para manter cargos no governo Lula",
 "l": "https://www.cnnbrasil.com.br/politica/ministros-intensificam-articulacoes-para-manter-cargos-no-governo-lula/"
-}
-]
-},
-{
-"id": 913,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Mercado reduz projeção de deficit primário para R$ 52,8 bi em 2026",
-"link": "https://www.poder360.com.br/poder-economia/mercado-reduz-projecao-de-deficit-primario-para-r-528-bi-em-2026/",
-"sub": "Estimativa era de R$ 53,4 bi; para 2027, projeção de rombo nas contas públicas caiu de R$ 45,3 bilhões para R$ 34,7 bilhões",
-"hora": "14/12 11:34",
-"p": 1797258883,
-"outros": [
-{
-"f": "Valor",
-"t": "Mercado prevê déficit primário de R$ 52,79 bilhões em 2026, segundo Prisma Fiscal",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/14/mercado-preve-deficit-primario-de-r-5279-bilhoes-em-2026-segundo-prisma-fiscal.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Prisma Fiscal: Mercado prevê déficit primário de R$ 52,79 bilhões em 2026",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/previsao-de-deficit-primario-em-2026-cai-de-r-53369-bi-para-r-52791-bi-no-prisma-fiscal/"
 }
 ]
 }
