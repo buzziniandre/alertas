@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 16:24",
+"atualizado": "16/12 16:26",
 "alertas": [
 {
 "id": 1191,
@@ -148,7 +148,13 @@
 "sub": "DUBAI, 16 Dez (Reuters) - Quatro petroleiros ?estão em ?chamas no Estreito de Ormuz após ?sofrerem ?explosões, ?informou a ?Guarda Revolucionária ?do Irã em um comunicado ?divulgado pela mídia ?estatal ?nesta quarta-feira.",
 "hora": "16/12 14:36",
 "p": 1797442614,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Irã amplia ataques e anuncia 'nova fase de gestão' no Estreito de Ormuz",
+"l": "https://valor.globo.com/mundo/noticia/2026/12/16/ir-amplia-ataques-e-anuncia-nova-fase-de-gesto-no-estreito-de-ormuz.ghtml"
+}
+]
 },
 {
 "id": 1178,
@@ -4067,17 +4073,6 @@
 "sub": "Presidente do Republicanos, Marcos Pereira indicou para aliados que gostaria de assumir Indústria e Comércio para virar ministro de Lula",
 "hora": "14/12 16:32",
 "p": 1797276743,
-"outros": []
-},
-{
-"id": 942,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Cotado para ministério, Isnaldo mantém no gabinete com salário de R$ 23 mil assessor que fechou acordo com MP para devolver dinheiro desviado",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/14/cotado-para-ministerio-isnaldo-mantem-no-gabinete-com-salario-de-r-23-mil-assessor-que-fechou-acordo-com-mp-para-devolver-dinheiro-desviado.ghtml",
-"sub": "Cotado para comandar o ministério responsável pela articulação política do novo governo de Luiz Inácio Lula da Silva, o líder do MDB na Câmara, Isnaldo Bulhões (AL), mantém no gabinete com salário de R$ 23 mil um assessor que se comprometeu com o Ministério Público (MP) a devolver dinheiro desviado",
-"hora": "14/12 16:13",
-"p": 1797275593,
 "outros": []
 }
 ]
