@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 08:36",
+"atualizado": "16/12 09:12",
 "alertas": [
+{
+"id": 1142,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Durigan deixa o Ministério da Fazenda na sexta-feira",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/durigan-deixa-o-ministerio-da-fazenda-na-sexta-feira.ghtml",
+"sub": "A partir do fim de semana e até a posse de Luiz Carlos Trabuco, o ministro da Fazenda será Rogério Ceron, hoje o número 2 da pasta. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "16/12 09:06",
+"p": 1797422774,
+"outros": []
+},
 {
 "id": 1141,
 "nota": 7,
@@ -21,7 +32,18 @@
 "sub": "Alckmin sanciona integralmente lei que taxa big techs, bancos e títulos, impactando contas públicas.",
 "hora": "16/12 08:25",
 "p": 1797420349,
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "Alckmin sanciona pacote fiscal que taxa big techs e bancos",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/alckmin-sanciona-pacote-fiscal-que-taxa-big-techs-e-bancos"
+},
+{
+"f": "Poder360",
+"t": "Governo publica lei que reúne medidas do novo pacote fiscal",
+"l": "https://www.poder360.com.br/poder-governo/governo-publica-lei-que-reune-medidas-do-novo-pacote-fiscal/"
+}
+]
 },
 {
 "id": 1139,
@@ -78,9 +100,24 @@
 "l": "https://g1.globo.com/politica/noticia/2026/12/16/lula-celebra-inicio-da-escala-5x2-que-comeca-nesta-quarta-espero-que-empresarios-compreendam.ghtml"
 },
 {
+"f": "O Globo",
+"t": "De volta do G20, Lula comemora fim da escala 6x1 e faz apelo a empresários",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/de-volta-do-g20-lula-comemora-fim-da-escala-6x1-e-faz-apelo-a-empresarios.ghtml"
+},
+{
 "f": "UOL",
-"t": "Em vídeo, Lula pede compreensão aos empresários com o fim da 6x1",
+"t": "Fim da 6x1: Lula pede que empresários compreendam que povo tem de descansar",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/lula-6x1.ghtm"
+},
+{
+"f": "UOL",
+"t": "Implementação imediata da escala 5x2 derrubará poder de compra, afirma CNI",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/16/cni-5x2.ghtm"
+},
+{
+"f": "Veja",
+"t": "De volta ao Brasil, Lula comemora fim da escala 6×1: ‘Que todos os empresários compreendam’",
+"l": "https://veja.abril.com.br/brasil/de-volta-ao-brasil-lula-comemora-fim-da-escala-6x1-que-todos-os-empresarios-compreendam/"
 }
 ]
 },
