@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 03:43",
+"atualizado": "16/12 03:54",
 "alertas": [
 {
 "id": 1118,
@@ -508,6 +508,11 @@
 "f": "O Globo",
 "t": "STF entrará em recesso com desgaste entre ministros e acirramento da crise envolvendo o caso Master",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/16/stf-entrara-em-recesso-com-desgaste-entre-ministros-e-acirramento-da-crise-envolvendo-o-caso-master.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Prazo da vista de Dino termina hoje e caso Master pode avançar no STF",
+"l": "https://www.cnnbrasil.com.br/politica/prazo-da-vista-de-dino-termina-hoje-e-caso-master-pode-avancar-no-stf/"
 }
 ]
 },
@@ -3966,63 +3971,6 @@
 "hora": "14/12 04:01",
 "p": 1797231661,
 "outros": []
-},
-{
-"id": 880,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "STF começa a analisar hoje se mantém início da 5x2 no dia 16 de dezembro",
-"link": "https://www.cnnbrasil.com.br/politica/stf-comeca-a-analisar-hoje-se-mantem-inicio-da-5x2-no-dia-16-de-dezembro/",
-"sub": "STF analisa data de início da escala 5x2, gerando impacto sobre custos corporativos.",
-"hora": "14/12 03:52",
-"p": 1797231157,
-"outros": [
-{
-"f": "UOL",
-"t": "Escala 5x2: veja regras para salário, folgas e plantões",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/14/escala-5x2-comeca-nesta-semana-veja-regras-para-salario-folgas-e-plantoes.htm"
-},
-{
-"f": "UOL",
-"t": "Adiar escala 5x2 em casos específicos é 'legítimo', diz presidente da CUT",
-"l": "https://economia.uol.com.br/colunas/carlos-juliano-barros/2026/12/14/adiar-escala-5x2-em-casos-especificos-e-legitimo-diz-presidente-da-cut.htm"
-},
-{
-"f": "SBT News",
-"t": "STF retoma julgamento sobre fim da escala 6x1 nesta segunda (14)",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/stf-retoma-julgamento-sobre-fim-da-escala-6x1-nesta-segunda-14"
-},
-{
-"f": "Poder360",
-"t": "Saiba o que muda com o fim da 6 X 1 na 4ª feira",
-"l": "https://www.poder360.com.br/poder-economia/saiba-o-que-muda-com-o-fim-da-6-x-1-na-4a-feira/"
-},
-{
-"f": "Veja",
-"t": "STF terá semana decisiva com julgamento de temas que dividem a Corte",
-"l": "https://veja.abril.com.br/brasil/stf-tera-semana-decisiva-com-julgamento-de-temas-que-dividem-a-corte/"
-},
-{
-"f": "CBN",
-"t": "STF retoma julgamento de ações que questionam transição para a escala de trabalho 5x2 no país",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/14/stf-retoma-julgamento-de-acoes-que-questionam-transicao-para-a-escala-de-trabalho-5x2-no-pais.ghtml"
-},
-{
-"f": "Veja",
-"t": "O que está em jogo no julgamento da escala 5×2 no STF em cinco respostas",
-"l": "https://veja.abril.com.br/economia/5-respostas-sobre-o-julgamento-da-5x2-no-stf/"
-},
-{
-"f": "Veja",
-"t": "A corrida das empresas contra o relógio pelo fim da escala 6×1",
-"l": "https://veja.abril.com.br/economia/a-corrida-das-empresas-contra-o-relogio-pelo-fim-da-escala-6x1/"
-},
-{
-"f": "UOL",
-"t": "Plenário virtual do STF tem fim da 6x1, marco temporal e mulheres nas Forças Armadas",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/stf-pode-retomar-caso-moraes-e-julgar-acoes-sobre-jornada-6x1.ghtm"
-}
-]
 }
 ]
 }
