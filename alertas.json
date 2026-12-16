@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 18:26",
+"atualizado": "16/12 18:33",
 "alertas": [
 {
 "id": 1203,
@@ -10,7 +10,23 @@
 "sub": "Aprovação do texto-base das big techs avança na agenda fiscal e regulatória, impactando expectativas de receita e risco.",
 "hora": "16/12 18:26",
 "p": 1797456403,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Senado aprova regulamentação econômica das big techs",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/senado-aprova-regulamentacao-economica-das-big-techs.ghtml"
+},
+{
+"f": "Folha",
+"t": "Senado aprova regulação concorrencial para big techs e amplia poderes do Cade",
+"l": "https://c-level.folha.uol.com.br/negocios/2026/12/senado-aprova-regulacao-concorrencial-para-big-techs-e-amplia-poderes-do-cade.shtml"
+},
+{
+"f": "Metrópoles",
+"t": "Congresso aprova projeto de Lula para conter poder de mercado das big techs",
+"l": "https://www.metropoles.com/brasil/congresso-aprova-projeto-de-lula-para-conter-poder-de-mercado-das-big-techs"
+}
+]
 },
 {
 "id": 1202,
@@ -241,11 +257,6 @@
 "f": "G1",
 "t": "Senado Federal aprova texto-base de projeto que regulamenta econômica das big techs, sem moderação de conteúdo",
 "l": "https://g1.globo.com/politica/noticia/2026/12/16/senado-vota-nesta-quarta-regulamentacao-economica-das-big-techs-sem-moderacao-de-conteudo.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Senado aprova texto-base de projeto de Lula para conter poder das big techs",
-"l": "https://www.metropoles.com/brasil/congresso-aprova-projeto-de-lula-para-conter-poder-de-mercado-das-big-techs"
 }
 ]
 },
@@ -4038,17 +4049,6 @@
 "l": "https://www.poder360.com.br/poder-congresso/alckmin-reune-motta-e-alcolumbre-para-destravar-orcamento-ate-5a-feira/"
 }
 ]
-},
-{
-"id": 955,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Motta e Alcolumbre se reúnem com Alckmin para discutir texto do supersalários",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/14/motta-e-alcolumbre-se-reunem-com-alckmin-para-discutir-texto-do-supersalarios.ghtml",
-"sub": "Os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União Brasil-AP), se reúnem nesta segunda-feira com o vice-presidente, Geraldo Alckmin, para discutir o projeto de supersalários do funcionalismo público. Alckmin está como presidente em exercício, na ausência de L",
-"hora": "14/12 18:26",
-"p": 1797283571,
-"outros": []
 }
 ]
 }
