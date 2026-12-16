@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 14:29",
+"atualizado": "16/12 14:32",
 "alertas": [
+{
+"id": 1178,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Receita e comitê gestor ampliam prazo para pagar CBS e IBS em 2027",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/16/receita-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-em-2027.ghtm",
+"sub": "A Receita Federal e Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) ampliaram os prazos de pagamento da Contribuição Social sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) no período de janeiro a outubro de 2027.",
+"hora": "16/12 14:29",
+"p": 1797442177,
+"outros": []
+},
 {
 "id": 1177,
 "nota": 7,
