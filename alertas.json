@@ -1,6 +1,28 @@
 {
-"atualizado": "16/12 18:20",
+"atualizado": "16/12 18:26",
 "alertas": [
+{
+"id": 1203,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Senado aprova texto-base do projeto que cria regras para big techs",
+"link": "https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-que-cria-regras-para-big-techs/",
+"sub": "Aprovação do texto-base das big techs avança na agenda fiscal e regulatória, impactando expectativas de receita e risco.",
+"hora": "16/12 18:26",
+"p": 1797456403,
+"outros": []
+},
+{
+"id": 1202,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Cotado para ministério, deputado tenta acelerar votação de Marco da IA e contraria pedido de 70 entidades",
+"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/cotado-para-ministerio-deputado-tenta-acelerar-votacao-de-marco-da-ia-e-contraria-pedido-de-70-entidades.shtml",
+"sub": "Em meio às negociações para ocupar ministérios no Lula 4, o relator do Marco da Inteligência Artificial , deputado Aguinaldo Ribeiro (PP-PB), tenta acelerar a aprovação do texto na Câmara dos Deputados e se cacifar para uma eventual vaga ministerial. O projeto é uma bandeira do governo. Leia mais (1",
+"hora": "16/12 18:22",
+"p": 1797456120,
+"outros": []
+},
 {
 "id": 1200,
 "nota": 7,
@@ -217,8 +239,13 @@
 "outros": [
 {
 "f": "G1",
-"t": "Senado vota nesta quarta regulamentação econômica das big techs, sem moderação de conteúdo",
+"t": "Senado Federal aprova texto-base de projeto que regulamenta econômica das big techs, sem moderação de conteúdo",
 "l": "https://g1.globo.com/politica/noticia/2026/12/16/senado-vota-nesta-quarta-regulamentacao-economica-das-big-techs-sem-moderacao-de-conteudo.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Senado aprova texto-base de projeto de Lula para conter poder das big techs",
+"l": "https://www.metropoles.com/brasil/congresso-aprova-projeto-de-lula-para-conter-poder-de-mercado-das-big-techs"
 }
 ]
 },
