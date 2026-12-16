@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 00:07",
+"atualizado": "16/12 00:30",
 "alertas": [
+{
+"id": 1114,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Marcos Pereira deve rejeitar convite para ministério; Republicanos insistirá em Anderson Pomini",
+"link": "https://valor.globo.com/politica/noticia/2026/12/16/marcos-pereira-deve-rejeitar-convite-para-ministrio-republicanos-insistir-em-anderson-pomini.ghtml",
+"sub": "Pressionado pelas alas mais bolsonaristas do partido, o presidente do Republicanos, Marcos Pereira, deve recusar o convite para assumir o Ministério de Portos e Aeroportos a partir do ano que vem. Segundo interlocutores, a resistência se deve, sobretudo, ao fato de Pereira comandar uma legenda cuja",
+"hora": "16/12 00:25",
+"p": 1797391527,
+"outros": []
+},
 {
 "id": 1113,
 "nota": 7,
@@ -138,7 +149,13 @@
 "sub": "Manchete atualizada (antes: “STF forma maioria para manter início da escala 5x2 nesta quarta-feira”).",
 "hora": "15/12 22:50",
 "p": 1797385803,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Veja o que muda para trabalhadores e empregadores com o fim da escala 6x1",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-para-trabalhadores-e-empregadores-com-o-fim-da-escala-6x1.shtml"
+}
+]
 },
 {
 "id": 1104,
@@ -396,6 +413,16 @@
 "f": "UOL",
 "t": "Líder do PT na Câmara pede afastamento de Mendonça no caso Master",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/lider-do-pt-pede-afastamento-de-mendonca-do-caso-banco-master.ghtm"
+},
+{
+"f": "PlatôBR",
+"t": "R$ 30 bilhões: preço para salvar o BRB pagaria 300 hospitais ou 3 mil escolas",
+"l": "https://platobr.com.br/r-30-bilhoes-preco-para-salvar-o-brb-pagaria-300-hospitais-ou-3-mil-escolas"
+},
+{
+"f": "PlatôBR",
+"t": "Da inteligência artificial à Fórmula 1: as peculiaridades de Paulo Henrique Costa no BRB",
+"l": "https://platobr.com.br/da-inteligencia-artificial-a-formula-1-as-peculiaridades-de-paulo-henrique-costa-no-brb"
 }
 ]
 },
@@ -796,11 +823,6 @@
 "f": "O Globo",
 "t": "Escala 5x2: saiba o que muda a partir de hoje para empregadores de babás, cuidadores e domésticas",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/16/escala-5x2-saiba-o-que-muda-a-partir-de-hoje-para-empregadores-de-babas-cuidadores-e-domesticas.ghtml"
-},
-{
-"f": "Folha",
-"t": "Veja o que muda para trabalhadores e empregadores com o fim da escala 6x1",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-para-trabalhadores-e-empregadores-com-o-fim-da-escala-6x1.shtml"
 }
 ]
 },
