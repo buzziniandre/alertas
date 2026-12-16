@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 19:04",
+"atualizado": "16/12 19:09",
 "alertas": [
+{
+"id": 1213,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "CNI diz que alta de impostos ameaça empregos e renda em 2027",
+"link": "https://www.poder360.com.br/poder-economia/cni-diz-que-alta-de-impostos-ameaca-empregos-e-renda-em-2027/",
+"sub": "Entidade estima que pacote fiscal custa R$ 4 em aumento da carga tributária para cada R$ 1 de potencial redução de despesas",
+"hora": "16/12 19:07",
+"p": 1797458829,
+"outros": []
+},
 {
 "id": 1212,
 "nota": 8,
