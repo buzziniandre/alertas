@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 18:35",
+"atualizado": "16/12 18:42",
 "alertas": [
+{
+"id": 1205,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Câmara aprova projeto que garante negociação coletiva a servidores públicos",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/camara-aprova-projeto-que-garante-negociacao-coletiva-a-servidores-publicos.shtml",
+"sub": "A Câmara dos Deputados aprovou nesta quarta-feira (16) o projeto de lei que regulamenta a negociação coletiva no serviço público . A proposta, de autoria do governo de Luiz Inácio Lula da Silva (PT), segue para o Senado . Leia mais (12/16/2026 - 18h39)",
+"hora": "16/12 18:39",
+"p": 1797457140,
+"outros": []
+},
 {
 "id": 1204,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "Manchete atualizada (antes: “Senado aprova texto-base do projeto que cria regras para big techs”).",
 "hora": "16/12 18:35",
 "p": 1797456936,
-"outros": []
+"outros": [
+{
+"f": "CBN",
+"t": "Senado aprova projeto de regulação econômica das big tech",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-de-regulacao-economica-das-big-tech.ghtml"
+}
+]
 },
 {
 "id": 1202,
