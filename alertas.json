@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 10:16",
+"atualizado": "16/12 10:23",
 "alertas": [
 {
 "id": 1151,
@@ -172,6 +172,16 @@
 "f": "Valor",
 "t": "Alckmin sanciona sem vetos PL do ajuste fiscal",
 "l": "https://valor.globo.com/politica/noticia/2026/12/16/alckmin-sanciona-sem-vetos-pl-do-ajuste-fiscal.ghtml"
+},
+{
+"f": "G1",
+"t": "Governo sanciona imposto sobre big techs: entenda o que pode mudar para usuários e consumidores",
+"l": "https://g1.globo.com/tecnologia/noticia/2026/12/16/governo-sanciona-imposto-sobre-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Governo sanciona PL que taxa big techs e eleva imposto de bancos",
+"l": "https://www.metropoles.com/brasil/ajuste-fiscal-governo-sanciona-taxa-bigtechs-imposto-bancos"
 }
 ]
 },
@@ -263,6 +273,11 @@
 "f": "CNN Brasil",
 "t": "Espero que empresários compreendam necessidade, diz Lula sobre 5x2",
 "l": "https://www.cnnbrasil.com.br/politica/espero-que-empresarios-compreendam-necessidade-diz-lula-sobre-5x2/"
+},
+{
+"f": "Poder360",
+"t": "Ministério do Trabalho lança site sobre o fim da 6 X 1",
+"l": "https://www.poder360.com.br/poder-economia/ministerio-do-trabalho-lanca-site-sobre-o-fim-da-6-x-1/"
 }
 ]
 },
@@ -4070,17 +4085,6 @@
 "l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/depois-de-calcular-o-tamanho-do-rombo-governo-descarta-federalizar-o-brb.ghtml"
 }
 ]
-},
-{
-"id": 907,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Imposto do pecado estreia com cara de IPI e modelo final sai em 2027",
-"link": "https://www.metropoles.com/colunas/matheus-leitao/imposto-do-pecado-estreia-com-cara-de-ipi-e-modelo-final-sai-em-2027",
-"sub": "Pacote fiscal absorveu MP e PEC do Seletivo, e lei deve ser sancionada sem vetos nesse ponto. Receita e Trabuco preparam novo projeto",
-"hora": "14/12 10:15",
-"p": 1797254146,
-"outros": []
 }
 ]
 }
