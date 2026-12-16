@@ -1,6 +1,28 @@
 {
-"atualizado": "16/12 03:54",
+"atualizado": "16/12 04:05",
 "alertas": [
+{
+"id": 1120,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "FGTS: governo avalia terceira rodada de saldo retido no saque-aniversário, diz ministro do Trabalho",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/16/fgts-governo-avalia-terceira-rodada-de-saldo-retido-no-saque-aniversario-diz-ministro-do-trabalho.ghtml",
+"sub": "O ministro do Trabalho e Emprego, Luiz Marinho, pretende propor ao presidente Lula uma terceira rodada de saque do FGTS para quem aderiu ao saque-aniversário, foi demitido e ficou com o saldo retido na conta. Ele disse que vai levantar no início do ano o volume de recursos e o número de trabalhadore",
+"hora": "16/12 04:00",
+"p": 1797404400,
+"outros": []
+},
+{
+"id": 1121,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Embraer ganha aliados nos EUA: aéreas americanas reforçam pressão contra tarifaço de Trump",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/16/embraer-ganha-aliados-nos-eua-aereas-americanas-reforcam-pressao-contra-tarifaco-de-trump.ghtml",
+"sub": "Empresas aéreas dos Estados Unidos e associações privadas do setor entraram na pressão junto ao governo Donald Trump para barrar a tarifa de 10% sobre aviões da Embraer proposta pelo Escritório do Representante Comercial dos Estados Unidos (USTR). As companhias aéreas domésticas americanas, duas ass",
+"hora": "16/12 04:00",
+"p": 1797404400,
+"outros": []
+},
 {
 "id": 1118,
 "nota": 8,
@@ -76,7 +98,13 @@
 "sub": "O Senado deve analisar nesta quarta-feira o projeto de lei que estabelece uma regulação econômica para as big techs no Brasil. Aprovada pela Câmara dos Deputados no início do mês, a proposta é uma das prioridades do governo do presidente Luiz Inácio Lula da Silva no Congresso e impõe regras mais ríg",
 "hora": "16/12 00:01",
 "p": 1797390060,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Senado analisa hoje projetos sobre big techs e quarentena para agências",
+"l": "https://www.cnnbrasil.com.br/politica/senado-analisa-hoje-projetos-sobre-big-techs-e-quarentena-para-agencias/"
+}
+]
 },
 {
 "id": 1112,
@@ -513,6 +541,11 @@
 "f": "CNN Brasil",
 "t": "Prazo da vista de Dino termina hoje e caso Master pode avançar no STF",
 "l": "https://www.cnnbrasil.com.br/politica/prazo-da-vista-de-dino-termina-hoje-e-caso-master-pode-avancar-no-stf/"
+},
+{
+"f": "Metrópoles",
+"t": "Master: prazo para Dino devolver processo sobre Moraes vence nesta quarta",
+"l": "https://www.metropoles.com/colunas/manoela-alcantara/master-prazo-para-dino-devolver-processo-sobre-moraes-vence-nesta-quarta"
 }
 ]
 },
