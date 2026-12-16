@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 23:01",
+"atualizado": "15/12 23:03",
 "alertas": [
+{
+"id": 1108,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Marcos Pereira rejeita convite, mas governo Lula ainda conta com partido de Tarcísio em ministério",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/marcos-pereira-rejeita-convite-mas-governo-lula-ainda-conta-com-partido-de-tarcisio-em-ministerio.shtml",
+"sub": "O presidente do Republicanos , deputado Marcos Pereira (SP), descartou a aliados a possibilidade de se tornar ministro de Lula (PT). A bancada da legenda na Câmara deseja embarcar no governo, mas a ala bolsonarista, ligada ao governador Tarcísio de Freitas (SP), tenta evitar uma aliança com o petist",
+"hora": "15/12 23:00",
+"p": 1797386400,
+"outros": []
+},
 {
 "id": 1107,
 "nota": 7,
