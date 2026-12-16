@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 17:00",
+"atualizado": "16/12 17:02",
 "alertas": [
 {
 "id": 1193,
@@ -4008,23 +4008,6 @@
 "hora": "14/12 17:16",
 "p": 1797279367,
 "outros": []
-},
-{
-"id": 948,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Benefício aos bancos aprovado pela Câmara coloca Lula em saia justa",
-"link": "https://www.metropoles.com/colunas/andreza-matais/beneficio-aos-bancos-aprovado-pela-camara-coloca-lula-em-saia-justa",
-"sub": "Fazenda e Senado defendem restringir a medida ao agro; sanção que amplia para todos os créditos tributários poderá ficar a cargo de Alckmin",
-"hora": "14/12 16:58",
-"p": 1797278321,
-"outros": [
-{
-"f": "Folha",
-"t": "Brasil não estabelece critérios para destinar recursos da Cide Digital ao jornalismo, ao contrário de outros países",
-"l": "https://c-level.folha.uol.com.br/negocios/2026/12/brasil-nao-estabelece-criterios-para-destinar-recursos-da-cide-digital-ao-jornalismo-ao-contrario-de-outros-paises.shtml"
-}
-]
 }
 ]
 }
