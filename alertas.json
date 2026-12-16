@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 20:25",
+"atualizado": "16/12 20:27",
 "alertas": [
 {
 "id": 1218,
@@ -10,6 +10,17 @@
 "sub": "Advogado do grupo Prerrogativas tem apoio do PT de São Paulo e de movimentos sociais, mas enfrenta resistência no Supremo",
 "hora": "16/12 20:23",
 "p": 1797463433,
+"outros": []
+},
+{
+"id": 1219,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Governo vai adiar para março a obrigação de emitir nota fiscal sobre aluguel",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/16/governo-vai-adiar-para-marco-a-obrigacao-de-emitir-nota-fiscal-sobre-aluguel.ghtml",
+"sub": "O governo vai adiar de janeiro para março a obrigatoriedade de emissão da Nota Fiscal de Serviços Eletrônica (NFS-e) nas operações de aluguel, de acordo com o Ministério da Fazenda. Segundo a pasta, a mudança ainda depende da publicação de um ato conjunto. A exigência faz parte da Reforma Tributária",
+"hora": "16/12 20:12",
+"p": 1797462770,
 "outros": []
 },
 {
@@ -337,6 +348,11 @@
 "f": "Metrópoles",
 "t": "Congresso aprova projeto de Lula para conter poder de mercado das big techs",
 "l": "https://www.metropoles.com/brasil/congresso-aprova-projeto-de-lula-para-conter-poder-de-mercado-das-big-techs"
+},
+{
+"f": "O Globo",
+"t": "Empresas de tecnologia lamentam aprovação de lei de mercados digitais; organizações civis celebram",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/empresas-de-tecnologia-lamentam-aprovacao-de-lei-de-mercados-digitais-organizacoes-civis-celebram.ghtml"
 }
 ]
 },
