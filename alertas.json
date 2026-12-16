@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 16:51",
+"atualizado": "16/12 16:53",
 "alertas": [
+{
+"id": 1193,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Governo nega brecha em pacote fiscal e fala em ‘medidas legais’ após aprovação de jabutis na Câmara",
+"link": "https://www.estadao.com.br/economia/governo-nega-brecha-em-pacote-fiscal-e-fala-em-medidas-legais-apos-aprovacao-de-jabutis-na-camara/",
+"sub": "Governo tenta conter danos de jabutis no pacote fiscal, sinalizando risco à credibilidade da meta de resultado primário.",
+"hora": "16/12 16:32",
+"p": 1797449526,
+"outros": []
+},
 {
 "id": 1192,
 "nota": 8,
@@ -4024,17 +4035,6 @@
 "sub": "A incerteza sobre o retorno de Marina Silva ao Ministério do Meio Ambiente abriu uma frente de disputa pelo comando da pasta no próximo governo do presidente Luiz Inácio Lula da Silva. Um ofício enviado ao chefe do Executivo pela Secretaria Nacional do PT responsável pelo campo ambiental, na semana",
 "hora": "14/12 16:52",
 "p": 1797277920,
-"outros": []
-},
-{
-"id": 946,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Estudo aponta diferença de até R$ 18 bi na arrecadação prevista do ‘imposto do pecado’",
-"link": "https://veja.abril.com.br/economia/estudo-aponta-diferenca-de-ate-r-18-bi-na-arrecadacao-prevista-do-imposto-do-pecado/",
-"sub": "Levantamento do Ranking dos Políticos estima arrecadação entre R$ 24 bilhões e R$ 29 bilhões em 2027, ante previsão de R$ 42 bilhões no Orçamento",
-"hora": "14/12 16:49",
-"p": 1797277758,
 "outros": []
 }
 ]
