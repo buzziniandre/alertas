@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 12:20",
+"atualizado": "16/12 12:25",
 "alertas": [
+{
+"id": 1160,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Brasil avalia retaliação aos EUA com big techs e minerais críticos, diz jornal",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/brasil-avalia-retaliacao-aos-eua-com-big-techs-e-minerais-criticos-diz-jornal.shtml",
+"sub": "O governo do presidente Luiz Inácio Lula da Silva (PT) avalia uma nova rodada de taxação sobre big techs e travas à exportação de minerais críticos para os Estados Unidos , incluindo terras raras, como possíveis formas de retaliação ao tarifaço norte-americano contra produtos brasileiros , informou",
+"hora": "16/12 12:20",
+"p": 1797434400,
+"outros": []
+},
 {
 "id": 1159,
 "nota": 7,
