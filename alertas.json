@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 19:00",
+"atualizado": "16/12 19:04",
 "alertas": [
+{
+"id": 1212,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Mendonça será relator no STF de ação da OAB contra emenda do ajuste fiscal",
+"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/mendonca-sera-relator-no-stf-de-acao-da-oab-contra-emenda-do-ajuste-fiscal.shtml",
+"sub": "A ação contra a emenda constitucional do ajuste fiscal , proposta pela OAB (Ordem dos Advogados do Brasil) no STF (Supremo Tribunal Federal), será relatada pelo ministro André Mendonça . Leia mais (12/16/2026 - 19h00)",
+"hora": "16/12 19:00",
+"p": 1797458400,
+"outros": []
+},
 {
 "id": 1211,
 "nota": 7,
@@ -76,6 +87,11 @@
 "f": "Metrópoles",
 "t": "Câmara aprova punição a bancos que negarem conta ou crédito a políticos",
 "l": "https://www.metropoles.com/brasil/camara-aprova-punicao-a-bancos-que-negarem-conta-ou-credito-a-politicos"
+},
+{
+"f": "Poder360",
+"t": "Câmara aprova projeto que proíbe banco de recusar conta a políticos",
+"l": "https://www.poder360.com.br/poder-congresso/camara-aprova-projeto-que-proibe-banco-de-recusar-conta-a-politicos/"
 }
 ]
 },
