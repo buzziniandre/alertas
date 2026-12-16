@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 04:18",
+"atualizado": "16/12 04:31",
 "alertas": [
+{
+"id": 1123,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "De volta do G20, Lula deve conversar com ministros que deixarão o governo",
+"link": "https://www.metropoles.com/brasil/de-volta-do-g20-lula-deve-conversar-com-ministros-que-deixarao-o-governo",
+"sub": "Lula pretende conversar com ministros que ficarão de fora de seu quarto mandato antes de oficializar leva de nomes da nova Esplanada",
+"hora": "16/12 04:30",
+"p": 1797406206,
+"outros": []
+},
 {
 "id": 1122,
 "nota": 7,
