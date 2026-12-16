@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 04:07",
+"atualizado": "16/12 04:16",
 "alertas": [
 {
 "id": 1122,
@@ -54,7 +54,13 @@
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) deve ter nova rodada de reuniões com presidentes de partidos do chamado Centrão em seu retorno dos Estados Unidos, a partir desta quarta, para concluir as conversas de montagem de governo e anunciar o primeiro escalão de seu próximo mandato. O petista volt",
 "hora": "16/12 03:30",
 "p": 1797402600,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "O ministério que virou ringue entre PT e PSOL no Lula 4",
+"l": "https://www.cnnbrasil.com.br/politica/o-ministerio-que-virou-ringue-entre-pt-e-psol-no-lula-4/"
+}
+]
 },
 {
 "id": 1117,
@@ -4009,17 +4015,6 @@
 "l": "https://www1.folha.uol.com.br/colunas/cecilia-machado/2026/12/ajuste-fiscal-nao-admite-excecoes.shtml"
 }
 ]
-},
-{
-"id": 881,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Após aprovar ajuste fiscal, Congresso pode restabelecer reajustes a servidores do Judiciário e Legislativo antes do recesso",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/14/apos-aprovar-ajuste-fiscal-congresso-pode-restabelecer-reajustes-a-servidores-do-judiciario-e-legislativo-antes-do-recesso.ghtml",
-"sub": "Dias após aprovar um pacote de ajuste fiscal que prevê mecanismos de contenção das despesas com pessoal dos três Poderes, o Congresso Nacional deve derrubar vetos do presidente Luiz Inácio Lula da Silva (PT) a aumentos salariais de servidores do Judiciário, do Senado, do Tribunal de Contas da União",
-"hora": "14/12 04:01",
-"p": 1797231661,
-"outros": []
 }
 ]
 }
