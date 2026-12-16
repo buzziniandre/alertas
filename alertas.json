@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 16:48",
+"atualizado": "16/12 16:51",
 "alertas": [
 {
 "id": 1192,
@@ -4036,33 +4036,6 @@
 "hora": "14/12 16:49",
 "p": 1797277758,
 "outros": []
-},
-{
-"id": 945,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Fundador da Reag diz em delação que Jaques Wagner recebia propina mensal, afirma site",
-"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/14/fundador-da-reag-diz-em-delacao-que-jaques-wagner-recebia-propina-mensal-afirma-site.htm",
-"sub": "O fundador da Reag, João Carlos Mansur, afirmou em delação à Polícia Federal que o senador Jaques Wagner (PT-BA) recebia propina mensalmente pela criação do Credcesta, cartão utilizado pelo Banco Master para cobrar crédito consignado na Bahia. A informação é do portal UOL.",
-"hora": "14/12 16:39",
-"p": 1797277140,
-"outros": [
-{
-"f": "Folha",
-"t": "Ex-dono da Reag diz à PF ter emprestado US$ 100 mil para filha de Jaques Wagner",
-"l": "https://c-level.folha.uol.com.br/financas/2026/12/ex-dono-da-reag-diz-a-pf-ter-emprestado-us-100-mil-para-filha-de-jaques-wagner.shtml"
-},
-{
-"f": "UOL",
-"t": "Daniela Lima: Jaques Wagner se tornou verdadeira dor de cabeça para Lula",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/daniela-lima-jaques-wagner-se-tornou-verdadeira-dor-de-cabeca-para-lula.ghtm"
-},
-{
-"f": "Poder360",
-"t": "Fundador da Reag cita em delação propina a Jaques Wagner, que nega",
-"l": "https://www.poder360.com.br/poder-congresso/fundador-da-reag-cita-em-delacao-propina-a-jaques-wagner-que-nega/"
-}
-]
 }
 ]
 }
