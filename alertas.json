@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 21:46",
+"atualizado": "15/12 22:01",
 "alertas": [
+{
+"id": 1103,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Alcolumbre defende votar PEC do fim da reeleição antes do recesso parlamentar",
+"link": "https://valor.globo.com/politica/noticia/2026/12/15/alcolumbre-sinaliza-querer-votar-ainda-nesta-semana-pec-do-fim-da-reeleicao.ghtml",
+"sub": "Manchete atualizada (antes: “Alcolumbre sinaliza querer votar ainda nesta semana PEC do fim da reeleição”). Às vésperas do início do recesso do Legislativo, o presidente do Senado, Davi Alcolumbre (União-AP), indicou que pretende votar, ainda nesta semana, uma proposta de emenda à Constituição (PEC)",
+"hora": "15/12 22:01",
+"p": 1797382881,
+"outros": []
+},
 {
 "id": 1102,
 "nota": 7,
@@ -249,17 +260,6 @@
 "sub": "Alcolumbre sinaliza votação expressa da PEC do fim da reeleição e mandatos de cinco anos.",
 "hora": "15/12 18:19",
 "p": 1797369544,
-"outros": []
-},
-{
-"id": 1089,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Alcolumbre sinaliza querer votar ainda nesta semana PEC do fim da reeleição",
-"link": "https://valor.globo.com/politica/noticia/2026/12/15/alcolumbre-sinaliza-querer-votar-ainda-nesta-semana-pec-do-fim-da-reeleicao.ghtml",
-"sub": "O presidente do Senado, Davi Alcolumbre (União-AP), sinalizou querer votar a proposta de emenda à Constituição (PEC) que acaba com a reeleição para cargos do Executivo a partir de 2034 e faz as eleições gerais e municipais coincidirem a cada cinco anos. O texto também aumenta de quatro para cinco an",
-"hora": "15/12 18:16",
-"p": 1797369395,
 "outros": []
 },
 {
