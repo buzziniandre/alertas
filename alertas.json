@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 17:20",
+"atualizado": "16/12 17:28",
 "alertas": [
+{
+"id": 1197,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula prevê anunciar ministros do centrão até o fim da semana",
+"link": "https://www.cnnbrasil.com.br/blogs/debora-bergamasco/politica/lula-preve-anunciar-ministros-do-centrao-ate-o-fim-da-semana/",
+"sub": "Definição de calendário para anúncio de ministros do centrão reduz incerteza política sobre a base de apoio do governo.",
+"hora": "16/12 17:28",
+"p": 1797452934,
+"outros": []
+},
 {
 "id": 1196,
 "nota": 8,
@@ -302,7 +313,13 @@
 "sub": "A Assembleia Legislativa do Rio de Janeiro (Alerj) vota nesta quarta-feira, 16, em caráter definitivo, o projeto que reajusta os salários do governador, do vice-governador, dos secretários e dos subsecretários estaduais. A proposta eleva a remuneração do chefe do Executivo de R$ 21.868,14 para R$ 36",
 "hora": "16/12 13:28",
 "p": 1797438480,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Alerj aprova aumento de salário de governador do RJ e secretários",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/alerj-aprova-aumento-de-salario-de-governador-do-rj-e-secretarios.shtml"
+}
+]
 },
 {
 "id": 1171,
