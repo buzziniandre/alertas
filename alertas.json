@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 06:02",
+"atualizado": "16/12 06:04",
 "alertas": [
 {
 "id": 1133,
@@ -10,6 +10,17 @@
 "sub": "Alckmin e Trabuco são os 2 ministros confirmados; outros 28 nomes estão em discussão para integrar a Esplanada",
 "hora": "16/12 06:00",
 "p": 1797411616,
+"outros": []
+},
+{
+"id": 1134,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "As apostas para o time de Trabuco",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/as-apostas-para-o-time-de-trabuco.ghtml",
+"sub": "Faz três semanas que Luiz Carlos Trabuco foi anunciado por Lula como futuro ministro da Fazenda. Até agora, nenhum sinal de como será sua equipe econômica. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "16/12 05:52",
+"p": 1797411121,
 "outros": []
 },
 {
@@ -131,7 +142,13 @@
 "sub": "Pauta de votações na Câmara com impacto fiscal e regulatório pode pressionar curva de juros e câmbio hoje.",
 "hora": "16/12 04:07",
 "p": 1797404871,
-"outros": []
+"outros": [
+{
+"f": "Veja",
+"t": "Com Orçamento adiado, Câmara pode apreciar propostas polêmicas nesta quarta",
+"l": "https://veja.abril.com.br/politica/com-orcamento-adiado-camara-pode-apreciar-propostas-polemicas-nesta-quarta/"
+}
+]
 },
 {
 "id": 1120,
@@ -4012,17 +4029,6 @@
 "l": "https://www.estadao.com.br/economia/duquesa-de-tax/reforma-tributaria-quem-pagara-nova-cbs/"
 }
 ]
-},
-{
-"id": 894,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Lula quer usar dinheiro de big techs com jornalismo, mas não explica",
-"link": "https://www.poder360.com.br/poder-governo/lula-quer-usar-dinheiro-de-big-techs-com-jornalismo-mas-nao-explica/",
-"sub": "PL do ajuste fiscal diz que recursos arrecadados com a Cide-Digital poderão ser usados para a \"promoção da sustentabilidade econômica do jornalismo\", só que não está claro quem decide nem quais veículos receberiam algum aporte",
-"hora": "14/12 06:00",
-"p": 1797238850,
-"outros": []
 },
 {
 "id": 895,
