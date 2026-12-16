@@ -1,15 +1,26 @@
 {
-"atualizado": "16/12 13:50",
+"atualizado": "16/12 13:55",
 "alertas": [
+{
+"id": 1175,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Marinho confirma que levará a Lula, em janeiro, nova proposta de liberação do saldo retido no saque-aniversário",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/16/marinho-confirma-que-levara-a-lula-em-janeiro-nova-proposta-de-liberacao-do-saldo-retido-no-saque-aniversario.ghtml",
+"sub": "O ministro do Trabalho e Emprego, Luiz Marinho, confirmou que pretende apresentar ao presidente Luiz Inácio Lula da Silva (PT) uma proposta de nova rodada de liberação do Fundo de Garantia do Tempo de Serviço (FGTS) para trabalhadores que optaram pelo saque-aniversário. A informação foi antecipada p",
+"hora": "16/12 13:50",
+"p": 1797439855,
+"outros": []
+},
 {
 "id": 1174,
 "nota": 7,
 "fonte": "Metrópoles",
 "titulo": "Câmara dos Deputados propõe reajuste de 21,55% para servidores até 2030",
 "link": "https://www.metropoles.com/colunas/grande-angular/camara-dos-deputados-propoe-reajuste-de-2155-para-servidores-ate-2030",
-"sub": "Câmara propõe reajuste de 21,55% para servidores até 2030, gerando impacto fiscal de médio prazo.",
-"hora": "16/12 13:50",
-"p": 1797439834,
+"sub": "Proposta assinada por Hugo Motta prevê quatro aumentos de 5% e parcela adicional equivalente ao salário para ocupantes de cargos especiais",
+"hora": "16/12 13:49",
+"p": 1797439786,
 "outros": []
 },
 {
