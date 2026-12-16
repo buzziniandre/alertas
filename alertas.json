@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 19:23",
+"atualizado": "16/12 19:29",
 "alertas": [
+{
+"id": 1215,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Na mira do ajuste fiscal, gastos tributários devem ganhar nova governança",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/16/na-mira-do-ajuste-fiscal-gastos-tributarios-devem-ganhar-nova-governanca.ghtml",
+"sub": "Na mira do ajuste fiscal, os gastos tributários deverão ganhar uma nova governança a partir do ano que vem. Uma proposta foi elaborada pelas áreas técnicas dos ministérios da Fazenda e do Planejamento para ser entregue à nova equipe de governo, que precisará elaborar um decreto para regulamentar a l",
+"hora": "16/12 19:25",
+"p": 1797459938,
+"outros": []
+},
 {
 "id": 1214,
 "nota": 7,
@@ -108,6 +119,11 @@
 "f": "UOL",
 "t": "Tarifa de Itaipu cai 27,7% em 2027, mas valor é provisório",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/16/tarifa-de-itaipu-cai-277-em-2027-mas-valor-e-provisorio.ghtm"
+},
+{
+"f": "CNN Brasil",
+"t": "Tarifa de Itaipu cai 27,7%, mas fica acima do valor pedido por consumidores",
+"l": "https://www.cnnbrasil.com.br/infra/tarifa-de-itaipu-cai-277-mas-fica-acima-do-valor-pedido-por-consumidores/"
 }
 ]
 },
@@ -153,9 +169,19 @@
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/16/camara-analisa-pl-discriminacao-de-bancos-a-politicos-investigados.htm"
 },
 {
+"f": "UOL",
+"t": "Câmara aprova mudanças do Senado ao PL que pune bancos por discriminar políticos",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/16/camara-aprova-mudancas-do-senado-ao-pl-que-pune-bancos-por-discriminar-politicos.htm"
+},
+{
 "f": "Valor",
 "t": "Câmara aprova projeto que pune bancos por discriminação contra pessoa politicamente exposta",
 "l": "https://valor.globo.com/financas/noticia/2026/12/16/cmara-aprova-projeto-que-pune-bancos-por-discriminao-contra-pessoa-politicamente-exposta.ghtml"
+},
+{
+"f": "Valor",
+"t": "Febraban diz que projeto aprovado na Câmara enfraquece combate ao crime organizado",
+"l": "https://valor.globo.com/financas/noticia/2026/12/16/febraban-diz-que-projeto-aprovado-na-camara-enfraquece-combate-ao-crime-organizado.ghtml"
 }
 ]
 },
