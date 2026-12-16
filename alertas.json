@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 10:34",
+"atualizado": "16/12 10:45",
 "alertas": [
+{
+"id": 1155,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Nova regra dos precatórios ameaça pagamentos de 2027 e é contestada pela OAB no STF",
+"link": "https://valor.globo.com/financas/noticia/2026/12/16/nova-regra-dos-precatrios-ameaa-pagamentos-de-2027-e-contestada-pela-oab-no-stf.ghtml",
+"sub": "Os credores da União que aguardam o pagamento de precatórios em 2027 correm o risco de ter seus créditos retirados da lista de pagamentos do próximo ano. A Emenda Constitucional (EC) 143, promulgada na sexta-feira (11) como parte do pacote de ajuste fiscal do governo, permite à União suspender o pag",
+"hora": "16/12 10:35",
+"p": 1797428144,
+"outros": []
+},
 {
 "id": 1154,
 "nota": 7,
@@ -300,6 +311,11 @@
 "f": "Poder360",
 "t": "Ministério do Trabalho lança site sobre o fim da 6 X 1",
 "l": "https://www.poder360.com.br/poder-economia/ministerio-do-trabalho-lanca-site-sobre-o-fim-da-6-x-1/"
+},
+{
+"f": "G1",
+"t": "Governo lança plataforma para orientar empresas e trabalhadores sobre transição da 6x1 para 5x2",
+"l": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/governo-lanca-plataforma-para-orientar-transicao-da-6x1-para-5x2.ghtml"
 }
 ]
 },
