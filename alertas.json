@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 09:15",
+"atualizado": "16/12 09:19",
 "alertas": [
 {
 "id": 1142,
@@ -42,6 +42,11 @@
 "f": "Poder360",
 "t": "Governo publica lei que reúne medidas do novo pacote fiscal",
 "l": "https://www.poder360.com.br/poder-governo/governo-publica-lei-que-reune-medidas-do-novo-pacote-fiscal/"
+},
+{
+"f": "G1",
+"t": "Governo sanciona lei que taxa big techs, aumenta imposto sobre bancos e acaba com isenção de investimentos",
+"l": "https://g1.globo.com/politica/noticia/2026/12/16/governo-sanciona-lei-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-acaba-com-isencao-de-investimentos.ghtml"
 }
 ]
 },
@@ -4002,93 +4007,6 @@
 "hora": "14/12 09:30",
 "p": 1797251408,
 "outros": []
-},
-{
-"id": 898,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Fim da escala 6x1: Moraes acompanha Dino no STF e vota contra adiamento do início da escala; placar é de 2x0",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/14/stf-6x1.ghtml",
-"sub": "Manchete atualizada (antes: “Fim da escala 6x1: Com voto de Dino contra o adiamento do início da escala, STF retoma julgamento sobre jornada de trabalho”). O Supremo Tribunal Federal (STF) retoma nesta segunda-feira o julgamento de quatro ações sobre o fim da escala de trabalho 6x1. A Corte analisa ",
-"hora": "14/12 09:25",
-"p": 1797251121,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "STF tem 2 a 0 a favor do início da escala 5x2 em 16 de dezembro",
-"l": "https://www.cnnbrasil.com.br/politica/stf-julga-acoes-transicao-escala-5x2/"
-},
-{
-"f": "UOL",
-"t": "Moraes acompanha Dino e vota para transição à 5x2 começar na quarta-feira",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/moraes-acompanha-dino-e-vota-para-transicao-a-5x2-comecar-na-quarta-feira.ghtm"
-},
-{
-"f": "Metrópoles",
-"t": "Moraes vota e acompanha Dino pelo início da escala 5x2 em 16 de dezembro",
-"l": "https://www.metropoles.com/brasil/stf-vota-inicio-da-escala-5x2-em-16-de-dezembro"
-},
-{
-"f": "Metrópoles",
-"t": "Moraes vota e acompanha Dino pelo início da escala 5x2 em 16 de dezembro",
-"l": "https://www.metropoles.com/brasil/moraes-vota-e-acompanha-dino-pelo-inicio-da-escala-5x2-em-16-de-dezembro"
-},
-{
-"f": "Poder360",
-"t": "Moraes acompanha Dino para manter fim da 6 X 1 a partir de 4ª",
-"l": "https://www.poder360.com.br/poder-justica/moraes-acompanha-dino-para-manter-fim-da-6-x-1-a-partir-de-4a/"
-},
-{
-"f": "Veja",
-"t": "Moraes acompanha Dino e STF tem dois votos para manter início da escala 5×2 nesta semana",
-"l": "https://veja.abril.com.br/brasil/moraes-acompanha-dino-e-stf-tem-dois-votos-para-manter-inicio-da-escala-5x2-nesta-semana/"
-},
-{
-"f": "G1",
-"t": "Moraes acompanha Dino para manter prazo de implementação da escala 5x2; placar é 2x0",
-"l": "https://g1.globo.com/politica/noticia/2026/12/14/julgamento-5x2-stf.ghtml"
-},
-{
-"f": "CBN",
-"t": "STF tem dois votos para manter início da escala 5x2 na quarta-feira",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/14/stf-tem-dois-votos-para-manter-inicio-da-escala-5x2-na-quarta-feira.ghtml"
-},
-{
-"f": "Folha",
-"t": "No fim da 6x1, Brasil ignorou os dados",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/no-fim-da-6x1-brasil-ignorou-os-dados.shtml"
-},
-{
-"f": "UOL",
-"t": "STF tem 2 a 0 para manter início da escala 5x2 nesta quarta-feira",
-"l": "https://tnonline.uol.com.br/noticias/cotidiano/stf-tem-2-a-0-para-manter-inicio-da-escala-5x2-nesta-quarta-feira-1181949"
-},
-{
-"f": "Valor",
-"t": "Industrial AI: IFS quer provar que produtividade não exige mais gente",
-"l": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/14/industrial-ai-ifs-quer-provar-que-produtividade-nao-exige-mais-gente-1.ghtml"
-},
-{
-"f": "UOL",
-"t": "Escala 5x2: por que trabalhador poderá fazer 8h24 por dia sem hora extra?",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/14/escala-5x2-por-que-trabalhador-podera-fazer-8h24-por-dia-sem-hora-extra.ghtm"
-},
-{
-"f": "Valor",
-"t": "Moraes acompanha Dino e vota para manter fim da escala 6x1 nesta quarta",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/14/moraes-acompanha-dino-e-vota-para-manter-fim-da-escala-6x1-nesta-quarta.ghtml"
-},
-{
-"f": "SBT News",
-"t": "STF tem 3 x 0 para manter calendário do fim da 6x1",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/julgamento-stf-calendario-fim-da-6x1"
-},
-{
-"f": "Metrópoles",
-"t": "Cármen, Moraes e Dino votam pelo início da escala 5x2 nesta quarta (16/12)",
-"l": "https://www.metropoles.com/colunas/manoela-alcantara/stf-vota-inicio-da-escala-5x2-em-16-de-dezembro"
-}
-]
 },
 {
 "id": 899,
