@@ -1,6 +1,28 @@
 {
-"atualizado": "15/12 23:52",
+"atualizado": "16/12 00:07",
 "alertas": [
+{
+"id": 1113,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Senado analisa nesta quarta-feira projeto que regulamenta atuação econômica das big techs",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/16/senado-analisa-nesta-quarta-feira-projeto-que-regulamenta-atuacao-economica-das-big-techs.ghtml",
+"sub": "O Senado deve analisar nesta quarta-feira o projeto de lei que estabelece uma regulação econômica para as big techs no Brasil. Aprovada pela Câmara dos Deputados no início do mês, a proposta é uma das prioridades do governo do presidente Luiz Inácio Lula da Silva no Congresso e impõe regras mais ríg",
+"hora": "16/12 00:01",
+"p": 1797390060,
+"outros": []
+},
+{
+"id": 1112,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Senado vota projeto que flexibiliza quarentena para indicações políticas em agências reguladoras",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/16/senado-vota-projeto-que-flexibiliza-quarentena-para-indicacoes-politicas-em-agencias-reguladoras.ghtml",
+"sub": "O Senado deve votar nesta quarta-feira o projeto de lei que flexibiliza o período de quarentena para que dirigentes partidários e pessoas que tenham atuado na organização de campanhas eleitorais assumam cargos de direção em agências reguladoras federais. A análise da proposta foi adiada duas vezes n",
+"hora": "16/12 00:00",
+"p": 1797390000,
+"outros": []
+},
 {
 "id": 1110,
 "nota": 8,
@@ -71,9 +93,39 @@
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/stf-tem-cinco-votos-contra-adiamento-da-nova-escala-5x2-zanin-acompanha-relator.shtml"
 },
 {
-"f": "Folha",
-"t": "Veja o que muda para trabalhadores e empregadores com o fim da escala 6x1",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-para-trabalhadores-e-empregadores-com-o-fim-da-escala-6x1.shtml"
+"f": "G1",
+"t": "Fim da escala 6x1 afeta quem trabalha de segunda a sexta; entenda",
+"l": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-trabalha-de-segunda-a-sexta.ghtml"
+},
+{
+"f": "G1",
+"t": "Fim da escala 6x1: veja como denunciar empresas que descumprem a nova jornada",
+"l": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-veja-como-denunciar.ghtml"
+},
+{
+"f": "G1",
+"t": "Escala 5x2 começa a valer nesta quarta; veja 12 perguntas e respostas sobre as novas regras",
+"l": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/escala-5x2-duvidas.ghtml"
+},
+{
+"f": "Valor",
+"t": "Na escala 5x2, que começa a valer nesta quarta, feriado conta como folga?",
+"l": "https://valor.globo.com/legislacao/noticia/2026/12/16/na-escala-5x2-que-comeca-a-valer-nesta-quarta-feriado-conta-como-folga.ghtml"
+},
+{
+"f": "G1",
+"t": "Escala 5x2: hora extra fica mais cara a partir desta quarta; calculadora do g1 mostra como fica",
+"l": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/hora-extra-calculadora-5x2.ghtml"
+},
+{
+"f": "UOL",
+"t": "Escala 5x2: conheça as regras que passam a valer hoje",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/16/escala-5x2-veja-regras-para-salario-folgas-e-plantoes.ghtm"
+},
+{
+"f": "PlatôBR",
+"t": "O ponto a ponto da decisão do STF que manteve o início da escala 5x2 nesta quarta",
+"l": "https://platobr.com.br/o-ponto-a-ponto-da-decisao-do-stf-que-manteve-o-inicio-da-escala-5x2-nesta-quarta"
 }
 ]
 },
@@ -537,6 +589,11 @@
 "f": "SBT News",
 "t": "Alcolumbre sinaliza votar PEC que acaba com reeleição ainda neste ano",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/alcolumbre-sinaliza-votar-pec-que-acaba-com-reeleicao-ainda-neste-ano"
+},
+{
+"f": "O Globo",
+"t": "Alcolumbre diz haver consenso pela PEC do fim da reeleição e promete encaminhar votação",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/16/alcolumbre-diz-haver-consenso-pela-pec-do-fim-da-reeleicao-e-promete-encaminhar-votacao.ghtml"
 }
 ]
 },
@@ -724,6 +781,26 @@
 "f": "SBT News",
 "t": "STF mantém início da 5x2 nesta quarta (16) por 8 votos a 2",
 "l": "https://sbtnews.sbt.com.br/noticia/brasil/stf-deve-concluir-julgamento-da-escala-5x2-nesta-terca"
+},
+{
+"f": "O Globo",
+"t": "Escala 5x2 começa a valer hoje: veja o que muda na jornada de trabalho e entenda as novas regras",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/escala-5x2-comeca-a-valer-hoje-veja-o-que-muda-na-jornada-de-trabalho-e-entenda-as-novas-regras.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Escala 5x2 entra em vigor: entenda ponto a ponto da decisão do STF sobre a nova jornada",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/escala-5x2-entra-em-vigor-entenda-ponto-a-ponto-da-decisao-do-stf-sobre-a-nova-jornada.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Escala 5x2: saiba o que muda a partir de hoje para empregadores de babás, cuidadores e domésticas",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/escala-5x2-saiba-o-que-muda-a-partir-de-hoje-para-empregadores-de-babas-cuidadores-e-domesticas.ghtml"
+},
+{
+"f": "Folha",
+"t": "Veja o que muda para trabalhadores e empregadores com o fim da escala 6x1",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-para-trabalhadores-e-empregadores-com-o-fim-da-escala-6x1.shtml"
 }
 ]
 },
