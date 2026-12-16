@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 20:29",
+"atualizado": "16/12 20:40",
 "alertas": [
+{
+"id": 1221,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Lula prepara troca de líderes no Congresso; veja quem pode assumir",
+"link": "https://www.poder360.com.br/poder-congresso/lula-prepara-troca-de-lideres-no-congresso-veja-quem-pode-assumir/",
+"sub": "Alencar Santana (PT), Carlos Zarattini (PT) e Marcelo Castro (MDB) estão entre os cotados para assumir postos de articulação política",
+"hora": "16/12 20:40",
+"p": 1797464407,
+"outros": []
+},
 {
 "id": 1220,
 "nota": 7,
@@ -60,7 +71,13 @@
 "sub": "O deputado Aguinaldo Ribeiro (PP-PB), relator do projeto de lei que regulamenta o uso de Inteligência Artificial (IA) apresentou uma nova versão do texto nesta quarta-feira. Entre as mudanças feitas em relação ao texto aprovado pelo Senado estão a criação de linha de crédito para financiar o setor e",
 "hora": "16/12 20:07",
 "p": 1797462423,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Parecer do marco da IA mantém pagamento por direitos autorais",
+"l": "https://www.poder360.com.br/poder-congresso/parecer-do-marco-da-ia-mantem-pagamento-por-direitos-autorais/"
+}
+]
 },
 {
 "id": 1215,
@@ -289,6 +306,11 @@
 "f": "Poder360",
 "t": "Saiba como cada deputado votou para proibir que bancos barrem políticos",
 "l": "https://www.poder360.com.br/poder-congresso/saiba-como-cada-deputado-votou-para-proibir-que-bancos-barrem-politicos/"
+},
+{
+"f": "UOL",
+"t": "Entidades reagem à punição a bancos que recusarem serviços a políticos",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/16/entidades-reagem-a-punicao-a-bancos-que-recusarem-servicos-a-politicos.htm"
 }
 ]
 },
