@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 22:47",
+"atualizado": "15/12 22:54",
 "alertas": [
+{
+"id": 1106,
+"nota": 8,
+"fonte": "G1",
+"titulo": "STF conclui julgamento sobre a implementação da escala 5x2; transição para a nova jornada de trabalho começa nesta quarta",
+"link": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
+"sub": "Manchete atualizada (antes: “STF forma maioria para que implementação da escala 5x2 comece na quarta-feira”). STF forma maioria para manter início da escala 5x2 nesta quarta-feira (16) O Supremo Tribunal Federal (STF) concluiu o julgamento de quatro ações que questionavam a regra de transição para o",
+"hora": "15/12 22:54",
+"p": 1797386066,
+"outros": []
+},
 {
 "id": 1105,
 "nota": 7,
@@ -8,8 +19,8 @@
 "titulo": "STF mantém início da escala de trabalho 5x2 para esta quarta-feira",
 "link": "https://www.estadao.com.br/economia/dino-antecipa-voto-e-propoe-manter-inicio-da-5x2-no-dia-16-com-jornada-de-8h24-durante-transicao/",
 "sub": "Manchete atualizada (antes: “STF forma maioria para manter início da escala 5x2 nesta quarta-feira”).",
-"hora": "15/12 22:47",
-"p": 1797385670,
+"hora": "15/12 22:50",
+"p": 1797385803,
 "outros": [
 {
 "f": "Metrópoles",
@@ -763,23 +774,6 @@
 ]
 },
 {
-"id": 1066,
-"nota": 7,
-"fonte": "G1",
-"titulo": "STF forma maioria para que implementação da escala 5x2 comece na quarta-feira",
-"link": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
-"sub": "Manchete atualizada (antes: “Julgamento no STF sobre prazo para implementação da escala 5x2 termina nesta terça-feira; placar é de 3x0 por início na quarta”). Fachada do Supremo Tribunal Federal (STF) Fellipe Sampaio/STF O Supremo Tribunal Federal (STF) formou maioria para manter as decisões do mini",
-"hora": "15/12 16:19",
-"p": 1797362385,
-"outros": [
-{
-"f": "UOL",
-"t": "STF forma maioria e escala 5x2 começa nesta quarta (16); veja o que muda",
-"l": "https://economiareal.uol.com.br/noticia/economia/stf-forma-maioria-e-escala-5x2-comeca-nesta-quarta-16-veja-o-que-muda-2340"
-}
-]
-},
-{
 "id": 1068,
 "nota": 8,
 "fonte": "SBT News",
@@ -795,6 +789,17 @@
 "l": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/escala-5x2-duvidas.ghtml"
 }
 ]
+},
+{
+"id": 1066,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "STF forma maioria e escala 5x2 começa nesta quarta (16); veja o que muda",
+"link": "https://economiareal.uol.com.br/noticia/economia/stf-forma-maioria-e-escala-5x2-comeca-nesta-quarta-16-veja-o-que-muda-2340",
+"sub": "Maioria do Supremo rejeita adiamento pedido por comércio e indústria; jornada cai de 44 para 42 horas, e trabalhador passa a ter 2 folgas por semana",
+"hora": "15/12 16:17",
+"p": 1797362220,
+"outros": []
 },
 {
 "id": 1067,
