@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 17:28",
+"atualizado": "16/12 17:40",
 "alertas": [
 {
 "id": 1197,
@@ -318,6 +318,11 @@
 "f": "Folha",
 "t": "Alerj aprova aumento de salário de governador do RJ e secretários",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/alerj-aprova-aumento-de-salario-de-governador-do-rj-e-secretarios.shtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Alerj aprova aumento e salário do governador vai para R$ 36 mil",
+"l": "https://www.cnnbrasil.com.br/politica/alerj-aprova-aumento-de-646-no-salario-do-governador/"
 }
 ]
 },
@@ -452,7 +457,13 @@
 "sub": "O governo do presidente Luiz Inácio Lula da Silva (PT) avalia uma nova rodada de taxação sobre big techs e travas à exportação de minerais críticos para os Estados Unidos , incluindo terras raras, como possíveis formas de retaliação ao tarifaço norte-americano contra produtos brasileiros , informou",
 "hora": "16/12 12:20",
 "p": 1797434400,
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "Sheinbaum rebate Trump após ser chamada de \"ótima bailarina\"",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/sheinbaum-rebate-trump-apos-ser-chamada-de-otima-bailarina"
+}
+]
 },
 {
 "id": 1159,
@@ -4000,58 +4011,6 @@
 "hora": "14/12 17:40",
 "p": 1797280826,
 "outros": []
-},
-{
-"id": 950,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Crise do BRB: governadora do DF se reúne com Durigan e Trabuco e fala em 'convergência' por 'solução definitiva'",
-"link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/crise-do-brb-governadora-do-df-se-reune-com-durigan-e-trabuco-e-fala-em-convergencia-e-solucao-definitiva.ghtml",
-"sub": "A governadora reeleita do Distrito Federal, Celina Leão (PP), se reuniu nesta segunda-feira (14) com o ministro da Fazenda, Dario Durigan, e com o futuro ministro Luiz Carlos Trabuco para tratar das possíveis saídas para a crise do Banco de Brasília. Em uma fala rápida após o encontro, Celina Leão e",
-"hora": "14/12 17:31",
-"p": 1797280311,
-"outros": [
-{
-"f": "O Globo",
-"t": "Após reunião com Durigan e Trabuco, governadora do DF diz que vai encaminhar ‘solução’ para BRB em poucos dias",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/14/apos-reuniao-com-durigan-e-trabuco-governadora-do-df-diz-que-vai-encaminhar-solucao-para-brb-em-poucos-dias.ghtml"
-},
-{
-"f": "Valor",
-"t": "Após reunião com Durigan e Trabuco, Celina Leão diz que 'solução definitiva' para o BRB está encaminhada",
-"l": "https://valor.globo.com/financas/noticia/2026/12/14/apos-reuniao-com-durigan-e-trabuco-celina-leao-diz-que-solucao-definitiva-para-o-brb-esta-encaminhada.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Celina agradece a Lula e Durigan após reunião sobre BRB: \"Solução em dias\".",
-"l": "https://www.metropoles.com/distrito-federal/celina-agradece-a-lula-e-durigan-apos-reuniao-sobre-brb-solucao-em-dias"
-},
-{
-"f": "Estadão",
-"t": "Celina diz que solução ao BRB será encaminhada ‘em poucos dias’, após reunião com Durigan e Trabuco",
-"l": "https://www.estadao.com.br/economia/celina-diz-que-solucao-ao-brb-sera-encaminhada-em-poucos-dias-apos-reuniao-com-durigan-e-trabuco/"
-},
-{
-"f": "CNN Brasil",
-"t": "Após reunião na Fazenda, Celina indica solução sobre BRB em “poucos dias”",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/apos-reuniao-na-fazenda-celina-indica-solucao-sobre-brb-em-poucos-dias/"
-},
-{
-"f": "Metrópoles",
-"t": "Trabuco acompanha negociação do Ministério da Fazenda com GDF sobre BRB",
-"l": "https://www.metropoles.com/colunas/grande-angular/trabuco-acompanha-negociacao-do-ministerio-da-fazenda-com-gdf-sobre-brb"
-},
-{
-"f": "Metrópoles",
-"t": "Celina volta a se reunir com Durigan nesta 3ª para discutir futuro do BRB",
-"l": "https://www.metropoles.com/distrito-federal/celina-volta-a-se-reunir-com-durigan-nesta-3a-para-discutir-futuro-do-brb"
-},
-{
-"f": "Valor",
-"t": "PGR deve deixar para 2027 análise de relatórios sobre ministros do STF citados no caso Master",
-"l": "https://valor.globo.com/politica/noticia/2026/12/14/analise-da-pgr-sobre-relatorios-do-caso-master-com-citacoes-a-ministros-do-stf-deve-ficar-para-fevereiro.ghtml"
-}
-]
 }
 ]
 }
