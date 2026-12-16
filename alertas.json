@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 22:54",
+"atualizado": "15/12 23:01",
 "alertas": [
+{
+"id": 1107,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Governo decide na 4ª se mantém isenção para óleo de dendê estrangeiro",
+"link": "https://www.poder360.com.br/poder-agro/governo-decide-na-4a-se-mantem-isencao-para-oleo-de-dende-estrangeiro/",
+"sub": "Política tarifária opõe indústria alimentícia e produtores nacionais de óleo de palma no Gecex",
+"hora": "15/12 22:59",
+"p": 1797386386,
+"outros": []
+},
 {
 "id": 1106,
 "nota": 8,
@@ -10,7 +21,13 @@
 "sub": "Manchete atualizada (antes: “STF forma maioria para que implementação da escala 5x2 comece na quarta-feira”). STF forma maioria para manter início da escala 5x2 nesta quarta-feira (16) O Supremo Tribunal Federal (STF) concluiu o julgamento de quatro ações que questionavam a regra de transição para o",
 "hora": "15/12 22:54",
 "p": 1797386066,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "STF conclui julgamento e, por maioria, mantém início da 5x2 nesta 4ª (16)",
+"l": "https://www.metropoles.com/colunas/manoela-alcantara/stf-placar-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira"
+}
+]
 },
 {
 "id": 1105,
@@ -21,13 +38,7 @@
 "sub": "Manchete atualizada (antes: “STF forma maioria para manter início da escala 5x2 nesta quarta-feira”).",
 "hora": "15/12 22:50",
 "p": 1797385803,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "STF conclui julgamento e, por maioria, mantém início da 5x2 nesta 4ª (16)",
-"l": "https://www.metropoles.com/colunas/manoela-alcantara/stf-placar-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira"
-}
-]
+"outros": []
 },
 {
 "id": 1104,
