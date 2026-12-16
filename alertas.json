@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 16:35",
+"atualizado": "16/12 16:48",
 "alertas": [
 {
 "id": 1192,
@@ -286,7 +286,13 @@
 "sub": "O Senado aprovou ontem (15) aumento da parcela do FAT (Fundo de Amparo ao Trabalhador) para inovação e digitalização financiadas pelo BNDES (Banco Nacional de Desenvolvimento Econômico e Social). As informações são da Rádio Senado.",
 "hora": "16/12 13:18",
 "p": 1797437891,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Senado aprova lei para prorrogar linha do BNDES com juros baixos para inovação até 2030",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/senado-aprova-lei-para-prorrogar-linha-do-bndes-com-juros-baixos-para-inovacao-ate-2030.ghtml"
+}
+]
 },
 {
 "id": 1167,
@@ -4030,23 +4036,6 @@
 "hora": "14/12 16:49",
 "p": 1797277758,
 "outros": []
-},
-{
-"id": 944,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "OAB questiona no STF regras do ajuste fiscal para precatórios e INSS",
-"link": "https://www.cnnbrasil.com.br/politica/oab-questiona-no-stf-regras-do-ajuste-fiscal-para-precatorios-e-inss/",
-"sub": "OAB questiona no STF regras do ajuste fiscal para precatórios e INSS, gerando risco fiscal potencial.",
-"hora": "14/12 16:46",
-"p": 1797277617,
-"outros": [
-{
-"f": "Folha",
-"t": "PEC permite a governo adiar pagamentos de precatórios, e críticos falam em 'fura-fila' para concessionárias",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/pec-permite-a-governo-adiar-pagamentos-de-precatorios-e-criticos-falam-em-fura-fila-para-concessionarias.shtml"
-}
-]
 },
 {
 "id": 945,
