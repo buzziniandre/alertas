@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 15:26",
+"atualizado": "16/12 16:04",
 "alertas": [
+{
+"id": 1189,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Impasse sobre Fonteles no MEC cria rusga no PT e faz Lula adiar anúncios de novos ministros",
+"link": "https://valor.globo.com/politica/noticia/2026/12/16/impasse-sobre-fonteles-no-mec-cria-rusga-no-pt-e-faz-lula-adiar-anuncios-de-novos-ministros.ghtml",
+"sub": "O impasse sobre a possível ida do governador reeleito do Piauí, Rafael Fonteles (PT), para o Ministério da Educação (MEC) foi o principal empecilho que fez o presidente Luiz Inácio Lula da Silva segurar o anúncio da primeira leva de ministros do quarto mandato. Matéria exclusiva para assinantes. Par",
+"hora": "16/12 15:56",
+"p": 1797447377,
+"outros": []
+},
 {
 "id": 1187,
 "nota": 7,
@@ -4078,65 +4089,6 @@
 "hora": "14/12 16:07",
 "p": 1797275279,
 "outros": []
-},
-{
-"id": 936,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Decisão do STF sobre supersalários gera remanejamento de penduricalhos, aponta estudo",
-"link": "https://veja.abril.com.br/brasil/decisao-do-stf-sobre-supersalarios-gera-remanejamento-de-penduricalhos-aponta-estudo/",
-"sub": "Levantamento que compara contracheques antes e depois do julgamento no Supremo mostra que 23 tribunais registraram aumento nas remunerações de magistrados",
-"hora": "14/12 16:01",
-"p": 1797274895,
-"outros": []
-},
-{
-"id": 935,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "96,7% dos juízes ainda recebem acima do teto, diz estudo",
-"link": "https://www.poder360.com.br/poder-justica/967-dos-juizes-ainda-recebem-acima-do-teto-diz-estudo/",
-"sub": "Decisão do STF falha em frear supersalários; outras verbas compensam corte de R$ 731 milhões",
-"hora": "14/12 16:00",
-"p": 1797274825,
-"outros": []
-},
-{
-"id": 934,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Salários de juízes subiram em 23 tribunais após decisão do STF sobre penduricalhos, aponta estudo",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/salarios-de-juizes-subiram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-aponta-estudo.shtml",
-"sub": "A média remuneratória dos juízes aumentou em ao menos 23 tribunais após a decisão do STF (Supremo Tribunal Federal) de limitar o pagamento de penduricalhos a determinados benefícios. Leia mais (12/14/2026 - 16h00)",
-"hora": "14/12 16:00",
-"p": 1797274800,
-"outros": [
-{
-"f": "G1",
-"t": "Salários de juízes aumentaram em 23 tribunais após decisão do STF sobre penduricalhos, diz estudo",
-"l": "https://g1.globo.com/politica/noticia/2026/12/14/salarios-de-juizes-aumentaram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-diz-estudo.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Judiciário remaneja penduricalhos após decisão do STF sobre supersalários e amplia remuneração em 23 tribunais, diz estudo",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/14/judiciario-remaneja-penduricalhos-apos-decisao-do-stf-sobre-supersalarios-e-amplia-remuneracao-em-23-tribunais-diz-estudo.ghtml"
-},
-{
-"f": "UOL",
-"t": "Salários de juízes sobem em tribunais mesmo após STF cortar penduricalhos",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/salarios-de-juizes-sobem-em-tribunais-mesmo-apos-stf-cortar-penduricalhos.ghtm"
-},
-{
-"f": "Metrópoles",
-"t": "STF impõe limites, mas remuneração de juízes cresce em 23 tribunais do país",
-"l": "https://www.metropoles.com/brasil/stf-impoe-limites-mas-remuneracao-de-juizes-cresce-em-23-tribunais-do-pais"
-},
-{
-"f": "UOL",
-"t": "Salários de juízes aumentaram em 23 tribunais após STF limitar penduricalhos",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/14/salarios-de-juizes-aumentaram-em-23-tribunais-apos-stf-limitar-penduricalhos.htm"
-}
-]
 },
 {
 "id": 938,
