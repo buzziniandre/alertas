@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 05:33",
+"atualizado": "16/12 06:02",
 "alertas": [
+{
+"id": 1133,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Saiba quais ministros já foram definidos por Lula para o 4º mandato",
+"link": "https://www.poder360.com.br/poder-governo/saiba-quais-ministros-ja-foram-definidos-por-lula-para-o-4o-mandato-7/",
+"sub": "Alckmin e Trabuco são os 2 ministros confirmados; outros 28 nomes estão em discussão para integrar a Esplanada",
+"hora": "16/12 06:00",
+"p": 1797411616,
+"outros": []
+},
 {
 "id": 1131,
 "nota": 7,
@@ -399,6 +410,11 @@
 "f": "Valor",
 "t": "STF forma maioria contra adiamento da escala 5x2; nova jornada vale a partir de hoje",
 "l": "https://valor.globo.com/impresso/noticia/2026/12/16/stf-forma-maioria-contra-adiamento-da-escala-5x2-nova-jornada-vale-a-partir-de-hoje.ghtml"
+},
+{
+"f": "Estadão",
+"t": "Fim da 6x1: Veja o que muda a partir desta quarta-feira, 1ª etapa da transição com escala 5x2",
+"l": "https://www.estadao.com.br/economia/fim-da-6x1-veja-o-que-muda-a-partir-desta-quarta-feira-1-etapa-da-transicao-com-escala-5x2/"
 }
 ]
 },
@@ -4017,17 +4033,6 @@
 "sub": "O governo estuda derrubar a regra que limita a 12% ao ano os juros do crédito imobiliário em operações realizadas com recursos da poupança. Segundo interlocutores, essa deve ser a recomendação da Fazenda depois de ouvir as preocupações do setor financeiro e das construtoras com a implementação integ",
 "hora": "14/12 06:00",
 "p": 1797238800,
-"outros": []
-},
-{
-"id": 893,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "O rolo da indicação do Ministério de Portos e Aeroportos",
-"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-rolo-da-indicacao-do-ministerio-de-portos-e-aeroportos.ghtml",
-"sub": "N​​​​​​​a live de sábado com André Janones, Lula disse que desistiu de anunciar mais nomes do seu novo ministério e antecipou que só o fará a partir da quarta-feira, quando voltar dos EUA. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "14/12 05:54",
-"p": 1797238441,
 "outros": []
 }
 ]
