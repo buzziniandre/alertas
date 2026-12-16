@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 09:33",
+"atualizado": "16/12 09:40",
 "alertas": [
+{
+"id": 1143,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Ministro da Fazenda Dario Durigan sai de férias na próxima sexta",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/durigan-sai-de-ferias-e-numero-2-assume-fazenda-ate-posse-de-trabuco.ghtm",
+"sub": "O ministro da Fazenda, Dario Durigan, trabalha até sexta-feira (18) depois entra de férias até 13 de janeiro de 2027.",
+"hora": "16/12 09:36",
+"p": 1797424602,
+"outros": []
+},
 {
 "id": 1142,
 "nota": 8,
@@ -21,7 +32,13 @@
 "sub": "Ministro do STF manteve o início da cobrança dos novos tributos em janeiro de 2027. Decisão será submetida ao plenário virtual da Corte",
 "hora": "16/12 08:35",
 "p": 1797420925,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Toffoli nega adiamento de nova fase da reforma tributaria",
+"l": "https://www.cnnbrasil.com.br/blogs/gustavo-uribe/politica/toffoli-nega-adiamento-de-nova-fase-da-reforma-tributaria/"
+}
+]
 },
 {
 "id": 1140,
