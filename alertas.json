@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 09:26",
+"atualizado": "16/12 09:33",
 "alertas": [
 {
 "id": 1142,
@@ -145,7 +145,13 @@
 "sub": "Alckmin e Trabuco são os 2 ministros confirmados; outros 28 nomes estão em discussão para integrar a Esplanada",
 "hora": "16/12 06:00",
 "p": 1797411616,
-"outros": []
+"outros": [
+{
+"f": "Veja",
+"t": "Duas estrelas da campanha de Lula têm futuro indefinido",
+"l": "https://veja.abril.com.br/politica/duas-estrelas-da-campanha-de-lula-tem-futuro-indefinido/"
+}
+]
 },
 {
 "id": 1135,
@@ -4006,17 +4012,6 @@
 "l": "https://platobr.com.br/ao-adiar-anuncios-lula-deixa-expostos-indicados-para-o-quarto-mandato"
 }
 ]
-},
-{
-"id": 901,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "O papel do petróleo na reforma da Previdência elogiada por Trabuco",
-"link": "https://veja.abril.com.br/economia/o-papel-do-petroleo-na-reforma-da-previdencia-elogiada-por-trabuco/",
-"sub": "Estudo citado pelo futuro ministro da Fazenda prevê o uso de royalties e de imóveis da União para financiar a transição para a capitalização",
-"hora": "14/12 09:30",
-"p": 1797251408,
-"outros": []
 }
 ]
 }
