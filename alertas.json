@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 11:38",
+"atualizado": "16/12 11:49",
 "alertas": [
+{
+"id": 1157,
+"nota": 7,
+"fonte": "PlatôBR",
+"titulo": "O ex-ministro convencido a assumir a pasta das Comunicações",
+"link": "https://platobr.com.br/o-ex-ministro-convencido-a-assumir-a-pasta-das-comunicacoes",
+"sub": "Jader Barbalho Filho (MDB-PA) foi convencido a assumir o Ministério das Comunicações no quarto mandato de Lula. Ministro das Cidades no terceiro mandato do petista e deputado federal eleito, Jader queria uma pasta de maior relevância, mas acabou aceitando o convite.",
+"hora": "16/12 11:49",
+"p": 1797432540,
+"outros": []
+},
 {
 "id": 1156,
 "nota": 7,
@@ -542,7 +553,13 @@
 "sub": "O ministro do Trabalho e Emprego, Luiz Marinho, pretende propor ao presidente Lula uma terceira rodada de saque do FGTS para quem aderiu ao saque-aniversário, foi demitido e ficou com o saldo retido na conta. Ele disse que vai levantar no início do ano o volume de recursos e o número de trabalhadore",
 "hora": "16/12 04:00",
 "p": 1797404400,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Marinho avalia propor 3ª liberação de saldo retido do FGTS",
+"l": "https://www.poder360.com.br/poder-governo/marinho-avalia-propor-3a-liberacao-de-saldo-retido-do-fgts/"
+}
+]
 },
 {
 "id": 1121,
