@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 20:54",
+"atualizado": "15/12 21:06",
 "alertas": [
+{
+"id": 1101,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Após ajuste fiscal, Câmara aprova projeto com renúncias de R$ 1,5 bilhão",
+"link": "https://www.metropoles.com/brasil/apos-ajuste-fiscal-camara-aprova-projeto-com-renuncias-de-r-15-bilhao",
+"sub": "Projeto preserva incentivos à cultura e ao esporte, aumenta benefícios tributários e dispensa a compensação das perdas de arrecadação",
+"hora": "15/12 21:04",
+"p": 1797379445,
+"outros": []
+},
 {
 "id": 1100,
 "nota": 7,
@@ -31,6 +42,11 @@
 "f": "UOL",
 "t": "Câmara aprova texto-base do Desenrola 3.0, que limpa o nome de endividados",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/15/camara-aprova-desenrola-30-perdao-dividas.ghtm"
+},
+{
+"f": "CNN Brasil",
+"t": "Câmara aprova \"Desenrola 3.0\" para renegociação de dívidas",
+"l": "https://www.cnnbrasil.com.br/politica/camara-aprova-desenrola-3-0-para-renegociacao-de-dividas/"
 }
 ]
 },
@@ -208,7 +224,13 @@
 "sub": "O governo propõe reduzir em R$ 17,8 bilhões as despesas previstas na versão inicial do Projeto de Lei Orçamentária Anual (PLOA) de 2027, após a aprovação da proposta de emenda à Constituição (PEC) do ajuste fiscal. As mudanças foram detalhadas em ofício encaminhado pelo ministro do Planejamento e Or",
 "hora": "15/12 18:13",
 "p": 1797369181,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Governo propõe retirar R$ 1 bilhão do Farmácia Popular em projeto do Orçamento de 2027",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/governo-propoe-retirar-r-1-bilhao-do-farmacia-popular-em-projeto-do-orcamento-de-2027.shtml"
+}
+]
 },
 {
 "id": 1087,
@@ -727,6 +749,11 @@
 "f": "O Globo",
 "t": "Escala 5x2: STF forma maioria para para nova jornada a partir desta quarta-feira; entenda ponto a ponto a decisão",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/15/escala-5x2-stf-forma-maioria-para-para-nova-jornada-a-partir-desta-quarta-feira-entenda-ponto-a-ponto-a-decisao.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "STF tem placar de 8 a 1 a favor do início da escala 5x2 nesta quarta-feira",
+"l": "https://www.metropoles.com/colunas/manoela-alcantara/stf-placar-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira"
 }
 ]
 },
