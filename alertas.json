@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 04:31",
+"atualizado": "16/12 04:36",
 "alertas": [
 {
 "id": 1123,
@@ -10,6 +10,17 @@
 "sub": "Lula pretende conversar com ministros que ficarão de fora de seu quarto mandato antes de oficializar leva de nomes da nova Esplanada",
 "hora": "16/12 04:30",
 "p": 1797406206,
+"outros": []
+},
+{
+"id": 1124,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Ministério da Justiça articula para ficar com Coaf após perder PF e Segurança, mas enfenta concorrência da Fazenda",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/16/ministerio-da-justica-articula-para-ficar-com-coaf-apos-perder-pf-e-seguranca-mas-enfenta-concorrencia-da-fazenda.ghtml",
+"sub": "A retirada do Conselho de Controle de Atividades Financeiras (Coaf) da estrutura do Banco Central virou um dos principais assuntos entre integrantes do governo federal que debatem o novo desenho da Esplanada dos Ministérios. Com o esvaziamento da pasta da Justiça, o ministro Wellington César Lima e",
+"hora": "16/12 04:30",
+"p": 1797406200,
 "outros": []
 },
 {
@@ -268,6 +279,11 @@
 "f": "CNN Brasil",
 "t": "Escala 5x2 começa sob críticas de empresários e temor de alta de preços",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/escala-5x2-comeca-sob-criticas-de-empresarios-e-temor-de-alta-de-precos/"
+},
+{
+"f": "Metrópoles",
+"t": "Entenda o que muda com a escala 5x2, que passa a vigorar nesta 4ª (16/12)",
+"l": "https://www.metropoles.com/brasil/entenda-o-que-muda-com-a-escala-5x2-que-passa-a-vigorar-nesta-4a-16-12"
 }
 ]
 },
