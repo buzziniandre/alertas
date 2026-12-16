@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 19:29",
+"atualizado": "16/12 19:31",
 "alertas": [
 {
 "id": 1215,
@@ -75,6 +75,11 @@
 "f": "Poder360",
 "t": "Políticas para setor elétrico custarão R$ 48 bi aos consumidores em 2027",
 "l": "https://www.poder360.com.br/poder-energia/politicas-para-setor-eletrico-custarao-r-48-bi-aos-consumidores-em-2027/"
+},
+{
+"f": "UOL",
+"t": "Principal encargo na conta de luz irá a R$ 56,4 bi em 2027, mas terá teto",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/16/teto-de-subsidios-passa-conta-de-r-76-bi-a-beneficiarios.ghtm"
 }
 ]
 },
@@ -182,6 +187,11 @@
 "f": "Valor",
 "t": "Febraban diz que projeto aprovado na Câmara enfraquece combate ao crime organizado",
 "l": "https://valor.globo.com/financas/noticia/2026/12/16/febraban-diz-que-projeto-aprovado-na-camara-enfraquece-combate-ao-crime-organizado.ghtml"
+},
+{
+"f": "Folha",
+"t": "Bancos criticam projeto de lei que pune restrição de serviços a políticos e parentes",
+"l": "https://c-level.folha.uol.com.br/financas/2026/12/bancos-criticam-projeto-de-lei-que-pune-restricao-de-servicos-a-politicos-e-parentes.shtml"
 }
 ]
 },
@@ -4205,17 +4215,6 @@
 "l": "https://platobr.com.br/o-que-falta-para-o-governo-enviar-ao-congresso-o-projeto-que-corta-supersalarios"
 }
 ]
-},
-{
-"id": 960,
-"nota": 8,
-"fonte": "Veja",
-"titulo": "Fazenda tenta limitar supersalários em até 25% acima do teto",
-"link": "https://veja.abril.com.br/politica/fazenda-tenta-limitar-supersalarios-em-ate-25-acima-do-teto/",
-"sub": "Porposta de corte em penduricalhos do funcionalismo deve ocorrer até terça-feira, 15",
-"hora": "14/12 19:30",
-"p": 1797287404,
-"outros": []
 },
 {
 "id": 961,
