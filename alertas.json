@@ -1,15 +1,15 @@
 {
-"atualizado": "15/12 23:18",
+"atualizado": "15/12 23:50",
 "alertas": [
 {
-"id": 1109,
+"id": 1110,
 "nota": 8,
 "fonte": "Estadão",
-"titulo": "Câmara aproveita brecha em PEC do ajuste fiscal e aprova projeto que aumenta gastos sem compensação",
+"titulo": "Câmara aproveita brecha em PEC do ajuste e amplia benefícios fiscais sem compensação",
 "link": "https://www.estadao.com.br/economia/congresso-pode-votar-pautas-bomba-sobre-as-contas-publicas-e-conta-de-luz-apos-ajuste-fiscal/",
-"sub": "Manchete atualizada (antes: “Congresso pode votar ‘pautas-bomba’ sobre as contas públicas e conta de luz após ajuste fiscal”).",
-"hora": "15/12 23:18",
-"p": 1797387533,
+"sub": "Manchete atualizada (antes: “Câmara aproveita brecha em PEC do ajuste fiscal e aprova projeto que aumenta gastos sem compensação”).",
+"hora": "15/12 23:50",
+"p": 1797389402,
 "outros": []
 },
 {
@@ -166,6 +166,11 @@
 "f": "Estadão",
 "t": "Câmara aprova MP do Desenrola 3, que prorroga Gás do Povo até 2031; texto vai ao Senado",
 "l": "https://www.estadao.com.br/economia/mp-do-desenrola-e-aprovada-na-comissao-mista-e-entra-na-pauta-da-camara-desta-terca-feira/"
+},
+{
+"f": "Poder360",
+"t": "Saiba como votou cada deputado na MP do Desenrola 3.0",
+"l": "https://www.poder360.com.br/poder-congresso/saiba-como-votou-cada-deputado-na-mp-do-desenrola-3-0/"
 }
 ]
 },
