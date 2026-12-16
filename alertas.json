@@ -1,6 +1,28 @@
 {
-"atualizado": "16/12 08:01",
+"atualizado": "16/12 08:36",
 "alertas": [
+{
+"id": 1141,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Toffoli nega pedido para adiar nova etapa da reforma tributária",
+"link": "https://www.metropoles.com/colunas/manoela-alcantara/toffoli-nega-pedido-para-adiar-nova-etapa-da-reforma-tributaria",
+"sub": "Ministro do STF manteve o início da cobrança dos novos tributos em janeiro de 2027. Decisão será submetida ao plenário virtual da Corte",
+"hora": "16/12 08:35",
+"p": 1797420925,
+"outros": []
+},
+{
+"id": 1140,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Alckmin sanciona integralmente lei que taxa big techs, bancos e títulos antes isentos",
+"link": "https://www.estadao.com.br/economia/alckmin-sanciona-lei-taxa-big-techs-bancos-titulos-isentos/",
+"sub": "Alckmin sanciona integralmente lei que taxa big techs, bancos e títulos, impactando contas públicas.",
+"hora": "16/12 08:25",
+"p": 1797420349,
+"outros": []
+},
 {
 "id": 1139,
 "nota": 7,
@@ -32,7 +54,13 @@
 "sub": "Em entrevista à “Folha”, ministro do Planejamento afirma que PEC do ajuste resgata o poder do governo de manejar o Orçamento",
 "hora": "16/12 07:12",
 "p": 1797415974,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Equipe econômica projeta superávit efetivo de R$ 86 bilhões em 2027",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/equipe-economica-projeta-superavit-efetivo-de-r-86-bilhoes-em-2027/"
+}
+]
 },
 {
 "id": 1136,
@@ -48,6 +76,11 @@
 "f": "G1",
 "t": "Lula celebra início da escala 5x2, que começa nesta quarta: 'Espero que empresários compreendam'",
 "l": "https://g1.globo.com/politica/noticia/2026/12/16/lula-celebra-inicio-da-escala-5x2-que-comeca-nesta-quarta-espero-que-empresarios-compreendam.ghtml"
+},
+{
+"f": "UOL",
+"t": "Em vídeo, Lula pede compreensão aos empresários com o fim da 6x1",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/lula-6x1.ghtm"
 }
 ]
 },
@@ -503,6 +536,11 @@
 "f": "Estadão",
 "t": "Fim da 6x1: Veja o que muda a partir desta quarta-feira, 1ª etapa da transição com escala 5x2",
 "l": "https://www.estadao.com.br/economia/fim-da-6x1-veja-o-que-muda-a-partir-desta-quarta-feira-1-etapa-da-transicao-com-escala-5x2/"
+},
+{
+"f": "Metrópoles",
+"t": "De volta do G20, Lula celebra escala 5x2: “Que empresários compreendam”",
+"l": "https://www.metropoles.com/brasil/de-volta-do-g20-lula-celebra-escala-5x2-que-empresarios-compreendam"
 }
 ]
 },
