@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 09:51",
+"atualizado": "16/12 09:56",
 "alertas": [
 {
 "id": 1146,
@@ -10,6 +10,17 @@
 "sub": "Governo planeja retirar R$ 1 bi do Farmácia Popular no Orçamento de 2027, gerando alívio fiscal e debate sobre corte de despesas.",
 "hora": "16/12 09:49",
 "p": 1797425375,
+"outros": []
+},
+{
+"id": 1147,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "PP pressiona governo Lula a salvar o BRB e trata ajuda como contrapartida a apoio no Congresso",
+"link": "https://c-level.folha.uol.com.br/financas/2026/12/pp-pressiona-governo-lula-a-salvar-o-brb-e-trata-ajuda-como-contrapartida-a-apoio-no-congresso.shtml",
+"sub": "O PP tem pressionado o governo federal a ajudar a governadora do Distrito Federal , Celina Leão (PP), a encontrar uma saída para o BRB (Banco de Brasília ), alvo de um rombo sem precedentes devido a operações com o Banco Master , de Daniel Vorcaro. Leia mais (12/16/2026 - 09h42)",
+"hora": "16/12 09:42",
+"p": 1797424920,
 "outros": []
 },
 {
@@ -97,6 +108,16 @@
 "f": "G1",
 "t": "Governo sanciona lei que taxa big techs, aumenta imposto sobre bancos e acaba com isenção de investimentos",
 "l": "https://g1.globo.com/politica/noticia/2026/12/16/governo-sanciona-lei-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-acaba-com-isencao-de-investimentos.ghtml"
+},
+{
+"f": "UOL",
+"t": "Governo sanciona, sem vetos, lei que eleva taxação sobre bancos e big techs",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/16/pl-ajuste-fiscal.ghtm"
+},
+{
+"f": "O Globo",
+"t": "Governo sanciona projeto do ajuste fiscal que taxa big techs e aumenta tributo de banco",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/governo-sanciona-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-aumenta-tributo-de-banco.ghtml"
 }
 ]
 },
