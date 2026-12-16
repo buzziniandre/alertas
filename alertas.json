@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 01:24",
+"atualizado": "16/12 02:01",
 "alertas": [
+{
+"id": 1117,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "União tem só 10% do dinheiro que anunciou ter bloqueado na Farra do INSS",
+"link": "https://www.metropoles.com/colunas/demetrio-vecchioli/uniao-tem-so-10-do-dinheiro-que-anunciou-ter-bloqueado-na-farra-do-inss",
+"sub": "Revelação de que bloqueio fiscal no INSS é apenas 10% do anunciado, sinalizando fragilidade no ajuste fiscal.",
+"hora": "16/12 02:01",
+"p": 1797397284,
+"outros": []
+},
 {
 "id": 1116,
 "nota": 8,
@@ -167,7 +178,7 @@
 },
 {
 "f": "Folha",
-"t": "Veja o que muda para trabalhadores e empregadores com o fim da escala 6x1",
+"t": "Escala 5x2 começa a valer nesta quarta-feira (16); veja o que muda para trabalhadores e empregadores",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-para-trabalhadores-e-empregadores-com-o-fim-da-escala-6x1.shtml"
 }
 ]
@@ -203,7 +214,13 @@
 "sub": "Manchete atualizada (antes: “Alcolumbre sinaliza querer votar ainda nesta semana PEC do fim da reeleição”). Às vésperas do início do recesso do Legislativo, o presidente do Senado, Davi Alcolumbre (União-AP), indicou que pretende votar, ainda nesta semana, uma proposta de emenda à Constituição (PEC)",
 "hora": "15/12 22:01",
 "p": 1797382881,
-"outros": []
+"outros": [
+{
+"f": "G1",
+"t": "Senadores tentam emplacar PEC que acaba com reeleição e prevê mandatos de 5 anos",
+"l": "https://g1.globo.com/politica/noticia/2026/12/16/senadores-tentam-emplacar-pec-que-acaba-com-reeleicao-e-preve-mandatos-de-5-anos.ghtml"
+}
+]
 },
 {
 "id": 1101,
@@ -449,6 +466,11 @@
 "f": "PlatôBR",
 "t": "Da inteligência artificial à Fórmula 1: as peculiaridades de Paulo Henrique Costa no BRB",
 "l": "https://platobr.com.br/da-inteligencia-artificial-a-formula-1-as-peculiaridades-de-paulo-henrique-costa-no-brb"
+},
+{
+"f": "G1",
+"t": "Mensagens de ex-presidente do BRB e Vorcaro apontam envolvimento de Ibaneis em transações com o Master",
+"l": "https://g1.globo.com/politica/noticia/2026/12/16/mensagens-de-ex-presidente-do-brb-e-vorcaro-apontam-envolvimento-de-ibaneis-em-transacoes-com-o-master.ghtml"
 }
 ]
 },
