@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 13:26",
+"atualizado": "16/12 13:34",
 "alertas": [
+{
+"id": 1170,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Alerj vota nesta quarta aumento de 64% do salário do governador em meio a déficit bilionário",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/16/alerj-vota-nesta-quarta-aumento-de-64-do-salario-do-governador-em-meio-a-deficit-bilionario.htm",
+"sub": "A Assembleia Legislativa do Rio de Janeiro (Alerj) vota nesta quarta-feira, 16, em caráter definitivo, o projeto que reajusta os salários do governador, do vice-governador, dos secretários e dos subsecretários estaduais. A proposta eleva a remuneração do chefe do Executivo de R$ 21.868,14 para R$ 36",
+"hora": "16/12 13:28",
+"p": 1797438480,
+"outros": []
+},
 {
 "id": 1169,
 "nota": 7,
@@ -340,6 +351,11 @@
 "f": "Folha",
 "t": "Toffoli nega ações e mantém cronograma para início da reforma tributária",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/toffoli-nega-acoes-e-mantem-cronograma-para-inicio-da-reforma-tributaria.shtml"
+},
+{
+"f": "Valor",
+"t": "Ministro Dias Toffoli nega pedido para postergar reforma tributária",
+"l": "https://valor.globo.com/legislacao/noticia/2026/12/16/ministro-dias-toffoli-nega-pedido-para-postergar-reforma-tributria.ghtml"
 }
 ]
 },
@@ -4056,23 +4072,6 @@
 "hora": "14/12 14:25",
 "p": 1797269111,
 "outros": []
-},
-{
-"id": 920,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Lula convida Marcos Pereira, do Republicanos, para Portos e Aeroportos",
-"link": "https://www.metropoles.com/brasil/lula-convida-marcos-pereira-do-republicanos-para-portos-e-aeroportos",
-"sub": "Presidente do Republicanos pediu tempo para avaliar convite. Impasse envolve veto do Planalto à indicação de Anderson Pomini",
-"hora": "14/12 13:31",
-"p": 1797265885,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Lula quer Marcos Pereira no Ministério de Portos e Aeroportos",
-"l": "https://www.cnnbrasil.com.br/blogs/taina-falcao/politica/lula-quer-marcos-pereira-no-ministerio-de-portos-e-aeroportos/"
-}
-]
 }
 ]
 }
