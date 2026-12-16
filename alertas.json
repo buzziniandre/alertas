@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 15:21",
+"atualizado": "16/12 15:23",
 "alertas": [
+{
+"id": 1187,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Lula avalia mover PC do B para Meio Ambiente e manter ministra alvo do MST no Desenvolvimento Agrário",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/lula-avalia-mover-pc-do-b-para-meio-ambiente-e-manter-ministra-alvo-do-mst-no-desenvolvimento-agrario.shtml",
+"sub": "O presidente Lula ( PT ) avalia incluir o Ministério do Meio Ambiente nas negociações partidárias na montagem do seu quarto mandato. Antes chefiada por Marina Silva , a pasta deverá ser ocupada pelo PC do B . Leia mais (12/16/2026 - 15h19)",
+"hora": "16/12 15:19",
+"p": 1797445140,
+"outros": []
+},
 {
 "id": 1184,
 "nota": 7,
@@ -10,6 +21,17 @@
 "sub": "Apesar de Podemos indicar nome de deputado federal, petistas têm preferência por Renata Abreu, para reforçar presença feminina com Lula",
 "hora": "16/12 15:14",
 "p": 1797444889,
+"outros": []
+},
+{
+"id": 1186,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Governo propõe classificar mineração de ouro e outros minérios como atividade sustentável",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/16/governo-propoe-classificar-mineracao-de-ouro-e-outros-minerios-como-atividade-sustentavel.ghtml",
+"sub": "O governo do presidente Luiz Inácio Lula da Silva estuda incluir a extração de ouro, areia, granito, calcário e minerais radioativos na lista de atividades econômicas que contribuem para a proteção do meio ambiente. A medida pode facilitar o acesso de empresas do setor mineral a financiamentos públi",
+"hora": "16/12 15:12",
+"p": 1797444758,
 "outros": []
 },
 {
