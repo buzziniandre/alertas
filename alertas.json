@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 13:21",
+"atualizado": "16/12 13:26",
 "alertas": [
+{
+"id": 1169,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Estados dizem que ampliação do Simples Nacional pode elevar IBS e CBS",
+"link": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/estados-dizem-que-ampliacao-do-simples-nacional-pode-elevar-ibs-e-cbs.shtml",
+"sub": "A ampliação dos limites de faturamento do Simples Nacional, prevista no substitutivo ao PLP 108/2021, pode reduzir a arrecadação do IBS (Imposto sobre Bens e Serviços) e da CBS (Contribuição sobre Bens e Serviços) e elevar a alíquota de referência dos novos tributos criados pela reforma tributária .",
+"hora": "16/12 13:22",
+"p": 1797438120,
+"outros": []
+},
 {
 "id": 1168,
 "nota": 7,
@@ -175,7 +186,13 @@
 "sub": "Manchete atualizada (antes: “Governo sanciona PL do ajuste fiscal que taxa big techs”). Texto de nova lei impõe nova taxa sobre big techs, investimentos e aumenta contribuição social dos bancos",
 "hora": "16/12 10:32",
 "p": 1797427924,
-"outros": []
+"outros": [
+{
+"f": "Veja",
+"t": "Governo sanciona lei que cria imposto sobre plataformas digitais e aumenta oneração dos bancos",
+"l": "https://veja.abril.com.br/economia/governo-sanciona-lei-que-cria-imposto-sobre-plataformas-digitais-e-aumenta-oneracao-dos-bancos/"
+}
+]
 },
 {
 "id": 1152,
