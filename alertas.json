@@ -1,6 +1,28 @@
 {
-"atualizado": "16/12 18:42",
+"atualizado": "16/12 18:47",
 "alertas": [
+{
+"id": 1207,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Senado aprova regulação de mercados digitais e amplia poderes do Cade",
+"link": "https://www.poder360.com.br/poder-congresso/senado-aprova-regulacao-de-mercados-digitais-e-amplia-poderes-do-cade/",
+"sub": "Texto estabelece novas medidas para prevenir e coibir práticas anticompetitivas no mercado",
+"hora": "16/12 18:45",
+"p": 1797457511,
+"outros": []
+},
+{
+"id": 1206,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Aneel aprova redução de 27,7% na tarifa de Itaipu para 2027",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/16/aneel-aprova-reduo-de-277-pontos-percentuais-na-tarifa-de-itaipu-para-2027.ghtml",
+"sub": "A Agência Nacional de Energia Elétrica (Aneel) aprovou, nesta quarta-feira (16), uma redução de 27,7% na tarifa de repasse da energia da hidrelétrica de Itaipu, para 2027. O valor passará dos atuais US$ 17,66 para US$ 12,76 por quilowatt-mês e terá caráter provisório, em razão da falta de um novo ac",
+"hora": "16/12 18:41",
+"p": 1797457294,
+"outros": []
+},
 {
 "id": 1205,
 "nota": 7,
@@ -4070,23 +4092,6 @@
 "hora": "14/12 18:47",
 "p": 1797284820,
 "outros": []
-},
-{
-"id": 956,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Alckmin e Alcolumbre se reúnem por votação do Orçamento de 2027",
-"link": "https://www.metropoles.com/colunas/milena-teixeira/alckmin-e-alcolumbre-se-reunem-por-votacao-do-orcamento-de-2027",
-"sub": "Com Lula nos Estados Unidos, Alckmin assume agenda política e discute com Alcolumbre os últimos projetos do ano",
-"hora": "14/12 18:45",
-"p": 1797284709,
-"outros": [
-{
-"f": "Poder360",
-"t": "Alckmin reúne Motta e Alcolumbre para destravar Orçamento até 5ª feira",
-"l": "https://www.poder360.com.br/poder-congresso/alckmin-reune-motta-e-alcolumbre-para-destravar-orcamento-ate-5a-feira/"
-}
-]
 }
 ]
 }
