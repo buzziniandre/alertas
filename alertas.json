@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 17:46",
+"atualizado": "16/12 17:53",
 "alertas": [
+{
+"id": 1198,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Cashback da CBS em contas terá limite de R$ 37 por documento fiscal",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/16/cashback-em-contas-tera-limite-de-r-37-por-documento-fiscal.ghtm",
+"sub": "O cashback da CBS (Contribuição sobre Bens e Serviços) terá limite de R$ 37 por documento fiscal nas contas de serviços essenciais emitidas a partir de 1º de janeiro de 2027.",
+"hora": "16/12 17:51",
+"p": 1797454294,
+"outros": []
+},
 {
 "id": 1197,
 "nota": 7,
