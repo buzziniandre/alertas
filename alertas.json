@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 10:45",
+"atualizado": "16/12 10:52",
 "alertas": [
+{
+"id": 1153,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Planalto sanciona projeto do pacote fiscal sobre taxação de big techs",
+"link": "https://www.cnnbrasil.com.br/politica/planalto-sanciona-projeto-do-pacote-fiscal-sobre-taxacao-de-big-techs/",
+"sub": "Sanção de ajuste fiscal taxando big techs e bancos impacta expectativas fiscais e preços de ativos.",
+"hora": "16/12 10:52",
+"p": 1797429139,
+"outros": []
+},
 {
 "id": 1155,
 "nota": 8,
