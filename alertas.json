@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 20:40",
+"atualizado": "16/12 20:45",
 "alertas": [
 {
 "id": 1221,
@@ -10,6 +10,17 @@
 "sub": "Alencar Santana (PT), Carlos Zarattini (PT) e Marcelo Castro (MDB) estão entre os cotados para assumir postos de articulação política",
 "hora": "16/12 20:40",
 "p": 1797464407,
+"outros": []
+},
+{
+"id": 1222,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "DF pede que Fux obrigue União e FGC a destravar empréstimo de R$ 6,6 bilhões para salvar BRB",
+"link": "https://valor.globo.com/financas/noticia/2026/12/16/df-pede-que-fux-obrigue-unio-e-fgc-a-destravar-emprstimo-de-r-66-bilhes-para-salvar-brb.ghtml",
+"sub": "O Governo do Distrito Federal (GDF) pediu nesta quarta-feira (16) que o ministro do Supremo Tribunal Federal (STF) Luiz Fux obrigue a União a conceder garantia a um empréstimo de até R$ 6,6 bilhões para socorrer o Banco de Brasília (BRB). Matéria exclusiva para assinantes. Para ter acesso completo,",
+"hora": "16/12 20:36",
+"p": 1797464194,
 "outros": []
 },
 {
@@ -72,6 +83,11 @@
 "hora": "16/12 20:07",
 "p": 1797462423,
 "outros": [
+{
+"f": "Estadão",
+"t": "Relator do projeto de IA cria conselho nacional, letra de crédito e amplia multas a infratores",
+"l": "https://www.estadao.com.br/politica/relator-do-projeto-de-ia-cria-conselho-nacional-letra-de-credito-e-amplia-multas-a-infratores/"
+},
 {
 "f": "Poder360",
 "t": "Parecer do marco da IA mantém pagamento por direitos autorais",
@@ -311,6 +327,11 @@
 "f": "UOL",
 "t": "Entidades reagem à punição a bancos que recusarem serviços a políticos",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/16/entidades-reagem-a-punicao-a-bancos-que-recusarem-servicos-a-politicos.htm"
+},
+{
+"f": "UOL",
+"t": "Câmara aprova projeto que pune bancos por discriminação contra políticos e amplia proteção a investigados",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/16/camara-aprova-projeto-que-pune-bancos-por-discriminacao-contra-politicos-e-amplia-protecao-a-investigados.htm"
 }
 ]
 },
@@ -4285,33 +4306,6 @@
 "hora": "14/12 20:48",
 "p": 1797292108,
 "outros": []
-},
-{
-"id": 964,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "AGU pede a Fachin que impeça 2ª Turma de julgar afastamento de Andrei da PF",
-"link": "https://www.metropoles.com/colunas/manoela-alcantara/agu-pede-a-fachin-que-afastamento-de-andrei-da-pf-seja-julgado-em-plenario",
-"sub": "Manchete atualizada (antes: “AGU pede a Fachin que afastamento de Andrei da PF seja julgado em plenário”). AGU pede decisão urgente de Fachin antes do julgamento marcado para esta terça-feira (15/12) na Segunda Turma do Supremo",
-"hora": "14/12 20:43",
-"p": 1797291799,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "AGU pede a Fachin que impeça 2ª Turma de julgar afastamento de Andrei da PF",
-"l": "https://www.metropoles.com/colunas/manoela-alcantara/agu-pede-a-fachin-que-impeca-2a-turma-de-julgar-afastamento-de-andrei-da-pf"
-},
-{
-"f": "Valor",
-"t": "AGU quer tirar da Segunda Turma do STF análise sobre afastamento de Andrei do comando da PF",
-"l": "https://valor.globo.com/politica/noticia/2026/12/14/agu-quer-tirar-da-segunda-turma-do-stf-analise-sobre-afastamento-de-andrei-do-comando-da-pf.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "AGU aciona Fachin para evitar novo afastamento da cúpula da PF",
-"l": "https://www.cnnbrasil.com.br/politica/agu-aciona-fachin-para-evitar-novo-afastamento-da-cupula-da-pf/"
-}
-]
 }
 ]
 }
