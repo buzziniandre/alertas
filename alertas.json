@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 06:31",
+"atualizado": "16/12 07:18",
 "alertas": [
+{
+"id": 1137,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Moretti diz que medidas fiscais elevam superavit a R$ 86 bi em 2027",
+"link": "https://www.poder360.com.br/poder-economia/moretti-diz-que-medidas-fiscais-elevam-superavit-a-r-86-bi-em-2027/",
+"sub": "Em entrevista à “Folha”, ministro do Planejamento afirma que PEC do ajuste resgata o poder do governo de manejar o Orçamento",
+"hora": "16/12 07:12",
+"p": 1797415974,
+"outros": []
+},
 {
 "id": 1136,
 "nota": 8,
@@ -169,6 +180,16 @@
 "f": "Veja",
 "t": "Com Orçamento adiado, Câmara pode apreciar propostas polêmicas nesta quarta",
 "l": "https://veja.abril.com.br/politica/com-orcamento-adiado-camara-pode-apreciar-propostas-polemicas-nesta-quarta/"
+},
+{
+"f": "Poder360",
+"t": "Saiba quais ações estão na pauta do Congresso nesta 4ª feira",
+"l": "https://www.poder360.com.br/poder-congresso/saiba-quais-acoes-estao-na-pauta-do-congresso-nesta-4a-feira-8/"
+},
+{
+"f": "Poder360",
+"t": "Saiba quais ações estão na pauta do Congresso nesta 4ª feira",
+"l": "https://www.poder360.com.br/poder-congresso/saiba-quais-acoes-estao-na-pauta-do-congresso-nesta-4a/"
 }
 ]
 },
