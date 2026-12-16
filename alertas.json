@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 09:24",
+"atualizado": "16/12 09:26",
 "alertas": [
 {
 "id": 1142,
@@ -123,6 +123,11 @@
 "f": "Veja",
 "t": "De volta ao Brasil, Lula comemora fim da escala 6×1: ‘Que todos os empresários compreendam’",
 "l": "https://veja.abril.com.br/brasil/de-volta-ao-brasil-lula-comemora-fim-da-escala-6x1-que-todos-os-empresarios-compreendam/"
+},
+{
+"f": "Veja",
+"t": "Fim da escala 6×1 começa hoje: veja o que muda para os trabalhadores",
+"l": "https://veja.abril.com.br/brasil/fim-da-escala-6x1-comeca-hoje-veja-o-que-muda-para-os-trabalhadores/"
 },
 {
 "f": "Poder360",
@@ -4012,53 +4017,6 @@
 "hora": "14/12 09:30",
 "p": 1797251408,
 "outros": []
-},
-{
-"id": 900,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "Lula deve enviar ao Congresso nesta segunda (14) projeto para acabar com supersalários no serviço público",
-"link": "https://cbn.globo.com/politica/noticia/2026/12/14/lula-deve-enviar-ao-congresso-nesta-segunda-14-projeto-para-acabar-com-supersalarios-no-servico-publico.ghtml",
-"sub": "O presidente Lula afirmou que vai enviar ao Congresso Nacional, nesta segunda-feira, um projeto de lei para acabar com os chamados supersalários no serviço público. A proposta mira os pagamentos extras, conhecidos como penduricalhos, que fazem a remuneração de servidores ultrapassar o limite previst",
-"hora": "14/12 09:13",
-"p": 1797250398,
-"outros": [
-{
-"f": "G1",
-"t": "Governo deve encaminhar projeto para combater supersalários ao Congresso nesta segunda, diz ministro",
-"l": "https://g1.globo.com/politica/noticia/2026/12/14/durigan-diz-que-governo-deve-encaminhar-projeto-para-combater-supersalarios-ao-congresso-nesta-segunda.ghtml"
-},
-{
-"f": "Valor",
-"t": "Durigan diz que Fazenda deve encaminhar nesta segunda-feira projeto para limitar supersalários",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/14/durigan-diz-que-fazenda-deve-encaminhar-nesta-segunda-feira-projeto-para-limitar-supersalarios.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Governo vai enviar projeto contra supersalários ao Congresso nesta segunda-feira, diz Durigan",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/14/governo-vai-enviar-projeto-contra-supersalarios-ao-congresso-nesta-segunda-feira-diz-durigan.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Governo deve enviar nesta segunda projeto contra supersalários, diz ministro da Fazenda",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/14/governo-deve-enviar-nesta-segunda-projeto-contra-supersalarios-diz-ministro-da-fazenda.ghtml"
-},
-{
-"f": "Veja",
-"t": "Durigan afirma que governo deve encaminhar projeto de combate aos supersalários ainda hoje",
-"l": "https://veja.abril.com.br/politica/durigan-afirma-que-governo-deve-encaminhar-projeto-de-combate-aos-supersalarios-ainda-hoje/"
-},
-{
-"f": "UOL",
-"t": "Governo envia hoje ao Congresso projeto contra supersalários, diz Durigan",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/14/ministro-preve-envio-de-projeto-contra-supersalarios-nesta-segunda.ghtm"
-},
-{
-"f": "Metrópoles",
-"t": "Durigan diz que supersalários \"incomodam\" governo e confirma envio de PL",
-"l": "https://www.metropoles.com/brasil/durigan-diz-que-governo-envia-nesta-segunda-texto-contra-supersalarios"
-}
-]
 }
 ]
 }
