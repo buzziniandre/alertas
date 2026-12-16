@@ -1,6 +1,28 @@
 {
-"atualizado": "16/12 10:23",
+"atualizado": "16/12 10:29",
 "alertas": [
+{
+"id": 1153,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Governo sanciona PL do ajuste fiscal que taxa big techs",
+"link": "https://www.metropoles.com/brasil/ajuste-fiscal-governo-sanciona-taxa-bigtechs-imposto-bancos",
+"sub": "Manchete atualizada (antes: “Governo sanciona PL que taxa big techs e eleva imposto de bancos”). Texto de nova lei impõe nova taxa sobre big techs, investimentos e aumenta contribuição social dos bancos",
+"hora": "16/12 10:29",
+"p": 1797427785,
+"outros": []
+},
+{
+"id": 1152,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Toffoli nega pedido para adiar cobrança de novos tributos da reforma tributária em 2027",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/16/toffoli-nega-pedido-para-adiar-cobranca-de-novos-tributos-da-reforma-tributaria-em-2027.ghtml",
+"sub": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), rejeitou nesta quarta-feira pedidos para adiar o início da cobrança dos novos tributos sobre o consumo criados pela reforma tributária, previsto para janeiro de 2027. O ministro solicitou que a decisão seja ainda submetida ao colegiado em s",
+"hora": "16/12 10:14",
+"p": 1797426895,
+"outros": []
+},
 {
 "id": 1151,
 "nota": 7,
@@ -174,14 +196,14 @@
 "l": "https://valor.globo.com/politica/noticia/2026/12/16/alckmin-sanciona-sem-vetos-pl-do-ajuste-fiscal.ghtml"
 },
 {
+"f": "Folha",
+"t": "Alckmin sanciona aumento de CSLL de bancos e imposto para big techs",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/alckmin-sanciona-aumento-de-csll-de-bancos-e-imposto-para-big-techs.shtml"
+},
+{
 "f": "G1",
 "t": "Governo sanciona imposto sobre big techs: entenda o que pode mudar para usuários e consumidores",
 "l": "https://g1.globo.com/tecnologia/noticia/2026/12/16/governo-sanciona-imposto-sobre-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Governo sanciona PL que taxa big techs e eleva imposto de bancos",
-"l": "https://www.metropoles.com/brasil/ajuste-fiscal-governo-sanciona-taxa-bigtechs-imposto-bancos"
 }
 ]
 },
