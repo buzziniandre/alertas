@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 20:45",
+"atualizado": "16/12 20:52",
 "alertas": [
 {
 "id": 1221,
@@ -21,7 +21,13 @@
 "sub": "O Governo do Distrito Federal (GDF) pediu nesta quarta-feira (16) que o ministro do Supremo Tribunal Federal (STF) Luiz Fux obrigue a União a conceder garantia a um empréstimo de até R$ 6,6 bilhões para socorrer o Banco de Brasília (BRB). Matéria exclusiva para assinantes. Para ter acesso completo,",
 "hora": "16/12 20:36",
 "p": 1797464194,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "\"Ibaneis não recebeu um tostão\", diz Kakay sobre ex-governador em Caso Master.",
+"l": "https://www.metropoles.com/colunas/grande-angular/ibaneis-nao-recebeu-um-tostao-diz-kakay-sobre-ex-governador-em-caso-master"
+}
+]
 },
 {
 "id": 1220,
@@ -4295,17 +4301,6 @@
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/15/fux-pauta-julgamento-sobre-afastamento-de-andrei-e-aumenta-atrito-no-stf-as-vesperas-do-recesso.ghtml"
 }
 ]
-},
-{
-"id": 965,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Ipea: tarifa zero em todo o Brasil pode custar R$ 102,4 bi por ano",
-"link": "https://sbtnews.sbt.com.br/noticia/economia/ipea-tarifa-zero-em-todo-o-brasil-pode-custar-r-102-4-bi-por-ano",
-"sub": "Gratuidade aos fins de semana e feriados custaria R$ 15,5 bi, acima dos R$ 12 bi previstos em PEC; autores defendem divisão entre União, estados e municípios",
-"hora": "14/12 20:48",
-"p": 1797292108,
-"outros": []
 }
 ]
 }
