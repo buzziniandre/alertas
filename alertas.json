@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 13:34",
+"atualizado": "16/12 13:36",
 "alertas": [
 {
 "id": 1170,
@@ -10,6 +10,17 @@
 "sub": "A Assembleia Legislativa do Rio de Janeiro (Alerj) vota nesta quarta-feira, 16, em caráter definitivo, o projeto que reajusta os salários do governador, do vice-governador, dos secretários e dos subsecretários estaduais. A proposta eleva a remuneração do chefe do Executivo de R$ 21.868,14 para R$ 36",
 "hora": "16/12 13:28",
 "p": 1797438480,
+"outros": []
+},
+{
+"id": 1171,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Governo Lula conta com Motta e Silvio Costa Filho para atrair Republicanos diante de possível negativa de Marcos Pereira",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/16/governo-lula-conta-com-motta-e-silvio-costa-filho-para-atrair-republicanos-diante-de-possivel-negativa-de-marcos-pereira.ghtml",
+"sub": "Diante da resistência do governador de São Paulo, Tarcísio de Freitas (Republicanos), à ida do presidente do Republicanos, Marcos Pereira, para o governo do presidente Luiz Inácio Lula da Silva (PT), o Palácio do Planalto já trabalha com uma alternativa para garantir o apoio de parte da bancada do p",
+"hora": "16/12 13:27",
+"p": 1797438436,
 "outros": []
 },
 {
