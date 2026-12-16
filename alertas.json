@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 13:55",
+"atualizado": "16/12 14:02",
 "alertas": [
+{
+"id": 1176,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Líder do governo diz que aumento do teto do Simples é inconstitucional, mas Câmara deve votar proposta nesta semana",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/16/lider-do-governo-diz-que-aumento-do-teto-do-simples-e-inconstitucional-mas-camara-deve-votar-proposta-nesta-semana.ghtml",
+"sub": "O líder do governo na Câmara, Paulo Pimenta (PT-RS), afirmou nesta quarta-feira que o projeto que eleva o teto de faturamento do Simples Nacional contraria as regras da emenda constitucional do ajuste fiscal, promulgada na semana passada. Segundo Pimenta, a proposta prevê uma perda bilionária de arr",
+"hora": "16/12 13:57",
+"p": 1797440230,
+"outros": []
+},
 {
 "id": 1175,
 "nota": 7,
