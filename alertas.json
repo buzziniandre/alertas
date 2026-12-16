@@ -1,6 +1,28 @@
 {
-"atualizado": "16/12 19:56",
+"atualizado": "16/12 20:16",
 "alertas": [
+{
+"id": 1217,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Camex prorroga por mais dois meses imposto de 12% de exportação para petróleo",
+"link": "https://g1.globo.com/economia/noticia/2026/12/16/camex-prorroga-por-mais-dois-meses-imposto-de-12percent-de-exportacao-para-petroleo.ghtml",
+"sub": "A Câmara de Comércio Exterior (Camex) prorrogou, por mais dois meses, a cobrança do imposto de 12% sobre a exportação de óleos brutos de petróleo ou de minerais betuminosos. 🔎O Comitê-Executivo de Gestão (Gecex) é o órgão da Câmara de Comércio Exterior (Camex) responsável por decisões sobre medidas",
+"hora": "16/12 20:12",
+"p": 1797462746,
+"outros": []
+},
+{
+"id": 1216,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Relator apresenta novo texto de projeto que regulamenta IA e prevê linha de crédito e criação de Conselho para setor",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/16/relator-apresenta-novo-texto-de-projeto-que-regulamenta-ia-e-preve-linha-de-credito-e-criacao-de-conselho-para-setor.ghtml",
+"sub": "O deputado Aguinaldo Ribeiro (PP-PB), relator do projeto de lei que regulamenta o uso de Inteligência Artificial (IA) apresentou uma nova versão do texto nesta quarta-feira. Entre as mudanças feitas em relação ao texto aprovado pelo Senado estão a criação de linha de crédito para financiar o setor e",
+"hora": "16/12 20:07",
+"p": 1797462423,
+"outros": []
+},
 {
 "id": 1215,
 "nota": 7,
@@ -21,7 +43,13 @@
 "sub": "O prefeito de São Paulo, Ricardo Nunes (MDB) , afirmou que os custos do transporte de ônibus da capital paulista devem aumentar em cerca de R$ 1 bilhão com o início da escala 5x2 , que passou a ser aplicada nesta quarta-feira (16). Leia mais (12/16/2026 - 19h19)",
 "hora": "16/12 19:19",
 "p": 1797459540,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Ministério do Trabalho libera jornada de 6 horas diárias para jornalistas na escala 5x2",
+"l": "https://tnonline.uol.com.br/noticias/cotidiano/ministerio-do-trabalho-libera-jornada-de-6-horas-diarias-para-jornalistas-na-escala-5x2-1182851"
+}
+]
 },
 {
 "id": 1213,
@@ -202,6 +230,16 @@
 "f": "CNN Brasil",
 "t": "Lei que pune bancos favorece o crime, diz presidente da Febraban à CNN",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lei-que-pune-bancos-favorece-o-crime-diz-presidente-da-febraban-a-cnn/"
+},
+{
+"f": "CNN Brasil",
+"t": "Febraban critica projeto que obriga bancos a manter contas de investigados",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/febraban-critica-projeto-que-obriga-bancos-a-manter-contas-de-investigados/"
+},
+{
+"f": "Estadão",
+"t": "TSE multa Flávio Bolsonaro e Nikolas Ferreira em R$ 25 mil por vídeo contra Lula",
+"l": "https://www.estadao.com.br/politica/tse-multa-flavio-bolsonaro-nikolas-ferreira-25-mil-video-contra-lula-nprp/"
 }
 ]
 },
@@ -434,7 +472,18 @@
 "sub": "O impasse sobre a possível ida do governador reeleito do Piauí, Rafael Fonteles (PT), para o Ministério da Educação (MEC) foi o principal empecilho que fez o presidente Luiz Inácio Lula da Silva segurar o anúncio da primeira leva de ministros do quarto mandato. Matéria exclusiva para assinantes. Par",
 "hora": "16/12 15:56",
 "p": 1797447377,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Convidado para o MEC, Rafael Fonteles é diplomado governador do Piauí",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/16/convidado-para-o-mec-rafael-fonteles-e-diplomado-governador-do-piaui.ghtml"
+},
+{
+"f": "Estadão",
+"t": "Arma-se um tipo de situação que Lula nunca enfrentou",
+"l": "https://www.estadao.com.br/politica/william-waack/arma-se-um-tipo-de-situacao-que-lula-nunca-enfrentou/"
+}
+]
 },
 {
 "id": 1187,
