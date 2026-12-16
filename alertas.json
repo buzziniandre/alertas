@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 15:10",
+"atualizado": "16/12 15:17",
 "alertas": [
+{
+"id": 1184,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Por mais mulheres com Lula, PT prefere presidente do Podemos como ministra",
+"link": "https://www.metropoles.com/colunas/gustavo-zucchi/por-mais-mulheres-com-lula-pt-prefere-presidente-do-podemos-como-ministra",
+"sub": "Apesar de Podemos indicar nome de deputado federal, petistas têm preferência por Renata Abreu, para reforçar presença feminina com Lula",
+"hora": "16/12 15:14",
+"p": 1797444889,
+"outros": []
+},
 {
 "id": 1183,
 "nota": 7,
@@ -3899,23 +3910,6 @@
 ]
 },
 {
-"id": 929,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Escala 5x2 começa na quarta (16); veja o que muda e o que está em discussão",
-"link": "https://economiareal.uol.com.br/noticia/economia/escala-5x2-comeca-na-quarta-16-veja-o-que-muda-e-o-que-esta-em-discussao-2336",
-"sub": "Jornada cai de 44 para 42 horas e trabalhador ganha segunda folga; Supremo julga até terça (15) as regras de transição questionadas por empresas",
-"hora": "14/12 16:54",
-"p": 1797278040,
-"outros": [
-{
-"f": "CBN",
-"t": "Análise: transição para escala 5x2 gera impasses sobre jornada e pagamento de horas extras",
-"l": "https://cbn.globo.com/politica/entrevista/2026/12/14/analise-transicao-para-escala-5x2-gera-impasses-sobre-jornada-e-pagamento-de-horas-extras.ghtml"
-}
-]
-},
-{
 "id": 947,
 "nota": 7,
 "fonte": "O Globo",
@@ -4109,17 +4103,6 @@
 "sub": "Lula adotou uma estratégia arrojada para tentar obter maior índice de fidelidade de votações de partidos do Centrão no quarto mandato: abolir intermediários e convidar diretamente presidentes de partidos para serem ministros. A ideia, que, se bem sucedida, poderia de fato representar uma guinada na",
 "hora": "14/12 15:58",
 "p": 1797274716,
-"outros": []
-},
-{
-"id": 928,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Cashback da CBS dará desconto de até R$ 37 em contas",
-"link": "https://www.poder360.com.br/reforma-tributaria-2027/cashback-da-cbs-dara-desconto-de-ate-r-37-em-contas/",
-"sub": "Benefício será aplicado nas faturas de luz, água, esgoto, gás e telecomunicações a partir de janeiro de 2027",
-"hora": "14/12 15:13",
-"p": 1797272029,
 "outros": []
 },
 {
