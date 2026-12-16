@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 18:53",
+"atualizado": "16/12 18:55",
 "alertas": [
+{
+"id": 1210,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Aneel aprova R$ 56,4 bilhões para subsídios à energia elétrica em 2027",
+"link": "https://www.cnnbrasil.com.br/infra/aneel-aprova-r-564-bilhoes-para-subsidios-a-energia-em-2027/",
+"sub": "Aprovação de R$ 56,4 bilhões em subsídios elétricos impacta diretamente o fiscal e as expectativas de inflação para 2027.",
+"hora": "16/12 18:55",
+"p": 1797458153,
+"outros": []
+},
 {
 "id": 1207,
 "nota": 7,
@@ -153,7 +164,13 @@
 "sub": "ula 4 enfrenta impasse na articulação política após Marcos Pereira rejeitar convite para assumir um ministério. Apesar da negativa do presidente da legenda, o governo federal mantém o interesse em co...",
 "hora": "16/12 18:00",
 "p": 1797454830,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Tarcísio 'forçou' Marcos Pereira a negar cargo de ministro no Lula 4 ao dar recado público | Bilenky",
+"l": "https://mais.uol.com.br/v/17433465"
+}
+]
 },
 {
 "id": 1199,
