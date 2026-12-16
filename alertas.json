@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 16:11",
+"atualizado": "16/12 16:13",
 "alertas": [
+{
+"id": 1190,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Ministros do Brasil e Paraguai se reúnem para discutir tarifa de energia de Itaipu",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/16/ministros-do-brasil-e-paraguai-se-renem-para-discutir-tarifa-de-energia-de-itaipu.ghtml",
+"sub": "O ministro das Relações Exteriores, Mauro Vieira, se reúne nesta quarta-feira (16), em Brasília, com o chanceler do Paraguai, Rubén Ramírez Lezcano, para dar andamento às negociações entre os dois países sobre o novo valor da tarifa de energia da usina de Itaipu, a vigorar a partir de 2027, apurou o",
+"hora": "16/12 16:06",
+"p": 1797448017,
+"outros": []
+},
 {
 "id": 1189,
 "nota": 8,
