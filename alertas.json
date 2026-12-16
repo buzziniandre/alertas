@@ -1,6 +1,61 @@
 {
-"atualizado": "16/12 05:05",
+"atualizado": "16/12 05:07",
 "alertas": [
+{
+"id": 1126,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Trabuco conversa com Ceron e Bráulio Borges",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/16/trabuco-conversa-com-ceron-e-braulio-borges.ghtml",
+"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, mantém conversas com o atual secretário-executivo da pasta, Rogério Ceron, sobre sua permanência no cargo, disse uma fonte a par do assunto. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "16/12 05:00",
+"p": 1797408001,
+"outros": []
+},
+{
+"id": 1127,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Marcos Pereira deve recusar convite de Lula",
+"link": "https://valor.globo.com/politica/noticia/2026/12/16/marcos-pereira-deve-recusar-convite-de-lula.ghtml",
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "16/12 05:00",
+"p": 1797408001,
+"outros": []
+},
+{
+"id": 1128,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "PL do teto do Simples Nacional preocupa equipe econômica",
+"link": "https://valor.globo.com/politica/noticia/2026/12/16/pl-do-teto-do-simples-nacional-preocupa-equipe-economica.ghtml",
+"sub": "O relator do projeto que amplia o teto de faturamento do Simples Nacional, deputado Jorge Goetten (Republicanos-SC), articula para que a proposta seja votada ainda nesta semana, antes do início do recesso parlamentar. A tramitação, no entanto, enfrenta resistência da equipe econômica do governo, que",
+"hora": "16/12 05:00",
+"p": 1797408001,
+"outros": []
+},
+{
+"id": 1129,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "MDB negocia indicação de Marcelo Castro para liderança do governo",
+"link": "https://valor.globo.com/politica/noticia/2026/12/16/mdb-negocia-indicacao-de-marcelo-castro-para-lideranca-do-governo.ghtml",
+"sub": "O MDB e o presidente Luiz Inácio Lula da Silva (PT) estão negociando a indicação do senador Marcelo Castro (MDB-PI) para a liderança do governo no Congresso na próxima legislatura. O cargo, que ficará vago com a saída do senador Randolfe Rodrigues (PT-AP), que não foi reeleito em outubro, serviria c",
+"hora": "16/12 05:00",
+"p": 1797408001,
+"outros": []
+},
+{
+"id": 1125,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Proposta funde benefícios para melhorar gasto social",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/16/proposta-funde-beneficios-para-melhorar-gasto-social.ghtml",
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "16/12 05:00",
+"p": 1797408000,
+"outros": []
+},
 {
 "id": 1123,
 "nota": 7,
@@ -301,6 +356,16 @@
 "f": "SBT News",
 "t": "Escala 5x2 começa a valer nesta quarta (16): veja perguntas e respostas",
 "l": "https://sbtnews.sbt.com.br/noticia/brasil/escala-5x2-comeca-a-valer-nesta-quarta-16-veja-perguntas-e-respostas"
+},
+{
+"f": "Valor",
+"t": "Maioria no Supremo mantém jornada 5x2 a partir de hoje",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/16/maioria-no-supremo-mantem-jornada-5x2-a-partir-de-hoje.ghtml"
+},
+{
+"f": "Valor",
+"t": "STF forma maioria contra adiamento da escala 5x2; nova jornada vale a partir de hoje",
+"l": "https://valor.globo.com/impresso/noticia/2026/12/16/stf-forma-maioria-contra-adiamento-da-escala-5x2-nova-jornada-vale-a-partir-de-hoje.ghtml"
 }
 ]
 },
@@ -486,7 +551,13 @@
 "sub": "Advogado tributarista Heleno Torres defende aprovação de PEC ou decisão do STF para mudar início da cobrança da CBS",
 "hora": "15/12 19:38",
 "p": 1797374326,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "O novo round da reforma tributária",
+"l": "https://valor.globo.com/brasil/coluna/o-novo-round-da-reforma-tributaria.ghtml"
+}
+]
 },
 {
 "id": 1094,
@@ -502,6 +573,11 @@
 "f": "Estadão",
 "t": "Grupo minoritário do PT também quer indicar ministro no Lula 4; saiba quem",
 "l": "https://www.estadao.com.br/politica/coluna-do-estadao/grupo-minoritario-do-pt-tambem-quer-indicar-ministro-no-lula-4-saiba-quem/"
+},
+{
+"f": "Valor",
+"t": "A lição sul-africana para Trabuco",
+"l": "https://valor.globo.com/opiniao/marcio-garcia/coluna/a-licao-sul-africana-para-trabuco.ghtml"
 }
 ]
 },
@@ -3930,17 +4006,6 @@
 "sub": "Presidente sondou Renata Abreu para comandar o Ministério do Empreendedorismo durante reunião com o Podemos, na sexta-feira, no Alvorada",
 "hora": "14/12 05:30",
 "p": 1797237004,
-"outros": []
-},
-{
-"id": 891,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Projeção de superávit primário efetivo no Orçamento de 2027 deve ficar acima de R$ 30 bilhões",
-"link": "https://oglobo.globo.com/economia/fabio-graner/noticia/2026/12/14/projecao-de-superavit-primario-efetivo-no-orcamento-de-2027-deve-ficar-acima-de-r-30-bilhoes.ghtml",
-"sub": "O Congresso Nacional deve votar nessa semana o projeto de lei orçamentária anual (PLOA) de 2027, após a aprovação das medidas fiscais aprovadas desde novembro. As contas preliminares do governo apontavam que o saldo positivo das contas federais projetado para o próximo ano deve subir de R$ 18,6 bilh",
-"hora": "14/12 05:00",
-"p": 1797235200,
 "outros": []
 }
 ]
