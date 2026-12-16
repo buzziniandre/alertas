@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 16:26",
+"atualizado": "16/12 16:33",
 "alertas": [
+{
+"id": 1192,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Indústria de petróleo faz pressão contra renovação de imposto de R$ 16 bilhões",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/industria-de-petroleo-faz-pressao-contra-renovacao-de-imposto-de-r-16-bilhoes.ghtml",
+"sub": "A indústria de petróleo intensificou a articulação em Brasília para barrar a prorrogação do Imposto de Exportação de 12% sobre o petróleo bruto, que vence no dia 31. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "16/12 16:24",
+"p": 1797449041,
+"outros": []
+},
 {
 "id": 1191,
 "nota": 7,
