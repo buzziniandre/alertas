@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 19:34",
+"atualizado": "16/12 19:51",
 "alertas": [
 {
 "id": 1215,
@@ -180,11 +180,6 @@
 },
 {
 "f": "Valor",
-"t": "Câmara aprova projeto que pune bancos por discriminação contra pessoa politicamente exposta",
-"l": "https://valor.globo.com/financas/noticia/2026/12/16/cmara-aprova-projeto-que-pune-bancos-por-discriminao-contra-pessoa-politicamente-exposta.ghtml"
-},
-{
-"f": "Valor",
 "t": "Febraban diz que projeto aprovado na Câmara enfraquece combate ao crime organizado",
 "l": "https://valor.globo.com/financas/noticia/2026/12/16/febraban-diz-que-projeto-aprovado-na-camara-enfraquece-combate-ao-crime-organizado.ghtml"
 },
@@ -192,6 +187,21 @@
 "f": "Folha",
 "t": "Bancos criticam projeto de lei que pune restrição de serviços a políticos e parentes",
 "l": "https://c-level.folha.uol.com.br/financas/2026/12/bancos-criticam-projeto-de-lei-que-pune-restricao-de-servicos-a-politicos-e-parentes.shtml"
+},
+{
+"f": "Estadão",
+"t": "Câmara aprova punição a bancos por discriminação de políticos e investigados",
+"l": "https://www.estadao.com.br/economia/camara-aprova-punicao-a-bancos-por-discriminacao-de-politicos-e-investigados/"
+},
+{
+"f": "Valor",
+"t": "Câmara aprova projeto que pune bancos por negar serviços a políticos investigados",
+"l": "https://valor.globo.com/financas/noticia/2026/12/16/cmara-aprova-projeto-que-pune-bancos-por-discriminao-contra-pessoa-politicamente-exposta.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Lei que pune bancos favorece o crime, diz presidente da Febraban à CNN",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lei-que-pune-bancos-favorece-o-crime-diz-presidente-da-febraban-a-cnn/"
 }
 ]
 },
@@ -4188,33 +4198,6 @@
 "hora": "14/12 19:54",
 "p": 1797288856,
 "outros": []
-},
-{
-"id": 962,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "Alckmin reúne Hugo e Alcolumbre para discutir projeto sobre supersalários",
-"link": "https://www.cnnbrasil.com.br/politica/alckmin-reune-hugo-e-alcolumbre-para-discutir-projeto-sobre-supersalarios/",
-"sub": "Alckmin negocia projeto contra supersalários com líderes do Congresso, gerando impacto fiscal relevante",
-"hora": "14/12 19:50",
-"p": 1797288627,
-"outros": [
-{
-"f": "O Globo",
-"t": "Alckmin fará consultas antes do envio de projeto de supersalários prometido por Lula, diz líder do governo",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/14/alckmin-fara-consultas-antes-do-envio-de-projeto-de-supersalarios-prometido-por-lula-diz-lider-do-governo.ghtml"
-},
-{
-"f": "Valor",
-"t": "Alckmin se reúne com Motta e Alcolumbre para discutir supersalários",
-"l": "https://valor.globo.com/politica/noticia/2026/12/14/alckmin-se-reune-com-motta-e-alcolumbre-para-discutir-supersalarios.ghtml"
-},
-{
-"f": "PlatôBR",
-"t": "O que falta para o governo enviar ao Congresso o projeto que corta supersalários",
-"l": "https://platobr.com.br/o-que-falta-para-o-governo-enviar-ao-congresso-o-projeto-que-corta-supersalarios"
-}
-]
 }
 ]
 }
