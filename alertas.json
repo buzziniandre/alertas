@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 04:05",
+"atualizado": "16/12 04:07",
 "alertas": [
+{
+"id": 1122,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Câmara tenta avançar hoje com aumento do Simples e regulamentação da IA",
+"link": "https://www.cnnbrasil.com.br/politica/camara-tenta-avancar-hoje-com-aumento-do-simples-e-regulamentacao-da-ia/",
+"sub": "Pauta de votações na Câmara com impacto fiscal e regulatório pode pressionar curva de juros e câmbio hoje.",
+"hora": "16/12 04:07",
+"p": 1797404871,
+"outros": []
+},
 {
 "id": 1120,
 "nota": 7,
@@ -230,6 +241,11 @@
 "f": "Folha",
 "t": "Escala 5x2 começa a valer nesta quarta-feira (16); veja o que muda para trabalhadores e empregadores",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-para-trabalhadores-e-empregadores-com-o-fim-da-escala-6x1.shtml"
+},
+{
+"f": "CNN Brasil",
+"t": "5x2 começa hoje com empresas sem tempo para adaptação e custos em alta",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/5x2-comeca-hoje-com-empresas-sem-tempo-para-adaptacao-e-custos-em-alta/"
 }
 ]
 },
