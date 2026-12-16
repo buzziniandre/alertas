@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 20:16",
+"atualizado": "16/12 20:25",
 "alertas": [
+{
+"id": 1218,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Marco Aurélio Carvalho é cotado para Justiça e pode assumir em março",
+"link": "https://www.poder360.com.br/poder-governo/marco-aurelio-carvalho-e-cotado-para-justica-e-pode-assumir-em-marco/",
+"sub": "Advogado do grupo Prerrogativas tem apoio do PT de São Paulo e de movimentos sociais, mas enfrenta resistência no Supremo",
+"hora": "16/12 20:23",
+"p": 1797463433,
+"outros": []
+},
 {
 "id": 1217,
 "nota": 8,
@@ -157,6 +168,11 @@
 "f": "CNN Brasil",
 "t": "Tarifa de Itaipu cai 27,7%, mas fica acima do valor pedido por consumidores",
 "l": "https://www.cnnbrasil.com.br/infra/tarifa-de-itaipu-cai-277-mas-fica-acima-do-valor-pedido-por-consumidores/"
+},
+{
+"f": "Folha",
+"t": "Aneel aprova redução de 27,7% em tarifa provisória de Itaipu",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/aneel-aprova-reducao-de-277-em-tarifa-provisoria-de-itaipu.shtml"
 }
 ]
 },
@@ -240,6 +256,11 @@
 "f": "Estadão",
 "t": "TSE multa Flávio Bolsonaro e Nikolas Ferreira em R$ 25 mil por vídeo contra Lula",
 "l": "https://www.estadao.com.br/politica/tse-multa-flavio-bolsonaro-nikolas-ferreira-25-mil-video-contra-lula-nprp/"
+},
+{
+"f": "Poder360",
+"t": "Saiba como cada deputado votou para proibir que bancos barrem políticos",
+"l": "https://www.poder360.com.br/poder-congresso/saiba-como-cada-deputado-votou-para-proibir-que-bancos-barrem-politicos/"
 }
 ]
 },
