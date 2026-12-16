@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 12:05",
+"atualizado": "16/12 12:08",
 "alertas": [
 {
 "id": 1158,
@@ -4002,23 +4002,6 @@
 "hora": "14/12 12:22",
 "p": 1797261772,
 "outros": []
-},
-{
-"id": 914,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Lula tem dificuldade para abrigar aliados no governo e antevê desgaste com anúncio de ministros",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/lula-tem-dificuldade-para-abrigar-aliados-no-governo-e-anteve-desgaste-com-anuncio-de-ministros.shtml",
-"sub": "O presidente Lula ( PT ) enfrenta dificuldades para abrigar alguns aliados no primeiro escalão do governo , relatam fontes próximas ao petista. A avaliação de integrantes do grupo político do chefe do Executivo e do próprio Lula é que a escalação dos ministros será motivo de desgaste. Leia mais (12/",
-"hora": "14/12 12:00",
-"p": 1797260400,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Ministros intensificam articulações para manter cargos no governo Lula",
-"l": "https://www.cnnbrasil.com.br/politica/ministros-intensificam-articulacoes-para-manter-cargos-no-governo-lula/"
-}
-]
 }
 ]
 }
