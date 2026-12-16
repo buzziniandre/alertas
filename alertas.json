@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 18:02",
+"atualizado": "16/12 18:08",
 "alertas": [
 {
 "id": 1200,
@@ -10,6 +10,17 @@
 "sub": "Casa Baixa terá aumento acumulado de 21,55% até 2030; mudanças na Defensoria Pública devem custar R$ 56,2 milhões em 3 anos",
 "hora": "16/12 18:01",
 "p": 1797454896,
+"outros": []
+},
+{
+"id": 1201,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Lula 4: Marcos Pereira rejeita convite, mas governo ainda quer Republicanos à frente de ministério",
+"link": "https://mais.uol.com.br/v/17433433",
+"sub": "ula 4 enfrenta impasse na articulação política após Marcos Pereira rejeitar convite para assumir um ministério. Apesar da negativa do presidente da legenda, o governo federal mantém o interesse em co...",
+"hora": "16/12 18:00",
+"p": 1797454830,
 "outros": []
 },
 {
