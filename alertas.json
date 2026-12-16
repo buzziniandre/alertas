@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 13:46",
+"atualizado": "16/12 13:48",
 "alertas": [
+{
+"id": 1173,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Nome de ministro dos Transportes ganha força para vaga de nº 2 de Trabuco",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/nome-de-ministro-dos-transportes-ganha-forca-para-vaga-de-no-2-de-trabuco.shtml",
+"sub": "As conversas para a formação da equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco , avançaram nas últimas horas. O ministro dos Transportes, George Santoro, foi sondado para o cargo de secretário-executivo da pasta, de acordo com pessoas próximas a Trabuco. Leia mais (12/16/2026 - 13h43)",
+"hora": "16/12 13:43",
+"p": 1797439380,
+"outros": []
+},
 {
 "id": 1172,
 "nota": 7,
