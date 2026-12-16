@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 10:55",
+"atualizado": "16/12 11:12",
 "alertas": [
 {
 "id": 1153,
@@ -327,6 +327,16 @@
 "f": "G1",
 "t": "Governo lança plataforma para orientar empresas e trabalhadores sobre transição da 6x1 para 5x2",
 "l": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/governo-lanca-plataforma-para-orientar-transicao-da-6x1-para-5x2.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Ministério do Trabalho lança site com orientações sobre o fim da escala 6x1",
+"l": "https://www.metropoles.com/brasil/ministerio-trabalho-lanca-site-orientacoes-sobre-fim-escala-6x1"
+},
+{
+"f": "Metrópoles",
+"t": "5x2: ministério do Trabalho diz que 46% dos acordos estão fora das regras",
+"l": "https://www.metropoles.com/brasil/5x2-ministerio-do-trabalho-diz-que-46-dos-acordos-estao-fora-das-regras"
 }
 ]
 },
@@ -4024,33 +4034,6 @@
 "hora": "14/12 11:17",
 "p": 1797257828,
 "outros": []
-},
-{
-"id": 910,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Governo Lula não deve socorrer BRB após avaliação da Caixa e surpreende cúpula do Distrito Federal",
-"link": "https://www.estadao.com.br/economia/governo-lula-nao-deve-socorrer-brb-apos-avaliacao-da-caixa-e-surpreende-cupula-do-distrito-federal/",
-"sub": "Governo decide nao socorrer o BRB apos avaliacao da Caixa, elevando risco fiscal e sistemico local.",
-"hora": "14/12 11:04",
-"p": 1797257056,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Em vez de federalização, Durigan cita \"outros caminhos\" para solução do BRB",
-"l": "https://www.metropoles.com/brasil/em-vez-de-federalizacao-durigan-cita-outros-caminhos-para-solucao-do-brb"
-},
-{
-"f": "Metrópoles",
-"t": "Celina diz que negociação com governo federal sobre BRB está “muito bem encaminhada”",
-"l": "https://www.metropoles.com/colunas/grande-angular/celina-diz-que-negociacao-com-governo-federal-sobre-brb-esta-muito-bem-encaminhada"
-},
-{
-"f": "Valor",
-"t": "Presidente da Câmara Distrital diz que venda do BRB vai ser votada mesmo sem federalização",
-"l": "https://valor.globo.com/financas/noticia/2026/12/14/presidente-da-cmara-distrital-diz-que-venda-do-brb-vai-ser-votada-mesmo-sem-federalizao.ghtml"
-}
-]
 }
 ]
 }
