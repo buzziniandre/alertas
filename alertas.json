@@ -1,32 +1,16 @@
 {
-"atualizado": "16/12 18:33",
+"atualizado": "16/12 18:35",
 "alertas": [
 {
-"id": 1203,
+"id": 1204,
 "nota": 7,
 "fonte": "CNN Brasil",
-"titulo": "Senado aprova texto-base do projeto que cria regras para big techs",
+"titulo": "Senado aprova projeto que cria regras para big techs; texto vai à sanção",
 "link": "https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-que-cria-regras-para-big-techs/",
-"sub": "Aprovação do texto-base das big techs avança na agenda fiscal e regulatória, impactando expectativas de receita e risco.",
-"hora": "16/12 18:26",
-"p": 1797456403,
-"outros": [
-{
-"f": "O Globo",
-"t": "Senado aprova regulamentação econômica das big techs",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/senado-aprova-regulamentacao-economica-das-big-techs.ghtml"
-},
-{
-"f": "Folha",
-"t": "Senado aprova regulação concorrencial para big techs e amplia poderes do Cade",
-"l": "https://c-level.folha.uol.com.br/negocios/2026/12/senado-aprova-regulacao-concorrencial-para-big-techs-e-amplia-poderes-do-cade.shtml"
-},
-{
-"f": "Metrópoles",
-"t": "Congresso aprova projeto de Lula para conter poder de mercado das big techs",
-"l": "https://www.metropoles.com/brasil/congresso-aprova-projeto-de-lula-para-conter-poder-de-mercado-das-big-techs"
-}
-]
+"sub": "Manchete atualizada (antes: “Senado aprova texto-base do projeto que cria regras para big techs”).",
+"hora": "16/12 18:35",
+"p": 1797456936,
+"outros": []
 },
 {
 "id": 1202,
@@ -38,6 +22,43 @@
 "hora": "16/12 18:22",
 "p": 1797456120,
 "outros": []
+},
+{
+"id": 1203,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Senado aprova regulamentação econômica das big techs",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/16/senado-aprova-regulamentacao-economica-das-big-techs.ghtml",
+"sub": "O Senado aprovou nesta quarta-feira o texto-base que cria uma regulação concorrencial específica para as big techs no Brasil. Enviado pelo governo do presidente Luiz Inácio Lula da Silva em 2025, o texto impõe regras mais rígidas às grandes plataformas digitais para evitar abusos e proteger a compet",
+"hora": "16/12 18:18",
+"p": 1797455930,
+"outros": [
+{
+"f": "Folha",
+"t": "Senado aprova regulação concorrencial para big techs e amplia poderes do Cade",
+"l": "https://c-level.folha.uol.com.br/negocios/2026/12/senado-aprova-regulacao-concorrencial-para-big-techs-e-amplia-poderes-do-cade.shtml"
+},
+{
+"f": "Valor",
+"t": "Senado aprova projeto que regulamenta concorrência de 'big techs'",
+"l": "https://valor.globo.com/politica/noticia/2026/12/16/senado-aprova-texto-base-do-projeto-que-regulamenta-concorrencia-de-big-techs.ghtml"
+},
+{
+"f": "Estadão",
+"t": "Senado aprova projeto que amplia poderes do Cade sobre big techs; texto vai à sanção",
+"l": "https://www.estadao.com.br/economia/senado-aprova-pl-de-mercados-digitais-que-amplia-poderes-do-cade-sobre-big-techs-texto-vai-a-sancao/"
+},
+{
+"f": "Estadão",
+"t": "Ciência não pode pagar preço das distorções, dizem entidades científicas após manobra de Alcolumbre",
+"l": "https://www.estadao.com.br/economia/ciencia-nao-pode-pagar-preco-das-distorcoes-dizem-entidades-cientificas-apos-manobra-de-alcolumbre/"
+},
+{
+"f": "Metrópoles",
+"t": "Congresso aprova projeto de Lula para conter poder de mercado das big techs",
+"l": "https://www.metropoles.com/brasil/congresso-aprova-projeto-de-lula-para-conter-poder-de-mercado-das-big-techs"
+}
+]
 },
 {
 "id": 1200,
