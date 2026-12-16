@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 14:47",
+"atualizado": "16/12 14:49",
 "alertas": [
+{
+"id": 1181,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula vai confirmar permanência de Padilha na Saúde em evento nesta quinta",
+"link": "https://www.metropoles.com/brasil/lula-vai-confirmar-permanencia-de-padilha-na-saude-em-evento-nesta-quinta",
+"sub": "Presidente deve aproveitar cerimônia no Palácio do Planalto para oficializar a permanência do ministro no quarto mandato",
+"hora": "16/12 14:47",
+"p": 1797443276,
+"outros": []
+},
 {
 "id": 1180,
 "nota": 7,
