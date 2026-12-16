@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 06:13",
+"atualizado": "16/12 06:31",
 "alertas": [
+{
+"id": 1136,
+"nota": 8,
+"fonte": "CBN",
+"titulo": "Escala 5x2 começa a valer nesta quarta-feira (16) após decisão do STF",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/16/escala-5x2-comeca-a-valer-nesta-quarta-feira-16-apos-decisao-do-stf.ghtml",
+"sub": "Com aval do Supremo Tribunal Federal, começa a vigorar nesta quarta-feira (16) no Brasil a escala de trabalho 5x2. No julgamento que terminou à meia-noite, o STF rejeitou os pedidos de adiamento do início da nova jornada, que extingue a escala 6x1. As entidades empresariais pediam mais tempo para se",
+"hora": "16/12 06:18",
+"p": 1797412694,
+"outros": []
+},
 {
 "id": 1133,
 "nota": 8,
