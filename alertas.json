@@ -1,6 +1,17 @@
 {
-"atualizado": "15/12 22:01",
+"atualizado": "15/12 22:28",
 "alertas": [
+{
+"id": 1104,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Câmara aprova projeto dos catadores com jabutis que beneficiam aviação e Copa feminina",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/camara-aprova-projeto-dos-catadores-com-jabutis-que-beneficiam-aviacao-e-copa-feminina.shtml",
+"sub": "A Câmara dos Deputados aprovou, nesta terça-feira (15), um projeto de lei que originalmente retira impostos para catadores de lixo e incentivos para compradores da cadeia de reciclagem. Leia mais (12/15/2026 - 22h25)",
+"hora": "15/12 22:25",
+"p": 1797384300,
+"outros": []
+},
 {
 "id": 1103,
 "nota": 7,
@@ -237,6 +248,16 @@
 "f": "Valor",
 "t": "Fachin ouve PGR sobre pedido de investigação que pode atingir Mendonça",
 "l": "https://valor.globo.com/politica/noticia/2026/12/15/fachin-da-andamento-a-pedido-de-investigacao-de-instituto-ligado-a-andre-mendonca.ghtml"
+},
+{
+"f": "Folha",
+"t": "Fazenda acerta ao barrar federalização do BRB",
+"l": "https://www1.folha.uol.com.br/opiniao/2026/12/fazenda-acerta-ao-barrar-federalizacao-do-brb.shtml"
+},
+{
+"f": "UOL",
+"t": "Líder do PT na Câmara pede afastamento de Mendonça no caso Master",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/lider-do-pt-pede-afastamento-de-mendonca-do-caso-banco-master.ghtm"
 }
 ]
 },
@@ -607,6 +628,11 @@
 "f": "Folha",
 "t": "STF forma maioria contra adiamento da nova escala 5x2",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/stf-tem-cinco-votos-contra-adiamento-da-nova-escala-5x2-zanin-acompanha-relator.shtml"
+},
+{
+"f": "O Globo",
+"t": "STF conclui julgamento e mantém fim da escala 6x1 a partir desta quarta-feira",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/stf-conclui-julgamento-e-mantem-fim-da-escala-6x1-a-partir-desta-quarta-feira.ghtml"
 }
 ]
 },
@@ -811,6 +837,11 @@
 "f": "Metrópoles",
 "t": "STF tem placar de 8 a 1 a favor do início da escala 5x2 nesta quarta-feira",
 "l": "https://www.metropoles.com/colunas/manoela-alcantara/stf-placar-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira"
+},
+{
+"f": "Folha",
+"t": "'O fim da 6x1 é uma conquista histórica para os trabalhadores; transição exigirá adaptação', diz leitor",
+"l": "https://www1.folha.uol.com.br/paineldoleitor/2026/12/o-fim-da-6x1-e-uma-conquista-historica-para-os-trabalhadores-transicao-exigira-adaptacao-diz-leitor.shtml"
 }
 ]
 },
