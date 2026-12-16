@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 09:42",
+"atualizado": "16/12 09:47",
 "alertas": [
 {
 "id": 1145,
@@ -172,6 +172,11 @@
 "f": "Poder360",
 "t": "“Mulheres e homens precisam descansar mais”, diz Lula sobre a 5 X 2",
 "l": "https://www.poder360.com.br/poder-governo/mulheres-e-homens-precisam-descansar-mais-diz-lula-sobre-a-5-x-2/"
+},
+{
+"f": "CNN Brasil",
+"t": "Espero que empresários compreendam necessidade, diz Lula sobre 5x2",
+"l": "https://www.cnnbrasil.com.br/politica/espero-que-empresarios-compreendam-necessidade-diz-lula-sobre-5x2/"
 }
 ]
 },
@@ -4034,23 +4039,6 @@
 "hora": "14/12 09:49",
 "p": 1797252584,
 "outros": []
-},
-{
-"id": 902,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Lula adiou anúncio de nova equipe por indefinições de última hora, como nos ministros do Republicanos",
-"link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/14/lula-adiou-anuncio-de-nova-equipe-por-indefinicoes-de-ultima-hora-como-nos-ministros-do-republicanos.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) decidiu adiar o anúncio de nomes da sua equipe do quarto mandato por indefinições de última hora. Entre os aliados da Frente Ampla e Centrão, por exemplo, falta definir os ministros do Republicanos. O partido está dividido sobre a indicação para Portos e A",
-"hora": "14/12 09:40",
-"p": 1797252047,
-"outros": [
-{
-"f": "PlatôBR",
-"t": "Ao adiar anúncios, Lula deixa expostos indicados para o quarto mandato",
-"l": "https://platobr.com.br/ao-adiar-anuncios-lula-deixa-expostos-indicados-para-o-quarto-mandato"
-}
-]
 }
 ]
 }
