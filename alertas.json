@@ -1,5 +1,5 @@
 {
-"atualizado": "15/12 23:03",
+"atualizado": "15/12 23:05",
 "alertas": [
 {
 "id": 1108,
@@ -688,6 +688,11 @@
 "f": "O Globo",
 "t": "STF conclui julgamento e mantém fim da escala 6x1 a partir desta quarta-feira",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/15/stf-conclui-julgamento-e-mantem-fim-da-escala-6x1-a-partir-desta-quarta-feira.ghtml"
+},
+{
+"f": "SBT News",
+"t": "STF mantém início da 5x2 nesta quarta (16) por 8 votos a 2",
+"l": "https://sbtnews.sbt.com.br/noticia/brasil/stf-deve-concluir-julgamento-da-escala-5x2-nesta-terca"
 }
 ]
 },
@@ -2301,11 +2306,6 @@
 "l": "https://www.cnnbrasil.com.br/politica/stf-conclui-hoje-analise-da-5x2-a-um-dia-da-transicao-para-nova-jornada/"
 },
 {
-"f": "SBT News",
-"t": "STF tem 5 a 0 para manter transição do fim da escala 6x1",
-"l": "https://sbtnews.sbt.com.br/noticia/brasil/stf-deve-concluir-julgamento-da-escala-5x2-nesta-terca"
-},
-{
 "f": "Poder360",
 "t": "STF tem 5 votos a 0 para manter fim da 6 X 1 na 4ª",
 "l": "https://www.poder360.com.br/poder-justica/stf-tem-5-votos-a-0-para-manter-fim-da-6-x-1-na-4a/"
@@ -3836,17 +3836,6 @@
 "l": "https://www.cnnbrasil.com.br/blogs/elijonasmaia/politica/alckmin-ouve-gestores-e-diretores-de-policias-por-raio-x-na-seguranca/"
 }
 ]
-},
-{
-"id": 877,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Escolha de Fonteles para o MEC gera resistência e acusações de atropelo no governo",
-"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/escolha-de-fonteles-para-o-mec-gera-resistencia-e-acusacoes-de-atropelo-no-governo.shtml",
-"sub": "A escolha do governador do Piauí, Rafael Fonteles (PT), como futuro ministro da Educação gerou resistência e atritos dentro do governo. Leia mais (12/13/2026 - 23h00)",
-"hora": "13/12 23:00",
-"p": 1797213600,
-"outros": []
 }
 ]
 }
