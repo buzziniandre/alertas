@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 17:02",
+"atualizado": "16/12 17:13",
 "alertas": [
+{
+"id": 1194,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Pesquisa do BC mostra melhora substancial na expectativa do mercado para contas públicas de 2027, mas ainda no campo negativo",
+"link": "https://oglobo.globo.com/economia/fabio-graner/post/2026/12/pesquisa-do-bc-mostra-melhora-substancial-na-expectativa-do-mercado-para-contas-publicas-de-2027-mas-ainda-no-campo-negativo.ghtml",
+"sub": "O Questionário Pré-Copom (QPC) deste mês, série de perguntas que o Banco Central faz ao mercado financeiro antes da sua reunião para decidir a taxa básica de juros, mostrou uma melhora substancial no cenário de resultado primário projetado para o governo central no próximo ano. O cenário dos analist",
+"hora": "16/12 17:09",
+"p": 1797451745,
+"outros": []
+},
 {
 "id": 1193,
 "nota": 7,
@@ -175,6 +186,11 @@
 "f": "Valor",
 "t": "Irã amplia ataques e anuncia 'nova fase de gestão' no Estreito de Ormuz",
 "l": "https://valor.globo.com/mundo/noticia/2026/12/16/ir-amplia-ataques-e-anuncia-nova-fase-de-gesto-no-estreito-de-ormuz.ghtml"
+},
+{
+"f": "Valor",
+"t": "Petróleo recupera parte das perdas recentes em meio a tensões no Oriente Médio",
+"l": "https://valor.globo.com/financas/noticia/2026/12/16/petroleo-recupera-parte-das-perdas-recentes-em-meio-a-tensoes-no-oriente-medio.ghtml"
 }
 ]
 },
