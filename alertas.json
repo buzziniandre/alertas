@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 12:25",
+"atualizado": "16/12 12:29",
 "alertas": [
+{
+"id": 1161,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Reforma tributária prevê prazo maior para pagar impostos até implantação do split payment",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/reforma-tributaria-preve-prazo-maior-para-pagar-impostos-ate-implantacao-do-split-payment.shtml",
+"sub": "A reforma tributária terá uma regra de transição, com mais prazo para pagamento de CBS e IBS de janeiro a outubro de 2027, segundo ato conjunto publicado nesta quarta-feira (16) pela Receita Federal e pelo Comitê Gestor formado por estados e municípios. Leia mais (12/16/2026 - 12h23)",
+"hora": "16/12 12:23",
+"p": 1797434580,
+"outros": []
+},
 {
 "id": 1160,
 "nota": 7,
@@ -403,6 +414,11 @@
 "f": "SBT News",
 "t": "Escala 5x2: o que fazer se a empresa não cumprir as novas regras?",
 "l": "https://sbtnews.sbt.com.br/noticia/economia/escala-5x2-o-que-fazer-se-a-empresa-nao-cumprir-as-novas-regras"
+},
+{
+"f": "Valor",
+"t": "Lula diz que início da escala 5x2 é 'nova era para a classe trabalhadora brasileira'",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/16/lula-diz-que-incio-da-escala-5x2-nova-era-para-a-classe-trabalhadora-brasileira.ghtml"
 }
 ]
 },
@@ -3979,17 +3995,6 @@
 "sub": "Reajuste de 7,53% do piso nacional em 2027 terá impacto sobre benefícios sociais, trabalhistas e previdenciários; veja os novos valores e quem tem direito",
 "hora": "14/12 12:56",
 "p": 1797263762,
-"outros": []
-},
-{
-"id": 916,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Lula diz a Centrão que vai bater martelo sobre futuro de Silveira após G20",
-"link": "https://www.metropoles.com/colunas/milena-teixeira/lula-diz-a-centrao-que-vai-bater-martelo-sobre-futuro-de-silveira-apos-g20",
-"sub": "Lula deixou para depois da viagem a decisão sobre o futuro de Alexandre Silveira, atual chefe do Ministério de Minas e Energia",
-"hora": "14/12 12:26",
-"p": 1797261978,
 "outros": []
 },
 {
