@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 14:02",
+"atualizado": "16/12 14:04",
 "alertas": [
+{
+"id": 1177,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Indústria endossa escolha de Aguinaldo Ribeiro como ministro do Mdic",
+"link": "https://www1.folha.uol.com.br/colunas/painelsa/2026/12/industria-endossa-escolha-de-aguinaldo-ribeiro-como-ministro-do-mdic.shtml",
+"sub": "O deputado federal reeleito Aguinaldo Ribeiro ( PP -PB) é visto com bons olhos por grandes representantes da indústria para comandar o Mdic (Ministério do Desenvolvimento, Indústria, Comércio e Serviços). Ele é o principal cotado para a pasta em um acordo entre o governo Lula e o partido do parlamen",
+"hora": "16/12 13:58",
+"p": 1797440280,
+"outros": []
+},
 {
 "id": 1176,
 "nota": 7,
