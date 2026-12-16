@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 12:08",
+"atualizado": "16/12 12:20",
 "alertas": [
+{
+"id": 1159,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Com Trabuco e Aguinaldo Ribeiro, Lula faz as pazes com o mercado",
+"link": "https://www.metropoles.com/colunas/matheus-leitao/com-trabuco-e-aguinaldo-ribeiro-lula-faz-as-pazes-com-o-mercado",
+"sub": "Banqueiro na Fazenda e empresário no MDIC sinalizam pragmatismo no quarto mandato; setor produtivo cobra solução para gargalos como o INPI",
+"hora": "16/12 12:19",
+"p": 1797434341,
+"outros": []
+},
 {
 "id": 1158,
 "nota": 7,
@@ -376,6 +387,11 @@
 "f": "Metrópoles",
 "t": "5x2: ministério do Trabalho diz que 46% dos acordos estão fora das regras",
 "l": "https://www.metropoles.com/brasil/5x2-ministerio-do-trabalho-diz-que-46-dos-acordos-estao-fora-das-regras"
+},
+{
+"f": "SBT News",
+"t": "Escala 5x2: o que fazer se a empresa não cumprir as novas regras?",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/escala-5x2-o-que-fazer-se-a-empresa-nao-cumprir-as-novas-regras"
 }
 ]
 },
@@ -3953,33 +3969,6 @@
 "hora": "14/12 12:56",
 "p": 1797263762,
 "outros": []
-},
-{
-"id": 915,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Ministro da Fazenda descarta socorro ao BRB; governo do DF é pego de surpresa",
-"link": "https://veja.abril.com.br/brasil/apos-analise-da-caixa-ministro-da-fazenda-descarta-socorro-ao-brb/",
-"sub": "Manchete atualizada (antes: “Após análise da Caixa, ministro da Fazenda descarta socorro ao BRB”). Caixa Econômica Federal avaliava federalizar o banco distrital",
-"hora": "14/12 12:45",
-"p": 1797263136,
-"outros": [
-{
-"f": "Estadão",
-"t": "Plano de saúde dos servidores federais em crise aportou em Master, Fictor, BRB e Digimais",
-"l": "https://www.estadao.com.br/economia/plano-saude-servidores-federais-aportes-master-fictor-brb-digimais/"
-},
-{
-"f": "Metrópoles",
-"t": "CNJ determina que tribunais mantenham dinheiro no BRB e institui transição",
-"l": "https://www.metropoles.com/colunas/grande-angular/cnj-determina-que-tribunais-mantenham-dinheiro-no-brb-e-institui-transicao"
-},
-{
-"f": "O Globo",
-"t": "A abacaxi do BRB pode acabar caindo no colo do Ministério da Fazenda",
-"l": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/a-abacaxi-do-brb-pode-acabar-caindo-no-colo-do-ministerio-da-fazenda.ghtml"
-}
-]
 },
 {
 "id": 916,
