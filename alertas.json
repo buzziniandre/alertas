@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 11:19",
+"atualizado": "16/12 11:26",
 "alertas": [
+{
+"id": 1156,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Cancelamento de nota fiscal pode gerar multa de até 99% com a Reforma Tributária",
+"link": "https://veja.abril.com.br/economia/cancelamento-de-nota-fiscal-pode-gerar-multa-de-ate-99-com-a-reforma-tributaria/",
+"sub": "Penalidades entram no novo regime em 2027 e exigem que empresas reforcem controles fiscais, revisem sistemas e capacitem equipes",
+"hora": "16/12 11:24",
+"p": 1797431046,
+"outros": []
+},
 {
 "id": 1153,
 "nota": 7,
