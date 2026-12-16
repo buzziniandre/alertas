@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 07:18",
+"atualizado": "16/12 07:29",
 "alertas": [
+{
+"id": 1138,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "O PP e a operação-hospital para salvar o BRB",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-pp-e-a-operacao-hospital-para-salvar-o-brb.ghtml",
+"sub": "A turma graúda do PP, Ciro Nogueira, Doutor Luizinho e Hugo Motta, estão trabalhando numa tentativa final para uma operação-hospital do governo federal para salvar o BRB. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "16/12 07:26",
+"p": 1797416761,
+"outros": []
+},
 {
 "id": 1137,
 "nota": 8,
@@ -21,7 +32,13 @@
 "sub": "Com aval do Supremo Tribunal Federal, começa a vigorar nesta quarta-feira (16) no Brasil a escala de trabalho 5x2. No julgamento que terminou à meia-noite, o STF rejeitou os pedidos de adiamento do início da nova jornada, que extingue a escala 6x1. As entidades empresariais pediam mais tempo para se",
 "hora": "16/12 06:18",
 "p": 1797412694,
-"outros": []
+"outros": [
+{
+"f": "G1",
+"t": "Lula celebra início da escala 5x2, que começa nesta quarta: 'Espero que empresários compreendam'",
+"l": "https://g1.globo.com/politica/noticia/2026/12/16/lula-celebra-inicio-da-escala-5x2-que-comeca-nesta-quarta-espero-que-empresarios-compreendam.ghtml"
+}
+]
 },
 {
 "id": 1133,
