@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 14:45",
+"atualizado": "16/12 14:47",
 "alertas": [
+{
+"id": 1180,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Câmara decide votar mudança no Simples, e governo Lula cobra compensação por perda de receita",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/camara-decide-votar-mudanca-no-simples-e-governo-lula-cobra-compensacao-por-perda-de-receita.shtml",
+"sub": "A Câmara dos Deputados planeja votar nesta quarta-feira (16) o projeto de lei que aumenta os limites de faturamento para que empresas se enquadrem no Simples Nacional. A proposta não prevê compensação financeira para a perda de receita com o aumento do teto desse regime tributário, o que faz o gover",
+"hora": "16/12 14:43",
+"p": 1797442980,
+"outros": []
+},
 {
 "id": 1179,
 "nota": 7,
