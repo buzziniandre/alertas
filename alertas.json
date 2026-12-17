@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 08:54",
+"atualizado": "17/12 08:58",
 "alertas": [
+{
+"id": 1276,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "BC decreta liquidação extrajudicial de fintech suspeita de envolvimento com PCC",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/17/bc-decreta-liquidacao-extrajudicial-de-fintech-suspeita-de-envolvimento-com-pcc.ghtml",
+"sub": "O Banco Central decretou nesta quinta-feira a liquidação extrajudicial da da BK Instituição de Pagamento S.A. por “graves violações” aos deveres legais e essenciais ao regular funcionamento de instituições de pagamento. A fintech é suspeita de ter ligações com o PCC, conforme investigação da Operaçã",
+"hora": "17/12 08:53",
+"p": 1797508428,
+"outros": []
+},
 {
 "id": 1275,
 "nota": 7,
