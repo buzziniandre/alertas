@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 20:43",
+"atualizado": "17/12 20:50",
 "alertas": [
+{
+"id": 1414,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Congresso derruba vetos e amplia custeio do transporte público",
+"link": "https://www.poder360.com.br/poder-congresso/congresso-derruba-vetos-e-amplia-custeio-do-transporte-publico/",
+"sub": "União, Estados e municípios terão responsabilidade compartilhada pelo setor, mas governo federal não será obrigado a subsidiar tarifas",
+"hora": "17/12 20:50",
+"p": 1797551402,
+"outros": []
+},
 {
 "id": 1413,
 "nota": 7,
@@ -96,6 +107,11 @@
 "f": "Poder360",
 "t": "Congresso derruba vetos e libera reajuste a funcionários do Judiciário",
 "l": "https://www.poder360.com.br/poder-congresso/congresso-derruba-vetos-e-libera-reajuste-a-funcionarios-do-judiciario/"
+},
+{
+"f": "Valor",
+"t": "Congresso derruba vetos de Lula e mantém aumento a servidores do Senado, Judiciário, MP e TCU",
+"l": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-derruba-vetos-de-lula-e-mantem-aumento-a-servidores-do-senado-judiciario-mp-e-tcu.ghtml"
 }
 ]
 },
@@ -113,6 +129,16 @@
 "f": "Poder360",
 "t": "STF tem maioria para manter cronograma da reforma tributária",
 "l": "https://www.poder360.com.br/poder-justica/stf-tem-maioria-para-manter-cronograma-da-reforma-tributaria/"
+},
+{
+"f": "Estadão",
+"t": "STF forma maioria para manter início da reforma tributária em 1º de janeiro",
+"l": "https://www.estadao.com.br/economia/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1-de-janeiro/"
+},
+{
+"f": "Valor",
+"t": "Maioria no STF vota para manter cronograma da reforma tributária",
+"l": "https://valor.globo.com/legislacao/noticia/2026/12/17/maioria-no-stf-vota-para-manter-cronograma-da-reforma-tributria.ghtml"
 }
 ]
 },
@@ -5238,58 +5264,6 @@
 "hora": "15/12 20:53",
 "p": 1797378806,
 "outros": []
-},
-{
-"id": 1099,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Com prorrogação do Gás do Povo, Câmara aprova texto-base de MP que cria o Desenrola Brasil 3.0",
-"link": "https://g1.globo.com/politica/noticia/2026/12/15/com-prorrogacao-do-gas-do-povo-camara-aprova-mp-que-cria-o-desenrola-brasil-30.ghtml",
-"sub": "Desenrola Divulgação A Câmara dos Deputados aprovou nesta terça-feira (15) o texto-base da medida provisória que cria o programa Desenrola Brasil 3.0. Os parlamentares ainda analisam os chamados destaques, trechos específicos do texto que podem ser alterados. 🔎O Desenrola 3.0 é voltado para dívidas",
-"hora": "15/12 20:44",
-"p": 1797378286,
-"outros": [
-{
-"f": "O Globo",
-"t": "Câmara aprova MP do novo Desenrola e texto vai ao Senado",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/camara-aprova-mp-do-novo-desenrola-e-texto-vai-ao-senado.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Câmara aprova \"Desenrola 3.0\" para renegociação de dívidas",
-"l": "https://www.cnnbrasil.com.br/politica/camara-aprova-desenrola-3-0-para-renegociacao-de-dividas/"
-},
-{
-"f": "UOL",
-"t": "Câmara aprova o Desenrola 3.0, que limpa o nome de pessoas físicas e MEIs",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/15/camara-aprova-desenrola-30-perdao-dividas.ghtm"
-},
-{
-"f": "Poder360",
-"t": "Câmara aprova Desenrola 3.0 com novas regras para compra de dívidas",
-"l": "https://www.poder360.com.br/poder-congresso/camara-aprova-desenrola-3-0-com-novas-regras-para-compra-de-dividas/"
-},
-{
-"f": "Metrópoles",
-"t": "Câmara aprova MP do Desenrola 3.0 com R$ 15 bilhões para renegociar dívidas",
-"l": "https://www.metropoles.com/brasil/camara-aprova-mp-do-desenrola-3-0-com-r-15-bilhoes-para-renegociar-dividas"
-},
-{
-"f": "Valor",
-"t": "Deputados rejeitam destaques e aprovam projeto de lei do Desenrola 3.0",
-"l": "https://valor.globo.com/financas/noticia/2026/12/15/deputados-rejeitam-destaques-e-aprovam-projeto-de-lei-do-desenrola-30.ghtml"
-},
-{
-"f": "Estadão",
-"t": "Câmara aprova MP do Desenrola 3, que prorroga Gás do Povo até 2031; texto vai ao Senado",
-"l": "https://www.estadao.com.br/economia/mp-do-desenrola-e-aprovada-na-comissao-mista-e-entra-na-pauta-da-camara-desta-terca-feira/"
-},
-{
-"f": "Poder360",
-"t": "Saiba como votou cada deputado na MP do Desenrola 3.0",
-"l": "https://www.poder360.com.br/poder-congresso/saiba-como-votou-cada-deputado-na-mp-do-desenrola-3-0/"
-}
-]
 }
 ]
 }
