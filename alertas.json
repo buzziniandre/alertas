@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 13:05",
+"atualizado": "17/12 13:08",
 "alertas": [
+{
+"id": 1333,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Durigan: Ampliação de teto do Simples pode ter impacto de R$ 100 bi ao ano",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/durigan-ampliacao-de-teto-do-simples-pode-ter-impacto-de-r-100-bi-ao-ano/",
+"sub": "Durigan confirma impacto fiscal de até R$ 100 bilhões com ampliação do teto do Simples.",
+"hora": "17/12 13:07",
+"p": 1797523671,
+"outros": []
+},
 {
 "id": 1332,
 "nota": 7,
@@ -4973,23 +4984,6 @@
 "hora": "15/12 13:08",
 "p": 1797350934,
 "outros": []
-},
-{
-"id": 1032,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Câmara deve votar mudança que facilita aumento do Fundo Partidário",
-"link": "https://www.poder360.com.br/poder-congresso/camara-deve-votar-mudanca-que-facilita-aumento-do-fundo-partidario/",
-"sub": "Proposta transfere recursos do Orçamento da Justiça Eleitoral para o do Executivo; autor do texto nega intenção de ampliar repasses",
-"hora": "15/12 13:06",
-"p": 1797350796,
-"outros": [
-{
-"f": "UOL",
-"t": "Projeto que pode aumentar fundo partidário é pleito do TSE, diz autor",
-"l": "https://noticias.uol.com.br/colunas/marcela-mattos/2026/12/15/projeto-que-pode-aumentar-fundo-partidario-e-pleito-do-tse-diz-autor.htm"
-}
-]
 }
 ]
 }
