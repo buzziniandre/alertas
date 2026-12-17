@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 05:23",
+"atualizado": "17/12 05:34",
 "alertas": [
+{
+"id": 1260,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Pesquisa vai abordar escolha de Trabuco, Dosimetria e Moraes na presidência do STF",
+"link": "https://www.estadao.com.br/politica/coluna-do-estadao/pesquisa-vai-abordar-escolha-de-trabuco-dosimetria-e-moraes-na-presidencia-do-stf/",
+"sub": "Bastidor político cita escolha de Trabuco e temas econômicos e judiciais, antecipando debates relevantes para o mercado.",
+"hora": "17/12 05:30",
+"p": 1797496200,
+"outros": []
+},
 {
 "id": 1259,
 "nota": 7,
