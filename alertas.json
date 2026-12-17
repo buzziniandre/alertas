@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 16:29",
+"atualizado": "17/12 16:33",
 "alertas": [
+{
+"id": 1390,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Líder do PT quer tributar grandes rendimentos para compensar ampliação do Simples",
+"link": "https://valor.globo.com/politica/noticia/2026/12/17/lider-do-pt-quer-tributar-grandes-rendimentos-para-compensar-ampliacao-do-simples.ghtml",
+"sub": "O líder do Partido dos Trabalhadores (PT) na Câmara dos Deputados, Pedro Uczai (SC), apresentou uma proposta de tributação voltada a grandes rendimentos para compensar a perda financeira decorrente da ampliação do limite do Simples Nacional. Em tramitação na Câmara, a votação do projeto que amplia o",
+"hora": "17/12 16:27",
+"p": 1797535627,
+"outros": []
+},
 {
 "id": 1389,
 "nota": 7,
@@ -42,6 +53,11 @@
 "f": "SBT News",
 "t": "Futuro ministro da Defesa almoça com comandantes das três Forças",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/futuro-ministro-da-defesa-almoca-com-comandantes-das-tres-forcas"
+},
+{
+"f": "Poder360",
+"t": "Lula elogia Múcio e diz que Forças Armadas voltaram à “normalidade”",
+"l": "https://www.poder360.com.br/poder-governo/lula-elogia-mucio-e-diz-que-forcas-armadas-voltaram-a-normalidade/"
 }
 ]
 },
@@ -250,6 +266,11 @@
 "f": "O Globo",
 "t": "Primeira Turma do STF avisa TRE-PR sobre decisão que veta Deltan, mas tribunal confirma eleição com base em decisão de Fux",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/17/stf-deltan-nova-decisao.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Dallagnol é diplomado senador mesmo com maioria contra no TSE",
+"l": "https://www.poder360.com.br/poder-eleicoes-2026/dallagnol-e-diplomado-senador-mesmo-com-maioria-contra-no-tse/"
 }
 ]
 },
