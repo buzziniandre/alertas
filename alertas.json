@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 19:59",
+"atualizado": "17/12 20:01",
 "alertas": [
 {
 "id": 1406,
@@ -11,6 +11,23 @@
 "hora": "17/12 19:53",
 "p": 1797547980,
 "outros": []
+},
+{
+"id": 1407,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Gol avança em financiamento de até R$ 2,7 bilhões do BNDES",
+"link": "https://aeromagazine.uol.com.br/artigo/gol-financiamento-bndes-27-bilhoes-fnac.html",
+"sub": "Gol Linhas Aéreas contrata garantia bancária para viabilizar financiamento de até R$ 2,7 bilhões do BNDES com recursos do Fundo Nacional de Aviação Civil",
+"hora": "17/12 19:40",
+"p": 1797547247,
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Renegociação de dívidas rurais passa a incluir débitos desde 2021",
+"l": "https://www.cnnbrasil.com.br/agro/renegociacao-de-dividas-rurais-passa-a-incluir-debitos-desde-2021/"
+}
+]
 },
 {
 "id": 1405,
