@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 05:08",
+"atualizado": "17/12 05:23",
 "alertas": [
 {
 "id": 1259,
@@ -175,6 +175,11 @@
 "f": "CNN Brasil",
 "t": "Congresso vota nesta quinta Orçamento de 2027 com medidas de ajuste fiscal",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/congresso-vota-nesta-quinta-orcamento-de-2027-com-medidas-de-ajuste-fiscal/"
+},
+{
+"f": "CNN Brasil",
+"t": "Congresso vota Orçamento de 2027 com R$ 21,6 bi para Agricultura e Pesca",
+"l": "https://www.cnnbrasil.com.br/agro/congresso-vota-orcamento-de-2027-com-r-216-bi-para-agricultura-e-pesca/"
 }
 ]
 },
@@ -4525,17 +4530,6 @@
 "l": "https://veja.abril.com.br/politica/o-balde-de-agua-fria-de-motta-nos-planos-do-governo-sobre-projeto-do-fim-dos-supersalarios/"
 }
 ]
-},
-{
-"id": 989,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "CMO eleva em mais R$ 15,1 bilhões previsão de receita para 2027",
-"link": "https://www.poder360.com.br/poder-congresso/cmo-eleva-em-mais-r-151-bilhoes-previsao-de-receita-para-2027/",
-"sub": "Taxação de empresas de tecnologia deve render R$ 7 bilhões no ano que vem",
-"hora": "15/12 04:32",
-"p": 1797319954,
-"outros": []
 }
 ]
 }
