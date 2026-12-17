@@ -1,6 +1,28 @@
 {
-"atualizado": "17/12 15:07",
+"atualizado": "17/12 15:10",
 "alertas": [
+{
+"id": 1366,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Lula participa de almoço das Forças Armadas com Elias Rosa e Múcio",
+"link": "https://www.poder360.com.br/poder-governo/lula-participa-de-almoco-das-forcas-armadas-com-elias-rosa-e-mucio/",
+"sub": "Futuro ministro da Defesa participou de 1º evento ao lado de oficiais-generais em Brasília",
+"hora": "17/12 15:07",
+"p": 1797530849,
+"outros": []
+},
+{
+"id": 1365,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "TSE forma maioria contra Deltan Dallagnol e Paraná pode ter nova eleição para o Senado",
+"link": "https://tnonline.uol.com.br/noticias/parana/tse-forma-maioria-contra-deltan-dallagnol-e-parana-pode-ter-nova-eleicao-para-o-senado-1183162",
+"sub": "Tribunal Superior Eleitoral (TSE) formou maioria nesta quinta-feira (17) para rejeitar o registro de candidatura de Deltan Dallagnol (Novo), eleito senador pelo Paraná nas eleições de 2026. Quatro m...",
+"hora": "17/12 15:04",
+"p": 1797530674,
+"outros": []
+},
 {
 "id": 1364,
 "nota": 8,
