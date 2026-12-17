@@ -1,6 +1,28 @@
 {
-"atualizado": "17/12 13:24",
+"atualizado": "17/12 13:31",
 "alertas": [
+{
+"id": 1341,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Em evento do SUS, Lula diz que tem que fazer mais ajustes no Orçamento",
+"link": "https://www.poder360.com.br/poder-governo/em-evento-do-sus-lula-diz-que-tem-que-fazer-mais-ajustes-no-orcamento/",
+"sub": "Presidente afirmou que país precisa recuperar capacidade de investimento; Saúde e Educação, porém, não poderão sofrer cortes",
+"hora": "17/12 13:30",
+"p": 1797525037,
+"outros": []
+},
+{
+"id": 1340,
+"nota": 8,
+"fonte": "Veja",
+"titulo": "OMC abre investigação sobre tarifas de Trump contra o Brasil",
+"link": "https://veja.abril.com.br/economia/omc-abre-investigacao-sobre-tarifas-de-trump-contra-o-brasil/",
+"sub": "China e União Europeia estão entre os interessados em participar da disputa comercial",
+"hora": "17/12 13:27",
+"p": 1797524869,
+"outros": []
+},
 {
 "id": 1339,
 "nota": 8,
