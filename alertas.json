@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 04:02",
+"atualizado": "17/12 04:04",
 "alertas": [
 {
 "id": 1255,
@@ -149,7 +149,13 @@
 "sub": "Governo do DF recua no pedido de socorro ao BRB, reduzindo risco de impacto fiscal direto na União.",
 "hora": "16/12 23:39",
 "p": 1797475168,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "'Os políticos estão pressionando', diz diretor do BC em mensagem sobre o Master",
+"l": "https://c-level.folha.uol.com.br/financas/2026/12/os-politicos-estao-pressionando-diz-diretor-do-bc-em-mensagem-sobre-o-master.shtml"
+}
+]
 },
 {
 "id": 1244,
@@ -4525,17 +4531,6 @@
 "sub": "Taxação de empresas de tecnologia deve render R$ 7 bilhões no ano que vem",
 "hora": "15/12 04:32",
 "p": 1797319954,
-"outros": []
-},
-{
-"id": 983,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Servidores relatam surpresa e avaliam ir ao STF contra trava de gastos com pessoal aprovada em PEC",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/servidores-relatam-surpresa-e-avaliam-ir-ao-stf-contra-trava-de-gastos-com-pessoal-aprovada-em-pec.shtml",
-"sub": "As entidades que representam os servidores públicos foram pegas de surpresa a regra que limita o crescimento dos gastos com pessoal , aprovada na PEC (Proposta de Emenda à Constituição) do ajuste fiscal. O trecho foi incluído em uma emenda do senador Rogério Marinho ( PL -RN). Com a tramitação acele",
-"hora": "15/12 04:00",
-"p": 1797318000,
 "outros": []
 }
 ]
