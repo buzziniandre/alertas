@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 13:31",
+"atualizado": "17/12 13:33",
 "alertas": [
+{
+"id": 1344,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Durigan defende novo ajuste fiscal e diz que nada está fora da mesa",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/17/durigan-defende-novo-ajuste-fiscal-e-diz-que-nada-esta-fora-da-mesa.htm",
+"sub": "O ministro da Fazenda, Dario Durigan, defendeu que o próximo governo faça um novo ajuste fiscal e disse que não há medidas descartadas. \"Nada está fora da mesa\", disse, ao comentar o trabalho que caberá ao futuro ministro da Fazenda, Luiz Carlos Trabuco.",
+"hora": "17/12 13:30",
+"p": 1797525041,
+"outros": []
+},
 {
 "id": 1341,
 "nota": 8,
@@ -35,6 +46,17 @@
 "outros": []
 },
 {
+"id": 1343,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Projeto que aumenta teto do Simples pode ter impacto de R$ 100 bi por ano, diz Durigan",
+"link": "https://www.estadao.com.br/economia/projeto-que-aumenta-teto-do-simples-pode-ter-impacto-de-r-100-bi-por-ano-diz-durigan/",
+"sub": "Durigan reitera impacto fiscal bilionário de R$ 100 bi/ano com ampliação do Simples, pressionando a curva de juros.",
+"hora": "17/12 13:17",
+"p": 1797524234,
+"outros": []
+},
+{
 "id": 1337,
 "nota": 8,
 "fonte": "Poder360",
@@ -43,6 +65,17 @@
 "sub": "Ministro estima deficit primário de 0,4% do PIB em 2026 e afirma que governo teria superavit sem as subvenções",
 "hora": "17/12 13:15",
 "p": 1797524150,
+"outros": []
+},
+{
+"id": 1342,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula anuncia que Alexandre Padilha continua como ministro da Saúde",
+"link": "https://mais.uol.com.br/v/17433677",
+"sub": "presidente Lula confirmou hoje (17) a permanência de Alexandre Padilha (PT) à frente do Ministério da Saúde, para o seu quarto mandato no governo federal. O anúncio foi feito durante evento de homen...",
+"hora": "17/12 13:14",
+"p": 1797524069,
 "outros": []
 },
 {
