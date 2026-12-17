@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 21:29",
+"atualizado": "16/12 21:34",
 "alertas": [
 {
 "id": 1226,
@@ -21,6 +21,17 @@
 "sub": "O relator do projeto que amplia os limites de faturamento do Simples Nacional, deputado Jorge Goetten (Republicanos-SC), propõe elevar o teto da sexta e última faixa dos atuais R$ 4,8 milhões para R$ 5,4 milhões, em julho de 2027, R$ 6 milhões, em 2028, e R$ 7 milhões, em 2029. A atualização gradual",
 "hora": "16/12 21:24",
 "p": 1797467080,
+"outros": []
+},
+{
+"id": 1227,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "PT e MDB declaram apoio à reeleição de Alcolumbre para a Presidência do Senado",
+"link": "https://www.estadao.com.br/politica/pt-mdb-declaram-apoio-reeleicao-davi-alcolumbre-presidencia-senado-nprp/",
+"sub": "Apoio formal de PT e MDB à reeleição de Alcolumbre sinaliza estabilidade na agenda legislativa e governabilidade no Senado.",
+"hora": "16/12 21:12",
+"p": 1797466379,
 "outros": []
 },
 {
@@ -140,6 +151,11 @@
 "f": "Poder360",
 "t": "Governo prorroga por 2 meses imposto sobre exportação de petróleo",
 "l": "https://www.poder360.com.br/poder-economia/governo-prorroga-por-2-meses-imposto-sobre-exportacao-de-petroleo/"
+},
+{
+"f": "CNN Brasil",
+"t": "Governo prorroga por dois meses imposto sobre exportação de petróleo",
+"l": "https://www.cnnbrasil.com.br/infra/governo-prorroga-por-dois-meses-imposto-sobre-exportacao-de-petroleo/"
 }
 ]
 },
@@ -673,7 +689,7 @@
 },
 {
 "f": "O Globo",
-"t": "Convidado para o MEC, Rafael Fonteles é diplomado governador do Piauí",
+"t": "Convidado para o MEC, Fonteles é diplomado governador e promete colocar povo do Piauí em 'primeiro lugar sempre'",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/16/convidado-para-o-mec-rafael-fonteles-e-diplomado-governador-do-piaui.ghtml"
 }
 ]
