@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 17:06",
+"atualizado": "17/12 17:09",
 "alertas": [
+{
+"id": 1394,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "STF cria superaposentadoria para desembargadores",
+"link": "https://www.estadao.com.br/economia/pedro-fernando-nery/stf-cria-superaposentadoria-para-desembargadores/",
+"sub": "Decisão do STF cria impacto fiscal relevante e recorrente ao elevar teto de aposentadorias de magistrados estaduais.",
+"hora": "17/12 17:00",
+"p": 1797537600,
+"outros": []
+},
 {
 "id": 1392,
 "nota": 7,
@@ -5277,28 +5288,6 @@
 "l": "https://www.poder360.com.br/poder-justica/veja-fotos-e-video-de-busca-e-apreensao-contra-ibaneis/"
 }
 ]
-},
-{
-"id": 1076,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Cotada para a pasta, Marina Silva diz que Meio Ambiente 'é decisão de Lula'",
-"link": "https://noticias.uol.com.br/ultimas-noticias/redacao/2026/12/15/marina-silva-no-alt-tabet.ghtm",
-"sub": "otada para voltar ao Ministério do Meio Ambiente e Mudança do Clima, Marina Silva (REDE) afirmou que a decisão sobre quem comanda a pasta e conduz a política ambiental cabe exclusivamente ao presiden...",
-"hora": "15/12 17:04",
-"p": 1797365099,
-"outros": []
-},
-{
-"id": 1075,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Ex-presidentes da OAB e movimentos sociais defendem Marco Aurélio, do Prerrogativas, para o Ministério da Justiça",
-"link": "https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/ex-presidentes-da-oab-e-movimentos-sociais-defendem-marco-aurelio-do-prerrogativas-para-o-ministerio-da-justica.shtml",
-"sub": "Ex-presidentes da OAB (Ordem dos Advogados do Brasil), o sindicato dos advogados de São Paulo, a OEB (Ordem dos Economistas Brasileiros) e movimentos sociais diversos defenderam, em cartas endereçadas ao presidente Lula ( PT ), a escolha do advogado Marco Aurélio de Carvalho para o Ministério da Jus",
-"hora": "15/12 17:03",
-"p": 1797364980,
-"outros": []
 }
 ]
 }
