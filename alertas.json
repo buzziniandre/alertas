@@ -1,6 +1,23 @@
 {
-"atualizado": "17/12 20:01",
+"atualizado": "17/12 20:04",
 "alertas": [
+{
+"id": 1408,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Congresso derruba veto de Lula e libera reajustes a servidores do Judiciário, MP, Senado e TCU",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/17/congresso-derruba-veto-de-lula-e-libera-reajustes-a-servidores-do-judiciario-mp-senado-e-tcu.htm",
+"sub": "O Congresso Nacional derrubou nesta quinta-feira, 17, um veto do presidente Luiz Inácio Lula da Silva (PT) ao reajuste dos salários dos servidores do Judiciário, do Ministério Público federal e do Conselho Nacional do Ministério Público.",
+"hora": "17/12 19:59",
+"p": 1797548340,
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Derrubada teve apoio do governo. Reajustes vão até 2029, e estimativas de impacto em 2027 somam R$ 2,2 bilhões",
+"l": "https://www.metropoles.com/brasil/congresso-derruba-vetos-e-libera-reajustes-no-judiciario-mpu-senado-e-tcu"
+}
+]
+},
 {
 "id": 1406,
 "nota": 7,
@@ -43,11 +60,6 @@
 "f": "O Globo",
 "t": "Com aval do governo, Congresso derruba vetos de Lula a reajustes de servidores seis dias após aprovar ajuste fiscal",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/17/congresso-derruba-vetos-de-lula-a-reajustes-de-servidores-seis-dias-apos-aprovar-ajuste-fiscal.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Congresso derruba vetos e libera reajustes no Judiciário, MPU, Senado e TCU",
-"l": "https://www.metropoles.com/brasil/congresso-derruba-vetos-e-libera-reajustes-no-judiciario-mpu-senado-e-tcu"
 },
 {
 "f": "G1",
