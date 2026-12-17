@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 12:28",
+"atualizado": "17/12 12:33",
 "alertas": [
+{
+"id": 1317,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula anuncia permanência de Padilha no Ministério da Saúde",
+"link": "https://www.cnnbrasil.com.br/politica/lula-anuncia-permanencia-de-padilha-no-ministerio-da-saude/",
+"sub": "Lula confirma Padilha na Saúde no próximo mandato, definindo mais um nome da Esplanada.",
+"hora": "17/12 12:33",
+"p": 1797521599,
+"outros": []
+},
 {
 "id": 1316,
 "nota": 7,
@@ -39,14 +50,19 @@
 "l": "https://g1.globo.com/politica/noticia/2026/12/17/quem-e-alexandre-padilha-ministro-da-saude-que-permanecera-no-cargo-no-proximo-mandato.ghtml"
 },
 {
-"f": "Veja",
-"t": "Lula confirma permanência de Alexandre Padilha como ministro da Saúde",
-"l": "https://veja.abril.com.br/politica/lula-confirma-permanencia-de-alexandre-padilha-como-ministro-da-saude/"
-},
-{
 "f": "Metrópoles",
 "t": "Lula confirma permanência de Padilha no Ministério da Saúde",
 "l": "https://www.metropoles.com/brasil/lula-confirma-permanencia-de-padilha-no-ministerio-da-saude"
+},
+{
+"f": "UOL",
+"t": "Lula anuncia que Padilha continua como ministro da Saúde",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/governo-lula-confirma-permanencia-de-alexandre-padilha-ministerio-saude.ghtm"
+},
+{
+"f": "Veja",
+"t": "Lula confirma permanência de Alexandre Padilha como ministro da Saúde",
+"l": "https://veja.abril.com.br/politica/lula-confirma-permanencia-de-alexandre-padilha-como-ministro-da-saude/"
 }
 ]
 },
