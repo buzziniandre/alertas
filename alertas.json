@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 23:06",
+"atualizado": "16/12 23:22",
 "alertas": [
+{
+"id": 1243,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Câmara aprova reajustes salariais para servidores da Casa e da Defensoria Pública da União",
+"link": "https://www.estadao.com.br/politica/camara-aprova-reajustes-salariais-servidores-e-defensoria-publica-da-uniao-nprp/",
+"sub": "Aprovação de reajustes salariais para servidores impacta despesas obrigatórias e sinaliza pressão fiscal adicional no Orçamento de 2027.",
+"hora": "16/12 23:19",
+"p": 1797473943,
+"outros": []
+},
 {
 "id": 1242,
 "nota": 7,
@@ -125,6 +136,11 @@
 "f": "Folha",
 "t": "Senado aprova isenção de IBS e CBS para catadores de recicláveis",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-isencao-de-ibs-e-cbs-para-catadores-de-reciclaveis.shtml"
+},
+{
+"f": "Estadão",
+"t": "Senado aprova projeto de catadores com ‘jabutis’ para beneficiar Copa, cultura e aviação regional",
+"l": "https://www.estadao.com.br/economia/senado-aprova-projeto-de-catadores-com-jabutis-para-beneficiar-copa-cultura-e-aviacao-regional/"
 }
 ]
 },
