@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 09:38",
+"atualizado": "17/12 09:41",
 "alertas": [
 {
 "id": 1283,
@@ -633,6 +633,11 @@
 "f": "Metrópoles",
 "t": "Fachin aciona PGR antes de retomar julgamento sobre Moraes no Caso Master",
 "l": "https://www.metropoles.com/colunas/manoela-alcantara/fachin-aciona-pgr-antes-de-retomar-julgamento-sobre-moraes-no-caso-master"
+},
+{
+"f": "CNN Brasil",
+"t": "Master: Fachin pede parecer da PGR antes de retomar julgamento sobre Moraes",
+"l": "https://www.cnnbrasil.com.br/blogs/luisa-martins/politica/master-fachin-pede-parecer-da-pgr-antes-de-retomar-julgamento-sobre-moraes/"
 }
 ]
 },
@@ -4558,17 +4563,6 @@
 "sub": "Lula conversará com Alexandre Silveira sobre seu futuro no governo, sinalizando mudanças na equipe ministerial.",
 "hora": "15/12 09:49",
 "p": 1797338996,
-"outros": []
-},
-{
-"id": 1003,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Kassab sinaliza que aceita convite para Ministério das Cidades",
-"link": "https://www.cnnbrasil.com.br/blogs/gustavo-uribe/politica/kassab-sinaliza-que-aceita-convite-para-ministerio-das-cidades/",
-"sub": "Kassab sinaliza aceitação para assumir o Ministério das Cidades, avançando na composição ministerial.",
-"hora": "15/12 09:38",
-"p": 1797338331,
 "outros": []
 }
 ]
