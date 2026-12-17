@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 17:31",
+"atualizado": "17/12 17:44",
 "alertas": [
 {
 "id": 1395,
@@ -166,6 +166,11 @@
 "f": "Folha",
 "t": "FGTS reduz juros do Minha Casa, Minha Vida para parte da classe média",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/fgts-reduz-juros-do-minha-casa-minha-vida-para-parte-da-classe-media.shtml"
+},
+{
+"f": "G1",
+"t": "Conselho do FGTS reduz juros do Minha Casa, Minha Vida e aumenta teto de valor para imóveis",
+"l": "https://g1.globo.com/economia/noticia/2026/12/17/conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-e-aumenta-teto-de-valor-para-imoveis.ghtml"
 }
 ]
 },
@@ -189,7 +194,13 @@
 "sub": "O ministro do Desenvolvimento, Indústria, Comércio e Serviços (Mdic), Márcio Elias Rosa, participou nesta quinta-feira (17) do primeiro evento como futuro chefe do Ministério da Defesa, cargo que ocupará a partir de 2027. Ao lado do presidente Luiz Inácio Lula da Silva, ele esteve em cerimônia de ap",
 "hora": "17/12 16:00",
 "p": 1797534006,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Charleaux: Militares definem tripé de exigências a novo ministro da Defesa",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/charleaux-militares-definem-tripe-de-exigencias-a-novo-ministro-da-defesa.ghtm"
+}
+]
 },
 {
 "id": 1378,
@@ -5242,28 +5253,6 @@
 "sub": "O presidente do Senado, Davi Alcolumbre (União-AP), defendeu nesta terça-feira, 15, a votação, ainda nesta semana, do fim da reeleição para presidente da República, governadores e prefeitos. Segundo ele, a intenção é pautar o tema hoje, 15, mas que, se necessário, poderá convocar sessão na sexta-fei",
 "hora": "15/12 17:42",
 "p": 1797367320,
-"outros": []
-},
-{
-"id": 1080,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Marcos Pereira descarta consultar Tarcísio sobre convite para integrar governo Lula",
-"link": "https://oglobo.globo.com/blogs/bela-megale/post/2026/12/marcos-pereira-descarta-consultar-tarcisio-sobre-convite-para-integrar-governo-lula.ghtml",
-"sub": "Pressionado por Tarcísio de Freitas a recusar o convite de Lula para integrar seu próximo governo, o presidente do Republicanos, deputado federal Marcos Pereira (SP), não tem planos de conversar com o governador de São Paulo sobre sua decisão. Matéria exclusiva para assinantes. Para ter acesso compl",
-"hora": "15/12 17:41",
-"p": 1797367310,
-"outros": []
-},
-{
-"id": 1079,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Alcolumbre sinaliza votação a toque de caixa da PEC do fim da reeleição e pede entendimento entre líderes",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/15/alcolumbre-sinaliza-votacao-a-toque-de-caixa-da-pec-do-fim-da-reeleicao-e-pede-entendimento-entre-lideres.ghtml",
-"sub": "O presidente do Senado, Davi Alcolumbre (União-AP), decidiu levar à votação nesta última semana de trabalhos legislativos antes do recesso parlamentar a Proposta de Emenda à Constituição (PEC) que acaba com a reeleição para cargos do Executivo, estabelece mandatos de cinco anos e unifica as eleições",
-"hora": "15/12 17:39",
-"p": 1797367170,
 "outros": []
 }
 ]
