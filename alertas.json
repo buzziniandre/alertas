@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 21:47",
+"atualizado": "16/12 21:54",
 "alertas": [
 {
 "id": 1232,
@@ -54,6 +54,11 @@
 "f": "UOL",
 "t": "Senado aprova texto-base do Desenrola 3.0 com mudanças; MP volta à Câmara",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/16/senado-desenrola-30-limpa-nome-pessoas-fisicas-meis.ghtm"
+},
+{
+"f": "O Globo",
+"t": "Senado aprova MP do novo Desenrola com mudanças e texto volta à Câmara",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/senado-aprova-mp-do-novo-desenrola-com-mudancas-e-texto-volta-a-camara.ghtml"
 }
 ]
 },
@@ -397,6 +402,11 @@
 "f": "Folha",
 "t": "Aneel aprova redução de 27,7% em tarifa provisória de Itaipu",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/aneel-aprova-reducao-de-277-em-tarifa-provisoria-de-itaipu.shtml"
+},
+{
+"f": "SBT News",
+"t": "Aneel reduz em 27,7% tarifa de repasse de Itaipu para 2027",
+"l": "https://sbtnews.sbt.com.br/noticia/brasil/aneel-reduz-em-27-7-tarifa-de-repasse-de-itaipu-para-2027"
 }
 ]
 },
@@ -534,6 +544,11 @@
 "f": "Veja",
 "t": "Regulação econômica das big techs é aprovada e segue para sanção",
 "l": "https://veja.abril.com.br/politica/regulamentacao-economica-das-big-techs-e-aprovada-e-segue-para-sancao/"
+},
+{
+"f": "Valor",
+"t": "Senado aprova PL das big techs, que regula concorrência no setor",
+"l": "https://valor.globo.com/politica/noticia/2026/12/16/senado-aprova-texto-base-do-projeto-que-regulamenta-concorrencia-de-big-techs.ghtml"
 }
 ]
 },
@@ -562,11 +577,6 @@
 "f": "Folha",
 "t": "Senado aprova regulação concorrencial para big techs e amplia poderes do Cade",
 "l": "https://c-level.folha.uol.com.br/negocios/2026/12/senado-aprova-regulacao-concorrencial-para-big-techs-e-amplia-poderes-do-cade.shtml"
-},
-{
-"f": "Valor",
-"t": "Senado aprova projeto que regulamenta concorrência de 'big techs'",
-"l": "https://valor.globo.com/politica/noticia/2026/12/16/senado-aprova-texto-base-do-projeto-que-regulamenta-concorrencia-de-big-techs.ghtml"
 },
 {
 "f": "Estadão",
@@ -4375,28 +4385,6 @@
 "hora": "14/12 22:00",
 "p": 1797296400,
 "outros": []
-},
-{
-"id": 969,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Paulo Pimenta: Alckmin vai conversar com Lula sobre encaminhamento de PL dos supersalários",
-"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/14/paulo-pimenta-alckmin-vai-conversar-com-lula-sobre-encaminhamento-de-pl-dos-supersalarios.htm",
-"sub": "Os líderes do Governo na Câmara, Paulo Pimenta (PT-RS), e no Congresso, Randolfe Rodrigues (PT-AP), afirmaram nesta segunda-feira, 14, que o Executivo ainda avalia quando enviará o projeto de lei que acaba com os supersalários no funcionalismo público ao Congresso",
-"hora": "14/12 21:45",
-"p": 1797295500,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Supersalários: governo vai esperar consultas de Alckmin para enviar projeto",
-"l": "https://www.metropoles.com/brasil/supersalarios-governo-vai-esperar-consultas-de-alckmin-para-enviar-projeto"
-},
-{
-"f": "Estadão",
-"t": "Alckmin vai conversar com Lula sobre projeto de combate aos supersalários, dizem líderes do governo",
-"l": "https://www.estadao.com.br/economia/alckmin-vai-conversar-com-lula-sobre-projeto-de-combate-aos-supersalarios-dizem-lideres-do-governo/"
-}
-]
 },
 {
 "id": 971,
