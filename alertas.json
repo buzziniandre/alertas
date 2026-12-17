@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 06:03",
+"atualizado": "17/12 06:05",
 "alertas": [
+{
+"id": 1262,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Janja deve indicar duas ministras e PT busca mais espaço no governo",
+"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/janja-deve-indicar-duas-ministras-e-pt-busca-mais-espaco-no-governo.shtml",
+"sub": "Enquanto aliados disputam espaço para ocupar ministérios no Lula 4, a primeira-dama Janja deve indicar duas ministras para o novo governo. Serão da cota dela as pastas da Cultura e das Mulheres. Leia mais (12/17/2026 - 06h00)",
+"hora": "17/12 06:00",
+"p": 1797498000,
+"outros": []
+},
 {
 "id": 1261,
 "nota": 7,
