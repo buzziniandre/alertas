@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 17:51",
+"atualizado": "17/12 17:53",
 "alertas": [
+{
+"id": 1396,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Relator propõe teto de R$ 7 milhões no Simples e taxa sobre pejotização",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/17/relator-propoe-teto-de-r-7-milhoes-no-simples-e-taxa-sobre-pejotizacao.htm",
+"sub": "O deputado federal Jorge Goetten (Republicanos-SC) propôs aumentar de R$ 4,8 milhões para R$ 7 milhões o teto de faturamento para enquadramento das empresas no Simples Nacional. A proposta seria implementada gradualmente até 2029. A proposta também cria uma contribuição previdenciária de 10% para em",
+"hora": "17/12 17:50",
+"p": 1797540626,
+"outros": []
+},
 {
 "id": 1395,
 "nota": 7,
@@ -5226,17 +5237,6 @@
 "l": "https://www.cnnbrasil.com.br/blogs/daniel-rittner/politica/cni-manda-carta-a-lula-com-pedido-de-veto-sobre-recursos-do-sistema-s/"
 }
 ]
-},
-{
-"id": 1082,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Alcolumbre sinaliza votar fim da reeleição nesta semana e cogita sessão na sexta",
-"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/15/alcolumbre-sinaliza-votar-fim-da-reeleicao-nesta-semana-e-cogita-sessao-na-sexta.htm",
-"sub": "O presidente do Senado, Davi Alcolumbre (União-AP), defendeu nesta terça-feira, 15, a votação, ainda nesta semana, do fim da reeleição para presidente da República, governadores e prefeitos. Segundo ele, a intenção é pautar o tema hoje, 15, mas que, se necessário, poderá convocar sessão na sexta-fei",
-"hora": "15/12 17:42",
-"p": 1797367320,
-"outros": []
 }
 ]
 }
