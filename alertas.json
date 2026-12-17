@@ -1,6 +1,28 @@
 {
-"atualizado": "17/12 07:58",
+"atualizado": "17/12 08:07",
 "alertas": [
+{
+"id": 1268,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "BC reduz projeção de PIB de 2026 a 1,7% e de 2027 a 0,7%",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/17/bc-reduz-projecao-de-pib-de-2026-a-17percent-e-de-2027-a-07percent.ghtml",
+"sub": "O Banco Central reduziu a projeção para o crescimento do Produto Interno Bruto (PIB) deste ano de 1,8% para 1,7% nesta quinta-feira. A revisão consta do Relatório de Política Monetária (RPM). Para 2027, a estimativa caiu pela metade, de 1,4% para 0,7%. A mudança na projeção do PIB ocorreu após a que",
+"hora": "17/12 08:01",
+"p": 1797505298,
+"outros": [
+{
+"f": "G1",
+"t": "Banco Central corta projeção de crescimento do PIB para 0,7% em 2027, pior resultado em sete anos, e prevê mais inflação",
+"l": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-corta-projecao-de-crescimento-do-pib-para-07percent-em-2027-pior-resultado-em-sete-anos-e-preve-mais-inflacao.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Banco Central reduz projeção de crescimento do PIB de 2027 para 0,7%",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/banco-central-reduz-projecao-de-crescimento-do-pib-de-2027-para-07/"
+}
+]
+},
 {
 "id": 1266,
 "nota": 7,
@@ -10,7 +32,13 @@
 "sub": "Segundo a proposta, o diferimento não reduz a alíquota nem a base de cálculo dos tributos e não cria renúncia de receita",
 "hora": "17/12 07:51",
 "p": 1797504712,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Senado aprova adiamento de IBS e CBS para produtor rural",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/17/senado-aprova-adiamento-de-ibs-e-cbs-para-produtor-rural.ghtm"
+}
+]
 },
 {
 "id": 1265,
