@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 16:02",
+"atualizado": "17/12 16:04",
 "alertas": [
+{
+"id": 1381,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Na Segurança, Alckmin planeja levar escritórios antifacção a outros estados",
+"link": "https://noticias.uol.com.br/colunas/leandro-resende/2026/12/17/na-seguranca-alckmin-planeja-levar-escritorios-antifaccao-a-outros-estados.htm",
+"sub": "O vice-presidente Geraldo Alckmin (PSB), futuro ministro da Segurança Pública, planeja criar uma secretaria dedicada à implementação do Susp (Sistema Único de Segurança Pública) e levar a outros estados o modelo dos escritórios nacionais antifacção, instalados neste ano no Rio de Janeiro e em São Pa",
+"hora": "17/12 16:01",
+"p": 1797534063,
+"outros": []
+},
 {
 "id": 1380,
 "nota": 8,
@@ -5327,17 +5338,6 @@
 "l": "https://www1.folha.uol.com.br/paineldoleitor/2026/12/o-fim-da-6x1-e-uma-conquista-historica-para-os-trabalhadores-transicao-exigira-adaptacao-diz-leitor.shtml"
 }
 ]
-},
-{
-"id": 1061,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Ex-secretário nacional de Segurança defende que Coaf integre Ministério da Justiça",
-"link": "https://valor.globo.com/politica/noticia/2026/12/15/ex-secretrio-nacional-de-segurana-defende-que-coaf-integre-ministrio-da-justia.ghtml",
-"sub": "O ex-secretário de Segurança Pública do Ministério de Justiça e Segurança Pública (MJSP) Mário Luiz Sarrubbo defendeu nesta terça-feira que, com a criação do Ministério da Segurança, o Conselho de Controle de Atividades Financeiras (Coaf) passe a integrar o Ministério da Justiça. Segundo ele, a muda",
-"hora": "15/12 15:59",
-"p": 1797361171,
-"outros": []
 }
 ]
 }
