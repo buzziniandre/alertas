@@ -1,6 +1,66 @@
 {
-"atualizado": "17/12 12:21",
+"atualizado": "17/12 12:26",
 "alertas": [
+{
+"id": 1315,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "União nega federalização do BRB e leva acordo ao STF",
+"link": "https://www.poder360.com.br/poder-economia/uniao-nega-federalizacao-do-brb-e-leva-acordo-ao-stf/",
+"sub": "Proposta estima segregar R$ 24 bilhões em depósitos judiciais; Caixa e Tesouro darão apoio operacional, sem assumir o passivo",
+"hora": "17/12 12:25",
+"p": 1797521118,
+"outros": []
+},
+{
+"id": 1314,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Lula confirma Alexandre Padilha como ministro da Saúde no próximo mandato",
+"link": "https://g1.globo.com/politica/noticia/2026/12/17/lula-confirma-alexandre-padilha-como-ministro-da-saude-no-proximo-mandato.ghtml",
+"sub": "O ministro da Saúde, Alexandre Padilha (PT). Rafael Nascimento/MS O presidente Luiz Inácio Lula da Silva (PT) anunciou nesta quinta-feira (17) que o atual ministro da Saúde, Alexandre Padilha, permanece no cargo no próximo mandato, a partir de janeiro de 2027. O anúncio ocorreu durante a Cerimônia d",
+"hora": "17/12 12:25",
+"p": 1797521112,
+"outros": []
+},
+{
+"id": 1312,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Durigan diz que déficit primário efetivo será de 0,4% do PIB em 2026",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/17/durigan-diz-que-deficit-primario-efetivo-sera-de-04-do-pib-em-2026.htm",
+"sub": "O ministro da Fazenda, Dario Durigan, afirmou que o governo deve encerrar o ano de 2026 com déficit primário efetivo equivalente a 0,4% do Produto Interno Bruto (PIB), o que representará algo entre R$ 50 bilhões e R$ 60 bilhões negativo. O número considera o resultado real para as contas do governo,",
+"hora": "17/12 12:25",
+"p": 1797521100,
+"outros": [
+{
+"f": "UOL",
+"t": "Durigan estima impacto de R$ 100 bi por ano com reajuste do Simples",
+"l": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/17/durigan-estima-impacto-de-r-100-bi-por-ano-com-reajuste-do-simples.htm"
+},
+{
+"f": "G1",
+"t": "Governo deve fechar 2026 com déficit de até R$ 60 bilhões, estima Durigan",
+"l": "https://g1.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-2026-com-deficit-de-ate-r-60-bilhoes-estima-durigan.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Durigan vê impacto de até R$ 100 bi com ampliação do Simples",
+"l": "https://www.poder360.com.br/poder-economia/durigan-ve-impacto-de-ate-r-100-bi-com-ampliacao-do-simples/"
+}
+]
+},
+{
+"id": 1313,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Durigan levará ao STF proposta para salvar BRB com segregação de dívidas",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/17/durigan-levara-ao-stf-proposta-para-salvar-brb-com-segregacao-de-dividas.htm",
+"sub": "ministro da Fazenda, Dario Durigan, vai apresentar nesta quinta-feira (17) ao ministro do Supremo Tribunal Federal (STF) Luiz Fux uma proposta para solucionar a crise financeira do Banco de Brasília...",
+"hora": "17/12 12:25",
+"p": 1797521100,
+"outros": []
+},
 {
 "id": 1311,
 "nota": 7,
@@ -157,6 +217,11 @@
 "f": "Metrópoles",
 "t": "Galípolo elogia ajuste fiscal do governo Lula: “Passos na direção certa”",
 "l": "https://www.metropoles.com/brasil/galipolo-elogia-ajuste-fiscal-do-governo-lula-passos-na-direcao-certa"
+},
+{
+"f": "CNN Brasil",
+"t": "Galípolo: Medidas são positivas, mas desafio fiscal é “muito difícil”",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/galipolo-medidas-sao-positivas-mas-desafio-fiscal-e-muito-dificil/"
 }
 ]
 },
@@ -4780,28 +4845,6 @@
 "l": "https://www.poder360.com.br/poder-economia/tesouro-honra-r-9723-milhoes-em-dividas-em-novembro/"
 }
 ]
-},
-{
-"id": 1021,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Líder do Republicanos na Câmara diz que bancada se sente ‘contemplada’ com eventual ida de Marcos Pereira ao governo Lula",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/15/lider-do-republicanos-na-camara-diz-que-bancada-se-sente-contemplada-com-eventual-ida-de-marcos-pereira-ao-governo-lula.ghtml",
-"sub": "O líder do Republicanos na Câmara, Augusto Coutinho (PE), afirmou nesta terça-feira que a bancada do partido se sente “totalmente contemplada” com a possibilidade de o presidente da sigla, Marcos Pereira (SP), assumir o Ministério de Portos e Aeroportos no quarto mandato do presidente Luiz Inácio Lu",
-"hora": "15/12 12:16",
-"p": 1797347804,
-"outros": []
-},
-{
-"id": 1020,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Em missão dada por Lula, Domingos Neto terá de reconstruir pontes com bancada do agro",
-"link": "https://www.estadao.com.br/politica/em-missao-dada-por-lula-domingos-neto-tera-de-reconstruir-pontes-com-bancada-do-agro/",
-"sub": "Domingos Neto assume missão para reconstruir pontes com a bancada do agro, impactando articulação para pautas fiscais no Congresso.",
-"hora": "15/12 12:00",
-"p": 1797346800,
-"outros": []
 }
 ]
 }
