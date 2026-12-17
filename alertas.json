@@ -1,15 +1,15 @@
 {
-"atualizado": "16/12 22:03",
+"atualizado": "16/12 22:05",
 "alertas": [
 {
-"id": 1235,
-"nota": 7,
+"id": 1236,
+"nota": 8,
 "fonte": "Estadão",
 "titulo": "Governo nega brecha em pacote fiscal e fala em ‘medidas legais’ após aprovação de jabutis na Câmara",
 "link": "https://www.estadao.com.br/economia/governo-nega-brecha-em-pacote-fiscal-e-fala-em-medidas-legais-apos-aprovacao-de-jabutis-na-camara/",
 "sub": "Manchete atualizada (antes: “Câmara muda texto após pressão do governo e cita taxação de big techs para compensar benefícios”).",
-"hora": "16/12 22:03",
-"p": 1797469400,
+"hora": "16/12 22:05",
+"p": 1797469535,
 "outros": []
 },
 {
@@ -158,7 +158,13 @@
 "sub": "Apoio formal de PT e MDB à reeleição de Alcolumbre sinaliza estabilidade na agenda legislativa e governabilidade no Senado.",
 "hora": "16/12 21:12",
 "p": 1797466379,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "MDB declara apoio à reeleição de Alcolumbre",
+"l": "https://www.poder360.com.br/poder-congresso/mdb-declara-apoio-a-reeleicao-de-alcolumbre/"
+}
+]
 },
 {
 "id": 1224,
