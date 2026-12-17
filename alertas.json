@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 15:37",
+"atualizado": "17/12 15:39",
 "alertas": [
 {
 "id": 1373,
@@ -5251,17 +5251,6 @@
 "outros": []
 },
 {
-"id": 1055,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Fim da escala 6x1 pode elevar tarifa de ônibus de SP em até R$ 1,04",
-"link": "https://www.cnnbrasil.com.br/infra/fim-da-escala-6x1-pode-elevar-tarifa-de-onibus-de-sp-em-ate-r-104/",
-"sub": "Fim da escala 6x1 pode elevar tarifa de ônibus de SP em até R$ 1,04, pressionando custos locais e inflação.",
-"hora": "15/12 15:38",
-"p": 1797359909,
-"outros": []
-},
-{
 "id": 1056,
 "nota": 7,
 "fonte": "O Globo",
@@ -5271,23 +5260,6 @@
 "hora": "15/12 15:38",
 "p": 1797359895,
 "outros": []
-},
-{
-"id": 1054,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Comissão aprova relatório do Desenrola 3.0 com jabuti para prorrogar Gás do Povo até 2031",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/comissao-aprova-relatorio-do-desenrola-30-com-jabuti-para-prorrogar-gas-do-povo-ate-2031.shtml",
-"sub": "O relatório da terceira edição do programa Desenrola foi aprovado nesta terça-feira (15) em comissão especial do Congresso Nacional com a previsão da prorrogação do programa Gás do Povo até 2031. A renovação foi proposta em outra medida provisória , mas entrou neste relatório a pedido do governo. Le",
-"hora": "15/12 15:36",
-"p": 1797359760,
-"outros": [
-{
-"f": "SBT News",
-"t": "Comissão aprova texto que cria Desenrola 3.0 e prorroga Gás do Povo",
-"l": "https://sbtnews.sbt.com.br/noticia/economia/comissao-aprova-texto-que-cria-desenrola-3-0-e-prorroga-gas-do-povo"
-}
-]
 }
 ]
 }
