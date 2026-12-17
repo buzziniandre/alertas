@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 10:38",
+"atualizado": "17/12 10:44",
 "alertas": [
+{
+"id": 1294,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Relator apresenta parecer do Orçamento 2027 com R$ 68,7 bilhões em emendas",
+"link": "https://www.metropoles.com/brasil/orcamento-de-2027-preve-r-687-bilhoes-em-emendas-e-minimo-de-r-1-743",
+"sub": "Manchete atualizada (antes: “Orçamento de 2027 prevê R$ 68,7 bilhões em emendas e mínimo de R$ 1.743”). Relator elevou em quase 13% recursos para emendas. Parecer também reserva R$ 172 bilhões para Bolsa Família e R$ 5 bilhões para Desenrola",
+"hora": "17/12 10:44",
+"p": 1797515085,
+"outros": []
+},
 {
 "id": 1292,
 "nota": 7,
@@ -65,6 +76,11 @@
 "f": "SBT News",
 "t": "Governo confirma Márcio Elias Rosa para o Ministério da Defesa",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/governo-confirma-marcio-elias-rosa-para-o-ministerio-da-defesa"
+},
+{
+"f": "Metrópoles",
+"t": "Governo anuncia Márcio Elias Rosa, aliado de Alckmin, como ministro da Defesa",
+"l": "https://www.metropoles.com/brasil/governo-confirma-marcio-elias-rosa-no-ministerio-da-defesa"
 }
 ]
 },
@@ -146,11 +162,6 @@
 "f": "UOL",
 "t": "Secom/Nota: Márcio Elias Rosa foi convidado por Lula e será o próximo ministro da Defesa -",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/17/secomnota-marcio-elias-rosa-foi-convidado-por-lula-e-sera-o-proximo-ministro-da-defesa--.htm"
-},
-{
-"f": "Metrópoles",
-"t": "Márcio Elias Rosa é atual ministro do Desenvolvimento, Indústria, Comércio e Serviços e aliado do vice-presidente Geraldo Alckmin",
-"l": "https://www.metropoles.com/brasil/governo-confirma-marcio-elias-rosa-no-ministerio-da-defesa"
 }
 ]
 },
@@ -179,11 +190,6 @@
 "f": "G1",
 "t": "Relator do Orçamento propõe recorde de R$ 68,7 bilhões emendas parlamentares",
 "l": "https://g1.globo.com/politica/noticia/2026/12/17/relator-do-orcamento-propoe-recorde-de-r-687-bilhoes-emendas-parlamentares.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Orçamento de 2027 prevê R$ 68,7 bilhões em emendas e mínimo de R$ 1.743",
-"l": "https://www.metropoles.com/brasil/orcamento-de-2027-preve-r-687-bilhoes-em-emendas-e-minimo-de-r-1-743"
 }
 ]
 },
@@ -4614,17 +4620,6 @@
 "l": "https://veja.abril.com.br/politica/o-mal-estar-provocado-por-ministro-de-lula-no-governo-do-distrito-federal/"
 }
 ]
-},
-{
-"id": 1014,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Trabuco participa de reunião sobre futuro do BRB de forma remota",
-"link": "https://valor.globo.com/financas/noticia/2026/12/15/trabuco-participa-de-reuniao-sobre-futuro-do-brb-de-forma-remota.ghtml",
-"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "15/12 10:42",
-"p": 1797342175,
-"outros": []
 }
 ]
 }
