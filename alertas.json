@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 12:42",
+"atualizado": "17/12 12:47",
 "alertas": [
+{
+"id": 1321,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Líder do PT diz que Lula vai adotar medidas anticíclicas contra recessão",
+"link": "https://www.poder360.com.br/poder-congresso/lider-do-pt-diz-que-lula-vai-adotar-medidas-anticiclicas-contra-recessao/",
+"sub": "Uczai cita investimentos da Petrobras e do BNDES e lista prioridades para 2027, como fim das bets, Pé-de-Meia e redução dos juros",
+"hora": "17/12 12:45",
+"p": 1797522316,
+"outros": []
+},
 {
 "id": 1320,
 "nota": 7,
@@ -83,11 +94,6 @@
 "l": "https://g1.globo.com/politica/noticia/2026/12/17/quem-e-alexandre-padilha-ministro-da-saude-que-permanecera-no-cargo-no-proximo-mandato.ghtml"
 },
 {
-"f": "Metrópoles",
-"t": "Lula confirma permanência de Padilha no Ministério da Saúde",
-"l": "https://www.metropoles.com/brasil/lula-confirma-permanencia-de-padilha-no-ministerio-da-saude"
-},
-{
 "f": "UOL",
 "t": "Lula anuncia que Padilha continua como ministro da Saúde",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/governo-lula-confirma-permanencia-de-alexandre-padilha-ministerio-saude.ghtm"
@@ -106,6 +112,11 @@
 "f": "SBT News",
 "t": "Lula confirma permanência de Padilha no Ministério da Saúde",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/lula-confirma-padilha-no-ministerio-da-saude"
+},
+{
+"f": "Metrópoles",
+"t": "Lula oficializou a manutenção do ministro no quarto mandato durante cerimônia no Palácio do Planalto, nesta quinta-feira (17/12)",
+"l": "https://www.metropoles.com/brasil/lula-confirma-permanencia-de-padilha-no-ministerio-da-saude"
 }
 ]
 },
@@ -138,6 +149,11 @@
 "f": "Poder360",
 "t": "Durigan vê impacto de até R$ 100 bi com ampliação do Simples",
 "l": "https://www.poder360.com.br/poder-economia/durigan-ve-impacto-de-ate-r-100-bi-com-ampliacao-do-simples/"
+},
+{
+"f": "CNN Brasil",
+"t": "Durigan vê déficit de 0,4% em 2026: “Sem guerra, resultado seria positivo”",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/durigan-ve-deficit-de-04-em-2026-sem-guerra-resultado-seria-positivo/"
 }
 ]
 },
@@ -4874,28 +4890,6 @@
 "sub": "Manchete atualizada (antes: “'Absolutamente contra o Republicanos assumir ministério no governo federal', diz Tarcísio”). O governador de São Paulo, Tarcísio de Freitas (Republicanos), afirmou nesta terça-feira (15) que é \"absolutamente contra\" o presidente de seu partido, Marcos Pereira, assumir qu",
 "hora": "15/12 12:50",
 "p": 1797349828,
-"outros": []
-},
-{
-"id": 1027,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "'Sou absolutamente contra o Republicanos assumir ministério', diz Tarcísio",
-"link": "https://valor.globo.com/politica/noticia/2026/12/15/sou-absolutamente-contra-o-republicanos-assumir-ministerio-diz-tarcisio.ghtml",
-"sub": "O governador de São Paulo, Tarcísio de Freitas (Republicanos), afirmou nesta terça-feira (15) ser “absolutamente contra” seu partido assumir um ministério no governo do presidente Luiz Inácio Lula da Silva (PT). Depois do convite feito por Lula para o presidente nacional da legenda, Marcos Pereira,",
-"hora": "15/12 12:42",
-"p": 1797349354,
-"outros": []
-},
-{
-"id": 1026,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Podemos conta com aumento de bancada para negociar espaço no governo Lula",
-"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/podemos-conta-com-aumento-de-bancada-para-negociar-espaco-no-governo-lula.shtml",
-"sub": "Embora o Podemos tenha eleito 27 deputados em outubro, a direção do partido contabiliza que a bancada terá 34 parlamentares na próxima legislatura --contando sete ex-membros de partidos que não atingiram a cláusula de barreira e podem migrar para a sigla-- e tem usado o número para buscar mais espaç",
-"hora": "15/12 12:42",
-"p": 1797349320,
 "outros": []
 }
 ]
