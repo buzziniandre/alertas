@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 21:38",
+"atualizado": "16/12 21:41",
 "alertas": [
+{
+"id": 1231,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Senado aprova projeto sobre catadores com R$ 1,54 bi em \"jabutis\" fiscais",
+"link": "https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-sobre-catadores-com-r-154-bi-em-jabutis-fiscais/",
+"sub": "Aprovação de jabutis fiscais de R$ 1,54 bi no Senado pressiona o ajuste fiscal e o risco país.",
+"hora": "16/12 21:40",
+"p": 1797468056,
+"outros": []
+},
 {
 "id": 1230,
 "nota": 8,
