@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 12:33",
+"atualizado": "17/12 12:35",
 "alertas": [
+{
+"id": 1318,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Durigan diz que governo demorou a cortar gastos",
+"link": "https://www.poder360.com.br/poder-economia/durigan-diz-que-governo-demorou-a-cortar-gastos/",
+"sub": "Ministro da Fazenda cita discussão sobre a Previdência entre as medidas estruturais que não conseguiu implementar",
+"hora": "17/12 12:35",
+"p": 1797521719,
+"outros": []
+},
 {
 "id": 1317,
 "nota": 7,
@@ -63,6 +74,16 @@
 "f": "Veja",
 "t": "Lula confirma permanência de Alexandre Padilha como ministro da Saúde",
 "l": "https://veja.abril.com.br/politica/lula-confirma-permanencia-de-alexandre-padilha-como-ministro-da-saude/"
+},
+{
+"f": "Poder360",
+"t": "Lula confirma Alexandre Padilha como ministro da Saúde",
+"l": "https://www.poder360.com.br/poder-governo/lula-confirma-alexandre-padilha-como-ministro-da-saude/"
+},
+{
+"f": "SBT News",
+"t": "Lula confirma permanência de Padilha no Ministério da Saúde",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-confirma-padilha-no-ministerio-da-saude"
 }
 ]
 },
