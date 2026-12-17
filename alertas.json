@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 13:08",
+"atualizado": "17/12 13:10",
 "alertas": [
 {
 "id": 1333,
@@ -10,6 +10,17 @@
 "sub": "Durigan confirma impacto fiscal de até R$ 100 bilhões com ampliação do teto do Simples.",
 "hora": "17/12 13:07",
 "p": 1797523671,
+"outros": []
+},
+{
+"id": 1334,
+"nota": 8,
+"fonte": "Veja",
+"titulo": "De saída, Durigan diz que governo deve fechar 2026 com déficit de até 55 bi",
+"link": "https://veja.abril.com.br/politica/de-saida-durigan-diz-que-governo-deve-fechar-2026-com-deficit-de-ate-55-bi/",
+"sub": "Para ministro da Fazenda, contas poderiam fechar no azul não fossem os subsídios aos combustíveis",
+"hora": "17/12 13:05",
+"p": 1797523543,
 "outros": []
 },
 {
