@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 16:57",
+"atualizado": "17/12 17:02",
 "alertas": [
 {
 "id": 1392,
@@ -272,6 +272,17 @@
 ]
 },
 {
+"id": 1393,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Banco Central reduziu pela metade a previsão de crescimento do PIB de 2027",
+"link": "https://mais.uol.com.br/v/17433747",
+"sub": "?UOL News: João José Oliveira, editor de Economia, explica que o Banco Central reduziu de 1,4% para 0,7% a previsão de crescimento do PIB em 2027. O relatório também aponta 33% de chance de a economi...",
+"hora": "17/12 15:06",
+"p": 1797530793,
+"outros": []
+},
+{
 "id": 1365,
 "nota": 7,
 "fonte": "UOL",
@@ -320,6 +331,11 @@
 "f": "Veja",
 "t": "Ameaçado no STF, Deltan Dallagnol é diplomado e se ajoelha em cerimônia no TRE-PR",
 "l": "https://veja.abril.com.br/politica/ameacado-no-stf-deltan-dallagnol-e-diplomado-e-se-ajoelha-em-cerimonia-no-tre-pr/"
+},
+{
+"f": "Estadão",
+"t": "Deltan é diplomado senador pelo Paraná mesmo após TSE formar maioria contra sua candidatura",
+"l": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/deltan-e-diplomado-senador-pelo-parana-mesmo-apos-tse-formar-maioria-contra-sua-candidatura/"
 },
 {
 "f": "Valor",
