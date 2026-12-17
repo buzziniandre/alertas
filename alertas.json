@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 17:09",
+"atualizado": "17/12 17:11",
 "alertas": [
 {
 "id": 1394,
@@ -140,6 +140,16 @@
 "f": "Metrópoles",
 "t": "FGTS reduz juros do Minha Casa, Minha Vida para classe média",
 "l": "https://www.metropoles.com/brasil/fgts-reduz-juros-do-minha-casa-minha-vida-para-classe-media"
+},
+{
+"f": "Valor",
+"t": "Conselho do FGTS aprova redução de juros e aumento dos limites em faixas do Minha Casa, Minha Vida",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/17/conselho-do-fgts-aprova-reducao-de-juros-e-aumento-dos-limites-em-faixas-do-minha-casa-minha-vida.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "FGTS reduz juros do Minha Casa, Minha Vida para classe média",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fgts-reduz-juros-do-minha-casa-minha-vida-para-classe-media/"
 }
 ]
 },
@@ -5229,28 +5239,6 @@
 "hora": "15/12 17:39",
 "p": 1797367170,
 "outros": []
-},
-{
-"id": 1077,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Alcolumbre descarta votar fim dos supersalários ainda neste ano",
-"link": "https://valor.globo.com/politica/noticia/2026/12/15/alcolumbre-diz-que-nao-ha-tempo-para-votar-fim-dos-supersalarios-neste-ano.ghtml",
-"sub": "Manchete atualizada (antes: “Alcolumbre diz que não há tempo para votar fim dos supersalários neste ano”). O presidente do Senado, Davi Alcolumbre (União-AP), afirmou nesta terça-feira (15) que \"não dá tempo\" de votar um projeto que trata do fim dos supersalários ainda neste ano, caso ele seja envia",
-"hora": "15/12 17:35",
-"p": 1797366939,
-"outros": [
-{
-"f": "Poder360",
-"t": "Congresso diz que não há tempo para votar supersalários em 2026",
-"l": "https://www.poder360.com.br/poder-congresso/congresso-diz-que-nao-ha-tempo-para-votar-supersalarios-em-2026/"
-},
-{
-"f": "SBT News",
-"t": "Com calendário apertado, projeto dos supersalários deve ficar para 2027",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/com-calendario-apertado-projeto-dos-supersalarios-deve-ficar-para-2027"
-}
-]
 },
 {
 "id": 1078,
