@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 15:53",
+"atualizado": "17/12 15:59",
 "alertas": [
 {
 "id": 1378,
@@ -48,6 +48,11 @@
 "f": "Poder360",
 "t": "Celina Leão diz que BRB seguirá “100% público” após acordo",
 "l": "https://www.poder360.com.br/poder-economia/celina-leao-diz-que-brb-seguira-100-publico-apos-acordo/"
+},
+{
+"f": "Metrópoles",
+"t": "BRB: “Banco continuará 100% público\", diz Celina após acordo com União",
+"l": "https://www.metropoles.com/distrito-federal/brb-banco-continua-publico-diz-celina-apos-acordo-com-uniao"
 }
 ]
 },
@@ -96,48 +101,6 @@
 "outros": []
 },
 {
-"id": 1367,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Comissão do Congresso aprova texto-base do Orçamento com R$ 68,7 bi para emendas e reforço no Bolsa Família",
-"link": "https://g1.globo.com/politica/noticia/2026/12/17/comissao-do-congresso-aprova-orcamento-com-r-687-bi-para-emendas-e-reforco-no-bolsa-familia.ghtml",
-"sub": "senador Eduardo Braga (MDB-AM). Ton Molina/Agência Senado A Comissão Mista de Orçamento (CMO) aprovou nesta quinta-feira (17) o texto-base do Orçamento de 2027. Com previsão de direcionar R$ 68,7 bilhões para emendas parlamentares a ampliação de recursos para os programas sociais. A Lei Orçamentária",
-"hora": "17/12 15:10",
-"p": 1797531031,
-"outros": [
-{
-"f": "Poder360",
-"t": "Comissão aprova Orçamento de R$ 7,5 tri com cortes fiscais em 2027",
-"l": "https://www.poder360.com.br/poder-congresso/comissao-aprova-orcamento-de-r-75-tri-com-cortes-fiscais-em-2027/"
-},
-{
-"f": "Estadão",
-"t": "Comissão do Congresso aprova Orçamento 2027 com recorde de R$ 69 bilhões em emendas parlamentares",
-"l": "https://www.estadao.com.br/economia/comissao-do-congresso-aprova-orcamento-2027-com-recorde-de-r-69-bilhoes-em-emendas-parlamentares/"
-},
-{
-"f": "CNN Brasil",
-"t": "Comissão aprova texto-base do Orçamento de 2027 com recorde de emendas",
-"l": "https://www.cnnbrasil.com.br/politica/comissao-aprova-projeto-do-orcamento-de-2027/"
-},
-{
-"f": "O Globo",
-"t": "Comissão do Congresso aprova Orçamento de 2027 com superávit efetivo de R$ 43,8 bi e R$ 68,7 bi em emendas",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/orcamento-de-2027-com-superavit-efetivo-de-r-438-bi-e-r-687-bi-em-emendas.ghtml"
-},
-{
-"f": "Folha",
-"t": "Comissão aprova Orçamento com superávit de R$ 35,3 bi e texto vai ao plenário",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-amplia-previsao-de-receitas-em-r-31-bi-no-orcamento-de-2027-e-emendas-vao-a-r-69-bi.shtml"
-},
-{
-"f": "Valor",
-"t": "CMO aprova Orçamento 2027 com previsão de R$ 68,7 bi em emendas parlamentares",
-"l": "https://valor.globo.com/politica/noticia/2026/12/17/cmo-aprova-orcamento-2027-com-previsao-de-r-687-bi-em-emendas-parlamentares.ghtml"
-}
-]
-},
-{
 "id": 1366,
 "nota": 7,
 "fonte": "Poder360",
@@ -170,13 +133,18 @@
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/17/tse-deltan.ghtml"
 },
 {
+"f": "CBN",
+"t": "TSE forma maioria contra candidatura de Dallagnol, mas Mendonça pede vista e suspende julgamento",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/17/tse-forma-maioria-contra-candidatura-de-dallagnol-mas-mendonca-pede-vista-e-suspende-julgamento.ghtml"
+},
+{
 "f": "O Globo",
 "t": "Deltan Dallagnol é diplomado senador após disputa entre Fux e Dino no STF e pedido de vista de Mendonça no TSE",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/17/deltan-dallagnol-e-diplomado-senador-apos-disputa-entre-fux-e-dino-no-stf-e-pedido-de-vista-de-mendonca-no-tse.ghtml"
 },
 {
 "f": "O Globo",
-"t": "STF comunica TRE-PR sobre decisão contra diplomação de Deltan e conflito de ordens gera impasse",
+"t": "Primeira Turma do STF avisa TRE-PR sobre decisão que veta Deltan, mas tribunal confirma eleição com base em decisão de Fux",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/17/stf-deltan-nova-decisao.ghtml"
 }
 ]
@@ -272,11 +240,6 @@
 "l": "https://sbtnews.sbt.com.br/noticia/economia/brb-celina-afasta-privatizacao-e-diz-que-banco-seguira-publico"
 },
 {
-"f": "Metrópoles",
-"t": "A governadora do Distrito Federal, Celina Leão (PP), participou de uma nova reunião com o ministro da Fazenda para tratar do BRB",
-"l": "https://www.metropoles.com/distrito-federal/brb-banco-continua-publico-diz-celina-apos-acordo-com-uniao"
-},
-{
 "f": "Valor",
 "t": "BRB continuará 100% um banco público, diz governadora do DF",
 "l": "https://valor.globo.com/financas/noticia/2026/12/17/brb-continuar-100-pontos-percentuais-um-banco-pblico-diz-governadora-do-df.ghtml"
@@ -285,6 +248,63 @@
 "f": "UOL",
 "t": "GDF fecha acordo com Fazenda para manter BRB público, diz governadora",
 "l": "https://noticias.uol.com.br/colunas/cezar-feitoza/2026/12/17/brb-continua-banco-publico-e-gdf-fecha-acordo-com-fazenda-diz-governadora.htm"
+}
+]
+},
+{
+"id": 1367,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Relatório do Orçamento 2027 prevê R$ 13 bilhões para investimentos estruturantes",
+"link": "https://valor.globo.com/politica/noticia/2026/12/17/relatorio-do-orcamento-2027-preve-r-13-bilhoes-para-investimentos-estruturantes.ghtml",
+"sub": "O relatório-geral do Projeto de Lei Orçamentária Anual (PLOA) de 2027, apresentado nesta quinta-feira (17) pelo senador Eduardo Braga (MDB-AM), prevê R$ 13 bilhões para o financiamento de investimentos estruturantes. Os recursos deverão ser destinados ao fundo, de natureza privada, criado pela Propo",
+"hora": "17/12 14:43",
+"p": 1797529396,
+"outros": [
+{
+"f": "G1",
+"t": "Comissão do Congresso aprova texto-base do Orçamento com R$ 68,7 bi para emendas e reforço no Bolsa Família",
+"l": "https://g1.globo.com/politica/noticia/2026/12/17/comissao-do-congresso-aprova-orcamento-com-r-687-bi-para-emendas-e-reforco-no-bolsa-familia.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Comissão aprova Orçamento de R$ 7,5 tri com cortes fiscais em 2027",
+"l": "https://www.poder360.com.br/poder-congresso/comissao-aprova-orcamento-de-r-75-tri-com-cortes-fiscais-em-2027/"
+},
+{
+"f": "Estadão",
+"t": "Comissão do Congresso aprova Orçamento 2027 com recorde de R$ 69 bilhões em emendas parlamentares",
+"l": "https://www.estadao.com.br/economia/comissao-do-congresso-aprova-orcamento-2027-com-recorde-de-r-69-bilhoes-em-emendas-parlamentares/"
+},
+{
+"f": "CNN Brasil",
+"t": "Comissão aprova texto-base do Orçamento de 2027 com recorde de emendas",
+"l": "https://www.cnnbrasil.com.br/politica/comissao-aprova-projeto-do-orcamento-de-2027/"
+},
+{
+"f": "O Globo",
+"t": "Comissão do Congresso aprova Orçamento de 2027 com superávit efetivo de R$ 43,8 bi e R$ 68,7 bi em emendas",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/orcamento-de-2027-com-superavit-efetivo-de-r-438-bi-e-r-687-bi-em-emendas.ghtml"
+},
+{
+"f": "Folha",
+"t": "Comissão aprova Orçamento com superávit de R$ 35,3 bi e texto vai ao plenário",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-amplia-previsao-de-receitas-em-r-31-bi-no-orcamento-de-2027-e-emendas-vao-a-r-69-bi.shtml"
+},
+{
+"f": "Valor",
+"t": "CMO aprova Orçamento 2027 com previsão de R$ 68,7 bi em emendas parlamentares",
+"l": "https://valor.globo.com/politica/noticia/2026/12/17/cmo-aprova-orcamento-2027-com-previsao-de-r-687-bi-em-emendas-parlamentares.ghtml"
+},
+{
+"f": "SBT News",
+"t": "Comissão mista aprova relatório do Orçamento de 2027",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/comissao-mista-aprova-relatorio-do-orcamento-de-2027"
+},
+{
+"f": "UOL",
+"t": "Comissão aprova Orçamento de 2027 com recorde de R$ 68,7 bi em emendas",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/17/orcamento-2027-comissao-mista.ghtm"
 }
 ]
 },
@@ -473,7 +493,13 @@
 "sub": "China e União Europeia estão entre os interessados em participar da disputa comercial",
 "hora": "17/12 13:27",
 "p": 1797524869,
-"outros": []
+"outros": [
+{
+"f": "CBN",
+"t": "OMC aprova pedido do Brasil para julgar tarifaço de Donald Trump",
+"l": "https://cbn.globo.com/economia/noticia/2026/12/17/omc-aprova-pedido-do-brasil-para-julgar-tarifaco-de-trump.ghtml"
+}
+]
 },
 {
 "id": 1339,
@@ -500,6 +526,16 @@
 "f": "O Globo",
 "t": "Um terço das instituições pesquisadas pelo BC vê risco de contração da economia em 2027",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/17/um-terco-das-instituicoes-pesquisadas-pelo-bc-ve-risco-de-contracao-da-economia-em-2027.ghtml"
+},
+{
+"f": "CBN",
+"t": "BC reduz projeção do PIB de 2027 para 0,7%, mas Galípolo elogia pacote de ajuste fiscal",
+"l": "https://cbn.globo.com/economia/noticia/2026/12/17/bc-reduz-projecao-do-pib-de-2027-para-07percent-mas-galipolo-elogia-pacote-de-ajuste-fiscal.ghtml"
+},
+{
+"f": "CBN",
+"t": "Banco Central reduz pela metade previsão de crescimento da economia para 2027",
+"l": "https://cbn.globo.com/brasilia/noticia/2026/12/17/banco-central-reduz-pela-metade-previsao-de-crescimento-da-economia-para-2027.ghtml"
 }
 ]
 },
@@ -651,6 +687,17 @@
 "sub": "Ministro diz que governo precisa repetir nos próximos 4 anos o esforço fiscal de mais de 2% do PIB realizado na atual gestão",
 "hora": "17/12 13:04",
 "p": 1797523489,
+"outros": []
+},
+{
+"id": 1379,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Durigan diz que isenção a produtores rurais pode elevar em 0,5% a alíquota geral da CBS",
+"link": "https://cbn.globo.com/economia/noticia/2026/12/17/durigan-diz-que-isencao-a-produtores-rurais-pode-elevar-em-05percent-a-aliquota-geral-da-cbs.ghtml",
+"sub": "O ministro da Fazenda afirmou hoje que o projeto aprovado ontem pelo Senado dando isenção a produtores rurais na Reforma Tributária pode elevar em 0,5% a alíquota geral da CBS, a Contribuição sobre Bens e Serviços. Segundo o ministro, cada novo benefício dado a um setor pressiona a alíquota geral, q",
+"hora": "17/12 13:04",
+"p": 1797523456,
 "outros": []
 },
 {
