@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 09:36",
+"atualizado": "17/12 09:38",
 "alertas": [
 {
 "id": 1283,
@@ -4570,93 +4570,6 @@
 "hora": "15/12 09:38",
 "p": 1797338331,
 "outros": []
-},
-{
-"id": 1002,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "PF faz busca e apreensão contra Ibaneis Rocha em nova fase da operação sobre Banco Master",
-"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/15/pf-faz-busca-e-apreensao-contra-ibaneis-rocha-em-nova-fase-da-operacao-sobre-banco-master.htm",
-"sub": "Por Ricardo Brito e Rodrigo Viga Gaier",
-"hora": "15/12 09:28",
-"p": 1797337707,
-"outros": [
-{
-"f": "O Globo",
-"t": "PF adiou operação à espera da volta de Ibaneis, que está em fazenda no Piauí",
-"l": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/pf-adiou-operacao-a-espera-da-volta-de-ibaneis-que-esta-em-fazenda-no-piaui.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "PF aponta que Ibaneis conduziu tratativa com Vorcaro e interferiu no BRB",
-"l": "https://www.metropoles.com/colunas/manoela-alcantara/pf-aponta-que-ibaneis-conduziu-tratativa-com-vorcaro-e-interferiu-no-brb"
-},
-{
-"f": "Poder360",
-"t": "Relembre a relação de Ibaneis com Vorcaro",
-"l": "https://www.poder360.com.br/poder-justica/relembre-a-relacao-de-ibaneis-com-vorcaro/"
-},
-{
-"f": "G1",
-"t": "PGR aponta suspeita de que Ibaneis recebeu dinheiro vivo de operador ligado a Vorcaro",
-"l": "https://g1.globo.com/politica/blog/camila-bomfim/post/2026/12/15/pgr-aponta-suspeita-de-que-ibaneis-recebeu-dinheiro-vivo-de-operador-ligado-a-vorcaro.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Propina para Ibaneis vinha de São Paulo em aviões operados por Vorcaro, diz PF",
-"l": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/propina-para-ibaneis-vinha-de-sao-paulo-em-avioes-operados-por-vorcaro-diz-pf.ghtml"
-},
-{
-"f": "Estadão",
-"t": "PF faz buscas contra Ibaneis e suspeita que ex-governador recebeu propina de operador de Vorcaro",
-"l": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/caso-master-pf-amplia-investigacao-e-cumpre-11-mandados-de-busca-em-nova-fase-da-compliance-zero/"
-},
-{
-"f": "UOL",
-"t": "Vorcaro usava joias, malas e lotéricas para pagar propina a Ibaneis, diz PF",
-"l": "https://noticias.uol.com.br/colunas/cezar-feitoza/2026/12/15/vorcaro-usava-joias-malas-e-lotericas-para-pagar-propina-a-ibaneis-diz-pf.htm"
-},
-{
-"f": "CNN Brasil",
-"t": "O que se sabe sobre a relação de Ibaneis com Vorcaro e o Banco Master",
-"l": "https://www.cnnbrasil.com.br/politica/o-que-se-sabe-sobre-a-relacao-de-ibaneis-com-vorcaro-e-o-banco-master/"
-},
-{
-"f": "Folha",
-"t": "PF pediu buscas contra Ibaneis em agosto, mas operação só saiu em dezembro",
-"l": "https://c-level.folha.uol.com.br/financas/2026/12/pf-pediu-buscas-contra-ibaneis-em-agosto-mas-operacao-so-saiu-em-dezembro.shtml"
-},
-{
-"f": "Metrópoles",
-"t": "Veja a cronologia da operação da PF contra Ibaneis Rocha",
-"l": "https://www.metropoles.com/colunas/mirelle-pinheiro/pf-pediu-buscas-contra-ibaneis-ao-stf-ha-quatro-meses"
-},
-{
-"f": "CNN Brasil",
-"t": "Vorcaro usou aviões para enviar dinheiro em espécie a Ibaneis, diz PF",
-"l": "https://www.cnnbrasil.com.br/blogs/larissa-rodrigues/politica/vorcaro-usou-avioes-para-enviar-dinheiro-em-especie-a-ibaneis-diz-pf/"
-},
-{
-"f": "Veja",
-"t": "Vídeo mostra maços de dólares e reais dentro de mochila em nova operação sobre Master",
-"l": "https://veja.abril.com.br/brasil/video-mostra-macos-de-dolares-e-reais-dentro-de-mochila-em-nova-operacao-sobre-master/"
-},
-{
-"f": "Metrópoles",
-"t": "PF aponta atuação de Ibaneis em negócios do BRB/Master e suposta propina",
-"l": "https://www.metropoles.com/colunas/manoela-alcantara/pf-aponta-atuacao-de-ibaneis-em-negocios-do-brb-master-e-suposta-propina"
-},
-{
-"f": "O Globo",
-"t": "Caso Master: PF mira Ibaneis em nova operação sobre fraudes em banco de Vorcaro e apura negociação com BRB",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/15/caso-master-pf-faz-nova-operacao-sobre-fraudes-em-banco-e-vorcaro-1.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Operação que mira Ibaneis aponta indícios de que BRB financiou compra de suas próprias ações pelo Master",
-"l": "https://oglobo.globo.com/blogs/bela-megale/post/2026/12/operacao-que-mira-ibaneis-aponta-indicios-de-que-brb-financiou-compra-de-suas-proprias-acoes-pelo-master.ghtml"
-}
-]
 }
 ]
 }
