@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 15:00",
+"atualizado": "17/12 15:03",
 "alertas": [
 {
 "id": 1362,
@@ -5095,28 +5095,6 @@
 "sub": "Integrantes do partido avaliam que entrada de presidente da sigla na Esplanada criaria clima ruim com Tarcísio de Freitas",
 "hora": "15/12 15:04",
 "p": 1797357840,
-"outros": []
-},
-{
-"id": 1048,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Republicanos apoia Marcos Pereira em ministério, mas dirigente resiste",
-"link": "https://www.poder360.com.br/poder-congresso/republicanos-apoia-marcos-pereira-em-ministerio-mas-dirigente-resiste/",
-"sub": "Bancada defende composição com o Planalto, mas relação com Tarcísio de Freitas dificulta ida a Portos e Aeroportos",
-"hora": "15/12 14:59",
-"p": 1797357568,
-"outros": []
-},
-{
-"id": 1047,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Marcos Pereira deve consultar bancada para debater espaço do Republicanos no governo após Tarcísio criticar composição",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/15/marcos-pereira-deve-consultar-bancada-para-debater-espaco-do-republicanos-no-governo-apos-tarcisio-criticar-composicao.ghtml",
-"sub": "O presidente nacional do Republicanos, Marcos Pereira (SP), deve consultar integrantes da bancada do partido na Câmara após o retorno do presidente Luiz Inácio Lula da Silva (PT) dos Estados Unidos para discutir os próximos passos da legenda, segundo três interlocutores ouvidos pelo GLOBO. As conver",
-"hora": "15/12 14:52",
-"p": 1797357162,
 "outros": []
 }
 ]
