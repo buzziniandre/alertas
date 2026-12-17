@@ -1,6 +1,28 @@
 {
-"atualizado": "17/12 10:24",
+"atualizado": "17/12 10:26",
 "alertas": [
+{
+"id": 1291,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Senado aprova isenção fiscal para Fifa e seleções na Copa Feminina",
+"link": "https://www.poder360.com.br/poder-congresso/senado-aprova-isencao-fiscal-para-fifa-e-selecoes-na-copa-feminina/",
+"sub": "Segundo estimativa do governo federal, benefícios devem resultar em renúncia fiscal de R$ 123,97 milhões de 2026 a 2028",
+"hora": "17/12 10:23",
+"p": 1797513781,
+"outros": []
+},
+{
+"id": 1290,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Governo Lula estuda abertura de processo para aplicar reciprocidade contra UE após veto a carnes",
+"link": "https://www.estadao.com.br/economia/agronegocios/governo-estuda-abertura-processo-reciprocidade-ue-veto-carnes/",
+"sub": "Governo estuda reciprocidade contra UE por veto a carnes, gerando tensão comercial com impacto cambial.",
+"hora": "17/12 10:17",
+"p": 1797513443,
+"outros": []
+},
 {
 "id": 1289,
 "nota": 8,
@@ -544,6 +566,16 @@
 "f": "Folha",
 "t": "Órgão da OMC aceita pedido do Brasil e cria painel para avaliar tarifas de Trump",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/orgao-da-omc-aceita-pedido-do-brasil-e-cria-painel-para-avaliar-tarifas-de-trump.shtml"
+},
+{
+"f": "O Globo",
+"t": "OMC aceita pedido do Brasil de escalar disputa contra EUA por tarifaço. Outros 45 países pedem para participar",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/omc-aceita-pedido-do-brasil-de-escalar-disputa-contra-eua-por-tarifaco-outros-45-paises-pedem-para-participar.ghtml"
+},
+{
+"f": "Poder360",
+"t": "OMC abre painel para julgar tarifaço dos EUA contra o Brasil",
+"l": "https://www.poder360.com.br/poder-governo/omc-abre-painel-para-julgar-tarifaco-dos-eua-contra-o-brasil/"
 }
 ]
 },
