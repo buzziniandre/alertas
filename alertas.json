@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 17:53",
+"atualizado": "17/12 17:58",
 "alertas": [
 {
 "id": 1396,
@@ -21,7 +21,13 @@
 "sub": "Foi adiada para domingo a reunião prevista para hoje entre Marcos Pereira e Lula no Palácio da Alvorada para resolverem o rolo do Ministério de Portos e Aeroportos. Sinal de que ainda há muitas pontas soltas a serem costuradas antes dos dois se sentarem para conversar e decidir que será o titular da",
 "hora": "17/12 17:21",
 "p": 1797538905,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Lula terá reunião com Motta e presidente do Republicanos na próxima semana para definir ministérios",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/17/lula-tera-reuniao-com-motta-e-presidente-do-republicanos-na-proxima-semana-para-definir-ministerios.ghtml"
+}
+]
 },
 {
 "id": 1394,
@@ -215,6 +221,11 @@
 "f": "UOL",
 "t": "Charleaux: Militares definem tripé de exigências a novo ministro da Defesa",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/charleaux-militares-definem-tripe-de-exigencias-a-novo-ministro-da-defesa.ghtm"
+},
+{
+"f": "CBN",
+"t": "Lula anuncia Márcio Elias na Defesa e confirma permanência de Padilha na Saúde",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/17/lula-anuncia-marcio-elias-na-defesa-e-confirma-permanencia-de-padilha-na-saude.ghtml"
 }
 ]
 },
@@ -270,6 +281,11 @@
 "f": "Metrópoles",
 "t": "BRB: “Banco continuará 100% público\", diz Celina após acordo com União",
 "l": "https://www.metropoles.com/distrito-federal/brb-banco-continua-publico-diz-celina-apos-acordo-com-uniao"
+},
+{
+"f": "CBN",
+"t": "Celina Leão diz que acordo para 'salvar' BRB prevê que banco continue uma instituição pública",
+"l": "https://cbn.globo.com/economia/noticia/2026/12/17/celina-leao-diz-que-acordo-para-salvar-brb-preve-que-banco-continue-uma-instituicao-publica.ghtml"
 }
 ]
 },
@@ -5218,23 +5234,6 @@
 "f": "Poder360",
 "t": "África do Sul chama veto no G20 de ação punitiva de Trump",
 "l": "https://www.poder360.com.br/poder-internacional/africa-do-sul-chama-veto-no-g20-de-acao-punitiva-de-trump/"
-}
-]
-},
-{
-"id": 1083,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Mudança aprovada no Congresso pode cortar 300 mil vagas do Senai",
-"link": "https://tnonline.uol.com.br/noticias/cotidiano/mudanca-aprovada-no-congresso-pode-cortar-300-mil-vagas-do-senai-1182441",
-"sub": "ma mudança aprovada pelo Congresso Nacional no pacote de ajuste fiscal poderá eliminar 300 mil vagas gratuitas em cursos de curta duração do Serviço Nacional de Aprendizagem Industrial (Senai) a part...",
-"hora": "15/12 17:48",
-"p": 1797367713,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "CNI manda carta a Lula com pedido de veto sobre recursos do Sistema S",
-"l": "https://www.cnnbrasil.com.br/blogs/daniel-rittner/politica/cni-manda-carta-a-lula-com-pedido-de-veto-sobre-recursos-do-sistema-s/"
 }
 ]
 }
