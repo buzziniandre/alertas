@@ -1,16 +1,33 @@
 {
-"atualizado": "17/12 20:10",
+"atualizado": "17/12 20:23",
 "alertas": [
+{
+"id": 1410,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Relator do Simples propõe contribuição patronal de 10% sobre serviços contratados de MEIs",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/17/relator-do-simples-propoe-contribuicao-patronal-de-10percent-sobre-servicos-contratados-de-meis.ghtml",
+"sub": "O relator do projeto que atualiza as regras do Simples Nacional, deputado Jorge Goetten (Republicanos-SC), apresentou, nesta quinta-feira (17), um substitutivo que eleva gradualmente o teto de faturamento das empresas de pequeno porte de R$ 4,8 milhões para R$ 7 milhões por ano até 2029. O texto tam",
+"hora": "17/12 20:16",
+"p": 1797549404,
+"outros": []
+},
 {
 "id": 1409,
 "nota": 7,
 "fonte": "Metrópoles",
 "titulo": "Cleitinho anuncia que vai decretar de calamidade financeira em MG",
 "link": "https://www.metropoles.com/minas-gerais/cleitinho-anuncia-que-vai-decretar-de-calamidade-financeira-em-mg",
-"sub": "Decreto de calamidade financeira em MG sinaliza risco fiscal estadual com potencial impacto na dívida com a União.",
+"sub": "Governador eleito citou o déficit fiscal, pediu apoio dos Poderes e disse que os cortes devem atingir gastos da classe política",
 "hora": "17/12 20:10",
-"p": 1797549044,
-"outros": []
+"p": 1797549006,
+"outros": [
+{
+"f": "UOL",
+"t": "Diplomado, Cleitinho diz que decretar calamidade financeira de MG",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/diplomacao-cleitinho-azevedo-governo-mg.ghtm"
+}
+]
 },
 {
 "id": 1408,
@@ -26,6 +43,11 @@
 "f": "Metrópoles",
 "t": "Congresso derruba vetos e libera reajustes no Judiciário, MPU, Senado e TCU",
 "l": "https://www.metropoles.com/brasil/congresso-derruba-vetos-e-libera-reajustes-no-judiciario-mpu-senado-e-tcu"
+},
+{
+"f": "SBT News",
+"t": "Congresso derruba vetos de Lula a reajustes de servidores do Judiciário",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/congresso-derruba-vetos-de-lula-a-reajustes-de-servidores-do-judiciario"
 }
 ]
 },
@@ -38,7 +60,13 @@
 "sub": "A maioria dos ministros do STF (Supremo Tribunal Federal) votou por manter o cronograma e as regras de implementação da reforma tributária , negando o pedido de entidades empresariais para postergar a mudança. Leia mais (12/17/2026 - 19h53)",
 "hora": "17/12 19:53",
 "p": 1797547980,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "STF tem maioria para manter cronograma da reforma tributária",
+"l": "https://www.poder360.com.br/poder-justica/stf-tem-maioria-para-manter-cronograma-da-reforma-tributaria/"
+}
+]
 },
 {
 "id": 1407,
@@ -179,7 +207,13 @@
 "sub": "O novo relatório do projeto que amplia os limites de faturamento do Simples Nacional manteve a previsão de elevar gradualmente o teto do regime dos atuais R$ 4,8 milhões para R$ 7 milhões em 2029, apesar dos alertas do Ministério da Fazenda, que estima um impacto fiscal anual que pode chegar a R$ 10",
 "hora": "17/12 18:11",
 "p": 1797541860,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Após pressão do governo, Motta diz que Câmara não votará aumento do Simples",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/17/apos-pressao-do-governo-motta-diz-que-camara-nao-votara-aumento-do-simples.ghtm"
+}
+]
 },
 {
 "id": 1397,
