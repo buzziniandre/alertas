@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 12:47",
+"atualizado": "17/12 12:49",
 "alertas": [
+{
+"id": 1323,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Durigan: proposta de acordo prevê segregar R$ 24 bilhões do BRB",
+"link": "https://www.metropoles.com/brasil/durigan-proposta-de-acordo-preve-segregar-r-24-bilhoes-do-brb",
+"sub": "Acordo para salvar o BRB com segregacao de R$ 24 bi reduz risco sistemico",
+"hora": "17/12 12:49",
+"p": 1797522582,
+"outros": []
+},
 {
 "id": 1321,
 "nota": 7,
@@ -10,6 +21,17 @@
 "sub": "Uczai cita investimentos da Petrobras e do BNDES e lista prioridades para 2027, como fim das bets, Pé-de-Meia e redução dos juros",
 "hora": "17/12 12:45",
 "p": 1797522316,
+"outros": []
+},
+{
+"id": 1322,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Líder do PT quer taxar altas rendas para compensar aumento do teto do Simples",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/lider-do-pt-quer-taxar-altas-rendas-para-compensar-aumento-do-teto-do-simples.shtml",
+"sub": "O líder do PT na Câmara, Pedro Uczai (SC) , apresentou nesta quinta-feira (17) uma proposta para taxar grandes rendas, como forma de compensar a perda de arrecadação pelo aumento do teto do Simples Nacional . A mudança no regime tributário está para ser votada na Casa, mas travou diante da falta de",
+"hora": "17/12 12:45",
+"p": 1797522300,
 "outros": []
 },
 {
@@ -112,6 +134,11 @@
 "f": "SBT News",
 "t": "Lula confirma permanência de Padilha no Ministério da Saúde",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/lula-confirma-padilha-no-ministerio-da-saude"
+},
+{
+"f": "Estadão",
+"t": "Lula confirma Padilha para permanecer como ministro da Saúde a partir de 2027",
+"l": "https://www.estadao.com.br/politica/lula-confirma-padilha-para-permanecer-como-ministro-da-saude-a-partir-de-2027/"
 },
 {
 "f": "Metrópoles",
@@ -4632,17 +4659,6 @@
 "sub": "O governador eleito do Rio, Douglas Ruas, disse nesta terça-feira (15) que pretende implantar os mecanismos necessários para que o Estado tenha um teto de gastos, de modo que as despesas não cresçam acima da receita. Segundo ele, o maior erro cometido pelas administrações anteriores foi o de permiti",
 "hora": "15/12 14:56",
 "p": 1797357408,
-"outros": []
-},
-{
-"id": 1028,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "A opinião de Tarcísio sobre presidente de seu partido virar ministro de Lula",
-"link": "https://veja.abril.com.br/brasil/a-opiniao-de-tarcisio-sobre-presidente-de-seu-partido-virar-ministro-de-lula/",
-"sub": "'Absolutamente contra', disse o governador de São Paulo",
-"hora": "15/12 14:55",
-"p": 1797357357,
 "outros": []
 },
 {
