@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 11:21",
+"atualizado": "17/12 11:24",
 "alertas": [
 {
 "id": 1299,
@@ -457,6 +457,11 @@
 "f": "UOL",
 "t": "Moraes-Vorcaro: Fachin manda PGR se manifestar, e julgamento fica para 2027",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/caso-moraes-vorcaro-fachin-sacramenta-que-julgamento-fica-para-2027.ghtm"
+},
+{
+"f": "UOL",
+"t": "Que é o BK Bank, liquidado hoje pelo Banco Central",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/17/operacao-mira-bk-bank-por-movimentacoes-suspeitas-ligadas-ao-pcc.ghtm"
 }
 ]
 },
@@ -514,7 +519,13 @@
 "sub": "Relator apresenta parecer do Orçamento 2027 com R$ 68,9 bi em emendas, impactando o debate fiscal.",
 "hora": "17/12 08:20",
 "p": 1797506423,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Relator incorpora ao Orçamento de 2027 pedidos do governo para atender promessas de campanha de Lula",
+"l": "https://valor.globo.com/politica/noticia/2026/12/17/relator-incorpora-ao-orcamento-de-2027-pedidos-do-governo-para-atender-promessas-de-campanha-de-lula.ghtml"
+}
+]
 },
 {
 "id": 1272,
@@ -4714,17 +4725,6 @@
 "l": "https://www.estadao.com.br/politica/camilo-santana-diz-que-projeto-sobre-supersalarios-so-dever-ser-votado-em-2027/"
 }
 ]
-},
-{
-"id": 1016,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "O ‘date’ decisivo entre Lula e aliado de primeira hora para concluir desenho da nova Esplanada",
-"link": "https://veja.abril.com.br/politica/o-date-decisivo-entre-lula-e-aliado-de-primeira-hora-para-concluir-desenho-da-nova-esplanada/",
-"sub": "Petista deve se reunir com ministro Alexandre Silveira assim que retornar de viagem internacional",
-"hora": "15/12 11:21",
-"p": 1797344492,
-"outros": []
 }
 ]
 }
