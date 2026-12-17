@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 08:18",
+"atualizado": "17/12 08:20",
 "alertas": [
+{
+"id": 1271,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Banco Central prevê que inflação deve se distanciar \"ainda mais\" da meta",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/banco-central-preve-que-inflacao-deve-se-distanciar-ainda-mais-da-meta/",
+"sub": "Sinalização de desancoragem das expectativas de inflação pressiona curva de juros e câmbio.",
+"hora": "17/12 08:20",
+"p": 1797506443,
+"outros": []
+},
 {
 "id": 1270,
 "nota": 7,
@@ -4461,93 +4472,6 @@
 "hora": "15/12 08:23",
 "p": 1797333780,
 "outros": []
-},
-{
-"id": 997,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Ata do Copom vê desaceleração econômica insuficiente para corte de juros",
-"link": "https://economia.uol.com.br/noticias/redacao/2026/12/15/ata-283-reuniao-do-copom.ghtm",
-"sub": "BC (Banco Central) divulgou hoje (15) a ata com as motivações para a segunda manutenção consecutiva da taxa básica de juros no patamar de 13,75% ao ano. No documento, os diretores da autoridade mone...",
-"hora": "15/12 08:16",
-"p": 1797333410,
-"outros": [
-{
-"f": "Valor",
-"t": "Manhã no mercado: Ata do Copom, julgamento da escala 5x2 e PPI dos EUA devem guiar ativos",
-"l": "https://valor.globo.com/financas/noticia/2026/12/15/manha-no-mercado-ata-do-copom-julgamento-da-escala-5x2-e-ppi-dos-eua-devem-guiar-ativos.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Copom defende firmeza para conter inflação e necessidade de juro restritivo",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/copom-defende-firmeza-para-conter-inflacao-e-necessidade-de-juro-restritivo/"
-},
-{
-"f": "Folha",
-"t": "Copom vê inflação acelerar e aponta percepção mais negativa do mercado sobre atividade, mostra ata",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/copom-ve-inflacao-acelerar-e-aponta-percepcao-mais-negativa-do-mercado-sobre-atividade-mostra-ata.shtml"
-},
-{
-"f": "Metrópoles",
-"t": "BC: Copom vê inflação resistente em período longo, mas não sinaliza juros",
-"l": "https://www.metropoles.com/brasil/copom-ve-inflacao-resistente-em-periodo-mais-longo-mas-nao-sinaliza-juros"
-},
-{
-"f": "G1",
-"t": "BC aponta crescimento nas estimativas de inflação, volta a pregar firmeza e aponta percepção de desaceleração mais rápida do PIB",
-"l": "https://g1.globo.com/economia/noticia/2026/12/15/banco-central-aponta-crescimento-nas-estimativas-de-inflacao-e-volta-a-pregar-firmeza-para-conter-as-pressoes.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Ata do Copom diz que inflação acelerou e segue acima do teto da meta",
-"l": "https://www.poder360.com.br/poder-economia/ata-do-copom-diz-que-inflacao-acelerou-e-segue-acima-do-teto-da-meta/"
-},
-{
-"f": "Veja",
-"t": "Copom alerta para risco fiscal em meio à desaceleração da economia",
-"l": "https://veja.abril.com.br/economia/copom-reconhece-desaceleracao-da-economia-mas-diz-que-riscos-fiscais-podem-elevar-juro-neutro/"
-},
-{
-"f": "SBT News",
-"t": "BC vê necessidade de juros altos por mais tempo apesar de desaceleração",
-"l": "https://sbtnews.sbt.com.br/noticia/economia/bc-ve-necessidade-de-juros-altos-por-mais-tempo-apesar-de-desaceleracao"
-},
-{
-"f": "UOL",
-"t": "BC aponta atividade em desaceleração, mas defende firmeza na condução dos juros para reancorar expectativas",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/15/bc-defende-firmeza-e-serenidade-na-conducao-dos-juros-para-reancorar-expectativas-de-mercado.htm"
-},
-{
-"f": "Valor",
-"t": "Para BC, inflação pressionada exige política monetária em carácter restritivo",
-"l": "https://valor.globo.com/financas/noticia/2026/12/15/para-bc-inflacao-pressionada-exige-politica-monetaria-em-caracter-restritivo.ghtml"
-},
-{
-"f": "Estadão",
-"t": "Copom cita em ata desaceleração da economia, mas destaca pressão da inflação para justificar juros",
-"l": "https://www.estadao.com.br/economia/copom-ata-desaceleracao-economia-pressao-inflacao-juros/"
-},
-{
-"f": "O Globo",
-"t": "BC cita percepção do mercado de desaceleração mais rápida do PIB em ata do Copom, mas aponta riscos locais e externos para inflação",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/bc-divulga-ata-do-copom-que-explica-manutencao-da-selic-em-1375percent-pela-2a-vez-seguida.ghtml"
-},
-{
-"f": "Valor",
-"t": "Para BC, 'desaceleração mais rápida' da atividade ganha peso entre agentes econômicos",
-"l": "https://valor.globo.com/financas/noticia/2026/12/15/para-bc-desaceleracao-mais-rapida-da-atividade-ganha-peso-entre-agentes-economicos.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Copom repete recado e mantém indicação de juros altos por mais tempo",
-"l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/copom-repete-recado-e-mantem-indicacao-de-juros-altos-por-mais-tempo.ghtml"
-},
-{
-"f": "CBN",
-"t": "Copom reforça necessidade de manter juros elevados por mais tempo para conter inflação",
-"l": "https://cbn.globo.com/economia/noticia/2026/12/15/copom-reforca-necessidade-de-manter-juros-elevados-por-mais-tempo-para-conter-inflacao.ghtml"
-}
-]
 },
 {
 "id": 1001,
