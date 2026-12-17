@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 11:47",
+"atualizado": "17/12 11:56",
 "alertas": [
+{
+"id": 1308,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula confirma Márcio Elias Rosa no Ministério da Defesa",
+"link": "https://tnonline.uol.com.br/noticias/politica/lula-confirma-marcio-elias-rosa-no-ministerio-da-defesa-1183107",
+"sub": "presidente Luiz Inácio Lula da Silva (PT) confirmou, na manhã desta quinta-feira (17), Márcio Elias Rosa como o novo titular do Ministério da Defesa a partir de janeiro de 2027. O anúncio foi oficia...",
+"hora": "17/12 11:48",
+"p": 1797518933,
+"outros": []
+},
 {
 "id": 1306,
 "nota": 7,
@@ -186,6 +197,11 @@
 "f": "Estadão",
 "t": "Orçamento 2027: Bancada do Amazonas, Estado do relator, será campeã de emendas parlamentares",
 "l": "https://www.estadao.com.br/economia/orcamento-2027-bancada-do-amazonas-estado-do-relator-sera-campea-de-emendas-parlamentares/"
+},
+{
+"f": "SBT News",
+"t": "Orçamento: relator propõe recorde de R$ 68,7 bi em emendas para 2027",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/orcamento-relator-propoe-recorde-de-r-68-7-bi-em-emendas-para-2027"
 }
 ]
 },
@@ -4768,17 +4784,6 @@
 "sub": "Domingos Neto assume missão para reconstruir pontes com a bancada do agro, impactando articulação para pautas fiscais no Congresso.",
 "hora": "15/12 12:00",
 "p": 1797346800,
-"outros": []
-},
-{
-"id": 1018,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Luciana Santos entra no radar para substituir Marina Silva no Lula IV",
-"link": "https://www.metropoles.com/colunas/andreza-matais/luciana-santos-entra-no-radar-para-substituir-marina-silva-no-lula-iv",
-"sub": "Com 11 deputados eleitos, PCdoB tem espaço garantido no quarto mandato do petista e pode migrar da Ciência e Tecnologia para o Meio Ambiente",
-"hora": "15/12 11:55",
-"p": 1797346534,
 "outros": []
 }
 ]
