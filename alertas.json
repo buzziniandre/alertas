@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 10:01",
+"atualizado": "17/12 10:10",
 "alertas": [
+{
+"id": 1287,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Governo anuncia Elias Rosa para ministro da Defesa no 4º mandato de Lula",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/lula-oficializa-elias-rosa-como-novo-ministro-da-defesa-no-quarto-mandato.ghtm",
+"sub": "Manchete atualizada (antes: “Lula escolhe Elias Rosa como novo Ministro da Defesa no quarto mandato”). O presidente Lula confirmou hoje que Márcio Elias Rosa será o novo ministro da Defesa a partir de 2027.",
+"hora": "17/12 10:10",
+"p": 1797513030,
+"outros": []
+},
 {
 "id": 1286,
 "nota": 7,
@@ -15,17 +26,32 @@
 {
 "id": 1285,
 "nota": 7,
-"fonte": "UOL",
-"titulo": "Lula escolhe Elias Rosa como novo Ministro da Defesa no quarto mandato",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/lula-oficializa-elias-rosa-como-novo-ministro-da-defesa-no-quarto-mandato.ghtm",
-"sub": "Marcio Elias Rosa, o atual chefe do Ministério do Desenvolvimento, Indústria, Comércio e Serviços, vai assumir, a partir de 2027, o Ministério da Defesa.",
-"hora": "17/12 09:59",
-"p": 1797512362,
+"fonte": "O Globo",
+"titulo": "Lula confirma aliado de Alckmin no Ministério da Defesa",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/17/lula-confirma-aliado-de-alckmin-no-ministerio-da-defesa.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva confirmou que o ministro da Defesa no quarto mandato será Márcio Elias Rosa, aliado do vice-presidente Geraldo Alckmin. \"O atual ministro do Desenvolvimento, Indústria, Comércio e Serviços, Márcio Elias Rosa, foi convidado pelo presidente Luiz Inácio Lula da Si",
+"hora": "17/12 09:58",
+"p": 1797512320,
 "outros": [
+{
+"f": "G1",
+"t": "Governo Lula anuncia Márcio Elias Rosa como ministro da Defesa",
+"l": "https://g1.globo.com/politica/noticia/2026/12/17/lula-anuncia-marcio-elias-rosa-como-ministro-da-defesa.ghtml"
+},
 {
 "f": "Metrópoles",
 "t": "Governo confirma Marcio Elias Rosa no Ministério da Defesa",
 "l": "https://www.metropoles.com/brasil/governo-confirma-marcio-elias-rosa-no-ministerio-da-defesa"
+},
+{
+"f": "Poder360",
+"t": "Lula confirma Márcio Elias Rosa como ministro da Defesa",
+"l": "https://www.poder360.com.br/poder-governo/lula-confirma-marcio-elias-rosa-como-ministro-da-defesa/"
+},
+{
+"f": "CNN Brasil",
+"t": "Lula confirma Márcio Elias Rosa para o comando do Ministério da Defesa",
+"l": "https://www.cnnbrasil.com.br/politica/lula-confirma-marcio-elias-rosa-para-o-comando-do-ministerio-da-defesa/"
 }
 ]
 },
@@ -4507,17 +4533,6 @@
 "sub": "Em artigo, senador do PSB propôs elevar o IOF, limitar o total de reservas internacionais e oferecer garantia cambial a investidores",
 "hora": "15/12 10:16",
 "p": 1797340619,
-"outros": []
-},
-{
-"id": 1008,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Lula escolhe Paulo Pimenta para Ministério da Previdência, dizem aliados",
-"link": "https://www.cnnbrasil.com.br/politica/lula-escolhe-paulo-pimenta-para-ministerio-da-previdencia-dizem-aliados/",
-"sub": "Aliados apontam escolha de Paulo Pimenta para o Ministério da Previdência na montagem do governo.",
-"hora": "15/12 10:09",
-"p": 1797340184,
 "outros": []
 },
 {
