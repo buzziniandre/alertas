@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 12:35",
+"atualizado": "17/12 12:38",
 "alertas": [
 {
 "id": 1318,
@@ -10,6 +10,17 @@
 "sub": "Ministro da Fazenda cita discussão sobre a Previdência entre as medidas estruturais que não conseguiu implementar",
 "hora": "17/12 12:35",
 "p": 1797521719,
+"outros": []
+},
+{
+"id": 1319,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Leite diz que RS terá fatia menor de novo imposto por não ter subido seu ICMS",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/leite-diz-que-rs-tera-fatia-menor-de-novo-imposto-porque-icms-nao-subiu.ghtm",
+"sub": "Encerrando seu mandato, o governador do Rio Grande do Sul, Eduardo Leite (PSD), alertou em entrevista à Rádio Gaúcha que o estado terá uma fatia menor do futuro IBS (Imposto sobre Bens e Serviços), que substituirá tributos como o ICMS (Imposto sobre Circulação de Mercadorias e Serviços) depois da re",
+"hora": "17/12 12:34",
+"p": 1797521681,
 "outros": []
 },
 {
@@ -4902,23 +4913,6 @@
 "hora": "15/12 12:35",
 "p": 1797348900,
 "outros": []
-},
-{
-"id": 1023,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Tesouro honra em novembro R$ 972,3 milhões em dívidas garantidas pela União",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/15/tesouro-honra-em-novembro-r-9723-milhes-em-dvidas-garantidas-pela-unio.ghtml",
-"sub": "O governo federal honrou R$ 972,27 milhões em garantias de empréstimos contratados por Estados e municípios em novembro, mas que não foram pagos. Os números foram divulgados nesta terça-feira (15) pela Secretaria do Tesouro Nacional no Relatório Mensal de Garantias Honradas pela União (RMGH) referen",
-"hora": "15/12 12:28",
-"p": 1797348522,
-"outros": [
-{
-"f": "Poder360",
-"t": "Tesouro honra R$ 972,3 milhões em dívidas em novembro",
-"l": "https://www.poder360.com.br/poder-economia/tesouro-honra-r-9723-milhoes-em-dividas-em-novembro/"
-}
-]
 }
 ]
 }
