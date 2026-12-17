@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 18:38",
+"atualizado": "17/12 18:42",
 "alertas": [
+{
+"id": 1401,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Orçamento 2027: Congresso usa LDO para flexibilizar gatilhos do pacote de ajuste fiscal",
+"link": "https://www.estadao.com.br/economia/orcamento-2027-congresso-usa-ldo-para-flexibilizar-gatilhos-do-pacote-de-ajuste-fiscal/",
+"sub": "Flexibilização de gatilhos fiscais na LDO impacta diretamente a credibilidade do ajuste fiscal e a curva de juros.",
+"hora": "17/12 18:40",
+"p": 1797543603,
+"outros": []
+},
 {
 "id": 1400,
 "nota": 8,
@@ -352,6 +363,11 @@
 "f": "CBN",
 "t": "Celina Leão diz que acordo para 'salvar' BRB prevê que banco continue uma instituição pública",
 "l": "https://cbn.globo.com/economia/noticia/2026/12/17/celina-leao-diz-que-acordo-para-salvar-brb-preve-que-banco-continue-uma-instituicao-publica.ghtml"
+},
+{
+"f": "Veja",
+"t": "Acordo para salvar o BRB é fechado e banco permanecerá sob controle do Distrito Federal",
+"l": "https://veja.abril.com.br/economia/acordo-para-salvar-o-brb-e-fechado-e-banco-permanecera-sob-controle-do-distrito-federal/"
 }
 ]
 },
