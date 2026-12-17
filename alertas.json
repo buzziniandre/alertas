@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 16:38",
+"atualizado": "17/12 16:40",
 "alertas": [
+{
+"id": 1391,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "PT quer taxar grandes fortunas para subir teto do Simples; relator vê impacto de R$ 20 bi em 2029",
+"link": "https://www.estadao.com.br/economia/pt-quer-taxar-grandes-fortunas-para-subir-teto-do-simples-relator-ve-impacto-de-r-20-bi-em-2029/",
+"sub": "PT propõe taxar grandes fortunas para compensar aumento do Simples, gerando impacto fiscal de R$ 20 bilhões.",
+"hora": "17/12 16:31",
+"p": 1797535907,
+"outros": []
+},
 {
 "id": 1390,
 "nota": 7,
@@ -271,6 +282,11 @@
 "f": "Poder360",
 "t": "Dallagnol é diplomado senador mesmo com maioria contra no TSE",
 "l": "https://www.poder360.com.br/poder-eleicoes-2026/dallagnol-e-diplomado-senador-mesmo-com-maioria-contra-no-tse/"
+},
+{
+"f": "Metrópoles",
+"t": "Deltan é diplomado senador após TSE formar maioria para barrar candidatura",
+"l": "https://www.metropoles.com/brasil/deltan-dallagnol-e-diplomado-senador-em-meio-a-impasses-no-stf-e-tse"
 }
 ]
 },
