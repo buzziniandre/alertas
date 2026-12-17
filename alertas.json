@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 13:49",
+"atualizado": "17/12 13:54",
 "alertas": [
 {
 "id": 1346,
@@ -5083,17 +5083,6 @@
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/tarcisio-rejeita-que-presidente-de-seu-partido-seja-ministro-de-lula.ghtm"
 }
 ]
-},
-{
-"id": 1037,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "CNI estima redução de 300 mil vagas no Senai após ajuste fiscal",
-"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cni-estima-reducao-de-300-mil-vagas-no-senai-apos-ajuste-fiscal/",
-"sub": "CNI estima corte de 300 mil vagas no Senai devido ao ajuste fiscal, repercutindo o impacto do pacote.",
-"hora": "15/12 13:53",
-"p": 1797353580,
-"outros": []
 }
 ]
 }
