@@ -1,6 +1,23 @@
 {
-"atualizado": "17/12 13:12",
+"atualizado": "17/12 13:15",
 "alertas": [
+{
+"id": 1335,
+"nota": 9,
+"fonte": "UOL",
+"titulo": "STF forma maioria para vetar 'pautas-bomba' no Congresso",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/stf-julgamento-pautas-bomba.ghtm",
+"sub": "O STF (Supremo Tribunal Federal) formou maioria hoje no julgamento de uma proposta que estabelece regras mais rígidas à aprovação de medidas com impacto nas contas públicas pelo Congresso Nacional, as chamadas \"pautas-bomba\".",
+"hora": "17/12 13:11",
+"p": 1797523881,
+"outros": [
+{
+"f": "Poder360",
+"t": "Durigan diz que Congresso barrou proposta contra supersalários",
+"l": "https://www.poder360.com.br/poder-economia/durigan-diz-que-congresso-barrou-proposta-contra-supersalarios/"
+}
+]
+},
 {
 "id": 1333,
 "nota": 7,
@@ -4967,23 +4984,6 @@
 "hora": "15/12 13:34",
 "p": 1797352483,
 "outros": []
-},
-{
-"id": 1034,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Chefe do GSI não sabe se vai ficar no cargo: “Depende de Lula”",
-"link": "https://www.poder360.com.br/poder-governo/chefe-do-gsi-nao-sabe-se-vai-ficar-no-cargo-depende-de-lula/",
-"sub": "General Marco Antônio Amaro disse que vai fazer o que o presidente pedir e que renovação é “interessante” em todas as áreas",
-"hora": "15/12 13:11",
-"p": 1797351118,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Ministro defende estrutura do GSI e vê troca na chefia como \"interessante\"",
-"l": "https://www.cnnbrasil.com.br/politica/ministro-defende-estrutura-do-gsi-e-ve-troca-na-chefia-como-interessante/"
-}
-]
 }
 ]
 }
