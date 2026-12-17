@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 21:54",
+"atualizado": "16/12 21:56",
 "alertas": [
 {
 "id": 1232,
@@ -59,6 +59,11 @@
 "f": "O Globo",
 "t": "Senado aprova MP do novo Desenrola com mudanças e texto volta à Câmara",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/16/senado-aprova-mp-do-novo-desenrola-com-mudancas-e-texto-volta-a-camara.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Senado muda texto do Desenrola 3.0 e medida provisória retorna à Câmara",
+"l": "https://www.cnnbrasil.com.br/politica/senado-muda-texto-do-desenrola-3-0-e-medida-provisoria-retorna-a-camara/"
 }
 ]
 },
@@ -4395,17 +4400,6 @@
 "sub": "reunião desta terça-feira, 15, para tratar do Banco de Brasília (BRB), entre o ministro da Fazenda, Dario Durigan, e a governadora do Distrito Federal, Celina Leão (PP), terá também as presenças do ...",
 "hora": "14/12 21:40",
 "p": 1797295200,
-"outros": []
-},
-{
-"id": 970,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Reunião na Fazenda sobre BRB nesta terça terá presença de Galípolo, presidentes da Caixa e do FGC",
-"link": "https://www.estadao.com.br/economia/reuniao-na-fazenda-sobre-brb-nesta-terca-tera-presenca-de-galipolo-presidentes-da-caixa-e-do-fgc/",
-"sub": "Reunião de alto nível na Fazenda com Galípolo e FGC sinaliza busca por solução sistêmica para o BRB.",
-"hora": "14/12 21:31",
-"p": 1797294675,
 "outros": []
 }
 ]
