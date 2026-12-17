@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 09:12",
+"atualizado": "17/12 09:14",
 "alertas": [
 {
 "id": 1279,
@@ -35,6 +35,17 @@
 "outros": []
 },
 {
+"id": 1280,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "BC cita impacto da Reforma Tributária na piora das expectativas de inflação",
+"link": "https://oglobo.globo.com/economia/fabio-graner/post/2026/12/bc-cita-impacto-da-reforma-tributaria-na-piora-das-expectativas-de-inflacao.ghtml",
+"sub": "Em seu relatório de política monetária divulgado nesta quinta-feira, o Banco Central identificou que a entrada em vigor da Contribuição sobre Bens e Serviços (CBS), prevista na Reforma Tributária, pode estar entre os fatores que levaram à significativa revisão para cima das expectativas de inflação",
+"hora": "17/12 08:58",
+"p": 1797508706,
+"outros": []
+},
+{
 "id": 1276,
 "nota": 7,
 "fonte": "O Globo",
@@ -63,6 +74,11 @@
 "f": "CNN Brasil",
 "t": "Banco Central decreta nova liquidação extrajudicial nesta quinta-feira (17)",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/banco-central-decreta-nova-liquidacao-extrajudicial-nesta-quinta-feira-17/"
+},
+{
+"f": "Folha",
+"t": "BC decreta liquidação de fintech alvo de operação contra PCC na Faria Lima",
+"l": "https://c-level.folha.uol.com.br/financas/2026/12/bc-decreta-liquidacao-de-fintech-alvo-de-operacao-contra-pcc-na-faria-lima.shtml"
 },
 {
 "f": "CNN Brasil",
