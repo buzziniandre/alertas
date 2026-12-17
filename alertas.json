@@ -1,6 +1,28 @@
 {
-"atualizado": "16/12 21:56",
+"atualizado": "16/12 21:58",
 "alertas": [
+{
+"id": 1233,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Governo planeja veto a aumento do teto de faturamento do Simples Nacional",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/16/governo-indica-veto-ampliao-do-simples-sem-compensao-fiscal.ghtml",
+"sub": "Manchete atualizada (antes: “Governo indica veto à ampliação do Simples sem compensação fiscal”). O governo federal deverá vetar, por inconstitucionalidade, a ampliação dos limites de faturamento do Simples Nacional caso a medida seja aprovada pelo Congresso sem compensação pela perda de arrecadação",
+"hora": "16/12 21:58",
+"p": 1797469134,
+"outros": []
+},
+{
+"id": 1234,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Disputa pelo comando do MEC expõe conflitos na base petista",
+"link": "https://valor.globo.com/politica/noticia/2026/12/16/impasse-sobre-fonteles-no-mec-cria-rusga-no-pt-e-faz-lula-adiar-anuncios-de-novos-ministros.ghtml",
+"sub": "Manchete atualizada (antes: “Impasse sobre Fonteles no MEC cria rusga no PT e faz Lula adiar anúncios de novos ministros”). Divergências sobre a possível ida do governador reeleito do Piauí, Rafael Fonteles (PT), para o Ministério da Educação (MEC) foram o principal motivo para que o presidente Luiz",
+"hora": "16/12 21:58",
+"p": 1797469134,
+"outros": []
+},
 {
 "id": 1232,
 "nota": 7,
@@ -10,7 +32,13 @@
 "sub": "A governadora Celina Leão (PP) determinou, na noite desta quarta-feira, 16, que a Procuradoria-Geral do Distrito Federal (PGDF) suspenda qualquer iniciativa judicial relacionada ao BRB enquanto estiverem em curso as negociações para encontrar uma saída para a crise do banco. As conversas com o gover",
 "hora": "16/12 21:46",
 "p": 1797468360,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "GDF pede a Fux suspensão de processo contra União no caso do BRB",
+"l": "https://www.metropoles.com/colunas/grande-angular/gdf-pede-a-fux-suspensao-de-processo-contra-uniao-no-caso-do-brb"
+}
+]
 },
 {
 "id": 1231,
@@ -59,6 +87,11 @@
 "f": "O Globo",
 "t": "Senado aprova MP do novo Desenrola com mudanças e texto volta à Câmara",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/16/senado-aprova-mp-do-novo-desenrola-com-mudancas-e-texto-volta-a-camara.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Senado aprova nova rodada do Desenrola e prorrogação do Gás do Povo",
+"l": "https://www.metropoles.com/brasil/senado-aprova-nova-rodada-do-desenrola-e-prorrogacao-do-gas-do-povo"
 },
 {
 "f": "CNN Brasil",
@@ -265,6 +298,28 @@
 "f": "Valor",
 "t": "Relator de projeto que regulamenta IA protocola parecer",
 "l": "https://valor.globo.com/politica/noticia/2026/12/16/relator-de-projeto-que-regulamenta-ia-protocola-parecer.ghtml"
+}
+]
+},
+{
+"id": 1189,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Arma-se um tipo de situação que Lula nunca enfrentou",
+"link": "https://www.estadao.com.br/politica/william-waack/arma-se-um-tipo-de-situacao-que-lula-nunca-enfrentou/",
+"sub": "Impasse sobre Fonteles no MEC trava anúncio da equipe econômica e gera incerteza sobre o calendário de nomeações.",
+"hora": "16/12 20:00",
+"p": 1797462000,
+"outros": [
+{
+"f": "UOL",
+"t": "Nome de Lula para o MEC, Rafael Fonteles é diplomado governador do Piauí",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/nome-de-lula-para-o-mec-rafael-fonteles-e-diplomado-governador-do-piaui.ghtm"
+},
+{
+"f": "O Globo",
+"t": "Convidado para o MEC, Fonteles é diplomado governador e promete colocar povo do Piauí em 'primeiro lugar sempre'",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/16/convidado-para-o-mec-rafael-fonteles-e-diplomado-governador-do-piaui.ghtml"
 }
 ]
 },
@@ -755,33 +810,6 @@
 "outros": []
 },
 {
-"id": 1189,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Impasse sobre Fonteles no MEC cria rusga no PT e faz Lula adiar anúncios de novos ministros",
-"link": "https://valor.globo.com/politica/noticia/2026/12/16/impasse-sobre-fonteles-no-mec-cria-rusga-no-pt-e-faz-lula-adiar-anuncios-de-novos-ministros.ghtml",
-"sub": "O impasse sobre a possível ida do governador reeleito do Piauí, Rafael Fonteles (PT), para o Ministério da Educação (MEC) foi o principal empecilho que fez o presidente Luiz Inácio Lula da Silva segurar o anúncio da primeira leva de ministros do quarto mandato. Matéria exclusiva para assinantes. Par",
-"hora": "16/12 15:56",
-"p": 1797447377,
-"outros": [
-{
-"f": "Estadão",
-"t": "Arma-se um tipo de situação que Lula nunca enfrentou",
-"l": "https://www.estadao.com.br/politica/william-waack/arma-se-um-tipo-de-situacao-que-lula-nunca-enfrentou/"
-},
-{
-"f": "UOL",
-"t": "Nome de Lula para o MEC, Rafael Fonteles é diplomado governador do Piauí",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/nome-de-lula-para-o-mec-rafael-fonteles-e-diplomado-governador-do-piaui.ghtm"
-},
-{
-"f": "O Globo",
-"t": "Convidado para o MEC, Fonteles é diplomado governador e promete colocar povo do Piauí em 'primeiro lugar sempre'",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/16/convidado-para-o-mec-rafael-fonteles-e-diplomado-governador-do-piaui.ghtml"
-}
-]
-},
-{
 "id": 1187,
 "nota": 7,
 "fonte": "Folha",
@@ -862,17 +890,6 @@
 "sub": "Presidente deve aproveitar cerimônia no Palácio do Planalto para oficializar a permanência do ministro no quarto mandato",
 "hora": "16/12 14:47",
 "p": 1797443276,
-"outros": []
-},
-{
-"id": 1182,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Governo indica veto à ampliação do Simples sem compensação fiscal",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/16/governo-indica-veto-ampliao-do-simples-sem-compensao-fiscal.ghtml",
-"sub": "O governo federal deverá vetar, por inconstitucionalidade, a ampliação do limite de faturamento das empresas enquadradas no Simples Nacional caso a medida seja aprovada pelo Congresso Nacional sem compensação pela perda de arrecadação, apurou o Valor. O relator da proposta, deputado Jorge Goetten (R",
-"hora": "16/12 14:45",
-"p": 1797443158,
 "outros": []
 },
 {
@@ -4389,17 +4406,6 @@
 "sub": "Negociação de empréstimo bilionário do governo para companhia aérea impacta risco fiscal e contas públicas.",
 "hora": "14/12 22:00",
 "p": 1797296400,
-"outros": []
-},
-{
-"id": 971,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Reunião na Fazenda sobre BRB nesta terça terá presença de Galípolo, presidentes da Caixa e do FGC",
-"link": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/14/reuniao-na-fazenda-sobre-brb-amanha-tera-presenca-de-galipolo-presidentes-da-caixa-e-do-fgc.htm",
-"sub": "reunião desta terça-feira, 15, para tratar do Banco de Brasília (BRB), entre o ministro da Fazenda, Dario Durigan, e a governadora do Distrito Federal, Celina Leão (PP), terá também as presenças do ...",
-"hora": "14/12 21:40",
-"p": 1797295200,
 "outros": []
 }
 ]
