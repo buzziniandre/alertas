@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 18:42",
+"atualizado": "17/12 18:49",
 "alertas": [
+{
+"id": 1402,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Governo e Banco Central proíbem escritórios virtuais para bancos e fintechs",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/17/governo-banco-central-cmn-escritorios-virtuais-bancos-fintechs.ghtm",
+"sub": "Conselho Monetário Nacional (CMN) proibiu nesta quinta-feira (17) que bancos, fintechs e administradoras de consórcios funcionem apenas com escritórios virtuais. A partir de agora, todas as institui...",
+"hora": "17/12 18:47",
+"p": 1797544020,
+"outros": []
+},
 {
 "id": 1401,
 "nota": 8,
@@ -98,6 +109,11 @@
 "f": "CNN Brasil",
 "t": "Cuba denuncia \"escalada agressiva\" dos EUA e alerta para resposta a ataque",
 "l": "https://www.cnnbrasil.com.br/internacional/cuba-denuncia-escalada-agressiva-dos-eua-e-alerta-para-resposta-a-ataque/"
+},
+{
+"f": "UOL",
+"t": "Petróleo fecha em alta, impulsionado por ataques a navios no Oriente Médio",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/17/petroleo-fecha-em-alta-impulsionado-por-ataques-a-navios-no-oriente-medio.htm"
 }
 ]
 },
@@ -5091,93 +5107,6 @@
 "f": "CNN Brasil",
 "t": "Alcolumbre sinaliza votação da PEC do fim da reeleição ainda nesta semana",
 "l": "https://www.cnnbrasil.com.br/politica/alcolumbre-sinaliza-votacao-da-pec-do-fim-da-reeleicao-ainda-nesta-semana/"
-}
-]
-},
-{
-"id": 1092,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "Governo estima que rombo no BRB chega a quase R$ 30 bilhões",
-"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-estima-que-rombo-no-brb-chega-a-quase-r-30-bilhoes/",
-"sub": "Estimativa de rombo de R$ 30 bi no BRB sinaliza risco fiscal e necessidade de aporte da União.",
-"hora": "15/12 18:49",
-"p": 1797371341,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Master: 920 prêmios de loteria podem ter ocultado movimentação de dinheiro",
-"l": "https://www.metropoles.com/colunas/grande-angular/master-920-premios-de-loteria-podem-ter-ocultado-movimentacao-de-dinheiro"
-},
-{
-"f": "O Globo",
-"t": "Fux e Toffoli dão recados sobre credibilidade do STF em meio ao desgaste com caso Master",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/15/fux-e-toffoli-dao-recados-sobre-credibilidade-do-stf-em-meio-ao-desgaste-com-caso-master.ghtml"
-},
-{
-"f": "PlatôBR",
-"t": "Damares quer mais do que a devolução do dinheiro no caso BRB",
-"l": "https://platobr.com.br/damares-quer-mais-do-que-a-devolucao-do-dinheiro-no-caso-brb"
-},
-{
-"f": "Metrópoles",
-"t": "Master/BRB: PF cita suposta contrapartida a empresários laranjas de Vorcaro",
-"l": "https://www.metropoles.com/colunas/grande-angular/master-brb-pf-cita-suposta-contrapartida-a-empresarios-laranjas-de-vorcaro"
-},
-{
-"f": "Valor",
-"t": "Fachin ouve PGR sobre pedido de investigação que pode atingir Mendonça",
-"l": "https://valor.globo.com/politica/noticia/2026/12/15/fachin-da-andamento-a-pedido-de-investigacao-de-instituto-ligado-a-andre-mendonca.ghtml"
-},
-{
-"f": "Folha",
-"t": "Fazenda acerta ao barrar federalização do BRB",
-"l": "https://www1.folha.uol.com.br/opiniao/2026/12/fazenda-acerta-ao-barrar-federalizacao-do-brb.shtml"
-},
-{
-"f": "UOL",
-"t": "Líder do PT na Câmara pede afastamento de Mendonça no caso Master",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/lider-do-pt-pede-afastamento-de-mendonca-do-caso-banco-master.ghtm"
-},
-{
-"f": "PlatôBR",
-"t": "R$ 30 bilhões: preço para salvar o BRB pagaria 300 hospitais ou 3 mil escolas",
-"l": "https://platobr.com.br/r-30-bilhoes-preco-para-salvar-o-brb-pagaria-300-hospitais-ou-3-mil-escolas"
-},
-{
-"f": "PlatôBR",
-"t": "Da inteligência artificial à Fórmula 1: as peculiaridades de Paulo Henrique Costa no BRB",
-"l": "https://platobr.com.br/da-inteligencia-artificial-a-formula-1-as-peculiaridades-de-paulo-henrique-costa-no-brb"
-},
-{
-"f": "G1",
-"t": "Mensagens de ex-presidente do BRB e Vorcaro apontam envolvimento de Ibaneis em transações com o Master",
-"l": "https://g1.globo.com/politica/noticia/2026/12/16/mensagens-de-ex-presidente-do-brb-e-vorcaro-apontam-envolvimento-de-ibaneis-em-transacoes-com-o-master.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Entenda a investigação da PF sobre a relação de Vorcaro com ex-governador do DF e presidente do União",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/16/entenda-a-investigacao-da-pf-sobre-a-relacao-de-vorcaro-com-ex-governador-do-df-e-presidente-do-uniao.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Mensagens, voos e 'encomendas': as provas citadas pela PF sobre atuação de Ibaneis no negócio entre Master e BRB",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/16/mensagens-voos-e-encomendas-as-provas-citadas-pela-pf-sobre-atuacao-de-ibaneis-no-negocio-entre-master-e-brb.ghtml"
-},
-{
-"f": "O Globo",
-"t": "STF entrará em recesso com desgaste entre ministros e acirramento da crise envolvendo o caso Master",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/16/stf-entrara-em-recesso-com-desgaste-entre-ministros-e-acirramento-da-crise-envolvendo-o-caso-master.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Prazo da vista de Dino termina hoje e caso Master pode avançar no STF",
-"l": "https://www.cnnbrasil.com.br/politica/prazo-da-vista-de-dino-termina-hoje-e-caso-master-pode-avancar-no-stf/"
-},
-{
-"f": "Metrópoles",
-"t": "Master: prazo para Dino devolver processo sobre Moraes vence nesta quarta",
-"l": "https://www.metropoles.com/colunas/manoela-alcantara/master-prazo-para-dino-devolver-processo-sobre-moraes-vence-nesta-quarta"
 }
 ]
 }
