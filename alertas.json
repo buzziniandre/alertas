@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 18:18",
+"atualizado": "17/12 18:29",
 "alertas": [
+{
+"id": 1400,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Aguinaldo Ribeiro é dado como certo no MDIC após acordo do governo com PP para socorrer BRB",
+"link": "https://www.estadao.com.br/economia/aguinaldo-ribeiro-e-dado-como-certo-no-mdic-apos-acordo-do-governo-com-pp-para-socorrer-brb/",
+"sub": "Nomeação de Aguinaldo Ribeiro para o MDIC consolida acordo político com PP e estabiliza base governista.",
+"hora": "17/12 18:17",
+"p": 1797542276,
+"outros": []
+},
 {
 "id": 1398,
 "nota": 8,
@@ -60,6 +71,17 @@
 "sub": "Decisão do STF cria impacto fiscal relevante e recorrente ao elevar teto de aposentadorias de magistrados estaduais.",
 "hora": "17/12 17:00",
 "p": 1797537600,
+"outros": []
+},
+{
+"id": 1399,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Petróleo fecha em alta de 4% com novos ataques no Golfo Pérsico; Brent encosta em US$ 90",
+"link": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/17/petroleo-fecha-em-alta-de-mais-de-3-com-novos-ataques-no-golfo-persico.htm",
+"sub": "Os contratos futuros do petróleo fecharam em alta nesta quinta-feira, 17, estendendo os ganhos da sessão passando, com o Brent se aproximando novamente dos US$ 90 o barril. Investidores monitoram a intensificação dos ataques a navios-tanque no Estreito de Ormuz e em outras partes do Golfo Pérsico.",
+"hora": "17/12 16:52",
+"p": 1797537120,
 "outros": []
 },
 {
@@ -380,7 +402,13 @@
 "sub": "Manchete atualizada (antes: “Orçamento 2027: comissão aprova texto-base com R$ 68,7 bilhões em emendas”). Proposta reserva R$ 68,7 bilhões para emendas e R$ 24,2 bilhões extras para promessas do petista. Também prevê revisão de benefícios",
 "hora": "17/12 15:21",
 "p": 1797531676,
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "Lula terá de lutar para reduzir emendas parlamentares, diz Zarattini",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-tera-de-lutar-para-reduzir-emendas-parlamentares-diz-zarattini"
+}
+]
 },
 {
 "id": 1366,
@@ -484,6 +512,11 @@
 "f": "G1",
 "t": "'Vamos lutar até o fim por esse mandato', diz Deltan Dallagnol após diplomação no Paraná",
 "l": "https://g1.globo.com/pr/parana/noticia/2026/12/17/vamos-lutar-ate-o-fim-por-esse-mandato-diz-deltan-dallagnol-apos-diplomacao-no-parana.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Gleisi critica Deltan após TSE formar maioria para declará-lo inelegível: 'Estelionato eleitoral'",
+"l": "https://oglobo.globo.com/blogs/sonar-a-escuta-das-redes/post/2026/12/gleisi-critica-deltan-apos-tse-formar-maioria-para-declara-lo-inelegivel-estelionato-eleitoral.ghtml"
 },
 {
 "f": "G1",
