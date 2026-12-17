@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 21:41",
+"atualizado": "16/12 21:47",
 "alertas": [
+{
+"id": 1232,
+"nota": 7,
+"fonte": "PlatôBR",
+"titulo": "Celina recua no STF e aposta em negociação com Fazenda para socorrer BRB",
+"link": "https://platobr.com.br/celina-suspende-ofensiva-judicial-enquanto-negocia-socorro-ao-brb",
+"sub": "A governadora Celina Leão (PP) determinou, na noite desta quarta-feira, 16, que a Procuradoria-Geral do Distrito Federal (PGDF) suspenda qualquer iniciativa judicial relacionada ao BRB enquanto estiverem em curso as negociações para encontrar uma saída para a crise do banco. As conversas com o gover",
+"hora": "16/12 21:46",
+"p": 1797468360,
+"outros": []
+},
 {
 "id": 1231,
 "nota": 8,
@@ -10,7 +21,13 @@
 "sub": "Aprovação de jabutis fiscais de R$ 1,54 bi no Senado pressiona o ajuste fiscal e o risco país.",
 "hora": "16/12 21:40",
 "p": 1797468056,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Senado aprova projeto que concede benefícios fiscais à reciclagem com ‘jabutis’ sobre companhia aéreas e Copa do Mundo Feminina",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/senado-aprova-projeto-que-concede-beneficios-fiscais-a-reciclagem-com-jabutis-sobre-companhia-aereas-e-copa-do-mundo-feminina.ghtml"
+}
+]
 },
 {
 "id": 1230,
@@ -18,9 +35,9 @@
 "fonte": "Metrópoles",
 "titulo": "Congresso livra Rouanet e incentivos ao esporte de corte do ajuste fiscal",
 "link": "https://www.metropoles.com/brasil/congresso-livra-rouanet-e-incentivos-ao-esporte-de-corte-do-ajuste-fiscal",
-"sub": "Congresso blinda incentivos fiscais de cortes, reduzindo a eficácia do ajuste fiscal proposto pelo governo.",
+"sub": "Texto também poupa audiovisual do corte de 20% em benefícios tributários. Governo deixará de arrecadar R$ 1,04 bilhão. Proposta vai à sanção",
 "hora": "16/12 21:38",
-"p": 1797467922,
+"p": 1797467894,
 "outros": []
 },
 {
@@ -32,7 +49,13 @@
 "sub": "O Senado Federal aprovou nesta quarta-feira (16) a medida provisória (MP) que cria o programa Desenrola Brasil 3.0, voltado à renegociação de dívidas de consumidores inadimplentes. O texto também prevê a prorrogação por cinco anos do programa Gás do Povo, que garante o acesso gratuito ao gás de cozi",
 "hora": "16/12 21:36",
 "p": 1797467770,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Senado aprova texto-base do Desenrola 3.0 com mudanças; MP volta à Câmara",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/16/senado-desenrola-30-limpa-nome-pessoas-fisicas-meis.ghtm"
+}
+]
 },
 {
 "id": 1228,
