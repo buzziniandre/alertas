@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 20:23",
+"atualizado": "17/12 20:28",
 "alertas": [
+{
+"id": 1411,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Simone Tebet fora do ministério do Lula 4",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/simone-tebet-fora-do-ministerio-do-lula-4.ghtml",
+"sub": "Salvo uma mudança de última hora, Simone Tebet caminha para não ocupar qualquer ministério em 2027. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "17/12 20:17",
+"p": 1797549444,
+"outros": []
+},
 {
 "id": 1410,
 "nota": 8,
@@ -48,6 +59,11 @@
 "f": "SBT News",
 "t": "Congresso derruba vetos de Lula a reajustes de servidores do Judiciário",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/congresso-derruba-vetos-de-lula-a-reajustes-de-servidores-do-judiciario"
+},
+{
+"f": "CBN",
+"t": "Congresso derruba vetos e aprova aumento de salários do Judiciário e Senado",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/17/congresso-derruba-vetos-e-aprova-aumento-de-salarios-do-judiciario-e-senado.ghtml"
 }
 ]
 },
