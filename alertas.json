@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 10:33",
+"atualizado": "17/12 10:38",
 "alertas": [
 {
 "id": 1292,
@@ -174,7 +174,18 @@
 "sub": "O relator do Orçamento de 2027 no Congresso Nacional, senador Eduardo Braga (MDB-AM), apresentou o relatório final da peça orçamentária com R$ 68,9 bilhões em emendas parlamentares para o ano que vem.",
 "hora": "17/12 09:25",
 "p": 1797510300,
-"outros": []
+"outros": [
+{
+"f": "G1",
+"t": "Relator do Orçamento propõe recorde de R$ 68,7 bilhões emendas parlamentares",
+"l": "https://g1.globo.com/politica/noticia/2026/12/17/relator-do-orcamento-propoe-recorde-de-r-687-bilhoes-emendas-parlamentares.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Orçamento de 2027 prevê R$ 68,7 bilhões em emendas e mínimo de R$ 1.743",
+"l": "https://www.metropoles.com/brasil/orcamento-de-2027-preve-r-687-bilhoes-em-emendas-e-minimo-de-r-1-743"
+}
+]
 },
 {
 "id": 1281,
@@ -612,7 +623,7 @@
 },
 {
 "f": "Poder360",
-"t": "OMC abre painel para julgar tarifaço dos EUA contra o Brasil",
+"t": "OMC vai avaliar o tarifaço dos EUA contra o Brasil",
 "l": "https://www.poder360.com.br/poder-governo/omc-abre-painel-para-julgar-tarifaco-dos-eua-contra-o-brasil/"
 }
 ]
@@ -4614,23 +4625,6 @@
 "hora": "15/12 10:42",
 "p": 1797342175,
 "outros": []
-},
-{
-"id": 1013,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Felipe Salto será formalizado assessor da Fazenda na transição, cargo no Tesouro segue indefinido, dizem fontes",
-"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/15/felipe-salto-sera-formalizado-assessor-da-fazenda-na-transicao-cargo-no-tesouro-segue-indefinido-dizem-fontes.htm",
-"sub": "Por Bernardo Caram",
-"hora": "15/12 10:31",
-"p": 1797341492,
-"outros": [
-{
-"f": "Folha",
-"t": "Plano de tolerância zero com infiéis é desafio para Lula",
-"l": "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/plano-de-tolerancia-zero-com-infieis-e-desafio-para-lula.shtml"
-}
-]
 }
 ]
 }
