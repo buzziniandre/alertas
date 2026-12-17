@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 12:56",
+"atualizado": "17/12 12:58",
 "alertas": [
+{
+"id": 1327,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula avalia colocar comandante do Exército no GSI",
+"link": "https://www.cnnbrasil.com.br/blogs/gustavo-uribe/politica/lula-avalia-colocar-comandante-do-exercito-no-gsi/",
+"sub": "Lula avalia comandante do Exército no GSI, definindo desenho institucional relevante.",
+"hora": "17/12 12:58",
+"p": 1797523128,
+"outros": []
+},
 {
 "id": 1326,
 "nota": 7,
@@ -109,7 +120,18 @@
 "sub": "Lula confirma Padilha na Saúde no próximo mandato, definindo mais um nome da Esplanada.",
 "hora": "17/12 12:33",
 "p": 1797521599,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Lula confirma permanência de Padilha na Saúde e diz que Esplanada está '99% pronta'",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/17/lula-confirma-permanencia-de-padilha-na-saude-e-diz-que-esplanada-esta-99-pronta.htm"
+},
+{
+"f": "Folha",
+"t": "Lula anuncia permanência de Padilha na Saúde e diz que equipe está 99% decidida",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-anuncia-permanencia-de-padilha-na-saude-e-diz-que-equipe-esta-99-decidida.shtml"
+}
+]
 },
 {
 "id": 1316,
