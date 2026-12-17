@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 13:42",
+"atualizado": "17/12 13:47",
 "alertas": [
 {
 "id": 1346,
@@ -10,6 +10,17 @@
 "sub": "Presidente do Banco Central diz que crescimento de despesas obrigatórias dificulta trabalho da equipe econômica e cobra debate sobre escolhas orçamentárias",
 "hora": "17/12 13:37",
 "p": 1797525424,
+"outros": []
+},
+{
+"id": 1347,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Orçamento 2027: Congresso prevê R$ 4,9 bilhões das big techs para investimentos, saúde e segurança",
+"link": "https://www.estadao.com.br/economia/orcamento-2027-congresso-preve-r-49-bilhoes-das-big-techs-para-investimentos-saude-e-seguranca/",
+"sub": "Congresso prevê R$ 4,9 bi de arrecadação de big techs no Orçamento de 2027, impactando a meta fiscal.",
+"hora": "17/12 13:36",
+"p": 1797525418,
 "outros": []
 },
 {
