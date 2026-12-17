@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 12:26",
+"atualizado": "17/12 12:28",
 "alertas": [
+{
+"id": 1316,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "DF e Fazenda chegam a consenso sobre rombo do BRB e propõem acordo ao STF",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/df-e-fazenda-chegam-a-consenso-sobre-rombo-do-brb-e-propoem-acordo-ao-stf/",
+"sub": "DF e Fazenda chegam a consenso e propõem acordo ao STF sobre rombo do BRB.",
+"hora": "17/12 12:28",
+"p": 1797521321,
+"outros": []
+},
 {
 "id": 1315,
 "nota": 8,
@@ -21,7 +32,23 @@
 "sub": "O ministro da Saúde, Alexandre Padilha (PT). Rafael Nascimento/MS O presidente Luiz Inácio Lula da Silva (PT) anunciou nesta quinta-feira (17) que o atual ministro da Saúde, Alexandre Padilha, permanece no cargo no próximo mandato, a partir de janeiro de 2027. O anúncio ocorreu durante a Cerimônia d",
 "hora": "17/12 12:25",
 "p": 1797521112,
-"outros": []
+"outros": [
+{
+"f": "G1",
+"t": "Quem é Alexandre Padilha, ministro da Saúde que permanecerá no cargo no próximo mandato",
+"l": "https://g1.globo.com/politica/noticia/2026/12/17/quem-e-alexandre-padilha-ministro-da-saude-que-permanecera-no-cargo-no-proximo-mandato.ghtml"
+},
+{
+"f": "Veja",
+"t": "Lula confirma permanência de Alexandre Padilha como ministro da Saúde",
+"l": "https://veja.abril.com.br/politica/lula-confirma-permanencia-de-alexandre-padilha-como-ministro-da-saude/"
+},
+{
+"f": "Metrópoles",
+"t": "Lula confirma permanência de Padilha no Ministério da Saúde",
+"l": "https://www.metropoles.com/brasil/lula-confirma-permanencia-de-padilha-no-ministerio-da-saude"
+}
+]
 },
 {
 "id": 1312,
@@ -37,6 +64,11 @@
 "f": "UOL",
 "t": "Durigan estima impacto de R$ 100 bi por ano com reajuste do Simples",
 "l": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/17/durigan-estima-impacto-de-r-100-bi-por-ano-com-reajuste-do-simples.htm"
+},
+{
+"f": "Folha",
+"t": "Sem subsídio a combustíveis, contas do governo ficariam no azul, diz Durigan",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/sem-subsidio-a-combustiveis-contas-do-governo-ficariam-no-azul-diz-durigan.shtml"
 },
 {
 "f": "G1",
@@ -184,6 +216,11 @@
 "f": "Metrópoles",
 "t": "Galípolo: solução para o BRB deve preservar recursos de clientes e credores",
 "l": "https://www.metropoles.com/brasil/galipolo-solucao-para-brb-deve-preservar-recursos-de-clientes-e-credores"
+},
+{
+"f": "Poder360",
+"t": "Solução visa a preservar clientes e credores, diz Galípolo sobre BRB",
+"l": "https://www.poder360.com.br/poder-economia/solucao-visa-a-preservar-clientes-e-credores-diz-galipolo-sobre-brb/"
 }
 ]
 },
