@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 21:05",
+"atualizado": "16/12 21:25",
 "alertas": [
 {
 "id": 1224,
@@ -53,6 +53,11 @@
 "f": "Metrópoles",
 "t": "Celina determina à PGDF suspensão de pedidos no STF sobre BRB",
 "l": "https://www.metropoles.com/colunas/grande-angular/celina-determina-a-pgdf-suspensao-de-pedidos-no-stf-sobre-brb"
+},
+{
+"f": "O Globo",
+"t": "DF pede ao STF que suspenda ação contra a União sobre socorro ao BRB e cita negociação de acordo",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/df-pede-ao-stf-que-suspenda-acao-contra-a-uniao-sobre-socorro-ao-brb-e-cita-negociacao-de-acordo.ghtml"
 }
 ]
 },
@@ -125,6 +130,11 @@
 "f": "Poder360",
 "t": "Parecer do marco da IA mantém pagamento por direitos autorais",
 "l": "https://www.poder360.com.br/poder-congresso/parecer-do-marco-da-ia-mantem-pagamento-por-direitos-autorais/"
+},
+{
+"f": "Poder360",
+"t": "Leia a íntegra do PL que regulamenta a IA",
+"l": "https://www.poder360.com.br/poder-integras/leia-a-integra-do-pl-que-regulamenta-a-ia/"
 }
 ]
 },
@@ -399,6 +409,11 @@
 "f": "CBN",
 "t": "Senado aprova projeto de regulação econômica das big tech",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-de-regulacao-economica-das-big-tech.ghtml"
+},
+{
+"f": "Veja",
+"t": "Regulação econômica das big techs é aprovada e segue para sanção",
+"l": "https://veja.abril.com.br/politica/regulamentacao-economica-das-big-techs-e-aprovada-e-segue-para-sancao/"
 }
 ]
 },
@@ -452,6 +467,11 @@
 "f": "O Globo",
 "t": "Empresas de tecnologia lamentam aprovação de lei de mercados digitais; organizações civis celebram",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/16/empresas-de-tecnologia-lamentam-aprovacao-de-lei-de-mercados-digitais-organizacoes-civis-celebram.ghtml"
+},
+{
+"f": "SBT News",
+"t": "Senado aprova PL que regula concorrência das big techs",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/senado-aprova-pl-que-regula-concorrencia-das-big-techs"
 }
 ]
 },
@@ -610,14 +630,19 @@
 "p": 1797447377,
 "outros": [
 {
-"f": "O Globo",
-"t": "Convidado para o MEC, Rafael Fonteles é diplomado governador do Piauí",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/16/convidado-para-o-mec-rafael-fonteles-e-diplomado-governador-do-piaui.ghtml"
-},
-{
 "f": "Estadão",
 "t": "Arma-se um tipo de situação que Lula nunca enfrentou",
 "l": "https://www.estadao.com.br/politica/william-waack/arma-se-um-tipo-de-situacao-que-lula-nunca-enfrentou/"
+},
+{
+"f": "UOL",
+"t": "Nome de Lula para o MEC, Rafael Fonteles é diplomado governador do Piauí",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/nome-de-lula-para-o-mec-rafael-fonteles-e-diplomado-governador-do-piaui.ghtm"
+},
+{
+"f": "O Globo",
+"t": "Convidado para o MEC, Fonteles é diplomado governador e promete colocar povo do Piauí em 'primeiro lugar sempre'",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/16/convidado-para-o-mec-rafael-fonteles-e-diplomado-governador-do-piaui.ghtml"
 }
 ]
 },
@@ -4273,17 +4298,6 @@
 "sub": "Reunião de alto nível na Fazenda com Galípolo e FGC sinaliza busca por solução sistêmica para o BRB.",
 "hora": "14/12 21:31",
 "p": 1797294675,
-"outros": []
-},
-{
-"id": 968,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Orçamento 2027: Governo propõe reduzir verbas de Pé-de-Meia, Farmácia Popular e custeio após PEC",
-"link": "https://www.estadao.com.br/economia/orcamento-2027-governo-propoe-reduzir-verbas-de-pe-de-meia-farmacia-popular-e-custeio-apos-pec/",
-"sub": "Governo propõe cortes em programas sociais para viabilizar Orçamento 2027, sinalizando esforço fiscal concreto.",
-"hora": "14/12 21:15",
-"p": 1797293710,
 "outros": []
 }
 ]
