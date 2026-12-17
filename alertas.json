@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 20:08",
+"atualizado": "17/12 20:10",
 "alertas": [
+{
+"id": 1409,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Cleitinho anuncia que vai decretar de calamidade financeira em MG",
+"link": "https://www.metropoles.com/minas-gerais/cleitinho-anuncia-que-vai-decretar-de-calamidade-financeira-em-mg",
+"sub": "Decreto de calamidade financeira em MG sinaliza risco fiscal estadual com potencial impacto na dívida com a União.",
+"hora": "17/12 20:10",
+"p": 1797549044,
+"outros": []
+},
 {
 "id": 1408,
 "nota": 8,
@@ -13,7 +24,7 @@
 "outros": [
 {
 "f": "Metrópoles",
-"t": "Derrubada teve apoio do governo. Reajustes vão até 2029, e estimativas de impacto em 2027 somam R$ 2,2 bilhões",
+"t": "Congresso derruba vetos e libera reajustes no Judiciário, MPU, Senado e TCU",
 "l": "https://www.metropoles.com/brasil/congresso-derruba-vetos-e-libera-reajustes-no-judiciario-mpu-senado-e-tcu"
 }
 ]
@@ -1580,6 +1591,11 @@
 "f": "Folha",
 "t": "Ampliação do Simples pode ter impacto de R$ 100 bi a partir de 2029, diz Durigan",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/ampliacao-do-simples-pode-ter-impacto-de-r-100-bi-a-partir-de-2029-diz-durigan.shtml"
+},
+{
+"f": "SBT News",
+"t": "Apesar de críticas da Fazenda, relator mantém aumento do teto do Simples",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/apesar-de-criticas-da-fazenda-relator-mantem-aumento-do-teto-do-simples"
 }
 ]
 },
