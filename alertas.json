@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 09:16",
+"atualizado": "17/12 09:18",
 "alertas": [
 {
 "id": 1281,
@@ -10,6 +10,17 @@
 "sub": "Manchete atualizada (antes: “BC reduz projeção de PIB de 2026 a 1,7% e de 2027 a 0,7%”). O Banco Central reduziu a projeção para o crescimento do Produto Interno Bruto (PIB) deste ano de 1,8% para 1,7% nesta quinta-feira. A revisão consta do Relatório de Política Monetária (RPM). Para 2027, a estima",
 "hora": "17/12 09:16",
 "p": 1797509800,
+"outros": []
+},
+{
+"id": 1282,
+"nota": 7,
+"fonte": "G1",
+"titulo": "De olho em 2030, Marcos Pereira tende a recusar convite de Lula para assumir ministério",
+"link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/17/marcos-pereira-republicanos-lula-ministerio.ghtml",
+"sub": "Marcos Pereira, presidente do Republicanos Agência da Câmara dos Deputados O presidente do Republicanos, Marcos Pereira, tende a recusar o convite feito pelo presidente Lula para integrar o governo. A decisão, segundo ele explicou ao blog nesta quinta-feira (17), passa por um cálculo político e elei",
+"hora": "17/12 09:14",
+"p": 1797509681,
 "outros": []
 },
 {
