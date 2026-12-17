@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 23:22",
+"atualizado": "16/12 23:37",
 "alertas": [
+{
+"id": 1244,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Senado aprova projeto que permite a produtores rurais adiar pagamento de impostos da reforma tributária",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/16/senado-aprova-projeto-que-permite-a-produtores-rurais-adiar-pagamento-de-impostos-da-reforma-tributaria.ghtml",
+"sub": "O Senado aprovou nesta quarta-feira um projeto de lei complementar que permite que produtores rurais adiem o pagamento do IBS (Imposto sobre Bens e Serviços) e da CBS (Contribuição sobre Bens e Serviços), criados pela reforma tributária, sobre a venda de sua produção. O texto segue para a Câmara dos",
+"hora": "16/12 23:28",
+"p": 1797474492,
+"outros": []
+},
 {
 "id": 1243,
 "nota": 7,
@@ -42,6 +53,11 @@
 "f": "Poder360",
 "t": "Câmara aprova projeto que muda regras de custeio das baterias",
 "l": "https://www.poder360.com.br/poder-congresso/camara-aprova-projeto-que-muda-regras-de-custeio-das-baterias/"
+},
+{
+"f": "Folha",
+"t": "Câmara aprova divisão de custo de baterias na conta de luz, mas exclui compensação maior por cortes na geração",
+"l": "https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/camara-aprova-divisao-de-custo-de-baterias-na-conta-de-luz-mas-exclui-compensacao-maior-por-cortes-na-geracao.shtml"
 }
 ]
 },
@@ -114,6 +130,11 @@
 "f": "Metrópoles",
 "t": "GDF pede a Fux suspensão de processo contra União no caso do BRB",
 "l": "https://www.metropoles.com/colunas/grande-angular/gdf-pede-a-fux-suspensao-de-processo-contra-uniao-no-caso-do-brb"
+},
+{
+"f": "Metrópoles",
+"t": "Dino devolve processo sobre Moraes no caso Master ao plenário do STF",
+"l": "https://www.metropoles.com/brasil/dino-devolve-processo-sobre-moraes-no-caso-master-ao-plenario-do-stf"
 }
 ]
 },
@@ -441,6 +462,11 @@
 "f": "Valor",
 "t": "Relator de projeto que regulamenta IA protocola parecer",
 "l": "https://valor.globo.com/politica/noticia/2026/12/16/relator-de-projeto-que-regulamenta-ia-protocola-parecer.ghtml"
+},
+{
+"f": "Folha",
+"t": "Câmara aprova marco legal da IA, com remuneração para jornalismo e práticas vedadas",
+"l": "https://c-level.folha.uol.com.br/ia/2026/12/relator-de-marco-legal-da-ia-na-camara-mantem-remuneracao-por-uso-de-conteudo-jornalistico-e-autoral.shtml"
 }
 ]
 },
