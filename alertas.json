@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 12:58",
+"atualizado": "17/12 13:01",
 "alertas": [
 {
 "id": 1327,
@@ -10,6 +10,17 @@
 "sub": "Lula avalia comandante do Exército no GSI, definindo desenho institucional relevante.",
 "hora": "17/12 12:58",
 "p": 1797523128,
+"outros": []
+},
+{
+"id": 1329,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Banco Central vê risco em projeto que protege contas de políticos",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/banco-central-ve-risco-em-projeto-que-protege-contas-de-politicos",
+"sub": "Galípolo diz que projeto pode gerar “duplo comando” entre legislação brasileira e normas internacionais de combate à lavagem de dinheiro; texto vai para sanção",
+"hora": "17/12 12:57",
+"p": 1797523056,
 "outros": []
 },
 {
@@ -76,6 +87,17 @@
 "sub": "O líder do PT na Câmara, Pedro Uczai (SC) , apresentou nesta quinta-feira (17) uma proposta para taxar grandes rendas, como forma de compensar a perda de arrecadação pelo aumento do teto do Simples Nacional . A mudança no regime tributário está para ser votada na Casa, mas travou diante da falta de",
 "hora": "17/12 12:45",
 "p": 1797522300,
+"outros": []
+},
+{
+"id": 1328,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Durigan critica subsídio a combustíveis e diz que Trabuco poderá ter grau de investimento no País",
+"link": "https://www.estadao.com.br/economia/durigan-critica-subsidio-a-combustiveis-e-diz-que-trabuco-podera-ter-grau-de-investimento-no-pais/",
+"sub": "Durigan critica subsídios a combustíveis e sinaliza grau de investimento caso o ajuste fiscal avance.",
+"hora": "17/12 12:44",
+"p": 1797522289,
 "outros": []
 },
 {
@@ -4929,17 +4951,6 @@
 "l": "https://noticias.uol.com.br/colunas/marcela-mattos/2026/12/15/projeto-que-pode-aumentar-fundo-partidario-e-pleito-do-tse-diz-autor.htm"
 }
 ]
-},
-{
-"id": 1031,
-"nota": 8,
-"fonte": "CBN",
-"titulo": "Cúpula econômica e governo do DF se reúnem para discutir crise no BRB",
-"link": "https://cbn.globo.com/politica/noticia/2026/12/15/cupula-economica-e-governo-do-df-se-reunem-para-discutir-crise-no-brb.ghtml",
-"sub": "A governadora do Distrito Federal, Celina Leão (PP) e o ministro da Fazenda, Dario Durigan, se reuniram nesta terça-feira (15) em Brasília para discutir alternativas para solucionar a crise financeira do Banco de Brasília. O encontro aconteceu no Ministério da Fazenda, contou com a participação do p",
-"hora": "15/12 12:54",
-"p": 1797350043,
-"outros": []
 }
 ]
 }
