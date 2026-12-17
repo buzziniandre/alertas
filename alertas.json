@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 16:51",
+"atualizado": "17/12 16:57",
 "alertas": [
 {
 "id": 1392,
@@ -5284,83 +5284,6 @@
 "hora": "15/12 17:01",
 "p": 1797364860,
 "outros": []
-},
-{
-"id": 1073,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Escala 5x2 começa amanhã (16) com aval da maioria do STF; veja o que muda",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/escala-5x2-comeca-amanha-16-com-aval-da-maioria-do-stf-veja-o-que-muda",
-"sub": "Primeira etapa garante duas folgas semanais e reduz jornada máxima para 42 horas, sem corte de salário; limite cairá para 40 horas em dezembro de 2027",
-"hora": "15/12 16:55",
-"p": 1797364555,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Escala 5x2 passa a valer a partir desta quarta-feira (16). Entenda mudanças",
-"l": "https://www.metropoles.com/brasil/escala-5x2-passa-a-valer-a-partir-desta-quarta-feira-16-entenda-mudancas"
-},
-{
-"f": "UOL",
-"t": "Escala 5x2 começa nesta quarta (16) para todos os trabalhadores após confirmação do STF",
-"l": "https://tnonline.uol.com.br/noticias/cotidiano/escala-5x2-comeca-nesta-quarta-16-para-todos-os-trabalhadores-apos-confirmacao-do-stf-1182465"
-},
-{
-"f": "CNN Brasil",
-"t": "5x2 entra em vigor com dúvidas e insegurança jurídica, diz CNI",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/5x2-entra-em-vigor-com-duvidas-e-inseguranca-juridica-diz-cni/"
-},
-{
-"f": "Estadão",
-"t": "Escala 5x2 começa no Brasil com desafios jurídicos, falta de mão de obra e aumento de custos",
-"l": "https://www.estadao.com.br/economia/escala-5x2-comeca-no-brasil-com-desafios-juridicos-falta-de-mao-de-obra-e-aumento-de-custos/"
-},
-{
-"f": "Metrópoles",
-"t": "5x2: após maioria no STF, Fux diverge e vota para adiar início da escala",
-"l": "https://www.metropoles.com/colunas/manoela-alcantara/5x2-apos-maioria-no-stf-fux-diverge-e-vota-para-adiar-inicio-da-escala"
-},
-{
-"f": "Metrópoles",
-"t": "STF tem placar de 8 a 1 a favor do início da escala 5x2 nesta quarta-feira",
-"l": "https://www.metropoles.com/colunas/manoela-alcantara/stf-tem-placar-de-8-a-1-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira"
-},
-{
-"f": "Valor",
-"t": "STF: Fachin e Fux divergem e Nunes Marques acompanha a maioria sobre fim da escala 6x1",
-"l": "https://valor.globo.com/legislacao/noticia/2026/12/15/stf-fachin-e-fux-divergem-e-nunes-marques-acompanha-a-maioria-sobre-fim-da-escala-6x1.ghtml"
-},
-{
-"f": "O Globo",
-"t": "STF conclui julgamento e mantém fim da escala 6x1 a partir desta quarta-feira",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/stf-conclui-julgamento-e-mantem-fim-da-escala-6x1-a-partir-desta-quarta-feira.ghtml"
-},
-{
-"f": "Valor",
-"t": "Mendonça vota por adiamento, mas maioria no STF decide que fim da escala 6x1 começa a valer nesta quarta-feira",
-"l": "https://valor.globo.com/legislacao/noticia/2026/12/15/mendonca-vota-por-adiamento-mas-maioria-no-stf-decide-que-fim-da-escala-6x1-comeca-a-valer-nesta-quarta-feira.ghtml"
-},
-{
-"f": "SBT News",
-"t": "STF mantém início da 5x2 nesta quarta (16) por 8 votos a 2",
-"l": "https://sbtnews.sbt.com.br/noticia/brasil/stf-deve-concluir-julgamento-da-escala-5x2-nesta-terca"
-},
-{
-"f": "O Globo",
-"t": "Escala 5x2 começa a valer hoje: veja o que muda na jornada de trabalho e entenda as novas regras",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/escala-5x2-comeca-a-valer-hoje-veja-o-que-muda-na-jornada-de-trabalho-e-entenda-as-novas-regras.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Escala 5x2 entra em vigor: entenda ponto a ponto da decisão do STF sobre a nova jornada",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/escala-5x2-entra-em-vigor-entenda-ponto-a-ponto-da-decisao-do-stf-sobre-a-nova-jornada.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Escala 5x2: saiba o que muda a partir de hoje para empregadores de babás, cuidadores e domésticas",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/escala-5x2-saiba-o-que-muda-a-partir-de-hoje-para-empregadores-de-babas-cuidadores-e-domesticas.ghtml"
-}
-]
 }
 ]
 }
