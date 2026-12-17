@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 16:40",
+"atualizado": "17/12 16:49",
 "alertas": [
 {
 "id": 1391,
@@ -69,6 +69,11 @@
 "f": "Poder360",
 "t": "Lula elogia Múcio e diz que Forças Armadas voltaram à “normalidade”",
 "l": "https://www.poder360.com.br/poder-governo/lula-elogia-mucio-e-diz-que-forcas-armadas-voltaram-a-normalidade/"
+},
+{
+"f": "Folha",
+"t": "Lula elogia Múcio na Defesa e diz que ministro teve uma das missões mais complexas do governo",
+"l": "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/lula-elogia-mucio-na-defesa-e-diz-que-ministro-teve-uma-das-missoes-mais-complexas-do-governo.shtml"
 }
 ]
 },
@@ -202,7 +207,13 @@
 "sub": "Governadora Celina Leão (PP) anunciou nesta quinta-feira (17/12) que chegou a um acordo com o governo federal para salvar o BRB",
 "hora": "17/12 15:34",
 "p": 1797532456,
-"outros": []
+"outros": [
+{
+"f": "PlatôBR",
+"t": "Celina anuncia acordo para salvar o BRB e garante que banco continuará público",
+"l": "https://platobr.com.br/celina-anuncia-acordo-para-salvar-o-brb-e-garante-que-banco-continuara-publico"
+}
+]
 },
 {
 "id": 1372,
@@ -284,9 +295,19 @@
 "l": "https://www.poder360.com.br/poder-eleicoes-2026/dallagnol-e-diplomado-senador-mesmo-com-maioria-contra-no-tse/"
 },
 {
+"f": "O Globo",
+"t": "Em meio a disputa judicial, Deltan Dallagnol celebra diplomação para senador: 'Este mandato não é meu. É do povo'",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/17/em-meio-a-disputa-judicial-deltan-dallagnol-celebra-diplomacao-este-mandato-nao-e-meu-e-do-povo.ghtml"
+},
+{
 "f": "Metrópoles",
 "t": "Deltan é diplomado senador após TSE formar maioria para barrar candidatura",
 "l": "https://www.metropoles.com/brasil/deltan-dallagnol-e-diplomado-senador-em-meio-a-impasses-no-stf-e-tse"
+},
+{
+"f": "Veja",
+"t": "Ameaçado no STF, Deltan Dallagnol é diplomado e se ajoelha em cerimônia no TRE-PR",
+"l": "https://veja.abril.com.br/politica/ameacado-no-stf-deltan-dallagnol-e-diplomado-e-se-ajoelha-em-cerimonia-no-tre-pr/"
 }
 ]
 },
@@ -457,6 +478,16 @@
 "f": "CNN Brasil",
 "t": "Com cortes, agricultura terá mais recursos no Orçamento de 2027",
 "l": "https://www.cnnbrasil.com.br/agro/com-cortes-agricultura-tera-mais-recursos-no-orcamento-de-2027/"
+},
+{
+"f": "CBN",
+"t": "Comissão aprova orçamento com aumento para Bolsa Família e R$ 68 milhões em emendas",
+"l": "https://cbn.globo.com/economia/noticia/2026/12/17/comissao-aprova-orcamento-com-aumento-para-bolsa-familia-e-r-68-milhoes-em-emendas.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Orçamento tem recorde de R$ 69 bi em emendas e relator nega compensação",
+"l": "https://www.poder360.com.br/poder-congresso/orcamento-tem-recorde-de-r-69-bi-em-emendas-e-relator-nega-compensacao/"
 }
 ]
 },
@@ -480,7 +511,13 @@
 "sub": "Deputado aciona TCU e Fazenda contra aumento de verba do Sistema S retida pela Receita.",
 "hora": "17/12 14:42",
 "p": 1797529367,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Deputado diz que Lula poupou órgão do PT de corte no sistema S e aciona TCU",
+"l": "https://www.metropoles.com/colunas/ramiro-brites/deputado-diz-que-lula-poupou-orgao-do-pt-de-corte-no-sistema-s-e-aciona-tcu"
+}
+]
 },
 {
 "id": 1358,
@@ -5305,23 +5342,6 @@
 "f": "O Globo",
 "t": "Escala 5x2: saiba o que muda a partir de hoje para empregadores de babás, cuidadores e domésticas",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/16/escala-5x2-saiba-o-que-muda-a-partir-de-hoje-para-empregadores-de-babas-cuidadores-e-domesticas.ghtml"
-}
-]
-},
-{
-"id": 1072,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Os novos nomes cotados para a equipe de Trabuco para Fazenda",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/15/os-novos-nomes-cotados-para-a-equipe-de-trabuco-para-fazenda.ghtml",
-"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, ainda não concluiu a formação de sua equipe e avalia nomes para compor o primeiro escalão da pasta. Entre as possibilidades estão o atual ministro dos Transportes, George Santoro, o economista do FGV Ibre Bruno Borges e a permanência do atual secret",
-"hora": "15/12 16:39",
-"p": 1797363546,
-"outros": [
-{
-"f": "Estadão",
-"t": "O reverso da fortuna: Trabuco assume Fazenda com confiança do mercado abalada e risco fiscal elevado",
-"l": "https://www.estadao.com.br/economia/fabio-alves/o-reverso-da-fortuna-trabuco-assume-fazenda-com-confianca-do-mercado-abalada-e-risco-fiscal-elevado/"
 }
 ]
 }
