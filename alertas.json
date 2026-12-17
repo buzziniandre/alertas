@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 14:33",
+"atualizado": "17/12 14:40",
 "alertas": [
 {
 "id": 1353,
@@ -10,6 +10,17 @@
 "sub": "Em sua última conversa com jornalistas antes de deixar o Ministério da Fazenda, Dario Durigan defendeu a continuidade do ajuste fiscal no próximo governo, afirmou que novas medidas de contenção de despesas não estão descartadas e fez um balanço da gestão. \"Chego ao fim dessa jornada exausto, mas com",
 "hora": "17/12 14:31",
 "p": 1797528663,
+"outros": []
+},
+{
+"id": 1354,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Pix poderá ter impostos descontados automaticamente em 2027; entenda a mudança",
+"link": "https://tnonline.uol.com.br/noticias/cotidiano/pix-podera-ter-impostos-descontados-automaticamente-em-2027-entenda-a-mudanca-1183155",
+"sub": "Pix poderá passar por mudanças a partir de 2027 com a implementação gradual do split payment, sistema que permitirá o recolhimento automático de impostos em determinadas operações comerciais. A ferr...",
+"hora": "17/12 14:30",
+"p": 1797528608,
 "outros": []
 },
 {
