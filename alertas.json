@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 07:51",
+"atualizado": "17/12 07:53",
 "alertas": [
+{
+"id": 1266,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Senado aprova adiar cobrança de IBS e CBS sobre produtos do agro",
+"link": "https://www.poder360.com.br/poder-congresso/senado-aprova-adiar-cobranca-de-ibs-e-cbs-sobre-produtos-do-agro/",
+"sub": "Segundo a proposta, o diferimento não reduz a alíquota nem a base de cálculo dos tributos e não cria renúncia de receita",
+"hora": "17/12 07:51",
+"p": 1797504712,
+"outros": []
+},
 {
 "id": 1265,
 "nota": 8,
