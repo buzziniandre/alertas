@@ -1,6 +1,39 @@
 {
-"atualizado": "16/12 21:34",
+"atualizado": "16/12 21:38",
 "alertas": [
+{
+"id": 1230,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Congresso livra Rouanet e incentivos ao esporte de corte do ajuste fiscal",
+"link": "https://www.metropoles.com/brasil/congresso-livra-rouanet-e-incentivos-ao-esporte-de-corte-do-ajuste-fiscal",
+"sub": "Congresso blinda incentivos fiscais de cortes, reduzindo a eficácia do ajuste fiscal proposto pelo governo.",
+"hora": "16/12 21:38",
+"p": 1797467922,
+"outros": []
+},
+{
+"id": 1229,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Senado aprova MP do Desenrola 3.0; medida também prorroga Gás do Povo por cinco anos",
+"link": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-mp-do-desenrola-30-medida-tambem-prorroga-gas-do-povo-por-cinco-anos.ghtml",
+"sub": "O Senado Federal aprovou nesta quarta-feira (16) a medida provisória (MP) que cria o programa Desenrola Brasil 3.0, voltado à renegociação de dívidas de consumidores inadimplentes. O texto também prevê a prorrogação por cinco anos do programa Gás do Povo, que garante o acesso gratuito ao gás de cozi",
+"hora": "16/12 21:36",
+"p": 1797467770,
+"outros": []
+},
+{
+"id": 1228,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Congresso renova até 2030 linha subsidiada do BNDES para inovação com recursos do FAT",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-renova-ate-2030-linha-subsidiada-do-bndes-para-inovacao-com-recursos-do-fat.shtml",
+"sub": "O BNDES (Banco Nacional de Desenvolvimento Econômico e Social) ganhou mais quatro anos para oferecer linhas de financiamento com custo subsidiado para projetos de inovação tecnológica e digitalização vinculados à nova política industrial do governo Lula (PT), a NIB (Nova Indústria Brasil). Leia mais",
+"hora": "16/12 21:34",
+"p": 1797467640,
+"outros": []
+},
 {
 "id": 1226,
 "nota": 7,
@@ -183,6 +216,11 @@
 "f": "Poder360",
 "t": "Leia a íntegra do PL que regulamenta a IA",
 "l": "https://www.poder360.com.br/poder-integras/leia-a-integra-do-pl-que-regulamenta-a-ia/"
+},
+{
+"f": "Valor",
+"t": "Relator de projeto que regulamenta IA protocola parecer",
+"l": "https://valor.globo.com/politica/noticia/2026/12/16/relator-de-projeto-que-regulamenta-ia-protocola-parecer.ghtml"
 }
 ]
 },
