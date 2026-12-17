@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 14:31",
+"atualizado": "17/12 14:33",
 "alertas": [
+{
+"id": 1353,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Reajuste no Simples, BRB, déficit: o que Durigan falou em sua despedida",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/17/reajuste-no-simples-brb-deficit-o-que-durigan-falou-em-sua-despedida.htm",
+"sub": "Em sua última conversa com jornalistas antes de deixar o Ministério da Fazenda, Dario Durigan defendeu a continuidade do ajuste fiscal no próximo governo, afirmou que novas medidas de contenção de despesas não estão descartadas e fez um balanço da gestão. \"Chego ao fim dessa jornada exausto, mas com",
+"hora": "17/12 14:31",
+"p": 1797528663,
+"outros": []
+},
 {
 "id": 1352,
 "nota": 7,
