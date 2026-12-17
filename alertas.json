@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 17:58",
+"atualizado": "17/12 18:03",
 "alertas": [
 {
 "id": 1396,
@@ -173,6 +173,11 @@
 "f": "Valor",
 "t": "Conselho do FGTS aprova redução de juros e aumento dos limites em faixas do Minha Casa, Minha Vida",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/17/conselho-do-fgts-aprova-reducao-de-juros-e-aumento-dos-limites-em-faixas-do-minha-casa-minha-vida.ghtml"
+},
+{
+"f": "UOL",
+"t": "Conselho do FGTS reduz juros e amplia limites de financiamento do MCMV",
+"l": "https://economia.uol.com.br/noticias/reuters/2026/12/17/conselho-do-fgts-aprova-reducao-de-juros-e-ampliacao-de-limites-de-financiamento-do-mcmv.htm"
 },
 {
 "f": "CNN Brasil",
@@ -5149,93 +5154,6 @@
 "hora": "15/12 18:04",
 "p": 1797368688,
 "outros": []
-},
-{
-"id": 1084,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Brasil não assina texto final sobre G20 divulgado pela Casa Branca",
-"link": "https://www1.folha.uol.com.br/mundo/2026/12/sem-assinatura-do-brasil-casa-branca-divulga-texto-final-sobre-g20.shtml",
-"sub": "Manchete atualizada (antes: “Sem assinatura do Brasil, Casa Branca divulga texto final sobre G20”). A Casa Branca divulgou nesta terça-feira (15), ao fim da cúpula de líderes do G20 , em Doral, na Flórida, uma declaração final sem a assinatura do Brasil. O documento foi endossado pelos demais integr",
-"hora": "15/12 18:02",
-"p": 1797368539,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "No G20, Lula critica guerra no Irã e relata custos de R$ 86 bi ao Brasil",
-"l": "https://www.cnnbrasil.com.br/internacional/no-g20-lula-critica-guerra-no-ira-e-relata-custos-de-r-86-bi-ao-brasil/"
-},
-{
-"f": "CBN",
-"t": "Casa Branca divulga carta do G20 sem assinatura do Brasil",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/15/casa-branca-divulga-carta-do-g20-sem-assinatura-do-brasil.ghtml"
-},
-{
-"f": "SBT News",
-"t": "Brasil recusou declaração do G20 por omissão sobre clima, dizem fontes",
-"l": "https://sbtnews.sbt.com.br/noticia/mundo/brasil-recusou-declaracao-do-g20-por-omissao-sobre-clima-dizem-fontes"
-},
-{
-"f": "Folha",
-"t": "Lero-lero no G20",
-"l": "https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/lero-lero-no-g20.shtml"
-},
-{
-"f": "Veja",
-"t": "Brasil não assina declaração final do G20 divulgada pelos EUA de Donald Trump",
-"l": "https://veja.abril.com.br/mundo/brasil-nao-assina-declaracao-final-do-g20-divulgada-pelos-eua-de-donald-trump/"
-},
-{
-"f": "UOL",
-"t": "Brasil não assina declaração do G20 (comunicado)",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/15/brasil-nao-assina-declaracao-do-g20-comunicado.htm"
-},
-{
-"f": "G1",
-"t": "Brasil não assina declaração do G20 divulgada pelos EUA e diz que governo Trump omitiu temas",
-"l": "https://g1.globo.com/mundo/noticia/2026/12/15/brasil-nao-aparece-em-declaracao-do-g20.ghtml"
-},
-{
-"f": "Veja",
-"t": "Governo Lula explica por que não assinou declaração do G20 divulgada pelos EUA",
-"l": "https://veja.abril.com.br/mundo/governo-lula-explica-por-que-nao-assinou-declaracao-do-g20-divulgada-pelos-eua/"
-},
-{
-"f": "Valor",
-"t": "Itamaraty diz não reconhecer declaração do G20, porque esbarra 'em pontos com os quais não era possível concordar’",
-"l": "https://valor.globo.com/mundo/noticia/2026/12/15/itamaraty-diz-nao-reconhecer-declaracao-do-g20-pois-esbarra-em-pontos-com-os-quais-nao-era-possivel-concordar.ghtml"
-},
-{
-"f": "PlatôBR",
-"t": "Os motivos que levaram o Brasil a não assinar a declaração do G20",
-"l": "https://platobr.com.br/os-motivos-que-levaram-o-brasil-a-nao-assinar-a-declaracao-do-g20"
-},
-{
-"f": "UOL",
-"t": "Brasil não reconhece documento divulgado pela presidência do G20 como declaração dos líderes",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/15/brasil-nao-reconhece-documento-divulgado-pela-presidencia-do-g20-como-declaracao-dos-lideres.htm"
-},
-{
-"f": "Poder360",
-"t": "Brasil diz não reconhecer declaração final do G20 divulgada pelos EUA",
-"l": "https://www.poder360.com.br/poder-governo/brasil-diz-nao-reconhecer-declaracao-final-do-g20-divulgada-pelos-eua/"
-},
-{
-"f": "SBT News",
-"t": "Brasil critica condução do G20 pelos EUA e rejeita declaração final",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/brasil-critica-conducao-do-g20-pelos-eua-e-rejeita-declaracao-final"
-},
-{
-"f": "CBN",
-"t": "Brasil não assina a declaração do G20 pela Casa Branca",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/15/brasil-nao-assina-a-declaracao-do-g20-pela-casa-branca.ghtml"
-},
-{
-"f": "Poder360",
-"t": "África do Sul chama veto no G20 de ação punitiva de Trump",
-"l": "https://www.poder360.com.br/poder-internacional/africa-do-sul-chama-veto-no-g20-de-acao-punitiva-de-trump/"
-}
-]
 }
 ]
 }
