@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 00:06",
+"atualizado": "17/12 00:11",
 "alertas": [
+{
+"id": 1249,
+"nota": 8,
+"fonte": "PlatôBR",
+"titulo": "Cotado para Casa Civil, Camilo Santana vira 'estranho no ninho' dentro do PT",
+"link": "https://platobr.com.br/cotado-para-casa-civil-camilo-santana-vira-estranho-no-ninho-dentro-do-pt",
+"sub": "O senador Camilo Santana (PT-CE) é o nome mais cotado para assumir a Casa Civil no quarto governo do presidente Luiz Inácio Lula da Silva. Embora tenha muito prestígio com o presidente, sobretudo depois de coordenar a segunda fase da campanha, que terminou com a virada de Lula sobre Flávio Bolsonaro",
+"hora": "17/12 00:10",
+"p": 1797477000,
+"outros": []
+},
 {
 "id": 1246,
 "nota": 8,
@@ -65,7 +76,13 @@
 "sub": "Aprovação de reajustes salariais para servidores impacta despesas obrigatórias e sinaliza pressão fiscal adicional no Orçamento de 2027.",
 "hora": "16/12 23:19",
 "p": 1797473943,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Congresso aprova reajustes nos salários de servidores da Câmara e da DPU",
+"l": "https://www.metropoles.com/brasil/congresso-aprova-reajustes-nos-salarios-de-servidores-da-camara-e-da-dpu"
+}
+]
 },
 {
 "id": 1242,
