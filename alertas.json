@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 16:13",
+"atualizado": "17/12 16:15",
 "alertas": [
+{
+"id": 1385,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Senadores articulam mandato de 10 anos em PEC do fim da reeleição",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/senadores-articulam-votacao-de-mandato-de-dez-anos-sem-reeleicao.htm",
+"sub": "Com o ano legislativo praticamente no fim, senadores articulam alterar o texto da PEC (Proposta de Emenda à Constituição) que acaba com a reeleição para ampliar de oito para dez anos o mandato no Senado. A proposta modificada pode ser votada em plenário ainda nesta quinta-feira (17), na última seman",
+"hora": "17/12 16:11",
+"p": 1797534710,
+"outros": []
+},
 {
 "id": 1384,
 "nota": 7,
@@ -349,6 +360,11 @@
 "f": "UOL",
 "t": "Comissão aprova Orçamento de 2027 com recorde de R$ 68,7 bi em emendas",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/17/orcamento-2027-comissao-mista.ghtm"
+},
+{
+"f": "CNN Brasil",
+"t": "Com cortes, agricultura terá mais recursos no Orçamento de 2027",
+"l": "https://www.cnnbrasil.com.br/agro/com-cortes-agricultura-tera-mais-recursos-no-orcamento-de-2027/"
 }
 ]
 },
