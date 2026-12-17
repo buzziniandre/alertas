@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 13:21",
+"atualizado": "17/12 13:24",
 "alertas": [
+{
+"id": 1339,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "PT propõe taxar alta renda em até 20% para ampliar o Simples Nacional",
+"link": "https://www.poder360.com.br/poder-congresso/pt-propoe-taxar-alta-renda-em-ate-20-para-ampliar-o-simples-nacional/",
+"sub": "Pedro Uczai defende mudanças na composição do Conselho Monetário Nacional e na estrutura de funcionamento do Banco Central",
+"hora": "17/12 13:23",
+"p": 1797524585,
+"outros": []
+},
 {
 "id": 1337,
 "nota": 8,
