@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 11:56",
+"atualizado": "17/12 12:08",
 "alertas": [
+{
+"id": 1309,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula deve se reunir com Marcos Pereira para tratar de ministério",
+"link": "https://www.metropoles.com/brasil/lula-deve-se-reunir-com-marcos-pereira-para-tratar-de-ministerio",
+"sub": "Reunião de Lula com Marcos Pereira sinaliza tentativa de acomodar partidos no primeiro escalão ministerial.",
+"hora": "17/12 12:08",
+"p": 1797520092,
+"outros": []
+},
 {
 "id": 1308,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "presidente Luiz Inácio Lula da Silva (PT) confirmou, na manhã desta quinta-feira (17), Márcio Elias Rosa como o novo titular do Ministério da Defesa a partir de janeiro de 2027. O anúncio foi oficia...",
 "hora": "17/12 11:48",
 "p": 1797518933,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Lula completa transição na Defesa após década de crise",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-completa-transicao-na-defesa-apos-decada-de-crise.shtml"
+}
+]
 },
 {
 "id": 1306,
@@ -80,6 +97,11 @@
 "f": "Estadão",
 "t": "BRB tem participação pequena no sistema, mas impacto em entes públicos preocupa, diz Galípolo",
 "l": "https://www.estadao.com.br/economia/brb-tem-participacao-pequena-no-sistema-mas-impacto-em-entes-publicos-preocupa-diz-galipolo/"
+},
+{
+"f": "Metrópoles",
+"t": "Galípolo: solução para o BRB deve preservar recursos de clientes e credores",
+"l": "https://www.metropoles.com/brasil/galipolo-solucao-para-brb-deve-preservar-recursos-de-clientes-e-credores"
 }
 ]
 },
@@ -4747,33 +4769,6 @@
 "hora": "15/12 12:16",
 "p": 1797347804,
 "outros": []
-},
-{
-"id": 1019,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Proposta do governo Lula para limitar supersalários deve ficar para ano que vem, indica Motta",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/proposta-do-governo-lula-para-limitar-supersalarios-deve-ficar-para-ano-que-vem-indica-motta.shtml",
-"sub": "O presidente da Câmara dos Deputados , Hugo Motta ( Republicanos -PB), indicou que a proposta do governo de Luiz Inácio Lula da Silva (PT) que limita os supersalários não deve ser votada neste ano. Leia mais (12/15/2026 - 12h02)",
-"hora": "15/12 12:02",
-"p": 1797346920,
-"outros": [
-{
-"f": "Valor",
-"t": "Supersalários: Motta diz que governo Lula ainda avalia se enviará projeto ao Congresso",
-"l": "https://valor.globo.com/politica/noticia/2026/12/15/supersalarios-motta-diz-que-governo-lula-ainda-avalia-se-enviara-projeto-ao-congresso.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Governo aguarda retorno de Lula para enviar projeto dos supersalários ao Congresso, e votação deve ficar para 2027",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/governo-aguarda-retorno-de-lula-para-enviar-projeto-dos-supersalarios-ao-congresso-e-votacao-deve-ficar-para-2027.ghtml"
-},
-{
-"f": "UOL",
-"t": "Camilo Santana: Mesmo que protocolado, projeto sobre supersalários deve ser votado só em 2027",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/15/camilo-santana-mesmo-que-protocolado-projeto-sobre-supersalarios-deve-ser-votado-so-em-2027.htm"
-}
-]
 },
 {
 "id": 1020,
