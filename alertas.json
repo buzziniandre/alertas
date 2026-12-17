@@ -1,6 +1,23 @@
 {
-"atualizado": "16/12 22:39",
+"atualizado": "16/12 22:46",
 "alertas": [
+{
+"id": 1241,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Câmara aprova projeto que faz consumidor pagar por energia de baterias e pode encarecer conta de luz",
+"link": "https://www.estadao.com.br/economia/camara-aprova-projeto-que-faz-consumidor-pagar-por-energia-de-baterias-e-encarece-conta-de-luz/",
+"sub": "Aprovação de projeto que repassa custos de baterias aos consumidores, pressionando tarifas de energia e inflação.",
+"hora": "16/12 22:31",
+"p": 1797471101,
+"outros": [
+{
+"f": "Valor",
+"t": "Câmara aprova inclusão de consumidores em rateio de custos de sistemas de energia em baterias",
+"l": "https://valor.globo.com/politica/noticia/2026/12/16/cmara-aprova-incluso-de-consumidores-em-rateio-de-custos-de-sistemas-de-energia-em-baterias.ghtml"
+}
+]
+},
 {
 "id": 1240,
 "nota": 8,
@@ -275,6 +292,11 @@
 "f": "CNN Brasil",
 "t": "Dino devolve vista sobre caso Master e processo pode avançar no STF",
 "l": "https://www.cnnbrasil.com.br/politica/dino-devolve-vista-sobre-caso-master-e-processo-pode-avancar-no-stf/"
+},
+{
+"f": "Folha",
+"t": "Governo do DF pede ao STF suspensão de processo sobre socorro ao BRB",
+"l": "https://c-level.folha.uol.com.br/financas/2026/12/governo-do-df-pede-ao-stf-suspensao-de-processo-sobre-socorro-ao-brb.shtml"
 }
 ]
 },
