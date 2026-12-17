@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 15:59",
+"atualizado": "17/12 16:02",
 "alertas": [
+{
+"id": 1380,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Elias Rosa participa de 1ª agenda como futuro ministro da Defesa e conversa com comandantes das Forças Armadas",
+"link": "https://valor.globo.com/politica/noticia/2026/12/17/elias-rosa-participa-de-1-agenda-como-futuro-ministro-da-defesa-e-conversa-com-comandantes-das-foras-armadas.ghtml",
+"sub": "O ministro do Desenvolvimento, Indústria, Comércio e Serviços (Mdic), Márcio Elias Rosa, participou nesta quinta-feira (17) do primeiro evento como futuro chefe do Ministério da Defesa, cargo que ocupará a partir de 2027. Ao lado do presidente Luiz Inácio Lula da Silva, ele esteve em cerimônia de ap",
+"hora": "17/12 16:00",
+"p": 1797534006,
+"outros": []
+},
 {
 "id": 1378,
 "nota": 8,
@@ -592,6 +603,11 @@
 "f": "O Globo",
 "t": "Lula diz que está com 99% do Ministério pronto para o quarto mandato",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/17/lula-diz-que-esta-com-99percent-do-ministerio-pronto-para-o-quarto-mandato.ghtml"
+},
+{
+"f": "Valor",
+"t": "Lula anuncia recondução de Alexandre Padilha como ministro da Saúde",
+"l": "https://valor.globo.com/politica/noticia/2026/12/17/lula-anuncia-reconducao-de-alexandre-padilha-como-ministro-da-saude.ghtml"
 }
 ]
 },
