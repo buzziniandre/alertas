@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 15:50",
+"atualizado": "17/12 15:53",
 "alertas": [
+{
+"id": 1378,
+"nota": 8,
+"fonte": "Veja",
+"titulo": "Galípolo elogia Trabuco na Fazenda, mas diz que ajuste fiscal é “impossível” diante das pressões",
+"link": "https://veja.abril.com.br/economia/galipolo-elogia-trabuco-na-fazenda-mas-diz-que-ajuste-fiscal-e-impossivel-diante-das-pressoes/",
+"sub": "Para o presidente do Banco Central, a sociedade impõe restrições ao ajuste fiscal que tornam difícil sanear as contas",
+"hora": "17/12 15:50",
+"p": 1797533449,
+"outros": []
+},
 {
 "id": 1376,
 "nota": 8,
@@ -10,6 +21,17 @@
 "sub": "Além da confirmação de Márcio Elias Rosa como ministro da Defesa do governo Lula 4, também foi batido o martelo quanto à troca dos comandantes das Forças Armadas, e a escolha dos nomes também está praticamente certa. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matér",
 "hora": "17/12 15:46",
 "p": 1797533173,
+"outros": []
+},
+{
+"id": 1377,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Durigan diz que governo encerraria 2026 com superávit primário não fosse subvenção ao diesel e à gasolina",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/17/durigan-diz-que-governo-encerraria-2026-com-superavit-primario-nao-fosse-subvencao-ao-diesel-e-a-gasolina.ghtml",
+"sub": "O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira (17) que o governo federal encerraria 2026 com superávit primário não fossem as medidas de subvenção ao diesel e à gasolina adotadas ao longo do ano. Segundo o ministro, o custo da política de combustíveis está estimado, neste momento,",
+"hora": "17/12 15:45",
+"p": 1797533134,
 "outros": []
 },
 {
@@ -5252,17 +5274,6 @@
 "sub": "O ex-secretário de Segurança Pública do Ministério de Justiça e Segurança Pública (MJSP) Mário Luiz Sarrubbo defendeu nesta terça-feira que, com a criação do Ministério da Segurança, o Conselho de Controle de Atividades Financeiras (Coaf) passe a integrar o Ministério da Justiça. Segundo ele, a muda",
 "hora": "15/12 15:59",
 "p": 1797361171,
-"outros": []
-},
-{
-"id": 1060,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Governo ainda define o que fica dentro e fora do teto em projeto contra supersalários",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/15/governo-ainda-define-o-que-fica-dentro-e-fora-do-teto-em-projeto-contra-supersalarios.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva deve bater o martelo, na volta da viagem aos Estados Unidos, sobre as regras do projeto de lei para limitar supersalários no serviço público. De acordo com auxiliares, falta afinar detalhes sobre o que entra ou não no teto, hoje de R$ 46.366,19 mensais. Embora",
-"hora": "15/12 15:44",
-"p": 1797360243,
 "outros": []
 }
 ]
