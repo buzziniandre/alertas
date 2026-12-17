@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 09:18",
+"atualizado": "17/12 09:36",
 "alertas": [
+{
+"id": 1283,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Relator do Orçamento apresenta parecer com R$ 68,9 bilhões em emendas parlamentares",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/17/relator-do-orcamento-apresenta-parecer-com-r-689-bilhoes-em-emendas-parlamentares.htm",
+"sub": "O relator do Orçamento de 2027 no Congresso Nacional, senador Eduardo Braga (MDB-AM), apresentou o relatório final da peça orçamentária com R$ 68,9 bilhões em emendas parlamentares para o ano que vem.",
+"hora": "17/12 09:25",
+"p": 1797510300,
+"outros": []
+},
 {
 "id": 1281,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "Manchete atualizada (antes: “BC reduz projeção de PIB de 2026 a 1,7% e de 2027 a 0,7%”). O Banco Central reduziu a projeção para o crescimento do Produto Interno Bruto (PIB) deste ano de 1,8% para 1,7% nesta quinta-feira. A revisão consta do Relatório de Política Monetária (RPM). Para 2027, a estima",
 "hora": "17/12 09:16",
 "p": 1797509800,
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "BC corta pela metade projeção para o crescimento do PIB brasileiro em 2027",
+"l": "https://www.estadao.com.br/economia/bc-corta-projecao-crescimento-pib-2027/"
+}
+]
 },
 {
 "id": 1282,
@@ -32,7 +49,13 @@
 "sub": "Trabuco avança na montagem da equipe econômica da Fazenda",
 "hora": "17/12 09:12",
 "p": 1797509532,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Saiba quais ministros já foram definidos por Lula para o 4º mandato",
+"l": "https://www.poder360.com.br/poder-governo/saiba-quais-ministros-ja-foram-definidos-por-lula-para-o-4o-mandato-8/"
+}
+]
 },
 {
 "id": 1278,
@@ -101,6 +124,11 @@
 "f": "Folha",
 "t": "BC decreta liquidação de fintech alvo de operação contra PCC na Faria Lima",
 "l": "https://c-level.folha.uol.com.br/financas/2026/12/bc-decreta-liquidacao-de-fintech-alvo-de-operacao-contra-pcc-na-faria-lima.shtml"
+},
+{
+"f": "Valor",
+"t": "Liquidada pelo BC, fintech BK Bank foi descrita pela PF como ‘banco paralelo do PCC’",
+"l": "https://valor.globo.com/financas/noticia/2026/12/17/liquidada-pelo-bc-fintech-bk-bank-foi-descrita-pela-pf-como-banco-paralelo-do-pcc.ghtml"
 },
 {
 "f": "CNN Brasil",
@@ -387,6 +415,11 @@
 "f": "CNN Brasil",
 "t": "OMC concorda com painel para analisar tarifas dos EUA contra o Brasil",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/omc-concorda-com-painel-para-analisar-tarifas-dos-eua-contra-o-brasil/"
+},
+{
+"f": "Folha",
+"t": "Órgão da OMC aceita pedido do Brasil e cria painel para avaliar tarifas de Trump",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/orgao-da-omc-aceita-pedido-do-brasil-e-cria-painel-para-avaliar-tarifas-de-trump.shtml"
 }
 ]
 },
@@ -590,6 +623,16 @@
 "f": "UOL",
 "t": "Governo do DF pede ao STF suspensăo de processo sobre socorro ao BRB",
 "l": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/17/governo-do-df-pede-ao-stf-suspensao-de-processo-que-obrigava-fgc-e-uniao-a-socorrer-brb.htm"
+},
+{
+"f": "SBT News",
+"t": "Caso Master: Fachin quer ouvir PGR antes de STF retomar sessão sobre Moraes",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/caso-master-fachin-quer-ouvir-pgr-antes-de-stf-retomar-sessao-sobre-moraes"
+},
+{
+"f": "Metrópoles",
+"t": "Fachin aciona PGR antes de retomar julgamento sobre Moraes no Caso Master",
+"l": "https://www.metropoles.com/colunas/manoela-alcantara/fachin-aciona-pgr-antes-de-retomar-julgamento-sobre-moraes-no-caso-master"
 }
 ]
 },
