@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 23:02",
+"atualizado": "16/12 23:06",
 "alertas": [
 {
 "id": 1242,
@@ -183,6 +183,11 @@
 "f": "Valor",
 "t": "Senado aprova MP do programa Desenrola 3.0 com jabutis",
 "l": "https://valor.globo.com/politica/noticia/2026/12/16/senado-aprova-mp-do-programa-desenrola-30-com-jabutis.ghtml"
+},
+{
+"f": "Estadão",
+"t": "Senado aprova MP do Desenrola 3 com trecho para prorrogar Gás do Povo até 2031; texto volta à Câmara",
+"l": "https://www.estadao.com.br/economia/senado-aprova-mp-do-desenrola-3-com-trecho-para-prorrogar-gas-do-povo-ate-2031-texto-volta-a-camara/"
 }
 ]
 },
@@ -4405,17 +4410,6 @@
 "sub": "O governo estuda derrubar a regra que limita a 12% ao ano os juros do crédito imobiliário em operações realizadas com recursos da poupança. Na prática, isso pode resultar em financiamento mais caro ao consumidor que planeja realizar o sonho da casa própria. Segundo interlocutores, essa deve ser a re",
 "hora": "15/12 00:00",
 "p": 1797303600,
-"outros": []
-},
-{
-"id": 976,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Lula convida presidente do Republicanos, partido de Tarcísio, para assumir ministério no 4º mandato",
-"link": "https://valor.globo.com/politica/noticia/2026/12/14/lula-convida-presidente-do-republicanos-partido-de-tarcisio-para-assumir-ministerio-no-4o-mandato.ghtml",
-"sub": "Após vetar o primeiro nome indicado pelo partido, o presidente Luiz Inácio Lula da Silva convidou o presidente nacional do Republicanos e deputado reeleito Marcos Pereira (SP) para assumir a Secretaria de Portos e Aeroportos no próximo governo. O Republicanos é o partido do governador reeleito de Sã",
-"hora": "14/12 22:57",
-"p": 1797299856,
 "outros": []
 }
 ]
