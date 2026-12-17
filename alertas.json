@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 02:07",
+"atualizado": "17/12 03:08",
 "alertas": [
+{
+"id": 1253,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Alckmin planeja parceria com Ministério da Defesa para intensificar atuação das Forças Armadas nas fronteiras",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/17/alckmin-planeja-parceria-com-ministerio-da-defesa-para-intensificar-atuacao-das-forcas-armadas-nas-fronteiras.ghtml",
+"sub": "Anunciado como ministro da Segurança Pública, o vice-presidente Geraldo Alckmin planeja fazer uma parceria com o Ministério da Defesa para intensificar a atuação das Forças Armadas nas áreas de fronteira. A ideia é discutida por Alckmin e os seus auxiliares, que preveem implementá-la ainda no primei",
+"hora": "17/12 03:00",
+"p": 1797487200,
+"outros": []
+},
 {
 "id": 1252,
 "nota": 8,
@@ -10,7 +21,18 @@
 "sub": "A Câmara dos Deputados rejeitou, na madrugada desta quinta-feira (17), as mudanças feitas pelos senadores na Medida Provisória (MP) que institui o Desenrola 3.0 e retomou o texto já aprovado anteriormente pelos deputados. Editada pelo governo federal em setembro deste ano, a medida provisória cria o",
 "hora": "17/12 01:35",
 "p": 1797482138,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Congresso aprova Desenrola 3.0 com renegociação de dívidas para MEIs",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-desenrola-30-com-versao-para-meis-texto-volta-a-camara.shtml"
+},
+{
+"f": "UOL",
+"t": "Câmara rejeita mudanças do Senado e envia Desenrola 3.0 ŕ sançăo de Lula",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/16/senado-desenrola-30-limpa-nome-pessoas-fisicas-meis.ghtm"
+}
+]
 },
 {
 "id": 1251,
@@ -314,11 +336,6 @@
 "p": 1797467770,
 "outros": [
 {
-"f": "UOL",
-"t": "Senado aprova texto-base do Desenrola 3.0 com mudanças; MP volta à Câmara",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/16/senado-desenrola-30-limpa-nome-pessoas-fisicas-meis.ghtm"
-},
-{
 "f": "Metrópoles",
 "t": "Senado aprova nova rodada do Desenrola e prorrogação do Gás do Povo",
 "l": "https://www.metropoles.com/brasil/senado-aprova-nova-rodada-do-desenrola-e-prorrogacao-do-gas-do-povo"
@@ -332,11 +349,6 @@
 "f": "SBT News",
 "t": "Senado aprova Desenrola 3.0, que volta à Câmara",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/senado-aprova-desenrola-3-0-que-volta-a-camara"
-},
-{
-"f": "Folha",
-"t": "Senado aprova Desenrola 3.0 com versão para MEIs; texto volta à Câmara",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-desenrola-30-com-versao-para-meis-texto-volta-a-camara.shtml"
 },
 {
 "f": "Valor",
