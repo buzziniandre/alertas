@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 08:07",
+"atualizado": "17/12 08:14",
 "alertas": [
 {
 "id": 1268,
@@ -33,6 +33,11 @@
 "hora": "17/12 07:51",
 "p": 1797504712,
 "outros": [
+{
+"f": "UOL",
+"t": "Senado aprova projeto que adia cobrança de IBS e CBS sobre produtos agropecuários",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/17/senado-aprova-projeto-que-adia-cobranca-de-ibs-e-cbs-sobre-produtos-agropecuarios.htm"
+},
 {
 "f": "UOL",
 "t": "Senado aprova adiamento de IBS e CBS para produtor rural",
@@ -356,6 +361,11 @@
 "f": "O Globo",
 "t": "Em conversas com Vorcaro, Tanure admite ser sócio do Master e discute aportes em empresas",
 "l": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/em-conversas-com-vorcaro-tanure-admite-ser-socio-do-master-e-discute-aportes-em-empresas.ghtml"
+},
+{
+"f": "UOL",
+"t": "Governo do DF pede ao STF suspensăo de processo sobre socorro ao BRB",
+"l": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/17/governo-do-df-pede-ao-stf-suspensao-de-processo-que-obrigava-fgc-e-uniao-a-socorrer-brb.htm"
 }
 ]
 },
@@ -4511,17 +4521,6 @@
 "l": "https://cbn.globo.com/economia/noticia/2026/12/15/copom-reforca-necessidade-de-manter-juros-elevados-por-mais-tempo-para-conter-inflacao.ghtml"
 }
 ]
-},
-{
-"id": 996,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Governo define correção pelo IPCA de valores da reforma tributária",
-"link": "https://www.poder360.com.br/reforma-tributaria-2027/governo-define-correcao-pelo-ipca-de-valores-da-reforma-tributaria/",
-"sub": "Medida estabelece que 10 tipos de valores usados nos regulamentos da CBS e do IBS serão atualizados com base na variação do IPCA",
-"hora": "15/12 08:10",
-"p": 1797333044,
-"outros": []
 },
 {
 "id": 1001,
