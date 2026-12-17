@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 11:24",
+"atualizado": "17/12 11:31",
 "alertas": [
+{
+"id": 1302,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Galípolo diz que firetores de fiscalização e política monetária ficam até decisão de Lula sobre nomes do BC",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/galipolo-diz-que-firetores-de-fiscalizacao-e-politica-monetaria-ficam-ate-decisao-de-lula-sobre-nomes-do-bc.shtml",
+"sub": "O presidente do Banco Central , Gabriel Galípolo , afirmou nesta quinta-feira (17) que os diretores Ailton de Aquino (Fiscalização) e Nilton David (Política Monetária), cujos mandatos terminam em fevereiro do próximo ano, seguirão nos respectivos cargos até a decisão do presidente Luiz Inácio Lula d",
+"hora": "17/12 11:29",
+"p": 1797517740,
+"outros": []
+},
 {
 "id": 1299,
 "nota": 7,
@@ -66,7 +77,13 @@
 "sub": "Manchete atualizada (antes: “Relator apresenta parecer do Orçamento 2027 com R$ 68,7 bilhões em emendas”).",
 "hora": "17/12 10:58",
 "p": 1797515895,
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Orçamento 2027: Bancada do Amazonas, Estado do relator, será campeã de emendas parlamentares",
+"l": "https://www.estadao.com.br/economia/orcamento-2027-bancada-do-amazonas-estado-do-relator-sera-campea-de-emendas-parlamentares/"
+}
+]
 },
 {
 "id": 1296,
@@ -87,6 +104,11 @@
 "f": "Folha",
 "t": "BRB reduziu de tamanho e virou problema menor para sistema financeiro, diz Galípolo",
 "l": "https://c-level.folha.uol.com.br/financas/2026/12/brb-reduziu-de-tamanho-e-virou-problema-menor-para-sistema-financeiro-diz-galipolo.shtml"
+},
+{
+"f": "Estadão",
+"t": "BRB tem participação pequena no sistema, mas impacto em entes públicos preocupa, diz Galípolo",
+"l": "https://www.estadao.com.br/economia/brb-tem-participacao-pequena-no-sistema-mas-impacto-em-entes-publicos-preocupa-diz-galipolo/"
 }
 ]
 },
@@ -195,11 +217,6 @@
 "l": "https://sbtnews.sbt.com.br/noticia/politica/governo-confirma-marcio-elias-rosa-para-o-ministerio-da-defesa"
 },
 {
-"f": "Metrópoles",
-"t": "Governo anuncia Márcio Elias Rosa, aliado de Alckmin, como ministro da Defesa",
-"l": "https://www.metropoles.com/brasil/governo-confirma-marcio-elias-rosa-no-ministerio-da-defesa"
-},
-{
 "f": "G1",
 "t": "Novo ministro da Defesa é celebrado pelas Forças Armadas",
 "l": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/17/novo-ministro-da-defesa-e-celebrado-pelas-forcas-armadas.ghtml"
@@ -208,6 +225,11 @@
 "f": "G1",
 "t": "Quem é Márcio Elias Rosa, ex-número 2 de Alckmin anunciado como novo ministro da Defesa",
 "l": "https://g1.globo.com/politica/noticia/2026/12/17/quem-e-marcio-elias-rosa-anunciado-como-novo-ministro-da-defesa-do-proximo-mandato-de-lula.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Márcio Elias Rosa é atual ministro do Desenvolvimento, Indústria, Comércio e Serviços e aliado do vice-presidente Geraldo Alckmin",
+"l": "https://www.metropoles.com/brasil/governo-confirma-marcio-elias-rosa-no-ministerio-da-defesa"
 }
 ]
 },
@@ -367,6 +389,11 @@
 "f": "Poder360",
 "t": "Saiba quais ministros já foram definidos por Lula para o 4º mandato",
 "l": "https://www.poder360.com.br/poder-governo/saiba-quais-ministros-ja-foram-definidos-por-lula-para-o-4o-mandato-8/"
+},
+{
+"f": "Estadão",
+"t": "Mais da metade dos brasileiros acha que a economia vai melhorar com Trabuco na Fazenda, diz pesquisa",
+"l": "https://www.estadao.com.br/economia/pesquisa-indexa-broadcast-economia-vai-melhorar-trabuco-fazenda/"
 }
 ]
 },
