@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 15:10",
+"atualizado": "17/12 15:12",
 "alertas": [
+{
+"id": 1367,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Orçamento 2027: comissão aprova texto-base com R$ 68,7 bilhões em emendas",
+"link": "https://www.metropoles.com/brasil/orcamento-2027-comissao-aprova-687-bilhoes-em-emendas",
+"sub": "Comissão do Congresso aprova texto-base do Orçamento 2027 com expressivo volume de emendas.",
+"hora": "17/12 15:12",
+"p": 1797531135,
+"outros": []
+},
 {
 "id": 1366,
 "nota": 7,
@@ -93,7 +104,13 @@
 "sub": "Durigan descarta federalização do BRB, mantendo diálogo para solução do caso sem custo direto ao Tesouro.",
 "hora": "17/12 14:45",
 "p": 1797529530,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "BRB: “Banco continua público\", diz Celina após acordo com União",
+"l": "https://www.metropoles.com/distrito-federal/brb-banco-continua-publico-diz-celina-apos-acordo-com-uniao"
+}
+]
 },
 {
 "id": 1355,
