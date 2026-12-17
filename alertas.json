@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 16:24",
+"atualizado": "17/12 16:29",
 "alertas": [
+{
+"id": 1389,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Relator diz que novo teto do Simples pode ter impacto de R$ 20 bilhões",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/relator-diz-que-novo-teto-do-simples-pode-ter-impacto-de-r-20-bilhoes",
+"sub": "Jorge Goetten afirma que mantém negociações com o governo e Hugo Motta para encontrar compensações fiscais e prevê votação nesta semana",
+"hora": "17/12 16:26",
+"p": 1797535577,
+"outros": []
+},
 {
 "id": 1388,
 "nota": 8,
@@ -22,6 +33,11 @@
 "hora": "17/12 16:18",
 "p": 1797535104,
 "outros": [
+{
+"f": "UOL",
+"t": "Lula agradece a Múcio em almoço com generais e diz que missão foi 'uma das mais complexas'",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/17/lula-agradece-a-mucio-em-almoco-com-generais-e-diz-que-missao-foi-uma-das-mais-complexas.htm"
+},
 {
 "f": "SBT News",
 "t": "Futuro ministro da Defesa almoça com comandantes das três Forças",
@@ -5320,17 +5336,6 @@
 "l": "https://valor.globo.com/legislacao/noticia/2026/12/15/escala-5x2-veja-quando-comeca-a-nova-jornada-de-trabalho.ghtml"
 }
 ]
-},
-{
-"id": 1069,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Governo é contra pauta-bomba de reajuste do Simples e tenta barrar medida",
-"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/15/equipe-economica-e-contra-pauta-bomba-de-reajuste-do-simples-nacional.htm",
-"sub": "Manchete atualizada (antes: “Equipe econômica é contra pauta-bomba de reajuste do Simples Nacional”). A inclusão do projeto de lei que reajusta as faixas de faturamento do Simples Nacional na pauta de votação da Câmara dos Deputados foi uma pressão do Congresso Nacional. A equipe econômica do presid",
-"hora": "15/12 16:28",
-"p": 1797362921,
-"outros": []
 }
 ]
 }
