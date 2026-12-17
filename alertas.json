@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 18:11",
+"atualizado": "17/12 18:14",
 "alertas": [
+{
+"id": 1398,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Relator mantém aumento de teto do Simples, cria contribuição sobre MEIs, mas não estima impacto fiscal",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/relator-mantem-aumento-de-teto-do-simples-cria-contribuicao-sobre-meis-mas-nao-estima-impacto-fiscal.shtml",
+"sub": "O novo relatório do projeto que amplia os limites de faturamento do Simples Nacional manteve a previsão de elevar gradualmente o teto do regime dos atuais R$ 4,8 milhões para R$ 7 milhões em 2029, apesar dos alertas do Ministério da Fazenda, que estima um impacto fiscal anual que pode chegar a R$ 10",
+"hora": "17/12 18:11",
+"p": 1797541860,
+"outros": []
+},
 {
 "id": 1397,
 "nota": 7,
@@ -462,6 +473,11 @@
 "f": "G1",
 "t": "'Vamos lutar até o fim por esse mandato', diz Deltan Dallagnol após diplomação no Paraná",
 "l": "https://g1.globo.com/pr/parana/noticia/2026/12/17/vamos-lutar-ate-o-fim-por-esse-mandato-diz-deltan-dallagnol-apos-diplomacao-no-parana.ghtml"
+},
+{
+"f": "G1",
+"t": "TSE barra diplomação de Deltan Dallagnol após ministros formarem maioria para rejeitar candidatura",
+"l": "https://g1.globo.com/politica/noticia/2026/12/17/tse-barra-diplomacao-de-deltan-dallagnol-apos-ministros-formarem-maioria-para-rejeitar-candidatura.ghtml"
 }
 ]
 },
