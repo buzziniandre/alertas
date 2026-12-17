@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 15:28",
+"atualizado": "17/12 15:30",
 "alertas": [
 {
 "id": 1368,
@@ -149,6 +149,11 @@
 "p": 1797529530,
 "outros": [
 {
+"f": "O Globo",
+"t": "Governo propõe separar dívidas do BRB e usar Fundo Constitucional do DF como garantia para socorro financeiro",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/governo-propoe-separar-dividas-do-brb-e-usar-fundo-constitucional-do-df-como-garantia-para-socorro-financeiro.ghtml"
+},
+{
 "f": "CNN Brasil",
 "t": "BRB continuará 100% público, diz governadora do DF",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brb-continuara-100-publico-diz-governadora-do-df/"
@@ -206,7 +211,18 @@
 "sub": "Governo decide não enviar projeto dos supersalários após resistência do Congresso, diz Durigan.",
 "hora": "17/12 14:42",
 "p": 1797529340,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Governo desiste de enviar projeto contra supersalários neste ano após alerta de líderes do Congresso, diz ministro da Fazenda",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/governo-desiste-de-enviar-projeto-contra-supersalarios-neste-ano-apos-alerta-de-lideres-do-congresso-diz-ministro-da-fazenda.ghtml"
+},
+{
+"f": "UOL",
+"t": "Governo decidiu não enviar projeto dos supersalários após resistência do Congresso, diz Durigan",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/17/governo-decidiu-nao-enviar-projeto-dos-supersalarios-apos-resistencia-do-congresso-diz-durigan.htm"
+}
+]
 },
 {
 "id": 1357,
@@ -371,7 +387,13 @@
 "sub": "BC (Banco Central) reduziu de 1,4% para 0,7% a projeção de crescimento do PIB (Produto Interno Bruto) de 2027, mostra o Relatório de Política Monetária divulgado hoje (17). Para este ano, a expectat...",
 "hora": "17/12 13:22",
 "p": 1797524554,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Um terço das instituições pesquisadas pelo BC vê risco de contração da economia em 2027",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/um-terco-das-instituicoes-pesquisadas-pelo-bc-ve-risco-de-contracao-da-economia-em-2027.ghtml"
+}
+]
 },
 {
 "id": 1343,
@@ -415,6 +437,11 @@
 "f": "O Globo",
 "t": "Lula confirma Padilha na Saúde e inicia série de nomeações de ministros do PT",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/17/lula-confirma-padilha-na-saude-e-governo-chega-a-quatro-ministros-anunciados.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Lula diz que está com 99% do Ministério pronto para o quarto mandato",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/17/lula-diz-que-esta-com-99percent-do-ministerio-pronto-para-o-quarto-mandato.ghtml"
 }
 ]
 },
@@ -449,6 +476,11 @@
 "f": "Poder360",
 "t": "Durigan diz que Congresso barrou proposta contra supersalários",
 "l": "https://www.poder360.com.br/poder-economia/durigan-diz-que-congresso-barrou-proposta-contra-supersalarios/"
+},
+{
+"f": "O Globo",
+"t": "STF forma maioria por proposta que veta 'pautas-bombas' no Congresso",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/stf-forma-maioria-por-proposta-que-veta-pautas-bombas-no-congresso.ghtml"
 }
 ]
 },
@@ -461,7 +493,13 @@
 "sub": "O ministro da Fazenda, Dario Durigan , defendeu que o projeto que amplia o diferimento de IBS e CBS para produtos agropecuários não avance no Congresso. Segundo ele, a medida aprovada nesta quarta-feira (16) pelo Senado pode provocar aumento de 0,5 ponto percentual na alíquota da CBS, com impacto so",
 "hora": "17/12 13:11",
 "p": 1797523860,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Benefícios aprovados pelo Senado podem elevar alíquota da Reforma Tributária em até 0,5 ponto percentual, diz ministro",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/beneficios-aprovados-pelo-senado-podem-elevar-aliquota-da-reforma-tributaria-em-ate-05-ponto-percentual-diz-ministro.ghtml"
+}
+]
 },
 {
 "id": 1333,
@@ -527,7 +565,13 @@
 "sub": "Galípolo diz que projeto pode gerar “duplo comando” entre legislação brasileira e normas internacionais de combate à lavagem de dinheiro; texto vai para sanção",
 "hora": "17/12 12:57",
 "p": 1797523056,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "BC diz que regras para contas de políticos seguem convenções internacionais",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/bc-diz-que-regras-para-contas-de-politicos-seguem-convencoes-internacionais.ghtml"
+}
+]
 },
 {
 "id": 1330,
@@ -624,6 +668,17 @@
 "outros": []
 },
 {
+"id": 1370,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Governo não enviará neste ano ao Congresso projeto sobre supersalários, diz Durigan",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/17/governo-nao-enviara-neste-ano-ao-congresso-projeto-sobre-supersalarios-diz-durigan.ghtml",
+"sub": "O governo não enviará este ano ao Congresso Nacional o projeto de lei que regula os supersalários, informou, nesta quinta-feira (17), o ministro da Fazenda, Dario Durigan, durante café da manhã com a imprensa. Como mostrou o Valor, o governo elaborou um projeto de lei com um rol taxativo do que pode",
+"hora": "17/12 12:43",
+"p": 1797522189,
+"outros": []
+},
+{
 "id": 1320,
 "nota": 7,
 "fonte": "Metrópoles",
@@ -675,6 +730,23 @@
 "f": "Folha",
 "t": "Lula anuncia permanência de Padilha na Saúde e diz que equipe está 99% decidida",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/lula-anuncia-permanencia-de-padilha-na-saude-e-diz-que-equipe-esta-99-decidida.shtml"
+}
+]
+},
+{
+"id": 1369,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Ministro da Fazenda diz que projeto de aumento do teto do Simples pode causar perda de arrecadação até R$ 100 bi por ano",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/17/ministro-da-fazenda-diz-que-projeto-de-aumento-do-teto-do-simples-pode-causar-perda-de-arrecadacao-ate-r-100-bi-por-ano.ghtml",
+"sub": "O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira que o projeto de lei que eleva o teto de faturamento do Simples Nacional, em tramitação no Congresso, pode provocar uma perda de arrecadação de até R$ 100 bilhões por ano para a União, estados e municípios. Durigan disse que o projeto",
+"hora": "17/12 12:29",
+"p": 1797521375,
+"outros": [
+{
+"f": "O Globo",
+"t": "Governo deve fechar o ano com déficit de até R$ 60 bilhões, dentro da meta fiscal, diz ministro da Fazenda",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-o-ano-com-deficit-de-ate-r-60-bilhoes-dentro-da-meta-fiscal-diz-ministro-da-fazenda.ghtml"
 }
 ]
 },
@@ -5162,17 +5234,6 @@
 "l": "https://sbtnews.sbt.com.br/noticia/economia/comissao-aprova-texto-que-cria-desenrola-3-0-e-prorroga-gas-do-povo"
 }
 ]
-},
-{
-"id": 1053,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Lula criticou Trump em reunião com México e Canadá",
-"link": "https://www.poder360.com.br/poder-governo/lula-criticou-trump-em-reuniao-com-mexico-e-canada/",
-"sub": "Com Claudia Sheinbaum e Mark Carney, petista contestou o tarifaço norte-americano e defendeu diversificação de parceiros",
-"hora": "15/12 15:27",
-"p": 1797359240,
-"outros": []
 }
 ]
 }
