@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 13:19",
+"atualizado": "17/12 13:21",
 "alertas": [
 {
 "id": 1337,
@@ -39,6 +39,17 @@
 "l": "https://www.poder360.com.br/poder-economia/durigan-diz-que-congresso-barrou-proposta-contra-supersalarios/"
 }
 ]
+},
+{
+"id": 1338,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Projeto que favorece produtor rural pode elevar alíquota da CBS em 0,5 ponto percentual, diz Durigan",
+"link": "https://c-level.folha.uol.com.br/agro/2026/12/projeto-que-favorece-produtor-rural-pode-elevar-aliquota-da-cbs-em-05-ponto-percentual-diz-durigan.shtml",
+"sub": "O ministro da Fazenda, Dario Durigan , defendeu que o projeto que amplia o diferimento de IBS e CBS para produtos agropecuários não avance no Congresso. Segundo ele, a medida aprovada nesta quarta-feira (16) pelo Senado pode provocar aumento de 0,5 ponto percentual na alíquota da CBS, com impacto so",
+"hora": "17/12 13:11",
+"p": 1797523860,
+"outros": []
 },
 {
 "id": 1333,
@@ -319,7 +330,7 @@
 },
 {
 "f": "Metrópoles",
-"t": "Lula oficializou a manutenção do ministro no quarto mandato durante cerimônia no Palácio do Planalto, nesta quinta-feira (17/12)",
+"t": "Lula confirma permanência de Padilha no Ministério da Saúde",
 "l": "https://www.metropoles.com/brasil/lula-confirma-permanencia-de-padilha-no-ministerio-da-saude"
 }
 ]
