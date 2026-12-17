@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 22:14",
+"atualizado": "16/12 22:28",
 "alertas": [
 {
 "id": 1238,
@@ -118,6 +118,11 @@
 "f": "SBT News",
 "t": "Senado aprova Desenrola 3.0, que volta à Câmara",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/senado-aprova-desenrola-3-0-que-volta-a-camara"
+},
+{
+"f": "Folha",
+"t": "Senado aprova Desenrola 3.0 com versão para MEIs; texto volta à Câmara",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-desenrola-30-com-versao-para-meis-texto-volta-a-camara.shtml"
 }
 ]
 },
@@ -288,6 +293,11 @@
 "f": "Poder360",
 "t": "Governo prorroga por 2 meses imposto sobre exportação de petróleo",
 "l": "https://www.poder360.com.br/poder-economia/governo-prorroga-por-2-meses-imposto-sobre-exportacao-de-petroleo/"
+},
+{
+"f": "UOL",
+"t": "Governo prorroga por mais 2 meses imposto de exportação sobre o petróleo",
+"l": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/16/camex-prorroga-por-mais-2-meses-imposto-de-exportacao-sobre-o-petroleo.htm"
 },
 {
 "f": "CNN Brasil",
@@ -4406,17 +4416,6 @@
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/15/escala-5x2-zanin-acompanha-relator-e-stf-tem-cinco-votos-para-manter-o-inicio-da-nova-jornada-de-trabalho-na-quarta-feira.ghtml"
 }
 ]
-},
-{
-"id": 973,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Gol negocia empréstimo de ao menos R$ 2 bilhões com o governo",
-"link": "https://www.estadao.com.br/economia/coluna-da-broad/gol-negocia-emprestimo-de-ao-menos-r-2-bilhoes-com-o-governo/",
-"sub": "Negociação de empréstimo bilionário do governo para companhia aérea impacta risco fiscal e contas públicas.",
-"hora": "14/12 22:00",
-"p": 1797296400,
-"outros": []
 }
 ]
 }
