@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 15:30",
+"atualizado": "17/12 15:32",
 "alertas": [
+{
+"id": 1372,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Durigan afirma que ‘nada está fora da mesa’ nas discussões sobre o ajuste fiscal em 2027",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/17/durigan-afirma-que-nada-est-fora-da-mesa-nas-discusses-sobre-o-ajuste-fiscal-em-2027.ghtml",
+"sub": "O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira (17) que “nada está fora da mesa” nas discussões sobre o ajuste fiscal no próximo ano. Em café de encerramento do ano com jornalistas, o ministro disse que sempre defendeu medidas estruturais, como a limitação do crescimento real das d",
+"hora": "17/12 15:29",
+"p": 1797532172,
+"outros": []
+},
 {
 "id": 1368,
 "nota": 7,
@@ -46,6 +57,11 @@
 "f": "Folha",
 "t": "Comissão aprova Orçamento com superávit de R$ 35,3 bi e texto vai ao plenário",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-amplia-previsao-de-receitas-em-r-31-bi-no-orcamento-de-2027-e-emendas-vao-a-r-69-bi.shtml"
+},
+{
+"f": "Valor",
+"t": "CMO aprova Orçamento 2027 com previsão de R$ 68,7 bi em emendas parlamentares",
+"l": "https://valor.globo.com/politica/noticia/2026/12/17/cmo-aprova-orcamento-2027-com-previsao-de-r-687-bi-em-emendas-parlamentares.ghtml"
 }
 ]
 },
@@ -149,6 +165,11 @@
 "p": 1797529530,
 "outros": [
 {
+"f": "Valor",
+"t": "Galípolo defende que há ‘preocupação republicana’ na busca de solução para o BRB",
+"l": "https://valor.globo.com/financas/noticia/2026/12/17/galipolo-defende-que-ha-preocupacao-republicana-na-busca-de-solucao-para-o-brb.ghtml"
+},
+{
 "f": "O Globo",
 "t": "Governo propõe separar dívidas do BRB e usar Fundo Constitucional do DF como garantia para socorro financeiro",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/17/governo-propoe-separar-dividas-do-brb-e-usar-fundo-constitucional-do-df-como-garantia-para-socorro-financeiro.ghtml"
@@ -172,6 +193,11 @@
 "f": "Metrópoles",
 "t": "A governadora do Distrito Federal, Celina Leão (PP), participou de uma nova reunião com o ministro da Fazenda para tratar do BRB",
 "l": "https://www.metropoles.com/distrito-federal/brb-banco-continua-publico-diz-celina-apos-acordo-com-uniao"
+},
+{
+"f": "Valor",
+"t": "BRB continuará 100% um banco público, diz governadora do DF",
+"l": "https://valor.globo.com/financas/noticia/2026/12/17/brb-continuar-100-pontos-percentuais-um-banco-pblico-diz-governadora-do-df.ghtml"
 },
 {
 "f": "UOL",
@@ -404,7 +430,13 @@
 "sub": "Durigan reitera impacto fiscal bilionário de R$ 100 bi/ano com ampliação do Simples, pressionando a curva de juros.",
 "hora": "17/12 13:17",
 "p": 1797524234,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Durigan diz que impacto da ampliação do Simples pode chegar a R$ 100 bi a partir de 2029",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/17/durigan-diz-que-impacto-da-ampliacao-do-simples-pode-chegar-a-r-100-bi-a-partir-de-2029.ghtml"
+}
+]
 },
 {
 "id": 1337,
@@ -687,6 +719,17 @@
 "sub": "Manchete atualizada (antes: “Márcio Elias Rosa é atual ministro do Desenvolvimento, Indústria, Comércio e Serviços e aliado do vice-presidente Geraldo Alckmin”).",
 "hora": "17/12 12:42",
 "p": 1797522167,
+"outros": []
+},
+{
+"id": 1371,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Indicações para o BC serão ‘nomes técnicos’, mas ficarão para 2027, diz Durigan",
+"link": "https://valor.globo.com/financas/noticia/2026/12/17/indicacoes-para-o-bc-serao-nomes-tecnicos-mas-ficarao-para-2027-diz-durigan.ghtml",
+"sub": "O governo deve indicar nomes \"técnicos\" para as duas diretorias vagas do Banco Central, mas os nomes não devem seguir este ano para o Senado, disse há pouco o ministro da Fazenda, Dario Durigan, durante café da manhã com a imprensa. Ele comentou ter defendido o envio dos nomes na atual composição na",
+"hora": "17/12 12:37",
+"p": 1797521870,
 "outros": []
 },
 {
