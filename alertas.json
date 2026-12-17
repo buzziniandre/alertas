@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 07:53",
+"atualizado": "17/12 07:58",
 "alertas": [
 {
 "id": 1266,
@@ -32,6 +32,17 @@
 "sub": "Quem acompanha de perto os movimentos para a escolha da equipe de Luiz Carlos Trabuco observa que subiu a cotação de George Santoro e caiu a de Rogério Ceron para ocupar a secretaria-executiva do Ministério da Fazenda. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da mat",
 "hora": "17/12 07:23",
 "p": 1797502982,
+"outros": []
+},
+{
+"id": 1267,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Presidente da Petrobras diz que está disposta a seguir ŕ frente da estatal",
+"link": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/17/enquanto-nao-me-expulsarem-da-empresa-eu-estou-por-aqui-diz-presidente-da-petrobras.htm",
+"sub": "presidente da Petrobras, Magda Chambriard, comentou na noite desta quarta-feira, 16, a possibilidade de permanecer ŕ frente da estatal a partir de 2027, no quarto mandato do presidente Luiz Inácio L...",
+"hora": "17/12 06:54",
+"p": 1797501240,
 "outros": []
 },
 {
@@ -114,6 +125,11 @@
 "f": "Valor",
 "t": "Painel do Brasil contra os EUA atrai outros 46 países na OMC",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/17/painel-do-brasil-contra-os-eua-atrai-outros-46-paises-na-omc.ghtml"
+},
+{
+"f": "G1",
+"t": "OMC autoriza painel para analisar tarifas dos EUA contra o Brasil",
+"l": "https://g1.globo.com/economia/noticia/2026/12/17/omc-tarifas-eua-brasil.ghtml"
 }
 ]
 },
