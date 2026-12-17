@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 10:19",
+"atualizado": "17/12 10:24",
 "alertas": [
 {
 "id": 1289,
@@ -10,7 +10,13 @@
 "sub": "Elias Rosa já fazia parte do governo, no comando do Ministério do Desenvolvimento, Indústria, Comércio e Serviços",
 "hora": "17/12 10:14",
 "p": 1797513298,
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "Governo confirma Márcio Elias Rosa para o Ministério da Defesa",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/governo-confirma-marcio-elias-rosa-para-o-ministerio-da-defesa"
+}
+]
 },
 {
 "id": 1287,
@@ -85,6 +91,11 @@
 "f": "CNN Brasil",
 "t": "Lula confirma Márcio Elias Rosa para o comando do Ministério da Defesa",
 "l": "https://www.cnnbrasil.com.br/politica/lula-confirma-marcio-elias-rosa-para-o-comando-do-ministerio-da-defesa/"
+},
+{
+"f": "Valor",
+"t": "Lula anuncia Márcio Elias Rosa para Ministério da Defesa",
+"l": "https://valor.globo.com/politica/noticia/2026/12/17/lula-anuncia-marcio-elias-rosa-para-ministerio-da-defesa.ghtml"
 }
 ]
 },
@@ -129,6 +140,11 @@
 "f": "Valor",
 "t": "BC corta previsão de crescimento do PIB de 2027 de 1,4% para 0,7%",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/17/banco-central-revisa-projecao-de-crescimento-do-pib-de-2026-de-18percent-para-17percent.ghtml"
+},
+{
+"f": "Veja",
+"t": "Banco Central corta pela metade projeção do PIB de 2027 e vê inflação de 5,1%",
+"l": "https://veja.abril.com.br/economia/banco-central-corta-pela-metade-projecao-do-pib-de-2027-e-ve-inflacao-de-51/"
 }
 ]
 },
@@ -4545,17 +4561,6 @@
 "l": "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/plano-de-tolerancia-zero-com-infieis-e-desafio-para-lula.shtml"
 }
 ]
-},
-{
-"id": 1012,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Governo define correção pela inflação de valores ligados a novos tributos",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/governo-define-correcao-pela-inflacao-de-valores-de-novos-tributos.ghtm",
-"sub": "O governo federal estabeleceu a correção pelo IPCA (Índice Nacional de Preços ao Consumidor Amplo) de dez tipos de valores usados nos regulamentos dos novos tributos CBS (Contribuição sobre Bens e Serviços) e IBS (Imposto sobre Bens e Serviços), criados pela reforma tributária.",
-"hora": "15/12 10:21",
-"p": 1797340910,
-"outros": []
 }
 ]
 }
