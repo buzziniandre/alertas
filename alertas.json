@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 18:29",
+"atualizado": "17/12 18:38",
 "alertas": [
 {
 "id": 1400,
@@ -82,7 +82,13 @@
 "sub": "Os contratos futuros do petróleo fecharam em alta nesta quinta-feira, 17, estendendo os ganhos da sessão passando, com o Brent se aproximando novamente dos US$ 90 o barril. Investidores monitoram a intensificação dos ataques a navios-tanque no Estreito de Ormuz e em outras partes do Golfo Pérsico.",
 "hora": "17/12 16:52",
 "p": 1797537120,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Cuba denuncia \"escalada agressiva\" dos EUA e alerta para resposta a ataque",
+"l": "https://www.cnnbrasil.com.br/internacional/cuba-denuncia-escalada-agressiva-dos-eua-e-alerta-para-resposta-a-ataque/"
+}
+]
 },
 {
 "id": 1392,
@@ -5158,28 +5164,6 @@
 "l": "https://www.metropoles.com/colunas/manoela-alcantara/master-prazo-para-dino-devolver-processo-sobre-moraes-vence-nesta-quarta"
 }
 ]
-},
-{
-"id": 1091,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Lula tenta atrair cúpula de centro-direita em estratégia para desidratar apoio a Tarcísio",
-"link": "https://www.estadao.com.br/politica/vera-rosa/lula-tenta-atrair-cupula-de-centro-direita-em-estrategia-para-desidratar-apoio-a-tarcisio/",
-"sub": "Aproximação de Lula com centro-direita altera forças políticas e afeta votações fiscais no Congresso.",
-"hora": "15/12 18:22",
-"p": 1797369750,
-"outros": []
-},
-{
-"id": 1090,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Alcolumbre sinaliza votação de PEC que acaba com reeleição de presidente e fixa mandatos de 5 anos",
-"link": "https://www.estadao.com.br/politica/alcolumbre-sinaliza-votacao-de-pec-que-acaba-com-reeleicao-de-presidente-e-fixa-mandatos-de-5-anos/",
-"sub": "Alcolumbre sinaliza votação expressa da PEC do fim da reeleição e mandatos de cinco anos.",
-"hora": "15/12 18:19",
-"p": 1797369544,
-"outros": []
 }
 ]
 }
