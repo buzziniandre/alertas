@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 08:29",
+"atualizado": "17/12 08:34",
 "alertas": [
 {
 "id": 1273,
@@ -21,6 +21,17 @@
 "sub": "Sinalização de desancoragem das expectativas de inflação pressiona curva de juros e câmbio.",
 "hora": "17/12 08:20",
 "p": 1797506443,
+"outros": []
+},
+{
+"id": 1274,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Orçamento 2027: Relator apresenta parecer com R$ 68,9 bilhões em emendas parlamentares",
+"link": "https://www.estadao.com.br/economia/orcamento-2027-relator-apresenta-parecer-com-r-689-bilhoes-emendas-parlamentares/",
+"sub": "Relator apresenta parecer do Orçamento 2027 com R$ 68,9 bi em emendas, impactando o debate fiscal.",
+"hora": "17/12 08:20",
+"p": 1797506423,
 "outros": []
 },
 {
