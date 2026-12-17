@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 11:14",
+"atualizado": "17/12 11:19",
 "alertas": [
+{
+"id": 1299,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Saiba quem é Márcio Elias Rosa, novo ministro da Defesa",
+"link": "https://www.metropoles.com/brasil/saiba-quem-e-marcio-elias-rosa-novo-ministro-da-defesa",
+"sub": "Atualmente à frente do Mdic, Elias deixa o posto para chefiar a Defesa no lugar do então ministro José Múcio Monteiro",
+"hora": "17/12 11:18",
+"p": 1797517089,
+"outros": []
+},
 {
 "id": 1298,
 "nota": 7,
@@ -37,6 +48,11 @@
 "f": "O Globo",
 "t": "'Liquidação não é punição', diz diretor do BC sobre caso BRB",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/17/liquidacao-nao-e-punicao-diz-diretor-do-bc-sobre-caso-brb.ghtml"
+},
+{
+"f": "Folha",
+"t": "BRB reduziu de tamanho e virou problema menor para sistema financeiro, diz Galípolo",
+"l": "https://c-level.folha.uol.com.br/financas/2026/12/brb-reduziu-de-tamanho-e-virou-problema-menor-para-sistema-financeiro-diz-galipolo.shtml"
 }
 ]
 },
