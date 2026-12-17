@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 22:35",
+"atualizado": "16/12 22:39",
 "alertas": [
+{
+"id": 1240,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Mantendo jabutis, Senado amplia benefícios tributários à reciclagem e antecipa recursos do Fundo Social",
+"link": "https://valor.globo.com/politica/noticia/2026/12/16/mantendo-jabutis-senado-amplia-benefcios-tributrios-reciclagem-e-antecipa-recursos-do-fundo-social.ghtml",
+"sub": "O plenário do Senado aprovou nesta quarta-feira (16) o projeto de lei complementar que amplia benefícios tributários concedidos à cadeia produtiva da reciclagem no âmbito da reforma tributária e manteve uma série de jabutis durante a tramitação dele na Câmara dos Deputados. O texto também autoriza o",
+"hora": "16/12 22:29",
+"p": 1797470978,
+"outros": []
+},
 {
 "id": 1238,
 "nota": 8,
@@ -259,6 +270,11 @@
 "f": "CNN Brasil",
 "t": "Governo e Procuradoria do DF não se entendem sobre socorro ao BRB",
 "l": "https://www.cnnbrasil.com.br/blogs/thais-heredia/politica/governo-e-procuradoria-do-df-nao-se-entendem-sobre-socorro-ao-brb/"
+},
+{
+"f": "CNN Brasil",
+"t": "Dino devolve vista sobre caso Master e processo pode avançar no STF",
+"l": "https://www.cnnbrasil.com.br/politica/dino-devolve-vista-sobre-caso-master-e-processo-pode-avancar-no-stf/"
 }
 ]
 },
