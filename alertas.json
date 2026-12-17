@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 18:55",
+"atualizado": "17/12 19:00",
 "alertas": [
 {
 "id": 1402,
@@ -223,7 +223,13 @@
 "sub": "Com o ano legislativo praticamente no fim, senadores articulam alterar o texto da PEC (Proposta de Emenda à Constituição) que acaba com a reeleição para ampliar de oito para dez anos o mandato no Senado. A proposta modificada pode ser votada em plenário ainda nesta quinta-feira (17), na última seman",
 "hora": "17/12 16:11",
 "p": 1797534710,
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "Mandato de 10 anos para senadores trava PEC do fim da reeleição",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/negociacao-por-mandato-de-10-anos-para-senadores-trava-debate-sobre-pec-do-fim-da-reeleicao"
+}
+]
 },
 {
 "id": 1384,
@@ -389,6 +395,11 @@
 "f": "Veja",
 "t": "Acordo para salvar o BRB é fechado e banco permanecerá sob controle do Distrito Federal",
 "l": "https://veja.abril.com.br/economia/acordo-para-salvar-o-brb-e-fechado-e-banco-permanecera-sob-controle-do-distrito-federal/"
+},
+{
+"f": "Estadão",
+"t": "‘Queria falar aos trabalhadores do BRB que banco ficará 100% público’, diz governadora do DF",
+"l": "https://www.estadao.com.br/economia/queria-falar-aos-trabalhadores-do-brb-que-banco-ficara-100-publico-diz-governadora-do-df/"
 }
 ]
 },
@@ -5073,28 +5084,6 @@
 "f": "Valor",
 "t": "O novo round da reforma tributária",
 "l": "https://valor.globo.com/brasil/coluna/o-novo-round-da-reforma-tributaria.ghtml"
-}
-]
-},
-{
-"id": 1094,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Trabuco conversou com Rogério Ceron para secretaria-executiva e Bráulio Borges para SPE, diz fonte",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/15/trabuco-conversou-com-rogrio-ceron-para-secretaria-executiva-e-brulio-borges-para-spe-diz-fonte.ghtml",
-"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, mantém conversas com o atual secretário-executivo da pasta, Rogério Ceron, sobre sua permanência no cargo, disse fonte a par do assunto. Além disso, Trabuco recebeu o economista Bráulio Borges no escritório do Ministério da Fazenda em São Paulo para",
-"hora": "15/12 18:54",
-"p": 1797371680,
-"outros": [
-{
-"f": "Estadão",
-"t": "Grupo minoritário do PT também quer indicar ministro no Lula 4; saiba quem",
-"l": "https://www.estadao.com.br/politica/coluna-do-estadao/grupo-minoritario-do-pt-tambem-quer-indicar-ministro-no-lula-4-saiba-quem/"
-},
-{
-"f": "Valor",
-"t": "A lição sul-africana para Trabuco",
-"l": "https://valor.globo.com/opiniao/marcio-garcia/coluna/a-licao-sul-africana-para-trabuco.ghtml"
 }
 ]
 }
