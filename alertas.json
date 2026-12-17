@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 17:26",
+"atualizado": "17/12 17:31",
 "alertas": [
 {
 "id": 1395,
@@ -388,6 +388,11 @@
 "f": "UOL",
 "t": "A trapalhada de Nunes Marques e a queda anunciada de Dallagnol",
 "l": "https://noticias.uol.com.br/colunas/walter-maierovitch/2026/12/17/a-trapalhada-de-nunes-marques-e-a-queda-anunciada-de-dallagnol.htm"
+},
+{
+"f": "CBN",
+"t": "Deltan Dallagnol é diplomado senador; TSE tem maioria contra a candidatura",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/17/deltan-dallagnol-e-diplomado-senador-tse-tem-maioria-contra-a-candidatura.ghtml"
 },
 {
 "f": "G1",
@@ -5260,43 +5265,6 @@
 "hora": "15/12 17:39",
 "p": 1797367170,
 "outros": []
-},
-{
-"id": 1078,
-"nota": 8,
-"fonte": "PlatôBR",
-"titulo": "As alternativas do BRB e os ativos que Celina tenta colocar sobre a mesa",
-"link": "https://platobr.com.br/as-alternativas-do-brb-e-os-ativos-que-celina-tenta-colocar-sobre-a-mesa",
-"sub": "Com a compra do BRB pela Caixa Econômica Federal descartada pelo ministro da Fazenda, Dario Durigan, o governo de Celina Leão (PP) passou a discutir outros modelos de socorro ao banco, com o endosso do próximo titular da pasta, Luiz Carlos Trabuco. Uma das possibilidades é um empréstimo da Caixa ao",
-"hora": "15/12 17:31",
-"p": 1797366660,
-"outros": [
-{
-"f": "Estadão",
-"t": "Caso Master: Ibaneis pediu que BRB usasse patrocínio como ‘moeda de troca’, diz PF",
-"l": "https://www.estadao.com.br/politica/coluna-do-estadao/caso-master-ibaneis-pediu-que-brb-usasse-patrocinio-como-moeda-de-troca-diz-pf/"
-},
-{
-"f": "UOL",
-"t": "BRB investiu dinheiro no Master para Master comprar ações do BRB, mostra PF",
-"l": "https://noticias.uol.com.br/colunas/cezar-feitoza/2026/12/15/brb-investiu-dinheiro-no-master-para-master-comprar-acoes-do-brb-mostra-pf.htm"
-},
-{
-"f": "CNN Brasil",
-"t": "Gonet avalia denúncia unificada contra Vorcaro em 2027",
-"l": "https://www.cnnbrasil.com.br/blogs/luisa-martins/politica/gonet-avalia-denuncia-unificada-contra-vorcaro-em-2027/"
-},
-{
-"f": "CNN Brasil",
-"t": "Mendonça pede parecer da PGR sobre R$ 2,2 bi disputados por Master e BRB",
-"l": "https://www.cnnbrasil.com.br/politica/mendonca-pede-parecer-da-pgr-sobre-r-22-bi-disputados-por-master-e-brb/"
-},
-{
-"f": "Poder360",
-"t": "Veja fotos e vídeo de busca e apreensão contra Ibaneis",
-"l": "https://www.poder360.com.br/poder-justica/veja-fotos-e-video-de-busca-e-apreensao-contra-ibaneis/"
-}
-]
 }
 ]
 }
