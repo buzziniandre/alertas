@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 20:30",
+"atualizado": "17/12 20:34",
 "alertas": [
 {
 "id": 1412,
@@ -75,6 +75,16 @@
 "f": "CBN",
 "t": "Congresso derruba vetos e aprova aumento de salários do Judiciário e Senado",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/17/congresso-derruba-vetos-e-aprova-aumento-de-salarios-do-judiciario-e-senado.ghtml"
+},
+{
+"f": "Estadão",
+"t": "Congresso derruba vetos a reajustes salariais de servidores uma semana após aprovar ajuste fiscal",
+"l": "https://www.estadao.com.br/economia/congresso-derruba-vetos-a-reajustes-salariais-de-servidores-uma-semana-apos-aprovar-ajuste-fiscal/"
+},
+{
+"f": "Poder360",
+"t": "Congresso derruba vetos e libera reajuste a funcionários do Judiciário",
+"l": "https://www.poder360.com.br/poder-congresso/congresso-derruba-vetos-e-libera-reajuste-a-funcionarios-do-judiciario/"
 }
 ]
 },
@@ -5241,33 +5251,6 @@
 "f": "Poder360",
 "t": "Saiba como votou cada deputado na MP do Desenrola 3.0",
 "l": "https://www.poder360.com.br/poder-congresso/saiba-como-votou-cada-deputado-na-mp-do-desenrola-3-0/"
-}
-]
-},
-{
-"id": 1098,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Senado amplia dedução do IR e torna permanente incentivo à reciclagem",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/senado-amplia-deducao-do-ir-e-torna-permanente-incentivo-a-reciclagem.ghtm",
-"sub": "O Senado aprovou nesta terça-feira (15) um projeto que torna permanentes os incentivos fiscais à indústria da reciclagem e amplia a dedução do Imposto de Renda para empresas.",
-"hora": "15/12 20:30",
-"p": 1797377419,
-"outros": [
-{
-"f": "O Globo",
-"t": "Senado aprova projeto que torna permanentes incentivos fiscais à indústria da reciclagem",
-"l": "https://oglobo.globo.com/brasil/noticia/2026/12/15/senado-aprova-projeto-que-torna-permanentes-incentivos-fiscais-a-industria-da-reciclagem.ghtml"
-},
-{
-"f": "Valor",
-"t": "Câmara amplia benefícios tributários à reciclagem e antecipa recursos do Fundo Social para saúde e educação",
-"l": "https://valor.globo.com/politica/noticia/2026/12/15/cmara-amplia-benefcios-tributrios-reciclagem-e-antecipa-recursos-do-fundo-social-para-sade-e-educao.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Câmara aprova PLP da reciclagem com R$ 1,54 bi em “jabutis”",
-"l": "https://www.poder360.com.br/poder-congresso/camara-aprova-plp-da-reciclagem-com-r-154-bi-em-jabutis/"
 }
 ]
 }
