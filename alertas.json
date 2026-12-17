@@ -1,6 +1,28 @@
 {
-"atualizado": "17/12 19:00",
+"atualizado": "17/12 19:15",
 "alertas": [
+{
+"id": 1404,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Ceron deve deixar Fazenda e ficar fora da equipe de Trabuco",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/17/ceron-deve-deixar-fazenda-e-ficar-fora-da-equipe-de-trabuco.htm",
+"sub": "O atual secretário-executivo do Ministério da Fazenda, Rogério Ceron, deve deixar o Ministério da Fazenda até o fim deste ano. Com isso, ele não integrará a equipe do futuro ministro Luiz Carlos Trabuco, segundo apurou a coluna.",
+"hora": "17/12 19:14",
+"p": 1797545687,
+"outros": []
+},
+{
+"id": 1403,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Michelle Bolsonaro declara apoio a Marinho para a presidência do Senado",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/17/michelle-bolsonaro-declara-apoio-a-marinho-para-a-presidencia-do-senado.ghtml",
+"sub": "A ex-primeira-dama e senadora eleita pelo Distrito Federal, Michelle Bolsonaro, declarou apoio a Rogério Marinho (PL), para a presidência do Senado Federal. Nesta quinta-feira (17), a senadora publicou em suas redes sociais uma foto ao lado de Marinho e também do presidente do PL, Valdemar Costa Net",
+"hora": "17/12 19:02",
+"p": 1797544957,
+"outros": []
+},
 {
 "id": 1402,
 "nota": 7,
@@ -10,7 +32,23 @@
 "sub": "Conselho Monetário Nacional (CMN) proibiu nesta quinta-feira (17) que bancos, fintechs e administradoras de consórcios funcionem apenas com escritórios virtuais. A partir de agora, todas as institui...",
 "hora": "17/12 18:47",
 "p": 1797544020,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "CMN proíbe escritórios virtuais como sede de instituições financeiras",
+"l": "https://valor.globo.com/financas/noticia/2026/12/17/cmn-probe-escritrios-virtuais-como-sede-de-instituies-financeiras.ghtml"
+},
+{
+"f": "O Globo",
+"t": "BC proíbe escritório virtual e endurece regras para autorizar instituições financeiras",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/bc-proibe-escritorio-virtual-e-endurece-regras-para-autorizar-instituicoes-financeiras.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "CMN proíbe bancos de manter sede em escritórios virtuais",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cmn-proibe-bancos-de-manter-sede-em-escritorios-virtuais/"
+}
+]
 },
 {
 "id": 1401,
@@ -433,6 +471,11 @@
 "f": "Metrópoles",
 "t": "Servidores comemoram acordo para salvar BRB: “Dia de vitória”",
 "l": "https://www.metropoles.com/colunas/grande-angular/servidores-comemoram-acordo-para-salvar-brb-dia-de-vitoria"
+},
+{
+"f": "CNN Brasil",
+"t": "Justiça determina que B3 transfira 10,7 milhões de ações ao BRB",
+"l": "https://www.cnnbrasil.com.br/economia/money/negocios/justica-determina-que-b3-transfira-107-milhoes-de-acoes-ao-brb/"
 }
 ]
 },
@@ -604,6 +647,11 @@
 "f": "Veja",
 "t": "Banco Central decreta liquidação extrajudicial do BK Bank",
 "l": "https://veja.abril.com.br/economia/banco-central-decreta-liquidacao-extrajudicial-do-bk-bank/"
+},
+{
+"f": "Poder360",
+"t": "Tanure fala em sociedade com Vorcaro em mensagens sobre Master",
+"l": "https://www.poder360.com.br/poder-justica/tanure-fala-em-sociedade-com-vorcaro-em-mensagens-sobre-master/"
 }
 ]
 },
