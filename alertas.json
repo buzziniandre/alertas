@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 03:35",
+"atualizado": "17/12 04:02",
 "alertas": [
+{
+"id": 1255,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "STF começa a julgar hoje pedidos para adiar nova fase da reforma tributária",
+"link": "https://www.cnnbrasil.com.br/politica/stf-comeca-a-julgar-hoje-pedidos-para-adiar-nova-fase-da-reforma-tributaria/",
+"sub": "Início do julgamento no STF sobre adiamento da reforma tributária traz incerteza fiscal e inflacionária imediata.",
+"hora": "17/12 04:02",
+"p": 1797490939,
+"outros": []
+},
 {
 "id": 1254,
 "nota": 8,
@@ -104,7 +115,13 @@
 "sub": "O Congresso Nacional analisa nesta quinta-feira os dois projetos que vão orientar a execução do Orçamento de 2027: o projeto de Lei de diretrizes orçamentárias (PLDO) e o projeto de lei orçamentária anual (PLOA). A sessão conjunta de deputados e senadores está marcada para o meio-dia, e a pauta incl",
 "hora": "17/12 00:00",
 "p": 1797476400,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Congresso faz esforço para aprovar Orçamento de R$ 7,45 trilhões para 2027",
+"l": "https://www.cnnbrasil.com.br/politica/congresso-faz-esforco-para-aprovar-orcamento-de-r-745-trilhoes-para-2027/"
+}
+]
 },
 {
 "id": 1248,
@@ -115,7 +132,13 @@
 "sub": "Dias após o presidente Luiz Inácio Lula da Silva confrontar o presidente Donald Trump durante a cúpula do G20, o grupo das 20 maiores economias do mundo, a disputa do Brasil contra os EUA na Organização Mundial do Comércio (OMC), sobre o tarifaço imposto por Washington sobre as exportações brasileir",
 "hora": "17/12 00:00",
 "p": 1797476400,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Retaliações aos EUA são \"estratégias de pressão\", diz ex-secretário",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/retaliacoes-aos-eua-sao-estrategias-de-pressao-diz-ex-secretario/"
+}
+]
 },
 {
 "id": 1245,
@@ -4502,17 +4525,6 @@
 "sub": "Taxação de empresas de tecnologia deve render R$ 7 bilhões no ano que vem",
 "hora": "15/12 04:32",
 "p": 1797319954,
-"outros": []
-},
-{
-"id": 982,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Lula liberou R$ 124 milhões em emendas para bolsonaristas votarem ajuste",
-"link": "https://www.metropoles.com/colunas/andreza-matais/lula-liberou-r-124-milhoes-em-emendas-para-bolsonaristas-votarem-ajuste",
-"sub": "PL dos bolsonaristas foi o partido com mais emendas empenhadas na semana passada; governo aumentou ritmo dos empenhos em 77%",
-"hora": "15/12 04:00",
-"p": 1797318020,
 "outros": []
 },
 {
