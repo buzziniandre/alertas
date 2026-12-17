@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 21:58",
+"atualizado": "16/12 22:03",
 "alertas": [
+{
+"id": 1235,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Governo nega brecha em pacote fiscal e fala em ‘medidas legais’ após aprovação de jabutis na Câmara",
+"link": "https://www.estadao.com.br/economia/governo-nega-brecha-em-pacote-fiscal-e-fala-em-medidas-legais-apos-aprovacao-de-jabutis-na-camara/",
+"sub": "Manchete atualizada (antes: “Câmara muda texto após pressão do governo e cita taxação de big techs para compensar benefícios”).",
+"hora": "16/12 22:03",
+"p": 1797469400,
+"outros": []
+},
 {
 "id": 1233,
 "nota": 8,
@@ -54,6 +65,11 @@
 "f": "O Globo",
 "t": "Senado aprova projeto que concede benefícios fiscais à reciclagem com ‘jabutis’ sobre companhia aéreas e Copa do Mundo Feminina",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/16/senado-aprova-projeto-que-concede-beneficios-fiscais-a-reciclagem-com-jabutis-sobre-companhia-aereas-e-copa-do-mundo-feminina.ghtml"
+},
+{
+"f": "Folha",
+"t": "Senado aprova isenção de IBS e CBS para catadores de recicláveis",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-isencao-de-ibs-e-cbs-para-catadores-de-reciclaveis.shtml"
 }
 ]
 },
@@ -95,7 +111,7 @@
 },
 {
 "f": "CNN Brasil",
-"t": "Senado muda texto do Desenrola 3.0 e medida provisória retorna à Câmara",
+"t": "Senado muda medida provisória do Desenrola 3.0 e texto retorna à Câmara",
 "l": "https://www.cnnbrasil.com.br/politica/senado-muda-texto-do-desenrola-3-0-e-medida-provisoria-retorna-a-camara/"
 }
 ]
@@ -266,6 +282,11 @@
 "f": "CNN Brasil",
 "t": "Governo prorroga por dois meses imposto sobre exportação de petróleo",
 "l": "https://www.cnnbrasil.com.br/infra/governo-prorroga-por-dois-meses-imposto-sobre-exportacao-de-petroleo/"
+},
+{
+"f": "O Globo",
+"t": "Governo mantém imposto de 12% sobre exportação de petróleo por até 60 dias",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/governo-mantem-imposto-de-12percent-sobre-exportacao-de-petroleo-por-ate-60-dias.ghtml"
 }
 ]
 },
@@ -757,17 +778,6 @@
 "sub": "Uma das medidas em discussão para compensar a renúncia fiscal decorrente da ampliação dos limites do Simples Nacional é o endurecimento das regras para combater a “pejotização”. O projeto que aumenta o limite de faturamento está na pauta da Câmara dos Deputados. A alternativa em discussão é vista co",
 "hora": "16/12 17:04",
 "p": 1797451468,
-"outros": []
-},
-{
-"id": 1193,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Governo nega brecha em pacote fiscal e fala em ‘medidas legais’ após aprovação de jabutis na Câmara",
-"link": "https://www.estadao.com.br/economia/governo-nega-brecha-em-pacote-fiscal-e-fala-em-medidas-legais-apos-aprovacao-de-jabutis-na-camara/",
-"sub": "Governo tenta conter danos de jabutis no pacote fiscal, sinalizando risco à credibilidade da meta de resultado primário.",
-"hora": "16/12 16:32",
-"p": 1797449526,
 "outros": []
 },
 {
