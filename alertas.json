@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 20:55",
+"atualizado": "17/12 20:57",
 "alertas": [
+{
+"id": 1415,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Receita inclui 38 benefícios fiscais em declaração a partir de 2027",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/17/receita-inclui-38-beneficios-fiscais-em-declaracao-a-partir-de-2027.ghtm",
+"sub": "A Receita Federal incluiu 38 benefícios tributários na lista de itens que devem ser informados na Dirbi (Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária) a partir do período de apuração de janeiro de 2027, informou o Governo Federal.",
+"hora": "17/12 20:53",
+"p": 1797551583,
+"outros": []
+},
 {
 "id": 1414,
 "nota": 7,
