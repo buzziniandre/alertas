@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 15:48",
+"atualizado": "17/12 15:50",
 "alertas": [
+{
+"id": 1376,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Lula 4 trocará comandantes militares; saiba quem deve assumir",
+"link": "https://oglobo.globo.com/blogs/vera-magalhaes/post/2026/12/lula-4-trocara-comandantes-militares-saiba-quem-deve-assumir.ghtml",
+"sub": "Além da confirmação de Márcio Elias Rosa como ministro da Defesa do governo Lula 4, também foi batido o martelo quanto à troca dos comandantes das Forças Armadas, e a escolha dos nomes também está praticamente certa. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matér",
+"hora": "17/12 15:46",
+"p": 1797533173,
+"outros": []
+},
 {
 "id": 1375,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "A governadora do Distrito Federal , Celina Leão (PP), afirmou nesta quinta-feira (17) que existe um acordo com o governo federal para salvar o BRB (Banco de Brasília) e que o banco seguirá público. Leia mais (12/17/2026 - 15h38)",
 "hora": "17/12 15:38",
 "p": 1797532680,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Celina Leão diz que BRB seguirá “100% público” após acordo",
+"l": "https://www.poder360.com.br/poder-economia/celina-leao-diz-que-brb-seguira-100-publico-apos-acordo/"
+}
+]
 },
 {
 "id": 1374,
