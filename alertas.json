@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 17:44",
+"atualizado": "17/12 17:51",
 "alertas": [
 {
 "id": 1395,
@@ -171,6 +171,11 @@
 "f": "G1",
 "t": "Conselho do FGTS reduz juros do Minha Casa, Minha Vida e aumenta teto de valor para imóveis",
 "l": "https://g1.globo.com/economia/noticia/2026/12/17/conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-e-aumenta-teto-de-valor-para-imoveis.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Conselho do FGTS aprova redução de juros no Minha Casa, Minha Vida",
+"l": "https://www.poder360.com.br/poder-economia/conselho-do-fgts-aprova-reducao-de-juros-no-minha-casa-minha-vida/"
 }
 ]
 },
@@ -5219,28 +5224,6 @@
 "f": "CNN Brasil",
 "t": "CNI manda carta a Lula com pedido de veto sobre recursos do Sistema S",
 "l": "https://www.cnnbrasil.com.br/blogs/daniel-rittner/politica/cni-manda-carta-a-lula-com-pedido-de-veto-sobre-recursos-do-sistema-s/"
-}
-]
-},
-{
-"id": 1081,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Senado votará nesta semana PEC do fim da reeleição para o Executivo a partir de 2028, indica Alcolumbre",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/senado-votara-nesta-semana-pec-do-fim-da-reeleicao-para-o-executivo-a-partir-de-2028-indica-alcolumbre.shtml",
-"sub": "O presidente do Senado , Davi Alcolumbre ( União Brasil -AP), indicou que a Casa deve votar, ainda nesta semana, a PEC (proposta de emenda à Constituição) que acaba com a reeleição para cargos do Executivo a partir de 2028 e unifica as eleições municipais e nacionais a partir de 2034, estabelecendo",
-"hora": "15/12 17:48",
-"p": 1797367680,
-"outros": [
-{
-"f": "SBT News",
-"t": "Alcolumbre sinaliza votar PEC que acaba com reeleição ainda neste ano",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/alcolumbre-sinaliza-votar-pec-que-acaba-com-reeleicao-ainda-neste-ano"
-},
-{
-"f": "O Globo",
-"t": "Alcolumbre diz haver consenso pela PEC do fim da reeleição e promete encaminhar votação",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/16/alcolumbre-diz-haver-consenso-pela-pec-do-fim-da-reeleicao-e-promete-encaminhar-votacao.ghtml"
 }
 ]
 },
