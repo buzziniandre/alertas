@@ -1,15 +1,15 @@
 {
-"atualizado": "17/12 15:16",
+"atualizado": "17/12 15:19",
 "alertas": [
 {
 "id": 1367,
 "nota": 7,
 "fonte": "Metrópoles",
-"titulo": "Orçamento 2027: comissão aprova texto-base com R$ 68,7 bilhões em emendas",
+"titulo": "Orçamento 2027: comissão aprova recorde de emendas e verbas para Lula 4",
 "link": "https://www.metropoles.com/brasil/orcamento-2027-comissao-aprova-687-bilhoes-em-emendas",
-"sub": "Valor é recorde e supera em quase 13% as emendas deste ano. Proposta também destina R$ 24,2 bilhões extras a promessas do Lula 4",
-"hora": "17/12 15:11",
-"p": 1797531081,
+"sub": "Manchete atualizada (antes: “Orçamento 2027: comissão aprova texto-base com R$ 68,7 bilhões em emendas”).",
+"hora": "17/12 15:19",
+"p": 1797531540,
 "outros": [
 {
 "f": "G1",
@@ -25,6 +25,11 @@
 "f": "CNN Brasil",
 "t": "Comissão aprova texto-base do Orçamento de 2027 com recorde de emendas",
 "l": "https://www.cnnbrasil.com.br/politica/comissao-aprova-projeto-do-orcamento-de-2027/"
+},
+{
+"f": "Folha",
+"t": "Comissão aprova Orçamento com superávit de R$ 35,3 bi e texto vai ao plenário",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-amplia-previsao-de-receitas-em-r-31-bi-no-orcamento-de-2027-e-emendas-vao-a-r-69-bi.shtml"
 }
 ]
 },
@@ -357,7 +362,13 @@
 "sub": "Ministro estima deficit primário de 0,4% do PIB em 2026 e afirma que governo teria superavit sem as subvenções",
 "hora": "17/12 13:15",
 "p": 1797524150,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Durigan estima gasto de R$ 60 bilhões com subsídios a combustíveis",
+"l": "https://www.metropoles.com/brasil/durigan-estima-gasto-de-r-60-bilhoes-com-subsidios-a-combustiveis"
+}
+]
 },
 {
 "id": 1342,
@@ -817,17 +828,6 @@
 "sub": "O presidente Luiz Inácio Lula da Silva e o ministro da Saúde, Alexandre Padilha, durante visita ao Hospital de Amor, em Barretos, no interior de São Paulo, no dia 15 de maio de 2026 Wallison Breno/Presidência da República O presidente Luiz Inácio Lula da Silva (PT) deve anunciar ainda nesta quinta-f",
 "hora": "17/12 11:42",
 "p": 1797518534,
-"outros": []
-},
-{
-"id": 1305,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Congresso amplia previsão de receitas em R$ 31 bi no Orçamento de 2027 e emendas vão a R$ 69 bi",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-amplia-previsao-de-receitas-em-r-31-bi-no-orcamento-de-2027-e-emendas-vao-a-r-69-bi.shtml",
-"sub": "O Congresso Nacional se reúne nesta quinta-feira (16) para votar os dois projetos que guiarão a execução orçamentária do primeiro ano do quarto mandato do presidente Luiz Inácio Lula da Silva (PT). Leia mais (12/17/2026 - 11h39)",
-"hora": "17/12 11:39",
-"p": 1797518340,
 "outros": []
 },
 {
