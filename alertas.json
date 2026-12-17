@@ -1,15 +1,15 @@
 {
-"atualizado": "16/12 22:05",
+"atualizado": "16/12 22:10",
 "alertas": [
 {
-"id": 1236,
+"id": 1237,
 "nota": 8,
 "fonte": "Estadão",
 "titulo": "Governo nega brecha em pacote fiscal e fala em ‘medidas legais’ após aprovação de jabutis na Câmara",
 "link": "https://www.estadao.com.br/economia/governo-nega-brecha-em-pacote-fiscal-e-fala-em-medidas-legais-apos-aprovacao-de-jabutis-na-camara/",
 "sub": "Manchete atualizada (antes: “Câmara muda texto após pressão do governo e cita taxação de big techs para compensar benefícios”).",
-"hora": "16/12 22:05",
-"p": 1797469535,
+"hora": "16/12 22:09",
+"p": 1797469799,
 "outros": []
 },
 {
@@ -113,6 +113,11 @@
 "f": "CNN Brasil",
 "t": "Senado muda medida provisória do Desenrola 3.0 e texto retorna à Câmara",
 "l": "https://www.cnnbrasil.com.br/politica/senado-muda-texto-do-desenrola-3-0-e-medida-provisoria-retorna-a-camara/"
+},
+{
+"f": "SBT News",
+"t": "Senado aprova Desenrola 3.0, que volta à Câmara",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/senado-aprova-desenrola-3-0-que-volta-a-camara"
 }
 ]
 },
