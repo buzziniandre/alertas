@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 07:07",
+"atualizado": "17/12 07:16",
 "alertas": [
 {
 "id": 1263,
@@ -4439,43 +4439,6 @@
 "hora": "15/12 08:10",
 "p": 1797333044,
 "outros": []
-},
-{
-"id": 995,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Governo cria grupo para propor contramedidas a tarifas dos EUA",
-"link": "https://www.poder360.com.br/poder-governo/governo-cria-grupo-para-propor-contramedidas-a-tarifas-dos-eua/",
-"sub": "Resolução do Comitê Executivo de Gestão da Câmara de Comércio Exterior foi publicada nesta 3ª feira (15.dez) no “Diário Oficial da União”",
-"hora": "15/12 07:12",
-"p": 1797329549,
-"outros": [
-{
-"f": "G1",
-"t": "Como Lula negocia com vizinhos de Trump para 'driblar' efeitos do tarifaço dos EUA",
-"l": "https://g1.globo.com/economia/noticia/2026/12/15/como-lula-negocia-com-vizinhos-de-trump-para-driblar-efeitos-do-tarifaco-dos-eua.ghtml"
-},
-{
-"f": "UOL",
-"t": "Governo cria grupo de trabalho para propor retaliação a tarifaço dos EUA",
-"l": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/15/camex-cria-grupo-de-trabalho-para-propor-medidas-de-retaliacao-a-tarifaco-dos-eua.htm"
-},
-{
-"f": "Metrópoles",
-"t": "Lula critica uso do comércio como arma (bem na cara de Trump)",
-"l": "https://www.metropoles.com/blog-do-noblat/lula-critica-uso-do-comercio-como-arma-bem-na-cara-de-trump"
-},
-{
-"f": "O Globo",
-"t": "Brasil, Canadá e México articulam aliança comercial e de segurança em meio a tensões com Trump, diz agência",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/brasil-canada-e-mexico-articulam-alianca-comercial-e-de-seguranca-em-meio-a-tensoes-com-trump-diz-agencia.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Alvos do tarifaço de Trump, Brasil e Canadá abrem negociação comercial e selam parceria com México",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/alvos-do-tarifaco-de-trump-brasil-e-canada-abrem-negociacao-comercial-e-selam-parceria-com-mexico.ghtml"
-}
-]
 },
 {
 "id": 1001,
