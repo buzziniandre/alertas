@@ -1,5 +1,5 @@
 {
-"atualizado": "16/12 22:28",
+"atualizado": "16/12 22:35",
 "alertas": [
 {
 "id": 1238,
@@ -32,6 +32,17 @@
 "sub": "Manchete atualizada (antes: “Impasse sobre Fonteles no MEC cria rusga no PT e faz Lula adiar anúncios de novos ministros”). Divergências sobre a possível ida do governador reeleito do Piauí, Rafael Fonteles (PT), para o Ministério da Educação (MEC) foram o principal motivo para que o presidente Luiz",
 "hora": "16/12 21:58",
 "p": 1797469134,
+"outros": []
+},
+{
+"id": 1239,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Senado aprova redução de 40% nos tributos para cias aéreas; renúncia estimada é de R$ 1,5 bi",
+"link": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/16/senado-aprova-reducao-de-40-nos-tributos-para-cias-aereas-renuncia-estimada-e-de-r-15-bi.htm",
+"sub": "O Senado aprovou nesta quarta-feira, 16, por 61 a 8, o Projeto de Lei Complementar com uma redução de 40% nas alíquotas do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS) para companhias aéreas enquadradas como regionais. O texto segue para sanção.",
+"hora": "16/12 21:51",
+"p": 1797468660,
 "outros": []
 },
 {
@@ -123,6 +134,11 @@
 "f": "Folha",
 "t": "Senado aprova Desenrola 3.0 com versão para MEIs; texto volta à Câmara",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-desenrola-30-com-versao-para-meis-texto-volta-a-camara.shtml"
+},
+{
+"f": "Valor",
+"t": "Senado aprova MP do programa Desenrola 3.0 com jabutis",
+"l": "https://valor.globo.com/politica/noticia/2026/12/16/senado-aprova-mp-do-programa-desenrola-30-com-jabutis.ghtml"
 }
 ]
 },
@@ -4332,90 +4348,6 @@
 "hora": "14/12 22:57",
 "p": 1797299856,
 "outros": []
-},
-{
-"id": 974,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Federalização é descartada e situação do BRB se complica",
-"link": "https://valor.globo.com/financas/noticia/2026/12/14/caminho-para-brb-nao-e-aquisicao-pela-caixa-diz-durigan.ghtml",
-"sub": "Manchete atualizada (antes: “Caminho para o Banco de Brasília não é aquisição pela Caixa, diz Durigan”).",
-"hora": "14/12 22:34",
-"p": 1797298474,
-"outros": [
-{
-"f": "Folha",
-"t": "Atuação de Viviane Barci para Master dependia de aval de Moraes, indica diálogo",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/atuacao-de-viviane-barci-para-master-dependia-de-aval-de-moraes-indica-dialogo.shtml"
-},
-{
-"f": "Metrópoles",
-"t": "Master cita bloqueios do STF para não pagar custas em ações de aposentados",
-"l": "https://www.metropoles.com/colunas/manoela-alcantara/master-cita-bloqueios-do-stf-para-nao-pagar-custas-em-acoes-de-aposentados"
-},
-{
-"f": "O Globo",
-"t": "Situação do BRB se deteriora, mas 'não representa risco sistêmico'",
-"l": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/situacao-do-brb-se-deteriora-mas-nao-representa-risco-sistemico.ghtml"
-}
-]
-},
-{
-"id": 975,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Com voto de Gilmar, STF tem 4 a 0 para manter início da 5x2 na 4ª (16/12)",
-"link": "https://www.metropoles.com/brasil/com-voto-de-gilmar-stf-tem-4-a-0-para-manter-inicio-da-5x2-na-4a-16-12",
-"sub": "Ministros votam para manter início da transição para a nova jornada de trabalho nesta quarta-feira (16/12). Julgamento termina na terça",
-"hora": "14/12 22:34",
-"p": 1797298442,
-"outros": [
-{
-"f": "Folha",
-"t": "STF tem 4 votos a 0 por manter fim da escala 6x1 nesta quarta (16)",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/stf-comeca-a-julgar-em-plenario-virtual-regras-de-transicao-da-escala-5x2.shtml"
-},
-{
-"f": "O Globo",
-"t": "Escala 5x2: empregadores de trabalhadores domésticos terão que adaptar contratos e atualizar eSocial",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/escala-5x2-empregadores-de-trabalhadores-domesticos-terao-que-adaptar-contratos-e-atualizar-esocial.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Escala 5x2: STF deve concluir hoje julgamento que discute adiamento do início da nova jornada",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/escala-5x2-stf-deve-concluir-hoje-julgamento-que-discute-adiamento-do-inicio-da-nova-jornada.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Fim da escala 6x1:entenda o que muda para empregadores de babás, cuidadores e empregadas domésticas",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/fim-da-escala-6x1entenda-o-que-muda-para-empregadores-de-babas-cuidadores-e-empregadas-domesticas.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Em voto, Gilmar diz que fim da 6 X 1 “não comporta solução linear”",
-"l": "https://www.poder360.com.br/poder-justica/em-voto-gilmar-diz-que-fim-da-6-x-1-nao-comporta-solucao-linear/"
-},
-{
-"f": "CNN Brasil",
-"t": "STF conclui hoje análise da 5x2 a um dia da transição para nova jornada",
-"l": "https://www.cnnbrasil.com.br/politica/stf-conclui-hoje-analise-da-5x2-a-um-dia-da-transicao-para-nova-jornada/"
-},
-{
-"f": "Poder360",
-"t": "STF tem 5 votos a 0 para manter fim da 6 X 1 na 4ª",
-"l": "https://www.poder360.com.br/poder-justica/stf-tem-5-votos-a-0-para-manter-fim-da-6-x-1-na-4a/"
-},
-{
-"f": "Valor",
-"t": "Zanin vota com Dino para manter fim da escala 6x1 na quarta-feira; STF deve concluir julgamento hoje",
-"l": "https://valor.globo.com/legislacao/noticia/2026/12/15/zanin-vota-com-dino-para-manter-fim-da-escala-6x1-na-quarta-feira-stf-deve-concluir-julgamento-hoje.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Escala 5x2: Zanin acompanha relator, e STF tem cinco votos para manter o início da nova jornada de trabalho na quarta-feira",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/escala-5x2-zanin-acompanha-relator-e-stf-tem-cinco-votos-para-manter-o-inicio-da-nova-jornada-de-trabalho-na-quarta-feira.ghtml"
-}
-]
 }
 ]
 }
