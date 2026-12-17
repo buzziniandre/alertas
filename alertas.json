@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 05:47",
+"atualizado": "17/12 05:52",
 "alertas": [
 {
 "id": 1261,
@@ -4515,43 +4515,6 @@
 "hora": "15/12 06:00",
 "p": 1797325245,
 "outros": []
-},
-{
-"id": 990,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Ajuste fiscal: governo enviará projeto de lei para combater supersalários",
-"link": "https://www.metropoles.com/brasil/ajuste-fiscal-governo-enviara-projeto-de-lei-para-combater-supersalarios",
-"sub": "Governo enviará projeto de lei para combater supersalários, com impacto fiscal relevante para o ajuste.",
-"hora": "15/12 05:51",
-"p": 1797324709,
-"outros": [
-{
-"f": "PlatôBR",
-"t": "'Sem punição, farra dos supersalários vai continuar', diz ex-relator",
-"l": "https://platobr.com.br/sem-punicao-farra-dos-supersalarios-vai-continuar-diz-ex-relator"
-},
-{
-"f": "UOL",
-"t": "Discussão sobre salários exige diálogo prévio entre os três Poderes, diz Fachin em nota",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/15/discussao-sobre-salarios-exige-dialogo-previo-entre-os-tres-poderes-diz-fachin-em-nota.htm"
-},
-{
-"f": "Veja",
-"t": "A reação de Fachin ao projeto do governo sobre corte nos supersalários",
-"l": "https://veja.abril.com.br/politica/a-reacao-de-fachin-ao-projeto-do-governo-sobre-corte-nos-supersalarios/"
-},
-{
-"f": "Valor",
-"t": "Fachin fala em responsabilidade fiscal e pede diálogo institucional em meio à discussão sobre supersalários",
-"l": "https://valor.globo.com/politica/noticia/2026/12/15/fachin-fala-em-responsabilidade-fiscal-e-pede-dialogo-institucional-em-meio-a-discussao-sobre-supersalarios.ghtml"
-},
-{
-"f": "Veja",
-"t": "O balde de água fria de Motta nos planos do governo sobre projeto do fim dos supersalários",
-"l": "https://veja.abril.com.br/politica/o-balde-de-agua-fria-de-motta-nos-planos-do-governo-sobre-projeto-do-fim-dos-supersalarios/"
-}
-]
 }
 ]
 }
