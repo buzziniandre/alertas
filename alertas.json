@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 20:50",
+"atualizado": "17/12 20:55",
 "alertas": [
 {
 "id": 1414,
@@ -10,7 +10,18 @@
 "sub": "União, Estados e municípios terão responsabilidade compartilhada pelo setor, mas governo federal não será obrigado a subsidiar tarifas",
 "hora": "17/12 20:50",
 "p": 1797551402,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Congresso derruba veto a lei que flexibiliza CLT para contratação de jovens",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/congresso-derruba-veto-a-lei-que-flexibiliza-clt-para-contratacao-de-jovens.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Congresso derruba veto e cria contrato de primeiro emprego com FGTS menor",
+"l": "https://www.metropoles.com/brasil/congresso-derruba-veto-e-cria-contrato-de-primeiro-emprego-com-fgts-menor"
+}
+]
 },
 {
 "id": 1413,
@@ -5253,17 +5264,6 @@
 "l": "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-sobre-catadores-com-r-15-bilhao-em-jabutis/"
 }
 ]
-},
-{
-"id": 1100,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "O duro recado que o ex-chefe da OMC ouviu do governo Trump sobre o tarifaço.",
-"link": "https://www.metropoles.com/colunas/grande-angular/o-duro-recado-que-o-ex-chefe-da-omc-ouviu-do-governo-trump-sobre-o-tarifaco",
-"sub": "Integrantes do governo Trump disseram a Roberto Azevêdo que negociação do tarifaço seria unilateral, sem contrapartidas dos EUA",
-"hora": "15/12 20:53",
-"p": 1797378806,
-"outros": []
 }
 ]
 }
