@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 00:24",
+"atualizado": "17/12 01:21",
 "alertas": [
+{
+"id": 1251,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Senado aprova MP do novo Desenrola com mudanças e texto volta à Câmara",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/16/senado-aprova-mp-do-novo-desenrola-com-mudancas-e-texto-volta-a-camara.ghtml",
+"sub": "Manchete atualizada (antes: “Congresso aprova MP do novo Desenrola e texto vai à sanção”). O Senado aprovou nesta quarta-feira a medida provisória (MP) que institui o Desenrola 3.0, programa do governo federal que prevê até R$ 15 bilhões para a renegociação de dívidas. Como houve mudanças em relação",
+"hora": "17/12 01:21",
+"p": 1797481269,
+"outros": []
+},
 {
 "id": 1250,
 "nota": 8,
@@ -98,6 +109,11 @@
 "f": "Metrópoles",
 "t": "Congresso aprova reajustes nos salários de servidores da Câmara e da DPU",
 "l": "https://www.metropoles.com/brasil/congresso-aprova-reajustes-nos-salarios-de-servidores-da-camara-e-da-dpu"
+},
+{
+"f": "Valor",
+"t": "Senado aprova aumento salarial para servidores de Câmara e Defensoria Pública; texto vai a sanção",
+"l": "https://valor.globo.com/politica/noticia/2026/12/17/senado-aprova-aumento-salarial-para-servidores-de-cmara-e-defensoria-pblica-texto-vai-a-sano.ghtml"
 }
 ]
 },
@@ -279,11 +295,6 @@
 "f": "UOL",
 "t": "Senado aprova texto-base do Desenrola 3.0 com mudanças; MP volta à Câmara",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/16/senado-desenrola-30-limpa-nome-pessoas-fisicas-meis.ghtm"
-},
-{
-"f": "O Globo",
-"t": "Senado aprova MP do novo Desenrola com mudanças e texto volta à Câmara",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/senado-aprova-mp-do-novo-desenrola-com-mudancas-e-texto-volta-a-camara.ghtml"
 },
 {
 "f": "Metrópoles",
