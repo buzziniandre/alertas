@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 09:14",
+"atualizado": "17/12 09:16",
 "alertas": [
+{
+"id": 1281,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "BC corta projeção de PIB em 2027 à metade, para 0,7%",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/17/bc-reduz-projecao-de-pib-de-2026-a-17percent-e-de-2027-a-07percent.ghtml",
+"sub": "Manchete atualizada (antes: “BC reduz projeção de PIB de 2026 a 1,7% e de 2027 a 0,7%”). O Banco Central reduziu a projeção para o crescimento do Produto Interno Bruto (PIB) deste ano de 1,8% para 1,7% nesta quinta-feira. A revisão consta do Relatório de Política Monetária (RPM). Para 2027, a estima",
+"hora": "17/12 09:16",
+"p": 1797509800,
+"outros": []
+},
 {
 "id": 1279,
 "nota": 8,
@@ -191,18 +202,13 @@
 {
 "id": 1268,
 "nota": 7,
-"fonte": "O Globo",
-"titulo": "BC reduz projeção de PIB de 2026 a 1,7% e de 2027 a 0,7%",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/17/bc-reduz-projecao-de-pib-de-2026-a-17percent-e-de-2027-a-07percent.ghtml",
-"sub": "O Banco Central reduziu a projeção para o crescimento do Produto Interno Bruto (PIB) deste ano de 1,8% para 1,7% nesta quinta-feira. A revisão consta do Relatório de Política Monetária (RPM). Para 2027, a estimativa caiu pela metade, de 1,4% para 0,7%. A mudança na projeção do PIB ocorreu após a que",
+"fonte": "G1",
+"titulo": "Banco Central corta projeção de crescimento do PIB para 0,7% em 2027, pior resultado em sete anos, e prevê mais inflação",
+"link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-corta-projecao-de-crescimento-do-pib-para-07percent-em-2027-pior-resultado-em-sete-anos-e-preve-mais-inflacao.ghtml",
+"sub": "O Banco Central (BC) reduziu sua estimativa para o crescimento do Produto Interno Bruto (PIB) neste ano de 1,8% para 1,7%. Para 2027, o primeiro da nova gestão do presidente Luiz Inácio Lula da Silva, a autoridade monetária baixou a projeção de alta da economia de 1,4% pra 0,7% — o pior resultado em",
 "hora": "17/12 08:01",
-"p": 1797505298,
+"p": 1797505318,
 "outros": [
-{
-"f": "G1",
-"t": "Banco Central corta projeção de crescimento do PIB para 0,7% em 2027, pior resultado em sete anos, e prevê mais inflação",
-"l": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-corta-projecao-de-crescimento-do-pib-para-07percent-em-2027-pior-resultado-em-sete-anos-e-preve-mais-inflacao.ghtml"
-},
 {
 "f": "CNN Brasil",
 "t": "Banco Central reduz projeção de crescimento do PIB de 2027 para 0,7%",
