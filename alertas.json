@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 16:10",
+"atualizado": "17/12 16:13",
 "alertas": [
 {
 "id": 1384,
@@ -5326,28 +5326,6 @@
 "hora": "15/12 16:15",
 "p": 1797362156,
 "outros": []
-},
-{
-"id": 1064,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Escala 5x2: STF forma maioria para manter calendário de implementação da nova jornada",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/15/escala-5x2-stf-forma-maioria-para-manter-calendario-de-implementacao-da-nova-jornada.ghtml",
-"sub": "O Supremo Tribunal Federal (STF) formou maioria para manter o cronograma de implementação da escala de trabalho 5x2 conforme aprovado pelo Congresso Nacional. Cinco ministros acompanharam o voto do ministro Flávio Dino. Pelo entendimento, a nova escala de trabalho, que prevê dois dias de descanso se",
-"hora": "15/12 16:06",
-"p": 1797361595,
-"outros": [
-{
-"f": "O Globo",
-"t": "Escala 5x2: STF forma maioria para para nova jornada a partir desta quarta-feira; entenda ponto a ponto a decisão",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/escala-5x2-stf-forma-maioria-para-para-nova-jornada-a-partir-desta-quarta-feira-entenda-ponto-a-ponto-a-decisao.ghtml"
-},
-{
-"f": "Folha",
-"t": "'O fim da 6x1 é uma conquista histórica para os trabalhadores; transição exigirá adaptação', diz leitor",
-"l": "https://www1.folha.uol.com.br/paineldoleitor/2026/12/o-fim-da-6x1-e-uma-conquista-historica-para-os-trabalhadores-transicao-exigira-adaptacao-diz-leitor.shtml"
-}
-]
 }
 ]
 }
