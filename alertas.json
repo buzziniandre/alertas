@@ -1,6 +1,34 @@
 {
-"atualizado": "17/12 15:03",
+"atualizado": "17/12 15:07",
 "alertas": [
+{
+"id": 1364,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Subir juros não vai sensibilizar Trump a abrir estreito de Hormuz e não vai resolver El Niño, diz Galípolo",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/subir-juros-nao-vai-sensibilizar-trump-a-abrir-estreito-de-hormuz-e-nao-vai-resolver-el-nino-diz-galipolo.shtml",
+"sub": "A cúpula do Banco Central defendeu nesta quinta-feira (17) a estratégia do Copom (Comitê de Política Monetária) de manter a taxa básica de juros ( Selic ) parada em 13,75% ao ano, diante de um cenário de maior inflação e menor crescimento da atividade econômica em meio a incertezas domésticas e glob",
+"hora": "17/12 15:03",
+"p": 1797530580,
+"outros": []
+},
+{
+"id": 1363,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Alvo da Operação Carbono Oculto por ligações com o PCC, fintech BK Bank é liquidada pelo BC",
+"link": "https://www.estadao.com.br/economia/alvo-da-operacao-carbono-oculto-por-ligacoes-com-o-pcc-fintech-bk-bank-e-liquidada-pelo-bc/",
+"sub": "BC liquida fintech BK Bank, ligada ao PCC na Operação Carbono Oculto, em ação de intervenção no sistema financeiro.",
+"hora": "17/12 14:57",
+"p": 1797530248,
+"outros": [
+{
+"f": "UOL",
+"t": "BRB continua banco público e GDF fecha acordo com Fazenda, diz governadora",
+"l": "https://noticias.uol.com.br/colunas/cezar-feitoza/2026/12/17/brb-continua-banco-publico-e-gdf-fecha-acordo-com-fazenda-diz-governadora.htm"
+}
+]
+},
 {
 "id": 1362,
 "nota": 7,
@@ -5084,17 +5112,6 @@
 "sub": "O custo anual do transporte gratuito aos fins de semana deve ser de R$ 13,55 bilhões a R$ 15,49 bilhões, projeta estudo",
 "hora": "15/12 15:14",
 "p": 1797358452,
-"outros": []
-},
-{
-"id": 1049,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Aliados veem pouca chance de Marcos Pereira aceitar ministério de Lula",
-"link": "https://www.metropoles.com/brasil/aliados-veem-pouca-chance-de-marcos-pereira-aceitar-ministerio-de-lula",
-"sub": "Integrantes do partido avaliam que entrada de presidente da sigla na Esplanada criaria clima ruim com Tarcísio de Freitas",
-"hora": "15/12 15:04",
-"p": 1797357840,
 "outros": []
 }
 ]
