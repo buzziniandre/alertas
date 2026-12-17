@@ -1,15 +1,37 @@
 {
-"atualizado": "17/12 12:52",
+"atualizado": "17/12 12:54",
 "alertas": [
+{
+"id": 1325,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Durigan diz que Trabuco precisará fazer novo ajuste, mas vê caminho pavimentado",
+"link": "https://veja.abril.com.br/politica/durigan-diz-que-trabuco-precisara-fazer-novo-ajuste-mas-ves-caminho-pavimentado/",
+"sub": "Para ministro, se Trabuco continuar na mesma trajetória do ponto de vista fiscal, o problema do país nesse segmento estará solucionado",
+"hora": "17/12 12:51",
+"p": 1797522663,
+"outros": []
+},
 {
 "id": 1323,
 "nota": 7,
 "fonte": "Metrópoles",
 "titulo": "Durigan: proposta de acordo prevê segregar R$ 24 bilhões do BRB",
 "link": "https://www.metropoles.com/brasil/durigan-proposta-de-acordo-preve-segregar-r-24-bilhoes-do-brb",
-"sub": "Acordo para salvar o BRB com segregacao de R$ 24 bi reduz risco sistemico",
-"hora": "17/12 12:49",
-"p": 1797522582,
+"sub": "Afirmação foi realizada durante um café com jornalistas realizado na sede do ministério. Banco vive crise desde negócios com o Master",
+"hora": "17/12 12:48",
+"p": 1797522514,
+"outros": []
+},
+{
+"id": 1324,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "‘Meu ministério está 99% pronto. Vou indicar no tempo certo’, diz Lula",
+"link": "https://veja.abril.com.br/politica/meu-ministerio-esta-99-pronto-vou-indicar-no-tempo-certo-diz-lula/",
+"sub": "Em evento com foco no SUS, presidente indica que já montou o núcleo do novo governo, mas segura os anúncios",
+"hora": "17/12 12:46",
+"p": 1797522394,
 "outros": []
 },
 {
