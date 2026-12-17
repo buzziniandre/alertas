@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 14:45",
+"atualizado": "17/12 14:49",
 "alertas": [
 {
 "id": 1355,
@@ -208,7 +208,13 @@
 "sub": "O presidente do BC (Banco Central), Gabriel Galípolo, afirmou que a autoridade monetária utiliza a taxa básica de juros com o objetivo de conter os efeitos de segunda ordem dos choques de oferta na inflação e não tem controle sobre efeitos externos, como as guerras e eventos climáticos.",
 "hora": "17/12 13:14",
 "p": 1797524065,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Subir juros não resolve o El Niño, diz Galípolo sobre combater inflação",
+"l": "https://www.poder360.com.br/poder-economia/subir-juros-nao-resolve-o-el-nino-diz-galipolo-sobre-combater-inflacao/"
+}
+]
 },
 {
 "id": 1335,
@@ -5045,17 +5051,6 @@
 "sub": "O presidente nacional do Republicanos, Marcos Pereira (SP), deve consultar integrantes da bancada do partido na Câmara após o retorno do presidente Luiz Inácio Lula da Silva (PT) dos Estados Unidos para discutir os próximos passos da legenda, segundo três interlocutores ouvidos pelo GLOBO. As conver",
 "hora": "15/12 14:52",
 "p": 1797357162,
-"outros": []
-},
-{
-"id": 1044,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Governo avalia adiar mudanças em crédito imobiliário após pedido do setor, diz ministro",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-avalia-adiar-mudancas-em-credito-imobiliario-apos-pedido-do-setor-diz-ministro.shtml",
-"sub": "O governo de Luiz Inácio Lula da Silva (PT) e o Banco Central avaliam adiar as mudanças no crédito imobiliário previstas para 2027 após um pedido do setor, afirmou nesta terça-feira (15) o ministro das Cidades, Vladimir Lima. Leia mais (12/15/2026 - 14h45)",
-"hora": "15/12 14:45",
-"p": 1797356700,
 "outros": []
 },
 {
