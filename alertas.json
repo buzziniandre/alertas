@@ -1,6 +1,28 @@
 {
-"atualizado": "17/12 13:15",
+"atualizado": "17/12 13:19",
 "alertas": [
+{
+"id": 1337,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Subsídio a combustíveis custará cerca de R$ 60 bilhões, diz Durigan",
+"link": "https://www.poder360.com.br/poder-energia/subsidio-a-combustiveis-custara-cerca-de-r-60-bilhoes-diz-durigan/",
+"sub": "Ministro estima deficit primário de 0,4% do PIB em 2026 e afirma que governo teria superavit sem as subvenções",
+"hora": "17/12 13:15",
+"p": 1797524150,
+"outros": []
+},
+{
+"id": 1336,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "'Subir juros não resolve o El Niño', diz Galípolo sobre combate à inflação",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/17/galipolo-rpm-4t26.ghtm",
+"sub": "O presidente do BC (Banco Central), Gabriel Galípolo, afirmou que a autoridade monetária utiliza a taxa básica de juros com o objetivo de conter os efeitos de segunda ordem dos choques de oferta na inflação e não tem controle sobre efeitos externos, como as guerras e eventos climáticos.",
+"hora": "17/12 13:14",
+"p": 1797524065,
+"outros": []
+},
 {
 "id": 1335,
 "nota": 9,
