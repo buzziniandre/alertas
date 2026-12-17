@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 16:49",
+"atualizado": "17/12 16:51",
 "alertas": [
+{
+"id": 1392,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Investimento federal projetado em relatório do Orçamento de 2027 cresce menos que inflação projetada",
+"link": "https://oglobo.globo.com/economia/fabio-graner/noticia/2026/12/17/investimento-federal-projetado-em-relatorio-do-orcamento-de-2027-cresce-menos-que-inflacao-projetada.ghtml",
+"sub": "O volume reservado para investimentos diretos do governo em 2027 previsto no relatório do senador Eduardo Braga ficou em R$ 84,8 bilhões, uma alta de 4,9% na comparação com o previsto para obras públicas no orçamento de 2026. O crescimento não cobre a inflação projetada para este ano (5,3% ) e mostr",
+"hora": "17/12 16:43",
+"p": 1797536587,
+"outros": []
+},
 {
 "id": 1391,
 "nota": 7,
@@ -108,7 +119,13 @@
 "sub": "O Conselho Curador do FGTS aprovou nesta quinta-feira a redução dos juros do Minha Casa, Minha Vida para parte da classe média, de 10% para 9% ao ano. A nova taxa vale para famílias com renda entre R$ 9,6 mil e R$ 11 mil, que foram enquadradas em uma nova subfaixa da Faixa 4. Essa faixa atende famíl",
 "hora": "17/12 16:02",
 "p": 1797534156,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "FGTS reduz juros do Minha Casa, Minha Vida para classe média",
+"l": "https://www.metropoles.com/brasil/fgts-reduz-juros-do-minha-casa-minha-vida-para-classe-media"
+}
+]
 },
 {
 "id": 1381,
@@ -270,11 +287,6 @@
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/17/tse-deltan.ghtml"
 },
 {
-"f": "Valor",
-"t": "Mendonça pede vista, mas TSE já tem 4 votos contra candidatura de Dallagnol",
-"l": "https://valor.globo.com/politica/noticia/2026/12/17/mendona-pede-vista-mas-tse-j-tem-4-votos-contra-candidatura-de-dallagnol.ghtml"
-},
-{
 "f": "CBN",
 "t": "TSE forma maioria contra candidatura de Dallagnol, mas Mendonça pede vista e suspende julgamento",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/17/tse-forma-maioria-contra-candidatura-de-dallagnol-mas-mendonca-pede-vista-e-suspende-julgamento.ghtml"
@@ -308,6 +320,11 @@
 "f": "Veja",
 "t": "Ameaçado no STF, Deltan Dallagnol é diplomado e se ajoelha em cerimônia no TRE-PR",
 "l": "https://veja.abril.com.br/politica/ameacado-no-stf-deltan-dallagnol-e-diplomado-e-se-ajoelha-em-cerimonia-no-tre-pr/"
+},
+{
+"f": "Valor",
+"t": "TSE forma maioria para barrar candidatura de Deltan Dallagnol; Mendonça interrompe julgamento",
+"l": "https://valor.globo.com/politica/noticia/2026/12/17/mendona-pede-vista-mas-tse-j-tem-4-votos-contra-candidatura-de-dallagnol.ghtml"
 }
 ]
 },
