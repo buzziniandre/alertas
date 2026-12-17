@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 14:56",
+"atualizado": "17/12 14:58",
 "alertas": [
+{
+"id": 1362,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Receita fecha acordos tributários com Americanas e Raízen de R$ 30 bi",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/17/americanas-e-raizen-fecham-acordos-tributarios-de-cerca-de-r-30-bi.ghtm",
+"sub": "Acordos tributários envolvendo os grupos Americanas e Raízen abrangem cerca de R$ 30 bilhões em créditos, informou a Receita Federal nesta quinta-feira (17), em publicação no site do Governo Federal.",
+"hora": "17/12 14:55",
+"p": 1797530151,
+"outros": []
+},
 {
 "id": 1361,
 "nota": 7,
