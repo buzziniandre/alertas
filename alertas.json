@@ -1,16 +1,33 @@
 {
-"atualizado": "17/12 01:21",
+"atualizado": "17/12 01:45",
 "alertas": [
+{
+"id": 1252,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Câmara rejeita mudanças dos senadores e derruba jabutis na MP do Desenrola",
+"link": "https://valor.globo.com/politica/noticia/2026/12/17/cmara-rejeita-mudanas-dos-senadores-e-derruba-jabutis-na-mp-do-desenrola.ghtml",
+"sub": "A Câmara dos Deputados rejeitou, na madrugada desta quinta-feira (17), as mudanças feitas pelos senadores na Medida Provisória (MP) que institui o Desenrola 3.0 e retomou o texto já aprovado anteriormente pelos deputados. Editada pelo governo federal em setembro deste ano, a medida provisória cria o",
+"hora": "17/12 01:35",
+"p": 1797482138,
+"outros": []
+},
 {
 "id": 1251,
 "nota": 7,
 "fonte": "O Globo",
-"titulo": "Senado aprova MP do novo Desenrola com mudanças e texto volta à Câmara",
+"titulo": "Congresso aprova MP do novo Desenrola e texto vai à sanção",
 "link": "https://oglobo.globo.com/economia/noticia/2026/12/16/senado-aprova-mp-do-novo-desenrola-com-mudancas-e-texto-volta-a-camara.ghtml",
-"sub": "Manchete atualizada (antes: “Congresso aprova MP do novo Desenrola e texto vai à sanção”). O Senado aprovou nesta quarta-feira a medida provisória (MP) que institui o Desenrola 3.0, programa do governo federal que prevê até R$ 15 bilhões para a renegociação de dívidas. Como houve mudanças em relação",
-"hora": "17/12 01:21",
-"p": 1797481269,
-"outros": []
+"sub": "Manchete atualizada (antes: “Senado aprova MP do novo Desenrola com mudanças e texto volta à Câmara”). A Câmara aprovou na madrugada desta quinta-feira a medida provisória (MP) que institui o Desenrola 3.0, programa do governo federal que prevê até R$ 15 bilhões para a renegociação de dívidas. A ini",
+"hora": "17/12 01:29",
+"p": 1797481795,
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Câmara rejeita mudanças do Senado e MP do Desenrola 3.0 vai à sanção",
+"l": "https://www.cnnbrasil.com.br/politica/camara-rejeita-mudancas-do-senado-e-mp-do-desenrola-3-0-vai-a-sancao/"
+}
+]
 },
 {
 "id": 1250,
@@ -92,6 +109,11 @@
 "f": "Estadão",
 "t": "Senado aprova projeto que adia cobrança de IBS e CBS sobre produtos agropecuários; governo é contra",
 "l": "https://www.estadao.com.br/economia/agronegocios/senado-aprova-projeto-que-adia-cobranca-de-ibs-e-cbs-sobre-produtos-agropecuarios-governo-e-contra/"
+},
+{
+"f": "G1",
+"t": "Reforma tributária: Senado aprova mudanças para o agro e reciclagem",
+"l": "https://g1.globo.com/politica/noticia/2026/12/17/reforma-tributaria-senado-aprova-mudancas-para-o-agro-e-reciclagem.ghtml"
 }
 ]
 },
@@ -325,6 +347,11 @@
 "f": "Estadão",
 "t": "Senado aprova MP do Desenrola 3 com trecho para prorrogar Gás do Povo até 2031; texto volta à Câmara",
 "l": "https://www.estadao.com.br/economia/senado-aprova-mp-do-desenrola-3-com-trecho-para-prorrogar-gas-do-povo-ate-2031-texto-volta-a-camara/"
+},
+{
+"f": "Metrópoles",
+"t": "Câmara aprova novo Desenrola e prorrogação do Gás do Povo",
+"l": "https://www.metropoles.com/brasil/camara-aprova-novo-desenrola-e-prorrogacao-do-gas-do-povo"
 }
 ]
 },
