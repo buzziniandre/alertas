@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 10:10",
+"atualizado": "17/12 10:12",
 "alertas": [
 {
 "id": 1287,
@@ -10,7 +10,18 @@
 "sub": "Manchete atualizada (antes: “Lula escolhe Elias Rosa como novo Ministro da Defesa no quarto mandato”). O presidente Lula confirmou hoje que Márcio Elias Rosa será o novo ministro da Defesa a partir de 2027.",
 "hora": "17/12 10:10",
 "p": 1797513030,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Lula confirma Márcio Elias Rosa, aliado de Alckmin, como ministro da Defesa",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-marcio-elias-rosa-aliado-de-alckmin-como-ministro-da-defesa.shtml"
+},
+{
+"f": "G1",
+"t": "Quem é Márcio Elias Rosa, anunciado como novo ministro da Defesa do próximo mandato de Lula",
+"l": "https://g1.globo.com/politica/noticia/2026/12/17/quem-e-marcio-elias-rosa-anunciado-como-novo-ministro-da-defesa-do-proximo-mandato-de-lula.ghtml"
+}
+]
 },
 {
 "id": 1286,
@@ -4534,50 +4545,6 @@
 "hora": "15/12 10:16",
 "p": 1797340619,
 "outros": []
-},
-{
-"id": 1010,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Marina Silva volta a ser defendida para reassumir Meio Ambiente com morte de Raoni",
-"link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/15/marina-silva-volta-a-ser-defendida-para-reassumir-meio-ambiente-com-morte-de-raoni.ghtml",
-"sub": "A equipe do presidente Lula (PT) avalia que, com a morte do cacique Raoni, os olhos do mundo se voltam mais uma vez para o Brasil e, com isso, assessores presidenciais voltaram a defender o nome de Marina Silva para reassumir o Ministério do Meio Ambiente. Em reunião realizada para discutir nomes pa",
-"hora": "15/12 10:07",
-"p": 1797340038,
-"outros": [
-{
-"f": "Veja",
-"t": "Com ritual fúnebre kayapó, corpo de Raoni é velado em aldeia às margens do rio Xingu",
-"l": "https://veja.abril.com.br/brasil/com-ritual-funebre-kayapo-corpo-de-raoni-e-velado-em-aldeia-as-margens-do-rio-xingu/"
-}
-]
-},
-{
-"id": 1009,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Governo propõe cortar R$ 17,9 bilhões do Orçamento de 2027, com redução de verbas do PAC, Pé-de-Meia e Farmácia Popular",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/15/governo-propoe-cortar-r-179-bilhoes-do-orcamento-de-2027-com-reducao-de-verbas-do-pac-pe-de-meia-e-farmacia-popular.ghtml",
-"sub": "O governo do presidente Luiz Inácio Lula da Silva propôs uma redução de R$ 17,9 bilhões em gastos no Orçamento de 2027 após a aprovação da Proposta de Emenda à Constituição (PEC). O corte vai atingir os programas Pé-de-Meia universitário, Farmácia Popular e o Novo Programa de Aceleração do Crescimen",
-"hora": "15/12 10:03",
-"p": 1797339813,
-"outros": [
-{
-"f": "Estadão",
-"t": "Pacote fiscal não freia dívida, que passará de 100% do PIB, diz estudo de consultoria da Câmara",
-"l": "https://www.estadao.com.br/economia/pacote-fiscal-nao-freia-divida-que-passara-de-100-do-pib-diz-estudo-de-consultoria-da-camara/"
-},
-{
-"f": "UOL",
-"t": "Governo retira R$ 2 bi do Pé-de-Meia para criar novo fundo de investimento",
-"l": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/15/governo-retira-r-2-bi-do-pe-de-meia-para-criar-novo-fundo-de-investimento.htm"
-},
-{
-"f": "Estadão",
-"t": "Pé-de-Meia, Farmácia Popular, saúde indígena e PAC: onde o governo propôs reduzir orçamento em 2027",
-"l": "https://www.estadao.com.br/economia/pe-de-meia-farmacia-popular-saude-indigena-e-pac-onde-o-governo-propos-reduzir-orcamento-em-2027/"
-}
-]
 }
 ]
 }
