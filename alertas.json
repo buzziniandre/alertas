@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 11:42",
+"atualizado": "17/12 11:47",
 "alertas": [
 {
 "id": 1306,
@@ -10,6 +10,17 @@
 "sub": "Galípolo defende equipe econômica e aborda desafios do ajuste fiscal, sinalizando rumos da política monetária.",
 "hora": "17/12 11:42",
 "p": 1797518539,
+"outros": []
+},
+{
+"id": 1307,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Lula deve anunciar permanência de Padilha como ministro da Saúde nesta quinta",
+"link": "https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/12/17/lula-deve-anunciar-permanencia-de-padilha-como-ministro-da-saude-nesta-quinta.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva e o ministro da Saúde, Alexandre Padilha, durante visita ao Hospital de Amor, em Barretos, no interior de São Paulo, no dia 15 de maio de 2026 Wallison Breno/Presidência da República O presidente Luiz Inácio Lula da Silva (PT) deve anunciar ainda nesta quinta-f",
+"hora": "17/12 11:42",
+"p": 1797518534,
 "outros": []
 },
 {
@@ -86,6 +97,11 @@
 "f": "O Globo",
 "t": "Galípolo: com pressões da sociedade, ajuste pedido à equipe econômica é 'impossível'",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/17/galipolo-com-pressoes-da-sociedade-ajuste-pedido-a-equipe-economica-e-impossivel.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Galípolo elogia ajuste fiscal do governo Lula: “Passos na direção certa”",
+"l": "https://www.metropoles.com/brasil/galipolo-elogia-ajuste-fiscal-do-governo-lula-passos-na-direcao-certa"
 }
 ]
 },
@@ -4764,38 +4780,6 @@
 "hora": "15/12 11:55",
 "p": 1797346534,
 "outros": []
-},
-{
-"id": 1017,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Vai ser difícil ter tempo hábil para votar neste ano, diz Motta sobre supersalários",
-"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/15/vai-ser-dificil-ter-tempo-habil-para-votar-neste-ano-diz-motta-sobre-supersalarios.htm",
-"sub": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), afirmou nesta terça-feira, 15, que não deve haver tempo hábil para uma eventual votação sobre supersalários ainda neste ano, ainda que o governo federal encaminhe um projeto a respeito do tema ao Congresso Nacional nesta semana.",
-"hora": "15/12 11:35",
-"p": 1797345300,
-"outros": [
-{
-"f": "O Globo",
-"t": "Motta diz que governo ainda avalia envio de projeto para barrar supersalários e que ‘vai ficar difícil’ votar texto neste ano",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/motta-diz-que-governo-ainda-avalia-envio-de-projeto-para-barrar-supersalarios-e-que-vai-ficar-dificil-votar-texto-neste-ano.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Motta admite não haver \"tempo hábil\" para discutir supersalários este ano",
-"l": "https://www.metropoles.com/brasil/motta-admite-nao-haver-tempo-habil-para-discutir-supersalarios-este-ano"
-},
-{
-"f": "CNN Brasil",
-"t": "Difícil ter tempo hábil para votar neste ano, diz Hugo sobre supersalários",
-"l": "https://www.cnnbrasil.com.br/politica/dificil-ter-tempo-habil-para-votar-neste-ano-diz-hugo-sobre-supersalarios/"
-},
-{
-"f": "Estadão",
-"t": "Camilo Santana diz que projeto sobre supersalários só dever ser votado em 2027",
-"l": "https://www.estadao.com.br/politica/camilo-santana-diz-que-projeto-sobre-supersalarios-so-dever-ser-votado-em-2027/"
-}
-]
 }
 ]
 }
