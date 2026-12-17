@@ -1,15 +1,15 @@
 {
-"atualizado": "16/12 22:10",
+"atualizado": "16/12 22:14",
 "alertas": [
 {
-"id": 1237,
+"id": 1238,
 "nota": 8,
 "fonte": "Estadão",
-"titulo": "Governo nega brecha em pacote fiscal e fala em ‘medidas legais’ após aprovação de jabutis na Câmara",
+"titulo": "Câmara muda texto após pressão do governo e cita taxação de big techs para compensar benefícios",
 "link": "https://www.estadao.com.br/economia/governo-nega-brecha-em-pacote-fiscal-e-fala-em-medidas-legais-apos-aprovacao-de-jabutis-na-camara/",
-"sub": "Manchete atualizada (antes: “Câmara muda texto após pressão do governo e cita taxação de big techs para compensar benefícios”).",
-"hora": "16/12 22:09",
-"p": 1797469799,
+"sub": "Manchete atualizada (antes: “Governo nega brecha em pacote fiscal e fala em ‘medidas legais’ após aprovação de jabutis na Câmara”).",
+"hora": "16/12 22:14",
+"p": 1797470063,
 "outros": []
 },
 {
@@ -4406,17 +4406,6 @@
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/15/escala-5x2-zanin-acompanha-relator-e-stf-tem-cinco-votos-para-manter-o-inicio-da-nova-jornada-de-trabalho-na-quarta-feira.ghtml"
 }
 ]
-},
-{
-"id": 972,
-"nota": 8,
-"fonte": "CBN",
-"titulo": "Governo recua e pode deixar projeto de combate aos supersalários para 2027",
-"link": "https://cbn.globo.com/politica/noticia/2026/12/14/governo-recua-e-pode-deixar-projeto-de-combate-aos-supersalarios-para-2027.ghtml",
-"sub": "Após divergências em relação ao texto, o governo desistiu de enviar um projeto de combate aos supersalários nesta segunda-feira e já cogita voltar a tratar do tema somente no ano que vem. O presidente em exercício, Geraldo Alckmin, está fazendo uma rodada de conversas com os Poderes e se reuniu com",
-"hora": "14/12 22:05",
-"p": 1797296722,
-"outros": []
 },
 {
 "id": 973,
