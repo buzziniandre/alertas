@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 12:54",
+"atualizado": "17/12 12:56",
 "alertas": [
+{
+"id": 1326,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Projeto aprovado pelo Senado pode elevar CBS em 0,5 p.p.",
+"link": "https://www.poder360.com.br/poder-economia/projeto-aprovado-pelo-senado-pode-elevar-cbs-em-05-p-p/",
+"sub": "Durigan diz que novos benefícios tributários terão de ser compensados com aumento da alíquota do imposto em 2027 ou 2028",
+"hora": "17/12 12:53",
+"p": 1797522839,
+"outros": []
+},
 {
 "id": 1325,
 "nota": 7,
@@ -4896,17 +4907,6 @@
 "l": "https://noticias.uol.com.br/colunas/marcela-mattos/2026/12/15/projeto-que-pode-aumentar-fundo-partidario-e-pleito-do-tse-diz-autor.htm"
 }
 ]
-},
-{
-"id": 1030,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Republicanos aproveitará confraternização para estimular ida de Pereira para Esplanada",
-"link": "https://veja.abril.com.br/politica/republicanos-aproveitara-confraternizacao-para-estimular-ida-de-pereira-para-esplanada/",
-"sub": "Potencial candidato à presidência da República em 2030, Tarcísio de Freitas é contra adesão do partido à base aliada do petista",
-"hora": "15/12 12:54",
-"p": 1797350094,
-"outros": []
 },
 {
 "id": 1031,
