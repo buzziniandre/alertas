@@ -1,6 +1,34 @@
 {
-"atualizado": "17/12 16:19",
+"atualizado": "17/12 16:22",
 "alertas": [
+{
+"id": 1388,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "CNJ cria grupo de trabalho para mapear ações judiciais de alto risco fiscal",
+"link": "https://www.metropoles.com/colunas/manoela-alcantara/cnj-cria-grupo-de-trabalho-para-mapear-acoes-judiciais-de-alto-risco-fiscal",
+"sub": "Grupo criado por Edson Fachin terá 180 dias para identificar ações em tramitação na Justiça Federal com impacto nas contas públicas",
+"hora": "17/12 16:20",
+"p": 1797535204,
+"outros": []
+},
+{
+"id": 1387,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula exalta Múcio na despedida e diz que Forças Armadas são não partidárias",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/lula-discurso-almoco-forcas-armadas.ghtm",
+"sub": "Em almoço com a cúpula das Forças Armadas hoje, o presidente Lula (PT) fez elogios ao ministro da Defesa, José Múcio, e sua gestão à frente da pasta desde janeiro de 2023.",
+"hora": "17/12 16:18",
+"p": 1797535104,
+"outros": [
+{
+"f": "SBT News",
+"t": "Futuro ministro da Defesa almoça com comandantes das três Forças",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/futuro-ministro-da-defesa-almoca-com-comandantes-das-tres-forcas"
+}
+]
+},
 {
 "id": 1385,
 "nota": 7,
@@ -5320,17 +5348,6 @@
 "l": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/escala-5x2-duvidas.ghtml"
 }
 ]
-},
-{
-"id": 1067,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Motta sinaliza a aliados que pode votar elevação do teto do Simples",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/15/motta-sinaliza-a-aliados-que-pode-votar-elevacao-do-teto-do-simples.ghtml",
-"sub": "O presidente da Câmara, Hugo Motta (Republicanos-PB), sinalizou a líderes aliados que deve pautar o projeto de lei complementar que eleva o teto do Simples, o sistema tributário das micro e pequenas empresas. A equipe econômica tenta evitar que isso aconteça por temer uma perda de receitas de grande",
-"hora": "15/12 16:15",
-"p": 1797362156,
-"outros": []
 }
 ]
 }
