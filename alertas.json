@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 14:22",
+"atualizado": "17/12 14:27",
 "alertas": [
+{
+"id": 1352,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Alckmin intensifica contato com policiais e recebe elogios antes de assumir",
+"link": "https://www.cnnbrasil.com.br/politica/alckmin-intensifica-contato-com-policiais-e-recebe-elogios-antes-de-assumir/",
+"sub": "Alckmin assume articulação com forças de segurança na transição do governo Lula.",
+"hora": "17/12 14:27",
+"p": 1797528441,
+"outros": []
+},
 {
 "id": 1351,
 "nota": 8,
