@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 18:07",
+"atualizado": "17/12 18:09",
 "alertas": [
 {
 "id": 1397,
@@ -5142,17 +5142,6 @@
 "sub": "Se o texto for aprovado pelos senadores, a matéria vai para a Câmara dos Deputados",
 "hora": "15/12 18:10",
 "p": 1797369019,
-"outros": []
-},
-{
-"id": 1086,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Tarcísio se opõe a Republicanos no governo Lula e expõe racha na sigla",
-"link": "https://www.poder360.com.br/poder-partidos-politicos/tarcisio-se-opoe-a-republicanos-no-governo-lula-e-expoe-racha-na-sigla/",
-"sub": "Governador afirma que eleitorado conservador espera coerência; bancada na Câmara deu aval à ida de Marcos Pereira, presidente da sigla, ao Ministério de Portos e Aeroportos",
-"hora": "15/12 18:06",
-"p": 1797368792,
 "outros": []
 }
 ]
