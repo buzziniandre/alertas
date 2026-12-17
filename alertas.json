@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 12:40",
+"atualizado": "17/12 12:42",
 "alertas": [
+{
+"id": 1320,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Governo anuncia Márcio Elias Rosa, aliado de Alckmin, como ministro da Defesa",
+"link": "https://www.metropoles.com/brasil/governo-confirma-marcio-elias-rosa-no-ministerio-da-defesa",
+"sub": "Manchete atualizada (antes: “Márcio Elias Rosa é atual ministro do Desenvolvimento, Indústria, Comércio e Serviços e aliado do vice-presidente Geraldo Alckmin”).",
+"hora": "17/12 12:42",
+"p": 1797522167,
+"outros": []
+},
 {
 "id": 1318,
 "nota": 7,
@@ -495,11 +506,6 @@
 "f": "G1",
 "t": "Quem é Márcio Elias Rosa, ex-número 2 de Alckmin anunciado como novo ministro da Defesa",
 "l": "https://g1.globo.com/politica/noticia/2026/12/17/quem-e-marcio-elias-rosa-anunciado-como-novo-ministro-da-defesa-do-proximo-mandato-de-lula.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Márcio Elias Rosa é atual ministro do Desenvolvimento, Indústria, Comércio e Serviços e aliado do vice-presidente Geraldo Alckmin",
-"l": "https://www.metropoles.com/brasil/governo-confirma-marcio-elias-rosa-no-ministerio-da-defesa"
 }
 ]
 },
@@ -4890,17 +4896,6 @@
 "sub": "Embora o Podemos tenha eleito 27 deputados em outubro, a direção do partido contabiliza que a bancada terá 34 parlamentares na próxima legislatura --contando sete ex-membros de partidos que não atingiram a cláusula de barreira e podem migrar para a sigla-- e tem usado o número para buscar mais espaç",
 "hora": "15/12 12:42",
 "p": 1797349320,
-"outros": []
-},
-{
-"id": 1025,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Governadora e presidente do BRB deixam reunião na Fazenda sem dar entrevista",
-"link": "https://valor.globo.com/financas/noticia/2026/12/15/governadora-e-presidente-do-brb-deixam-reuniao-na-fazenda-sem-dar-entrevista.ghtml",
-"sub": "A governadora do Distrito Federal, Celina Leão (PP), e o presidente do Banco de Brasília (BRB), Nelson Antônio de Souza, deixaram o Ministério da Fazenda sem conceder entrevista. Eles participaram de reunião para tratar de soluções para a crise do banco regional nesta terça-feira (15). O futuro mini",
-"hora": "15/12 12:35",
-"p": 1797348900,
 "outros": []
 }
 ]
