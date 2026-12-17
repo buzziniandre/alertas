@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 07:29",
+"atualizado": "17/12 07:51",
 "alertas": [
+{
+"id": 1265,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Governo prorroga por mais dois meses imposto de exportação sobre petróleo",
+"link": "https://www.estadao.com.br/economia/governo-prorroga-mais-dois-meses-imposto-exportacao-petroleo/",
+"sub": "Prorrogação do imposto de exportação de petróleo por dois meses impacta arrecadação fiscal e contas externas.",
+"hora": "17/12 07:42",
+"p": 1797504170,
+"outros": []
+},
 {
 "id": 1264,
 "nota": 7,
