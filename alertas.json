@@ -1,6 +1,44 @@
 {
-"atualizado": "17/12 11:35",
+"atualizado": "17/12 11:37",
 "alertas": [
+{
+"id": 1296,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Galípolo diz que solução para crise do BRB deve priorizar clientes e credores",
+"link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/encontrar-solucao-para-o-brb-visa-preservar-clientes-e-credores-diz-presidente-do-banco-central.ghtml",
+"sub": "Manchete atualizada (antes: “Encontrar solução para o BRB visa preservar clientes e credores, diz presidente do Banco Central”). O presidente do Banco Central (BC), Gabriel Galípolo, afirmou nesta quinta-feira (17) que a busca por uma solução para a crise do Banco de Brasília (BRB) deve ter como pri",
+"hora": "17/12 11:37",
+"p": 1797518265,
+"outros": [
+{
+"f": "O Globo",
+"t": "'Liquidação não é punição', diz diretor do BC sobre caso BRB",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/liquidacao-nao-e-punicao-diz-diretor-do-bc-sobre-caso-brb.ghtml"
+},
+{
+"f": "Folha",
+"t": "BRB reduziu de tamanho e virou problema menor para sistema financeiro, diz Galípolo",
+"l": "https://c-level.folha.uol.com.br/financas/2026/12/brb-reduziu-de-tamanho-e-virou-problema-menor-para-sistema-financeiro-diz-galipolo.shtml"
+},
+{
+"f": "Estadão",
+"t": "BRB tem participação pequena no sistema, mas impacto em entes públicos preocupa, diz Galípolo",
+"l": "https://www.estadao.com.br/economia/brb-tem-participacao-pequena-no-sistema-mas-impacto-em-entes-publicos-preocupa-diz-galipolo/"
+}
+]
+},
+{
+"id": 1303,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula definiu Defesa para agilizar escolha de comandantes das Forças Armadas",
+"link": "https://www.cnnbrasil.com.br/blogs/isabel-mega/politica/lula-definiu-defesa-para-agilizar-escolha-de-comandantes-das-forcas-armadas/",
+"sub": "Definição na Defesa visa acelerar escolha de comandantes das Forças Armadas.",
+"hora": "17/12 11:37",
+"p": 1797518265,
+"outros": []
+},
 {
 "id": 1295,
 "nota": 7,
@@ -99,33 +137,6 @@
 "f": "Estadão",
 "t": "Orçamento 2027: Bancada do Amazonas, Estado do relator, será campeã de emendas parlamentares",
 "l": "https://www.estadao.com.br/economia/orcamento-2027-bancada-do-amazonas-estado-do-relator-sera-campea-de-emendas-parlamentares/"
-}
-]
-},
-{
-"id": 1296,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Encontrar solução para o BRB visa preservar clientes e credores, diz presidente do Banco Central",
-"link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/encontrar-solucao-para-o-brb-visa-preservar-clientes-e-credores-diz-presidente-do-banco-central.ghtml",
-"sub": "O presidente do Banco Central, Gabriel Galípolo, afirmou nesta quinta-feira (17) que encontrar soluções para o Banco Regional de Brasília (BRB) passam, primordialmente, preservar recursos dos correntistas e credores e muito menos por uma questão de exposição da instituição financeira no sistema fina",
-"hora": "17/12 10:55",
-"p": 1797515751,
-"outros": [
-{
-"f": "O Globo",
-"t": "'Liquidação não é punição', diz diretor do BC sobre caso BRB",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/liquidacao-nao-e-punicao-diz-diretor-do-bc-sobre-caso-brb.ghtml"
-},
-{
-"f": "Folha",
-"t": "BRB reduziu de tamanho e virou problema menor para sistema financeiro, diz Galípolo",
-"l": "https://c-level.folha.uol.com.br/financas/2026/12/brb-reduziu-de-tamanho-e-virou-problema-menor-para-sistema-financeiro-diz-galipolo.shtml"
-},
-{
-"f": "Estadão",
-"t": "BRB tem participação pequena no sistema, mas impacto em entes públicos preocupa, diz Galípolo",
-"l": "https://www.estadao.com.br/economia/brb-tem-participacao-pequena-no-sistema-mas-impacto-em-entes-publicos-preocupa-diz-galipolo/"
 }
 ]
 },
