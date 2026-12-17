@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 19:41",
+"atualizado": "17/12 19:52",
 "alertas": [
 {
 "id": 1405,
@@ -25,6 +25,16 @@
 "f": "G1",
 "t": "Congresso derruba 17 vetos de Lula incluindo reajustes para o Poder Judiciário e regras de portes de armas para policiais",
 "l": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derrubou-12-vetos-de-lula-incluindo-reajustes-para-o-poder-judiciario-e-regras-de-portes-de-armas-para-policiais.ghtml"
+},
+{
+"f": "Folha",
+"t": "Congresso derruba vetos de Lula e confirma aumento salarial a servidores do Judiciário, Senado, MP e TCU",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-derruba-vetos-de-lula-e-confirma-aumento-salarial-a-servidores-do-judiciario-senado-mp-e-tcu.shtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Congresso derruba vetos e retoma reajustes para o Judiciário, Senado e TCU",
+"l": "https://www.cnnbrasil.com.br/politica/congresso-derruba-vetos-e-retoma-reajustes-para-o-judiciario-senado-e-tcu/"
 }
 ]
 },
@@ -1515,6 +1525,11 @@
 "f": "Folha",
 "t": "Simples deve ser reduzido, não ampliado",
 "l": "https://www1.folha.uol.com.br/colunas/braulio-borges/2026/12/simples-deve-ser-reduzido-nao-ampliado.shtml"
+},
+{
+"f": "Folha",
+"t": "Ampliação do Simples pode ter impacto de R$ 100 bi a partir de 2029, diz Durigan",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/ampliacao-do-simples-pode-ter-impacto-de-r-100-bi-a-partir-de-2029-diz-durigan.shtml"
 }
 ]
 },
@@ -5139,33 +5154,6 @@
 "hora": "15/12 19:49",
 "p": 1797374980,
 "outros": []
-},
-{
-"id": 1096,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Senado aprova projeto que amplia formas de retaliação a países que adotarem medidas contra o Brasil",
-"link": "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-amplia-formas-de-retaliacao-a-paises-que-adotarem-medidas-contra-o-brasil.ghtml",
-"sub": "O Senado Federal aprovou nesta terça-feira (15) um que amplia a Lei da Reciprocidade Econômica e permite que o governo responda a tarifaços também com restrições a capitais, contratos públicos e concessões de empresas do país ou bloco responsável. O texto cria o marco legal da política industrial, t",
-"hora": "15/12 19:47",
-"p": 1797374841,
-"outros": [
-{
-"f": "UOL",
-"t": "Presidente mexicana Sheinbaum diz que pacto com Canadá e Brasil não pretende se opor aos EUA",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/15/presidente-mexicana-sheinbaum-diz-que-pacto-com-canada-e-brasil-nao-pretende-se-opor-aos-eua.htm"
-},
-{
-"f": "UOL",
-"t": "Senado amplia formas de retaliação a países que adotarem medidas contra o Brasil",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/senado-amplia-formas-de-retaliacao-a-paises-que-adotarem-medidas-contra-o-brasil.ghtm"
-},
-{
-"f": "UOL",
-"t": "Após acordo, Trump diz não precisar de México e Canadá, mas não cita Brasil",
-"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/15/apos-acordo-trump-diz-nao-precisar-de-mexico-e-canada-mas-nao-cita-brasil.ghtm"
-}
-]
 }
 ]
 }
