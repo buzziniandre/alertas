@@ -1,6 +1,23 @@
 {
-"atualizado": "17/12 19:15",
+"atualizado": "17/12 19:26",
 "alertas": [
+{
+"id": 1405,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Congresso derruba veto que permite a 91% dos municípios receberem emendas mesmo sem prestar contas",
+"link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derruba-veto-que-permite-a-91percent-dos-municipios-receberem-emendas-mesmo-sem-prestar-contas.ghtml",
+"sub": "Sessão do Congresso votou vetos presidenciais nesta quinta-feira (17) Vinicius Loures/Câmara dos Deputados O Congresso Nacional derrubou o veto do presidente Luiz Inácio Lula da Silva (PT) que impedia que municípios que não prestarem contas recebam emendas parlamentares definidas pelo Congresso Naci",
+"hora": "17/12 19:24",
+"p": 1797546250,
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Congresso derruba vetos e libera reajustes no Judiciário, MPU, Senado e TCU",
+"l": "https://www.metropoles.com/brasil/congresso-derruba-vetos-e-libera-reajustes-no-judiciario-mpu-senado-e-tcu"
+}
+]
+},
 {
 "id": 1404,
 "nota": 8,
@@ -329,6 +346,11 @@
 "f": "Veja",
 "t": "Governo reduz juros do Minha Casa, Minha Vida e eleva teto dos imóveis",
 "l": "https://veja.abril.com.br/economia/governo-reduz-juros-do-minha-casa-minha-vida-e-eleva-teto-dos-imoveis/"
+},
+{
+"f": "SBT News",
+"t": "Conselho do FGTS amplia teto do Minha Casa, Minha Vida e reduz juros",
+"l": "https://sbtnews.sbt.com.br/noticia/brasil/conselho-do-fgts-amplia-teto-do-minha-casa-minha-vida-e-reduz-juros"
 }
 ]
 },
@@ -476,6 +498,11 @@
 "f": "CNN Brasil",
 "t": "Justiça determina que B3 transfira 10,7 milhões de ações ao BRB",
 "l": "https://www.cnnbrasil.com.br/economia/money/negocios/justica-determina-que-b3-transfira-107-milhoes-de-acoes-ao-brb/"
+},
+{
+"f": "O Globo",
+"t": "DF terá que definir estrutura que receberá passivo do BRB para viabilizar acordo com governo federal",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/df-tera-que-definir-estrutura-que-recebera-passivo-do-brb-para-viabilizar-acordo-com-governo-federal.ghtml"
 }
 ]
 },
@@ -1015,7 +1042,13 @@
 "sub": "O Supremo Tribunal Federal (STF) já tem 6 votos a 0 a favor da proposta do ministro Gilmar Mendes para barrar as chamadas “pautas-bomba”, iniciativas que criam ou aumentam gastos sem indicação de custeio ou que resultam em renúncia de receita. A análise é feita virtualmente. O julgamento ainda pode",
 "hora": "17/12 13:26",
 "p": 1797524764,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "STF tem 7 votos a favor de medida contra \"pautas-bomba\" no Congresso",
+"l": "https://www.cnnbrasil.com.br/politica/stf-pautas-bomba-no-congresso/"
+}
+]
 },
 {
 "id": 1339,
