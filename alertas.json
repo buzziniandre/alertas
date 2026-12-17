@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 14:51",
+"atualizado": "17/12 14:54",
 "alertas": [
+{
+"id": 1360,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Orçamento 2027: Congresso infla orçamento de ministérios negociados com o Centrão no Lula 4",
+"link": "https://www.estadao.com.br/economia/orcamento-2027-congresso-infla-orcamento-de-ministerios-negociados-com-o-centrao-no-lula-4/",
+"sub": "Congresso infla orçamento de ministérios do Centrão no Lula 4, elevando riscos fiscais.",
+"hora": "17/12 14:53",
+"p": 1797529996,
+"outros": []
+},
 {
 "id": 1356,
 "nota": 7,
@@ -21,6 +32,39 @@
 "sub": "Maior parcela corresponde ao reajuste no Bolsa Família, que deverá custar R$ 16,2 bilhões extras",
 "hora": "17/12 14:42",
 "p": 1797529375,
+"outros": []
+},
+{
+"id": 1359,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Deputado aciona TCU e Fazenda após aumento de verba do Sistema S retida pela Receita",
+"link": "https://www.estadao.com.br/politica/coluna-do-estadao/deputado-aciona-tcu-e-fazenda-apos-aumento-de-verba-do-sistema-s-retida-pela-receita/",
+"sub": "Deputado aciona TCU e Fazenda contra aumento de verba do Sistema S retida pela Receita.",
+"hora": "17/12 14:42",
+"p": 1797529367,
+"outros": []
+},
+{
+"id": 1358,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Governo decidiu não enviar projeto dos supersalários após resistência do Congresso, afirma Durigan",
+"link": "https://www.estadao.com.br/politica/governo-decidiu-nao-enviar-projeto-dos-supersalarios-apos-resistencia-do-congresso-afirma-durigan/",
+"sub": "Governo decide não enviar projeto dos supersalários após resistência do Congresso, diz Durigan.",
+"hora": "17/12 14:42",
+"p": 1797529340,
+"outros": []
+},
+{
+"id": 1357,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Escolha de aliado de Alckmin para comandar Defesa mostra força do vice e tem apoio da caserna",
+"link": "https://www.estadao.com.br/politica/escolha-de-aliado-de-alckmin-para-comandar-defesa-mostra-forca-do-vice-e-tem-apoio-da-caserna/",
+"sub": "Escolha de aliado de Alckmin para a Defesa consolida força do vice e apoio da caserna.",
+"hora": "17/12 14:40",
+"p": 1797529227,
 "outros": []
 },
 {
