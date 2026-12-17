@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 16:06",
+"atualizado": "17/12 16:10",
 "alertas": [
 {
 "id": 1384,
@@ -984,6 +984,11 @@
 "f": "O Globo",
 "t": "Governo deve fechar o ano com déficit de até R$ 60 bilhões, dentro da meta fiscal, diz ministro da Fazenda",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-o-ano-com-deficit-de-ate-r-60-bilhoes-dentro-da-meta-fiscal-diz-ministro-da-fazenda.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Durigan: aumento de teto do Simples pode ter impacto de até R$ 100 bilhões",
+"l": "https://www.metropoles.com/brasil/durigan-aumento-de-teto-do-simples-pode-ter-impacto-de-ate-r-100-bilhoes"
 }
 ]
 },
@@ -5320,34 +5325,6 @@
 "sub": "O presidente da Câmara, Hugo Motta (Republicanos-PB), sinalizou a líderes aliados que deve pautar o projeto de lei complementar que eleva o teto do Simples, o sistema tributário das micro e pequenas empresas. A equipe econômica tenta evitar que isso aconteça por temer uma perda de receitas de grande",
 "hora": "15/12 16:15",
 "p": 1797362156,
-"outros": []
-},
-{
-"id": 1063,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Adesão do Republicanos a Lula desmoraliza projeto presidencial de Tarcísio, dizem aliados",
-"link": "https://veja.abril.com.br/brasil/adesao-do-republicanos-a-lula-desmoraliza-projeto-presidencial-de-tarcisio-dizem-aliados/",
-"sub": "Presidente nacional do partido do governador de São Paulo pode ser ministro de Portos e Aeroportos do governo petista",
-"hora": "15/12 16:09",
-"p": 1797361754,
-"outros": [
-{
-"f": "O Globo",
-"t": "Último dia da escala 6x1: veja o que muda a partir de amanhã",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/15/ultimo-dia-da-escala-6x1-veja-o-que-muda-a-partir-de-amanha.ghtml"
-}
-]
-},
-{
-"id": 1062,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Ceron é cotado para seguir no cargo de nº 2 da Fazenda, dizem aliados de Trabuco",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/ceron-e-cotado-para-seguir-no-cargo-de-no-2-da-fazenda-dizem-aliados-de-trabuco.shtml",
-"sub": "O nome do secretário-executivo do Ministério da Fazenda , Rogério Ceron, é cotado para seguir no cargo na equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco . Leia mais (12/15/2026 - 16h07)",
-"hora": "15/12 16:07",
-"p": 1797361620,
 "outros": []
 },
 {
