@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 03:08",
+"atualizado": "17/12 03:35",
 "alertas": [
+{
+"id": 1254,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Governo monitora adesão no Congresso enquanto Lula define nova Esplanada",
+"link": "https://www.cnnbrasil.com.br/politica/governo-monitora-adesao-no-congresso-enquanto-lula-define-nova-esplanada/",
+"sub": "Governo monitora base parlamentar para viabilizar a nova Esplanada, sinalizando avanço na definição do ministério.",
+"hora": "17/12 03:35",
+"p": 1797489311,
+"outros": []
+},
 {
 "id": 1253,
 "nota": 7,
@@ -4514,28 +4525,6 @@
 "hora": "15/12 04:00",
 "p": 1797318000,
 "outros": []
-},
-{
-"id": 981,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Lula avança em negociação com 'Centrão à direita', e convite ao Republicanos esbarra em 'fator Tarcísio'",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/15/lula-avanca-em-negociacao-com-centrao-a-direita-e-convite-ao-republicanos-esbarra-em-fator-tarcisio.ghtml",
-"sub": "Diante de resistências e atritos entre aliados, o presidente Luiz Inácio Lula da Silva (PT) tenta fechar uma negociação para atrair nomes do Centrão mais ligados à direita. A ideia é reservar espaço na Esplanada e garantir uma base mais alinhada ao longo do próximo mandato. Ao buscar uma aliança mai",
-"hora": "15/12 03:30",
-"p": 1797316200,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Lula tenta conter desgaste antes de anunciar novos ministros",
-"l": "https://www.cnnbrasil.com.br/politica/lula-tenta-conter-desgaste-antes-de-anunciar-novos-ministros/"
-},
-{
-"f": "UOL",
-"t": "Lula escala presidentes do centrão para o 4º mandato",
-"l": "https://noticias.uol.com.br/colunas/josias-de-souza/2026/12/15/lula-escala-presidentes-do-centrao-para-o-4-mandato.htm"
-}
-]
 }
 ]
 }
