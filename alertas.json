@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 20:57",
+"atualizado": "17/12 20:59",
 "alertas": [
+{
+"id": 1416,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Congresso derruba veto de Lula sobre lei de incentivo ao primeiro emprego",
+"link": "https://www.cnnbrasil.com.br/politica/congresso-derruba-veto-de-lula-sobre-lei-de-incentivo-ao-primeiro-emprego/",
+"sub": "Derrubada de veto sobre incentivo ao primeiro emprego gera impacto fiscal adicional não previsto no orçamento de 2027.",
+"hora": "17/12 20:59",
+"p": 1797551962,
+"outros": []
+},
 {
 "id": 1415,
 "nota": 7,
@@ -54,7 +65,13 @@
 "sub": "O Congresso Nacional derrubou o veto do presidente Luiz Inácio Lula da Silva (PT) que proibia que a remuneração de trabalhadores temporários de colheita deixasse de ser considerada no critério de concessão do Bolsa Família, o que deve aumentar o número de beneficiários do programa. O projeto, de aut",
 "hora": "17/12 20:26",
 "p": 1797549961,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Congresso derruba veto e mantém Bolsa Família para safristas",
+"l": "https://www.cnnbrasil.com.br/agro/congresso-derruba-veto-e-mantem-bolsa-familia-para-safristas/"
+}
+]
 },
 {
 "id": 1411,
