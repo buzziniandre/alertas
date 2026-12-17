@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 16:15",
+"atualizado": "17/12 16:17",
 "alertas": [
 {
 "id": 1385,
@@ -188,6 +188,11 @@
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/17/tse-deltan.ghtml"
 },
 {
+"f": "Valor",
+"t": "Mendonça pede vista, mas TSE já tem 4 votos contra candidatura de Dallagnol",
+"l": "https://valor.globo.com/politica/noticia/2026/12/17/mendona-pede-vista-mas-tse-j-tem-4-votos-contra-candidatura-de-dallagnol.ghtml"
+},
+{
 "f": "CBN",
 "t": "TSE forma maioria contra candidatura de Dallagnol, mas Mendonça pede vista e suspende julgamento",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/17/tse-forma-maioria-contra-candidatura-de-dallagnol-mas-mendonca-pede-vista-e-suspende-julgamento.ghtml"
@@ -224,7 +229,13 @@
 "sub": "BC liquida fintech BK Bank, ligada ao PCC na Operação Carbono Oculto, em ação de intervenção no sistema financeiro.",
 "hora": "17/12 14:57",
 "p": 1797530248,
-"outros": []
+"outros": [
+{
+"f": "Veja",
+"t": "Banco Central decreta liquidação extrajudicial do BK Bank",
+"l": "https://veja.abril.com.br/economia/banco-central-decreta-liquidacao-extrajudicial-do-bk-bank/"
+}
+]
 },
 {
 "id": 1362,
@@ -560,6 +571,17 @@
 "l": "https://cbn.globo.com/economia/noticia/2026/12/17/omc-aprova-pedido-do-brasil-para-julgar-tarifaco-de-trump.ghtml"
 }
 ]
+},
+{
+"id": 1386,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "STF tem 6 a 0 para aprovar proposta contra ‘pautas-bomba’",
+"link": "https://valor.globo.com/politica/noticia/2026/12/17/stf-tem-6-a-0-para-aprovar-proposta-contra-pautas-bomba.ghtml",
+"sub": "O Supremo Tribunal Federal (STF) já tem 6 votos a 0 a favor da proposta do ministro Gilmar Mendes para barrar as chamadas “pautas-bomba”, iniciativas que criam ou aumentam gastos sem indicação de custeio ou que resultam em renúncia de receita. A análise é feita virtualmente. O julgamento ainda pode",
+"hora": "17/12 13:26",
+"p": 1797524764,
+"outros": []
 },
 {
 "id": 1339,
@@ -5281,28 +5303,6 @@
 "hora": "15/12 16:28",
 "p": 1797362921,
 "outros": []
-},
-{
-"id": 1065,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "STF forma maioria para manter início da escala 5x2 nesta quarta",
-"link": "https://www.metropoles.com/colunas/manoela-alcantara/stf-conclui-nesta-terca-julgamento-sobre-regra-de-transicao-para-escala-5x2",
-"sub": "Manchete atualizada (antes: “STF conclui nesta terça julgamento sobre regra de transição para escala 5x2”). A previsão é que o julgamento sobre as regras da implementação da escala 5x2 termine nesta terça, às 23h59. Ministros votam virtualmente",
-"hora": "15/12 16:19",
-"p": 1797362385,
-"outros": [
-{
-"f": "CBN",
-"t": "STF forma maioria para manter início da escala 5x2 nesta quarta-feira (16)",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/15/stf-forma-maioria-para-manter-inicio-da-escala-5x2-nesta-quarta-feira-16.ghtml"
-},
-{
-"f": "UOL",
-"t": "STF tem maioria para transição à escala 5x2 começar na quarta-feira",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/stf-tem-maioria-para-transicao-a-escala-5x2-comecar-na-quarta-feira.ghtm"
-}
-]
 },
 {
 "id": 1068,
