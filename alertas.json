@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 04:04",
+"atualizado": "17/12 04:33",
 "alertas": [
+{
+"id": 1256,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "OMC volta a discutir pedido do Brasil contra tarifaço dos EUA",
+"link": "https://www.metropoles.com/mundo/omc-volta-a-discutir-pedido-do-brasil-contra-tarifaco-dos-eua",
+"sub": "Órgão de Solução de Controvérsias volta a analisar pedido do Brasil para que a OMC julgue tarifaço aplicado pelos EUA a produtos brasileiros",
+"hora": "17/12 04:30",
+"p": 1797492612,
+"outros": []
+},
 {
 "id": 1255,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "Início do julgamento no STF sobre adiamento da reforma tributária traz incerteza fiscal e inflacionária imediata.",
 "hora": "17/12 04:02",
 "p": 1797490939,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Impostos sobre os combustíveis mudam em janeiro",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/impostos-sobre-os-combustiveis-mudam-em-janeiro.ghtml"
+}
+]
 },
 {
 "id": 1254,
@@ -120,6 +137,11 @@
 "f": "CNN Brasil",
 "t": "Congresso faz esforço para aprovar Orçamento de R$ 7,45 trilhões para 2027",
 "l": "https://www.cnnbrasil.com.br/politica/congresso-faz-esforco-para-aprovar-orcamento-de-r-745-trilhoes-para-2027/"
+},
+{
+"f": "CNN Brasil",
+"t": "Congresso vota nesta quinta Orçamento de 2027 com medidas de ajuste fiscal",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/congresso-vota-nesta-quinta-orcamento-de-2027-com-medidas-de-ajuste-fiscal/"
 }
 ]
 },
@@ -154,6 +176,11 @@
 "f": "Folha",
 "t": "'Os políticos estão pressionando', diz diretor do BC em mensagem sobre o Master",
 "l": "https://c-level.folha.uol.com.br/financas/2026/12/os-politicos-estao-pressionando-diz-diretor-do-bc-em-mensagem-sobre-o-master.shtml"
+},
+{
+"f": "O Globo",
+"t": "Em conversas com Vorcaro, Tanure admite ser sócio do Master e discute aportes em empresas",
+"l": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/em-conversas-com-vorcaro-tanure-admite-ser-socio-do-master-e-discute-aportes-em-empresas.ghtml"
 }
 ]
 },
