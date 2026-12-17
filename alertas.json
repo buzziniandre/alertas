@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 10:12",
+"atualizado": "17/12 10:17",
 "alertas": [
+{
+"id": 1289,
+"nota": 8,
+"fonte": "Veja",
+"titulo": "Lula anuncia novo ministro da Defesa",
+"link": "https://veja.abril.com.br/politica/lula-anuncia-novo-ministro-da-defesa/",
+"sub": "Elias Rosa já fazia parte do governo, no comando do Ministério do Desenvolvimento, Indústria, Comércio e Serviços",
+"hora": "17/12 10:14",
+"p": 1797513298,
+"outros": []
+},
 {
 "id": 1287,
 "nota": 7,
@@ -20,8 +31,24 @@
 "f": "G1",
 "t": "Quem é Márcio Elias Rosa, anunciado como novo ministro da Defesa do próximo mandato de Lula",
 "l": "https://g1.globo.com/politica/noticia/2026/12/17/quem-e-marcio-elias-rosa-anunciado-como-novo-ministro-da-defesa-do-proximo-mandato-de-lula.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Governo anuncia Márcio Elias Rosa, aliado de Alckmin, como ministro da Defesa",
+"l": "https://www.metropoles.com/brasil/governo-confirma-marcio-elias-rosa-no-ministerio-da-defesa"
 }
 ]
+},
+{
+"id": 1288,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Relator do Orçamento prevê R$ 68 bilhões em emendas em 2027, 37,6% maior que neste ano",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/17/relator-do-orcamento-preve-r-68-bilhoes-em-emendas-em-2027-376percent-maior-que-neste-ano.ghtml",
+"sub": "O relator-geral do Orçamento de 2027, senador Eduardo Braga (MDB-AM), apresentou parecer que prevê R$ 68,7 bilhões para atender a emendas parlamentares. O montante não considera a redução de 10% nessas despesas estabelecida pelo pacote de ajuste fiscal aprovado pelo Congresso. A aplicação do corte f",
+"hora": "17/12 10:09",
+"p": 1797512941,
+"outros": []
 },
 {
 "id": 1286,
@@ -48,11 +75,6 @@
 "f": "G1",
 "t": "Governo Lula anuncia Márcio Elias Rosa como ministro da Defesa",
 "l": "https://g1.globo.com/politica/noticia/2026/12/17/lula-anuncia-marcio-elias-rosa-como-ministro-da-defesa.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Governo confirma Marcio Elias Rosa no Ministério da Defesa",
-"l": "https://www.metropoles.com/brasil/governo-confirma-marcio-elias-rosa-no-ministerio-da-defesa"
 },
 {
 "f": "Poder360",
