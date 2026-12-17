@@ -1,6 +1,28 @@
 {
-"atualizado": "17/12 15:39",
+"atualizado": "17/12 15:41",
 "alertas": [
+{
+"id": 1375,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Celina Leão diz que há acordo com governo federal sobre BRB e que banco seguirá estatal",
+"link": "https://c-level.folha.uol.com.br/financas/2026/12/celina-leao-diz-que-ha-acordo-com-governo-federal-sobre-brb-e-que-banco-seguira-estatal.shtml",
+"sub": "A governadora do Distrito Federal , Celina Leão (PP), afirmou nesta quinta-feira (17) que existe um acordo com o governo federal para salvar o BRB (Banco de Brasília) e que o banco seguirá público. Leia mais (12/17/2026 - 15h38)",
+"hora": "17/12 15:38",
+"p": 1797532680,
+"outros": []
+},
+{
+"id": 1374,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Durigan propôs a Trabuco secretaria para tratar de tributação corporativa",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/17/durigan-props-a-trabuco-secretaria-para-tratar-de-tributao-corporativa.ghtml",
+"sub": "O ministro da Fazenda, Dario Durigan, disse que propôs a seu sucessor a criação de uma secretaria extraordinária para discutir a tributação corporativa. \"Quando você faz uma espécie de sobrevoo sobre toda tributação corporativa, tem três grandes regimes: o do simples o do lucro presumido e o do lucr",
+"hora": "17/12 15:35",
+"p": 1797532539,
+"outros": []
+},
 {
 "id": 1373,
 "nota": 8,
@@ -5248,17 +5270,6 @@
 "sub": "A estimativa anterior era de um avanço de 1,6%. Governo federal acredita em crescimento de 1,8% na atividade econômica no próximo ano",
 "hora": "15/12 15:40",
 "p": 1797360053,
-"outros": []
-},
-{
-"id": 1056,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Comissão do Congresso adia votação do Orçamento enquanto parlamentares negociam emendas e como incorporar ajuste fiscal",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/15/comissao-do-congresso-adia-votacao-do-orcamento-enquanto-parlamentares-negociam-emendas-e-como-incorporar-ajuste-fiscal.ghtml",
-"sub": "A Comissão Mista de Orçamento (CMO) do Congresso Nacional adiou para quinta-feira a votação do Orçamento de 2027 em meio às negociações sobre ajustes nas emendas parlamentares e a incorporação dos efeitos do pacote fiscal do governo do presidente Luiz Inácio Lula da Silva (PT). O presidente do coleg",
-"hora": "15/12 15:38",
-"p": 1797359895,
 "outros": []
 }
 ]
