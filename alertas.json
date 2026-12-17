@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 18:14",
+"atualizado": "17/12 18:18",
 "alertas": [
 {
 "id": 1398,
@@ -220,6 +220,11 @@
 "f": "Poder360",
 "t": "Conselho do FGTS aprova redução de juros no Minha Casa, Minha Vida",
 "l": "https://www.poder360.com.br/poder-economia/conselho-do-fgts-aprova-reducao-de-juros-no-minha-casa-minha-vida/"
+},
+{
+"f": "Veja",
+"t": "Governo reduz juros do Minha Casa, Minha Vida e eleva teto dos imóveis",
+"l": "https://veja.abril.com.br/economia/governo-reduz-juros-do-minha-casa-minha-vida-e-eleva-teto-dos-imoveis/"
 }
 ]
 },
@@ -287,7 +292,13 @@
 "sub": "O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira (17) que o governo federal encerraria 2026 com superávit primário não fossem as medidas de subvenção ao diesel e à gasolina adotadas ao longo do ano. Segundo o ministro, o custo da política de combustíveis está estimado, neste momento,",
 "hora": "17/12 15:45",
 "p": 1797533134,
-"outros": []
+"outros": [
+{
+"f": "Veja",
+"t": "Com subsídio a combustíveis, contas públicas devem ficar no vermelho de novo em 2026, diz Durigan",
+"l": "https://veja.abril.com.br/economia/com-subsidio-a-combustiveis-contas-publicas-devem-ficar-no-vermelho-de-novo-em-2026-diz-durigan/"
+}
+]
 },
 {
 "id": 1375,
@@ -615,11 +626,6 @@
 "l": "https://www.cnnbrasil.com.br/politica/comissao-aprova-projeto-do-orcamento-de-2027/"
 },
 {
-"f": "O Globo",
-"t": "Comissão do Congresso aprova Orçamento de 2027 com superávit efetivo de R$ 43,8 bi e R$ 68,7 bi em emendas",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/orcamento-de-2027-com-superavit-efetivo-de-r-438-bi-e-r-687-bi-em-emendas.ghtml"
-},
-{
 "f": "Folha",
 "t": "Comissão aprova Orçamento com superávit de R$ 35,3 bi e texto vai ao plenário",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-amplia-previsao-de-receitas-em-r-31-bi-no-orcamento-de-2027-e-emendas-vao-a-r-69-bi.shtml"
@@ -658,6 +664,11 @@
 "f": "G1",
 "t": "Comissão do Congresso aprova Orçamento com R$ 68,7 bilhões em emendas e recursos sob influência de parlamentares",
 "l": "https://g1.globo.com/politica/noticia/2026/12/17/comissao-do-congresso-aprova-orcamento-com-r-687-bi-para-emendas-e-reforco-no-bolsa-familia.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Comissão do Congresso aprova Orçamento com recorde de R$ 68,7 bi em emendas, apesar da pressão do ajuste",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/orcamento-de-2027-com-superavit-efetivo-de-r-438-bi-e-r-687-bi-em-emendas.ghtml"
 }
 ]
 },
@@ -5136,23 +5147,6 @@
 "hora": "15/12 18:19",
 "p": 1797369544,
 "outros": []
-},
-{
-"id": 1088,
-"nota": 9,
-"fonte": "Valor",
-"titulo": "Governo propõe cortar R$ 17,8 bi nas despesas previstas no Orçamento de 2027",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/15/governo-propoe-cortar-r-178-bi-nas-despesas-previstas-no-orcamento-de-2027.ghtml",
-"sub": "O governo propõe reduzir em R$ 17,8 bilhões as despesas previstas na versão inicial do Projeto de Lei Orçamentária Anual (PLOA) de 2027, após a aprovação da proposta de emenda à Constituição (PEC) do ajuste fiscal. As mudanças foram detalhadas em ofício encaminhado pelo ministro do Planejamento e Or",
-"hora": "15/12 18:13",
-"p": 1797369181,
-"outros": [
-{
-"f": "Folha",
-"t": "Governo propõe retirar R$ 1 bilhão do Farmácia Popular em projeto do Orçamento de 2027",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/governo-propoe-retirar-r-1-bilhao-do-farmacia-popular-em-projeto-do-orcamento-de-2027.shtml"
-}
-]
 }
 ]
 }
