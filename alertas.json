@@ -1,6 +1,23 @@
 {
-"atualizado": "17/12 11:31",
+"atualizado": "17/12 11:35",
 "alertas": [
+{
+"id": 1295,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Galípolo diz que equilibrar contas públicas é 'muito difícil', mas vê melhora após pacotes fiscais",
+"link": "https://g1.globo.com/economia/noticia/2026/12/17/presidente-do-banco-central-diz-desafio-de-reequilibrar-contas-publicas-e-dificil-mas-aponta-melhora-com-os-pacotes-fiscais.ghtml",
+"sub": "Manchete atualizada (antes: “Presidente do Banco Central diz desafio de reequilibrar contas públicas é difícil, mas aponta melhora com os pacotes fiscais”). O presidente do Banco Central (BC), Gabriel Galípolo, avaliou nesta quinta-feira (17) que o desafio de reequilibrar as contas públicas no Brasi",
+"hora": "17/12 11:35",
+"p": 1797518133,
+"outros": [
+{
+"f": "O Globo",
+"t": "Galípolo: com pressões da sociedade, ajuste pedido à equipe econômica é 'impossível'",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/galipolo-com-pressoes-da-sociedade-ajuste-pedido-a-equipe-economica-e-impossivel.ghtml"
+}
+]
+},
 {
 "id": 1302,
 "nota": 8,
@@ -109,23 +126,6 @@
 "f": "Estadão",
 "t": "BRB tem participação pequena no sistema, mas impacto em entes públicos preocupa, diz Galípolo",
 "l": "https://www.estadao.com.br/economia/brb-tem-participacao-pequena-no-sistema-mas-impacto-em-entes-publicos-preocupa-diz-galipolo/"
-}
-]
-},
-{
-"id": 1295,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Presidente do Banco Central diz desafio de reequilibrar contas públicas é difícil, mas aponta melhora com os pacotes fiscais",
-"link": "https://g1.globo.com/economia/noticia/2026/12/17/presidente-do-banco-central-diz-desafio-de-reequilibrar-contas-publicas-e-dificil-mas-aponta-melhora-com-os-pacotes-fiscais.ghtml",
-"sub": "O presidente do Banco Central, Gabriel Galípolo, avaliou nesta quinta-feira (17) que o desafio de reequilibrar as contas públicas no Brasil é \"muito difícil\" em um cenário de forte indexação da economia e de pouco espaço para cortar gastos discricionários (livres). No orçamento, mais de 90% das desp",
-"hora": "17/12 10:55",
-"p": 1797515742,
-"outros": [
-{
-"f": "O Globo",
-"t": "Galípolo: com pressões da sociedade, ajuste pedido à equipe econômica é 'impossível'",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/galipolo-com-pressoes-da-sociedade-ajuste-pedido-a-equipe-economica-e-impossivel.ghtml"
 }
 ]
 },
