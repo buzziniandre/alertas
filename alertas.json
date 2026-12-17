@@ -1,15 +1,48 @@
 {
-"atualizado": "17/12 10:44",
+"atualizado": "17/12 10:58",
 "alertas": [
+{
+"id": 1297,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Orçamento 2027: relator apresenta parecer com R$ 68,7 bilhões em emendas e revisão de benefícios",
+"link": "https://www.metropoles.com/brasil/orcamento-de-2027-preve-r-687-bilhoes-em-emendas-e-minimo-de-r-1-743",
+"sub": "Manchete atualizada (antes: “Relator apresenta parecer do Orçamento 2027 com R$ 68,7 bilhões em emendas”).",
+"hora": "17/12 10:58",
+"p": 1797515895,
+"outros": []
+},
+{
+"id": 1296,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Encontrar solução para o BRB visa preservar clientes e credores, diz presidente do Banco Central",
+"link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/encontrar-solucao-para-o-brb-visa-preservar-clientes-e-credores-diz-presidente-do-banco-central.ghtml",
+"sub": "O presidente do Banco Central, Gabriel Galípolo, afirmou nesta quinta-feira (17) que encontrar soluções para o Banco Regional de Brasília (BRB) passam, primordialmente, preservar recursos dos correntistas e credores e muito menos por uma questão de exposição da instituição financeira no sistema fina",
+"hora": "17/12 10:55",
+"p": 1797515751,
+"outros": []
+},
+{
+"id": 1295,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Presidente do Banco Central diz desafio de reequilibrar contas públicas é difícil, mas aponta melhora com os pacotes fiscais",
+"link": "https://g1.globo.com/economia/noticia/2026/12/17/presidente-do-banco-central-diz-desafio-de-reequilibrar-contas-publicas-e-dificil-mas-aponta-melhora-com-os-pacotes-fiscais.ghtml",
+"sub": "O presidente do Banco Central, Gabriel Galípolo, avaliou nesta quinta-feira (17) que o desafio de reequilibrar as contas públicas no Brasil é \"muito difícil\" em um cenário de forte indexação da economia e de pouco espaço para cortar gastos discricionários (livres). No orçamento, mais de 90% das desp",
+"hora": "17/12 10:55",
+"p": 1797515742,
+"outros": []
+},
 {
 "id": 1294,
 "nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Relator apresenta parecer do Orçamento 2027 com R$ 68,7 bilhões em emendas",
-"link": "https://www.metropoles.com/brasil/orcamento-de-2027-preve-r-687-bilhoes-em-emendas-e-minimo-de-r-1-743",
-"sub": "Manchete atualizada (antes: “Orçamento de 2027 prevê R$ 68,7 bilhões em emendas e mínimo de R$ 1.743”). Relator elevou em quase 13% recursos para emendas. Parecer também reserva R$ 172 bilhões para Bolsa Família e R$ 5 bilhões para Desenrola",
-"hora": "17/12 10:44",
-"p": 1797515085,
+"fonte": "CNN Brasil",
+"titulo": "Orçamento de 2027: relatório traz R$ 68,7 bilhões em emendas parlamentares",
+"link": "https://www.cnnbrasil.com.br/politica/orcamento-de-2027-relatorio-traz-r-687-bilhoes-em-emendas-parlamentares/",
+"sub": "Relator do Orçamento de 2027 apresenta parecer com R$ 68,7 bilhões em emendas, elevando gastos fiscais e desafiando a meta.",
+"hora": "17/12 10:47",
+"p": 1797515224,
 "outros": []
 },
 {
@@ -81,6 +114,16 @@
 "f": "Metrópoles",
 "t": "Governo anuncia Márcio Elias Rosa, aliado de Alckmin, como ministro da Defesa",
 "l": "https://www.metropoles.com/brasil/governo-confirma-marcio-elias-rosa-no-ministerio-da-defesa"
+},
+{
+"f": "G1",
+"t": "Novo ministro da Defesa é celebrado pelas Forças Armadas",
+"l": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/17/novo-ministro-da-defesa-e-celebrado-pelas-forcas-armadas.ghtml"
+},
+{
+"f": "G1",
+"t": "Quem é Márcio Elias Rosa, ex-número 2 de Alckmin anunciado como novo ministro da Defesa",
+"l": "https://g1.globo.com/politica/noticia/2026/12/17/quem-e-marcio-elias-rosa-anunciado-como-novo-ministro-da-defesa-do-proximo-mandato-de-lula.ghtml"
 }
 ]
 },
@@ -98,11 +141,6 @@
 "f": "Folha",
 "t": "Lula confirma Márcio Elias Rosa, aliado de Alckmin, como ministro da Defesa",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-marcio-elias-rosa-aliado-de-alckmin-como-ministro-da-defesa.shtml"
-},
-{
-"f": "G1",
-"t": "Quem é Márcio Elias Rosa, anunciado como novo ministro da Defesa do próximo mandato de Lula",
-"l": "https://g1.globo.com/politica/noticia/2026/12/17/quem-e-marcio-elias-rosa-anunciado-como-novo-ministro-da-defesa-do-proximo-mandato-de-lula.ghtml"
 }
 ]
 },
