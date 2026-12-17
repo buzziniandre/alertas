@@ -1,6 +1,28 @@
 {
-"atualizado": "17/12 08:14",
+"atualizado": "17/12 08:18",
 "alertas": [
+{
+"id": 1270,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Marcos Pereira rejeita convite de Lula para o Ministério de Portos e Aeroportos",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/17/marcos-pereira-rejeita-convite-de-lula-para-o-ministerio-de-portos-e-aeroportos.ghtml",
+"sub": "O deputado federal Marcos Pereira (Republicanos-SP) decidiu rejeitar o convite do presidente Luiz Inácio Lula da Silva para assumir o Ministério de Portos e Aeroportos no próximo mandato. A informação foi apurada pela CBN. O convite foi feito no início desta semana, em meio às articulações de Lula p",
+"hora": "17/12 08:15",
+"p": 1797506128,
+"outros": []
+},
+{
+"id": 1269,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "BC corta projeção de alta do PIB em 2027 de 1,4% para 0,7%",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/17/bc-corta-projecao-de-alta-do-pib-em-2027-de-14-para-07.htm",
+"sub": "BRASÍLIA, 17 Dez (Reuters) - O Banco ?Central reduziu ?sua projeção de crescimento econômico em ?2026 ?de ?1,8%, estimado ?em setembro, ?para 1,7%, conforme Relatório de Política ?Monetária divulgado nesta ?quinta-feira, ?baixando a previsão ?de expansão da atividade em 2027 de 1,4% para 0,7%.",
+"hora": "17/12 08:10",
+"p": 1797505821,
+"outros": []
+},
 {
 "id": 1268,
 "nota": 7,
@@ -20,6 +42,11 @@
 "f": "CNN Brasil",
 "t": "Banco Central reduz projeção de crescimento do PIB de 2027 para 0,7%",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/banco-central-reduz-projecao-de-crescimento-do-pib-de-2027-para-07/"
+},
+{
+"f": "SBT News",
+"t": "Banco Central corta projeção de crescimento do PIB de 2027 pela metade",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/banco-central-corta-projecao-de-crescimento-do-pib-de-2027-pela-metade"
 }
 ]
 },
