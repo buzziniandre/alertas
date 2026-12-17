@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 23:37",
+"atualizado": "16/12 23:48",
 "alertas": [
+{
+"id": 1245,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Governo do DF pede ao STF suspensão de processo que obrigava FGC e União a socorrer BRB",
+"link": "https://www.estadao.com.br/economia/governo-do-df-pede-ao-stf-que-suspenda-de-processo-que-obrigava-fgc-e-uniao-a-socorrer-brb/",
+"sub": "Governo do DF recua no pedido de socorro ao BRB, reduzindo risco de impacto fiscal direto na União.",
+"hora": "16/12 23:39",
+"p": 1797475168,
+"outros": []
+},
 {
 "id": 1244,
 "nota": 7,
@@ -465,7 +476,7 @@
 },
 {
 "f": "Folha",
-"t": "Câmara aprova marco legal da IA, com remuneração para jornalismo e práticas vedadas",
+"t": "Relator de Marco Legal da IA na Câmara mantém remuneração por uso de conteúdo jornalístico e autoral",
 "l": "https://c-level.folha.uol.com.br/ia/2026/12/relator-de-marco-legal-da-ia-na-camara-mantem-remuneracao-por-uso-de-conteudo-jornalistico-e-autoral.shtml"
 }
 ]
