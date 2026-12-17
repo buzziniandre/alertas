@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 05:01",
+"atualizado": "17/12 05:08",
 "alertas": [
+{
+"id": 1259,
+"nota": 7,
+"fonte": "Valor (impresso)",
+"titulo": "Imposto do petróleo vai durar mais 2 meses",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/17/imposto-do-petroleo-vai-durar-mais-2-meses.ghtml",
+"sub": "A Câmara de Comércio Exterior (Camex), do governo federal, aprovou nesta quarta-feira (16) a prorrogação por dois meses da alíquota de 12% do Imposto de Exportação sobre o petróleo. A vigência terminaria em 31 de dezembro e foi estendida até o fim de fevereiro. Essa alíquota vem sendo aplicada desde",
+"hora": "17/12 05:00",
+"p": 1797494402,
+"outros": []
+},
 {
 "id": 1258,
 "nota": 8,
@@ -4514,61 +4525,6 @@
 "l": "https://veja.abril.com.br/politica/o-balde-de-agua-fria-de-motta-nos-planos-do-governo-sobre-projeto-do-fim-dos-supersalarios/"
 }
 ]
-},
-{
-"id": 988,
-"nota": 8,
-"fonte": "Valor (impresso)",
-"titulo": "Lula convida presidente do Republicanos para Portos",
-"link": "https://valor.globo.com/politica/noticia/2026/12/15/lula-convida-presidente-do-republicanos-para-portos.ghtml",
-"sub": "Após vetar o primeiro nome indicado pelo partido, o presidente Luiz Inácio Lula da Silva convidou o presidente nacional do Republicanos e deputado reeleito Marcos Pereira (SP) para assumir a Secretaria de Portos e Aeroportos no próximo governo. O Republicanos é o partido do governador reeleito de Sã",
-"hora": "15/12 05:00",
-"p": 1797321601,
-"outros": []
-},
-{
-"id": 985,
-"nota": 8,
-"fonte": "Valor (impresso)",
-"titulo": "Durigan descarta compra do BRB pela Caixa",
-"link": "https://valor.globo.com/impresso/noticia/2026/12/15/durigan-descarta-compra-do-brb-pela-caixa.ghtml",
-"sub": "O ministro da Fazenda, Dario Durigan, descartou a possibilidade de a Caixa Econômica Federal comprar o Banco de Brasília (BRB). Ele afirmou que a Caixa concluiu os estudos técnicos e que não haverá federalização. “O caminho não é a aquisição pela Caixa.” Como o Valor noticiou, a Caixa poderia ter de",
-"hora": "15/12 05:00",
-"p": 1797321600,
-"outros": [
-{
-"f": "PlatôBR",
-"t": "As derrapadas de Durigan que deram fôlego para Celina nas negociações sobre o futuro do BRB",
-"l": "https://platobr.com.br/as-derrapadas-de-durigan-que-deram-folego-para-celina-nas-negociacoes-sobre-o-futuro-do-brb"
-},
-{
-"f": "Valor",
-"t": "Sem a Caixa, quais são as opções para o BRB?",
-"l": "https://valor.globo.com/financas/noticia/2026/12/15/sem-a-caixa-quais-sao-as-opcoes-para-o-brb.ghtml"
-}
-]
-},
-{
-"id": 986,
-"nota": 7,
-"fonte": "Valor (impresso)",
-"titulo": "Presidente estuda nomear comandante do Exército para GSI",
-"link": "https://valor.globo.com/politica/noticia/2026/12/15/presidente-estuda-nomear-comandante-do-exercito-para-gsi.ghtml",
-"sub": "Como forma de preservar o clima de distensão na relação com as Forças Armadas, o presidente Luiz Inácio Lula da Silva estuda nomear o atual comandante do Exército, general Tomás Ribeiro Paiva, para o comando do Gabinete de Segurança Institucional (GSI) em seu próximo mandato. Defensor de maior previ",
-"hora": "15/12 05:00",
-"p": 1797321600,
-"outros": []
-},
-{
-"id": 987,
-"nota": 7,
-"fonte": "Valor (impresso)",
-"titulo": "Bancos e fintechs divergem sobre portabilidade de beneficiário do INSS",
-"link": "https://valor.globo.com/financas/noticia/2026/12/15/bancos-e-fintechs-divergem-sobre-portabilidade-de-beneficiario-do-inss.ghtml",
-"sub": "A Comissão Mista que analisa a Medida Provisória (MP) 1.393, com mudanças nas regras do Desenrola, deve votar o texto nesta terça-feira, com uma emenda que altera normas de portabilidade de benefícios do INSS. Em julho de 2027 entraria em vigor uma norma que permitiria a portabilidade dos benefícios",
-"hora": "15/12 05:00",
-"p": 1797321600,
-"outros": []
 },
 {
 "id": 989,
