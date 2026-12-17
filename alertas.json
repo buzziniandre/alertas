@@ -1,6 +1,28 @@
 {
-"atualizado": "17/12 09:03",
+"atualizado": "17/12 09:12",
 "alertas": [
+{
+"id": 1279,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Trabuco avança na formação da Fazenda com permanências e novas sondagens",
+"link": "https://www.cnnbrasil.com.br/politica/trabuco-avanca-na-formacao-da-fazenda-com-permanencias-e-novas-sondagens/",
+"sub": "Trabuco avança na montagem da equipe econômica da Fazenda",
+"hora": "17/12 09:12",
+"p": 1797509532,
+"outros": []
+},
+{
+"id": 1278,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Senado deve votar PEC do fim da reeleição nesta quinta-feira",
+"link": "https://www.estadao.com.br/politica/senado-deve-votar-pec-do-fim-da-reeleicao-nesta-quinta-feira-nprp/",
+"sub": "Senado deve votar PEC do fim da reeleição nesta quinta-feira",
+"hora": "17/12 09:10",
+"p": 1797509416,
+"outros": []
+},
 {
 "id": 1277,
 "nota": 8,
@@ -31,6 +53,21 @@
 "f": "G1",
 "t": "Banco Central decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro",
 "l": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-liquidacao-extrajudicial-instituicao-de-pagamento.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Banco Central decreta liquidação de fintech suspeita de ligação ao PCC",
+"l": "https://www.metropoles.com/brasil/bk-bank-banco-central-decreta-liquidacao-de-fintech-suspeita-de-ligacao-ao-pcc"
+},
+{
+"f": "CNN Brasil",
+"t": "Banco Central decreta nova liquidação extrajudicial nesta quinta-feira (17)",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/banco-central-decreta-nova-liquidacao-extrajudicial-nesta-quinta-feira-17/"
+},
+{
+"f": "CNN Brasil",
+"t": "BC decreta liquidação extrajudicial da BK Instituição de Pagamento",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/bc-decreta-liquidacao-extrajudicial-da-bk-instituicao-de-pagamento/"
 }
 ]
 },
@@ -555,11 +592,6 @@
 "hora": "16/12 23:19",
 "p": 1797473943,
 "outros": [
-{
-"f": "Metrópoles",
-"t": "Congresso aprova reajustes nos salários de servidores da Câmara e da DPU",
-"l": "https://www.metropoles.com/brasil/congresso-aprova-reajustes-nos-salarios-de-servidores-da-camara-e-da-dpu"
-},
 {
 "f": "Valor",
 "t": "Senado aprova aumento salarial para servidores de Câmara e Defensoria Pública; texto vai a sanção",
