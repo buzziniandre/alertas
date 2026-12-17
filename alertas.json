@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 19:26",
+"atualizado": "17/12 19:41",
 "alertas": [
 {
 "id": 1405,
@@ -12,9 +12,19 @@
 "p": 1797546250,
 "outros": [
 {
+"f": "O Globo",
+"t": "Com aval do governo, Congresso derruba vetos de Lula a reajustes de servidores seis dias após aprovar ajuste fiscal",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/congresso-derruba-vetos-de-lula-a-reajustes-de-servidores-seis-dias-apos-aprovar-ajuste-fiscal.ghtml"
+},
+{
 "f": "Metrópoles",
 "t": "Congresso derruba vetos e libera reajustes no Judiciário, MPU, Senado e TCU",
 "l": "https://www.metropoles.com/brasil/congresso-derruba-vetos-e-libera-reajustes-no-judiciario-mpu-senado-e-tcu"
+},
+{
+"f": "G1",
+"t": "Congresso derruba 17 vetos de Lula incluindo reajustes para o Poder Judiciário e regras de portes de armas para policiais",
+"l": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derrubou-12-vetos-de-lula-incluindo-reajustes-para-o-poder-judiciario-e-regras-de-portes-de-armas-para-policiais.ghtml"
 }
 ]
 },
@@ -109,7 +119,13 @@
 "sub": "A Câmara dos Representantes dos Estados Unidos aprovou definitivamente nesta quinta-feira (17) um projeto de lei para proibir a importação de automóveis chineses e o encaminhou ao presidente Donald Trump para sanção, após receber amplo apoio bipartidário.",
 "hora": "17/12 17:50",
 "p": 1797540645,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Congresso dos EUA aprova lei que barra carros chineses até 2042",
+"l": "https://www.poder360.com.br/poder-china/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-ate-2042/"
+}
+]
 },
 {
 "id": 1396,
@@ -5148,23 +5164,6 @@
 "f": "UOL",
 "t": "Após acordo, Trump diz não precisar de México e Canadá, mas não cita Brasil",
 "l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/15/apos-acordo-trump-diz-nao-precisar-de-mexico-e-canada-mas-nao-cita-brasil.ghtm"
-}
-]
-},
-{
-"id": 1095,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Início da reforma tributária pode ficar para abril de 2027",
-"link": "https://www.poder360.com.br/poder-economia/inicio-da-reforma-tributaria-pode-ficar-para-abril-de-2027/",
-"sub": "Advogado tributarista Heleno Torres defende aprovação de PEC ou decisão do STF para mudar início da cobrança da CBS",
-"hora": "15/12 19:38",
-"p": 1797374326,
-"outros": [
-{
-"f": "Valor",
-"t": "O novo round da reforma tributária",
-"l": "https://valor.globo.com/brasil/coluna/o-novo-round-da-reforma-tributaria.ghtml"
 }
 ]
 }
