@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 06:16",
+"atualizado": "17/12 06:54",
 "alertas": [
 {
 "id": 1263,
@@ -103,6 +103,11 @@
 "f": "O Globo",
 "t": "Impostos sobre os combustíveis mudam em janeiro",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/17/impostos-sobre-os-combustiveis-mudam-em-janeiro.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Plenário do STF: saiba quais ações estão na pauta desta 5ª feira",
+"l": "https://www.poder360.com.br/poder-justica/plenario-do-stf-saiba-quais-acoes-estao-na-pauta-desta-5a-feira-16/"
 }
 ]
 },
@@ -573,6 +578,11 @@
 "f": "O Globo",
 "t": "Grupo de Moraes no STF e no TSE entra em campo para ajudar reeleição de Alcolumbre",
 "l": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/grupo-de-moraes-no-stf-e-no-tse-entra-em-campo-para-ajudar-reeleicao-de-alcolumbre.ghtml"
+},
+{
+"f": "UOL",
+"t": "PT e MDB declaram apoio à reeleição de Alcolumbre para a Presidência do Senado",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/17/pt-e-mdb-declaram-apoio-a-reeleicao-de-alcolumbre-para-a-presidencia-do-senado.htm"
 }
 ]
 },
@@ -4488,33 +4498,6 @@
 "hora": "15/12 07:00",
 "p": 1797328800,
 "outros": []
-},
-{
-"id": 993,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "STF conclui nesta terça (15) julgamento que decide se mantém data para início da escala 5x2",
-"link": "https://cbn.globo.com/politica/noticia/2026/12/15/stf-conclui-nesta-terca-15-julgamento-que-decide-se-mantem-data-para-inicio-da-escala-5x2.ghtml",
-"sub": "O Supremo Tribunal Federal deve concluir nesta terça-feira (15) o julgamento que vai decidir se mantém para esta quarta-feira (16) o início da escala 5x2. Com o voto do ministro Gilmar Mendes, o placar está em quatro a zero pela manutenção do calendário aprovado pelo Congresso. Os ministros Alexandr",
-"hora": "15/12 06:42",
-"p": 1797327772,
-"outros": [
-{
-"f": "Valor",
-"t": "Jornada caiu para 42 horas: veja o cálculo da hora extra",
-"l": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/15/jornada-caiu-para-42-horas-veja-o-calculo-da-hora-extra-1.ghtml"
-},
-{
-"f": "Folha",
-"t": "Presidente da CNI se queixa de mudança para 5x2 no Natal e sugere motivação política no STF",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/presidente-da-cni-se-queixa-de-mudanca-para-5x2-no-natal-e-sugere-motivacao-politica-no-stf.shtml"
-},
-{
-"f": "UOL",
-"t": "Escala 5x2 começa amanhã? O que ainda está em julgamento no STF",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/15/escala-5x2-comeca-amanha-o-que-ainda-esta-em-julgamento-no-stf.ghtm"
-}
-]
 }
 ]
 }
