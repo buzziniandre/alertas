@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 14:49",
+"atualizado": "17/12 14:51",
 "alertas": [
+{
+"id": 1356,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Durigan diz que está descartada a federalização do BRB, mas segue diálogo com GDF, FGC, BC",
+"link": "https://www.estadao.com.br/economia/durigan-diz-que-esta-descartada-a-federalizacao-do-brb-mas-segue-dialogo-com-gdf-fgc-bc/",
+"sub": "Durigan descarta federalização do BRB, mantendo diálogo para solução do caso sem custo direto ao Tesouro.",
+"hora": "17/12 14:45",
+"p": 1797529530,
+"outros": []
+},
 {
 "id": 1355,
 "nota": 8,
@@ -5051,17 +5062,6 @@
 "sub": "O presidente nacional do Republicanos, Marcos Pereira (SP), deve consultar integrantes da bancada do partido na Câmara após o retorno do presidente Luiz Inácio Lula da Silva (PT) dos Estados Unidos para discutir os próximos passos da legenda, segundo três interlocutores ouvidos pelo GLOBO. As conver",
 "hora": "15/12 14:52",
 "p": 1797357162,
-"outros": []
-},
-{
-"id": 1045,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Orçamento do MCMV em 2027 deve ficar entre R$ 194 bi e R$ 195 bi, diz ministro das Cidades",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/15/oramento-do-mcmv-em-2027-deve-ficar-entre-r-194-bi-e-r-195-bi-diz-ministro-das-cidades.ghtml",
-"sub": "No primeiro ano do novo mandato do presidente Luiz Inácio Lula da Silva, a expectativa do ministro das Cidades, Vladimir Lima, é de que o orçamento total do Programa Minha Casa, Minha Vida (MCMV) fique entre R$ 194 bilhões e R$ 195 bilhões. Neste ano, por enquanto, foi destinado o recorde de cerca d",
-"hora": "15/12 14:41",
-"p": 1797356502,
 "outros": []
 }
 ]
