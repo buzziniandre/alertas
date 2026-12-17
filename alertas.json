@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 11:00",
+"atualizado": "17/12 11:14",
 "alertas": [
+{
+"id": 1298,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "‘Panda bonds’ podem estar por trás da valorização do real",
+"link": "https://valor.globo.com/financas/intraday/post/2026/12/panda-bonds-podem-estar-por-tras-da-valorizacao-do-real.ghtml",
+"sub": "O Tesouro Nacional pode estar por trás do desempenho bem mais forte do real nesta quinta-feira. A liquidação financeira da primeira emissão brasileira de panda bonds, realizada na China, levanta a suspeita de que os recursos captados no exterior estejam sendo internalizados. Matéria exclusiva para a",
+"hora": "17/12 11:08",
+"p": 1797516488,
+"outros": []
+},
 {
 "id": 1297,
 "nota": 7,
@@ -21,7 +32,13 @@
 "sub": "O presidente do Banco Central, Gabriel Galípolo, afirmou nesta quinta-feira (17) que encontrar soluções para o Banco Regional de Brasília (BRB) passam, primordialmente, preservar recursos dos correntistas e credores e muito menos por uma questão de exposição da instituição financeira no sistema fina",
 "hora": "17/12 10:55",
 "p": 1797515751,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "'Liquidação não é punição', diz diretor do BC sobre caso BRB",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/liquidacao-nao-e-punicao-diz-diretor-do-bc-sobre-caso-brb.ghtml"
+}
+]
 },
 {
 "id": 1295,
@@ -32,7 +49,13 @@
 "sub": "O presidente do Banco Central, Gabriel Galípolo, avaliou nesta quinta-feira (17) que o desafio de reequilibrar as contas públicas no Brasil é \"muito difícil\" em um cenário de forte indexação da economia e de pouco espaço para cortar gastos discricionários (livres). No orçamento, mais de 90% das desp",
 "hora": "17/12 10:55",
 "p": 1797515742,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Galípolo: com pressões da sociedade, ajuste pedido à equipe econômica é 'impossível'",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/galipolo-com-pressoes-da-sociedade-ajuste-pedido-a-equipe-economica-e-impossivel.ghtml"
+}
+]
 },
 {
 "id": 1294,
@@ -43,7 +66,13 @@
 "sub": "Relator do Orçamento de 2027 apresenta parecer com R$ 68,7 bilhões em emendas, elevando gastos fiscais e desafiando a meta.",
 "hora": "17/12 10:47",
 "p": 1797515224,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Relatório final do Orçamento prevê R$ 68,7 bilhões em emendas parlamentares para 2027",
+"l": "https://valor.globo.com/politica/noticia/2026/12/17/relatorio-final-do-orcamento-preve-r-687-bilhoes-em-emendas-parlamentares-para-2027.ghtml"
+}
+]
 },
 {
 "id": 1292,
@@ -81,6 +110,11 @@
 "f": "G1",
 "t": "Lula 4: veja os ministros já anunciados e os nomes cotados para o novo governo",
 "l": "https://g1.globo.com/politica/noticia/2026/12/17/lula-4-veja-os-ministros-ja-anunciados-e-os-nomes-cotados-para-o-novo-governo.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Lula ignora sugestão de Múcio de ter, pela 1ª vez, uma mulher na Defesa",
+"l": "https://www.metropoles.com/colunas/andreza-matais/lula-ignora-sugestao-de-mucio-de-ter-pela-1a-vez-uma-mulher-na-defesa"
 }
 ]
 },
