@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 17:02",
+"atualizado": "17/12 17:06",
 "alertas": [
 {
 "id": 1392,
@@ -85,6 +85,11 @@
 "f": "Folha",
 "t": "Lula elogia Múcio na Defesa e diz que ministro teve uma das missões mais complexas do governo",
 "l": "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/lula-elogia-mucio-na-defesa-e-diz-que-ministro-teve-uma-das-missoes-mais-complexas-do-governo.shtml"
+},
+{
+"f": "Metrópoles",
+"t": "Lula agradece Múcio após anunciar sucessor na Defesa: \"Grande sabedoria\"",
+"l": "https://www.metropoles.com/brasil/lula-agradece-mucio-apos-anunciar-sucessor-na-defesa-grande-sabedoria"
 }
 ]
 },
@@ -341,6 +346,11 @@
 "f": "Valor",
 "t": "TSE forma maioria para barrar candidatura de Deltan Dallagnol; Mendonça interrompe julgamento",
 "l": "https://valor.globo.com/politica/noticia/2026/12/17/mendona-pede-vista-mas-tse-j-tem-4-votos-contra-candidatura-de-dallagnol.ghtml"
+},
+{
+"f": "UOL",
+"t": "A trapalhada de Nunes Marques e a queda anunciada de Dallagnol",
+"l": "https://noticias.uol.com.br/colunas/walter-maierovitch/2026/12/17/a-trapalhada-de-nunes-marques-e-a-queda-anunciada-de-dallagnol.htm"
 }
 ]
 },
@@ -5288,17 +5298,6 @@
 "sub": "Ex-presidentes da OAB (Ordem dos Advogados do Brasil), o sindicato dos advogados de São Paulo, a OEB (Ordem dos Economistas Brasileiros) e movimentos sociais diversos defenderam, em cartas endereçadas ao presidente Lula ( PT ), a escolha do advogado Marco Aurélio de Carvalho para o Ministério da Jus",
 "hora": "15/12 17:03",
 "p": 1797364980,
-"outros": []
-},
-{
-"id": 1074,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Hugo Motta pauta ampliação do Simples, e Fazenda tenta barrar perda de R$ 50 bilhões por ano",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/hugo-motta-pauta-ampliacao-do-simples-e-fazenda-tenta-barrar-perda-de-r-50-bilhoes-por-ano.shtml",
-"sub": "A Câmara dos Deputados incluiu na pauta desta terça-feira (15) o projeto que amplia os limites de faturamento para empresas se enquadrarem no Simples Nacional, apesar da resistência do Ministério da Fazenda à medida. A equipe econômica tenta segurar o avanço da matéria, diante do impacto estimado su",
-"hora": "15/12 17:01",
-"p": 1797364860,
 "outros": []
 }
 ]
