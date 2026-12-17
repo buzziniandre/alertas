@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 20:58",
+"atualizado": "16/12 21:05",
 "alertas": [
+{
+"id": 1224,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Governo Lula e Câmara têm impasse com votação do Simples sem compensação financeira",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/camara-decide-votar-mudanca-no-simples-e-governo-lula-cobra-compensacao-por-perda-de-receita.shtml",
+"sub": "Manchete atualizada (antes: “Câmara decide votar mudança no Simples, e governo Lula cobra compensação por perda de receita”). A Câmara dos Deputados tenta votar até sexta-feira (18) o projeto de lei que aumenta os limites de faturamento para que empresas se enquadrem no Simples Nacional. O governo d",
+"hora": "16/12 21:05",
+"p": 1797465933,
+"outros": []
+},
 {
 "id": 1223,
 "nota": 7,
@@ -37,6 +48,11 @@
 "f": "Metrópoles",
 "t": "\"Ibaneis não recebeu um tostão\", diz Kakay sobre ex-governador em Caso Master.",
 "l": "https://www.metropoles.com/colunas/grande-angular/ibaneis-nao-recebeu-um-tostao-diz-kakay-sobre-ex-governador-em-caso-master"
+},
+{
+"f": "Metrópoles",
+"t": "Celina determina à PGDF suspensão de pedidos no STF sobre BRB",
+"l": "https://www.metropoles.com/colunas/grande-angular/celina-determina-a-pgdf-suspensao-de-pedidos-no-stf-sobre-brb"
 }
 ]
 },
@@ -361,7 +377,13 @@
 "sub": "A Câmara dos Deputados aprovou nesta quarta-feira (16) o projeto de lei que regulamenta a negociação coletiva no serviço público . A proposta, de autoria do governo de Luiz Inácio Lula da Silva (PT), segue para o Senado . Leia mais (12/16/2026 - 18h39)",
 "hora": "16/12 18:39",
 "p": 1797457140,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Câmara aprova projeto que regulamenta negociação salarial de servidores públicos",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/camara-aprova-projeto-que-regulamenta-negociacao-salarial-de-servidores-publicos.ghtml"
+}
+]
 },
 {
 "id": 1204,
@@ -691,17 +713,6 @@
 "sub": "O governo federal deverá vetar, por inconstitucionalidade, a ampliação do limite de faturamento das empresas enquadradas no Simples Nacional caso a medida seja aprovada pelo Congresso Nacional sem compensação pela perda de arrecadação, apurou o Valor. O relator da proposta, deputado Jorge Goetten (R",
 "hora": "16/12 14:45",
 "p": 1797443158,
-"outros": []
-},
-{
-"id": 1180,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Câmara decide votar mudança no Simples, e governo Lula cobra compensação por perda de receita",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/camara-decide-votar-mudanca-no-simples-e-governo-lula-cobra-compensacao-por-perda-de-receita.shtml",
-"sub": "A Câmara dos Deputados planeja votar nesta quarta-feira (16) o projeto de lei que aumenta os limites de faturamento para que empresas se enquadrem no Simples Nacional. A proposta não prevê compensação financeira para a perda de receita com o aumento do teto desse regime tributário, o que faz o gover",
-"hora": "16/12 14:43",
-"p": 1797442980,
 "outros": []
 },
 {
@@ -4273,17 +4284,6 @@
 "sub": "Governo propõe cortes em programas sociais para viabilizar Orçamento 2027, sinalizando esforço fiscal concreto.",
 "hora": "14/12 21:15",
 "p": 1797293710,
-"outros": []
-},
-{
-"id": 967,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Trabuco já despacha do prédio do Ministério da Fazenda em São Paulo",
-"link": "https://www.metropoles.com/colunas/bruno-luiz/trabuco-ja-despacha-do-predio-do-ministerio-da-fazenda-em-sao-paulo",
-"sub": "Futuro titular do Ministério da Fazenda, Trabuco despachou hoje do prédio da pasta na Avenida Paulista, em São Paulo",
-"hora": "14/12 21:02",
-"p": 1797292934,
 "outros": []
 }
 ]
