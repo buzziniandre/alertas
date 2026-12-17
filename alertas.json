@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 13:33",
+"atualizado": "17/12 13:35",
 "alertas": [
 {
 "id": 1344,
@@ -43,6 +43,17 @@
 "sub": "Pedro Uczai defende mudanças na composição do Conselho Monetário Nacional e na estrutura de funcionamento do Banco Central",
 "hora": "17/12 13:23",
 "p": 1797524585,
+"outros": []
+},
+{
+"id": 1345,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Banco Central reduziu pela metade a previsão de crescimento do PIB de 2027",
+"link": "https://mais.uol.com.br/v/17433681",
+"sub": "BC (Banco Central) reduziu de 1,4% para 0,7% a projeção de crescimento do PIB (Produto Interno Bruto) de 2027, mostra o Relatório de Política Monetária divulgado hoje (17). Para este ano, a expectat...",
+"hora": "17/12 13:22",
+"p": 1797524554,
 "outros": []
 },
 {
