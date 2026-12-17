@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 18:49",
+"atualizado": "17/12 18:55",
 "alertas": [
 {
 "id": 1402,
@@ -114,6 +114,11 @@
 "f": "UOL",
 "t": "Petróleo fecha em alta, impulsionado por ataques a navios no Oriente Médio",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/17/petroleo-fecha-em-alta-impulsionado-por-ataques-a-navios-no-oriente-medio.htm"
+},
+{
+"f": "CNN Brasil",
+"t": "Petróleo fecha em alta de mais de 3% com novos ataques no Golfo Pérsico",
+"l": "https://www.cnnbrasil.com.br/economia/money/mercado/petroleo-fecha-em-alta-de-mais-de-3-com-novos-ataques-no-golfo-persico/"
 }
 ]
 },
@@ -5090,23 +5095,6 @@
 "f": "Valor",
 "t": "A lição sul-africana para Trabuco",
 "l": "https://valor.globo.com/opiniao/marcio-garcia/coluna/a-licao-sul-africana-para-trabuco.ghtml"
-}
-]
-},
-{
-"id": 1093,
-"nota": 8,
-"fonte": "Poder360",
-"titulo": "Alcolumbre quer votar fim da reeleição ainda nesta semana",
-"link": "https://www.poder360.com.br/poder-congresso/alcolumbre-quer-votar-fim-da-reeleicao-ainda-nesta-semana/",
-"sub": "MDB pediu inclusão da PEC na pauta; texto já passou pela CCJ e afeta presidentes, governadores e prefeitos",
-"hora": "15/12 18:54",
-"p": 1797371679,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Alcolumbre sinaliza votação da PEC do fim da reeleição ainda nesta semana",
-"l": "https://www.cnnbrasil.com.br/politica/alcolumbre-sinaliza-votacao-da-pec-do-fim-da-reeleicao-ainda-nesta-semana/"
 }
 ]
 }
