@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 15:12",
+"atualizado": "17/12 15:16",
 "alertas": [
 {
 "id": 1367,
@@ -7,10 +7,26 @@
 "fonte": "Metrópoles",
 "titulo": "Orçamento 2027: comissão aprova texto-base com R$ 68,7 bilhões em emendas",
 "link": "https://www.metropoles.com/brasil/orcamento-2027-comissao-aprova-687-bilhoes-em-emendas",
-"sub": "Comissão do Congresso aprova texto-base do Orçamento 2027 com expressivo volume de emendas.",
-"hora": "17/12 15:12",
-"p": 1797531135,
-"outros": []
+"sub": "Valor é recorde e supera em quase 13% as emendas deste ano. Proposta também destina R$ 24,2 bilhões extras a promessas do Lula 4",
+"hora": "17/12 15:11",
+"p": 1797531081,
+"outros": [
+{
+"f": "G1",
+"t": "Comissão do Congresso aprova texto-base do Orçamento com R$ 68,7 bi para emendas e reforço no Bolsa Família",
+"l": "https://g1.globo.com/politica/noticia/2026/12/17/comissao-do-congresso-aprova-orcamento-com-r-687-bi-para-emendas-e-reforco-no-bolsa-familia.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Comissão aprova Orçamento de R$ 7,5 tri com cortes fiscais em 2027",
+"l": "https://www.poder360.com.br/poder-congresso/comissao-aprova-orcamento-de-r-75-tri-com-cortes-fiscais-em-2027/"
+},
+{
+"f": "CNN Brasil",
+"t": "Comissão aprova texto-base do Orçamento de 2027 com recorde de emendas",
+"l": "https://www.cnnbrasil.com.br/politica/comissao-aprova-projeto-do-orcamento-de-2027/"
+}
+]
 },
 {
 "id": 1366,
@@ -21,7 +37,13 @@
 "sub": "Futuro ministro da Defesa participou de 1º evento ao lado de oficiais-generais em Brasília",
 "hora": "17/12 15:07",
 "p": 1797530849,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Lula participa de almoço com cúpula das Forças Armadas junto de futuro ministro da Defesa",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/17/lula-participa-de-almoco-com-cupula-das-forcas-armadas-junto-de-futuro-ministro-da-defesa.htm"
+}
+]
 },
 {
 "id": 1365,
@@ -109,6 +131,11 @@
 "f": "Metrópoles",
 "t": "BRB: “Banco continua público\", diz Celina após acordo com União",
 "l": "https://www.metropoles.com/distrito-federal/brb-banco-continua-publico-diz-celina-apos-acordo-com-uniao"
+},
+{
+"f": "CNN Brasil",
+"t": "BRB continuará 100% público, diz governadora do DF",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brb-continuara-100-publico-diz-governadora-do-df/"
 }
 ]
 },
@@ -5140,17 +5167,6 @@
 "sub": "Com Claudia Sheinbaum e Mark Carney, petista contestou o tarifaço norte-americano e defendeu diversificação de parceiros",
 "hora": "15/12 15:27",
 "p": 1797359240,
-"outros": []
-},
-{
-"id": 1050,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "PEC da Tarifa Zero custará mais do que governo estimou, diz Ipea",
-"link": "https://www.poder360.com.br/poder-economia/pec-da-tarifa-zero-custara-mais-do-que-governo-estimou-diz-ipea/",
-"sub": "O custo anual do transporte gratuito aos fins de semana deve ser de R$ 13,55 bilhões a R$ 15,49 bilhões, projeta estudo",
-"hora": "15/12 15:14",
-"p": 1797358452,
 "outros": []
 }
 ]
