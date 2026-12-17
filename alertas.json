@@ -1,6 +1,34 @@
 {
-"atualizado": "17/12 09:58",
+"atualizado": "17/12 10:01",
 "alertas": [
+{
+"id": 1286,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Lula convida braço-direito de Geraldo Alckmin para comandar Ministério da Defesa",
+"link": "https://veja.abril.com.br/brasil/lula-convida-braco-direito-de-geraldo-alckmin-para-comandar-ministerio-da-defesa/",
+"sub": "Márcio Elias Rosa era cotado para a pasta hoje comandada por José Múcio Monteiro",
+"hora": "17/12 09:59",
+"p": 1797512387,
+"outros": []
+},
+{
+"id": 1285,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula escolhe Elias Rosa como novo Ministro da Defesa no quarto mandato",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/lula-oficializa-elias-rosa-como-novo-ministro-da-defesa-no-quarto-mandato.ghtm",
+"sub": "Marcio Elias Rosa, o atual chefe do Ministério do Desenvolvimento, Indústria, Comércio e Serviços, vai assumir, a partir de 2027, o Ministério da Defesa.",
+"hora": "17/12 09:59",
+"p": 1797512362,
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Governo confirma Marcio Elias Rosa no Ministério da Defesa",
+"l": "https://www.metropoles.com/brasil/governo-confirma-marcio-elias-rosa-no-ministerio-da-defesa"
+}
+]
+},
 {
 "id": 1284,
 "nota": 7,
@@ -37,6 +65,11 @@
 "f": "Estadão",
 "t": "BC corta pela metade projeção para o crescimento do PIB brasileiro em 2027",
 "l": "https://www.estadao.com.br/economia/bc-corta-projecao-crescimento-pib-2027/"
+},
+{
+"f": "Valor",
+"t": "BC corta previsão de crescimento do PIB de 2027 de 1,4% para 0,7%",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/17/banco-central-revisa-projecao-de-crescimento-do-pib-de-2026-de-18percent-para-17percent.ghtml"
 }
 ]
 },
@@ -283,11 +316,6 @@
 "f": "Metrópoles",
 "t": "BC eleva projeção de inflação e reduz estimativa do PIB para 2026 e 2027",
 "l": "https://www.metropoles.com/brasil/bc-reduz-projecoes-para-pib-de-2026-e-2027"
-},
-{
-"f": "Valor",
-"t": "BC revisa projeções de crescimento do PIB de 2026 de 1,8% para 1,7% e de 2027 de 1,4% para 0,7%",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/17/banco-central-revisa-projecao-de-crescimento-do-pib-de-2026-de-18percent-para-17percent.ghtml"
 }
 ]
 },
