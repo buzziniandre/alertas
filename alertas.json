@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 08:34",
+"atualizado": "17/12 08:36",
 "alertas": [
 {
 "id": 1273,
@@ -10,7 +10,13 @@
 "sub": "O Banco Central reduziu a projeção de crescimento do PIB (Produto Interno Bruto) em 2027 pela metade, de 1,4% para 0,7%, conforme relatório de política monetária divulgado nesta quinta-feira (17). Leia mais (12/17/2026 - 08h23)",
 "hora": "17/12 08:23",
 "p": 1797506580,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Banco Central reduz projeção de crescimento do PIB de 2027 para 0,7%",
+"l": "https://www.poder360.com.br/poder-economia/banco-central-reduz-projecao-de-crescimento-do-pib-de-2027-para-07/"
+}
+]
 },
 {
 "id": 1271,
@@ -4489,23 +4495,6 @@
 "hora": "15/12 08:38",
 "p": 1797334696,
 "outros": []
-},
-{
-"id": 999,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Petrobras recebe R$ 9,7 bilhões do governo em subvenção de combustíveis",
-"link": "https://economia.uol.com.br/noticias/redacao/2026/12/15/petrobras-recebe-r-97-bilhoes-em-novas-parcelas-dos-programas-de-subvencao-de-diesel-e-gasolina.ghtm",
-"sub": "A Petrobras recebeu R$ 9,7 bilhões do governo federal como pagamento por novos repasses dos programas de ajuda financeira para óleo diesel e gasolina.",
-"hora": "15/12 08:33",
-"p": 1797334407,
-"outros": [
-{
-"f": "O Globo",
-"t": "Os números da atuação do STF no caso Master: 123 atos judiciais e 41 audiências",
-"l": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/os-numeros-da-atuacao-do-stf-no-caso-master-123-atos-judiciais-e-41-audiencias.ghtml"
-}
-]
 },
 {
 "id": 1001,
