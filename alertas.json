@@ -1,6 +1,17 @@
 {
-"atualizado": "16/12 22:46",
+"atualizado": "16/12 23:02",
 "alertas": [
+{
+"id": 1242,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Governo Lula pode republicar MP que proibiu bets e estender veto até 1º de junho",
+"link": "https://c-level.folha.uol.com.br/negocios/2026/12/governo-lula-pode-republicar-mp-que-proibiu-bets-e-estender-veto-ate-1o-de-junho.shtml",
+"sub": "Diante da indisposição do Congresso para votar a medida provisória que proibiu as apostas online no país, o governo Luiz Inácio Lula da Silva (PT) pode republicar a MP no ano que vem para estender seus efeitos até 1º de junho de 2027. Leia mais (12/16/2026 - 23h00)",
+"hora": "16/12 23:00",
+"p": 1797472800,
+"outros": []
+},
 {
 "id": 1241,
 "nota": 7,
@@ -15,6 +26,11 @@
 "f": "Valor",
 "t": "Câmara aprova inclusão de consumidores em rateio de custos de sistemas de energia em baterias",
 "l": "https://valor.globo.com/politica/noticia/2026/12/16/cmara-aprova-incluso-de-consumidores-em-rateio-de-custos-de-sistemas-de-energia-em-baterias.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Câmara aprova projeto que muda regras de custeio das baterias",
+"l": "https://www.poder360.com.br/poder-congresso/camara-aprova-projeto-que-muda-regras-de-custeio-das-baterias/"
 }
 ]
 },
@@ -297,6 +313,11 @@
 "f": "Folha",
 "t": "Governo do DF pede ao STF suspensão de processo sobre socorro ao BRB",
 "l": "https://c-level.folha.uol.com.br/financas/2026/12/governo-do-df-pede-ao-stf-suspensao-de-processo-sobre-socorro-ao-brb.shtml"
+},
+{
+"f": "Veja",
+"t": "Flávio Dino devolve processo sobre envolvimento de Alexandre de Moraes no caso Master",
+"l": "https://veja.abril.com.br/politica/flavio-dino-devolve-processo-sobre-envolvimento-de-alexandre-de-moraes-no-caso-master/"
 }
 ]
 },
@@ -362,6 +383,11 @@
 "f": "O Globo",
 "t": "Governo mantém imposto de 12% sobre exportação de petróleo por até 60 dias",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/16/governo-mantem-imposto-de-12percent-sobre-exportacao-de-petroleo-por-ate-60-dias.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Governo mantém imposto de 12% sobre exportação de petróleo por mais 60 dias",
+"l": "https://www.metropoles.com/mundo/governo-mantem-imposto-de-12-sobre-exportacao-de-petroleo-por-mais-60-dias"
 }
 ]
 },
@@ -563,6 +589,11 @@
 "f": "SBT News",
 "t": "Aneel reduz em 27,7% tarifa de repasse de Itaipu para 2027",
 "l": "https://sbtnews.sbt.com.br/noticia/brasil/aneel-reduz-em-27-7-tarifa-de-repasse-de-itaipu-para-2027"
+},
+{
+"f": "Metrópoles",
+"t": "Brasil e Paraguai avançam em negociação sobre tarifa de Itaipu",
+"l": "https://www.metropoles.com/mundo/brasil-e-paraguai-avancam-em-negociacao-sobre-tarifa-de-itaipu"
 }
 ]
 },
