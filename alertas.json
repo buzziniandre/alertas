@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 15:44",
+"atualizado": "17/12 15:48",
 "alertas": [
 {
 "id": 1375,
@@ -129,6 +129,16 @@
 "f": "O Globo",
 "t": "TSE tem maioria para declarar Deltan inelegível, negar registro e anular votos; Mendonça pede vista",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/17/tse-deltan.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Deltan Dallagnol é diplomado senador após disputa entre Fux e Dino no STF e pedido de vista de Mendonça no TSE",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/17/deltan-dallagnol-e-diplomado-senador-apos-disputa-entre-fux-e-dino-no-stf-e-pedido-de-vista-de-mendonca-no-tse.ghtml"
+},
+{
+"f": "O Globo",
+"t": "STF comunica TRE-PR sobre decisão contra diplomação de Deltan e conflito de ordens gera impasse",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/17/stf-deltan-nova-decisao.ghtml"
 }
 ]
 },
@@ -563,6 +573,11 @@
 "f": "O Globo",
 "t": "Benefícios aprovados pelo Senado podem elevar alíquota da Reforma Tributária em até 0,5 ponto percentual, diz ministro",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/17/beneficios-aprovados-pelo-senado-podem-elevar-aliquota-da-reforma-tributaria-em-ate-05-ponto-percentual-diz-ministro.ghtml"
+},
+{
+"f": "Valor",
+"t": "Alíquota de CBS e IBS pode subir 0,5 ponto percentual por causa de projeto aprovado no Senado, diz Durigan",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/17/aliquota-de-cbs-e-ibs-pode-subir-05-ponto-percentual-por-causa-de-projeto-aprovado-no-senado-diz-durigan.ghtml"
 }
 ]
 },
@@ -5220,17 +5235,6 @@
 "sub": "O ex-secretário de Segurança Pública do Ministério de Justiça e Segurança Pública (MJSP) Mário Luiz Sarrubbo defendeu nesta terça-feira que, com a criação do Ministério da Segurança, o Conselho de Controle de Atividades Financeiras (Coaf) passe a integrar o Ministério da Justiça. Segundo ele, a muda",
 "hora": "15/12 15:59",
 "p": 1797361171,
-"outros": []
-},
-{
-"id": 1059,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "O que os empresários dizem sobre o Centrão no Ministério da Indústria",
-"link": "https://www.metropoles.com/colunas/milena-teixeira/o-que-os-empresarios-dizem-sobre-o-centrao-no-ministerio-da-industria",
-"sub": "Indicado pelo PP para o próximo governo, Aguinaldo Ribeiro tem recepção mais favorável entre representantes do empresariado",
-"hora": "15/12 15:46",
-"p": 1797360410,
 "outros": []
 },
 {
