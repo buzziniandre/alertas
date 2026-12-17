@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 17:11",
+"atualizado": "17/12 17:26",
 "alertas": [
+{
+"id": 1395,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Reunião entre Lula e o Republicanos para resolver Portos e Aeroportos será no domingo",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/reuniao-entre-lula-e-o-republicanos-para-resolver-portos-e-aeroportos-sera-no-domingo.ghtml",
+"sub": "Foi adiada para domingo a reunião prevista para hoje entre Marcos Pereira e Lula no Palácio da Alvorada para resolverem o rolo do Ministério de Portos e Aeroportos. Sinal de que ainda há muitas pontas soltas a serem costuradas antes dos dois se sentarem para conversar e decidir que será o titular da",
+"hora": "17/12 17:21",
+"p": 1797538905,
+"outros": []
+},
 {
 "id": 1394,
 "nota": 8,
@@ -150,6 +161,11 @@
 "f": "CNN Brasil",
 "t": "FGTS reduz juros do Minha Casa, Minha Vida para classe média",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fgts-reduz-juros-do-minha-casa-minha-vida-para-classe-media/"
+},
+{
+"f": "Folha",
+"t": "FGTS reduz juros do Minha Casa, Minha Vida para parte da classe média",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/fgts-reduz-juros-do-minha-casa-minha-vida-para-parte-da-classe-media.shtml"
 }
 ]
 },
@@ -372,6 +388,11 @@
 "f": "UOL",
 "t": "A trapalhada de Nunes Marques e a queda anunciada de Dallagnol",
 "l": "https://noticias.uol.com.br/colunas/walter-maierovitch/2026/12/17/a-trapalhada-de-nunes-marques-e-a-queda-anunciada-de-dallagnol.htm"
+},
+{
+"f": "G1",
+"t": "'Vamos lutar até o fim por esse mandato', diz Deltan Dallagnol após diplomação no Paraná",
+"l": "https://g1.globo.com/pr/parana/noticia/2026/12/17/vamos-lutar-ate-o-fim-por-esse-mandato-diz-deltan-dallagnol-apos-diplomacao-no-parana.ghtml"
 }
 ]
 },
@@ -494,11 +515,6 @@
 "p": 1797529396,
 "outros": [
 {
-"f": "G1",
-"t": "Comissão do Congresso aprova texto-base do Orçamento com R$ 68,7 bi para emendas e reforço no Bolsa Família",
-"l": "https://g1.globo.com/politica/noticia/2026/12/17/comissao-do-congresso-aprova-orcamento-com-r-687-bi-para-emendas-e-reforco-no-bolsa-familia.ghtml"
-},
-{
 "f": "Poder360",
 "t": "Comissão aprova Orçamento de R$ 7,5 tri com cortes fiscais em 2027",
 "l": "https://www.poder360.com.br/poder-congresso/comissao-aprova-orcamento-de-r-75-tri-com-cortes-fiscais-em-2027/"
@@ -552,6 +568,11 @@
 "f": "Poder360",
 "t": "Orçamento tem recorde de R$ 69 bi em emendas e relator nega compensação",
 "l": "https://www.poder360.com.br/poder-congresso/orcamento-tem-recorde-de-r-69-bi-em-emendas-e-relator-nega-compensacao/"
+},
+{
+"f": "G1",
+"t": "Comissão do Congresso aprova Orçamento com R$ 68,7 bilhões em emendas e recursos sob influência de parlamentares",
+"l": "https://g1.globo.com/politica/noticia/2026/12/17/comissao-do-congresso-aprova-orcamento-com-r-687-bi-para-emendas-e-reforco-no-bolsa-familia.ghtml"
 }
 ]
 },
