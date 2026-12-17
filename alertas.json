@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 16:33",
+"atualizado": "17/12 16:35",
 "alertas": [
 {
 "id": 1390,
@@ -1092,6 +1092,11 @@
 "f": "Metrópoles",
 "t": "Durigan: aumento de teto do Simples pode ter impacto de até R$ 100 bilhões",
 "l": "https://www.metropoles.com/brasil/durigan-aumento-de-teto-do-simples-pode-ter-impacto-de-ate-r-100-bilhoes"
+},
+{
+"f": "Folha",
+"t": "Simples deve ser reduzido, não ampliado",
+"l": "https://www1.folha.uol.com.br/colunas/braulio-borges/2026/12/simples-deve-ser-reduzido-nao-ampliado.shtml"
 }
 ]
 },
@@ -5284,28 +5289,6 @@
 "f": "O Globo",
 "t": "Escala 5x2: saiba o que muda a partir de hoje para empregadores de babás, cuidadores e domésticas",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/16/escala-5x2-saiba-o-que-muda-a-partir-de-hoje-para-empregadores-de-babas-cuidadores-e-domesticas.ghtml"
-}
-]
-},
-{
-"id": 1070,
-"nota": 7,
-"fonte": "PlatôBR",
-"titulo": "STF forma maioria e abre caminho para a implementação da escala 5x2",
-"link": "https://platobr.com.br/stf-forma-maioria-e-abre-caminho-para-a-implementacao-da-escala-5x2",
-"sub": "O STF (Supremo Tribunal Federal) formou maioria nesta terça-feira, 15, pela manutenção das regras de transição da escala 6x1 para o modelo 5x2. Os ministros Alexandre de Moraes, Cármen Lúcia, Cristiano Zanin, Dias Toffoli e Gilmar Mendes acompanharam o relator, Flávio Dino, pela entrada em vigor da",
-"hora": "15/12 16:50",
-"p": 1797364200,
-"outros": [
-{
-"f": "O Globo",
-"t": "De mudanças nos horários à inteligência artificial: como empresas se preparam para o fim da escala 6x1",
-"l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/de-mudancas-nos-horarios-a-inteligencia-artificial-como-empresas-se-preparam-para-o-fim-da-escala-6x1.ghtml"
-},
-{
-"f": "UOL",
-"t": "Dani Lima: Maioria no STF sobre 5x2 é vitória da classe trabalhadora",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/dani-lima-maioria-no-stf-sobre-5x2-e-vitoria-da-classe-trabalhadora.ghtm"
 }
 ]
 },
