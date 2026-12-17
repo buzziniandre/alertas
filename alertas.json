@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 04:33",
+"atualizado": "17/12 04:37",
 "alertas": [
+{
+"id": 1258,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Com Padilha, Lula retomará anúncios com as posições do PT na Esplanada",
+"link": "https://www.metropoles.com/brasil/com-padilha-lula-retomara-anuncios-com-as-posicoes-do-pt-na-esplanada",
+"sub": "Definição de nomes do PT na Esplanada sinaliza composição final do ministério e articulação política do governo.",
+"hora": "17/12 04:37",
+"p": 1797493055,
+"outros": []
+},
 {
 "id": 1256,
 "nota": 7,
@@ -10,6 +21,17 @@
 "sub": "Órgão de Solução de Controvérsias volta a analisar pedido do Brasil para que a OMC julgue tarifaço aplicado pelos EUA a produtos brasileiros",
 "hora": "17/12 04:30",
 "p": 1797492612,
+"outros": []
+},
+{
+"id": 1257,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Diante de provável negativa de Marcos Pereira, aliados trabalham para que Silvio Costa Filho seja anunciado por Lula",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/17/diante-de-provavel-negativa-de-marcos-pereira-aliados-trabalham-para-que-silvio-costa-filho-seja-anunciado-por-lula.ghtml",
+"sub": "Aliados do deputado Silvio Costa Filho (Republicanos-PE) trabalham para que o presidente Luiz Inácio Lula da Silva (PT) escolha o parlamentar para reassumir o comando do Ministério de Portos e Aeroportos. A expectativa é que o presidente anuncie novos ministros entre até sábado. A articulação ganhou",
+"hora": "17/12 04:30",
+"p": 1797492600,
 "outros": []
 },
 {
@@ -159,6 +181,11 @@
 "f": "CNN Brasil",
 "t": "Retaliações aos EUA são \"estratégias de pressão\", diz ex-secretário",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/retaliacoes-aos-eua-sao-estrategias-de-pressao-diz-ex-secretario/"
+},
+{
+"f": "O Globo",
+"t": "O G20 dos desaforos",
+"l": "https://oglobo.globo.com/blogs/miriam-leitao/coluna/2026/12/o-g20-dos-desaforos.ghtml"
 }
 ]
 },
@@ -481,6 +508,11 @@
 "f": "Poder360",
 "t": "MDB declara apoio à reeleição de Alcolumbre",
 "l": "https://www.poder360.com.br/poder-congresso/mdb-declara-apoio-a-reeleicao-de-alcolumbre/"
+},
+{
+"f": "O Globo",
+"t": "Grupo de Moraes no STF e no TSE entra em campo para ajudar reeleição de Alcolumbre",
+"l": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/grupo-de-moraes-no-stf-e-no-tse-entra-em-campo-para-ajudar-reeleicao-de-alcolumbre.ghtml"
 }
 ]
 },
