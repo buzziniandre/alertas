@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 07:07",
+"atualizado": "18/12 07:19",
 "alertas": [
 {
 "id": 1446,
@@ -208,6 +208,11 @@
 "f": "Metrópoles",
 "t": "Alcolumbre descarta votar fim da reeleição ainda em 2026",
 "l": "https://www.metropoles.com/brasil/alcolumbre-descarta-votar-fim-da-reeleicao-ainda-em-2026"
+},
+{
+"f": "UOL",
+"t": "Alcolumbre: PEC do fim da reeleição não será votada em 2026 por falta de acordo",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/18/alcolumbre-pec-do-fim-da-reeleicao-nao-sera-votada-em-2026-por-falta-de-acordo.htm"
 }
 ]
 },
@@ -5179,23 +5184,6 @@
 "hora": "16/12 07:26",
 "p": 1797416761,
 "outros": []
-},
-{
-"id": 1137,
-"nota": 8,
-"fonte": "Poder360",
-"titulo": "Moretti diz que medidas fiscais elevam superavit a R$ 86 bi em 2027",
-"link": "https://www.poder360.com.br/poder-economia/moretti-diz-que-medidas-fiscais-elevam-superavit-a-r-86-bi-em-2027/",
-"sub": "Em entrevista à “Folha”, ministro do Planejamento afirma que PEC do ajuste resgata o poder do governo de manejar o Orçamento",
-"hora": "16/12 07:12",
-"p": 1797415974,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Equipe econômica projeta superávit efetivo de R$ 86 bilhões em 2027",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/equipe-economica-projeta-superavit-efetivo-de-r-86-bilhoes-em-2027/"
-}
-]
 }
 ]
 }
