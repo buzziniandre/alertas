@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 18:55",
+"atualizado": "18/12 18:57",
 "alertas": [
 {
 "id": 1515,
@@ -191,6 +191,11 @@
 "f": "Valor",
 "t": "Fazenda diz que acordo para o BRB não faz União assumir obrigações financeiras",
 "l": "https://valor.globo.com/financas/noticia/2026/12/18/fazenda-diz-que-acordo-para-o-brb-no-faz-unio-assumir-obrigaes-financeiras.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Celina Leão diz que prejuízo contabilizado do BRB é de R$ 2 bilhões",
+"l": "https://www.metropoles.com/colunas/grande-angular/celina-leao-diz-que-prejuizo-contabilizado-do-brb-e-de-r-2-bilhoes"
 }
 ]
 },
@@ -5320,33 +5325,6 @@
 "hora": "16/12 18:56",
 "p": 1797458209,
 "outros": []
-},
-{
-"id": 1210,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "Aneel aprova R$ 56,4 bilhões para subsídios à energia elétrica em 2027",
-"link": "https://www.cnnbrasil.com.br/infra/aneel-aprova-r-564-bilhoes-para-subsidios-a-energia-em-2027/",
-"sub": "Aprovação de R$ 56,4 bilhões em subsídios elétricos impacta diretamente o fiscal e as expectativas de inflação para 2027.",
-"hora": "16/12 18:55",
-"p": 1797458153,
-"outros": [
-{
-"f": "Valor",
-"t": "Aneel aprova orçamento de R$ 56,4 bi para subsídios ao setor elétrico, em 2027",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/16/aneel-aprova-orcamento-de-r-564-bi-para-subsidios-ao-setor-eletrico-em-2027.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Políticas para setor elétrico custarão R$ 48 bi aos consumidores em 2027",
-"l": "https://www.poder360.com.br/poder-energia/politicas-para-setor-eletrico-custarao-r-48-bi-aos-consumidores-em-2027/"
-},
-{
-"f": "UOL",
-"t": "Principal encargo na conta de luz irá a R$ 56,4 bi em 2027, mas terá teto",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/16/teto-de-subsidios-passa-conta-de-r-76-bi-a-beneficiarios.ghtm"
-}
-]
 }
 ]
 }
