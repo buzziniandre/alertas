@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 11:51",
+"atualizado": "18/12 12:01",
 "alertas": [
+{
+"id": 1459,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula sonda Fátima Bezerra nas Mulheres, mas ex-governadora mira outra pasta",
+"link": "https://www.metropoles.com/colunas/milena-teixeira/lula-sonda-fatima-bezerra-nas-mulheres-mas-ex-governadora-mira-outra-pasta",
+"sub": "Lula sonda Fátima Bezerra para o Ministério das Mulheres na montagem ministerial.",
+"hora": "18/12 12:00",
+"p": 1797606032,
+"outros": []
+},
 {
 "id": 1458,
 "nota": 8,
@@ -26,6 +37,11 @@
 "f": "G1",
 "t": "Ajuste gradual das contas públicas não seria suficiente para conter alta na dívida, estima órgão do Senado Federal",
 "l": "https://g1.globo.com/economia/noticia/2026/12/18/ajuste-gradual-das-contas-publicas-nao-seria-suficiente-para-conter-alta-na-divida-estima-orgao-do-senado-federal.ghtml"
+},
+{
+"f": "Valor",
+"t": "Medidas de ajuste aprovadas em 2026 são insuficientes para estabilizar dívida pública, diz IFI",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/18/medidas-de-ajuste-aprovadas-em-2026-sao-insuficientes-para-estabilizar-divida-publica-diz-ifi.ghtml"
 }
 ]
 },
