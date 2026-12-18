@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 10:03",
+"atualizado": "18/12 10:06",
 "alertas": [
 {
 "id": 1450,
@@ -5064,28 +5064,6 @@
 "sub": "Brasil avalia retaliação aos EUA com big techs e minerais críticos, gerando tensão comercial bilateral.",
 "hora": "16/12 10:11",
 "p": 1797426692,
-"outros": []
-},
-{
-"id": 1150,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Reforma tributária pode elevar em 59% a tributação federal do comércio",
-"link": "https://veja.abril.com.br/economia/reforma-tributaria-pode-elevar-em-59-a-tributacao-federal-do-comercio/",
-"sub": "Mesmo com alíquota da CBS abaixo da estimada pelo TCU, comércio e serviços serão os setores mais afetados pela substituição do PIS/Cofins, aponta estudo",
-"hora": "16/12 10:00",
-"p": 1797426039,
-"outros": []
-},
-{
-"id": 1149,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Reforma tributária impactará a inflação em 0,4 ponto percentual em 2027, dizem instituições ao BC",
-"link": "https://valor.globo.com/financas/noticia/2026/12/16/reforma-tributria-impactar-a-inflao-em-04-ponto-percentual-em-2027-dizem-instituies-ao-bc.ghtml",
-"sub": "A reforma tributária terá um impacto de 0,4 ponto percentual na inflação em 2027, segundo mediana das projeções de instituições financeiras e consultorias entrevistadas pelo Banco Central (BC) no Questionário Pré-Copom (QPC). Divulgado nesta quarta-feira (16), o levantamento foi feito antes da últim",
-"hora": "16/12 09:59",
-"p": 1797425963,
 "outros": []
 }
 ]
