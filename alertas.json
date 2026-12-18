@@ -1,6 +1,28 @@
 {
-"atualizado": "18/12 17:12",
+"atualizado": "18/12 17:15",
 "alertas": [
+{
+"id": 1509,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Fux homologa acordo e BRB sobrevive sob comando do governo de Brasília",
+"link": "https://www.poder360.com.br/poder-economia/fux-homologa-acordo-e-brb-sobrevive-sob-comando-do-governo-de-brasilia/",
+"sub": "Decisão do ministro do STF valida solução negociada entre o Distrito Federal e a União para reorganizar passivos do banco",
+"hora": "18/12 17:13",
+"p": 1797624834,
+"outros": []
+},
+{
+"id": 1508,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "STF mantém início da reforma tributária para janeiro de 2027",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de-2027",
+"sub": "Maioria dos ministros rejeitou pedidos para adiar cobrança dos novos tributos; Corte ainda avaliará se regras são constitucionais",
+"hora": "18/12 17:12",
+"p": 1797624770,
+"outros": []
+},
 {
 "id": 1507,
 "nota": 8,
@@ -5483,17 +5505,6 @@
 "sub": "Equipe econômica estima perda de R$ 50 bilhões; autor do parecer calcula R$ 20 bilhões e propõe combater pejotização",
 "hora": "16/12 17:18",
 "p": 1797452301,
-"outros": []
-},
-{
-"id": 1194,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Pesquisa do BC mostra melhora substancial na expectativa do mercado para contas públicas de 2027, mas ainda no campo negativo",
-"link": "https://oglobo.globo.com/economia/fabio-graner/post/2026/12/pesquisa-do-bc-mostra-melhora-substancial-na-expectativa-do-mercado-para-contas-publicas-de-2027-mas-ainda-no-campo-negativo.ghtml",
-"sub": "O Questionário Pré-Copom (QPC) deste mês, série de perguntas que o Banco Central faz ao mercado financeiro antes da sua reunião para decidir a taxa básica de juros, mostrou uma melhora substancial no cenário de resultado primário projetado para o governo central no próximo ano. O cenário dos analist",
-"hora": "16/12 17:09",
-"p": 1797451745,
 "outros": []
 },
 {
