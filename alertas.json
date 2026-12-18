@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 16:52",
+"atualizado": "18/12 16:54",
 "alertas": [
 {
 "id": 1501,
@@ -10,6 +10,23 @@
 "sub": "Caixa concederá linha de crédito de R$ 3 bilhões ao BRB, detalhando operação de salvamento.",
 "hora": "18/12 16:52",
 "p": 1797623544,
+"outros": [
+{
+"f": "Folha",
+"t": "Acordo entre União e DF prevê empréstimo de R$ 3 bi da Caixa para dar liquidez ao BRB",
+"l": "https://c-level.folha.uol.com.br/financas/2026/12/acordo-entre-uniao-e-df-preve-emprestimo-de-r-3-bi-da-caixa-para-dar-liquidez-ao-brb.shtml"
+}
+]
+},
+{
+"id": 1502,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Salário mínimo deve ser de R$ 1.743 em 2027, com aumento de R$ 122",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/salario-minimo-deve-ser-de-r-1743-em-2027-com-aumento-de-r-122.shtml",
+"sub": "O salário mínimo do Brasil a partir de 1º de janeiro de 2027 deve ser de R$ 1.743, cifra que representa um aumento de R$ 122 (ou de 7,5%) na comparação com o valor de 2026. Leia mais (12/18/2026 - 16h52)",
+"hora": "18/12 16:52",
+"p": 1797623520,
 "outros": []
 },
 {
@@ -222,6 +239,11 @@
 "f": "Poder360",
 "t": "Dívida pública federal pode chegar a R$ 11,5 trilhões em 2027",
 "l": "https://www.poder360.com.br/poder-economia/divida-publica-federal-pode-chegar-a-r-115-trilhoes-em-2027/"
+},
+{
+"f": "UOL",
+"t": "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027",
+"l": "https://tnonline.uol.com.br/noticias/cotidiano/divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027-1183543"
 }
 ]
 },
