@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 16:20",
+"atualizado": "18/12 16:25",
 "alertas": [
 {
 "id": 1496,
@@ -7,9 +7,9 @@
 "fonte": "Metrópoles",
 "titulo": "Camilo bate martelo e escolhe Chagas Vieira como número 2 da Casa Civil",
 "link": "https://www.metropoles.com/colunas/milena-teixeira/camilo-bate-martelo-e-escolhe-chagas-vieira-como-numero-2-da-casa-civil",
-"sub": "Definição de número 2 da Casa Civil avança na montagem do alto escalão do governo.",
-"hora": "18/12 16:20",
-"p": 1797621627,
+"sub": "Jornalista e aliado de Camilo, Chagas Vieira assumirá o segundo posto mais importante da Casa Civil",
+"hora": "18/12 16:19",
+"p": 1797621590,
 "outros": []
 },
 {
@@ -190,7 +190,13 @@
 "sub": "O economista Felipe Salto deverá ocupar a Secretaria do Tesouro Nacional na equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco, segundo fontes a par do assunto. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
 "hora": "18/12 14:18",
 "p": 1797614307,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Felipe Salto e Trabuco participaram de discussões sobre o PAF, diz Leal",
+"l": "https://valor.globo.com/financas/noticia/2026/12/18/felipe-salto-e-trabuco-participaram-de-discussoes-sobre-o-paf-diz-leal.ghtml"
+}
+]
 },
 {
 "id": 1481,
@@ -436,6 +442,11 @@
 "f": "Metrópoles",
 "t": "Defesa classifica como \"desnecessário\" bloqueio de bens de Ibaneis pelo STF",
 "l": "https://www.metropoles.com/distrito-federal/defesa-classifica-como-desnecessario-bloqueio-de-bens-de-ibaneis-pelo-stf"
+},
+{
+"f": "Valor",
+"t": "TJ da Bahia vê dificuldades em acordo sobre BRB e pede ao STF mais prazo para analisar caso",
+"l": "https://valor.globo.com/financas/noticia/2026/12/18/tj-da-bahia-ve-dificuldades-em-acordo-sobre-brb-e-pede-ao-stf-mais-prazo-para-analisar-caso.ghtml"
 }
 ]
 },
@@ -5357,23 +5368,6 @@
 "hora": "16/12 16:24",
 "p": 1797449041,
 "outros": []
-},
-{
-"id": 1191,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Câmara aprova aumento de salários de funcionários da Defensoria Pública da União (DPU)",
-"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/16/camara-aprova-aumento-de-salarios-de-funcionarios-da-defensoria-publica-da-uniao-dpu.htm",
-"sub": "A Câmara dos Deputados aprovou, nesta quarta-feira, 16, um projeto de lei que promove reajuste escalonado das remunerações de servidores efetivos, dos cargos de comissão e das funções de confiança da Defensoria Pública da União (DPU). A proposta também cria 91 cargos em comissão. A matéria vai ao Se",
-"hora": "16/12 16:15",
-"p": 1797448500,
-"outros": [
-{
-"f": "UOL",
-"t": "Câmara aprova reajustes e 91 cargos; propostas vão ao Senado",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/camara-aprova-reajustes-e-91-cargos-propostas-vao-ao-senado.ghtm"
-}
-]
 }
 ]
 }
