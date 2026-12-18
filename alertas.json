@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 11:01",
+"atualizado": "18/12 11:10",
 "alertas": [
+{
+"id": 1455,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "O futuro incerto do PCdoB na Esplanada",
+"link": "https://veja.abril.com.br/politica/o-futuro-incerto-do-pcdob-na-esplanada/",
+"sub": "Aliado histórico de Lula, partido corre o risco de ser preterido na composição ministerial",
+"hora": "18/12 11:07",
+"p": 1797602833,
+"outros": []
+},
 {
 "id": 1454,
 "nota": 7,
@@ -12,9 +23,39 @@
 "p": 1797602406,
 "outros": [
 {
+"f": "O Globo",
+"t": "Arrecadação federal soma R$ 253,9 bilhões em novembro, recorde para o mês",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/18/arrecadacao-federal-soma-r-2539-bilhoes-em-novembro-recorde-para-o-mes.ghtml"
+},
+{
+"f": "G1",
+"t": "Arrecadação federal sobe para R$ 253,9 bilhões em novembro, recorde para este mês",
+"l": "https://g1.globo.com/economia/noticia/2026/12/18/arrecadacao-federal-sobe-para-r-2539-bilhoes-em-novembro-recorde-para-este-mes.ghtml"
+},
+{
 "f": "Poder360",
 "t": "Arrecadação federal sobe 6,8% e bate recorde em novembro",
 "l": "https://www.poder360.com.br/poder-economia/arrecadacao-federal-sobe-68-e-bate-recorde-em-novembro/"
+},
+{
+"f": "UOL",
+"t": "Arrecadação federal cresce 6,8% em novembro e é recorde para o mês, mostra Receita",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/18/arrecadacao-federal-cresce-68-em-novembro-e-e-recorde-para-o-mes-mostra-receita.htm"
+},
+{
+"f": "CNN Brasil",
+"t": "Arrecadação federal bate novo recorde e alcança R$ 253,9 bi em novembro",
+"l": "https://www.cnnbrasil.com.br/economia/arrecadacao-federal-bate-novo-recorde-e-alcanca-r-2539-bi-em-novembro/"
+},
+{
+"f": "Metrópoles",
+"t": "Arrecadação federal soma R$ 253,9 bilhões em novembro",
+"l": "https://www.metropoles.com/brasil/arrecadacao-federal-soma-r-2539-bilhoes-em-novembro"
+},
+{
+"f": "CNN Brasil",
+"t": "Arrecadação federal bate novo recorde e alcança R$ 253,9 bi em novembro",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/arrecadacao-federal-bate-novo-recorde-e-alcanca-r-2539-bi-em-novembro/"
 }
 ]
 },
@@ -58,6 +99,11 @@
 "f": "G1",
 "t": "Brasil assina acordo com a Saab para compra de mais 16 caças Gripen por US$ 2,2 bilhões",
 "l": "https://g1.globo.com/economia/noticia/2026/12/18/brasil-assina-acordo-com-a-saab-para-compra-de-mais-16-cacas-gripen-por-us-22-bilhoes.ghtml"
+},
+{
+"f": "Valor",
+"t": "Saab estende acordo com Brasil para mais 16 caças Gripen no valor de US$ 2,2 bilhões",
+"l": "https://valor.globo.com/empresas/noticia/2026/12/18/saab-estende-acordo-com-brasil-para-mais-16-cacas-gripen-no-valor-de-us-22-bilhoes.ghtml"
 }
 ]
 },
@@ -98,11 +144,6 @@
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/18/minimo-de-r-1743-muda-inss-abono-e-seguro-desemprego-em-2027.ghtm"
 },
 {
-"f": "Veja",
-"t": "Salário mínimo sobe para R$ 1.743 em 2027, com reajuste de 7,52%",
-"l": "https://veja.abril.com.br/economia/salario-minimo-sobe-para-r-1-743-em-2027-com-reajuste-de-752/"
-},
-{
 "f": "Metrópoles",
 "t": "Salário mínimo de R$ 1.743 em 2027: veja quais benefícios seguirão reajuste",
 "l": "https://www.metropoles.com/brasil/salario-minimo-de-r-1-743-em-2027-veja-quais-beneficios-seguirao-reajuste"
@@ -133,6 +174,11 @@
 "f": "Poder360",
 "t": "Salário mínimo em 2027 será de R$ 1.743; entenda o cálculo",
 "l": "https://www.poder360.com.br/poder-economia/salario-minimo-em-2027-sera-de-r-1-743-entenda-o-calculo/"
+},
+{
+"f": "Veja",
+"t": "Quanto será o salário mínimo em 2027 após o reajuste de 7,52% do governo",
+"l": "https://veja.abril.com.br/economia/salario-minimo-sobe-para-r-1-743-em-2027-com-reajuste-de-752/"
 }
 ]
 },
