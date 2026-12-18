@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 12:24",
+"atualizado": "18/12 12:26",
 "alertas": [
+{
+"id": 1466,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "União e DF protocolam acordo sobre BRB e Fux pede manifestações até 13h de hoje",
+"link": "https://www.estadao.com.br/economia/negocios/uniao-df-protocolo-acordo-brb/",
+"sub": "União e DF protocolam acordo sobre o BRB no STF com prazo curto para manifestações, indicando desdobramento no caso.",
+"hora": "18/12 12:25",
+"p": 1797607506,
+"outros": []
+},
 {
 "id": 1464,
 "nota": 7,
@@ -5258,23 +5269,6 @@
 "hora": "16/12 12:23",
 "p": 1797434580,
 "outros": []
-},
-{
-"id": 1160,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Brasil avalia retaliação aos EUA com big techs e minerais críticos, diz jornal",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/brasil-avalia-retaliacao-aos-eua-com-big-techs-e-minerais-criticos-diz-jornal.shtml",
-"sub": "O governo do presidente Luiz Inácio Lula da Silva (PT) avalia uma nova rodada de taxação sobre big techs e travas à exportação de minerais críticos para os Estados Unidos , incluindo terras raras, como possíveis formas de retaliação ao tarifaço norte-americano contra produtos brasileiros , informou",
-"hora": "16/12 12:20",
-"p": 1797434400,
-"outros": [
-{
-"f": "SBT News",
-"t": "Sheinbaum rebate Trump após ser chamada de \"ótima bailarina\"",
-"l": "https://sbtnews.sbt.com.br/noticia/mundo/sheinbaum-rebate-trump-apos-ser-chamada-de-otima-bailarina"
-}
-]
 }
 ]
 }
