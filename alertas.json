@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 21:56",
+"atualizado": "17/12 22:03",
 "alertas": [
 {
 "id": 1423,
@@ -5330,23 +5330,6 @@
 "hora": "15/12 22:25",
 "p": 1797384300,
 "outros": []
-},
-{
-"id": 1103,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Alcolumbre defende votar PEC do fim da reeleição antes do recesso parlamentar",
-"link": "https://valor.globo.com/politica/noticia/2026/12/15/alcolumbre-sinaliza-querer-votar-ainda-nesta-semana-pec-do-fim-da-reeleicao.ghtml",
-"sub": "Manchete atualizada (antes: “Alcolumbre sinaliza querer votar ainda nesta semana PEC do fim da reeleição”). Às vésperas do início do recesso do Legislativo, o presidente do Senado, Davi Alcolumbre (União-AP), indicou que pretende votar, ainda nesta semana, uma proposta de emenda à Constituição (PEC)",
-"hora": "15/12 22:01",
-"p": 1797382881,
-"outros": [
-{
-"f": "G1",
-"t": "Senadores tentam emplacar PEC que acaba com reeleição e prevê mandatos de 5 anos",
-"l": "https://g1.globo.com/politica/noticia/2026/12/16/senadores-tentam-emplacar-pec-que-acaba-com-reeleicao-e-preve-mandatos-de-5-anos.ghtml"
-}
-]
 }
 ]
 }
