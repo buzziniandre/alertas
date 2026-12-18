@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 22:36",
+"atualizado": "17/12 22:48",
 "alertas": [
 {
 "id": 1424,
@@ -10,7 +10,18 @@
 "sub": "Congresso flexibiliza gatilhos do ajuste fiscal na LDO, aumentando risco de descontrole das contas públicas em 2027.",
 "hora": "17/12 22:35",
 "p": 1797557725,
-"outros": []
+"outros": [
+{
+"f": "G1",
+"t": "Congresso aprova LDO de 2027 com proteção a agências reguladoras e sistema para acompanhar emendas",
+"l": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-aprova-ldo-de-2027-com-protecao-a-agencias-reguladoras-e-sistema-para-acompanhar-emendas.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Congresso aprova LDO e define regras para cortes de emendas parlamentares",
+"l": "https://www.cnnbrasil.com.br/politica/congresso-aprova-ldo-e-define-regras-para-cortes-de-emendas-parlamentares/"
+}
+]
 },
 {
 "id": 1423,
@@ -26,6 +37,41 @@
 "f": "Folha",
 "t": "Congresso apresenta orçamento com recorde de emendas, que podem chegar a quase R$ 69 bilhões",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/congresso-apresenta-orcamento-com-recorde-de-emendas-que-podem-chegar-a-quase-r-69-bilhoes.shtml"
+},
+{
+"f": "Metrópoles",
+"t": "Congresso aprova Orçamento 2027 com emendas recordes e promessas de Lula",
+"l": "https://www.metropoles.com/brasil/congresso-aprova-orcamento-2027-com-emendas-recordes-e-promessas-de-lula"
+},
+{
+"f": "UOL",
+"t": "Congresso ignora ajuste e aprova Orçamento com valor recorde para emendas",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/17/congresso-aprova-orcamento-2027.ghtm"
+},
+{
+"f": "UOL",
+"t": "Congresso aprova LDO de 2027 com meta de superávit de R$ 73 bilhões",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/17/congresso-aprova-ldo-2027.ghtm"
+},
+{
+"f": "Metrópoles",
+"t": "Congresso aprova diretrizes do Orçamento de 2027 com meta de superávit",
+"l": "https://www.metropoles.com/brasil/congresso-aprova-diretrizes-do-orcamento-de-2027-com-meta-de-superavit"
+},
+{
+"f": "Folha",
+"t": "Congresso aprova Orçamento sob efeito de pacote fiscal de Lula, com alta de receitas e superávit",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-amplia-previsao-de-receitas-em-r-31-bi-no-orcamento-de-2027-e-emendas-vao-a-r-69-bi.shtml"
+},
+{
+"f": "G1",
+"t": "Congresso aprova orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas e recursos sob influência de parlamentares",
+"l": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bilhoes-em-emendas-e-recursos-sob-influencia-de-parlamentares.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bi em emendas",
+"l": "https://www.cnnbrasil.com.br/politica/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bi-em-emendas/"
 }
 ]
 },
@@ -550,6 +596,16 @@
 "f": "CNN Brasil",
 "t": "Petróleo fecha em alta de mais de 3% com novos ataques no Golfo Pérsico",
 "l": "https://www.cnnbrasil.com.br/economia/money/mercado/petroleo-fecha-em-alta-de-mais-de-3-com-novos-ataques-no-golfo-persico/"
+},
+{
+"f": "UOL",
+"t": "Irã afirma que quatro navios explodiram após colidir com minas em Ormuz",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/17/ira-afirma-que-quatro-navios-explodiram-apos-colidir-com-minas-em-ormuz.htm"
+},
+{
+"f": "Poder360",
+"t": "Irã atingiu pelo menos 8 petroleiros em um único dia",
+"l": "https://www.poder360.com.br/poder-internacional/ira-atingiu-pelo-menos-8-petroleiros-em-um-unico-dia/"
 }
 ]
 },
@@ -1167,11 +1223,6 @@
 "f": "CNN Brasil",
 "t": "Comissão aprova texto-base do Orçamento de 2027 com recorde de emendas",
 "l": "https://www.cnnbrasil.com.br/politica/comissao-aprova-projeto-do-orcamento-de-2027/"
-},
-{
-"f": "Folha",
-"t": "Comissão aprova Orçamento com superávit de R$ 35,3 bi e texto vai ao plenário",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-amplia-previsao-de-receitas-em-r-31-bi-no-orcamento-de-2027-e-emendas-vao-a-r-69-bi.shtml"
 },
 {
 "f": "SBT News",
@@ -5307,43 +5358,6 @@
 "f": "Metrópoles",
 "t": "Entenda o que muda com a escala 5x2, que passa a vigorar nesta 4ª (16/12)",
 "l": "https://www.metropoles.com/brasil/entenda-o-que-muda-com-a-escala-5x2-que-passa-a-vigorar-nesta-4a-16-12"
-}
-]
-},
-{
-"id": 1105,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "STF mantém início da escala de trabalho 5x2 para esta quarta-feira",
-"link": "https://www.estadao.com.br/economia/dino-antecipa-voto-e-propoe-manter-inicio-da-5x2-no-dia-16-com-jornada-de-8h24-durante-transicao/",
-"sub": "Manchete atualizada (antes: “STF forma maioria para manter início da escala 5x2 nesta quarta-feira”).",
-"hora": "15/12 22:50",
-"p": 1797385803,
-"outros": [
-{
-"f": "SBT News",
-"t": "Escala 5x2 começa a valer nesta quarta (16): veja perguntas e respostas",
-"l": "https://sbtnews.sbt.com.br/noticia/brasil/escala-5x2-comeca-a-valer-nesta-quarta-16-veja-perguntas-e-respostas"
-},
-{
-"f": "Valor",
-"t": "Maioria no Supremo mantém jornada 5x2 a partir de hoje",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/16/maioria-no-supremo-mantem-jornada-5x2-a-partir-de-hoje.ghtml"
-},
-{
-"f": "Valor",
-"t": "STF forma maioria contra adiamento da escala 5x2; nova jornada vale a partir de hoje",
-"l": "https://valor.globo.com/impresso/noticia/2026/12/16/stf-forma-maioria-contra-adiamento-da-escala-5x2-nova-jornada-vale-a-partir-de-hoje.ghtml"
-},
-{
-"f": "Estadão",
-"t": "Fim da 6x1: Veja o que muda a partir desta quarta-feira, 1ª etapa da transição com escala 5x2",
-"l": "https://www.estadao.com.br/economia/fim-da-6x1-veja-o-que-muda-a-partir-desta-quarta-feira-1-etapa-da-transicao-com-escala-5x2/"
-},
-{
-"f": "Metrópoles",
-"t": "De volta do G20, Lula celebra escala 5x2: “Que empresários compreendam”",
-"l": "https://www.metropoles.com/brasil/de-volta-do-g20-lula-celebra-escala-5x2-que-empresarios-compreendam"
 }
 ]
 }
