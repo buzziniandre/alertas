@@ -1,6 +1,28 @@
 {
-"atualizado": "18/12 17:30",
+"atualizado": "18/12 17:35",
 "alertas": [
+{
+"id": 1511,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Lula escolhe assessor da Presidência para comandar o Itamaraty em novo governo",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/18/itamaraty-lula-escolhe-assessor-da-presidencia-para-ser-seu-chanceler-em-novo-governo.ghtml",
+"sub": "Manchete atualizada (antes: “Itamaraty: Lula escolhe assessor da Presidência para ser seu chanceler em novo governo”). O presidente Luiz Inácio Lula da Silva decidiu trocar o comando do Itamaraty. Escolhido por Lula, o nome do embaixador Audo Faleiro deve ser anunciado nos próximos dias. Número dois",
+"hora": "18/12 17:35",
+"p": 1797626108,
+"outros": []
+},
+{
+"id": 1510,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Revisão de precatórios no ajuste fiscal pode afetar até R$ 6,5 bi em pagamentos a vulneráveis",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/revisao-de-precatorios-no-ajuste-fiscal-pode-afetar-ate-r-65-bi-em-pagamentos-a-vulneraveis.ghtml",
+"sub": "Aprovada às pressas pelo Congresso a pedido do governo, a PEC do ajuste fiscal permite a suspensão do pagamento de precatórios federais selecionados para revisão. Na prática, a medida coloca em risco ao menos parte de R$ 6,51 bilhões já programados para pagamento no ano que vem que estão diretamente",
+"hora": "18/12 17:26",
+"p": 1797625560,
+"outros": []
+},
 {
 "id": 1509,
 "nota": 8,
@@ -404,17 +426,6 @@
 "l": "https://valor.globo.com/financas/noticia/2026/12/18/felipe-salto-e-trabuco-participaram-de-discussoes-sobre-o-paf-diz-leal.ghtml"
 }
 ]
-},
-{
-"id": 1481,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Itamaraty: Lula escolhe assessor da Presidência para ser seu chanceler em novo governo",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/18/itamaraty-lula-escolhe-assessor-da-presidencia-para-ser-seu-chanceler-em-novo-governo.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva decidiu trocar o comando do Itamaraty. Escolhido por Lula, o nome do embaixador Audo Faleiro deve ser anunciado nos próximos dias. Número dois da Assessoria Especial da Presidência, ele se cacifou junto ao PT e dentro do Planalto e vai substituir o atual minist",
-"hora": "18/12 14:09",
-"p": 1797613785,
-"outros": []
 },
 {
 "id": 1480,
