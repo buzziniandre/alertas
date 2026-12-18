@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 12:20",
+"atualizado": "18/12 12:22",
 "alertas": [
 {
 "id": 1463,
@@ -175,6 +175,11 @@
 "f": "Valor",
 "t": "De janeiro a novembro, arrecadação é de R$ 7,397 bi com dividendos do IRRF, diz Receita",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/18/de-janeiro-a-novembro-arrecadacao-e-de-r-7397-bi-com-dividendos-do-irrf-diz-receita.ghtml"
+},
+{
+"f": "Veja",
+"t": "Arrecadação federal cresce 7% até novembro, se aproxima dos R$ 3 trilhões e renova recordes",
+"l": "https://veja.abril.com.br/economia/arrecadacao-federal-cresce-7-ate-novembro-se-aproxima-dos-r-3-trilhoes-e-renova-recordes/"
 }
 ]
 },
@@ -5248,17 +5253,6 @@
 "l": "https://sbtnews.sbt.com.br/noticia/mundo/sheinbaum-rebate-trump-apos-ser-chamada-de-otima-bailarina"
 }
 ]
-},
-{
-"id": 1159,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Com Trabuco e Aguinaldo Ribeiro, Lula faz as pazes com o mercado",
-"link": "https://www.metropoles.com/colunas/matheus-leitao/com-trabuco-e-aguinaldo-ribeiro-lula-faz-as-pazes-com-o-mercado",
-"sub": "Banqueiro na Fazenda e empresário no MDIC sinalizam pragmatismo no quarto mandato; setor produtivo cobra solução para gargalos como o INPI",
-"hora": "16/12 12:19",
-"p": 1797434341,
-"outros": []
 }
 ]
 }
