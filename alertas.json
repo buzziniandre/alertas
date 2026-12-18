@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 00:32",
+"atualizado": "18/12 01:10",
 "alertas": [
+{
+"id": 1430,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Irã afirma que quatro navios explodiram após colisão com minas no estreito de Ormuz",
+"link": "https://oglobo.globo.com/mundo/noticia/2026/12/18/ira-afirma-que-quatro-navios-explodiram-apos-colisao-com-minas-no-estreito-de-ormuz.ghtml",
+"sub": "Quatro petroleiros colidiram com minas e explodiram quando tentavam navegar pelo Estreito de Ormuz, afirmou nesta quinta-feira a Guarda Revolucionária do Irã, segundo a agência de notícias estatal Irna. Teerã realiza com frequência ataques contra embarcações no estreito e em seus arredores, como par",
+"hora": "18/12 00:57",
+"p": 1797566263,
+"outros": []
+},
 {
 "id": 1429,
 "nota": 7,
@@ -63,6 +74,11 @@
 "f": "Valor",
 "t": "Congresso aprova Orçamento com recorde de R$ 68,7 bilhões em emendas parlamentares",
 "l": "https://valor.globo.com/politica/noticia/2026/12/18/congresso-aprova-oramento-com-recorde-de-r-687-bilhes-em-emendas-parlamentares.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Análise: Congresso \"dá drible\" em plano Moretti e emendas não são reduzidas",
+"l": "https://www.cnnbrasil.com.br/politica/analise-congresso-da-drible-em-plano-moretti-e-emendas-nao-sao-reduzidas/"
 }
 ]
 },
@@ -734,6 +750,11 @@
 "f": "Poder360",
 "t": "Irã atingiu pelo menos 8 petroleiros em um único dia",
 "l": "https://www.poder360.com.br/poder-internacional/ira-atingiu-pelo-menos-8-petroleiros-em-um-unico-dia/"
+},
+{
+"f": "Valor",
+"t": "Olympus deixará Irã por instabilidade gerada pela guerra contra EUA e Israel",
+"l": "https://valor.globo.com/empresas/noticia/2026/12/18/olympus-deixar-ir-por-instabilidade-gerada-pela-guerra-contra-eua-e-israel.ghtml"
 }
 ]
 },
