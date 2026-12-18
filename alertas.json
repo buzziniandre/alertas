@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 10:17",
+"atualizado": "18/12 10:24",
 "alertas": [
+{
+"id": 1452,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Brasil encomenda mais 16 caças Gripen por R$ 12,2 bilhões",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/brasil-encomenda-mais-16-cacas-gripen-por-r-122-bilhoes.shtml",
+"sub": "O governo Lula (PT) assinou nesta sexta-feira (18) um acordo para a compra de mais 16 caças Gripen E, fabricados pela empresa sueca Saab. O valor aproximado é equivalente a R$ 12,2 bilhões, elevando a frota já encomendada para 52 aeronaves. Leia mais (12/18/2026 - 10h14)",
+"hora": "18/12 10:14",
+"p": 1797599640,
+"outros": []
+},
 {
 "id": 1451,
 "nota": 8,
