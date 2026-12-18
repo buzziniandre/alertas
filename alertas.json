@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 08:34",
+"atualizado": "18/12 08:38",
 "alertas": [
 {
 "id": 1449,
@@ -5116,85 +5116,6 @@
 "hora": "16/12 09:06",
 "p": 1797422774,
 "outros": []
-},
-{
-"id": 1141,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Toffoli nega pedido para adiar nova etapa da reforma tributária",
-"link": "https://www.metropoles.com/colunas/manoela-alcantara/toffoli-nega-pedido-para-adiar-nova-etapa-da-reforma-tributaria",
-"sub": "Ministro do STF manteve o início da cobrança dos novos tributos em janeiro de 2027. Decisão será submetida ao plenário virtual da Corte",
-"hora": "16/12 08:35",
-"p": 1797420925,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Toffoli nega adiamento de nova fase da reforma tributaria",
-"l": "https://www.cnnbrasil.com.br/blogs/gustavo-uribe/politica/toffoli-nega-adiamento-de-nova-fase-da-reforma-tributaria/"
-},
-{
-"f": "Folha",
-"t": "Toffoli nega ações e mantém cronograma para início da reforma tributária",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/toffoli-nega-acoes-e-mantem-cronograma-para-inicio-da-reforma-tributaria.shtml"
-},
-{
-"f": "Valor",
-"t": "Ministro Dias Toffoli nega pedido para postergar reforma tributária",
-"l": "https://valor.globo.com/legislacao/noticia/2026/12/16/ministro-dias-toffoli-nega-pedido-para-postergar-reforma-tributria.ghtml"
-}
-]
-},
-{
-"id": 1140,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Alckmin sanciona integralmente lei que taxa big techs, bancos e títulos antes isentos",
-"link": "https://www.estadao.com.br/economia/alckmin-sanciona-lei-taxa-big-techs-bancos-titulos-isentos/",
-"sub": "Alckmin sanciona integralmente lei que taxa big techs, bancos e títulos, impactando contas públicas.",
-"hora": "16/12 08:25",
-"p": 1797420349,
-"outros": [
-{
-"f": "SBT News",
-"t": "Alckmin sanciona pacote fiscal que taxa big techs e bancos",
-"l": "https://sbtnews.sbt.com.br/noticia/economia/alckmin-sanciona-pacote-fiscal-que-taxa-big-techs-e-bancos"
-},
-{
-"f": "Poder360",
-"t": "Governo publica lei que reúne medidas do novo pacote fiscal",
-"l": "https://www.poder360.com.br/poder-governo/governo-publica-lei-que-reune-medidas-do-novo-pacote-fiscal/"
-},
-{
-"f": "G1",
-"t": "Governo sanciona lei que taxa big techs, aumenta imposto sobre bancos e acaba com isenção de investimentos",
-"l": "https://g1.globo.com/politica/noticia/2026/12/16/governo-sanciona-lei-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-acaba-com-isencao-de-investimentos.ghtml"
-},
-{
-"f": "UOL",
-"t": "Governo sanciona, sem vetos, lei que eleva taxação sobre bancos e big techs",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/16/pl-ajuste-fiscal.ghtm"
-},
-{
-"f": "O Globo",
-"t": "Governo sanciona projeto do ajuste fiscal que taxa big techs e aumenta tributo de banco",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/governo-sanciona-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-aumenta-tributo-de-banco.ghtml"
-},
-{
-"f": "Valor",
-"t": "Alckmin sanciona sem vetos PL do ajuste fiscal",
-"l": "https://valor.globo.com/politica/noticia/2026/12/16/alckmin-sanciona-sem-vetos-pl-do-ajuste-fiscal.ghtml"
-},
-{
-"f": "Folha",
-"t": "Alckmin sanciona aumento de CSLL de bancos e imposto para big techs",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/alckmin-sanciona-aumento-de-csll-de-bancos-e-imposto-para-big-techs.shtml"
-},
-{
-"f": "G1",
-"t": "Governo sanciona imposto sobre big techs: entenda o que pode mudar para usuários e consumidores",
-"l": "https://g1.globo.com/tecnologia/noticia/2026/12/16/governo-sanciona-imposto-sobre-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml"
-}
-]
 }
 ]
 }
