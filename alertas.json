@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 16:29",
+"atualizado": "18/12 16:34",
 "alertas": [
 {
 "id": 1498,
@@ -415,7 +415,13 @@
 "sub": "Manifestação da PGR foi enviada ao STF nesta sexta-feira (18/12). GDF e União propõem segregar R$ 24 bilhões do BRB",
 "hora": "18/12 12:51",
 "p": 1797609092,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Acordo da União com DF para salvar BRB prevê empréstimo de R$ 3 bi da Caixa",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/18/acordo-da-uniao-com-df-para-salvar-brb-preve-emprestimo-de-r-3-bi-da-caixa.ghtml"
+}
+]
 },
 {
 "id": 1468,
@@ -5378,17 +5384,6 @@
 "sub": "Uma das medidas em discussão para compensar a renúncia fiscal decorrente da ampliação dos limites do Simples Nacional é o endurecimento das regras para combater a “pejotização”. O projeto que aumenta o limite de faturamento está na pauta da Câmara dos Deputados. A alternativa em discussão é vista co",
 "hora": "16/12 17:04",
 "p": 1797451468,
-"outros": []
-},
-{
-"id": 1192,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Indústria de petróleo faz pressão contra renovação de imposto de R$ 16 bilhões",
-"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/industria-de-petroleo-faz-pressao-contra-renovacao-de-imposto-de-r-16-bilhoes.ghtml",
-"sub": "A indústria de petróleo intensificou a articulação em Brasília para barrar a prorrogação do Imposto de Exportação de 12% sobre o petróleo bruto, que vence no dia 31. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "16/12 16:24",
-"p": 1797449041,
 "outros": []
 }
 ]
