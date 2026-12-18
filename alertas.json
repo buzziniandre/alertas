@@ -1,6 +1,23 @@
 {
-"atualizado": "18/12 17:35",
+"atualizado": "18/12 17:39",
 "alertas": [
+{
+"id": 1501,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Acordo para salvar BRB prevê empréstimo de R$ 3 bilhões da Caixa",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/caixa-concedera-linha-de-credito-de-r-3-bilhoes-ao-brb/",
+"sub": "Manchete atualizada (antes: “Caixa concederá linha de crédito de R$ 3 bilhões ao BRB”).",
+"hora": "18/12 17:39",
+"p": 1797626380,
+"outros": [
+{
+"f": "Folha",
+"t": "Acordo entre União e DF prevê empréstimo de R$ 3 bi da Caixa para dar liquidez ao BRB",
+"l": "https://c-level.folha.uol.com.br/financas/2026/12/acordo-entre-uniao-e-df-preve-emprestimo-de-r-3-bi-da-caixa-para-dar-liquidez-ao-brb.shtml"
+}
+]
+},
 {
 "id": 1511,
 "nota": 8,
@@ -67,6 +84,11 @@
 "f": "Veja",
 "t": "Caixa emprestará R$ 3 bilhões para socorrer BRB, e STF homologa acordo",
 "l": "https://veja.abril.com.br/economia/caixa-emprestara-r-3-bilhoes-para-socorrer-brb-e-stf-homologa-acordo/"
+},
+{
+"f": "UOL",
+"t": "Acordo para salvar BRB cria estatal no DF sob comitê gestor da Caixa e CNJ",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/18/acordo-brb-homologado-stf.htm"
 }
 ]
 },
@@ -135,23 +157,6 @@
 "hora": "18/12 16:54",
 "p": 1797623651,
 "outros": []
-},
-{
-"id": 1501,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Caixa concederá linha de crédito de R$ 3 bilhões ao BRB",
-"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/caixa-concedera-linha-de-credito-de-r-3-bilhoes-ao-brb/",
-"sub": "Caixa concederá linha de crédito de R$ 3 bilhões ao BRB, detalhando operação de salvamento.",
-"hora": "18/12 16:52",
-"p": 1797623544,
-"outros": [
-{
-"f": "Folha",
-"t": "Acordo entre União e DF prevê empréstimo de R$ 3 bi da Caixa para dar liquidez ao BRB",
-"l": "https://c-level.folha.uol.com.br/financas/2026/12/acordo-entre-uniao-e-df-preve-emprestimo-de-r-3-bi-da-caixa-para-dar-liquidez-ao-brb.shtml"
-}
-]
 },
 {
 "id": 1502,
