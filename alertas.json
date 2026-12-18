@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 10:12",
+"atualizado": "18/12 10:17",
 "alertas": [
+{
+"id": 1451,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Lula encaminha escolha de novos chefes militares; nome para Exército está indefinido",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/lula-encaminha-escolha-de-novos-chefes-militares-nome-para-exercito-esta-indefinido.shtml",
+"sub": "O presidente Lula ( PT ) deve trocar, para o próximo mandato, os três comandantes das Forças Armadas. Os comandos da Marinha e da Aeronáutica estão encaminhados, enquanto o novo nome que ficará à frente do Exército ainda não está totalmente definido. Leia mais (12/18/2026 - 10h11)",
+"hora": "18/12 10:11",
+"p": 1797599460,
+"outros": []
+},
 {
 "id": 1450,
 "nota": 7,
