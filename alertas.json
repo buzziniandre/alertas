@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 20:41",
+"atualizado": "18/12 20:46",
 "alertas": [
 {
 "id": 1518,
@@ -5190,58 +5190,6 @@
 "hora": "16/12 20:52",
 "p": 1797465120,
 "outros": []
-},
-{
-"id": 1222,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "DF pede que Fux obrigue União e FGC a destravar empréstimo de R$ 6,6 bilhões para salvar BRB",
-"link": "https://valor.globo.com/financas/noticia/2026/12/16/df-pede-que-fux-obrigue-unio-e-fgc-a-destravar-emprstimo-de-r-66-bilhes-para-salvar-brb.ghtml",
-"sub": "O Governo do Distrito Federal (GDF) pediu nesta quarta-feira (16) que o ministro do Supremo Tribunal Federal (STF) Luiz Fux obrigue a União a conceder garantia a um empréstimo de até R$ 6,6 bilhões para socorrer o Banco de Brasília (BRB). Matéria exclusiva para assinantes. Para ter acesso completo,",
-"hora": "16/12 20:36",
-"p": 1797464194,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "\"Ibaneis não recebeu um tostão\", diz Kakay sobre ex-governador em Caso Master.",
-"l": "https://www.metropoles.com/colunas/grande-angular/ibaneis-nao-recebeu-um-tostao-diz-kakay-sobre-ex-governador-em-caso-master"
-},
-{
-"f": "Metrópoles",
-"t": "Celina determina à PGDF suspensão de pedidos no STF sobre BRB",
-"l": "https://www.metropoles.com/colunas/grande-angular/celina-determina-a-pgdf-suspensao-de-pedidos-no-stf-sobre-brb"
-},
-{
-"f": "O Globo",
-"t": "DF pede ao STF que suspenda ação contra a União sobre socorro ao BRB e cita negociação de acordo",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/df-pede-ao-stf-que-suspenda-acao-contra-a-uniao-sobre-socorro-ao-brb-e-cita-negociacao-de-acordo.ghtml"
-},
-{
-"f": "Valor",
-"t": "Duas horas após pedir liminar para obrigar FGC a fazer empréstimo ao BRB, GDF desiste da ação",
-"l": "https://valor.globo.com/financas/noticia/2026/12/16/duas-horas-aps-pedir-liminar-para-obrigar-fgc-a-fazer-emprstimo-ao-brb-gdf-desiste-da-ao.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Governo e Procuradoria do DF não se entendem sobre socorro ao BRB",
-"l": "https://www.cnnbrasil.com.br/blogs/thais-heredia/politica/governo-e-procuradoria-do-df-nao-se-entendem-sobre-socorro-ao-brb/"
-},
-{
-"f": "CNN Brasil",
-"t": "Dino devolve vista sobre caso Master e processo pode avançar no STF",
-"l": "https://www.cnnbrasil.com.br/politica/dino-devolve-vista-sobre-caso-master-e-processo-pode-avancar-no-stf/"
-},
-{
-"f": "Folha",
-"t": "Governo do DF pede ao STF suspensão de processo sobre socorro ao BRB",
-"l": "https://c-level.folha.uol.com.br/financas/2026/12/governo-do-df-pede-ao-stf-suspensao-de-processo-sobre-socorro-ao-brb.shtml"
-},
-{
-"f": "Veja",
-"t": "Flávio Dino devolve processo sobre envolvimento de Alexandre de Moraes no caso Master",
-"l": "https://veja.abril.com.br/politica/flavio-dino-devolve-processo-sobre-envolvimento-de-alexandre-de-moraes-no-caso-master/"
-}
-]
 }
 ]
 }
