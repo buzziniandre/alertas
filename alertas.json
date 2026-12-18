@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 16:04",
+"atualizado": "18/12 16:09",
 "alertas": [
+{
+"id": 1494,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Tesouro quer reduzir emissão de títulos atrelados à Selic e ampliar presença internacional",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/tesouro-quer-reduzir-emissao-de-titulos-atrelados-a-selic-e-ampliar-presenca-internacional.shtml",
+"sub": "O Tesouro Nacional pretende aproveitar o elevado volume de vencimentos de títulos em 2027 para reduzir gradualmente a participação de papéis atrelados à Selic na dívida pública brasileira e ampliar a presença do país nos mercados internacionais. Leia mais (12/18/2026 - 16h04)",
+"hora": "18/12 16:04",
+"p": 1797620640,
+"outros": []
+},
 {
 "id": 1493,
 "nota": 7,
