@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 19:11",
+"atualizado": "18/12 19:24",
 "alertas": [
 {
 "id": 1515,
@@ -25,6 +25,16 @@
 "f": "Estadão",
 "t": "Bradesco: Trabuco oficializa saída do conselho de administração e Glüher assume cargo",
 "l": "https://www.estadao.com.br/economia/negocios/bradesco-trabuco-oficializa-saida-do-conselho-de-administracao-e-gluher-assume-cargo/"
+},
+{
+"f": "O Globo",
+"t": "Trabuco deixa conselho do Bradesco para virar ministro, e banco escolhe veterano para o seu lugar",
+"l": "https://oglobo.globo.com/blogs/capital/post/2026/12/trabuco-deixa-conselho-do-bradesco-para-virar-ministro-e-banco-escolhe-veterano-para-o-seu-lugar.ghtml"
+},
+{
+"f": "SBT News",
+"t": "Bradesco formaliza renúncia de Trabuco para assumir Fazenda",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/trabuco-apresenta-renuncia-no-conselho-do-bradesco-para-assumir-fazenda"
 }
 ]
 },
@@ -268,7 +278,13 @@
 "sub": "Banco federal também deverá assumir a administração de depósitos judiciais por pelo menos 15 anos",
 "hora": "18/12 16:59",
 "p": 1797623992,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Empréstimo de R$ 3 bilhões da Caixa pro BRB foi exigência do PP",
+"l": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/18/emprestimo-de-r-3-bilhoes-da-caixa-pro-brb-foi-exigencia-do-pp.htm"
+}
+]
 },
 {
 "id": 1503,
@@ -5285,23 +5301,6 @@
 "hora": "16/12 19:25",
 "p": 1797459938,
 "outros": []
-},
-{
-"id": 1214,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Custo do ônibus vai subir R$ 1 bilhão com escala 5x2, e tarifa em São Paulo deve ter reajuste, diz Nunes",
-"link": "https://www1.folha.uol.com.br/cotidiano/2026/12/custo-do-onibus-vai-subir-r-1-bilhao-com-escala-5x2-e-tarifa-em-sao-paulo-deve-ter-reajuste-diz-nunes.shtml",
-"sub": "O prefeito de São Paulo, Ricardo Nunes (MDB) , afirmou que os custos do transporte de ônibus da capital paulista devem aumentar em cerca de R$ 1 bilhão com o início da escala 5x2 , que passou a ser aplicada nesta quarta-feira (16). Leia mais (12/16/2026 - 19h19)",
-"hora": "16/12 19:19",
-"p": 1797459540,
-"outros": [
-{
-"f": "UOL",
-"t": "Ministério do Trabalho libera jornada de 6 horas diárias para jornalistas na escala 5x2",
-"l": "https://tnonline.uol.com.br/noticias/cotidiano/ministerio-do-trabalho-libera-jornada-de-6-horas-diarias-para-jornalistas-na-escala-5x2-1182851"
-}
-]
 }
 ]
 }
