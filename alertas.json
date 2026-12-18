@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 16:13",
+"atualizado": "18/12 16:20",
 "alertas": [
+{
+"id": 1496,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Camilo bate martelo e escolhe Chagas Vieira como número 2 da Casa Civil",
+"link": "https://www.metropoles.com/colunas/milena-teixeira/camilo-bate-martelo-e-escolhe-chagas-vieira-como-numero-2-da-casa-civil",
+"sub": "Definição de número 2 da Casa Civil avança na montagem do alto escalão do governo.",
+"hora": "18/12 16:20",
+"p": 1797621627,
+"outros": []
+},
 {
 "id": 1495,
 "nota": 7,
@@ -53,6 +64,11 @@
 "f": "Metrópoles",
 "t": "Dívida pública pode chegar a R$ 11,5 trilhões em 2027, diz Tesouro",
 "l": "https://www.metropoles.com/brasil/divida-publica-pode-chegar-a-r-115-trilhoes-em-2027-diz-tesouro"
+},
+{
+"f": "Veja",
+"t": "Sob pressão dos juros, dívida federal pode atingir R$ 11,5 trilhões em 2027",
+"l": "https://veja.abril.com.br/economia/sob-pressao-dos-juros-divida-federal-pode-atingir-r-115-trilhoes-em-2027/"
 }
 ]
 },
@@ -65,7 +81,18 @@
 "sub": "Manchete atualizada (antes: “Lula deve anunciar Audo Faleiro, assessor de Celso Amorim, como chanceler”).",
 "hora": "18/12 15:17",
 "p": 1797617820,
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Lula vai mudar comando do Itamaraty no quarto mandato",
+"l": "https://www.estadao.com.br/politica/lula-vai-mudar-comando-do-itamaraty-no-quarto-mandato/"
+},
+{
+"f": "Veja",
+"t": "Lula avança mais uma casa no desenho da Esplanada e escala Audo Faleiro para o Itamaraty",
+"l": "https://veja.abril.com.br/politica/lula-avanca-mais-uma-casa-no-desenho-da-esplanada-e-escala-audo-faleiro-para-o-itamaraty/"
+}
+]
 },
 {
 "id": 1489,
