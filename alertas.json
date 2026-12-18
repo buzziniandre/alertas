@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 12:41",
+"atualizado": "18/12 12:43",
 "alertas": [
 {
 "id": 1468,
@@ -10,7 +10,13 @@
 "sub": "Manchete atualizada (antes: “De janeiro a novembro, arrecadação é de R$ 7,397 bi com dividendos do IRRF, diz Receita”). O governo federal arrecadou R$ 7,397 bilhões de janeiro a novembro deste ano com a retenção do Imposto de Renda na fonte (IRRF) sobre o pagamento de dividendos, informou a Receita ",
 "hora": "18/12 12:40",
 "p": 1797608448,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Taxação de dividendos para compensar isenção do IR arrecada até novembro apenas um quarto do previsto inicialmente",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/18/taxacao-de-dividendos-para-compensar-isencao-do-ir-arrecada-ate-novembro-apenas-um-quarto-do-previsto-inicialmente.ghtml"
+}
+]
 },
 {
 "id": 1467,
@@ -5224,17 +5230,6 @@
 "sub": "Alerj vota aumento de 64% para o governador em meio a déficit bilionário, gerando risco fiscal subnacional.",
 "hora": "16/12 13:05",
 "p": 1797437128,
-"outros": []
-},
-{
-"id": 1165,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Republicanos deve indicar Marcos Jorge para Portos e Aeroportos",
-"link": "https://www.cnnbrasil.com.br/blogs/daniel-rittner/infra/republicanos-deve-indicar-marcos-jorge-para-portos-e-aeroportos/",
-"sub": "Confirmação de indicação para ministério de infraestrutura, relevante para a composição da base aliada e governabilidade.",
-"hora": "16/12 12:41",
-"p": 1797435678,
 "outros": []
 },
 {
