@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 12:52",
+"atualizado": "18/12 12:54",
 "alertas": [
+{
+"id": 1470,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Cotados a ministros de Lula, presidentes de partido vão à diplomação em SP",
+"link": "https://www.metropoles.com/colunas/bruno-luiz/cotados-a-ministros-de-lula-presidentes-de-partido-vao-a-diplomacao-em-sp",
+"sub": "Kassab e João Campos negaram acerto com Lula, mas são cotados para assumir os ministérios das Cidades e da Ciência e Tecnologia em 2027.",
+"hora": "18/12 12:54",
+"p": 1797609244,
+"outros": []
+},
 {
 "id": 1469,
 "nota": 7,
@@ -49,7 +60,13 @@
 "sub": "União e DF protocolam acordo sobre o BRB no STF com prazo curto para manifestações, indicando desdobramento no caso.",
 "hora": "18/12 12:25",
 "p": 1797607506,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Fux determina que PGR e TJs se manifestem com urgência sobre proposta de acordo para socorrer BRB",
+"l": "https://valor.globo.com/financas/noticia/2026/12/18/fux-determina-que-pgr-e-tjs-se-manifestem-com-urgncia-sobre-proposta-de-acordo-para-socorrer-brb.ghtml"
+}
+]
 },
 {
 "id": 1464,
@@ -104,7 +121,13 @@
 "sub": "O presidente da Alerj (Assembleia Legislativa do Rio de Janeiro ), Douglas Ruas , foi diplomado nesta sexta-feira (18) como governador eleito do estado. A cerimônia ocorre três dias depois do STF (Supremo Tribunal Federal) rejeitar a ação do PSD que pedia a realização de um segundo turno entre o dep",
 "hora": "18/12 12:16",
 "p": 1797606960,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Douglas Ruas é diplomado como governador eleito no Rio em meio a impasse sobre 2º turno",
+"l": "https://valor.globo.com/politica/noticia/2026/12/18/douglas-ruas-e-diplomado-como-governador-eleito-no-rio-em-meio-a-impasse-sobre-2o-turno.ghtml"
+}
+]
 },
 {
 "id": 1460,
