@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 13:29",
+"atualizado": "18/12 13:31",
 "alertas": [
+{
+"id": 1475,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Lula defende Trabuco a catadores: 'Agora é o metalúrgico e o banqueiro'",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/lula-catadores.ghtm",
+"sub": "O presidente Lula participou hoje em São Paulo do tradicional Natal com os catadores de material reciclável e usou sua fala para defender a escolha de Luiz Carlos Trabuco para ocupar o Ministério da Fazenda a partir de 2027. \"Então eu falei, vamos lá, Trabuco, é um metalúrgico e um banqueiro para a",
+"hora": "18/12 13:28",
+"p": 1797611326,
+"outros": []
+},
 {
 "id": 1474,
 "nota": 7,
@@ -170,6 +181,11 @@
 "f": "Valor",
 "t": "Douglas Ruas é diplomado como governador eleito no Rio em meio a impasse sobre 2º turno",
 "l": "https://valor.globo.com/politica/noticia/2026/12/18/douglas-ruas-e-diplomado-como-governador-eleito-no-rio-em-meio-a-impasse-sobre-2o-turno.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Douglas Ruas é diplomado governador do Rio de Janeiro pelo TRE",
+"l": "https://www.cnnbrasil.com.br/blogs/cleber-rodrigues/politica/douglas-ruas-e-diplomado-governador-do-rio-de-janeiro-pelo-tre/"
 }
 ]
 },
