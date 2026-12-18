@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 13:47",
+"atualizado": "18/12 13:49",
 "alertas": [
+{
+"id": 1477,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "“Não há democracia plena onde o cidadão vive sob o medo”, diz Alckmin",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/nao-ha-democracia-plena-onde-o-cidadao-vive-sob-o-medo-diz-alckmin",
+"sub": "Futuro ministro da Segurança Pública afirmou que o Estado não deve “pedir licença” para entrar em territórios ocupados",
+"hora": "18/12 13:47",
+"p": 1797612462,
+"outros": []
+},
 {
 "id": 1476,
 "nota": 8,
@@ -10,7 +21,13 @@
 "sub": "A declaração foi feita pelo presidente Lula durante uma visita à 13ª edição da ExpoCatadores, em São Paulo, nesta sexta-feira (18/12)",
 "hora": "18/12 13:39",
 "p": 1797611967,
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "‘Sei o caráter desse homem’, diz Lula, ao defender indicação de Trabuco para a Fazenda",
+"l": "https://www.estadao.com.br/economia/lula-fala-sobre-a-indicacao-de-trabuco-para-a-fazenda/"
+}
+]
 },
 {
 "id": 1475,
@@ -5252,17 +5269,6 @@
 "sub": "Proposta assinada por Hugo Motta prevê quatro aumentos de 5% e parcela adicional equivalente ao salário para ocupantes de cargos especiais",
 "hora": "16/12 13:49",
 "p": 1797439786,
-"outros": []
-},
-{
-"id": 1173,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Nome de ministro dos Transportes ganha força para vaga de nº 2 de Trabuco",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/nome-de-ministro-dos-transportes-ganha-forca-para-vaga-de-no-2-de-trabuco.shtml",
-"sub": "As conversas para a formação da equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco , avançaram nas últimas horas. O ministro dos Transportes, George Santoro, foi sondado para o cargo de secretário-executivo da pasta, de acordo com pessoas próximas a Trabuco. Leia mais (12/16/2026 - 13h43)",
-"hora": "16/12 13:43",
-"p": 1797439380,
 "outros": []
 }
 ]
