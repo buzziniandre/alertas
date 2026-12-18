@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 04:37",
+"atualizado": "18/12 05:04",
 "alertas": [
+{
+"id": 1434,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "MEI terá teto de R$ 110 mil em 2027; prazo para adesão termina em janeiro",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/mei-tera-teto-de-r-110-mil-em-2027-prazo-para-adesao-termina-em-janeiro",
+"sub": "Novo limite de faturamento permite retorno de empreendedores desenquadrados; pagamento do DAS referente a dezembro vence no dia 20",
+"hora": "18/12 05:00",
+"p": 1797580800,
+"outros": []
+},
 {
 "id": 1433,
 "nota": 7,
