@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 13:40",
+"atualizado": "18/12 13:47",
 "alertas": [
 {
 "id": 1476,
@@ -7,9 +7,9 @@
 "fonte": "Metrópoles",
 "titulo": "\"Metalúrgico e banqueiro\" vão resolver o país, diz Lula sobre Trabuco",
 "link": "https://www.metropoles.com/sao-paulo/metalurgico-e-banqueiro-vao-resolver-o-pais-diz-lula-sobre-trabuco",
-"sub": "Lula reforça escolha de Trabuco para equipe econômica e sinaliza pragmatismo com mercado, impactando juros e câmbio.",
-"hora": "18/12 13:40",
-"p": 1797612022,
+"sub": "A declaração foi feita pelo presidente Lula durante uma visita à 13ª edição da ExpoCatadores, em São Paulo, nesta sexta-feira (18/12)",
+"hora": "18/12 13:39",
+"p": 1797611967,
 "outros": []
 },
 {
@@ -21,7 +21,13 @@
 "sub": "O presidente Lula participou hoje em São Paulo do tradicional Natal com os catadores de material reciclável e usou sua fala para defender a escolha de Luiz Carlos Trabuco para ocupar o Ministério da Fazenda a partir de 2027. \"Então eu falei, vamos lá, Trabuco, é um metalúrgico e um banqueiro para a",
 "hora": "18/12 13:28",
 "p": 1797611326,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Lula defende escolha de Trabuco: “Eu sei o caráter desse homem”",
+"l": "https://www.poder360.com.br/poder-governo/lula-defende-escolha-de-trabuco-eu-sei-o-carater-desse-homem/"
+}
+]
 },
 {
 "id": 1474,
@@ -5257,17 +5263,6 @@
 "sub": "As conversas para a formação da equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco , avançaram nas últimas horas. O ministro dos Transportes, George Santoro, foi sondado para o cargo de secretário-executivo da pasta, de acordo com pessoas próximas a Trabuco. Leia mais (12/16/2026 - 13h43)",
 "hora": "16/12 13:43",
 "p": 1797439380,
-"outros": []
-},
-{
-"id": 1172,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Convidado para o MEC, Fonteles participará de diplomação para novo mandato no Piauí",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/16/convidado-para-o-mec-fonteles-participara-de-diplomacao-para-novo-mandato-no-piaui.ghtml",
-"sub": "Convidado pelo presidente Luiz Inácio Lula da Silva para comandar o Ministério da Educação, Rafael Fonteles será diplomado nesta quarta-feira para um novo mandato como governador do Piauí. Caso seja confirmado na Esplanada, ele terá que renunciar ao mandato para o qual foi reeleito em outubro no pri",
-"hora": "16/12 13:42",
-"p": 1797439323,
 "outros": []
 }
 ]
