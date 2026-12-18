@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 14:56",
+"atualizado": "18/12 15:10",
 "alertas": [
+{
+"id": 1488,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Lula escolhe Audo Faleiro, assessor de Celso Amorim, para chefiar Itamaraty",
+"link": "https://www.metropoles.com/brasil/lula-deve-anunciar-audo-faleiro-assessor-de-celso-amorim-como-chanceler",
+"sub": "Manchete atualizada (antes: “Lula deve anunciar Audo Faleiro, assessor de Celso Amorim, como chanceler”). Diplomata de carreira, o embaixador Faleiro é braço direito do assessor internacional de Lula, Celso Amorim",
+"hora": "18/12 15:09",
+"p": 1797617397,
+"outros": []
+},
 {
 "id": 1487,
 "nota": 7,
@@ -21,17 +32,6 @@
 "sub": "epois de semanas de especulações e uma usina de rumores dentro do Itamaraty, o presidente finalmente decidiu o futuro do Itamaraty: o embaixador Audo Faleiro será ministro das Relações Exteriores no ...",
 "hora": "18/12 14:52",
 "p": 1797616360,
-"outros": []
-},
-{
-"id": 1485,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Lula deve anunciar Audo Faleiro, assessor de Celso Amorim, como chanceler",
-"link": "https://www.metropoles.com/brasil/lula-deve-anunciar-audo-faleiro-assessor-de-celso-amorim-como-chanceler",
-"sub": "Diplomata de carreira, Faleiro é braço direito do assessor internacional de Lula, Celso Amorim",
-"hora": "18/12 14:47",
-"p": 1797616043,
 "outros": []
 },
 {
@@ -58,6 +58,16 @@
 "f": "CNN Brasil",
 "t": "Tesouro prevê dívida pública de até R$ 11,5 trilhões em 2027",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/tesouro-preve-divida-publica-de-ate-r-115-trilhoes-em-2027/"
+},
+{
+"f": "G1",
+"t": "Dívida pública pode chegar a R$ 11,5 trilhões em 2027, prevê Tesouro Nacional",
+"l": "https://g1.globo.com/economia/noticia/2026/12/18/divida-publica-pode-chegar-a-r-115-trilhoes-em-2027-preve-tesouro-nacional.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Dívida pública federal pode chegar a R$ 11,5 trilhões em 2027",
+"l": "https://www.poder360.com.br/poder-economia/divida-publica-federal-pode-chegar-a-r-115-trilhoes-em-2027/"
 }
 ]
 },
@@ -213,6 +223,16 @@
 "f": "O Globo",
 "t": "Lula defende 'banqueiro na Fazenda' e ajuste nas contas públicas: 'Nenhum de nós deve gastar mais do que ganha'",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/18/lula-defende-banqueiro-na-fazenda-e-ajuste-fiscal-estou-fazendo-o-que-cada-um-deve-fazer-nenhum-de-nos-deve-gastar-mais-do-que-ganha.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Lula nega corte: “Nenhum de nós pode gastar mais do que a gente ganha”",
+"l": "https://www.poder360.com.br/poder-economia/lula-nega-corte-nenhum-de-nos-pode-gastar-mais-do-que-a-gente-ganha/"
+},
+{
+"f": "CNN Brasil",
+"t": "Ao lado de Trabuco, Lula diz que ajuste é para não \"gastar mais do que tem\"",
+"l": "https://www.cnnbrasil.com.br/politica/ao-lado-de-trabuco-lula-diz-que-ajuste-e-para-nao-gastar-mais-do-que-tem/"
 }
 ]
 },
