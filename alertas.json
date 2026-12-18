@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 17:55",
+"atualizado": "18/12 18:02",
 "alertas": [
 {
 "id": 1512,
@@ -102,8 +102,13 @@
 "l": "https://www.estadao.com.br/economia/fux-homologa-acordo-entre-df-e-uniao-para-salvar-brb-com-emprestimo-de-r-3-bi-da-caixa-entenda/"
 },
 {
+"f": "Metrópoles",
+"t": "Socorro ao BRB transfere obrigações com depósitos judiciais a nova estatal",
+"l": "https://www.metropoles.com/colunas/dinheiro-e-negocios/socorro-ao-brb-transfere-obrigacoes-com-depositos-judiciais-a-nova-estatal"
+},
+{
 "f": "UOL",
-"t": "Acordo para salvar BRB cria estatal no DF sob comitê gestor da Caixa e CNJ",
+"t": "Acordo para salvar BRB cria estatal no DF e prevê R$ 3 bi da Caixa",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/18/acordo-brb-homologado-stf.htm"
 }
 ]
@@ -5520,17 +5525,6 @@
 "l": "https://sbtnews.sbt.com.br/noticia/politica/senado-aprova-pl-que-regula-concorrencia-das-big-techs"
 }
 ]
-},
-{
-"id": 1200,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Deputados aprovam reajustes para funcionários da Câmara e da DPU",
-"link": "https://www.poder360.com.br/poder-congresso/deputados-aprovam-reajustes-para-funcionarios-da-camara-e-da-dpu/",
-"sub": "Casa Baixa terá aumento acumulado de 21,55% até 2030; mudanças na Defensoria Pública devem custar R$ 56,2 milhões em 3 anos",
-"hora": "16/12 18:01",
-"p": 1797454896,
-"outros": []
 },
 {
 "id": 1201,
