@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 12:26",
+"atualizado": "18/12 12:31",
 "alertas": [
+{
+"id": 1467,
+"nota": 7,
+"fonte": "PlatôBR",
+"titulo": "Estudo propõe fundir Bolsa Família e abono e cortar até 36% do gasto sem aumentar a pobreza",
+"link": "https://platobr.com.br/estudo-propoe-fundir-bolsa-familia-e-abono-e-cortar-ate-36-do-gasto-sem-aumentar-a-pobreza",
+"sub": "Um estudo da ARX Investimentos propõe juntar o Bolsa Família, o abono salarial, o salário-família e o seguro-defeso em um único benefício pago por família. Pelas contas dos autores, o governo poderia gastar até 36% menos com esses programas sem piorar os indicadores de pobreza. O trabalho é assinado",
+"hora": "18/12 12:30",
+"p": 1797607800,
+"outros": []
+},
 {
 "id": 1466,
 "nota": 7,
@@ -5257,17 +5268,6 @@
 "sub": "Deputado Rodrigo Gambale é o nome do partido para o Ministério do Empreendedorismo; se não conseguir espaço no governo, será líder da bancada na Câmara",
 "hora": "16/12 12:33",
 "p": 1797435204,
-"outros": []
-},
-{
-"id": 1161,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Reforma tributária prevê prazo maior para pagar impostos até implantação do split payment",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/reforma-tributaria-preve-prazo-maior-para-pagar-impostos-ate-implantacao-do-split-payment.shtml",
-"sub": "A reforma tributária terá uma regra de transição, com mais prazo para pagamento de CBS e IBS de janeiro a outubro de 2027, segundo ato conjunto publicado nesta quarta-feira (16) pela Receita Federal e pelo Comitê Gestor formado por estados e municípios. Leia mais (12/16/2026 - 12h23)",
-"hora": "16/12 12:23",
-"p": 1797434580,
 "outros": []
 }
 ]
