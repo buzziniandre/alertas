@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 20:59",
+"atualizado": "17/12 21:03",
 "alertas": [
+{
+"id": 1417,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula escolhe novos comandantes da Marinha e da Aeronáutica",
+"link": "https://www.cnnbrasil.com.br/politica/lula-escolhe-novos-comandantes-da-marinha-e-da-aeronautica/",
+"sub": "Nomeação de novos comandantes militares é sinal relevante de estabilidade institucional e alinhamento na transição do governo.",
+"hora": "17/12 21:03",
+"p": 1797552226,
+"outros": []
+},
 {
 "id": 1416,
 "nota": 7,
