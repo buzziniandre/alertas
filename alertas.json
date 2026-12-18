@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 18:57",
+"atualizado": "18/12 19:02",
 "alertas": [
 {
 "id": 1515,
@@ -20,6 +20,11 @@
 "f": "Folha",
 "t": "Trabuco renuncia e Glüher assume presidência do conselho do Bradesco",
 "l": "https://c-level.folha.uol.com.br/financas/2026/12/trabuco-renuncia-e-gluher-assume-presidencia-do-conselho-do-bradesco.shtml"
+},
+{
+"f": "Estadão",
+"t": "Bradesco: Trabuco oficializa saída do conselho de administração e Glüher assume cargo",
+"l": "https://www.estadao.com.br/economia/negocios/bradesco-trabuco-oficializa-saida-do-conselho-de-administracao-e-gluher-assume-cargo/"
 }
 ]
 },
@@ -5313,17 +5318,6 @@
 "sub": "A ação contra a emenda constitucional do ajuste fiscal , proposta pela OAB (Ordem dos Advogados do Brasil) no STF (Supremo Tribunal Federal), será relatada pelo ministro André Mendonça . Leia mais (12/16/2026 - 19h00)",
 "hora": "16/12 19:00",
 "p": 1797458400,
-"outros": []
-},
-{
-"id": 1211,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Lula é contra PEC que acaba com a reeleição, diz líder do PT no Senado",
-"link": "https://www.metropoles.com/brasil/lula-e-contra-pec-que-acaba-com-a-reeleicao-diz-lider-do-pt-no-senado",
-"sub": "Senador Camilo Santana revelou ao Metrópoles a posição de Lula sobre a PEC após reunião com o presidente no Palácio da Alvorada",
-"hora": "16/12 18:56",
-"p": 1797458209,
 "outros": []
 }
 ]
