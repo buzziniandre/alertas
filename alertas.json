@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 22:54",
+"atualizado": "17/12 23:03",
 "alertas": [
+{
+"id": 1426,
+"nota": 8,
+"fonte": "Veja",
+"titulo": "Congresso aprova Orçamento de 2027 com valor recorde para emendas parlamentares",
+"link": "https://veja.abril.com.br/economia/congresso-aprova-orcamento-de-2027-com-valor-recorde-de-r-687-bilhoes-em-emendas-parlamentares/",
+"sub": "Projeto incorpora cortes e limites para despesas previstos no ajuste fiscal",
+"hora": "17/12 23:00",
+"p": 1797559226,
+"outros": []
+},
 {
 "id": 1425,
 "nota": 8,
@@ -15,6 +26,11 @@
 "f": "SBT News",
 "t": "Congresso aprova Orçamento de 2027 com superávit acima da meta",
 "l": "https://sbtnews.sbt.com.br/noticia/economia/congresso-aprova-orcamento-de-2027-com-superavit-acima-da-meta"
+},
+{
+"f": "Valor",
+"t": "Congresso aprova PLOA 2027 com R$ 68,7 bilhões para emendas parlamentares",
+"l": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-aprova-ploa-2027-com-r-687-bilhes-para-emendas-parlamentares.ghtml"
 }
 ]
 },
@@ -5278,17 +5294,6 @@
 "sub": "O presidente do Republicanos , deputado Marcos Pereira (SP), descartou a aliados a possibilidade de se tornar ministro de Lula (PT). A bancada da legenda na Câmara deseja embarcar no governo, mas a ala bolsonarista, ligada ao governador Tarcísio de Freitas (SP), tenta evitar uma aliança com o petist",
 "hora": "15/12 23:00",
 "p": 1797386400,
-"outros": []
-},
-{
-"id": 1107,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Governo decide na 4ª se mantém isenção para óleo de dendê estrangeiro",
-"link": "https://www.poder360.com.br/poder-agro/governo-decide-na-4a-se-mantem-isencao-para-oleo-de-dende-estrangeiro/",
-"sub": "Política tarifária opõe indústria alimentícia e produtores nacionais de óleo de palma no Gecex",
-"hora": "15/12 22:59",
-"p": 1797386386,
 "outros": []
 }
 ]
