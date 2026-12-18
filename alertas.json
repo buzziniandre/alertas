@@ -1,6 +1,23 @@
 {
-"atualizado": "18/12 20:46",
+"atualizado": "18/12 20:48",
 "alertas": [
+{
+"id": 1512,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Por unanimidade, STF aprova desarmar pautas-bomba que pressionam Orçamento",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/stf-tem-9x0-para-desarmar-pautas-bomba-que-pressionam-o-orcamento",
+"sub": "Manchete atualizada (antes: “STF tem 9x0 para desarmar pautas-bomba que pressionam o orçamento”). Súmula vinculante torna inconstitucionais os projetos de lei que não sejam acompanhados de estimativa orçamentária e compensação da receita",
+"hora": "18/12 20:48",
+"p": 1797637692,
+"outros": [
+{
+"f": "Folha",
+"t": "STF tem oito votos para aprovar proposta de Gilmar Mendes que barra pautas-bomba",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/stf-tem-oito-votos-para-aprovar-proposta-de-gilmar-mendes-que-barra-pautas-bomba.shtml"
+}
+]
+},
 {
 "id": 1518,
 "nota": 7,
@@ -122,23 +139,6 @@
 "f": "UOL",
 "t": "Lula vai mudar comando do Itamaraty no quarto mandato",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/18/lula-vai-mudar-comando-do-itamaraty-no-quarto-mandato.htm"
-}
-]
-},
-{
-"id": 1512,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "STF tem 9x0 para desarmar pautas-bomba que pressionam o orçamento",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/stf-tem-9x0-para-desarmar-pautas-bomba-que-pressionam-o-orcamento",
-"sub": "A súmula vinculante torna inconstitucionais os projetos de lei que não sejam acompanhados de estimativa orçamentária e compensação da receita",
-"hora": "18/12 17:41",
-"p": 1797626496,
-"outros": [
-{
-"f": "Folha",
-"t": "STF tem oito votos para aprovar proposta de Gilmar Mendes que barra pautas-bomba",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/stf-tem-oito-votos-para-aprovar-proposta-de-gilmar-mendes-que-barra-pautas-bomba.shtml"
 }
 ]
 },
