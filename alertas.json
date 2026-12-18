@@ -1,15 +1,26 @@
 {
-"atualizado": "18/12 12:01",
+"atualizado": "18/12 12:04",
 "alertas": [
+{
+"id": 1460,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Republicanos insistirá em Pomini para Ministério de Portos e Aeroportos",
+"link": "https://www.cnnbrasil.com.br/politica/republicanos-insistira-em-pomini-para-ministerio-de-portos-e-aeroportos/",
+"sub": "Republicanos insiste em nome para Portos e Aeroportos na montagem do ministério.",
+"hora": "18/12 12:03",
+"p": 1797606220,
+"outros": []
+},
 {
 "id": 1459,
 "nota": 7,
 "fonte": "Metrópoles",
 "titulo": "Lula sonda Fátima Bezerra nas Mulheres, mas ex-governadora mira outra pasta",
 "link": "https://www.metropoles.com/colunas/milena-teixeira/lula-sonda-fatima-bezerra-nas-mulheres-mas-ex-governadora-mira-outra-pasta",
-"sub": "Lula sonda Fátima Bezerra para o Ministério das Mulheres na montagem ministerial.",
+"sub": "Sondada para o Ministério das Mulheres, Fátima Bezerra mira uma pasta de maior peso na Esplanada no próximo governo Lula",
 "hora": "18/12 12:00",
-"p": 1797606032,
+"p": 1797606016,
 "outros": []
 },
 {
