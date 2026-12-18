@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 18:26",
+"atualizado": "18/12 18:35",
 "alertas": [
 {
 "id": 1513,
@@ -21,7 +21,13 @@
 "sub": "Ao lado de Lula, diplomata Audo Faleiro (à esq.) participa de reunião com representantes do governo chinês, em 2025 Reprodução/Ministério das Relações Exteriores da China O embaixador Audo Faleiro, da Assessoria Especial da presidência da República, deve ser o novo ministro das Relações Exteriores n",
 "hora": "18/12 18:06",
 "p": 1797627997,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Lula vai mudar comando do Itamaraty no quarto mandato",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/18/lula-vai-mudar-comando-do-itamaraty-no-quarto-mandato.htm"
+}
+]
 },
 {
 "id": 1512,
@@ -48,6 +54,11 @@
 "f": "Folha",
 "t": "Acordo entre União e DF prevê empréstimo de R$ 3 bi da Caixa para dar liquidez ao BRB",
 "l": "https://c-level.folha.uol.com.br/financas/2026/12/acordo-entre-uniao-e-df-preve-emprestimo-de-r-3-bi-da-caixa-para-dar-liquidez-ao-brb.shtml"
+},
+{
+"f": "Metrópoles",
+"t": "Empréstimo de R$ 3 bilhões da Caixa ao BRB será pago com ativos do DF",
+"l": "https://www.metropoles.com/colunas/dinheiro-e-negocios/emprestimo-de-r-3-bilhoes-da-caixa-ao-brb-sera-pago-com-ativos-do-df"
 }
 ]
 },
@@ -137,6 +148,16 @@
 "f": "SBT News",
 "t": "Acordo do BRB prevê restrições a reajustes e concursos no DF",
 "l": "https://sbtnews.sbt.com.br/noticia/economia/acordo-do-brb-preve-restricoes-a-reajustes-e-concursos-no-df"
+},
+{
+"f": "Valor",
+"t": "Análise: BRB pode ser salvo, mas terá custos e precisará de reestruturação",
+"l": "https://valor.globo.com/financas/noticia/2026/12/18/analise-brb-pode-ser-salvo-mas-tera-custos-e-precisara-de-reestruturacao.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "BRB, distritais e carreira política: veja discurso de Celina na diplomação.",
+"l": "https://www.metropoles.com/distrito-federal/brb-distritais-e-carreira-politica-veja-discurso-de-celina-na-diplomacao"
 }
 ]
 },
@@ -5470,33 +5491,6 @@
 "f": "O Globo",
 "t": "Câmara aprova projeto que regulamenta negociação salarial de servidores públicos",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/16/camara-aprova-projeto-que-regulamenta-negociacao-salarial-de-servidores-publicos.ghtml"
-}
-]
-},
-{
-"id": 1204,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Senado aprova projeto que cria regras para big techs; texto vai à sanção",
-"link": "https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-que-cria-regras-para-big-techs/",
-"sub": "Manchete atualizada (antes: “Senado aprova texto-base do projeto que cria regras para big techs”).",
-"hora": "16/12 18:35",
-"p": 1797456936,
-"outros": [
-{
-"f": "CBN",
-"t": "Senado aprova projeto de regulação econômica das big tech",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-de-regulacao-economica-das-big-tech.ghtml"
-},
-{
-"f": "Veja",
-"t": "Regulação econômica das big techs é aprovada e segue para sanção",
-"l": "https://veja.abril.com.br/politica/regulamentacao-economica-das-big-techs-e-aprovada-e-segue-para-sancao/"
-},
-{
-"f": "Valor",
-"t": "Senado aprova PL das big techs, que regula concorrência no setor",
-"l": "https://valor.globo.com/politica/noticia/2026/12/16/senado-aprova-texto-base-do-projeto-que-regulamenta-concorrencia-de-big-techs.ghtml"
 }
 ]
 }
