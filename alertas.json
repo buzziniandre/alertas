@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 01:24",
+"atualizado": "18/12 02:03",
 "alertas": [
 {
 "id": 1431,
@@ -32,7 +32,13 @@
 "sub": "Presidente do Senado, Davi Alcolumbre (União-AP). Waldemir Barreto/Agência Senado O presidente do Senado, Davi Alcolumbre (União-AP), descartou nesta quinta-feira (17) a votação ainda este ano de dois projetos que estavam sendo negociados pelos senadores. A primeira proposta muda a Constituição Fede",
 "hora": "18/12 00:23",
 "p": 1797564186,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Alcolumbre descarta votar fim da reeleição ainda em 2026",
+"l": "https://www.metropoles.com/brasil/alcolumbre-descarta-votar-fim-da-reeleicao-ainda-em-2026"
+}
+]
 },
 {
 "id": 1427,
@@ -725,7 +731,13 @@
 "sub": "Decisão do STF cria impacto fiscal relevante e recorrente ao elevar teto de aposentadorias de magistrados estaduais.",
 "hora": "17/12 17:00",
 "p": 1797537600,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Prometido há 8 meses, portal do CNJ sobre penduricalhos não saiu do papel",
+"l": "https://www.metropoles.com/colunas/thiago-herdy/prometido-ha-8-meses-portal-do-cnj-sobre-penduricalhos-nao-saiu-do-papel"
+}
+]
 },
 {
 "id": 1399,
@@ -5317,17 +5329,6 @@
 "l": "https://www.cnnbrasil.com.br/politica/o-ministerio-que-virou-ringue-entre-pt-e-psol-no-lula-4/"
 }
 ]
-},
-{
-"id": 1117,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "União tem só 10% do dinheiro que anunciou ter bloqueado na Farra do INSS",
-"link": "https://www.metropoles.com/colunas/demetrio-vecchioli/uniao-tem-so-10-do-dinheiro-que-anunciou-ter-bloqueado-na-farra-do-inss",
-"sub": "AGU comemorou ter bloqueado R$ 500 milhões de um único investigado, mas valor era só nominal; Tesouro já devolveu R$ 3,67 bilhões",
-"hora": "16/12 02:00",
-"p": 1797397221,
-"outros": []
 }
 ]
 }
