@@ -1,6 +1,28 @@
 {
-"atualizado": "18/12 17:03",
+"atualizado": "18/12 17:12",
 "alertas": [
+{
+"id": 1507,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Fux valida acordo entre DF e governo federal para salvar BRB",
+"link": "https://c-level.folha.uol.com.br/financas/2026/12/fux-valida-acordo-entre-df-e-governo-federal-para-salvar-brb.shtml",
+"sub": "O ministro Luiz Fux , do STF (Supremo Tribunal Federal), validou nesta sexta-feira (18) o acordo entre a União e o governo do Distrito Federal para salvar o BRB (Banco de Brasíllia) após o rombo provocado por operações fraudulentas com o Banco Master , de Daniel Vorcaro. Leia mais (12/18/2026 - 17h0",
+"hora": "18/12 17:09",
+"p": 1797624540,
+"outros": [
+{
+"f": "Metrópoles",
+"t": "GDF terá de criar estatal para assumir ativos do Master e dívidas do BRB",
+"l": "https://www.metropoles.com/colunas/dinheiro-e-negocios/gdf-tera-de-criar-estatal-para-assumir-ativos-do-master-e-dividas-do-brb"
+},
+{
+"f": "CNN Brasil",
+"t": "Fux homologa acordo entre União e GDF para socorrer o BRB",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fux-homologa-acordo-entre-uniao-e-gdf-para-socorrer-o-brb/"
+}
+]
+},
 {
 "id": 1506,
 "nota": 7,
