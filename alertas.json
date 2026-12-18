@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 16:59",
+"atualizado": "18/12 17:01",
 "alertas": [
+{
+"id": 1505,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Acordo prevê R$ 3 bilhões da Caixa ao BRB e novo empréstimo ao GDF",
+"link": "https://www.metropoles.com/colunas/dinheiro-e-negocios/acordo-preve-r-3-bilhoes-da-caixa-ao-brb-e-novo-emprestimo-ao-gdf",
+"sub": "Banco federal também deverá assumir a administração de depósitos judiciais por pelo menos 15 anos",
+"hora": "18/12 16:59",
+"p": 1797623992,
+"outros": []
+},
 {
 "id": 1503,
 "nota": 7,
@@ -38,6 +49,17 @@
 "sub": "O salário mínimo do Brasil a partir de 1º de janeiro de 2027 deve ser de R$ 1.743, cifra que representa um aumento de R$ 122 (ou de 7,5%) na comparação com o valor de 2026. Leia mais (12/18/2026 - 16h52)",
 "hora": "18/12 16:52",
 "p": 1797623520,
+"outros": []
+},
+{
+"id": 1504,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Por 7 a 3, STF mantém início da reforma tributária em 1º de janeiro",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/18/por-7-a-3-stf-mantem-inicio-da-reforma-tributaria-em-1-de-janeiro.htm",
+"sub": "rasília, 18 - Com um placar de 7 a 3, o Supremo Tribunal Federal (STF) rejeitou o pedido de confederações para adiar o início da reforma tributária. O julgamento foi concluído no plenário virtual nes...",
+"hora": "18/12 16:50",
+"p": 1797623400,
 "outros": []
 },
 {
