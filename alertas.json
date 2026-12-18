@@ -1,6 +1,23 @@
 {
-"atualizado": "18/12 10:59",
+"atualizado": "18/12 11:01",
 "alertas": [
+{
+"id": 1454,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Arrecadação bate recorde em novembro e já supera todo o ano de 2025",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/18/arrecadacao-novembro-2026.ghtm",
+"sub": "A arrecadação federal com impostos e contribuições somou R$ 253,923 bilhões em novembro, segundo dados divulgados hoje (18) pela Receita Federal. Com o montante, que é o maior para o mês em toda a série histórica do indicador, o total arrecadado no acumulado deste ano já supera todo o resultado do a",
+"hora": "18/12 11:00",
+"p": 1797602406,
+"outros": [
+{
+"f": "Poder360",
+"t": "Arrecadação federal sobe 6,8% e bate recorde em novembro",
+"l": "https://www.poder360.com.br/poder-economia/arrecadacao-federal-sobe-68-e-bate-recorde-em-novembro/"
+}
+]
+},
 {
 "id": 1453,
 "nota": 7,
@@ -31,6 +48,11 @@
 "f": "UOL",
 "t": "Brasil compra mais 16 caças Gripen da sueca Saab por 12,2 bilhões de reais",
 "l": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/18/brasil-compra-mais-16-cacas-gripen-da-sueca-saab-por-122-bilhoes-de-reais.htm"
+},
+{
+"f": "UOL",
+"t": "Governo brasileiro faz pedido adicional de 16 caças Gripen",
+"l": "https://aeromagazine.uol.com.br/artigo/saab-amplia-encomenda-gripen-brasileiro-52-cacas.html"
 },
 {
 "f": "G1",
@@ -79,6 +101,11 @@
 "f": "Veja",
 "t": "Salário mínimo sobe para R$ 1.743 em 2027, com reajuste de 7,52%",
 "l": "https://veja.abril.com.br/economia/salario-minimo-sobe-para-r-1-743-em-2027-com-reajuste-de-752/"
+},
+{
+"f": "Metrópoles",
+"t": "Salário mínimo de R$ 1.743 em 2027: veja quais benefícios seguirão reajuste",
+"l": "https://www.metropoles.com/brasil/salario-minimo-de-r-1-743-em-2027-veja-quais-beneficios-seguirao-reajuste"
 }
 ]
 },
