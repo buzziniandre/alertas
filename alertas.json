@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 22:52",
+"atualizado": "17/12 22:54",
 "alertas": [
 {
 "id": 1425,
@@ -5290,93 +5290,6 @@
 "hora": "15/12 22:59",
 "p": 1797386386,
 "outros": []
-},
-{
-"id": 1106,
-"nota": 8,
-"fonte": "G1",
-"titulo": "STF conclui julgamento sobre a implementação da escala 5x2; transição para a nova jornada de trabalho começa nesta quarta",
-"link": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
-"sub": "Manchete atualizada (antes: “STF forma maioria para que implementação da escala 5x2 comece na quarta-feira”). STF forma maioria para manter início da escala 5x2 nesta quarta-feira (16) O Supremo Tribunal Federal (STF) concluiu o julgamento de quatro ações que questionavam a regra de transição para o",
-"hora": "15/12 22:54",
-"p": 1797386066,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "STF conclui julgamento e, por maioria, mantém início da 5x2 nesta 4ª (16)",
-"l": "https://www.metropoles.com/colunas/manoela-alcantara/stf-placar-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira"
-},
-{
-"f": "Poder360",
-"t": "Leia as íntegras dos votos dos ministros do STF sobre o fim da 6 X 1",
-"l": "https://www.poder360.com.br/poder-integras/leia-as-integras-dos-votos-dos-ministros-do-stf-sobre-o-fim-da-6-x-1/"
-},
-{
-"f": "Folha",
-"t": "STF conclui julgamento e decide manter início da nova escala 5x2 nesta quarta-feira",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/stf-tem-cinco-votos-contra-adiamento-da-nova-escala-5x2-zanin-acompanha-relator.shtml"
-},
-{
-"f": "G1",
-"t": "Fim da escala 6x1 afeta quem trabalha de segunda a sexta; entenda",
-"l": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-trabalha-de-segunda-a-sexta.ghtml"
-},
-{
-"f": "G1",
-"t": "Fim da escala 6x1: veja como denunciar empresas que descumprem a nova jornada",
-"l": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-veja-como-denunciar.ghtml"
-},
-{
-"f": "G1",
-"t": "Escala 5x2 começa a valer nesta quarta; veja 12 perguntas e respostas sobre as novas regras",
-"l": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/escala-5x2-duvidas.ghtml"
-},
-{
-"f": "Valor",
-"t": "Na escala 5x2, que começa a valer nesta quarta, feriado conta como folga?",
-"l": "https://valor.globo.com/legislacao/noticia/2026/12/16/na-escala-5x2-que-comeca-a-valer-nesta-quarta-feriado-conta-como-folga.ghtml"
-},
-{
-"f": "G1",
-"t": "Escala 5x2: hora extra fica mais cara a partir desta quarta; calculadora do g1 mostra como fica",
-"l": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/hora-extra-calculadora-5x2.ghtml"
-},
-{
-"f": "UOL",
-"t": "Escala 5x2: conheça as regras que passam a valer hoje",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/16/escala-5x2-veja-regras-para-salario-folgas-e-plantoes.ghtm"
-},
-{
-"f": "PlatôBR",
-"t": "O ponto a ponto da decisão do STF que manteve o início da escala 5x2 nesta quarta",
-"l": "https://platobr.com.br/o-ponto-a-ponto-da-decisao-do-stf-que-manteve-o-inicio-da-escala-5x2-nesta-quarta"
-},
-{
-"f": "O Globo",
-"t": "Com transição acelerada e dúvidas nas empresas, escala 5x2 pode gerar novas ações na Justiça? Especialistas apontam riscos",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/com-transicao-acelerada-e-duvidas-nas-empresas-escala-5x2-pode-gerar-novas-acoes-na-justica-especialistas-apontam-riscos.ghtml"
-},
-{
-"f": "Folha",
-"t": "Escala 5x2 começa a valer nesta quarta-feira (16); veja o que muda para trabalhadores e empregadores",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-para-trabalhadores-e-empregadores-com-o-fim-da-escala-6x1.shtml"
-},
-{
-"f": "CNN Brasil",
-"t": "5x2 começa hoje com empresas sem tempo para adaptação e custos em alta",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/5x2-comeca-hoje-com-empresas-sem-tempo-para-adaptacao-e-custos-em-alta/"
-},
-{
-"f": "CNN Brasil",
-"t": "Escala 5x2 começa sob críticas de empresários e temor de alta de preços",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/escala-5x2-comeca-sob-criticas-de-empresarios-e-temor-de-alta-de-precos/"
-},
-{
-"f": "Metrópoles",
-"t": "Entenda o que muda com a escala 5x2, que passa a vigorar nesta 4ª (16/12)",
-"l": "https://www.metropoles.com/brasil/entenda-o-que-muda-com-a-escala-5x2-que-passa-a-vigorar-nesta-4a-16-12"
-}
-]
 }
 ]
 }
