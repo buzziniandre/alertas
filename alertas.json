@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 09:50",
+"atualizado": "18/12 09:56",
 "alertas": [
 {
 "id": 1450,
@@ -42,6 +42,11 @@
 "f": "SBT News",
 "t": "Salário mínimo será de R$ 1.743 a partir de janeiro, anuncia governo",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/salario-minimo-sera-de-r-1-743-a-partir-de-janeiro"
+},
+{
+"f": "Poder360",
+"t": "Salário mínimo em 2027 será de R$ 1.743; entenda o cálculo",
+"l": "https://www.poder360.com.br/poder-economia/salario-minimo-em-2027-sera-de-r-1-743-entenda-o-calculo/"
 }
 ]
 },
@@ -5087,17 +5092,6 @@
 "sub": "A reforma tributária terá um impacto de 0,4 ponto percentual na inflação em 2027, segundo mediana das projeções de instituições financeiras e consultorias entrevistadas pelo Banco Central (BC) no Questionário Pré-Copom (QPC). Divulgado nesta quarta-feira (16), o levantamento foi feito antes da últim",
 "hora": "16/12 09:59",
 "p": 1797425963,
-"outros": []
-},
-{
-"id": 1147,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "PP pressiona governo Lula a salvar o BRB e trata ajuda como contrapartida a apoio no Congresso",
-"link": "https://c-level.folha.uol.com.br/financas/2026/12/pp-pressiona-governo-lula-a-salvar-o-brb-e-trata-ajuda-como-contrapartida-a-apoio-no-congresso.shtml",
-"sub": "O PP tem pressionado o governo federal a ajudar a governadora do Distrito Federal , Celina Leão (PP), a encontrar uma saída para o BRB (Banco de Brasília ), alvo de um rombo sem precedentes devido a operações com o Banco Master , de Daniel Vorcaro. Leia mais (12/16/2026 - 09h42)",
-"hora": "16/12 09:42",
-"p": 1797424920,
 "outros": []
 }
 ]
