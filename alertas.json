@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 14:25",
+"atualizado": "18/12 14:34",
 "alertas": [
 {
 "id": 1482,
@@ -92,11 +92,6 @@
 "f": "Estadão",
 "t": "‘Sei o caráter desse homem’, diz Lula, ao defender indicação de Trabuco para a Fazenda",
 "l": "https://www.estadao.com.br/economia/lula-fala-sobre-a-indicacao-de-trabuco-para-a-fazenda/"
-},
-{
-"f": "O Globo",
-"t": "Lula defende 'banqueiro na Fazenda' e ajuste fiscal: 'Estou fazendo o que cada um deve fazer, nenhum de nós deve gastar mais do que ganha'",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/18/lula-defende-banqueiro-na-fazenda-e-ajuste-fiscal-estou-fazendo-o-que-cada-um-deve-fazer-nenhum-de-nos-deve-gastar-mais-do-que-ganha.ghtml"
 }
 ]
 },
@@ -147,6 +142,11 @@
 "f": "Veja",
 "t": "Lula diz que é preciso ‘arrumar as contas’ e que tem ‘obsessão’ em fazer a economia crescer",
 "l": "https://veja.abril.com.br/economia/lula-diz-que-e-preciso-arrumar-as-contas-e-que-tem-obsessao-em-fazer-a-economia-crescer/"
+},
+{
+"f": "O Globo",
+"t": "Lula defende 'banqueiro na Fazenda' e ajuste nas contas públicas: 'Nenhum de nós deve gastar mais do que ganha'",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/18/lula-defende-banqueiro-na-fazenda-e-ajuste-fiscal-estou-fazendo-o-que-cada-um-deve-fazer-nenhum-de-nos-deve-gastar-mais-do-que-ganha.ghtml"
 }
 ]
 },
@@ -5312,17 +5312,6 @@
 "l": "https://valor.globo.com/financas/noticia/2026/12/16/petroleo-recupera-parte-das-perdas-recentes-em-meio-a-tensoes-no-oriente-medio.ghtml"
 }
 ]
-},
-{
-"id": 1178,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Receita e comitê gestor ampliam prazo para pagar CBS e IBS em 2027",
-"link": "https://economia.uol.com.br/noticias/redacao/2026/12/16/receita-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-em-2027.ghtm",
-"sub": "A Receita Federal e Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) ampliaram os prazos de pagamento da Contribuição Social sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) no período de janeiro a outubro de 2027.",
-"hora": "16/12 14:29",
-"p": 1797442177,
-"outros": []
 }
 ]
 }
