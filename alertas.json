@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 18:15",
+"atualizado": "18/12 18:26",
 "alertas": [
 {
 "id": 1513,
@@ -5497,59 +5497,6 @@
 "f": "Valor",
 "t": "Senado aprova PL das big techs, que regula concorrência no setor",
 "l": "https://valor.globo.com/politica/noticia/2026/12/16/senado-aprova-texto-base-do-projeto-que-regulamenta-concorrencia-de-big-techs.ghtml"
-}
-]
-},
-{
-"id": 1202,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Cotado para ministério, deputado tenta acelerar votação de Marco da IA e contraria pedido de 70 entidades",
-"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/cotado-para-ministerio-deputado-tenta-acelerar-votacao-de-marco-da-ia-e-contraria-pedido-de-70-entidades.shtml",
-"sub": "Em meio às negociações para ocupar ministérios no Lula 4, o relator do Marco da Inteligência Artificial , deputado Aguinaldo Ribeiro (PP-PB), tenta acelerar a aprovação do texto na Câmara dos Deputados e se cacifar para uma eventual vaga ministerial. O projeto é uma bandeira do governo. Leia mais (1",
-"hora": "16/12 18:22",
-"p": 1797456120,
-"outros": []
-},
-{
-"id": 1203,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Senado aprova regulamentação econômica das big techs",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/16/senado-aprova-regulamentacao-economica-das-big-techs.ghtml",
-"sub": "O Senado aprovou nesta quarta-feira o texto-base que cria uma regulação concorrencial específica para as big techs no Brasil. Enviado pelo governo do presidente Luiz Inácio Lula da Silva em 2025, o texto impõe regras mais rígidas às grandes plataformas digitais para evitar abusos e proteger a compet",
-"hora": "16/12 18:18",
-"p": 1797455930,
-"outros": [
-{
-"f": "Folha",
-"t": "Senado aprova regulação concorrencial para big techs e amplia poderes do Cade",
-"l": "https://c-level.folha.uol.com.br/negocios/2026/12/senado-aprova-regulacao-concorrencial-para-big-techs-e-amplia-poderes-do-cade.shtml"
-},
-{
-"f": "Estadão",
-"t": "Senado aprova projeto que amplia poderes do Cade sobre big techs; texto vai à sanção",
-"l": "https://www.estadao.com.br/economia/senado-aprova-pl-de-mercados-digitais-que-amplia-poderes-do-cade-sobre-big-techs-texto-vai-a-sancao/"
-},
-{
-"f": "Estadão",
-"t": "Ciência não pode pagar preço das distorções, dizem entidades científicas após manobra de Alcolumbre",
-"l": "https://www.estadao.com.br/economia/ciencia-nao-pode-pagar-preco-das-distorcoes-dizem-entidades-cientificas-apos-manobra-de-alcolumbre/"
-},
-{
-"f": "Metrópoles",
-"t": "Congresso aprova projeto de Lula para conter poder de mercado das big techs",
-"l": "https://www.metropoles.com/brasil/congresso-aprova-projeto-de-lula-para-conter-poder-de-mercado-das-big-techs"
-},
-{
-"f": "O Globo",
-"t": "Empresas de tecnologia lamentam aprovação de lei de mercados digitais; organizações civis celebram",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/empresas-de-tecnologia-lamentam-aprovacao-de-lei-de-mercados-digitais-organizacoes-civis-celebram.ghtml"
-},
-{
-"f": "SBT News",
-"t": "Senado aprova PL que regula concorrência das big techs",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/senado-aprova-pl-que-regula-concorrencia-das-big-techs"
 }
 ]
 }
