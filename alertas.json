@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 16:41",
+"atualizado": "18/12 16:52",
 "alertas": [
+{
+"id": 1501,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Caixa concederá linha de crédito de R$ 3 bilhões ao BRB",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/caixa-concedera-linha-de-credito-de-r-3-bilhoes-ao-brb/",
+"sub": "Caixa concederá linha de crédito de R$ 3 bilhões ao BRB, detalhando operação de salvamento.",
+"hora": "18/12 16:52",
+"p": 1797623544,
+"outros": []
+},
 {
 "id": 1500,
 "nota": 7,
