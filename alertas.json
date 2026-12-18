@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 10:30",
+"atualizado": "18/12 10:33",
 "alertas": [
 {
 "id": 1452,
@@ -5031,23 +5031,6 @@
 "hora": "16/12 10:35",
 "p": 1797428144,
 "outros": []
-},
-{
-"id": 1154,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Governo sanciona PL que taxa big techs e eleva impostos sobre bancos",
-"link": "https://www.metropoles.com/brasil/ajuste-fiscal-governo-sanciona-taxa-bigtechs-imposto-bancos",
-"sub": "Manchete atualizada (antes: “Governo sanciona PL do ajuste fiscal que taxa big techs”). Texto de nova lei impõe nova taxa sobre big techs, investimentos e aumenta contribuição social dos bancos",
-"hora": "16/12 10:32",
-"p": 1797427924,
-"outros": [
-{
-"f": "Veja",
-"t": "Governo sanciona lei que cria imposto sobre plataformas digitais e aumenta oneração dos bancos",
-"l": "https://veja.abril.com.br/economia/governo-sanciona-lei-que-cria-imposto-sobre-plataformas-digitais-e-aumenta-oneracao-dos-bancos/"
-}
-]
 }
 ]
 }
