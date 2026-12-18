@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 17:01",
+"atualizado": "18/12 17:03",
 "alertas": [
+{
+"id": 1506,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "GDF criará estatal para assumir ativos do Master em poder do BRB",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/gdf-criara-estatal-para-assumir-ativos-do-master-em-poder-do-brb/",
+"sub": "GDF criará estatal para assumir ativos do Banco Master em poder do BRB.",
+"hora": "18/12 17:03",
+"p": 1797624222,
+"outros": []
+},
 {
 "id": 1505,
 "nota": 8,
