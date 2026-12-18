@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 14:47",
+"atualizado": "18/12 14:49",
 "alertas": [
 {
 "id": 1485,
@@ -21,7 +21,13 @@
 "sub": "O Tesouro Nacional estabeleceu em R$ 10,9 trilhões e R$ 11,5 trilhões o piso e o teto da Dívida Pública Federal (DPF) para 2027, respectivamente. Os números fazem parte do Plano Anual de Financiamento (PAF), divulgado nesta sexta-feira. Matéria exclusiva para assinantes. Para ter acesso completo, ac",
 "hora": "18/12 14:41",
 "p": 1797615714,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Tesouro prevê dívida em até R$ 11,5 tri e quer reduzir peso da Selic",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/18/tesouro-preve-divida-em-ate-r-115-tri-e-quer-reduzir-peso-da-selic.ghtm"
+}
+]
 },
 {
 "id": 1482,
@@ -5301,17 +5307,6 @@
 "l": "https://g1.globo.com/politica/noticia/2026/12/16/senado-vota-nesta-quarta-regulamentacao-economica-das-big-techs-sem-moderacao-de-conteudo.ghtml"
 }
 ]
-},
-{
-"id": 1181,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Lula vai confirmar permanência de Padilha na Saúde em evento nesta quinta",
-"link": "https://www.metropoles.com/brasil/lula-vai-confirmar-permanencia-de-padilha-na-saude-em-evento-nesta-quinta",
-"sub": "Presidente deve aproveitar cerimônia no Palácio do Planalto para oficializar a permanência do ministro no quarto mandato",
-"hora": "16/12 14:47",
-"p": 1797443276,
-"outros": []
 }
 ]
 }
