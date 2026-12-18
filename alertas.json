@@ -1,6 +1,23 @@
 {
-"atualizado": "17/12 21:27",
+"atualizado": "17/12 21:45",
 "alertas": [
+{
+"id": 1386,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Supremo tem 7 votos para barrar pautas-bomba",
+"link": "https://valor.globo.com/politica/noticia/2026/12/17/stf-tem-6-a-0-para-aprovar-proposta-contra-pautas-bomba.ghtml",
+"sub": "Manchete atualizada (antes: “STF tem 6 a 0 para aprovar proposta contra ‘pautas-bomba’”). O Supremo Tribunal Federal (STF) já registra placar de 7 a 0 pela aprovação da proposta do ministro Gilmar Mendes para barrar as chamadas “pautas-bomba”, iniciativas que criam ou aumentam gastos sem indicação d",
+"hora": "17/12 21:45",
+"p": 1797554732,
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "STF tem 7 votos a favor de medida contra \"pautas-bomba\" no Congresso",
+"l": "https://www.cnnbrasil.com.br/politica/stf-pautas-bomba-no-congresso/"
+}
+]
+},
 {
 "id": 1420,
 "nota": 8,
@@ -1345,23 +1362,6 @@
 "f": "CBN",
 "t": "OMC aprova pedido do Brasil para julgar tarifaço de Donald Trump",
 "l": "https://cbn.globo.com/economia/noticia/2026/12/17/omc-aprova-pedido-do-brasil-para-julgar-tarifaco-de-trump.ghtml"
-}
-]
-},
-{
-"id": 1386,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "STF tem 6 a 0 para aprovar proposta contra ‘pautas-bomba’",
-"link": "https://valor.globo.com/politica/noticia/2026/12/17/stf-tem-6-a-0-para-aprovar-proposta-contra-pautas-bomba.ghtml",
-"sub": "O Supremo Tribunal Federal (STF) já tem 6 votos a 0 a favor da proposta do ministro Gilmar Mendes para barrar as chamadas “pautas-bomba”, iniciativas que criam ou aumentam gastos sem indicação de custeio ou que resultam em renúncia de receita. A análise é feita virtualmente. O julgamento ainda pode",
-"hora": "17/12 13:26",
-"p": 1797524764,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "STF tem 7 votos a favor de medida contra \"pautas-bomba\" no Congresso",
-"l": "https://www.cnnbrasil.com.br/politica/stf-pautas-bomba-no-congresso/"
 }
 ]
 },
