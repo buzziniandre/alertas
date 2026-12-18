@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 11:31",
+"atualizado": "18/12 11:33",
 "alertas": [
+{
+"id": 1457,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Dívida pública pode chegar a 109,7% do PIB em 2037, diz IFI",
+"link": "https://www.poder360.com.br/poder-economia/divida-publica-pode-chegar-a-1097-do-pib-em-2037-diz-ifi/",
+"sub": "Instituição projeta alta do endividamento de 26,9 pontos percentuais em 11 anos, apesar da melhora no resultado primário",
+"hora": "18/12 11:30",
+"p": 1797604235,
+"outros": []
+},
 {
 "id": 1456,
 "nota": 8,
@@ -72,6 +83,11 @@
 "f": "Folha",
 "t": "Arrecadação federal cresce 6,8% em novembro e bate recorde para o mês, diz Receita",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/arrecadacao-federal-cresce-68-em-novembro-e-bate-recorde-para-o-mes-diz-receita.shtml"
+},
+{
+"f": "Valor",
+"t": "Arrecadação federal total soma R$ 253,92 bi em novembro, recorde para o mês na série histórica",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/18/arrecadacao-federal-total-soma-r-25392-bilhoes-em-novembro.ghtml"
 }
 ]
 },
