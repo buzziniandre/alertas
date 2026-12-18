@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 00:08",
+"atualizado": "18/12 00:30",
 "alertas": [
+{
+"id": 1429,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Alcolumbre descarta votação este ano do fim da reeleição e de mudanças nas indicações para agências reguladoras",
+"link": "https://g1.globo.com/politica/noticia/2026/12/18/alcolumbre-descarta-votacao-este-ano-do-fim-da-reeleicao-e-de-mudancas-nas-indicacoes-para-agencias-reguladoras.ghtml",
+"sub": "Presidente do Senado, Davi Alcolumbre (União-AP). Waldemir Barreto/Agência Senado O presidente do Senado, Davi Alcolumbre (União-AP), descartou nesta quinta-feira (17) a votação ainda este ano de dois projetos que estavam sendo negociados pelos senadores. A primeira proposta muda a Constituição Fede",
+"hora": "18/12 00:23",
+"p": 1797564186,
+"outros": []
+},
 {
 "id": 1427,
 "nota": 7,
@@ -42,6 +53,16 @@
 "f": "CNN Brasil",
 "t": "Orçamento de 2027 prevê R$ 826 bi em juros e recorde em emendas",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/orcamento-de-2027-preve-r-826-bi-em-juros-e-recorde-em-emendas/"
+},
+{
+"f": "PlatôBR",
+"t": "Congresso aprova Orçamento de 2027 com recorde de emendas parlamentares",
+"l": "https://platobr.com.br/congresso-aprova-orcamento-de-2027-com-recorde-de-emendas-parlamentares"
+},
+{
+"f": "Valor",
+"t": "Congresso aprova Orçamento com recorde de R$ 68,7 bilhões em emendas parlamentares",
+"l": "https://valor.globo.com/politica/noticia/2026/12/18/congresso-aprova-oramento-com-recorde-de-r-687-bilhes-em-emendas-parlamentares.ghtml"
 }
 ]
 },
@@ -236,6 +257,21 @@
 "f": "O Globo",
 "t": "Socorro ao BRB: o que está acertado e o que ainda precisa ser definido no acordo com o governo federal",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/18/socorro-ao-brb-o-que-esta-acertado-e-o-que-ainda-precisa-ser-definido-no-acordo-com-o-governo-federal.ghtml"
+},
+{
+"f": "PlatôBR",
+"t": "Do encontro com Janja ao socorro ao BRB: os passos de Celina para ter paz com Lula",
+"l": "https://platobr.com.br/do-encontro-com-janja-ao-socorro-ao-brb-os-passos-de-celina-para-ter-paz-com-lula"
+},
+{
+"f": "PlatôBR",
+"t": "As duas medidas que Celina pretende aprovar na CLDF após acordo sobre o BRB",
+"l": "https://platobr.com.br/as-duas-medidas-que-celina-pretende-aprovar-na-cldf-apos-acordo-sobre-o-brb"
+},
+{
+"f": "O Globo",
+"t": "PF prende empresário apontado como intermediário de Ibaneis em negócios com Vorcaro",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/18/pf-prende-empresario-leonardo-valverde-ibaneis.ghtml"
 }
 ]
 },
