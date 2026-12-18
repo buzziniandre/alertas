@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 19:53",
+"atualizado": "18/12 20:17",
 "alertas": [
 {
 "id": 1517,
@@ -5265,80 +5265,6 @@
 "hora": "16/12 20:12",
 "p": 1797462770,
 "outros": []
-},
-{
-"id": 1217,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Camex prorroga por mais dois meses imposto de 12% de exportação para petróleo",
-"link": "https://g1.globo.com/economia/noticia/2026/12/16/camex-prorroga-por-mais-dois-meses-imposto-de-12percent-de-exportacao-para-petroleo.ghtml",
-"sub": "A Câmara de Comércio Exterior (Camex) prorrogou, por mais dois meses, a cobrança do imposto de 12% sobre a exportação de óleos brutos de petróleo ou de minerais betuminosos. 🔎O Comitê-Executivo de Gestão (Gecex) é o órgão da Câmara de Comércio Exterior (Camex) responsável por decisões sobre medidas",
-"hora": "16/12 20:12",
-"p": 1797462746,
-"outros": [
-{
-"f": "Poder360",
-"t": "Governo prorroga por 2 meses imposto sobre exportação de petróleo",
-"l": "https://www.poder360.com.br/poder-economia/governo-prorroga-por-2-meses-imposto-sobre-exportacao-de-petroleo/"
-},
-{
-"f": "UOL",
-"t": "Governo prorroga por mais 2 meses imposto de exportação sobre o petróleo",
-"l": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/16/camex-prorroga-por-mais-2-meses-imposto-de-exportacao-sobre-o-petroleo.htm"
-},
-{
-"f": "CNN Brasil",
-"t": "Governo prorroga por dois meses imposto sobre exportação de petróleo",
-"l": "https://www.cnnbrasil.com.br/infra/governo-prorroga-por-dois-meses-imposto-sobre-exportacao-de-petroleo/"
-},
-{
-"f": "O Globo",
-"t": "Governo mantém imposto de 12% sobre exportação de petróleo por até 60 dias",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/governo-mantem-imposto-de-12percent-sobre-exportacao-de-petroleo-por-ate-60-dias.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Governo mantém imposto de 12% sobre exportação de petróleo por mais 60 dias",
-"l": "https://www.metropoles.com/mundo/governo-mantem-imposto-de-12-sobre-exportacao-de-petroleo-por-mais-60-dias"
-}
-]
-},
-{
-"id": 1216,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Relator apresenta novo texto de projeto que regulamenta IA e prevê linha de crédito e criação de Conselho para setor",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/16/relator-apresenta-novo-texto-de-projeto-que-regulamenta-ia-e-preve-linha-de-credito-e-criacao-de-conselho-para-setor.ghtml",
-"sub": "O deputado Aguinaldo Ribeiro (PP-PB), relator do projeto de lei que regulamenta o uso de Inteligência Artificial (IA) apresentou uma nova versão do texto nesta quarta-feira. Entre as mudanças feitas em relação ao texto aprovado pelo Senado estão a criação de linha de crédito para financiar o setor e",
-"hora": "16/12 20:07",
-"p": 1797462423,
-"outros": [
-{
-"f": "Estadão",
-"t": "Relator do projeto de IA cria conselho nacional, letra de crédito e amplia multas a infratores",
-"l": "https://www.estadao.com.br/politica/relator-do-projeto-de-ia-cria-conselho-nacional-letra-de-credito-e-amplia-multas-a-infratores/"
-},
-{
-"f": "Poder360",
-"t": "Parecer do marco da IA mantém pagamento por direitos autorais",
-"l": "https://www.poder360.com.br/poder-congresso/parecer-do-marco-da-ia-mantem-pagamento-por-direitos-autorais/"
-},
-{
-"f": "Poder360",
-"t": "Leia a íntegra do PL que regulamenta a IA",
-"l": "https://www.poder360.com.br/poder-integras/leia-a-integra-do-pl-que-regulamenta-a-ia/"
-},
-{
-"f": "Valor",
-"t": "Relator de projeto que regulamenta IA protocola parecer",
-"l": "https://valor.globo.com/politica/noticia/2026/12/16/relator-de-projeto-que-regulamenta-ia-protocola-parecer.ghtml"
-},
-{
-"f": "Folha",
-"t": "Relator de Marco Legal da IA na Câmara mantém remuneração por uso de conteúdo jornalístico e autoral",
-"l": "https://c-level.folha.uol.com.br/ia/2026/12/relator-de-marco-legal-da-ia-na-camara-mantem-remuneracao-por-uso-de-conteudo-jornalistico-e-autoral.shtml"
-}
-]
 }
 ]
 }
