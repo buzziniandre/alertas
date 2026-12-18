@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 05:04",
+"atualizado": "18/12 05:08",
 "alertas": [
+{
+"id": 1440,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Banco Central piora projeções e espera cumprir meta apenas em 2028",
+"link": "https://valor.globo.com/financas/noticia/2026/12/18/banco-central-piora-projecoes-e-espera-cumprir-meta-apenas-em-2028.ghtml",
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "18/12 05:00",
+"p": 1797580801,
+"outros": []
+},
 {
 "id": 1434,
 "nota": 7,
@@ -8,6 +19,61 @@
 "titulo": "MEI terá teto de R$ 110 mil em 2027; prazo para adesão termina em janeiro",
 "link": "https://sbtnews.sbt.com.br/noticia/economia/mei-tera-teto-de-r-110-mil-em-2027-prazo-para-adesao-termina-em-janeiro",
 "sub": "Novo limite de faturamento permite retorno de empreendedores desenquadrados; pagamento do DAS referente a dezembro vence no dia 20",
+"hora": "18/12 05:00",
+"p": 1797580800,
+"outros": []
+},
+{
+"id": 1435,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Lula escolhe Rosa, do Mdic, para a Defesa",
+"link": "https://valor.globo.com/impresso/noticia/2026/12/18/lula-escolhe-rosa-do-mdic-para-a-defesa.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva anunciou que o ministro do Desenvolvimento, Indústria, Comércio e Serviços (Mdic), Márcio Elias Rosa, assumirá o Ministério da Defesa em seu 4º mandato. Também foi confirmada a permanência de Alexandre Padilha no Ministério da Saúde. O atual ministro da Defesa,",
+"hora": "18/12 05:00",
+"p": 1797580800,
+"outros": []
+},
+{
+"id": 1436,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "BC corta pela metade previsão de alta do PIB para 2027",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/18/bc-corta-pela-metade-previsao-de-alta-do-pib-para-2027.ghtml",
+"sub": "O Banco Central (BC) revisou para baixo a projeção de crescimento do Produto Interno Bruto (PIB) em 2027, de 1,4% para 0,7%, segundo o Relatório de Política Monetária (RPM) do quarto trimestre, divulgado nesta quinta-feira (17). Para 2026, o BC reduziu a estimativa de expansão de 1,8% para 1,7%. As",
+"hora": "18/12 05:00",
+"p": 1797580800,
+"outros": []
+},
+{
+"id": 1437,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "BC traça cenário indigesto para 2027, com mais inflação e menos PIB",
+"link": "https://valor.globo.com/opiniao/coluna/bc-traca-cenario-indigesto-para-2027-com-mais-inflacao-e-menos-pib.ghtml",
+"sub": "Arthur Menescal/Bloomberg No Relatório de Política Monetária divulgado ontem, o Banco Central (BC) traça um cenário indigesto para o ano que vem, com mais inflação, menos crescimento e muitas incertezas. Na comparação com as projeções feitas em setembro, as estimativas para o Índice Nacional de Preç",
+"hora": "18/12 05:00",
+"p": 1797580800,
+"outros": []
+},
+{
+"id": 1438,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "‘Nada está fora da mesa’ no ajuste fiscal, afirma Durigan",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/18/nada-esta-fora-da-mesa-no-ajuste-fiscal-afirma-durigan.ghtml",
+"sub": "De saída do Ministério da Fazenda, o ministro Dario Durigan disse nesta quinta-feira (17) que “nada está fora da mesa” nas discussões sobre o ajuste fiscal no próximo ano. Respondia a uma pergunta sobre o fato de o Palácio do Planalto haver divulgado que Previdência, os Benefícios de Prestação Conti",
+"hora": "18/12 05:00",
+"p": 1797580800,
+"outros": []
+},
+{
+"id": 1439,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Orçamento é aprovado com R$ 68,7 bi em emendas",
+"link": "https://valor.globo.com/impresso/noticia/2026/12/18/orcamento-e-aprovado-com-r-687-bi-em-emendas.ghtml",
+"sub": "O Congresso aprovou ontem, em sessão conjunta, o Orçamento de 2027 com um volume recorde de emendas parlamentares e previsão de superávit primário de R$ 108,5 bilhões. Os textos ainda vão à sanção presidencial. Em meio ao desafio do governo federal de estabilizar a dívida e reorganizar as contas púb",
 "hora": "18/12 05:00",
 "p": 1797580800,
 "outros": []
@@ -5198,50 +5264,6 @@
 "outros": []
 },
 {
-"id": 1126,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Trabuco conversa com Ceron e Bráulio Borges",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/16/trabuco-conversa-com-ceron-e-braulio-borges.ghtml",
-"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, mantém conversas com o atual secretário-executivo da pasta, Rogério Ceron, sobre sua permanência no cargo, disse uma fonte a par do assunto. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "16/12 05:00",
-"p": 1797408001,
-"outros": []
-},
-{
-"id": 1127,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Marcos Pereira deve recusar convite de Lula",
-"link": "https://valor.globo.com/politica/noticia/2026/12/16/marcos-pereira-deve-recusar-convite-de-lula.ghtml",
-"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "16/12 05:00",
-"p": 1797408001,
-"outros": []
-},
-{
-"id": 1128,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "PL do teto do Simples Nacional preocupa equipe econômica",
-"link": "https://valor.globo.com/politica/noticia/2026/12/16/pl-do-teto-do-simples-nacional-preocupa-equipe-economica.ghtml",
-"sub": "O relator do projeto que amplia o teto de faturamento do Simples Nacional, deputado Jorge Goetten (Republicanos-SC), articula para que a proposta seja votada ainda nesta semana, antes do início do recesso parlamentar. A tramitação, no entanto, enfrenta resistência da equipe econômica do governo, que",
-"hora": "16/12 05:00",
-"p": 1797408001,
-"outros": []
-},
-{
-"id": 1129,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "MDB negocia indicação de Marcelo Castro para liderança do governo",
-"link": "https://valor.globo.com/politica/noticia/2026/12/16/mdb-negocia-indicacao-de-marcelo-castro-para-lideranca-do-governo.ghtml",
-"sub": "O MDB e o presidente Luiz Inácio Lula da Silva (PT) estão negociando a indicação do senador Marcelo Castro (MDB-PI) para a liderança do governo no Congresso na próxima legislatura. O cargo, que ficará vago com a saída do senador Randolfe Rodrigues (PT-AP), que não foi reeleito em outubro, serviria c",
-"hora": "16/12 05:00",
-"p": 1797408001,
-"outros": []
-},
-{
 "id": 1130,
 "nota": 7,
 "fonte": "O Globo",
@@ -5250,17 +5272,6 @@
 "sub": "Pela explicação oficial, o presidente Lula preferiu adiar o anúncio dos novos ministros do quarto mandato para depois da viagem aos Estados Unidos para não atrapalhar as discussões do legislativo e ter a chance de conversar com auxiliares. Mas, nos bastidores, auxiliares do presidente dizem que o qu",
 "hora": "16/12 05:00",
 "p": 1797408001,
-"outros": []
-},
-{
-"id": 1125,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Proposta funde benefícios para melhorar gasto social",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/16/proposta-funde-beneficios-para-melhorar-gasto-social.ghtml",
-"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "16/12 05:00",
-"p": 1797408000,
 "outros": []
 }
 ]
