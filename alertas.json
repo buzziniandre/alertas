@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 04:06",
+"atualizado": "18/12 04:09",
 "alertas": [
 {
 "id": 1433,
@@ -5273,33 +5273,6 @@
 "hora": "16/12 04:30",
 "p": 1797406200,
 "outros": []
-},
-{
-"id": 1122,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Câmara tenta avançar hoje com aumento do Simples e regulamentação da IA",
-"link": "https://www.cnnbrasil.com.br/politica/camara-tenta-avancar-hoje-com-aumento-do-simples-e-regulamentacao-da-ia/",
-"sub": "Pauta de votações na Câmara com impacto fiscal e regulatório pode pressionar curva de juros e câmbio hoje.",
-"hora": "16/12 04:07",
-"p": 1797404871,
-"outros": [
-{
-"f": "Veja",
-"t": "Com Orçamento adiado, Câmara pode apreciar propostas polêmicas nesta quarta",
-"l": "https://veja.abril.com.br/politica/com-orcamento-adiado-camara-pode-apreciar-propostas-polemicas-nesta-quarta/"
-},
-{
-"f": "Poder360",
-"t": "Saiba quais ações estão na pauta do Congresso nesta 4ª feira",
-"l": "https://www.poder360.com.br/poder-congresso/saiba-quais-acoes-estao-na-pauta-do-congresso-nesta-4a-feira-8/"
-},
-{
-"f": "Poder360",
-"t": "Saiba quais ações estão na pauta do Congresso nesta 4ª feira",
-"l": "https://www.poder360.com.br/poder-congresso/saiba-quais-acoes-estao-na-pauta-do-congresso-nesta-4a/"
-}
-]
 }
 ]
 }
