@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 15:12",
+"atualizado": "18/12 15:17",
 "alertas": [
+{
+"id": 1490,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Lula escolhe Audo Faleiro, assessor de Celso Amorim, para chefiar Itamaraty",
+"link": "https://www.metropoles.com/brasil/lula-deve-anunciar-audo-faleiro-assessor-de-celso-amorim-como-chanceler",
+"sub": "Manchete atualizada (antes: “Lula deve anunciar Audo Faleiro, assessor de Celso Amorim, como chanceler”).",
+"hora": "18/12 15:17",
+"p": 1797617820,
+"outros": []
+},
 {
 "id": 1489,
 "nota": 8,
@@ -10,17 +21,6 @@
 "sub": "Valor terá destinação definida por congressistas, o que reduz a capacidade de investimento do Poder Executivo",
 "hora": "18/12 15:11",
 "p": 1797617476,
-"outros": []
-},
-{
-"id": 1488,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Lula escolhe Audo Faleiro, assessor de Celso Amorim, para chefiar Itamaraty",
-"link": "https://www.metropoles.com/brasil/lula-deve-anunciar-audo-faleiro-assessor-de-celso-amorim-como-chanceler",
-"sub": "Manchete atualizada (antes: “Lula deve anunciar Audo Faleiro, assessor de Celso Amorim, como chanceler”). Diplomata de carreira, o embaixador Faleiro é braço direito do assessor internacional de Lula, Celso Amorim",
-"hora": "18/12 15:09",
-"p": 1797617397,
 "outros": []
 },
 {
@@ -5325,17 +5325,6 @@
 "sub": "O ministro do Trabalho e Emprego, Luiz Marinho, afirmou nesta quarta-feira, 16, que ainda não foi convidado para seguir na pasta pelo presidente da República, Luiz Inácio Lula da Silva (PT).",
 "hora": "16/12 15:17",
 "p": 1797445020,
-"outros": []
-},
-{
-"id": 1184,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Por mais mulheres com Lula, PT prefere presidente do Podemos como ministra",
-"link": "https://www.metropoles.com/colunas/gustavo-zucchi/por-mais-mulheres-com-lula-pt-prefere-presidente-do-podemos-como-ministra",
-"sub": "Apesar de Podemos indicar nome de deputado federal, petistas têm preferência por Renata Abreu, para reforçar presença feminina com Lula",
-"hora": "16/12 15:14",
-"p": 1797444889,
 "outros": []
 },
 {
