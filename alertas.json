@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 06:10",
+"atualizado": "18/12 06:32",
 "alertas": [
 {
 "id": 1444,
@@ -239,6 +239,11 @@
 "f": "CNN Brasil",
 "t": "Análise: Congresso \"dá drible\" em plano Moretti e emendas não são reduzidas",
 "l": "https://www.cnnbrasil.com.br/politica/analise-congresso-da-drible-em-plano-moretti-e-emendas-nao-sao-reduzidas/"
+},
+{
+"f": "CBN",
+"t": "Congresso contorna ajuste fiscal e aprova valor recorde de emendas parlamentares no Orçamento de 2027",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/18/congresso-contorna-ajuste-fiscal-e-aprova-valor-recorde-de-emendas-parlamentares-no-orcamento-de-2027.ghtml"
 }
 ]
 },
@@ -5156,93 +5161,6 @@
 "f": "CNN Brasil",
 "t": "Equipe econômica projeta superávit efetivo de R$ 86 bilhões em 2027",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/equipe-economica-projeta-superavit-efetivo-de-r-86-bilhoes-em-2027/"
-}
-]
-},
-{
-"id": 1136,
-"nota": 8,
-"fonte": "CBN",
-"titulo": "Escala 5x2 começa a valer nesta quarta-feira (16) após decisão do STF",
-"link": "https://cbn.globo.com/politica/noticia/2026/12/16/escala-5x2-comeca-a-valer-nesta-quarta-feira-16-apos-decisao-do-stf.ghtml",
-"sub": "Com aval do Supremo Tribunal Federal, começa a vigorar nesta quarta-feira (16) no Brasil a escala de trabalho 5x2. No julgamento que terminou à meia-noite, o STF rejeitou os pedidos de adiamento do início da nova jornada, que extingue a escala 6x1. As entidades empresariais pediam mais tempo para se",
-"hora": "16/12 06:18",
-"p": 1797412694,
-"outros": [
-{
-"f": "G1",
-"t": "Lula celebra início da escala 5x2, que começa nesta quarta: 'Espero que empresários compreendam'",
-"l": "https://g1.globo.com/politica/noticia/2026/12/16/lula-celebra-inicio-da-escala-5x2-que-comeca-nesta-quarta-espero-que-empresarios-compreendam.ghtml"
-},
-{
-"f": "O Globo",
-"t": "De volta do G20, Lula comemora fim da escala 6x1 e faz apelo a empresários",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/de-volta-do-g20-lula-comemora-fim-da-escala-6x1-e-faz-apelo-a-empresarios.ghtml"
-},
-{
-"f": "UOL",
-"t": "Fim da 6x1: Lula pede que empresários compreendam que povo tem de descansar",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/lula-6x1.ghtm"
-},
-{
-"f": "UOL",
-"t": "Implementação imediata da escala 5x2 derrubará poder de compra, afirma CNI",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/16/cni-5x2.ghtm"
-},
-{
-"f": "Veja",
-"t": "De volta ao Brasil, Lula comemora fim da escala 6×1: ‘Que todos os empresários compreendam’",
-"l": "https://veja.abril.com.br/brasil/de-volta-ao-brasil-lula-comemora-fim-da-escala-6x1-que-todos-os-empresarios-compreendam/"
-},
-{
-"f": "Veja",
-"t": "Fim da escala 6×1 começa hoje: veja o que muda para os trabalhadores",
-"l": "https://veja.abril.com.br/brasil/fim-da-escala-6x1-comeca-hoje-veja-o-que-muda-para-os-trabalhadores/"
-},
-{
-"f": "Poder360",
-"t": "“Mulheres e homens precisam descansar mais”, diz Lula sobre a 5 X 2",
-"l": "https://www.poder360.com.br/poder-governo/mulheres-e-homens-precisam-descansar-mais-diz-lula-sobre-a-5-x-2/"
-},
-{
-"f": "CNN Brasil",
-"t": "Espero que empresários compreendam necessidade, diz Lula sobre 5x2",
-"l": "https://www.cnnbrasil.com.br/politica/espero-que-empresarios-compreendam-necessidade-diz-lula-sobre-5x2/"
-},
-{
-"f": "Poder360",
-"t": "Ministério do Trabalho lança site sobre o fim da 6 X 1",
-"l": "https://www.poder360.com.br/poder-economia/ministerio-do-trabalho-lanca-site-sobre-o-fim-da-6-x-1/"
-},
-{
-"f": "G1",
-"t": "Governo lança plataforma para orientar empresas e trabalhadores sobre transição da 6x1 para 5x2",
-"l": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/governo-lanca-plataforma-para-orientar-transicao-da-6x1-para-5x2.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Ministério do Trabalho lança site com orientações sobre o fim da escala 6x1",
-"l": "https://www.metropoles.com/brasil/ministerio-trabalho-lanca-site-orientacoes-sobre-fim-escala-6x1"
-},
-{
-"f": "Metrópoles",
-"t": "5x2: ministério do Trabalho diz que 46% dos acordos estão fora das regras",
-"l": "https://www.metropoles.com/brasil/5x2-ministerio-do-trabalho-diz-que-46-dos-acordos-estao-fora-das-regras"
-},
-{
-"f": "SBT News",
-"t": "Escala 5x2: o que fazer se a empresa não cumprir as novas regras?",
-"l": "https://sbtnews.sbt.com.br/noticia/economia/escala-5x2-o-que-fazer-se-a-empresa-nao-cumprir-as-novas-regras"
-},
-{
-"f": "Valor",
-"t": "Lula diz que início da escala 5x2 é 'nova era para a classe trabalhadora brasileira'",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/16/lula-diz-que-incio-da-escala-5x2-nova-era-para-a-classe-trabalhadora-brasileira.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Escala 5x2: quem continuar trabalhando 44 horas terá direito a duas horas extras por semana, diz ministério",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/escala-5x2-quem-continuar-trabalhando-44-horas-tera-direito-a-duas-horas-extras-por-semana-diz-ministerio.ghtml"
 }
 ]
 }
