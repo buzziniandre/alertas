@@ -1,6 +1,28 @@
 {
-"atualizado": "18/12 15:52",
+"atualizado": "18/12 16:02",
 "alertas": [
+{
+"id": 1493,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Tesouro quer reduzir fatia da dívida atrelada à Selic em 2027",
+"link": "https://www.poder360.com.br/poder-economia/tesouro-quer-reduzir-fatia-da-divida-atrelada-a-selic-em-2027/",
+"sub": "Secretário Daniel Cardoso Leal vê oportunidade com o vencimento de R$ 1,18 trilhão em títulos remunerados pela taxa básica de juros",
+"hora": "18/12 16:00",
+"p": 1797620429,
+"outros": []
+},
+{
+"id": 1492,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Audo Faleiro deve assumir o comando do Itamaraty no lugar de Mauro Vieira no novo mandato de Lula",
+"link": "https://g1.globo.com/politica/noticia/2026/12/18/audo-faleiro-deve-assumir-comando-do-itamaraty-no-lugar-de-mauro-vieira-no-novo-mandato-de-lula.ghtml",
+"sub": "Palácio do Itamaraty Reprodução/ Agência Brasília O assessor-chefe-adjunto da Assessoria Especial da Presidência, Audo Faleiro, deve assumir o Ministério das Relações Exteriores no próximo governo no lugar de Mauro Vieira. Ele foi o escolhido pelo presidente Luiz Inácio Lula da Silva (PT). O governo",
+"hora": "18/12 15:58",
+"p": 1797620338,
+"outros": []
+},
 {
 "id": 1491,
 "nota": 7,
@@ -10,7 +32,18 @@
 "sub": "Tesouro Nacional projeta alta de 10,1% a 16,2% do endividamento federal; estratégia prevê reduzir a participação de títulos atrelados à Selic",
 "hora": "18/12 15:49",
 "p": 1797619750,
-"outros": []
+"outros": [
+{
+"f": "CBN",
+"t": "Tesouro prevê dívida em até R$ 11,5 trilhões em 2027",
+"l": "https://cbn.globo.com/economia/noticia/2026/12/18/tesouro-preve-divida-em-ate-r-115-trilhoes-em-2027.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Dívida pública pode chegar a R$ 11,5 trilhões em 2027, diz Tesouro",
+"l": "https://www.metropoles.com/brasil/divida-publica-pode-chegar-a-r-115-trilhoes-em-2027-diz-tesouro"
+}
+]
 },
 {
 "id": 1490,
