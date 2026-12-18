@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 18:09",
+"atualizado": "18/12 18:13",
 "alertas": [
+{
+"id": 1513,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Audo terá mais capital político para negociar com os EUA",
+"link": "https://valor.globo.com/opiniao/assis-moreira/coluna/audo-tera-mais-capital-politico-para-negociar-com-os-eua.ghtml",
+"sub": "Ainda a ser confirmada oficialmente pelo presidente da República, a escolha do embaixador Audo Faleiros como o próximo ministro das Relações Exteriores representará um contraponto à nomeação do banqueiro Luiz Carlos Trabuco para o Ministério da Fazenda no governo Lula 4.0. Matéria exclusiva para ass",
+"hora": "18/12 18:09",
+"p": 1797628190,
+"outros": []
+},
 {
 "id": 1512,
 "nota": 7,
@@ -110,6 +121,11 @@
 "f": "UOL",
 "t": "Acordo para salvar BRB cria estatal no DF e prevê R$ 3 bi da Caixa",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/18/acordo-brb-homologado-stf.htm"
+},
+{
+"f": "SBT News",
+"t": "Acordo do BRB prevê restrições a reajustes e concursos no DF",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/acordo-do-brb-preve-restricoes-a-reajustes-e-concursos-no-df"
 }
 ]
 },
