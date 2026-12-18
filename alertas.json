@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 21:16",
+"atualizado": "17/12 21:25",
 "alertas": [
+{
+"id": 1420,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Simples Nacional pode anular esforço fiscal do governo, avaliam líderes",
+"link": "https://www.poder360.com.br/poder-congresso/simples-nacional-pode-anular-esforco-fiscal-do-governo-avaliam-lideres/",
+"sub": "Ministros demonstraram preocupação com proposta do PT de taxar rendimentos elevados em até 20% para compensar ampliação do regime tributário",
+"hora": "17/12 21:23",
+"p": 1797553389,
+"outros": []
+},
 {
 "id": 1419,
 "nota": 8,
