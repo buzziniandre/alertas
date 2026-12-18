@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 10:47",
+"atualizado": "18/12 10:51",
 "alertas": [
 {
 "id": 1452,
@@ -15,6 +15,11 @@
 "f": "O Globo",
 "t": "Brasil desembolsa mais de R$ 12 bilhões em 16 novos caças suecos",
 "l": "https://oglobo.globo.com/brasil/noticia/2026/12/18/brasil-desembolsa-mais-de-r-12-bilhoes-em-16-novos-cacas-suecos.ghtml"
+},
+{
+"f": "UOL",
+"t": "Brasil compra mais 16 caças Gripen da sueca Saab por 12,2 bilhões de reais",
+"l": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/18/brasil-compra-mais-16-cacas-gripen-da-sueca-saab-por-122-bilhoes-de-reais.htm"
 }
 ]
 },
@@ -1099,6 +1104,17 @@
 "outros": []
 },
 {
+"id": 1359,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Deputado diz que Lula poupou órgão do PT de corte no sistema S e aciona TCU",
+"link": "https://www.metropoles.com/colunas/ramiro-brites/deputado-diz-que-lula-poupou-orgao-do-pt-de-corte-no-sistema-s-e-aciona-tcu",
+"sub": "Receita Federal deve dobrar retenção de imposto pago por empresas ao Sistema S; Deputado diz que Sebrae, comandado por petista, será poupado",
+"hora": "17/12 16:40",
+"p": 1797536429,
+"outros": []
+},
+{
 "id": 1391,
 "nota": 7,
 "fonte": "Estadão",
@@ -1749,23 +1765,6 @@
 "hora": "17/12 14:42",
 "p": 1797529375,
 "outros": []
-},
-{
-"id": 1359,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Deputado aciona TCU e Fazenda após aumento de verba do Sistema S retida pela Receita",
-"link": "https://www.estadao.com.br/politica/coluna-do-estadao/deputado-aciona-tcu-e-fazenda-apos-aumento-de-verba-do-sistema-s-retida-pela-receita/",
-"sub": "Deputado aciona TCU e Fazenda contra aumento de verba do Sistema S retida pela Receita.",
-"hora": "17/12 14:42",
-"p": 1797529367,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Deputado diz que Lula poupou órgão do PT de corte no sistema S e aciona TCU",
-"l": "https://www.metropoles.com/colunas/ramiro-brites/deputado-diz-que-lula-poupou-orgao-do-pt-de-corte-no-sistema-s-e-aciona-tcu"
-}
-]
 },
 {
 "id": 1358,
