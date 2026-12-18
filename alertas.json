@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 09:23",
+"atualizado": "18/12 09:41",
 "alertas": [
 {
 "id": 1450,
@@ -10,7 +10,18 @@
 "sub": "Governo confirma salário mínimo de R$ 1.743 para 2027, impactando o piso de gastos obrigatórios da União e o fiscal.",
 "hora": "18/12 09:22",
 "p": 1797596577,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Salário mínimo será de R$ 1.743 em 2027, com reajuste de 7,52%",
+"l": "https://www.metropoles.com/brasil/salario-minimo-sera-de-r-r-1-743-em-2027-com-reajuste-de-752"
+},
+{
+"f": "Metrópoles",
+"t": "Salário mínimo será de R$ 1.743 em 2027, com reajuste de 7,52%, diz governo",
+"l": "https://www.metropoles.com/brasil/salario-minimo-sera-de-r-1-743-em-2027-com-reajuste-de-752"
+}
+]
 },
 {
 "id": 1449,
@@ -26,6 +37,11 @@
 "f": "G1",
 "t": "Salário mínimo de R$ 1.743 em 2027: veja o que muda no INSS, PIS/Pasep e outros benefícios",
 "l": "https://g1.globo.com/economia/noticia/2026/12/18/salario-minimo-de-r-1743-em-2027-veja-o-que-muda-no-inss-pispasep-e-outros-beneficios.ghtml"
+},
+{
+"f": "SBT News",
+"t": "Salário mínimo será de R$ 1.743 a partir de janeiro, anuncia governo",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/salario-minimo-sera-de-r-1-743-a-partir-de-janeiro"
 }
 ]
 },
@@ -5115,17 +5131,6 @@
 "sub": "O presidente Lula decidiu pagar para ver ao assumir o confronto com o presidente dos Estados Unidos, Donald Trump, durante a cúpula dos líderes do G20 em Miami. O brasileiro não assinou o documento final por avaliar que ele não representa a posição de todos os integrantes do grupo. Diplomatas admite",
 "hora": "16/12 09:37",
 "p": 1797424629,
-"outros": []
-},
-{
-"id": 1143,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Ministro da Fazenda Dario Durigan sai de férias na próxima sexta",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/durigan-sai-de-ferias-e-numero-2-assume-fazenda-ate-posse-de-trabuco.ghtm",
-"sub": "O ministro da Fazenda, Dario Durigan, trabalha até sexta-feira (18) depois entra de férias até 13 de janeiro de 2027.",
-"hora": "16/12 09:36",
-"p": 1797424602,
 "outros": []
 }
 ]
