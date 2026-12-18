@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 15:26",
+"atualizado": "18/12 15:52",
 "alertas": [
+{
+"id": 1491,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Dívida pública pode chegar a R$ 11,5 trilhões em 2027, estima Fazenda",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/divida-publica-pode-chegar-a-r-11-5-trilhoes-em-2027-estima-fazenda",
+"sub": "Tesouro Nacional projeta alta de 10,1% a 16,2% do endividamento federal; estratégia prevê reduzir a participação de títulos atrelados à Selic",
+"hora": "18/12 15:49",
+"p": 1797619750,
+"outros": []
+},
 {
 "id": 1490,
 "nota": 8,
@@ -43,7 +54,13 @@
 "sub": "epois de semanas de especulações e uma usina de rumores dentro do Itamaraty, o presidente finalmente decidiu o futuro do Itamaraty: o embaixador Audo Faleiro será ministro das Relações Exteriores no ...",
 "hora": "18/12 14:52",
 "p": 1797616360,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Lula escolhe Audo Faleiro para chefiar Itamaraty",
+"l": "https://www.cnnbrasil.com.br/blogs/isabel-mega/politica/lula-escolhe-audo-faleiro-para-chefiar-itamaraty/"
+}
+]
 },
 {
 "id": 1484,
@@ -151,6 +168,11 @@
 "f": "Folha",
 "t": "STF decide não adiar início da reforma tributária",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/stf-decide-nao-adiar-inicio-da-reforma-tributaria.shtml"
+},
+{
+"f": "O Globo",
+"t": "STF mantém Reforma Tributária em janeiro e rejeita adiamento pedido por empresas",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/18/stf-mantem-reforma-tributaria-em-janeiro-e-rejeita-adiamento-pedido-por-empresas.ghtml"
 }
 ]
 },
@@ -244,6 +266,11 @@
 "f": "CNN Brasil",
 "t": "Ao lado de Trabuco, Lula diz que ajuste é para não \"gastar mais do que tem\"",
 "l": "https://www.cnnbrasil.com.br/politica/ao-lado-de-trabuco-lula-diz-que-ajuste-e-para-nao-gastar-mais-do-que-tem/"
+},
+{
+"f": "CBN",
+"t": "Lula defende cortes e diz que governo não pode gastar mais do que arrecada",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/18/lula-defende-cortes-e-diz-que-governo-nao-pode-gastar-mais-do-que-arrecada.ghtml"
 }
 ]
 },
