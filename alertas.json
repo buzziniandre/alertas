@@ -1,6 +1,39 @@
 {
-"atualizado": "18/12 12:06",
+"atualizado": "18/12 12:20",
 "alertas": [
+{
+"id": 1463,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula tenta isolar Tarcísio ao montar equipe ministerial",
+"link": "https://www.cnnbrasil.com.br/politica/lula-tenta-isolar-tarcisio-ao-montar-equipe-ministerial/",
+"sub": "Montagem do ministério avança com estratégia de isolar oposições e definir nomes-chave da Esplanada.",
+"hora": "18/12 12:19",
+"p": 1797607194,
+"outros": []
+},
+{
+"id": 1462,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Lula revê plano para o Itamaraty e Audo Faleiro ganha força na disputa",
+"link": "https://www.poder360.com.br/poder-governo/lula-reve-plano-para-o-itamaraty-e-audo-faleiro-ganha-forca-na-disputa/",
+"sub": "Embaixador cotado é próximo do presidente e visto como capaz de conduzir as reformas que causam queixas no ministério",
+"hora": "18/12 12:17",
+"p": 1797607063,
+"outros": []
+},
+{
+"id": 1461,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Douglas Ruas é diplomado governador eleito do RJ após STF rejeitar ação sobre 2ª turno",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/douglas-ruas-e-diplomado-governador-eleito-do-rj-apos-stf-rejeitar-acao-sobre-2a-turno.shtml",
+"sub": "O presidente da Alerj (Assembleia Legislativa do Rio de Janeiro ), Douglas Ruas , foi diplomado nesta sexta-feira (18) como governador eleito do estado. A cerimônia ocorre três dias depois do STF (Supremo Tribunal Federal) rejeitar a ação do PSD que pedia a realização de um segundo turno entre o dep",
+"hora": "18/12 12:16",
+"p": 1797606960,
+"outros": []
+},
 {
 "id": 1460,
 "nota": 7,
@@ -137,6 +170,11 @@
 "f": "SBT News",
 "t": "Arrecadação federal bate recorde em novembro e chega a R$ 2,9 tri no ano",
 "l": "https://sbtnews.sbt.com.br/noticia/economia/arrecadacao-federal-bate-recorde-em-novembro-e-chega-a-r-2-9-tri-no-ano"
+},
+{
+"f": "Valor",
+"t": "De janeiro a novembro, arrecadação é de R$ 7,397 bi com dividendos do IRRF, diz Receita",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/18/de-janeiro-a-novembro-arrecadacao-e-de-r-7397-bi-com-dividendos-do-irrf-diz-receita.ghtml"
 }
 ]
 },
