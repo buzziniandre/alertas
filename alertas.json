@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 16:54",
+"atualizado": "18/12 16:59",
 "alertas": [
+{
+"id": 1503,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Tesouro Nacional projeta necessidade líquida de financiamento de cerca de R$ 2,171 trilhões em 2027",
+"link": "https://valor.globo.com/financas/noticia/2026/12/18/tesouro-nacional-projeta-necessidade-lquida-de-financiamento-de-cerca-de-r-2171-trilhes-em-2027.ghtml",
+"sub": "O Tesouro Nacional informou nesta sexta-feira (18) que o governo federal terá necessidade líquida de financiamento de R$ 2,171 trilhões em 2027. O resultado é o saldo dos vencimentos da Dívida Pública Federal (R$ 2,206 trilhões), mais honra de garantia (R$ 2 bilhões) mais despesas orçamentárias, exc",
+"hora": "18/12 16:54",
+"p": 1797623651,
+"outros": []
+},
 {
 "id": 1501,
 "nota": 7,
