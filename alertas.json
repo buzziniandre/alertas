@@ -1,6 +1,28 @@
 {
-"atualizado": "18/12 16:25",
+"atualizado": "18/12 16:29",
 "alertas": [
+{
+"id": 1498,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Ministra do STM entra no radar de Lula para a vaga no Supremo",
+"link": "https://www.cnnbrasil.com.br/blogs/luisa-martins/politica/ministra-do-stm-entra-no-radar-de-lula-para-a-vaga-no-supremo/",
+"sub": "Indicação para vaga no STF movimenta expectativas sobre futuras decisões de impacto fiscal e econômico na Corte.",
+"hora": "18/12 16:29",
+"p": 1797622167,
+"outros": []
+},
+{
+"id": 1497,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Fim da reeleição fica para 2027 por divergências, diz Alcolumbre",
+"link": "https://www.poder360.com.br/poder-congresso/fim-da-reeleicao-fica-para-2027-por-divergencias-diz-alcolumbre/",
+"sub": "Presidente do Senado cita divergências sobre a duração dos mandatos e a unificação das eleições; proposta também divide deputados",
+"hora": "18/12 16:27",
+"p": 1797622051,
+"outros": []
+},
 {
 "id": 1496,
 "nota": 7,
