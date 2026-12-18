@@ -1,6 +1,17 @@
 {
-"atualizado": "17/12 22:30",
+"atualizado": "17/12 22:36",
 "alertas": [
+{
+"id": 1424,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "LDO: Congresso blinda fundo partidário, garante emendas para derrotados e flexibiliza ajuste fiscal",
+"link": "https://www.estadao.com.br/economia/ldo-congresso-blinda-fundo-partidario-garante-emendas-para-derrotados-e-flexibiliza-ajuste-fiscal/",
+"sub": "Congresso flexibiliza gatilhos do ajuste fiscal na LDO, aumentando risco de descontrole das contas públicas em 2027.",
+"hora": "17/12 22:35",
+"p": 1797557725,
+"outros": []
+},
 {
 "id": 1423,
 "nota": 8,
