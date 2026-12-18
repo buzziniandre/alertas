@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 17:44",
+"atualizado": "18/12 17:53",
 "alertas": [
 {
 "id": 1512,
@@ -150,7 +150,13 @@
 "sub": "GDF criará estatal para assumir ativos do Banco Master em poder do BRB.",
 "hora": "18/12 17:03",
 "p": 1797624222,
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "DF terá estatal para assumir ativos do BRB ligados ao Master",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/df-tera-estatal-para-assumir-ativos-do-brb-ligados-ao-master"
+}
+]
 },
 {
 "id": 1505,
@@ -5552,17 +5558,6 @@
 "sub": "Mesmo sem definição oficial, cotados para a Esplanada procuram atuais ministros para conhecer o funcionamento das pastas que poderão assumir",
 "hora": "16/12 17:54",
 "p": 1797454455,
-"outros": []
-},
-{
-"id": 1198,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Cashback da CBS em contas terá limite de R$ 37 por documento fiscal",
-"link": "https://economia.uol.com.br/noticias/redacao/2026/12/16/cashback-em-contas-tera-limite-de-r-37-por-documento-fiscal.ghtm",
-"sub": "O cashback da CBS (Contribuição sobre Bens e Serviços) terá limite de R$ 37 por documento fiscal nas contas de serviços essenciais emitidas a partir de 1º de janeiro de 2027.",
-"hora": "16/12 17:51",
-"p": 1797454294,
 "outros": []
 }
 ]
