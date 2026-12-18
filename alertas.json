@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 03:58",
+"atualizado": "18/12 04:06",
 "alertas": [
 {
 "id": 1433,
@@ -327,6 +327,11 @@
 "f": "O Globo",
 "t": "PF prende empresário apontado como intermediário de Ibaneis em negócios com Vorcaro",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/18/pf-prende-empresario-leonardo-valverde-ibaneis.ghtml"
+},
+{
+"f": "Folha",
+"t": "Filho do presidente da Caixa negociou contrato com Vorcaro meses antes de Master tentar operação com banco público",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/filho-do-presidente-da-caixa-negociou-contrato-com-vorcaro-meses-antes-de-master-tentar-operacao-com-banco-publico.shtml"
 }
 ]
 },
@@ -5295,34 +5300,6 @@
 "l": "https://www.poder360.com.br/poder-congresso/saiba-quais-acoes-estao-na-pauta-do-congresso-nesta-4a/"
 }
 ]
-},
-{
-"id": 1120,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "FGTS: governo avalia terceira rodada de saldo retido no saque-aniversário, diz ministro do Trabalho",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/16/fgts-governo-avalia-terceira-rodada-de-saldo-retido-no-saque-aniversario-diz-ministro-do-trabalho.ghtml",
-"sub": "O ministro do Trabalho e Emprego, Luiz Marinho, pretende propor ao presidente Lula uma terceira rodada de saque do FGTS para quem aderiu ao saque-aniversário, foi demitido e ficou com o saldo retido na conta. Ele disse que vai levantar no início do ano o volume de recursos e o número de trabalhadore",
-"hora": "16/12 04:00",
-"p": 1797404400,
-"outros": [
-{
-"f": "Poder360",
-"t": "Marinho avalia propor 3ª liberação de saldo retido do FGTS",
-"l": "https://www.poder360.com.br/poder-governo/marinho-avalia-propor-3a-liberacao-de-saldo-retido-do-fgts/"
-}
-]
-},
-{
-"id": 1121,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Embraer ganha aliados nos EUA: aéreas americanas reforçam pressão contra tarifaço de Trump",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/16/embraer-ganha-aliados-nos-eua-aereas-americanas-reforcam-pressao-contra-tarifaco-de-trump.ghtml",
-"sub": "Empresas aéreas dos Estados Unidos e associações privadas do setor entraram na pressão junto ao governo Donald Trump para barrar a tarifa de 10% sobre aviões da Embraer proposta pelo Escritório do Representante Comercial dos Estados Unidos (USTR). As companhias aéreas domésticas americanas, duas ass",
-"hora": "16/12 04:00",
-"p": 1797404400,
-"outros": []
 }
 ]
 }
