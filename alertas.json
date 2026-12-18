@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 05:59",
+"atualizado": "18/12 06:03",
 "alertas": [
+{
+"id": 1444,
+"nota": 8,
+"fonte": "Veja",
+"titulo": "Supersalários entram na mira do governo Lula, que planeja regra geral contra penduricalhos",
+"link": "https://veja.abril.com.br/politica/supersalarios-entram-na-mira-do-governo-lula-que-planeja-regra-geral-contra-penduricalhos/",
+"sub": "Segundo levantamento exclusivo obtido por VEJA, ganhos acima do teto do funcionalismo consumiram quase R$ 25 bilhões em 2025",
+"hora": "18/12 06:00",
+"p": 1797584415,
+"outros": []
+},
 {
 "id": 1443,
 "nota": 7,
@@ -5232,23 +5243,6 @@
 "f": "O Globo",
 "t": "Escala 5x2: quem continuar trabalhando 44 horas terá direito a duas horas extras por semana, diz ministério",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/16/escala-5x2-quem-continuar-trabalhando-44-horas-tera-direito-a-duas-horas-extras-por-semana-diz-ministerio.ghtml"
-}
-]
-},
-{
-"id": 1133,
-"nota": 8,
-"fonte": "Poder360",
-"titulo": "Saiba quais ministros já foram definidos por Lula para o 4º mandato",
-"link": "https://www.poder360.com.br/poder-governo/saiba-quais-ministros-ja-foram-definidos-por-lula-para-o-4o-mandato-7/",
-"sub": "Alckmin e Trabuco são os 2 ministros confirmados; outros 28 nomes estão em discussão para integrar a Esplanada",
-"hora": "16/12 06:00",
-"p": 1797411616,
-"outros": [
-{
-"f": "Veja",
-"t": "Duas estrelas da campanha de Lula têm futuro indefinido",
-"l": "https://veja.abril.com.br/politica/duas-estrelas-da-campanha-de-lula-tem-futuro-indefinido/"
 }
 ]
 },
