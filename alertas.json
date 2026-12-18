@@ -1,6 +1,23 @@
 {
-"atualizado": "17/12 22:48",
+"atualizado": "17/12 22:52",
 "alertas": [
+{
+"id": 1425,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Congresso aprova PLDO 2027 com meta de superávit de R$ 73,22 bi; texto vai a sanção",
+"link": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-aprova-pldo-2027-com-meta-de-supervit-de-r-7322-bi-texto-vai-a-sano.ghtml",
+"sub": "O Congresso Nacional aprovou nesta quinta-feira (17), em sessão plenária conjunta das Casas, a redação final do Projeto de Lei de Diretrizes Orçamentárias (PLDO) de 2027. O texto, com meta de superávit de R$ 73,22 bilhões, vai à sanção presidencial. A matéria, relatada pelo senador Eduardo Gomes (PL",
+"hora": "17/12 22:48",
+"p": 1797558515,
+"outros": [
+{
+"f": "SBT News",
+"t": "Congresso aprova Orçamento de 2027 com superávit acima da meta",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/congresso-aprova-orcamento-de-2027-com-superavit-acima-da-meta"
+}
+]
+},
 {
 "id": 1424,
 "nota": 8,
