@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 14:34",
+"atualizado": "18/12 14:43",
 "alertas": [
 {
 "id": 1482,
@@ -5290,28 +5290,6 @@
 "hora": "16/12 14:47",
 "p": 1797443276,
 "outros": []
-},
-{
-"id": 1179,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Quatro petroleiros estão em chamas no Estreito de Ormuz, diz Guarda Revolucionária do Irã",
-"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/16/quatro-petroleiros-estao-em-chamas-no-estreito-deormuz-diz-guarda-revolucionaria-do-ira.htm",
-"sub": "DUBAI, 16 Dez (Reuters) - Quatro petroleiros ?estão em ?chamas no Estreito de Ormuz após ?sofrerem ?explosões, ?informou a ?Guarda Revolucionária ?do Irã em um comunicado ?divulgado pela mídia ?estatal ?nesta quarta-feira.",
-"hora": "16/12 14:36",
-"p": 1797442614,
-"outros": [
-{
-"f": "Valor",
-"t": "Irã amplia ataques e anuncia 'nova fase de gestão' no Estreito de Ormuz",
-"l": "https://valor.globo.com/mundo/noticia/2026/12/16/ir-amplia-ataques-e-anuncia-nova-fase-de-gesto-no-estreito-de-ormuz.ghtml"
-},
-{
-"f": "Valor",
-"t": "Petróleo recupera parte das perdas recentes em meio a tensões no Oriente Médio",
-"l": "https://valor.globo.com/financas/noticia/2026/12/16/petroleo-recupera-parte-das-perdas-recentes-em-meio-a-tensoes-no-oriente-medio.ghtml"
-}
-]
 }
 ]
 }
