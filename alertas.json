@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 11:28",
+"atualizado": "18/12 11:31",
 "alertas": [
+{
+"id": 1456,
+"nota": 8,
+"fonte": "SBT News",
+"titulo": "Órgão do Senado contesta projeção do governo sobre PEC fiscal",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/orgao-senado-projecao-governo-pec-fiscal",
+"sub": "IFI estima redução de R$ 9,3 bilhões nas despesas públicas em 2027, ante os R$ 30,7 bilhões projetados pelo Executivo; incertezas sobre precatórios pesam",
+"hora": "18/12 11:30",
+"p": 1797604200,
+"outros": []
+},
 {
 "id": 1455,
 "nota": 7,
@@ -731,6 +742,11 @@
 "f": "Folha",
 "t": "Filho do presidente da Caixa negociou contrato com Vorcaro meses antes de Master tentar operação com banco público",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/filho-do-presidente-da-caixa-negociou-contrato-com-vorcaro-meses-antes-de-master-tentar-operacao-com-banco-publico.shtml"
+},
+{
+"f": "UOL",
+"t": "Fux dá prazo até 13h para PGR e tribunais analisarem acordo do BRB",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/18/fux-da-prazo-ate-13h-para-pgr-e-tribunais-analisarem-acordo-do-brb.ghtm"
 }
 ]
 },
