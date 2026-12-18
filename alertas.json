@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 06:49",
+"atualizado": "18/12 07:07",
 "alertas": [
+{
+"id": 1446,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Cleitinho anuncia deputada do PL para Secretaria de Desenvolvimento Social",
+"link": "https://www.metropoles.com/minas-gerais/cleitinho-anuncia-deputada-do-pl-para-secretaria-de-desenvolvimento-social",
+"sub": "Escolhida por Cleitinho, Marília Amaral (PL) é deputada estadual eleita e esposa do deputado federal Cabo Junio Amaral (PL)",
+"hora": "18/12 07:04",
+"p": 1797588295,
+"outros": []
+},
 {
 "id": 1445,
 "nota": 7,
@@ -131,7 +142,13 @@
 "sub": "O Congresso aprovou ontem, em sessão conjunta, o Orçamento de 2027 com um volume recorde de emendas parlamentares e previsão de superávit primário de R$ 108,5 bilhões. Os textos ainda vão à sanção presidencial. Em meio ao desafio do governo federal de estabilizar a dívida e reorganizar as contas púb",
 "hora": "18/12 05:00",
 "p": 1797580800,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Congresso aprova Orçamento com recorde de R$ 68,7 bi em emendas",
+"l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/18/congresso-aprova-orcamento-com-recorde-de-r-687-bi-em-emendas.htm"
+}
+]
 },
 {
 "id": 1433,
@@ -660,6 +677,11 @@
 "f": "Valor",
 "t": "Maioria no STF vota para manter cronograma da reforma tributária",
 "l": "https://valor.globo.com/legislacao/noticia/2026/12/17/maioria-no-stf-vota-para-manter-cronograma-da-reforma-tributria.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "STF forma maioria para manter início da reforma tributária em 1° de janeiro",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1-de-janeiro/"
 }
 ]
 },
