@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 08:38",
+"atualizado": "18/12 09:14",
 "alertas": [
 {
 "id": 1449,
@@ -10,7 +10,13 @@
 "sub": "O Ministério do Planejamento, Orçamento e Gestão confirmou que o salário mínimo a partir de janeiro de 2027, com pagamento em fevereiro, será de R$ 1.743. O decreto presidencial, confirmando o valor, deve ser publicado por volta do dia 23 de dezembro, antes do Natal.",
 "hora": "18/12 08:29",
 "p": 1797593375,
-"outros": []
+"outros": [
+{
+"f": "G1",
+"t": "Salário mínimo de R$ 1.743 em 2027: veja o que muda no INSS, PIS/Pasep e outros benefícios",
+"l": "https://g1.globo.com/economia/noticia/2026/12/18/salario-minimo-de-r-1743-em-2027-veja-o-que-muda-no-inss-pispasep-e-outros-beneficios.ghtml"
+}
+]
 },
 {
 "id": 1448,
@@ -337,6 +343,11 @@
 "f": "CNN Brasil",
 "t": "LDO 2027 incorpora gatilhos de corte de gastos e prevê alta da dívida",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/ldo-2027-incorpora-gatilhos-de-corte-de-gastos-e-preve-alta-da-divida/"
+},
+{
+"f": "O Globo",
+"t": "Mudanças no Orçamento mostram que o Congresso não entendeu o que o Brasil quer e precisa",
+"l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/mudancas-no-orcamento-mostram-que-o-congresso-nao-entendeu-o-que-o-brasil-quer-e-precisa.ghtml"
 }
 ]
 },
@@ -5104,17 +5115,6 @@
 "sub": "O ministro da Fazenda, Dario Durigan, trabalha até sexta-feira (18) depois entra de férias até 13 de janeiro de 2027.",
 "hora": "16/12 09:36",
 "p": 1797424602,
-"outros": []
-},
-{
-"id": 1142,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Durigan deixa o Ministério da Fazenda na sexta-feira",
-"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/durigan-deixa-o-ministerio-da-fazenda-na-sexta-feira.ghtml",
-"sub": "A partir do fim de semana e até a posse de Luiz Carlos Trabuco, o ministro da Fazenda será Rogério Ceron, hoje o número 2 da pasta. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "16/12 09:06",
-"p": 1797422774,
 "outros": []
 }
 ]
