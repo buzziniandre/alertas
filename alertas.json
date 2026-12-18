@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 14:11",
+"atualizado": "18/12 14:16",
 "alertas": [
+{
+"id": 1481,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Itamaraty: Lula escolhe assessor da Presidência para ser seu chanceler em novo governo",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/18/itamaraty-lula-escolhe-assessor-da-presidencia-para-ser-seu-chanceler-em-novo-governo.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva decidiu trocar o comando do Itamaraty. Escolhido por Lula, o nome do embaixador Audo Faleiro deve ser anunciado nos próximos dias. Número dois da Assessoria Especial da Presidência, ele se cacifou junto ao PT e dentro do Planalto e vai substituir o atual minist",
+"hora": "18/12 14:09",
+"p": 1797613785,
+"outros": []
+},
 {
 "id": 1480,
 "nota": 8,
@@ -81,6 +92,11 @@
 "f": "Poder360",
 "t": "Lula defende escolha de Trabuco: “Eu sei o caráter desse homem”",
 "l": "https://www.poder360.com.br/poder-governo/lula-defende-escolha-de-trabuco-eu-sei-o-carater-desse-homem/"
+},
+{
+"f": "Valor",
+"t": "Lula leva Trabuco ao Natal dos Catadores e diz que 'um metalúrgico e um banqueiro vão resolver os problemas do país'",
+"l": "https://valor.globo.com/politica/noticia/2026/12/18/lula-leva-trabuco-ao-natal-dos-catadores-e-diz-que-um-metalurgico-e-um-banqueiro-vao-resolver-os-problemas-do-pais.ghtml"
 }
 ]
 },
