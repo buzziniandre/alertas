@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 17:15",
+"atualizado": "18/12 17:17",
 "alertas": [
 {
 "id": 1509,
@@ -10,7 +10,18 @@
 "sub": "Decisão do ministro do STF valida solução negociada entre o Distrito Federal e a União para reorganizar passivos do banco",
 "hora": "18/12 17:13",
 "p": 1797624834,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Fux homologa acordo e BRB sobrevive sob comando do governo de Brasília",
+"l": "https://www.poder360.com.br/poder-justica/fux-homologa-acordo-e-brb-sobrevive-sob-comando-do-governo-de-brasilia/"
+},
+{
+"f": "CNN Brasil",
+"t": "Acordo prevê reversão integral de provisões do BRB ligadas ao Master",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/acordo-preve-reversao-integral-de-provisoes-do-brb-ligadas-ao-master/"
+}
+]
 },
 {
 "id": 1508,
@@ -5505,17 +5516,6 @@
 "sub": "Equipe econômica estima perda de R$ 50 bilhões; autor do parecer calcula R$ 20 bilhões e propõe combater pejotização",
 "hora": "16/12 17:18",
 "p": 1797452301,
-"outros": []
-},
-{
-"id": 1195,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Relator defende combater 'pejotização' como compensação a aumento do limite do Simples Nacional",
-"link": "https://valor.globo.com/politica/noticia/2026/12/16/relator-defende-combater-pejotizacao-como-compensacao-a-aumento-do-limite-do-simples-nacional.ghtml",
-"sub": "Uma das medidas em discussão para compensar a renúncia fiscal decorrente da ampliação dos limites do Simples Nacional é o endurecimento das regras para combater a “pejotização”. O projeto que aumenta o limite de faturamento está na pauta da Câmara dos Deputados. A alternativa em discussão é vista co",
-"hora": "16/12 17:04",
-"p": 1797451468,
 "outros": []
 }
 ]
