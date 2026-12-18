@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 11:33",
+"atualizado": "18/12 11:44",
 "alertas": [
+{
+"id": 1458,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "BC liquida BK Bank por violações graves a regras do setor",
+"link": "https://www.poder360.com.br/poder-economia/bc-liquida-bk-bank-por-violacoes-graves-a-regras-do-setor/",
+"sub": "Nota do BC não cita a Operação Carbono Oculto, que investiga a fintech por lavagem no setor de combustíveis",
+"hora": "18/12 11:44",
+"p": 1797605046,
+"outros": []
+},
 {
 "id": 1457,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "Instituição projeta alta do endividamento de 26,9 pontos percentuais em 11 anos, apesar da melhora no resultado primário",
 "hora": "18/12 11:30",
 "p": 1797604235,
-"outros": []
+"outros": [
+{
+"f": "G1",
+"t": "Ajuste gradual das contas públicas não seria suficiente para conter alta na dívida, estima órgão do Senado Federal",
+"l": "https://g1.globo.com/economia/noticia/2026/12/18/ajuste-gradual-das-contas-publicas-nao-seria-suficiente-para-conter-alta-na-divida-estima-orgao-do-senado-federal.ghtml"
+}
+]
 },
 {
 "id": 1456,
@@ -88,6 +105,11 @@
 "f": "Valor",
 "t": "Arrecadação federal total soma R$ 253,92 bi em novembro, recorde para o mês na série histórica",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/18/arrecadacao-federal-total-soma-r-25392-bilhoes-em-novembro.ghtml"
+},
+{
+"f": "SBT News",
+"t": "Arrecadação federal bate recorde em novembro e chega a R$ 2,9 tri no ano",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/arrecadacao-federal-bate-recorde-em-novembro-e-chega-a-r-2-9-tri-no-ano"
 }
 ]
 },
@@ -146,6 +168,16 @@
 "f": "O Globo",
 "t": "Brasil encomenda menos caças Gripen do que tinha sinalizado em junho",
 "l": "https://oglobo.globo.com/blogs/capital/post/2026/12/brasil-encomenda-menos-cacas-gripen-do-que-tinha-sinalizado-em-junho.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Brasil assina acordo com empresa sueca para comprar 16 caças novos Gripen",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brasil-assina-acordo-com-empresa-sueca-para-comprar-16-cacas-novos-gripen/"
+},
+{
+"f": "CNN Brasil",
+"t": "Brasil assina acordo com empresa sueca para comprar 16 novos caças Gripen",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brasil-assina-acordo-com-empresa-sueca-para-comprar-16-novos-cacas-gripen/"
 }
 ]
 },
@@ -266,7 +298,13 @@
 "sub": "18 Dez (Reuters) - O Congresso Nacional aprovou na noite de quinta-feira as propostas ?da Lei de Diretrizes ?Orçamentárias e do Orçamento para o ano que vem, com previsão de despesas de R$7,5 trilhões.",
 "hora": "18/12 06:44",
 "p": 1797587072,
-"outros": []
+"outros": [
+{
+"f": "G1",
+"t": "Relator do Orçamento criou ação para permitir que Mesa Diretora destine R$ 40 milhões para reforma de anexo da Câmara",
+"l": "https://g1.globo.com/politica/noticia/2026/12/18/relator-do-orcamento-criou-acao-para-permitir-que-mesa-diretora-destine-r-40-milhoes-para-reforma-de-anexo-da-camara.ghtml"
+}
+]
 },
 {
 "id": 1444,
