@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 23:05",
+"atualizado": "17/12 23:51",
 "alertas": [
 {
 "id": 1426,
@@ -10,7 +10,13 @@
 "sub": "Projeto incorpora cortes e limites para despesas previstos no ajuste fiscal",
 "hora": "17/12 23:00",
 "p": 1797559226,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Congresso aprova Orçamento de R$ 7,5 tri com recorde de emendas",
+"l": "https://www.poder360.com.br/poder-congresso/congresso-aprova-orcamento-de-r-75-tri-com-recorde-de-emendas/"
+}
+]
 },
 {
 "id": 1425,
@@ -31,6 +37,11 @@
 "f": "Valor",
 "t": "Congresso aprova PLOA 2027 com R$ 68,7 bilhões para emendas parlamentares",
 "l": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-aprova-ploa-2027-com-r-687-bilhes-para-emendas-parlamentares.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "LDO 2027 incorpora gatilhos de corte de gastos e prevê alta da dívida",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/ldo-2027-incorpora-gatilhos-de-corte-de-gastos-e-preve-alta-da-divida/"
 }
 ]
 },
@@ -178,7 +189,13 @@
 "sub": "O acordo anunciado pela governadora Celina Leão (PP) para salvar o BRB passa pela retirada de aproximadamente R$ 24 bilhões em obrigações do balanço da instituição. A solução negociada com o Ministério da Fazenda, o Banco Central, a Caixa Econômica Federal e o Fundo Garantidor de Créditos (FGC) pres",
 "hora": "17/12 21:09",
 "p": 1797552540,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "PF prende Leo Valverde, investigado por elo entre Ibaneis e Vorcaro",
+"l": "https://www.cnnbrasil.com.br/blogs/elijonasmaia/politica/pf-prende-leo-valverde-investigado-por-elo-entre-ibaneis-e-vorcaro/"
+}
+]
 },
 {
 "id": 1417,
@@ -5261,17 +5278,6 @@
 "sub": "O Senado deve votar nesta quarta-feira o projeto de lei que flexibiliza o período de quarentena para que dirigentes partidários e pessoas que tenham atuado na organização de campanhas eleitorais assumam cargos de direção em agências reguladoras federais. A análise da proposta foi adiada duas vezes n",
 "hora": "16/12 00:00",
 "p": 1797390000,
-"outros": []
-},
-{
-"id": 1110,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Câmara aproveita brecha em PEC do ajuste e amplia benefícios fiscais sem compensação",
-"link": "https://www.estadao.com.br/economia/congresso-pode-votar-pautas-bomba-sobre-as-contas-publicas-e-conta-de-luz-apos-ajuste-fiscal/",
-"sub": "Manchete atualizada (antes: “Câmara aproveita brecha em PEC do ajuste fiscal e aprova projeto que aumenta gastos sem compensação”).",
-"hora": "15/12 23:50",
-"p": 1797389402,
 "outros": []
 },
 {
