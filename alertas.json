@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 11:10",
+"atualizado": "18/12 11:28",
 "alertas": [
 {
 "id": 1455,
@@ -56,6 +56,11 @@
 "f": "CNN Brasil",
 "t": "Arrecadação federal bate novo recorde e alcança R$ 253,9 bi em novembro",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/arrecadacao-federal-bate-novo-recorde-e-alcanca-r-2539-bi-em-novembro/"
+},
+{
+"f": "Folha",
+"t": "Arrecadação federal cresce 6,8% em novembro e bate recorde para o mês, diz Receita",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/arrecadacao-federal-cresce-68-em-novembro-e-bate-recorde-para-o-mes-diz-receita.shtml"
 }
 ]
 },
@@ -104,6 +109,16 @@
 "f": "Valor",
 "t": "Saab estende acordo com Brasil para mais 16 caças Gripen no valor de US$ 2,2 bilhões",
 "l": "https://valor.globo.com/empresas/noticia/2026/12/18/saab-estende-acordo-com-brasil-para-mais-16-cacas-gripen-no-valor-de-us-22-bilhoes.ghtml"
+},
+{
+"f": "UOL",
+"t": "Brasil amplia contrato com a Saab e encomenda mais 16 caças Gripen",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/18/brasil-amplia-contrato-com-a-saab-e-encomenda-mais-16-cacas-gripen.ghtm"
+},
+{
+"f": "O Globo",
+"t": "Brasil encomenda menos caças Gripen do que tinha sinalizado em junho",
+"l": "https://oglobo.globo.com/blogs/capital/post/2026/12/brasil-encomenda-menos-cacas-gripen-do-que-tinha-sinalizado-em-junho.ghtml"
 }
 ]
 },
@@ -422,6 +437,11 @@
 "f": "UOL",
 "t": "Alcolumbre: PEC do fim da reeleição não será votada em 2026 por falta de acordo",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/18/alcolumbre-pec-do-fim-da-reeleicao-nao-sera-votada-em-2026-por-falta-de-acordo.htm"
+},
+{
+"f": "Estadão",
+"t": "PEC do fim da reeleição não será votada em 2026 por falta de acordo, diz Alcolumbre",
+"l": "https://www.estadao.com.br/politica/pec-da-reeleicao-nao-sera-votada-em-2026-por-falta-de-acordo-diz-alcolumbre-nprp/"
 }
 ]
 },
@@ -5125,17 +5145,6 @@
 "sub": "Jader Barbalho Filho (MDB-PA) foi convencido a assumir o Ministério das Comunicações no quarto mandato de Lula. Ministro das Cidades no terceiro mandato do petista e deputado federal eleito, Jader queria uma pasta de maior relevância, mas acabou aceitando o convite.",
 "hora": "16/12 11:49",
 "p": 1797432540,
-"outros": []
-},
-{
-"id": 1156,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Cancelamento de nota fiscal pode gerar multa de até 99% com a Reforma Tributária",
-"link": "https://veja.abril.com.br/economia/cancelamento-de-nota-fiscal-pode-gerar-multa-de-ate-99-com-a-reforma-tributaria/",
-"sub": "Penalidades entram no novo regime em 2027 e exigem que empresas reforcem controles fiscais, revisem sistemas e capacitem equipes",
-"hora": "16/12 11:24",
-"p": 1797431046,
 "outros": []
 }
 ]
