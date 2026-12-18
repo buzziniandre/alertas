@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 18:44",
+"atualizado": "18/12 18:49",
 "alertas": [
 {
 "id": 1515,
@@ -5329,70 +5329,6 @@
 "f": "UOL",
 "t": "Principal encargo na conta de luz irá a R$ 56,4 bi em 2027, mas terá teto",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/16/teto-de-subsidios-passa-conta-de-r-76-bi-a-beneficiarios.ghtm"
-}
-]
-},
-{
-"id": 1207,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Senado aprova regulação de mercados digitais e amplia poderes do Cade",
-"link": "https://www.poder360.com.br/poder-congresso/senado-aprova-regulacao-de-mercados-digitais-e-amplia-poderes-do-cade/",
-"sub": "Texto estabelece novas medidas para prevenir e coibir práticas anticompetitivas no mercado",
-"hora": "16/12 18:45",
-"p": 1797457511,
-"outros": [
-{
-"f": "UOL",
-"t": "PL das big techs: Senado aprova regulação econômica dos mercados digitais",
-"l": "https://mais.uol.com.br/v/17433461"
-},
-{
-"f": "UOL",
-"t": "PL das big techs: Senado aprova regulação econômica sem moderação de conteúdo das redes sociais",
-"l": "https://mais.uol.com.br/v/17433481"
-}
-]
-},
-{
-"id": 1206,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Aneel aprova redução de 27,7% na tarifa de Itaipu para 2027",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/16/aneel-aprova-reduo-de-277-pontos-percentuais-na-tarifa-de-itaipu-para-2027.ghtml",
-"sub": "A Agência Nacional de Energia Elétrica (Aneel) aprovou, nesta quarta-feira (16), uma redução de 27,7% na tarifa de repasse da energia da hidrelétrica de Itaipu, para 2027. O valor passará dos atuais US$ 17,66 para US$ 12,76 por quilowatt-mês e terá caráter provisório, em razão da falta de um novo ac",
-"hora": "16/12 18:41",
-"p": 1797457294,
-"outros": [
-{
-"f": "Poder360",
-"t": "Aneel reduz tarifa de Itaipu enquanto Brasil e Paraguai negociam custos",
-"l": "https://www.poder360.com.br/poder-energia/aneel-reduz-tarifa-de-itaipu-enquanto-brasil-e-paraguai-negociam-custos/"
-},
-{
-"f": "UOL",
-"t": "Tarifa de Itaipu cai 27,7% em 2027, mas valor é provisório",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/16/tarifa-de-itaipu-cai-277-em-2027-mas-valor-e-provisorio.ghtm"
-},
-{
-"f": "CNN Brasil",
-"t": "Tarifa de Itaipu cai 27,7%, mas fica acima do valor pedido por consumidores",
-"l": "https://www.cnnbrasil.com.br/infra/tarifa-de-itaipu-cai-277-mas-fica-acima-do-valor-pedido-por-consumidores/"
-},
-{
-"f": "Folha",
-"t": "Aneel aprova redução de 27,7% em tarifa provisória de Itaipu",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/aneel-aprova-reducao-de-277-em-tarifa-provisoria-de-itaipu.shtml"
-},
-{
-"f": "SBT News",
-"t": "Aneel reduz em 27,7% tarifa de repasse de Itaipu para 2027",
-"l": "https://sbtnews.sbt.com.br/noticia/brasil/aneel-reduz-em-27-7-tarifa-de-repasse-de-itaipu-para-2027"
-},
-{
-"f": "Metrópoles",
-"t": "Brasil e Paraguai avançam em negociação sobre tarifa de Itaipu",
-"l": "https://www.metropoles.com/mundo/brasil-e-paraguai-avancam-em-negociacao-sobre-tarifa-de-itaipu"
 }
 ]
 },
