@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 19:24",
+"atualizado": "18/12 19:30",
 "alertas": [
 {
 "id": 1515,
@@ -35,6 +35,11 @@
 "f": "SBT News",
 "t": "Bradesco formaliza renúncia de Trabuco para assumir Fazenda",
 "l": "https://sbtnews.sbt.com.br/noticia/economia/trabuco-apresenta-renuncia-no-conselho-do-bradesco-para-assumir-fazenda"
+},
+{
+"f": "Poder360",
+"t": "Rumo à Fazenda, Trabuco deixa presidência do conselho do Bradesco",
+"l": "https://www.poder360.com.br/poder-economia/rumo-a-fazenda-trabuco-deixa-presidencia-do-conselho-do-bradesco/"
 }
 ]
 },
@@ -5290,17 +5295,6 @@
 "l": "https://c-level.folha.uol.com.br/ia/2026/12/relator-de-marco-legal-da-ia-na-camara-mantem-remuneracao-por-uso-de-conteudo-jornalistico-e-autoral.shtml"
 }
 ]
-},
-{
-"id": 1215,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Na mira do ajuste fiscal, gastos tributários devem ganhar nova governança",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/16/na-mira-do-ajuste-fiscal-gastos-tributarios-devem-ganhar-nova-governanca.ghtml",
-"sub": "Na mira do ajuste fiscal, os gastos tributários deverão ganhar uma nova governança a partir do ano que vem. Uma proposta foi elaborada pelas áreas técnicas dos ministérios da Fazenda e do Planejamento para ser entregue à nova equipe de governo, que precisará elaborar um decreto para regulamentar a l",
-"hora": "16/12 19:25",
-"p": 1797459938,
-"outros": []
 }
 ]
 }
