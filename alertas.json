@@ -1,15 +1,37 @@
 {
-"atualizado": "18/12 14:49",
+"atualizado": "18/12 14:56",
 "alertas": [
+{
+"id": 1487,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Lula deve trocar Mauro Vieira por Audo Faleiro no Itamaraty",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/lula-deve-trocar-mauro-vieira-por-audo-faleiro-no-itamaraty",
+"sub": "Embaixador ganhou a confiança do presidente e conquistou apoio dentro do PT; anúncio deve ocorrer nos próximos dias",
+"hora": "18/12 14:54",
+"p": 1797616483,
+"outros": []
+},
+{
+"id": 1486,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula escolhe Audo Faleiro para assumir comando do Itamaraty",
+"link": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/18/lula-escolhe-audo-faleiro-diplomata-do-povo-para-assumir-o-itamaraty.htm",
+"sub": "epois de semanas de especulações e uma usina de rumores dentro do Itamaraty, o presidente finalmente decidiu o futuro do Itamaraty: o embaixador Audo Faleiro será ministro das Relações Exteriores no ...",
+"hora": "18/12 14:52",
+"p": 1797616360,
+"outros": []
+},
 {
 "id": 1485,
 "nota": 8,
 "fonte": "Metrópoles",
 "titulo": "Lula deve anunciar Audo Faleiro, assessor de Celso Amorim, como chanceler",
 "link": "https://www.metropoles.com/brasil/lula-deve-anunciar-audo-faleiro-assessor-de-celso-amorim-como-chanceler",
-"sub": "Confirmação de Audo Faleiro como chanceler no novo governo.",
+"sub": "Diplomata de carreira, Faleiro é braço direito do assessor internacional de Lula, Celso Amorim",
 "hora": "18/12 14:47",
-"p": 1797616063,
+"p": 1797616043,
 "outros": []
 },
 {
@@ -24,8 +46,18 @@
 "outros": [
 {
 "f": "UOL",
+"t": "Tesouro prevê que dívida pública federal crescerá a até R$11,5 tri em 2027",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/18/tesouro-preve-que-divida-publica-federal-crescera-a-ate-r115-tri-em-2027.htm"
+},
+{
+"f": "UOL",
 "t": "Tesouro prevê dívida em até R$ 11,5 tri e quer reduzir peso da Selic",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/18/tesouro-preve-divida-em-ate-r-115-tri-e-quer-reduzir-peso-da-selic.ghtm"
+},
+{
+"f": "CNN Brasil",
+"t": "Tesouro prevê dívida pública de até R$ 11,5 trilhões em 2027",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/tesouro-preve-divida-publica-de-ate-r-115-trilhoes-em-2027/"
 }
 ]
 },
@@ -93,7 +125,13 @@
 "sub": "O Supremo Tribunal Federal (STF) decidiu manter o cronograma da reforma tributária, que dará início a cobrança da Contribuição sobre Bens e Serviços (CBS) em janeiro de 2027. O julgamento foi concluído. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o se",
 "hora": "18/12 13:49",
 "p": 1797612542,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "STF decide não adiar início da reforma tributária",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/stf-decide-nao-adiar-inicio-da-reforma-tributaria.shtml"
+}
+]
 },
 {
 "id": 1477,
@@ -5290,23 +5328,6 @@
 "hora": "16/12 15:08",
 "p": 1797444514,
 "outros": []
-},
-{
-"id": 1183,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Relator do PL que regulamenta a atuação de 'big techs' sugere que Senado aprove texto da Câmara",
-"link": "https://valor.globo.com/politica/noticia/2026/12/16/relator-do-pl-que-regulamenta-a-atuacao-de-big-techs-sugere-que-senado-aprove-texto-da-camara.ghtml",
-"sub": "O relator do projeto de lei que regulamenta mercados digitais e a atuação de \"big techs\", senador Veneziano Vital do Rêgo (MDB-PB), manteve o texto aprovado pela Câmara dos Deputados para a deliberação do tema pelo plenário do Senado Federal nesta quarta-feira (16). Se for aprovada sem mudanças, a m",
-"hora": "16/12 14:52",
-"p": 1797443537,
-"outros": [
-{
-"f": "G1",
-"t": "Senado Federal aprova texto-base de projeto que regulamenta econômica das big techs, sem moderação de conteúdo",
-"l": "https://g1.globo.com/politica/noticia/2026/12/16/senado-vota-nesta-quarta-regulamentacao-economica-das-big-techs-sem-moderacao-de-conteudo.ghtml"
-}
-]
 }
 ]
 }
