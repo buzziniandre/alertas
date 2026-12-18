@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 10:51",
+"atualizado": "18/12 10:59",
 "alertas": [
+{
+"id": 1453,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "A decisão de Lula sobre o futuro de Alexandre Silveira no governo",
+"link": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/a-decisao-de-lula-sobre-o-futuro-de-alexandre-silveira-no-governo.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva deve se reunir nos próximos dias com o ministro de Minas e Energia, Alexandre Silveira (PSD), para tratar sobre a composição de seu quarto mandato. Na conversa, o petista deverá comunicar o aliado de que ele não integrará a Esplanada dos Ministérios a partir de",
+"hora": "18/12 10:49",
+"p": 1797601776,
+"outros": []
+},
 {
 "id": 1452,
 "nota": 7,
@@ -20,6 +31,11 @@
 "f": "UOL",
 "t": "Brasil compra mais 16 caças Gripen da sueca Saab por 12,2 bilhões de reais",
 "l": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/18/brasil-compra-mais-16-cacas-gripen-da-sueca-saab-por-122-bilhoes-de-reais.htm"
+},
+{
+"f": "G1",
+"t": "Brasil assina acordo com a Saab para compra de mais 16 caças Gripen por US$ 2,2 bilhões",
+"l": "https://g1.globo.com/economia/noticia/2026/12/18/brasil-assina-acordo-com-a-saab-para-compra-de-mais-16-cacas-gripen-por-us-22-bilhoes.ghtml"
 }
 ]
 },
@@ -58,6 +74,11 @@
 "f": "UOL",
 "t": "Orçamento fixa salário mínimo em R$ 1.743: como ficam INSS e abono?",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/18/minimo-de-r-1743-muda-inss-abono-e-seguro-desemprego-em-2027.ghtm"
+},
+{
+"f": "Veja",
+"t": "Salário mínimo sobe para R$ 1.743 em 2027, com reajuste de 7,52%",
+"l": "https://veja.abril.com.br/economia/salario-minimo-sobe-para-r-1-743-em-2027-com-reajuste-de-752/"
 }
 ]
 },
@@ -207,7 +228,13 @@
 "sub": "O presidente Luiz Inácio Lula da Silva anunciou que o ministro do Desenvolvimento, Indústria, Comércio e Serviços (Mdic), Márcio Elias Rosa, assumirá o Ministério da Defesa em seu 4º mandato. Também foi confirmada a permanência de Alexandre Padilha no Ministério da Saúde. O atual ministro da Defesa,",
 "hora": "18/12 05:00",
 "p": 1797580800,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Só paulistas foram anunciados até agora para o Lula 4; veja quem pode vir de outros estados",
+"l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/so-paulistas-foram-anunciados-ate-agora-para-o-lula-4-veja-quem-pode-vir-de-outros-estados.ghtml"
+}
+]
 },
 {
 "id": 1436,
@@ -345,7 +372,13 @@
 "sub": "A incerteza sobre o retorno de Marina Silva ao comando do Ministério do Meio Ambiente motivou artistas a pressionarem o presidente Luiz Inácio Lula da Silva a convidar a aliada para o posto no próximo mandato. A campanha — que contará com um vídeo a ser divulgado ainda nesta sexta-feira — tem partic",
 "hora": "18/12 00:00",
 "p": 1797562800,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Lula é pressionado a nomear Marina Silva ao Meio Ambiente",
+"l": "https://www.cnnbrasil.com.br/blogs/gustavo-uribe/politica/lula-e-pressionado-a-nomear-marina-silva-ao-meio-ambiente/"
+}
+]
 },
 {
 "id": 1426,
@@ -386,6 +419,11 @@
 "f": "CBN",
 "t": "Congresso contorna ajuste fiscal e aprova valor recorde de emendas parlamentares no Orçamento de 2027",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/18/congresso-contorna-ajuste-fiscal-e-aprova-valor-recorde-de-emendas-parlamentares-no-orcamento-de-2027.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Congresso aprova Orçamento 2027 com recorde de R$ 69 bilhões em emendas e promessas de Lula",
+"l": "https://www.metropoles.com/brasil/congresso-aprova-orcamento-2027-com-emendas-recordes-e-promessas-de-lula"
 }
 ]
 },
@@ -457,11 +495,6 @@
 "f": "Folha",
 "t": "Congresso apresenta orçamento com recorde de emendas, que podem chegar a quase R$ 69 bilhões",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/congresso-apresenta-orcamento-com-recorde-de-emendas-que-podem-chegar-a-quase-r-69-bilhoes.shtml"
-},
-{
-"f": "Metrópoles",
-"t": "Congresso aprova Orçamento 2027 com emendas recordes e promessas de Lula",
-"l": "https://www.metropoles.com/brasil/congresso-aprova-orcamento-2027-com-emendas-recordes-e-promessas-de-lula"
 },
 {
 "f": "UOL",
