@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 19:39",
+"atualizado": "18/12 19:53",
 "alertas": [
+{
+"id": 1517,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Convidado para o MEC, Fonteles construiu grupo educacional privado no Piauí",
+"link": "https://www1.folha.uol.com.br/educacao/2026/12/convidado-para-o-mec-fonteles-construiu-grupo-educacional-privado-no-piaui.shtml",
+"sub": "Convidado pelo presidente Lula para ser ministro da Educação , o governador reeleito do Piauí, Rafael Fonteles (PT), construiu um grupo educacional privado em Teresina com o qual sua família ainda mantém vínculos e é administrado por seus ex-sócios. Leia mais (12/18/2026 - 19h49)",
+"hora": "18/12 19:49",
+"p": 1797634140,
+"outros": []
+},
 {
 "id": 1481,
 "nota": 8,
@@ -366,7 +377,13 @@
 "sub": "Volume seria 35% superior ao recorde de 2026; Tesouro pretende manter emissões em dólar, euro e yuan",
 "hora": "18/12 16:39",
 "p": 1797622750,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Bolsa fecha estável e dólar recua após anúncio do Tesouro",
+"l": "https://oglobo.globo.com/economia/financas/ao-vivo/ibovespa-hoje-acompanhe-bolsa-e-dolar.ghtml"
+}
+]
 },
 {
 "id": 1499,
