@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 10:33",
+"atualizado": "18/12 10:47",
 "alertas": [
 {
 "id": 1452,
@@ -10,7 +10,13 @@
 "sub": "O governo Lula (PT) assinou nesta sexta-feira (18) um acordo para a compra de mais 16 caças Gripen E, fabricados pela empresa sueca Saab. O valor aproximado é equivalente a R$ 12,2 bilhões, elevando a frota já encomendada para 52 aeronaves. Leia mais (12/18/2026 - 10h14)",
 "hora": "18/12 10:14",
 "p": 1797599640,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Brasil desembolsa mais de R$ 12 bilhões em 16 novos caças suecos",
+"l": "https://oglobo.globo.com/brasil/noticia/2026/12/18/brasil-desembolsa-mais-de-r-12-bilhoes-em-16-novos-cacas-suecos.ghtml"
+}
+]
 },
 {
 "id": 1451,
@@ -617,7 +623,13 @@
 "sub": "Derrubada de veto sobre incentivo ao primeiro emprego gera impacto fiscal adicional não previsto no orçamento de 2027.",
 "hora": "17/12 20:59",
 "p": 1797551962,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Congresso derruba veto a programa que reduz FGTS para contratar jovem de 18 a 29 anos",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/congresso-derruba-veto-a-programa-de-primeiro-emprego-para-jovens.ghtm"
+}
+]
 },
 {
 "id": 1415,
@@ -5019,17 +5031,6 @@
 "sub": "Penalidades entram no novo regime em 2027 e exigem que empresas reforcem controles fiscais, revisem sistemas e capacitem equipes",
 "hora": "16/12 11:24",
 "p": 1797431046,
-"outros": []
-},
-{
-"id": 1155,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Nova regra dos precatórios ameaça pagamentos de 2027 e é contestada pela OAB no STF",
-"link": "https://valor.globo.com/financas/noticia/2026/12/16/nova-regra-dos-precatrios-ameaa-pagamentos-de-2027-e-contestada-pela-oab-no-stf.ghtml",
-"sub": "Os credores da União que aguardam o pagamento de precatórios em 2027 correm o risco de ter seus créditos retirados da lista de pagamentos do próximo ano. A Emenda Constitucional (EC) 143, promulgada na sexta-feira (11) como parte do pacote de ajuste fiscal do governo, permite à União suspender o pag",
-"hora": "16/12 10:35",
-"p": 1797428144,
 "outros": []
 }
 ]
