@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 17:21",
+"atualizado": "18/12 17:30",
 "alertas": [
 {
 "id": 1509,
@@ -20,6 +20,31 @@
 "f": "CNN Brasil",
 "t": "Acordo prevê reversão integral de provisões do BRB ligadas ao Master",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/acordo-preve-reversao-integral-de-provisoes-do-brb-ligadas-ao-master/"
+},
+{
+"f": "CBN",
+"t": "Fux homologa acordo da União com Distrito Federal para salvar BRB",
+"l": "https://cbn.globo.com/economia/noticia/2026/12/18/fux-homologa-acordo-da-uniao-com-distrito-federal-para-salvar-brb.ghtml"
+},
+{
+"f": "Valor",
+"t": "Ministro Luiz Fux, do STF, homologa acordo para socorrer BRB",
+"l": "https://valor.globo.com/financas/noticia/2026/12/18/ministro-luiz-fux-do-stf-homologa-acordo-para-socorrer-brb.ghtml"
+},
+{
+"f": "SBT News",
+"t": "Crise do BRB: Fux homologa acordo que prevê R$ 3 bi da Caixa Econômica",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/crise-do-brb-fux-homologa-acordo-que-preve-r-3-bi-da-caixa-economica"
+},
+{
+"f": "Metrópoles",
+"t": "Acordo do BRB impõe ao GDF desembolsos atrelados ao Fundo Constitucional",
+"l": "https://www.metropoles.com/colunas/dinheiro-e-negocios/acordo-do-brb-impoe-ao-gdf-desembolsos-atrelados-ao-fundo-constitucional"
+},
+{
+"f": "Veja",
+"t": "Caixa emprestará R$ 3 bilhões para socorrer BRB, e STF homologa acordo",
+"l": "https://veja.abril.com.br/economia/caixa-emprestara-r-3-bilhoes-para-socorrer-brb-e-stf-homologa-acordo/"
 }
 ]
 },
@@ -192,7 +217,13 @@
 "sub": "Manchete atualizada (antes: “Audo Faleiro deve assumir o comando do Itamaraty no lugar de Mauro Vieira no novo mandato de Lula”). Palácio do Itamaraty Reprodução/ Agência Brasília O assessor-chefe-adjunto da Assessoria Especial da Presidência, Audo Faleiro, deve assumir o Ministério das Relações Ext",
 "hora": "18/12 16:13",
 "p": 1797621224,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Lula decide substituir Mauro Vieira e escolhe diplomata assessor da Presidência para Itamaraty",
+"l": "https://www1.folha.uol.com.br/mundo/2026/12/lula-decide-substituir-mauro-vieira-e-escolhe-diplomata-assessor-da-presidencia-para-itamaraty.shtml"
+}
+]
 },
 {
 "id": 1494,
@@ -5494,17 +5525,6 @@
 "sub": "O cashback da CBS (Contribuição sobre Bens e Serviços) terá limite de R$ 37 por documento fiscal nas contas de serviços essenciais emitidas a partir de 1º de janeiro de 2027.",
 "hora": "16/12 17:51",
 "p": 1797454294,
-"outros": []
-},
-{
-"id": 1197,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Lula prevê anunciar ministros do centrão até o fim da semana",
-"link": "https://www.cnnbrasil.com.br/blogs/debora-bergamasco/politica/lula-preve-anunciar-ministros-do-centrao-ate-o-fim-da-semana/",
-"sub": "Definição de calendário para anúncio de ministros do centrão reduz incerteza política sobre a base de apoio do governo.",
-"hora": "16/12 17:28",
-"p": 1797452934,
 "outros": []
 }
 ]
