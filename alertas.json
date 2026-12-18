@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 14:43",
+"atualizado": "18/12 14:45",
 "alertas": [
+{
+"id": 1484,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Dívida pública federal deve variar entre R$ 10,9 trilhões e R$ 11,5 trilhões em 2027, diz Tesouro",
+"link": "https://valor.globo.com/financas/noticia/2026/12/18/divida-publica-federal-deve-variar-entre-r-109-trilhoes-e-r-115-trilhoes-em-2027-diz-tesouro.ghtml",
+"sub": "O Tesouro Nacional estabeleceu em R$ 10,9 trilhões e R$ 11,5 trilhões o piso e o teto da Dívida Pública Federal (DPF) para 2027, respectivamente. Os números fazem parte do Plano Anual de Financiamento (PAF), divulgado nesta sexta-feira. Matéria exclusiva para assinantes. Para ter acesso completo, ac",
+"hora": "18/12 14:41",
+"p": 1797615714,
+"outros": []
+},
 {
 "id": 1482,
 "nota": 8,
