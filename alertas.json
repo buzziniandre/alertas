@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 18:35",
+"atualizado": "18/12 18:44",
 "alertas": [
+{
+"id": 1515,
+"nota": 9,
+"fonte": "UOL",
+"titulo": "Trabuco deixa presidência do conselho do Bradesco para assumir Fazenda",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/18/trabuco-deixa-presidencia-do-conselho-do-bradesco-para-assumir-fazenda.ghtm",
+"sub": "Luiz Carlos Trabuco Cappi, 75, renunciou nesta sexta-feira (18) à presidência do conselho de administração do Bradesco, encerrando uma trajetória de 57 anos no banco. O executivo vai assumir o Ministério da Fazenda em janeiro de 2027, no quarto mandato do presidente Luiz Inácio Lula da Silva (PT).",
+"hora": "18/12 18:40",
+"p": 1797630054,
+"outros": []
+},
 {
 "id": 1513,
 "nota": 8,
@@ -38,7 +49,13 @@
 "sub": "A súmula vinculante torna inconstitucionais os projetos de lei que não sejam acompanhados de estimativa orçamentária e compensação da receita",
 "hora": "18/12 17:41",
 "p": 1797626496,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "STF tem oito votos para aprovar proposta de Gilmar Mendes que barra pautas-bomba",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/stf-tem-oito-votos-para-aprovar-proposta-de-gilmar-mendes-que-barra-pautas-bomba.shtml"
+}
+]
 },
 {
 "id": 1501,
@@ -5474,23 +5491,6 @@
 "f": "UOL",
 "t": "Câmara aprova projeto que pune bancos por discriminação contra políticos e amplia proteção a investigados",
 "l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/16/camara-aprova-projeto-que-pune-bancos-por-discriminacao-contra-politicos-e-amplia-protecao-a-investigados.htm"
-}
-]
-},
-{
-"id": 1205,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Câmara aprova projeto que garante negociação coletiva a servidores públicos",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/camara-aprova-projeto-que-garante-negociacao-coletiva-a-servidores-publicos.shtml",
-"sub": "A Câmara dos Deputados aprovou nesta quarta-feira (16) o projeto de lei que regulamenta a negociação coletiva no serviço público . A proposta, de autoria do governo de Luiz Inácio Lula da Silva (PT), segue para o Senado . Leia mais (12/16/2026 - 18h39)",
-"hora": "16/12 18:39",
-"p": 1797457140,
-"outros": [
-{
-"f": "O Globo",
-"t": "Câmara aprova projeto que regulamenta negociação salarial de servidores públicos",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/camara-aprova-projeto-que-regulamenta-negociacao-salarial-de-servidores-publicos.ghtml"
 }
 ]
 }
