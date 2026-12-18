@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 09:14",
+"atualizado": "18/12 09:23",
 "alertas": [
+{
+"id": 1450,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Ministério do Orçamento confirma salário mínimo de R$ 1.743 em 2027",
+"link": "https://www.cnnbrasil.com.br/noticias/ministerio-do-orcamento-confirma-salario-minimo-de-r-1-743-em-2027/",
+"sub": "Governo confirma salário mínimo de R$ 1.743 para 2027, impactando o piso de gastos obrigatórios da União e o fiscal.",
+"hora": "18/12 09:22",
+"p": 1797596577,
+"outros": []
+},
 {
 "id": 1449,
 "nota": 7,
