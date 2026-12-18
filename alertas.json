@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 12:54",
+"atualizado": "18/12 13:19",
 "alertas": [
+{
+"id": 1471,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Impacto do pacote fiscal é metade do que o governo projeta, diz IFI",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/impacto-do-pacote-fiscal-e-metade-do-que-o-governo-projeta-diz-ifi.shtml",
+"sub": "O pacote de ajuste fiscal aprovado pelo Congresso deve melhorar o resultado das contas do governo em R$ 21,6 bilhões em 2027, segundo a IFI (Instituição Fiscal Independente), órgão ligado ao Senado que acompanha as contas públicas. Já o governo afirma que a melhora do resultado em 2027 será de R$ 42",
+"hora": "18/12 13:13",
+"p": 1797610380,
+"outros": []
+},
 {
 "id": 1470,
 "nota": 7,
@@ -186,6 +197,16 @@
 "f": "Metrópoles",
 "t": "Órgão ligado ao Senado prevê dívida de 109,7% do PIB em 2037 e cobra ajuste",
 "l": "https://www.metropoles.com/brasil/orgao-ligado-ao-senado-preve-divida-de-1097-do-pib-em-2037-e-cobra-ajuste"
+},
+{
+"f": "Estadão",
+"t": "Pacote fiscal melhora primário em R$ 22 bi em 2027, mas dívida vai a 110% do PIB em 2037, diz IFI",
+"l": "https://www.estadao.com.br/economia/ifi-pacote-fiscal-melhora-primario-divida-pib/"
+},
+{
+"f": "Veja",
+"t": "IFI vê efeito limitado de medidas fiscais e projeta dívida pública em 109% do PIB em 2037",
+"l": "https://veja.abril.com.br/economia/ifi-ve-efeito-limitado-de-medidas-fiscais-e-projeta-divida-publica-em-109-do-pib-em-2037/"
 }
 ]
 },
@@ -5254,17 +5275,6 @@
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/16/senado-aprova-lei-para-prorrogar-linha-do-bndes-com-juros-baixos-para-inovacao-ate-2030.ghtml"
 }
 ]
-},
-{
-"id": 1167,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Alerj vota nesta quarta aumento de 64% do salário do governador em meio a déficit bilionário",
-"link": "https://www.estadao.com.br/politica/alerj-vota-nesta-quarta-aumento-de-64-do-salario-do-governador-em-meio-a-deficit-bilionario-npr/",
-"sub": "Alerj vota aumento de 64% para o governador em meio a déficit bilionário, gerando risco fiscal subnacional.",
-"hora": "16/12 13:05",
-"p": 1797437128,
-"outros": []
 }
 ]
 }
