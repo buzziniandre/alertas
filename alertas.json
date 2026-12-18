@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 05:48",
+"atualizado": "18/12 05:59",
 "alertas": [
+{
+"id": 1443,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Lula joga com o tempo na negociação com o Republicanos",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/lula-joga-com-o-tempo-na-negociacao-com-o-republicanos.ghtml",
+"sub": "Lula vai fechar a semana sem desatar o nó da escolha do ministro de Portos e Aeroportos. Já se reuniu na semana passada com Marcos Pereira. Não chegaram a um acordo sobre nomes. Ficaram de conversar novamente. A semana acabou, o novo encontro não aconteceu. E a negociação está parada. É o jeito Lula",
+"hora": "18/12 05:53",
+"p": 1797583980,
+"outros": []
+},
 {
 "id": 1442,
 "nota": 7,
