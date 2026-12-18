@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 12:38",
+"atualizado": "18/12 12:41",
 "alertas": [
+{
+"id": 1468,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Governo arrecadou R$ 7,397 bi no ano com IR sobre dividendos, diz Receita",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/18/de-janeiro-a-novembro-arrecadacao-e-de-r-7397-bi-com-dividendos-do-irrf-diz-receita.ghtml",
+"sub": "Manchete atualizada (antes: “De janeiro a novembro, arrecadação é de R$ 7,397 bi com dividendos do IRRF, diz Receita”). O governo federal arrecadou R$ 7,397 bilhões de janeiro a novembro deste ano com a retenção do Imposto de Renda na fonte (IRRF) sobre o pagamento de dividendos, informou a Receita ",
+"hora": "18/12 12:40",
+"p": 1797608448,
+"outros": []
+},
 {
 "id": 1467,
 "nota": 7,
@@ -130,6 +141,11 @@
 "f": "Valor",
 "t": "Medidas de ajuste aprovadas em 2026 são insuficientes para estabilizar dívida pública, diz IFI",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/18/medidas-de-ajuste-aprovadas-em-2026-sao-insuficientes-para-estabilizar-divida-publica-diz-ifi.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Órgão ligado ao Senado prevê dívida de 109,7% do PIB em 2037 e cobra ajuste",
+"l": "https://www.metropoles.com/brasil/orgao-ligado-ao-senado-preve-divida-de-1097-do-pib-em-2037-e-cobra-ajuste"
 }
 ]
 },
@@ -214,11 +230,6 @@
 "f": "SBT News",
 "t": "Arrecadação federal bate recorde em novembro e chega a R$ 2,9 tri no ano",
 "l": "https://sbtnews.sbt.com.br/noticia/economia/arrecadacao-federal-bate-recorde-em-novembro-e-chega-a-r-2-9-tri-no-ano"
-},
-{
-"f": "Valor",
-"t": "De janeiro a novembro, arrecadação é de R$ 7,397 bi com dividendos do IRRF, diz Receita",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/18/de-janeiro-a-novembro-arrecadacao-e-de-r-7397-bi-com-dividendos-do-irrf-diz-receita.ghtml"
 },
 {
 "f": "Veja",
@@ -401,7 +412,13 @@
 "sub": "Escolhida por Cleitinho, Marília Amaral (PL) é deputada estadual eleita e esposa do deputado federal Cabo Junio Amaral (PL)",
 "hora": "18/12 07:04",
 "p": 1797588295,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Cleitinho anuncia deputada do PL antiaborto para comandar secretaria em MG",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/escolhida-para-secretaria-em-minas-deputada-defende-pauta-pro-vida.ghtm"
+}
+]
 },
 {
 "id": 1445,
