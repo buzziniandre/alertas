@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 19:30",
+"atualizado": "18/12 19:35",
 "alertas": [
+{
+"id": 1516,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Receita Federal limita uso de outros tributos para compensar CBS",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-limita-uso-de-outros-tributos-para-compensar-cbs.shtml",
+"sub": "A Receita Federal divulgou parecer no qual afirma que as regras atuais de compensação de tributos federais não se aplicam integralmente à CBS (Contribuição sobre Bens e Serviços), que começa a ser cobrada em 1º de janeiro com a implementação da reforma tributária . Advogados tributaristas preveem im",
+"hora": "18/12 19:31",
+"p": 1797633060,
+"outros": []
+},
 {
 "id": 1515,
 "nota": 9,
@@ -40,6 +51,11 @@
 "f": "Poder360",
 "t": "Rumo à Fazenda, Trabuco deixa presidência do conselho do Bradesco",
 "l": "https://www.poder360.com.br/poder-economia/rumo-a-fazenda-trabuco-deixa-presidencia-do-conselho-do-bradesco/"
+},
+{
+"f": "CNN Brasil",
+"t": "Trabuco renuncia à presidência do conselho do Bradesco para assumir Fazenda",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-renuncia-a-presidencia-do-conselho-do-bradesco-para-assumir-fazenda/"
 }
 ]
 },
