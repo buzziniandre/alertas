@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 20:17",
+"atualizado": "18/12 20:25",
 "alertas": [
 {
 "id": 1517,
@@ -443,6 +443,11 @@
 "f": "UOL",
 "t": "Lula decide substituir Mauro Vieira e escolhe diplomata assessor da Presidência para Itamaraty",
 "l": "https://www1.folha.uol.com.br/mundo/2026/12/lula-decide-substituir-mauro-vieira-e-escolhe-diplomata-assessor-da-presidencia-para-itamaraty.shtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Quem é o diplomata Audo Faleiro, futuro chefe do Itamaraty",
+"l": "https://www.cnnbrasil.com.br/politica/quem-e-o-diplomata-audo-faleiro-futuro-chefe-do-itamaraty/"
 }
 ]
 },
@@ -5242,17 +5247,6 @@
 "sub": "O governo de Luiz Inácio Lula da Silva está tentando um acordo com a Câmara dos Deputados para adiar a deliberação do projeto que trata do aumento do teto de faturamento do Simples. Em reunião de líderes nesta quarta-feira, a decisão foi pela votação do texto ainda nesta semana. O relator da propost",
 "hora": "16/12 20:24",
 "p": 1797463457,
-"outros": []
-},
-{
-"id": 1218,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Marco Aurélio Carvalho é cotado para Justiça e pode assumir em março",
-"link": "https://www.poder360.com.br/poder-governo/marco-aurelio-carvalho-e-cotado-para-justica-e-pode-assumir-em-marco/",
-"sub": "Advogado do grupo Prerrogativas tem apoio do PT de São Paulo e de movimentos sociais, mas enfrenta resistência no Supremo",
-"hora": "16/12 20:23",
-"p": 1797463433,
 "outros": []
 },
 {
