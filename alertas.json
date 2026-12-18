@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 06:32",
+"atualizado": "18/12 06:49",
 "alertas": [
+{
+"id": 1445,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Congresso aprova LDO e Orçamento de 2027 com previsão de R$7,5 tri em despesas",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/18/congresso-aprova-ldo-e-orcamento-de-2027-com-previsao-de-r75-tri-em-despesas.htm",
+"sub": "18 Dez (Reuters) - O Congresso Nacional aprovou na noite de quinta-feira as propostas ?da Lei de Diretrizes ?Orçamentárias e do Orçamento para o ano que vem, com previsão de despesas de R$7,5 trilhões.",
+"hora": "18/12 06:44",
+"p": 1797587072,
+"outros": []
+},
 {
 "id": 1444,
 "nota": 8,
