@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 20:30",
+"atualizado": "18/12 20:41",
 "alertas": [
 {
 "id": 1518,
@@ -89,6 +89,11 @@
 "f": "CNN Brasil",
 "t": "Trabuco renuncia à presidência do conselho do Bradesco para assumir Fazenda",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-renuncia-a-presidencia-do-conselho-do-bradesco-para-assumir-fazenda/"
+},
+{
+"f": "Veja",
+"t": "Trabuco oficializa saída do Bradesco para assumir o Ministério da Fazenda",
+"l": "https://veja.abril.com.br/economia/trabuco-oficializa-saida-do-bradesco-para-assumir-o-ministerio-da-fazenda/"
 }
 ]
 },
@@ -5184,17 +5189,6 @@
 "sub": "O Senado derrotou o governo em votação nesta quarta-feira (16) e aprovou um projeto de lei complementar mantendo a imunidade tributária para Santas Casas, Apaes e outras entidades filantrópicas e beneficentes nas áreas de saúde, educação e assistência social. Leia mais (12/16/2026 - 20h52)",
 "hora": "16/12 20:52",
 "p": 1797465120,
-"outros": []
-},
-{
-"id": 1221,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Lula prepara troca de líderes no Congresso; veja quem pode assumir",
-"link": "https://www.poder360.com.br/poder-congresso/lula-prepara-troca-de-lideres-no-congresso-veja-quem-pode-assumir/",
-"sub": "Alencar Santana (PT), Carlos Zarattini (PT) e Marcelo Castro (MDB) estão entre os cotados para assumir postos de articulação política",
-"hora": "16/12 20:40",
-"p": 1797464407,
 "outros": []
 },
 {
