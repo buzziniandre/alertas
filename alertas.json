@@ -1,5 +1,5 @@
 {
-"atualizado": "17/12 22:03",
+"atualizado": "17/12 22:30",
 "alertas": [
 {
 "id": 1423,
@@ -10,7 +10,13 @@
 "sub": "Manchete atualizada (antes: “CMO aprova Orçamento 2027 com previsão de R$ 68,7 bi em emendas parlamentares”). Em meio ao desafio do governo federal de estabilizar a dívida e reorganizar as contas públicas, a Comissão Mista de Orçamento (CMO) aprovou, na quinta-feira (17), o relatório final do Projet",
 "hora": "17/12 21:56",
 "p": 1797555395,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Congresso apresenta orçamento com recorde de emendas, que podem chegar a quase R$ 69 bilhões",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/congresso-apresenta-orcamento-com-recorde-de-emendas-que-podem-chegar-a-quase-r-69-bilhoes.shtml"
+}
+]
 },
 {
 "id": 1422,
@@ -346,6 +352,11 @@
 "f": "CNN Brasil",
 "t": "Congresso derruba veto de Lula e libera repasses a municípios inadimplentes",
 "l": "https://www.cnnbrasil.com.br/politica/congresso-derruba-veto-de-lula-e-libera-repasses-a-municipios-inadimplentes/"
+},
+{
+"f": "Folha",
+"t": "Congresso derruba veto e libera emendas a pequenos municípios inadimplentes",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/congresso-derruba-veto-e-libera-emendas-a-pequenos-municipios-inadimplentes.shtml"
 }
 ]
 },
@@ -374,6 +385,11 @@
 "f": "SBT News",
 "t": "Michelle Bolsonaro declara apoio a Rogério Marinho à presidência do Senado",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/michelle-bolsonaro-declara-apoio-a-rogerio-marinho-a-presidencia-do-senado"
+},
+{
+"f": "Poder360",
+"t": "Michelle declara apoio a Marinho na disputa pela presidência do Senado",
+"l": "https://www.poder360.com.br/poder-congresso/michelle-declara-apoio-a-marinho-na-disputa-pela-presidencia-do-senado/"
 }
 ]
 },
@@ -5319,17 +5335,6 @@
 "l": "https://www.metropoles.com/brasil/de-volta-do-g20-lula-celebra-escala-5x2-que-empresarios-compreendam"
 }
 ]
-},
-{
-"id": 1104,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Câmara aprova projeto dos catadores com jabutis que beneficiam aviação e Copa feminina",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/camara-aprova-projeto-dos-catadores-com-jabutis-que-beneficiam-aviacao-e-copa-feminina.shtml",
-"sub": "A Câmara dos Deputados aprovou, nesta terça-feira (15), um projeto de lei que originalmente retira impostos para catadores de lixo e incentivos para compradores da cadeia de reciclagem. Leia mais (12/15/2026 - 22h25)",
-"hora": "15/12 22:25",
-"p": 1797384300,
-"outros": []
 }
 ]
 }
