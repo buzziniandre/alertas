@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 15:17",
+"atualizado": "18/12 15:21",
 "alertas": [
 {
 "id": 1490,
@@ -641,6 +641,11 @@
 "f": "Metrópoles",
 "t": "Brasil compra mais 16 caças Gripen da empresa sueca Saab",
 "l": "https://www.metropoles.com/brasil/brasil-compra-mais-16-cacas-gripen-da-empresa-sueca-saab"
+},
+{
+"f": "Metrópoles",
+"t": "Embraer vai montar 16 novos caças supersônicos Gripen da FAB",
+"l": "https://www.metropoles.com/brasil/embraer-vai-montar-16-novos-cacas-supersonicos-gripen-da-fab"
 }
 ]
 },
@@ -5336,17 +5341,6 @@
 "sub": "O governo do presidente Luiz Inácio Lula da Silva estuda incluir a extração de ouro, areia, granito, calcário e minerais radioativos na lista de atividades econômicas que contribuem para a proteção do meio ambiente. A medida pode facilitar o acesso de empresas do setor mineral a financiamentos públi",
 "hora": "16/12 15:12",
 "p": 1797444758,
-"outros": []
-},
-{
-"id": 1185,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Aguinaldo Ribeiro no Ministério e sua pendência com a CNI",
-"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/aguinaldo-ribeiro-no-ministerio-e-sua-pendencia-com-a-cni.ghtml",
-"sub": "Aguinaldo Ribeiro (PP-PB), indicado pelo seu partido para ocupar o Ministério do Desenvolvimento, Indústria, Comércio e Serviços, pode assumir já com uma pendência com a CNI, obrigatoriamente uma de suas principais interlocutoras na Esplanada. Matéria exclusiva para assinantes. Para ter acesso compl",
-"hora": "16/12 15:08",
-"p": 1797444514,
 "outros": []
 }
 ]
