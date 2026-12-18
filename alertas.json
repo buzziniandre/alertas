@@ -1,6 +1,28 @@
 {
-"atualizado": "18/12 16:34",
+"atualizado": "18/12 16:41",
 "alertas": [
+{
+"id": 1500,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Governo vê espaço para emitir US$ 15 bi no exterior em 2027",
+"link": "https://www.poder360.com.br/poder-economia/governo-ve-espaco-para-emitir-us-15-bi-no-exterior-em-2027/",
+"sub": "Volume seria 35% superior ao recorde de 2026; Tesouro pretende manter emissões em dólar, euro e yuan",
+"hora": "18/12 16:39",
+"p": 1797622750,
+"outros": []
+},
+{
+"id": 1499,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Acordo no STF prevê linha de liquidez de R$ 3 bilhões da Caixa para o BRB",
+"link": "https://valor.globo.com/financas/noticia/2026/12/18/acordo-no-stf-prev-linha-de-liquidez-de-r-3-bilhes-da-caixa-para-o-brb.ghtml",
+"sub": "O acordo mediado pelo Supremo Tribunal Federal (STF) para dar uma solução para o Banco de Brasília (BRB) prevê um empréstimo de R$ 3 bilhões da Caixa para o banco do Distrito Federal. Essa linha de liquidez terá remuneração máxima de 100% do CDI e prazo de dez anos. Matéria exclusiva para assinantes",
+"hora": "18/12 16:38",
+"p": 1797622681,
+"outros": []
+},
 {
 "id": 1498,
 "nota": 7,
