@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 14:16",
+"atualizado": "18/12 14:23",
 "alertas": [
+{
+"id": 1482,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Escolhido por Lula para chefiar Itamaraty, Audo Faleiro é diplomata de carreira e já serviu na Venezuela",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/18/escolhido-por-lula-para-chefiar-itamaraty-audo-faleiro-e-diplomata-de-carreira-e-ja-serviu-na-venezuela.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva escolheu o diplomata Audo Faleiro para assumir o Ministério das Relações Exteriores, em substituição a Mauro Vieira. Braço direito do assessor internacional de Lula, Celso Amorim, Faleiro já despachava no Palácio do Planalto e acompanhava Lula em todas as viage",
+"hora": "18/12 14:19",
+"p": 1797614367,
+"outros": []
+},
 {
 "id": 1481,
 "nota": 8,
@@ -214,6 +225,11 @@
 "f": "Valor",
 "t": "Fux determina que PGR e TJs se manifestem com urgência sobre proposta de acordo para socorrer BRB",
 "l": "https://valor.globo.com/financas/noticia/2026/12/18/fux-determina-que-pgr-e-tjs-se-manifestem-com-urgncia-sobre-proposta-de-acordo-para-socorrer-brb.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Defesa classifica como \"desnecessário\" bloqueio de bens de Ibaneis pelo STF",
+"l": "https://www.metropoles.com/distrito-federal/defesa-classifica-como-desnecessario-bloqueio-de-bens-de-ibaneis-pelo-stf"
 }
 ]
 },
@@ -507,6 +523,11 @@
 "f": "CNN Brasil",
 "t": "Brasil assina acordo com empresa sueca para comprar 16 novos caças Gripen",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brasil-assina-acordo-com-empresa-sueca-para-comprar-16-novos-cacas-gripen/"
+},
+{
+"f": "Estadão",
+"t": "Embraer e Saab renovam acordo para a produção de 16 caças Gripen no Brasil",
+"l": "https://www.estadao.com.br/economia/negocios/embraer-saab-acordo-producao-cacas-gripen-brasil/"
 },
 {
 "f": "Metrópoles",
