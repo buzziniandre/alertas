@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 13:31",
+"atualizado": "18/12 13:35",
 "alertas": [
 {
 "id": 1475,
@@ -5258,33 +5258,6 @@
 "hora": "16/12 13:42",
 "p": 1797439323,
 "outros": []
-},
-{
-"id": 1170,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Alerj vota nesta quarta aumento de 64% do salário do governador em meio a déficit bilionário",
-"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/16/alerj-vota-nesta-quarta-aumento-de-64-do-salario-do-governador-em-meio-a-deficit-bilionario.htm",
-"sub": "A Assembleia Legislativa do Rio de Janeiro (Alerj) vota nesta quarta-feira, 16, em caráter definitivo, o projeto que reajusta os salários do governador, do vice-governador, dos secretários e dos subsecretários estaduais. A proposta eleva a remuneração do chefe do Executivo de R$ 21.868,14 para R$ 36",
-"hora": "16/12 13:28",
-"p": 1797438480,
-"outros": [
-{
-"f": "Folha",
-"t": "Alerj aprova aumento de salário de governador do RJ e secretários",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/alerj-aprova-aumento-de-salario-de-governador-do-rj-e-secretarios.shtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Alerj aprova aumento e salário do governador vai para R$ 36 mil",
-"l": "https://www.cnnbrasil.com.br/politica/alerj-aprova-aumento-de-646-no-salario-do-governador/"
-},
-{
-"f": "O Globo",
-"t": "Alerj aprova aumento de 64% no salário do alto escalão do Executivo; governador passará a receber R$ 36 mil, mas Ruas diz que 'abrirá mão' do valor",
-"l": "https://oglobo.globo.com/rio/noticia/2026/12/16/alerj-aprova-aumento-de-64percent-no-salario-do-alto-escalao-do-executivo-governador-passara-a-receber-r-36-mil-mas-ruas-diz-que-abrira-mao-do-valor.ghtml"
-}
-]
 },
 {
 "id": 1171,
