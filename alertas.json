@@ -1,6 +1,28 @@
 {
-"atualizado": "17/12 23:53",
+"atualizado": "18/12 00:06",
 "alertas": [
+{
+"id": 1427,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Lula pode anunciar Boulos como ministro em evento de filiação enquanto posterga anúncio de nomes do PT",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/18/lula-pode-anunciar-boulos-como-ministro-em-evento-de-filiacao-enquanto-posterga-anuncio-de-nomes-do-pt.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva participa nesta quinta-feira, em São Paulo, do evento de filiação ao PT de Guilherme Boulos, ocasião em que o aliado pode ser anunciado como ministro da Secretaria-Geral da Presidência também no próximo mandato. Hoje, Boulos já está à frente da pasta. O gesto é",
+"hora": "18/12 00:00",
+"p": 1797562800,
+"outros": []
+},
+{
+"id": 1428,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Em vídeo, Wagner Moura, Angélica e Porchat pressionam Lula a reconduzir Marina Silva ao Ministério do Meio Ambiente",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/18/em-video-wagner-moura-angelica-e-porchat-pressionam-lula-a-reconduzir-marina-silva-ao-ministerio-do-meio-ambiente.ghtml",
+"sub": "A incerteza sobre o retorno de Marina Silva ao comando do Ministério do Meio Ambiente motivou artistas a pressionarem o presidente Luiz Inácio Lula da Silva a convidar a aliada para o posto no próximo mandato. A campanha — que contará com um vídeo a ser divulgado ainda nesta sexta-feira — tem partic",
+"hora": "18/12 00:00",
+"p": 1797562800,
+"outros": []
+},
 {
 "id": 1426,
 "nota": 8,
@@ -15,6 +37,11 @@
 "f": "Poder360",
 "t": "Congresso aprova Orçamento de R$ 7,5 tri com recorde de emendas",
 "l": "https://www.poder360.com.br/poder-congresso/congresso-aprova-orcamento-de-r-75-tri-com-recorde-de-emendas/"
+},
+{
+"f": "CNN Brasil",
+"t": "Orçamento de 2027 prevê R$ 826 bi em juros e recorde em emendas",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/orcamento-de-2027-preve-r-826-bi-em-juros-e-recorde-em-emendas/"
 }
 ]
 },
@@ -194,6 +221,21 @@
 "f": "CNN Brasil",
 "t": "PF prende Leo Valverde, investigado por elo entre Ibaneis e Vorcaro",
 "l": "https://www.cnnbrasil.com.br/blogs/elijonasmaia/politica/pf-prende-leo-valverde-investigado-por-elo-entre-ibaneis-e-vorcaro/"
+},
+{
+"f": "Valor",
+"t": "PF prende empresário suspeito de ser operador de Ibaneis Rocha no caso Master",
+"l": "https://valor.globo.com/politica/noticia/2026/12/17/pf-prende-empresrio-suspeito-de-ser-operador-de-ibaneis-rocha-no-caso-master.ghtml"
+},
+{
+"f": "G1",
+"t": "Vorcaro pede para participar de conciliações sobre restituição do BRB e diz ser credor do banco – e não devedor",
+"l": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/18/vorcaro-pede-para-participar-de-conciliacoes-sobre-restituicao-do-brb-e-diz-ser-credor-do-banco-e-nao-devedor.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Socorro ao BRB: o que está acertado e o que ainda precisa ser definido no acordo com o governo federal",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/18/socorro-ao-brb-o-que-esta-acertado-e-o-que-ainda-precisa-ser-definido-no-acordo-com-o-governo-federal.ghtml"
 }
 ]
 },
