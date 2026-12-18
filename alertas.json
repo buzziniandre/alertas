@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 12:45",
+"atualizado": "18/12 12:52",
 "alertas": [
+{
+"id": 1469,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "PGR se manifesta a favor do acordo entre União e GDF para salvar o BRB",
+"link": "https://www.metropoles.com/colunas/grande-angular/pgr-se-manifesta-a-favor-do-acordo-entre-uniao-e-gdf-para-salvar-o-brb",
+"sub": "Manifestação da PGR foi enviada ao STF nesta sexta-feira (18/12). GDF e União propõem segregar R$ 24 bilhões do BRB",
+"hora": "18/12 12:51",
+"p": 1797609092,
+"outros": []
+},
 {
 "id": 1468,
 "nota": 7,
