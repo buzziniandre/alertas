@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 13:56",
+"atualizado": "18/12 14:03",
 "alertas": [
 {
 "id": 1478,
@@ -463,6 +463,11 @@
 "f": "CNN Brasil",
 "t": "Brasil assina acordo com empresa sueca para comprar 16 novos caças Gripen",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brasil-assina-acordo-com-empresa-sueca-para-comprar-16-novos-cacas-gripen/"
+},
+{
+"f": "Metrópoles",
+"t": "Brasil compra mais 16 caças Gripen da empresa sueca Saab",
+"l": "https://www.metropoles.com/brasil/brasil-compra-mais-16-cacas-gripen-da-empresa-sueca-saab"
 }
 ]
 },
@@ -5252,17 +5257,6 @@
 "sub": "O deputado federal reeleito Aguinaldo Ribeiro ( PP -PB) é visto com bons olhos por grandes representantes da indústria para comandar o Mdic (Ministério do Desenvolvimento, Indústria, Comércio e Serviços). Ele é o principal cotado para a pasta em um acordo entre o governo Lula e o partido do parlamen",
 "hora": "16/12 13:58",
 "p": 1797440280,
-"outros": []
-},
-{
-"id": 1176,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Líder do governo diz que aumento do teto do Simples é inconstitucional, mas Câmara deve votar proposta nesta semana",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/16/lider-do-governo-diz-que-aumento-do-teto-do-simples-e-inconstitucional-mas-camara-deve-votar-proposta-nesta-semana.ghtml",
-"sub": "O líder do governo na Câmara, Paulo Pimenta (PT-RS), afirmou nesta quarta-feira que o projeto que eleva o teto de faturamento do Simples Nacional contraria as regras da emenda constitucional do ajuste fiscal, promulgada na semana passada. Segundo Pimenta, a proposta prevê uma perda bilionária de arr",
-"hora": "16/12 13:57",
-"p": 1797440230,
 "outros": []
 }
 ]
