@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 10:24",
+"atualizado": "18/12 10:30",
 "alertas": [
 {
 "id": 1452,
@@ -5022,17 +5022,6 @@
 "outros": []
 },
 {
-"id": 1153,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Planalto sanciona projeto do pacote fiscal sobre taxação de big techs",
-"link": "https://www.cnnbrasil.com.br/politica/planalto-sanciona-projeto-do-pacote-fiscal-sobre-taxacao-de-big-techs/",
-"sub": "Sanção de ajuste fiscal taxando big techs e bancos impacta expectativas fiscais e preços de ativos.",
-"hora": "16/12 10:52",
-"p": 1797429139,
-"outros": []
-},
-{
 "id": 1155,
 "nota": 8,
 "fonte": "Valor",
@@ -5057,23 +5046,6 @@
 "f": "Veja",
 "t": "Governo sanciona lei que cria imposto sobre plataformas digitais e aumenta oneração dos bancos",
 "l": "https://veja.abril.com.br/economia/governo-sanciona-lei-que-cria-imposto-sobre-plataformas-digitais-e-aumenta-oneracao-dos-bancos/"
-}
-]
-},
-{
-"id": 1152,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Toffoli nega pedido para adiar cobrança de novos tributos da reforma tributária em 2027",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/16/toffoli-nega-pedido-para-adiar-cobranca-de-novos-tributos-da-reforma-tributaria-em-2027.ghtml",
-"sub": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), rejeitou nesta quarta-feira pedidos para adiar o início da cobrança dos novos tributos sobre o consumo criados pela reforma tributária, previsto para janeiro de 2027. O ministro solicitou que a decisão seja ainda submetida ao colegiado em s",
-"hora": "16/12 10:14",
-"p": 1797426895,
-"outros": [
-{
-"f": "Poder360",
-"t": "Toffoli mantém cronograma da reforma tributária",
-"l": "https://www.poder360.com.br/poder-justica/toffoli-mantem-cronograma-da-reforma-tributaria/"
 }
 ]
 }
