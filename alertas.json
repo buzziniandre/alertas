@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 09:56",
+"atualizado": "18/12 10:03",
 "alertas": [
 {
 "id": 1450,
@@ -20,6 +20,11 @@
 "f": "Metrópoles",
 "t": "Salário mínimo será de R$ 1.743 em 2027, com reajuste de 7,52%, diz governo",
 "l": "https://www.metropoles.com/brasil/salario-minimo-sera-de-r-1-743-em-2027-com-reajuste-de-752"
+},
+{
+"f": "UOL",
+"t": "Orçamento fixa salário mínimo em R$ 1.743: como ficam INSS e abono?",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/18/minimo-de-r-1743-muda-inss-abono-e-seguro-desemprego-em-2027.ghtm"
 }
 ]
 },
@@ -5059,17 +5064,6 @@
 "sub": "Brasil avalia retaliação aos EUA com big techs e minerais críticos, gerando tensão comercial bilateral.",
 "hora": "16/12 10:11",
 "p": 1797426692,
-"outros": []
-},
-{
-"id": 1148,
-"nota": 7,
-"fonte": "PlatôBR",
-"titulo": "Homenagem a senador do PSD reforça cotação para a Apex",
-"link": "https://platobr.com.br/homenagem-a-senador-do-psd-reforca-cotacao-para-a-apex",
-"sub": "O senador Nelsinho Trad (PSD-MS) é cotado para comandar a Apex no quarto mandato de Lula. Nelsinho presidiu a Comissão de Relações Exteriores e Defesa Nacional (CRE) em dois períodos ao longo do mandato.",
-"hora": "16/12 10:01",
-"p": 1797426060,
 "outros": []
 },
 {
