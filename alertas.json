@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 14:46",
+"atualizado": "19/12 14:52",
 "alertas": [
 {
 "id": 1537,
@@ -3256,53 +3256,6 @@
 "hora": "17/12 14:53",
 "p": 1797529996,
 "outros": []
-},
-{
-"id": 1356,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Durigan diz que está descartada a federalização do BRB, mas segue diálogo com GDF, FGC, BC",
-"link": "https://www.estadao.com.br/economia/durigan-diz-que-esta-descartada-a-federalizacao-do-brb-mas-segue-dialogo-com-gdf-fgc-bc/",
-"sub": "Durigan descarta federalização do BRB, mantendo diálogo para solução do caso sem custo direto ao Tesouro.",
-"hora": "17/12 14:45",
-"p": 1797529530,
-"outros": [
-{
-"f": "Valor",
-"t": "Galípolo defende que há ‘preocupação republicana’ na busca de solução para o BRB",
-"l": "https://valor.globo.com/financas/noticia/2026/12/17/galipolo-defende-que-ha-preocupacao-republicana-na-busca-de-solucao-para-o-brb.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Governo propõe separar dívidas do BRB e usar Fundo Constitucional do DF como garantia para socorro financeiro",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/governo-propoe-separar-dividas-do-brb-e-usar-fundo-constitucional-do-df-como-garantia-para-socorro-financeiro.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "BRB continuará 100% público, diz governadora do DF",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brb-continuara-100-publico-diz-governadora-do-df/"
-},
-{
-"f": "SBT News",
-"t": "BRB: Celina espera que acordo seja homologado hoje pelo STF",
-"l": "https://sbtnews.sbt.com.br/noticia/economia/brb-celina-espera-que-acordo-seja-homologado-hoje-pelo-stf"
-},
-{
-"f": "SBT News",
-"t": "BRB: Celina afasta privatização e diz que banco seguirá público",
-"l": "https://sbtnews.sbt.com.br/noticia/economia/brb-celina-afasta-privatizacao-e-diz-que-banco-seguira-publico"
-},
-{
-"f": "Valor",
-"t": "BRB continuará 100% um banco público, diz governadora do DF",
-"l": "https://valor.globo.com/financas/noticia/2026/12/17/brb-continuar-100-pontos-percentuais-um-banco-pblico-diz-governadora-do-df.ghtml"
-},
-{
-"f": "UOL",
-"t": "GDF fecha acordo com Fazenda para manter BRB público, diz governadora",
-"l": "https://noticias.uol.com.br/colunas/cezar-feitoza/2026/12/17/brb-continua-banco-publico-e-gdf-fecha-acordo-com-fazenda-diz-governadora.htm"
-}
-]
 },
 {
 "id": 1367,
