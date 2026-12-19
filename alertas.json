@@ -1,15 +1,15 @@
 {
-"atualizado": "18/12 21:34",
+"atualizado": "18/12 21:38",
 "alertas": [
 {
 "id": 1519,
 "nota": 7,
 "fonte": "O Globo",
-"titulo": "Lula confirma no Boulos PT, mas ainda sem oficializá-lo como ministro no próximo governo",
+"titulo": "Lula participa de cerimônia de filiação de Boulos ao PT, mas não oficializa permanência dele no governo",
 "link": "https://oglobo.globo.com/politica/noticia/2026/12/18/apos-filiacao-ao-pt-lula-confirma-que-boulos-seguira-na-secretaria-geral-no-proximo-governo.ghtml",
-"sub": "Manchete atualizada (antes: “Após filiação ao PT, Lula confirma que Boulos seguirá na Secretaria-Geral no próximo governo”). O presidente Luiz Inácio Lula da Silva celebrou nesta sexta-feira (18) a filiação de Guilherme Boulos ao PT. O presidente, no entanto, não confirmou a permanência de Guilherme",
-"hora": "18/12 21:34",
-"p": 1797640470,
+"sub": "Manchete atualizada (antes: “Lula confirma no Boulos PT, mas ainda sem oficializá-lo como ministro no próximo governo”). O presidente Luiz Inácio Lula da Silva celebrou nesta sexta-feira (18) a filiação de Guilherme Boulos ao PT. O presidente, no entanto, não confirmou a permanência de Guilherme Bou",
+"hora": "18/12 21:38",
+"p": 1797640734,
 "outros": [
 {
 "f": "UOL",
@@ -5100,70 +5100,6 @@
 "l": "https://www.estadao.com.br/economia/senado-aprova-projeto-de-catadores-com-jabutis-para-beneficiar-copa-cultura-e-aviacao-regional/"
 }
 ]
-},
-{
-"id": 1230,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Congresso livra Rouanet e incentivos ao esporte de corte do ajuste fiscal",
-"link": "https://www.metropoles.com/brasil/congresso-livra-rouanet-e-incentivos-ao-esporte-de-corte-do-ajuste-fiscal",
-"sub": "Texto também poupa audiovisual do corte de 20% em benefícios tributários. Governo deixará de arrecadar R$ 1,04 bilhão. Proposta vai à sanção",
-"hora": "16/12 21:38",
-"p": 1797467894,
-"outros": []
-},
-{
-"id": 1229,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Senado aprova MP do Desenrola 3.0; medida também prorroga Gás do Povo por cinco anos",
-"link": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-mp-do-desenrola-30-medida-tambem-prorroga-gas-do-povo-por-cinco-anos.ghtml",
-"sub": "O Senado Federal aprovou nesta quarta-feira (16) a medida provisória (MP) que cria o programa Desenrola Brasil 3.0, voltado à renegociação de dívidas de consumidores inadimplentes. O texto também prevê a prorrogação por cinco anos do programa Gás do Povo, que garante o acesso gratuito ao gás de cozi",
-"hora": "16/12 21:36",
-"p": 1797467770,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Senado aprova nova rodada do Desenrola e prorrogação do Gás do Povo",
-"l": "https://www.metropoles.com/brasil/senado-aprova-nova-rodada-do-desenrola-e-prorrogacao-do-gas-do-povo"
-},
-{
-"f": "CNN Brasil",
-"t": "Senado muda medida provisória do Desenrola 3.0 e texto retorna à Câmara",
-"l": "https://www.cnnbrasil.com.br/politica/senado-muda-texto-do-desenrola-3-0-e-medida-provisoria-retorna-a-camara/"
-},
-{
-"f": "SBT News",
-"t": "Senado aprova Desenrola 3.0, que volta à Câmara",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/senado-aprova-desenrola-3-0-que-volta-a-camara"
-},
-{
-"f": "Valor",
-"t": "Senado aprova MP do programa Desenrola 3.0 com jabutis",
-"l": "https://valor.globo.com/politica/noticia/2026/12/16/senado-aprova-mp-do-programa-desenrola-30-com-jabutis.ghtml"
-},
-{
-"f": "Estadão",
-"t": "Senado aprova MP do Desenrola 3 com trecho para prorrogar Gás do Povo até 2031; texto volta à Câmara",
-"l": "https://www.estadao.com.br/economia/senado-aprova-mp-do-desenrola-3-com-trecho-para-prorrogar-gas-do-povo-ate-2031-texto-volta-a-camara/"
-},
-{
-"f": "Metrópoles",
-"t": "Câmara aprova novo Desenrola e prorrogação do Gás do Povo",
-"l": "https://www.metropoles.com/brasil/camara-aprova-novo-desenrola-e-prorrogacao-do-gas-do-povo"
-}
-]
-},
-{
-"id": 1228,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Congresso renova até 2030 linha subsidiada do BNDES para inovação com recursos do FAT",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-renova-ate-2030-linha-subsidiada-do-bndes-para-inovacao-com-recursos-do-fat.shtml",
-"sub": "O BNDES (Banco Nacional de Desenvolvimento Econômico e Social) ganhou mais quatro anos para oferecer linhas de financiamento com custo subsidiado para projetos de inovação tecnológica e digitalização vinculados à nova política industrial do governo Lula (PT), a NIB (Nova Indústria Brasil). Leia mais",
-"hora": "16/12 21:34",
-"p": 1797467640,
-"outros": []
 }
 ]
 }
