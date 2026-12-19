@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 15:54",
+"atualizado": "19/12 15:56",
 "alertas": [
 {
 "id": 1541,
@@ -15,6 +15,11 @@
 "f": "Poder360",
 "t": "Governo propõe adiar cobrança da reforma tributária para março",
 "l": "https://www.poder360.com.br/poder-economia/governo-propoe-adiar-cobranca-da-reforma-tributaria-para-marco/"
+},
+{
+"f": "O Globo",
+"t": "Governo anuncia acordo para adiar entrada em vigor de novos impostos da Reforma Tributária para março",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/19/governo-anuncia-acordo-para-adiar-entrada-em-vigor-do-cbs-para-marco.ghtml"
 }
 ]
 },
@@ -27,17 +32,6 @@
 "sub": "O Ministério da Fazenda prepara uma proposta para adiar o início da reforma tributária por dois meses, apurou a Folha com um integrante do governo que trabalha na construção do texto. O acordo deve ser levado STF (Supremo Tribunal Federal) na segunda-feira (21). Leia mais (12/19/2026 - 15h38)",
 "hora": "19/12 15:38",
 "p": 1797705480,
-"outros": []
-},
-{
-"id": 1540,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Governo anuncia acordo para adiar entrada em vigor do CBS para março",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/19/governo-anuncia-acordo-para-adiar-entrada-em-vigor-do-cbs-para-marco.ghtml",
-"sub": "O governo anunciou neste sábado uma acordo para adiar para março a entrada em vigo da Reforma Tributária. (texto em atualização)",
-"hora": "19/12 15:35",
-"p": 1797705344,
 "outros": []
 },
 {
