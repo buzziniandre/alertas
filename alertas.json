@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 11:21",
+"atualizado": "19/12 11:23",
 "alertas": [
 {
 "id": 1534,
@@ -4159,40 +4159,6 @@
 "hora": "17/12 11:29",
 "p": 1797517740,
 "outros": []
-},
-{
-"id": 1301,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Alckmin diz que governo federal vai 'entrar para valer' no combate ao crime com o Ministério da Segurança",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/17/alckmin-diz-que-governo-federal-vai-entrar-para-valer-no-combate-ao-crime-com-o-ministerio-da-seguranca.ghtml",
-"sub": "Anunciado como ministro da nova pasta da Segurança Pública, o vice-presidente Geraldo Alckmin afirmou nesta quinta-feira que o governo federal vai “entrar para valer” no combate ao crime. Segundo ele, a União deve liderar a ação junto aos Estados e municípios para conter os criminosos. — O governo f",
-"hora": "17/12 11:14",
-"p": 1797516853,
-"outros": [
-{
-"f": "G1",
-"t": "Governo deve priorizar segurança pública, incluir municípios e fazer parceria com Ministério da Defesa, diz Alckmin",
-"l": "https://g1.globo.com/politica/noticia/2026/12/17/governo-deve-priorizar-seguranca-publica-incluir-municipios-e-fazer-parceria-com-ministerio-da-defesa-diz-alckmin.ghtml"
-}
-]
-},
-{
-"id": 1300,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Galípolo descarta 'tratamento experimental' contra inflação",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/17/galipolo-descarta-tratamento-experimental-contra-inflacao.ghtml",
-"sub": "O presidente do Banco Central (BC), Gabriel Galípolo, disse nesta quinta-feira que, enquanto estiver no comando do órgão, não vai recorrer a experimentalismos e seguirá os caminhos regulares no combate à inflação. A declaração foi feita no café da manhã de fim de ano com jornalistas que cobrem o BC,",
-"hora": "17/12 11:11",
-"p": 1797516684,
-"outros": [
-{
-"f": "Poder360",
-"t": "Novo pacote fiscal do governo representa melhora, diz Galípolo",
-"l": "https://www.poder360.com.br/poder-economia/novo-pacote-fiscal-do-governo-representa-melhora-diz-galipolo/"
-}
-]
 }
 ]
 }
