@@ -1,6 +1,23 @@
 {
-"atualizado": "18/12 21:30",
+"atualizado": "18/12 21:34",
 "alertas": [
+{
+"id": 1519,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Lula confirma no Boulos PT, mas ainda sem oficializá-lo como ministro no próximo governo",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/18/apos-filiacao-ao-pt-lula-confirma-que-boulos-seguira-na-secretaria-geral-no-proximo-governo.ghtml",
+"sub": "Manchete atualizada (antes: “Após filiação ao PT, Lula confirma que Boulos seguirá na Secretaria-Geral no próximo governo”). O presidente Luiz Inácio Lula da Silva celebrou nesta sexta-feira (18) a filiação de Guilherme Boulos ao PT. O presidente, no entanto, não confirmou a permanência de Guilherme",
+"hora": "18/12 21:34",
+"p": 1797640470,
+"outros": [
+{
+"f": "UOL",
+"t": "Boulos: Divergências passadas com PT ocorriam porque queríamos um partido 'mais à esquerda'",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/18/boulos-divergencias-passadas-com-pt-ocorriam-porque-queriamos-um-partido-mais-a-esquerda.htm"
+}
+]
+},
 {
 "id": 1520,
 "nota": 7,
@@ -10,22 +27,11 @@
 "sub": "Nomeação de líder do governo na Câmara é peça chave para articulação do pacote fiscal e pautas econômicas.",
 "hora": "18/12 21:14",
 "p": 1797639286,
-"outros": []
-},
-{
-"id": 1519,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Após filiação ao PT, Lula confirma que Boulos seguirá na Secretaria-Geral no próximo governo",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/18/apos-filiacao-ao-pt-lula-confirma-que-boulos-seguira-na-secretaria-geral-no-proximo-governo.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva confirmou nesta sexta-feira (18) a permanência de Guilherme Boulos à frente da Secretaria-Geral da Presidência no próximo mandato, a partir de janeiro de 2027. O anúncio aconteceu durante o ato de filiação do ministro ao Partido dos Trabalhadores (PT), em São B",
-"hora": "18/12 21:05",
-"p": 1797638740,
 "outros": [
 {
-"f": "UOL",
-"t": "Boulos: Divergências passadas com PT ocorriam porque queríamos um partido 'mais à esquerda'",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/18/boulos-divergencias-passadas-com-pt-ocorriam-porque-queriamos-um-partido-mais-a-esquerda.htm"
+"f": "Poder360",
+"t": "Lula anuncia Alencar Santana como líder do governo na Câmara",
+"l": "https://www.poder360.com.br/poder-governo/lula-anuncia-alencar-santana-como-lider-do-governo-na-camara/"
 }
 ]
 },
@@ -5158,33 +5164,6 @@
 "hora": "16/12 21:34",
 "p": 1797467640,
 "outros": []
-},
-{
-"id": 1227,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "PT e MDB declaram apoio à reeleição de Alcolumbre para a Presidência do Senado",
-"link": "https://www.estadao.com.br/politica/pt-mdb-declaram-apoio-reeleicao-davi-alcolumbre-presidencia-senado-nprp/",
-"sub": "Apoio formal de PT e MDB à reeleição de Alcolumbre sinaliza estabilidade na agenda legislativa e governabilidade no Senado.",
-"hora": "16/12 21:12",
-"p": 1797466379,
-"outros": [
-{
-"f": "Poder360",
-"t": "MDB declara apoio à reeleição de Alcolumbre",
-"l": "https://www.poder360.com.br/poder-congresso/mdb-declara-apoio-a-reeleicao-de-alcolumbre/"
-},
-{
-"f": "O Globo",
-"t": "Grupo de Moraes no STF e no TSE entra em campo para ajudar reeleição de Alcolumbre",
-"l": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/grupo-de-moraes-no-stf-e-no-tse-entra-em-campo-para-ajudar-reeleicao-de-alcolumbre.ghtml"
-},
-{
-"f": "UOL",
-"t": "PT e MDB declaram apoio à reeleição de Alcolumbre para a Presidência do Senado",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/17/pt-e-mdb-declaram-apoio-a-reeleicao-de-alcolumbre-para-a-presidencia-do-senado.htm"
-}
-]
 }
 ]
 }
