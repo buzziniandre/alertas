@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 15:38",
+"atualizado": "19/12 15:43",
 "alertas": [
 {
 "id": 1541,
@@ -3000,54 +3000,6 @@
 "l": "https://veja.abril.com.br/economia/com-subsidio-a-combustiveis-contas-publicas-devem-ficar-no-vermelho-de-novo-em-2026-diz-durigan/"
 }
 ]
-},
-{
-"id": 1375,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Celina Leão diz que há acordo com governo federal sobre BRB e que banco seguirá estatal",
-"link": "https://c-level.folha.uol.com.br/financas/2026/12/celina-leao-diz-que-ha-acordo-com-governo-federal-sobre-brb-e-que-banco-seguira-estatal.shtml",
-"sub": "A governadora do Distrito Federal , Celina Leão (PP), afirmou nesta quinta-feira (17) que existe um acordo com o governo federal para salvar o BRB (Banco de Brasília) e que o banco seguirá público. Leia mais (12/17/2026 - 15h38)",
-"hora": "17/12 15:38",
-"p": 1797532680,
-"outros": [
-{
-"f": "Poder360",
-"t": "Celina Leão diz que BRB seguirá “100% público” após acordo",
-"l": "https://www.poder360.com.br/poder-economia/celina-leao-diz-que-brb-seguira-100-publico-apos-acordo/"
-},
-{
-"f": "Metrópoles",
-"t": "BRB: “Banco continuará 100% público\", diz Celina após acordo com União",
-"l": "https://www.metropoles.com/distrito-federal/brb-banco-continua-publico-diz-celina-apos-acordo-com-uniao"
-},
-{
-"f": "CBN",
-"t": "Celina Leão diz que acordo para 'salvar' BRB prevê que banco continue uma instituição pública",
-"l": "https://cbn.globo.com/economia/noticia/2026/12/17/celina-leao-diz-que-acordo-para-salvar-brb-preve-que-banco-continue-uma-instituicao-publica.ghtml"
-},
-{
-"f": "Veja",
-"t": "Acordo para salvar o BRB é fechado e banco permanecerá sob controle do Distrito Federal",
-"l": "https://veja.abril.com.br/economia/acordo-para-salvar-o-brb-e-fechado-e-banco-permanecera-sob-controle-do-distrito-federal/"
-},
-{
-"f": "Estadão",
-"t": "‘Queria falar aos trabalhadores do BRB que banco ficará 100% público’, diz governadora do DF",
-"l": "https://www.estadao.com.br/economia/queria-falar-aos-trabalhadores-do-brb-que-banco-ficara-100-publico-diz-governadora-do-df/"
-}
-]
-},
-{
-"id": 1374,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Durigan propôs a Trabuco secretaria para tratar de tributação corporativa",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/17/durigan-props-a-trabuco-secretaria-para-tratar-de-tributao-corporativa.ghtml",
-"sub": "O ministro da Fazenda, Dario Durigan, disse que propôs a seu sucessor a criação de uma secretaria extraordinária para discutir a tributação corporativa. \"Quando você faz uma espécie de sobrevoo sobre toda tributação corporativa, tem três grandes regimes: o do simples o do lucro presumido e o do lucr",
-"hora": "17/12 15:35",
-"p": 1797532539,
-"outros": []
 },
 {
 "id": 1393,
