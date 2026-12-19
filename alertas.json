@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 13:10",
+"atualizado": "19/12 13:15",
 "alertas": [
 {
 "id": 1537,
@@ -10,7 +10,13 @@
 "sub": "O presidente do CNJ (Conselho Nacional de Justiça), ministro Edson Fachin, instituiu na sexta-feira (18) uma câmara para analisar questionamentos sobre a regularidade de precatórios.",
 "hora": "19/12 12:17",
 "p": 1797693451,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Fachin cria órgão dentro do CNJ para análise de possíveis irregularidades em precatórios",
+"l": "https://www.cnnbrasil.com.br/politica/fachin-cria-orgao-dentro-do-cnj-para-analise-de-possiveis-irregularidades-em-precatorios/"
+}
+]
 },
 {
 "id": 1535,
@@ -3658,28 +3664,6 @@
 "hora": "17/12 13:12",
 "p": 1797523950,
 "outros": []
-},
-{
-"id": 1335,
-"nota": 9,
-"fonte": "UOL",
-"titulo": "STF forma maioria para vetar 'pautas-bomba' no Congresso",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/stf-julgamento-pautas-bomba.ghtm",
-"sub": "O STF (Supremo Tribunal Federal) formou maioria hoje no julgamento de uma proposta que estabelece regras mais rígidas à aprovação de medidas com impacto nas contas públicas pelo Congresso Nacional, as chamadas \"pautas-bomba\".",
-"hora": "17/12 13:11",
-"p": 1797523881,
-"outros": [
-{
-"f": "Poder360",
-"t": "Durigan diz que Congresso barrou proposta contra supersalários",
-"l": "https://www.poder360.com.br/poder-economia/durigan-diz-que-congresso-barrou-proposta-contra-supersalarios/"
-},
-{
-"f": "O Globo",
-"t": "STF forma maioria por proposta que veta 'pautas-bombas' no Congresso",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/stf-forma-maioria-por-proposta-que-veta-pautas-bombas-no-congresso.ghtml"
-}
-]
 },
 {
 "id": 1338,
