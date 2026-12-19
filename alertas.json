@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 19:40",
+"atualizado": "19/12 20:00",
 "alertas": [
 {
 "id": 1552,
@@ -137,6 +137,11 @@
 "f": "Estadão",
 "t": "Adiamento da reforma tributária alivia empresas, mas gera dúvidas constitucionais, diz tributarista",
 "l": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-alivia-empresas-mas-gera-duvidas-constitucionais-diz-tributarista/"
+},
+{
+"f": "UOL",
+"t": "Appy diz que adiamento para março da reforma tributária evitará problemas",
+"l": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/19/appy-diz-que-adiamento-para-marco-da-reforma-tributaria-evitara-problemas.htm"
 }
 ]
 },
@@ -2654,38 +2659,6 @@
 "f": "Valor",
 "t": "Congresso derruba vetos de Lula e mantém aumento a servidores do Senado, Judiciário, MP e TCU",
 "l": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-derruba-vetos-de-lula-e-mantem-aumento-a-servidores-do-senado-judiciario-mp-e-tcu.ghtml"
-}
-]
-},
-{
-"id": 1406,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Maioria do STF rejeita adiamento da reforma tributária",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/maioria-do-stf-rejeita-adiamento-da-reforma-tributaria.shtml",
-"sub": "A maioria dos ministros do STF (Supremo Tribunal Federal) votou por manter o cronograma e as regras de implementação da reforma tributária , negando o pedido de entidades empresariais para postergar a mudança. Leia mais (12/17/2026 - 19h53)",
-"hora": "17/12 19:53",
-"p": 1797547980,
-"outros": [
-{
-"f": "Poder360",
-"t": "STF tem maioria para manter cronograma da reforma tributária",
-"l": "https://www.poder360.com.br/poder-justica/stf-tem-maioria-para-manter-cronograma-da-reforma-tributaria/"
-},
-{
-"f": "Estadão",
-"t": "STF forma maioria para manter início da reforma tributária em 1º de janeiro",
-"l": "https://www.estadao.com.br/economia/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1-de-janeiro/"
-},
-{
-"f": "Valor",
-"t": "Maioria no STF vota para manter cronograma da reforma tributária",
-"l": "https://valor.globo.com/legislacao/noticia/2026/12/17/maioria-no-stf-vota-para-manter-cronograma-da-reforma-tributria.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "STF forma maioria para manter início da reforma tributária em 1° de janeiro",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1-de-janeiro/"
 }
 ]
 },
