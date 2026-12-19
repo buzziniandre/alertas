@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 21:38",
+"atualizado": "18/12 21:41",
 "alertas": [
 {
 "id": 1519,
@@ -17,6 +17,17 @@
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/18/boulos-divergencias-passadas-com-pt-ocorriam-porque-queriamos-um-partido-mais-a-esquerda.htm"
 }
 ]
+},
+{
+"id": 1521,
+"nota": 7,
+"fonte": "G1",
+"titulo": "'Essa pode ser a primeira briga nossa no primeiro mandato', diz Lula sobre o valor de emendas parlamentares do Orçamento de 2027",
+"link": "https://g1.globo.com/politica/noticia/2026/12/18/essa-pode-ser-a-primeira-briga-nossa-no-primeiro-mandato-diz-lula-sobre-o-valor-de-emendas-parlamentares-do-orcamento-de-2027.ghtml",
+"sub": "Lula e parlamentares que eram do PSOL e se filiaram ao PT em evento no ABC Paulista João de Mari/g1 O presidente Luiz Inácio Lula da Silva (PT) criticou nesta sexta-feira (18) o montante destinado às emendas parlamentares no Orçamento da União de 2027, aprovado pelo Congresso Nacional. \"Eu fiquei sa",
+"hora": "18/12 21:34",
+"p": 1797640484,
+"outros": []
 },
 {
 "id": 1520,
@@ -5071,33 +5082,6 @@
 "f": "PlatôBR",
 "t": "Sem sinal da Caixa, futuro do BRB ainda depende de outra votação na CLDF",
 "l": "https://platobr.com.br/sem-sinal-da-caixa-futuro-do-brb-ainda-depende-de-outra-votacao-na-cldf"
-}
-]
-},
-{
-"id": 1231,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "Senado aprova projeto sobre catadores com R$ 1,54 bi em \"jabutis\" fiscais",
-"link": "https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-sobre-catadores-com-r-154-bi-em-jabutis-fiscais/",
-"sub": "Aprovação de jabutis fiscais de R$ 1,54 bi no Senado pressiona o ajuste fiscal e o risco país.",
-"hora": "16/12 21:40",
-"p": 1797468056,
-"outros": [
-{
-"f": "O Globo",
-"t": "Senado aprova projeto que concede benefícios fiscais à reciclagem com ‘jabutis’ sobre companhia aéreas e Copa do Mundo Feminina",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/16/senado-aprova-projeto-que-concede-beneficios-fiscais-a-reciclagem-com-jabutis-sobre-companhia-aereas-e-copa-do-mundo-feminina.ghtml"
-},
-{
-"f": "Folha",
-"t": "Senado aprova isenção de IBS e CBS para catadores de recicláveis",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-isencao-de-ibs-e-cbs-para-catadores-de-reciclaveis.shtml"
-},
-{
-"f": "Estadão",
-"t": "Senado aprova projeto de catadores com ‘jabutis’ para beneficiar Copa, cultura e aviação regional",
-"l": "https://www.estadao.com.br/economia/senado-aprova-projeto-de-catadores-com-jabutis-para-beneficiar-copa-cultura-e-aviacao-regional/"
 }
 ]
 }
