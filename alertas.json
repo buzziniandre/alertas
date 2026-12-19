@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 15:32",
+"atualizado": "19/12 15:34",
 "alertas": [
 {
 "id": 1538,
@@ -3049,17 +3049,6 @@
 ]
 },
 {
-"id": 1372,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Durigan afirma que ‘nada está fora da mesa’ nas discussões sobre o ajuste fiscal em 2027",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/17/durigan-afirma-que-nada-est-fora-da-mesa-nas-discusses-sobre-o-ajuste-fiscal-em-2027.ghtml",
-"sub": "O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira (17) que “nada está fora da mesa” nas discussões sobre o ajuste fiscal no próximo ano. Em café de encerramento do ano com jornalistas, o ministro disse que sempre defendeu medidas estruturais, como a limitação do crescimento real das d",
-"hora": "17/12 15:29",
-"p": 1797532172,
-"outros": []
-},
-{
 "id": 1393,
 "nota": 8,
 "fonte": "UOL",
@@ -3090,17 +3079,6 @@
 "sub": "O ministro da Fazenda afirmou hoje que o projeto aprovado ontem pelo Senado dando isenção a produtores rurais na Reforma Tributária pode elevar em 0,5% a alíquota geral da CBS, a Contribuição sobre Bens e Serviços. Segundo o ministro, cada novo benefício dado a um setor pressiona a alíquota geral, q",
 "hora": "17/12 13:04",
 "p": 1797523456,
-"outros": []
-},
-{
-"id": 1371,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Indicações para o BC serão ‘nomes técnicos’, mas ficarão para 2027, diz Durigan",
-"link": "https://valor.globo.com/financas/noticia/2026/12/17/indicacoes-para-o-bc-serao-nomes-tecnicos-mas-ficarao-para-2027-diz-durigan.ghtml",
-"sub": "O governo deve indicar nomes \"técnicos\" para as duas diretorias vagas do Banco Central, mas os nomes não devem seguir este ano para o Senado, disse há pouco o ministro da Fazenda, Dario Durigan, durante café da manhã com a imprensa. Ele comentou ter defendido o envio dos nomes na atual composição na",
-"hora": "17/12 12:37",
-"p": 1797521870,
 "outros": []
 }
 ]
