@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 08:22",
+"atualizado": "19/12 08:28",
 "alertas": [
 {
 "id": 1532,
@@ -4639,23 +4639,6 @@
 "outros": []
 },
 {
-"id": 1273,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "BC reduz pela metade projeção de crescimento do PIB em 2027, de 1,4% para 0,7%",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/bc-reduz-pela-metade-projecao-de-crescimento-do-pib-em-2027-de-14-para-07.shtml",
-"sub": "O Banco Central reduziu a projeção de crescimento do PIB (Produto Interno Bruto) em 2027 pela metade, de 1,4% para 0,7%, conforme relatório de política monetária divulgado nesta quinta-feira (17). Leia mais (12/17/2026 - 08h23)",
-"hora": "17/12 08:23",
-"p": 1797506580,
-"outros": [
-{
-"f": "Poder360",
-"t": "Banco Central reduz projeção de crescimento do PIB de 2027 para 0,7%",
-"l": "https://www.poder360.com.br/poder-economia/banco-central-reduz-projecao-de-crescimento-do-pib-de-2027-para-07/"
-}
-]
-},
-{
 "id": 1274,
 "nota": 7,
 "fonte": "Estadão",
@@ -4669,28 +4652,6 @@
 "f": "Valor",
 "t": "Relator incorpora ao Orçamento de 2027 pedidos do governo para atender promessas de campanha de Lula",
 "l": "https://valor.globo.com/politica/noticia/2026/12/17/relator-incorpora-ao-orcamento-de-2027-pedidos-do-governo-para-atender-promessas-de-campanha-de-lula.ghtml"
-}
-]
-},
-{
-"id": 1272,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "BC reduz estimativa de expansão do crédito em 2026 de 9,1% para 7,5%, vê desaceleração em 2027",
-"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/17/bc-reduz-estimativa-de-expansao-do-credito-em-2026-de-91-para-75-ve-desaceleracao-em-2027.htm",
-"sub": "BRASÍLIA, 17 Dez (Reuters) - O Banco Central prevê um crescimento do ?crédito no país ?de 7,5% este ano, ante estimativa de 9,1% feita em setembro, conforme dados ?do ?seu ?Relatório de Política Monetária divulgado ?nesta quinta-feira, prevendo ?um ritmo de alta de 7,1% em 2027, abaixo dos ?8,8% pre",
-"hora": "17/12 08:19",
-"p": 1797506394,
-"outros": [
-{
-"f": "Valor",
-"t": "IPCA tem chance de 67% de estourar meta de inflação também em 2027, diz BC",
-"l": "https://valor.globo.com/financas/noticia/2026/12/17/ipca-tem-chance-de-67percent-de-estourar-meta-de-inflacao-tambem-em-2027-diz-bc.ghtml"
-},
-{
-"f": "Valor",
-"t": "Endividamento das famílias mantém-se elevado desde 2021 e atingiu recorde 50,1% em agosto, afirma BC",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/17/endividamento-das-familias-mantem-se-elevado-desde-2021-e-atingiu-recorde-501percent-em-agosto-afirma-bc.ghtml"
 }
 ]
 }
