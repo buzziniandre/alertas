@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 20:04",
+"atualizado": "19/12 20:11",
 "alertas": [
 {
 "id": 1553,
@@ -2613,23 +2613,6 @@
 "hora": "17/12 20:16",
 "p": 1797549404,
 "outros": []
-},
-{
-"id": 1409,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Cleitinho anuncia que vai decretar de calamidade financeira em MG",
-"link": "https://www.metropoles.com/minas-gerais/cleitinho-anuncia-que-vai-decretar-de-calamidade-financeira-em-mg",
-"sub": "Governador eleito citou o déficit fiscal, pediu apoio dos Poderes e disse que os cortes devem atingir gastos da classe política",
-"hora": "17/12 20:10",
-"p": 1797549006,
-"outros": [
-{
-"f": "UOL",
-"t": "Diplomado, Cleitinho diz que decretar calamidade financeira de MG",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/diplomacao-cleitinho-azevedo-governo-mg.ghtm"
-}
-]
 }
 ]
 }
