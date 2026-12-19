@@ -1,6 +1,17 @@
 {
-"atualizado": "19/12 16:33",
+"atualizado": "19/12 16:40",
 "alertas": [
+{
+"id": 1547,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Governo adia início da Reforma Tributária para março de 2027",
+"link": "https://veja.abril.com.br/economia/governo-adia-inicio-da-reforma-tributaria-para-marco-de-2027/",
+"sub": "Iniciativa atende a pedido de confederações nacionais de setores econômicos e estende o período de testes até 1º de março",
+"hora": "19/12 16:38",
+"p": 1797709124,
+"outros": []
+},
 {
 "id": 1546,
 "nota": 7,
@@ -87,6 +98,11 @@
 "f": "O Globo",
 "t": "Governo anuncia acordo para adiar entrada em vigor de novos impostos da Reforma Tributária para março",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/19/governo-anuncia-acordo-para-adiar-entrada-em-vigor-do-cbs-para-marco.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Confederações elogiam governo por propor adiar reforma tributária",
+"l": "https://www.poder360.com.br/reforma-tributaria-2027/confederacoes-elogiam-governo-por-propor-adiar-reforma-tributaria/"
 }
 ]
 },
