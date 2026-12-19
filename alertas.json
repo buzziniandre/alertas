@@ -1,6 +1,17 @@
 {
-"atualizado": "19/12 06:08",
+"atualizado": "19/12 07:29",
 "alertas": [
+{
+"id": 1531,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "O chanceler 'solidamente de esquerda'",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-chanceler-solidamente-de-esquerda.ghtml",
+"sub": "Futuro chanceler, Audo Faleiros é definido assim por dois colegas do Itamaraty: \"Ele é solidamente de esquerda\" e \"bem à esquerda\". Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "19/12 07:22",
+"p": 1797675720,
+"outros": []
+},
 {
 "id": 1530,
 "nota": 7,
@@ -155,6 +166,11 @@
 "f": "Metrópoles",
 "t": "Lula diz que R$ 68,7 bilhões em emendas parlamentares é “quase um assalto”",
 "l": "https://www.metropoles.com/sao-paulo/lula-diz-que-r-687-bilhoes-em-emendas-parlamentares-e-quase-um-assalto"
+},
+{
+"f": "CBN",
+"t": "Lula critica liberação de R$ 68 bi em emendas parlamentares: 'quase um assalto'",
+"l": "https://cbn.globo.com/brasil/noticia/2026/12/19/lula-critica-liberacao-de-r-68-bi-em-emendas-parlamentares-quase-um-assalto.ghtml"
 }
 ]
 },
@@ -514,7 +530,13 @@
 "sub": "Maioria dos ministros rejeitou pedidos para adiar cobrança dos novos tributos; Corte ainda avaliará se regras são constitucionais",
 "hora": "18/12 17:12",
 "p": 1797624770,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "STF mantém início da reforma tributária para janeiro de 2027",
+"l": "https://www.metropoles.com/brasil/stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de-2027"
+}
+]
 },
 {
 "id": 1507,
