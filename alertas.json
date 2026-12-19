@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 20:57",
+"atualizado": "18/12 21:05",
 "alertas": [
 {
 "id": 1512,
@@ -15,6 +15,11 @@
 "f": "Folha",
 "t": "STF tem oito votos para aprovar proposta de Gilmar Mendes que barra pautas-bomba",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/stf-tem-oito-votos-para-aprovar-proposta-de-gilmar-mendes-que-barra-pautas-bomba.shtml"
+},
+{
+"f": "Valor",
+"t": "STF aprova, por unanimidade, proposta para conter pautas-bomba",
+"l": "https://valor.globo.com/politica/noticia/2026/12/18/stf-aprova-por-unanimidade-proposta-para-conter-pautas-bomba.ghtml"
 }
 ]
 },
@@ -5168,17 +5173,6 @@
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/17/pt-e-mdb-declaram-apoio-a-reeleicao-de-alcolumbre-para-a-presidencia-do-senado.htm"
 }
 ]
-},
-{
-"id": 1224,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Governo Lula e Câmara têm impasse com votação do Simples sem compensação financeira",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/camara-decide-votar-mudanca-no-simples-e-governo-lula-cobra-compensacao-por-perda-de-receita.shtml",
-"sub": "Manchete atualizada (antes: “Câmara decide votar mudança no Simples, e governo Lula cobra compensação por perda de receita”). A Câmara dos Deputados tenta votar até sexta-feira (18) o projeto de lei que aumenta os limites de faturamento para que empresas se enquadrem no Simples Nacional. O governo d",
-"hora": "16/12 21:05",
-"p": 1797465933,
-"outros": []
 }
 ]
 }
