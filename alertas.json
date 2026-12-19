@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 16:16",
+"atualizado": "19/12 16:18",
 "alertas": [
 {
 "id": 1545,
@@ -2205,23 +2205,6 @@
 "hora": "17/12 21:46",
 "p": 1797554767,
 "outros": []
-},
-{
-"id": 1386,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Supremo tem 7 votos para barrar pautas-bomba",
-"link": "https://valor.globo.com/politica/noticia/2026/12/17/stf-tem-6-a-0-para-aprovar-proposta-contra-pautas-bomba.ghtml",
-"sub": "Manchete atualizada (antes: “STF tem 6 a 0 para aprovar proposta contra ‘pautas-bomba’”). O Supremo Tribunal Federal (STF) já registra placar de 7 a 0 pela aprovação da proposta do ministro Gilmar Mendes para barrar as chamadas “pautas-bomba”, iniciativas que criam ou aumentam gastos sem indicação d",
-"hora": "17/12 21:45",
-"p": 1797554732,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "STF tem 7 votos a favor de medida contra \"pautas-bomba\" no Congresso",
-"l": "https://www.cnnbrasil.com.br/politica/stf-pautas-bomba-no-congresso/"
-}
-]
 },
 {
 "id": 1420,
