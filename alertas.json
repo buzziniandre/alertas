@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 07:31",
+"atualizado": "19/12 07:53",
 "alertas": [
 {
 "id": 1531,
@@ -258,6 +258,11 @@
 "f": "Valor",
 "t": "STF aprova, por unanimidade, proposta para conter pautas-bomba",
 "l": "https://valor.globo.com/politica/noticia/2026/12/18/stf-aprova-por-unanimidade-proposta-para-conter-pautas-bomba.ghtml"
+},
+{
+"f": "CBN",
+"t": "STF aprova, por unanimidade, proposta para conter 'pautas-bomba'",
+"l": "https://cbn.globo.com/brasil/noticia/2026/12/19/stf-aprova-por-unanimidade-proposta-para-conter-pautas-bomba.ghtml"
 }
 ]
 },
@@ -4759,17 +4764,6 @@
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/17/senado-aprova-adiamento-de-ibs-e-cbs-para-produtor-rural.ghtm"
 }
 ]
-},
-{
-"id": 1265,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Governo prorroga por mais dois meses imposto de exportação sobre petróleo",
-"link": "https://www.estadao.com.br/economia/governo-prorroga-mais-dois-meses-imposto-exportacao-petroleo/",
-"sub": "Prorrogação do imposto de exportação de petróleo por dois meses impacta arrecadação fiscal e contas externas.",
-"hora": "17/12 07:42",
-"p": 1797504170,
-"outros": []
 },
 {
 "id": 1267,
