@@ -1,15 +1,26 @@
 {
-"atualizado": "19/12 15:36",
+"atualizado": "19/12 15:38",
 "alertas": [
+{
+"id": 1541,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Reforma tributária: governo federal e estados vão propor adiar novo imposto federal sobre consumo para março",
+"link": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml",
+"sub": "Manchete atualizada (antes: “Reforma tributária: governo acolhe pedido de confederações e vai propor que novo imposto federal sobre consumo comece em 1º de março”). O Ministério da Fazenda informou neste sábado (19) que, em conjunto com a Advocacia Geral da União e o Comitê Gestor do IBS, representa",
+"hora": "19/12 15:38",
+"p": 1797705527,
+"outros": []
+},
 {
 "id": 1540,
 "nota": 8,
-"fonte": "G1",
-"titulo": "Reforma tributária: governo acolhe pedido de confederações e vai propor que novo imposto federal sobre consumo comece em 1º de março",
-"link": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml",
-"sub": "O Ministério da Fazenda informou neste sábado (19) que, em conjunto com a Advocacia Geral da União e o Comitê Gestor do IBS, acolheu pedido das Confederações Nacionais representativas de todos os setores econômicos brasileiros para propor ao Supremo Tribunal Federal um Acordo Judicial nos processos",
+"fonte": "O Globo",
+"titulo": "Governo anuncia acordo para adiar entrada em vigor do CBS para março",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/19/governo-anuncia-acordo-para-adiar-entrada-em-vigor-do-cbs-para-marco.ghtml",
+"sub": "O governo anunciou neste sábado uma acordo para adiar para março a entrada em vigo da Reforma Tributária. (texto em atualização)",
 "hora": "19/12 15:35",
-"p": 1797705306,
+"p": 1797705344,
 "outros": []
 },
 {
@@ -3037,38 +3048,6 @@
 "hora": "17/12 15:35",
 "p": 1797532539,
 "outros": []
-},
-{
-"id": 1373,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Celina agradece a Lula e ministros após fechar acordo para salvar BRB",
-"link": "https://www.metropoles.com/colunas/grande-angular/celina-agradece-a-lula-e-ministros-apos-fechar-acordo-para-salvar-brb",
-"sub": "Governadora Celina Leão (PP) anunciou nesta quinta-feira (17/12) que chegou a um acordo com o governo federal para salvar o BRB",
-"hora": "17/12 15:34",
-"p": 1797532456,
-"outros": [
-{
-"f": "PlatôBR",
-"t": "Celina anuncia acordo para salvar o BRB e garante que banco continuará público",
-"l": "https://platobr.com.br/celina-anuncia-acordo-para-salvar-o-brb-e-garante-que-banco-continuara-publico"
-},
-{
-"f": "Metrópoles",
-"t": "Servidores comemoram acordo para salvar BRB: “Dia de vitória”",
-"l": "https://www.metropoles.com/colunas/grande-angular/servidores-comemoram-acordo-para-salvar-brb-dia-de-vitoria"
-},
-{
-"f": "CNN Brasil",
-"t": "Justiça determina que B3 transfira 10,7 milhões de ações ao BRB",
-"l": "https://www.cnnbrasil.com.br/economia/money/negocios/justica-determina-que-b3-transfira-107-milhoes-de-acoes-ao-brb/"
-},
-{
-"f": "O Globo",
-"t": "DF terá que definir estrutura que receberá passivo do BRB para viabilizar acordo com governo federal",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/df-tera-que-definir-estrutura-que-recebera-passivo-do-brb-para-viabilizar-acordo-com-governo-federal.ghtml"
-}
-]
 },
 {
 "id": 1393,
