@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 17:10",
+"atualizado": "19/12 17:28",
 "alertas": [
 {
 "id": 1547,
@@ -26,6 +26,11 @@
 "f": "UOL",
 "t": "Confederações elogiam governo por proposta para adiar reforma tributária",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/19/confederacoes-elogiam-governo-por-proposta-para-adiar-reforma-tributaria.ghtm"
+},
+{
+"f": "Valor",
+"t": "Prazo adicional para reforma tributária pode ser usado para ampla campanha de informação, diz Appy",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/19/prazo-adicional-para-reforma-tributria-pode-ser-usado-para-ampla-campanha-de-informao-diz-appy.ghtml"
 }
 ]
 },
@@ -2773,23 +2778,6 @@
 "hora": "17/12 17:50",
 "p": 1797540626,
 "outros": []
-},
-{
-"id": 1395,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Reunião entre Lula e o Republicanos para resolver Portos e Aeroportos será no domingo",
-"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/reuniao-entre-lula-e-o-republicanos-para-resolver-portos-e-aeroportos-sera-no-domingo.ghtml",
-"sub": "Foi adiada para domingo a reunião prevista para hoje entre Marcos Pereira e Lula no Palácio da Alvorada para resolverem o rolo do Ministério de Portos e Aeroportos. Sinal de que ainda há muitas pontas soltas a serem costuradas antes dos dois se sentarem para conversar e decidir que será o titular da",
-"hora": "17/12 17:21",
-"p": 1797538905,
-"outros": [
-{
-"f": "O Globo",
-"t": "Lula terá reunião com Motta e presidente do Republicanos na próxima semana para definir ministérios",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/17/lula-tera-reuniao-com-motta-e-presidente-do-republicanos-na-proxima-semana-para-definir-ministerios.ghtml"
-}
-]
 },
 {
 "id": 1399,
