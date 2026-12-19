@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 16:40",
+"atualizado": "19/12 16:42",
 "alertas": [
 {
 "id": 1547,
@@ -7,6 +7,17 @@
 "fonte": "Veja",
 "titulo": "Governo adia início da Reforma Tributária para março de 2027",
 "link": "https://veja.abril.com.br/economia/governo-adia-inicio-da-reforma-tributaria-para-marco-de-2027/",
+"sub": "Iniciativa atende a pedido de confederações nacionais de setores econômicos e estende o período de testes até 1º de março",
+"hora": "19/12 16:38",
+"p": 1797709124,
+"outros": []
+},
+{
+"id": 1548,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Governo aceita adiar nova fase da reforma tributária para março de 2027",
+"link": "https://veja.abril.com.br/economia/governo-aceita-adiar-nova-fase-da-reforma-tributaria-para-marco-de-2027/",
 "sub": "Iniciativa atende a pedido de confederações nacionais de setores econômicos e estende o período de testes até 1º de março",
 "hora": "19/12 16:38",
 "p": 1797709124,
@@ -2822,17 +2833,6 @@
 "sub": "O volume reservado para investimentos diretos do governo em 2027 previsto no relatório do senador Eduardo Braga ficou em R$ 84,8 bilhões, uma alta de 4,9% na comparação com o previsto para obras públicas no orçamento de 2026. O crescimento não cobre a inflação projetada para este ano (5,3% ) e mostr",
 "hora": "17/12 16:43",
 "p": 1797536587,
-"outros": []
-},
-{
-"id": 1391,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "PT quer taxar grandes fortunas para subir teto do Simples; relator vê impacto de R$ 20 bi em 2029",
-"link": "https://www.estadao.com.br/economia/pt-quer-taxar-grandes-fortunas-para-subir-teto-do-simples-relator-ve-impacto-de-r-20-bi-em-2029/",
-"sub": "PT propõe taxar grandes fortunas para compensar aumento do Simples, gerando impacto fiscal de R$ 20 bilhões.",
-"hora": "17/12 16:31",
-"p": 1797535907,
 "outros": []
 },
 {
