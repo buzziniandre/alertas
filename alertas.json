@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 21:12",
+"atualizado": "18/12 21:14",
 "alertas": [
+{
+"id": 1520,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula anuncia deputado Alencar Santana como líder do governo",
+"link": "https://www.cnnbrasil.com.br/politica/lula-anuncia-deputado-alencar-santana-como-lider-do-governo/",
+"sub": "Nomeação de líder do governo na Câmara é peça chave para articulação do pacote fiscal e pautas econômicas.",
+"hora": "18/12 21:14",
+"p": 1797639286,
+"outros": []
+},
 {
 "id": 1519,
 "nota": 7,
