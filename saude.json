@@ -1,257 +1,257 @@
 {
  "periodo": [
-  "17/12 00:00",
-  "18/12 00:00"
+  "18/12 00:00",
+  "19/12 00:00"
  ],
  "ciclos": {
-  "total": 646,
+  "total": 644,
   "falhos": 0,
-  "maior_intervalo_sem_ciclo_bom_min": 3,
+  "maior_intervalo_sem_ciclo_bom_min": 4,
   "duracao_media_s": 14
  },
  "eventos": [
   {
    "tipo": "gemini",
    "fonte": "gemini-flash-lite-latest",
-   "n": 295,
-   "de": "00:02",
-   "ate": "23:57",
+   "n": 242,
+   "de": "00:00",
+   "ate": "23:51",
    "exemplo": "HTTP 503"
   },
   {
    "tipo": "gemini",
    "fonte": "gemini-3.5-flash-lite",
-   "n": 252,
-   "de": "00:02",
-   "ate": "23:57",
+   "n": 198,
+   "de": "00:00",
+   "ate": "23:51",
    "exemplo": "HTTP 503"
   },
   {
    "tipo": "fonte",
    "fonte": "Veja",
-   "n": 230,
-   "de": "01:01",
-   "ate": "23:18",
+   "n": 175,
+   "de": "02:59",
+   "ate": "22:28",
    "exemplo": "https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   },
   {
    "tipo": "fonte",
    "fonte": "Valor (impresso)",
-   "n": 139,
+   "n": 141,
    "de": "00:02",
-   "ate": "05:05",
-   "exemplo": "https://valor.globo.com/impresso/20261217/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261217/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+   "ate": "05:08",
+   "exemplo": "https://valor.globo.com/impresso/20261218/: timed out"
   },
   {
    "tipo": "fonte_vazia",
    "fonte": "Valor (impresso)",
-   "n": 139,
+   "n": 141,
    "de": "00:02",
-   "ate": "05:05",
+   "ate": "05:08",
    "exemplo": "https://valor.globo.com/impresso/{data}/"
+  },
+  {
+   "tipo": "fonte",
+   "fonte": "SBT News",
+   "n": 37,
+   "de": "21:01",
+   "ate": "22:21",
+   "exemplo": "https://sbtnews.sbt.com.br/rss.xml: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)"
   },
   {
    "tipo": "telegram",
    "fonte": "getUpdates",
-   "n": 16,
+   "n": 13,
    "de": "22:14",
    "ate": "22:14",
    "exemplo": "Bad Gateway"
   },
   {
    "tipo": "fonte",
+   "fonte": "G1",
+   "n": 5,
+   "de": "01:10",
+   "ate": "01:15",
+   "exemplo": "https://g1.globo.com/rss/g1/politica/: timed out"
+  },
+  {
+   "tipo": "fonte",
    "fonte": "UOL",
-   "n": 11,
-   "de": "02:07",
-   "ate": "20:39",
+   "n": 5,
+   "de": "02:18",
+   "ate": "04:46",
    "exemplo": "https://rss.uol.com.br/feed/noticias.xml: The read operation timed out"
   },
   {
+   "tipo": "fonte",
+   "fonte": "Valor",
+   "n": 5,
+   "de": "01:12",
+   "ate": "01:17",
+   "exemplo": "https://valor.globo.com/rss/valor/opiniao/: timed out"
+  },
+  {
+   "tipo": "fonte",
+   "fonte": "O Globo",
+   "n": 3,
+   "de": "01:07",
+   "ate": "01:15",
+   "exemplo": "https://oglobo.globo.com/rss/oglobo: timed out"
+  },
+  {
    "tipo": "fonte_vazia",
    "fonte": "UOL",
-   "n": 4,
-   "de": "06:56",
-   "ate": "15:05",
-   "exemplo": "https://rss.uol.com.br/feed/economia.xml"
+   "n": 3,
+   "de": "00:41",
+   "ate": "17:03",
+   "exemplo": "https://rss.uol.com.br/feed/noticias.xml"
   },
   {
-   "tipo": "fonte_vazia",
-   "fonte": "Valor",
+   "tipo": "fonte",
+   "fonte": "CBN",
    "n": 2,
-   "de": "21:01",
-   "ate": "21:03",
-   "exemplo": "https://valor.globo.com/rss/valor/"
+   "de": "19:44",
+   "ate": "19:51",
+   "exemplo": "https://cbn.globo.com/rss/cbn: timed out"
   },
   {
    "tipo": "fonte",
-   "fonte": "CNN Brasil",
+   "fonte": "PlatôBR",
    "n": 1,
-   "de": "09:25",
-   "ate": "09:25",
-   "exemplo": "https://www.cnnbrasil.com.br/ultimas-noticias/: Client error '403 Forbidden' for url 'https://www.cnnbrasil.com.br/ultimas-noticias/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+   "de": "09:00",
+   "ate": "09:00",
+   "exemplo": "https://platobr.com.br/feed: The read operation timed out"
   },
   {
    "tipo": "fonte",
-   "fonte": "Estadão",
+   "fonte": "Poder360",
    "n": 1,
-   "de": "17:29",
-   "ate": "17:29",
-   "exemplo": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/: _ssl.c:993: The handshake operation timed out"
-  },
-  {
-   "tipo": "fonte",
-   "fonte": "Metrópoles",
-   "n": 1,
-   "de": "02:46",
-   "ate": "02:46",
-   "exemplo": "https://www.metropoles.com/: Exceeded maximum allowed redirects."
-  },
-  {
-   "tipo": "fonte_vazia",
-   "fonte": "CNN Brasil",
-   "n": 1,
-   "de": "09:25",
-   "ate": "09:25",
-   "exemplo": "https://www.cnnbrasil.com.br/ultimas-noticias/"
+   "de": "22:26",
+   "ate": "22:26",
+   "exemplo": "https://www.poder360.com.br/feed/: The read operation timed out"
   },
   {
    "tipo": "fonte_vazia",
    "fonte": "G1",
    "n": 1,
-   "de": "19:30",
-   "ate": "19:30",
+   "de": "03:55",
+   "ate": "03:55",
    "exemplo": "https://g1.globo.com/rss/g1/economia/"
-  },
-  {
-   "tipo": "fonte_vazia",
-   "fonte": "Metrópoles",
-   "n": 1,
-   "de": "02:46",
-   "ate": "02:46",
-   "exemplo": "https://www.metropoles.com/"
-  },
-  {
-   "tipo": "fonte_vazia",
-   "fonte": "PlatôBR",
-   "n": 1,
-   "de": "03:37",
-   "ate": "03:37",
-   "exemplo": "https://platobr.com.br/feed"
   },
   {
    "tipo": "fonte_vazia",
    "fonte": "SBT News",
    "n": 1,
-   "de": "09:29",
-   "ate": "09:29",
+   "de": "20:08",
+   "ate": "20:08",
    "exemplo": "https://sbtnews.sbt.com.br/rss.xml"
   }
  ],
  "fontes_sem_noticia": [],
  "lidos_por_fonte": {
-  "CBN": 64,
-  "CNN Brasil": 290,
-  "Estadão": 96,
-  "Folha": 272,
-  "G1": 60,
-  "Metrópoles": 447,
-  "O Globo": 383,
-  "PlatôBR": 18,
-  "Poder360": 126,
-  "SBT News": 86,
-  "UOL": 645,
-  "Valor": 281,
-  "Valor (impresso)": 35,
-  "Veja": 213
+  "CBN": 54,
+  "CNN Brasil": 239,
+  "Estadão": 69,
+  "Folha": 223,
+  "G1": 41,
+  "Metrópoles": 405,
+  "O Globo": 376,
+  "PlatôBR": 16,
+  "Poder360": 109,
+  "SBT News": 76,
+  "UOL": 541,
+  "Valor": 294,
+  "Valor (impresso)": 1,
+  "Veja": 200
  },
  "gemini": {
-  "chamadas": 553,
-  "tokens_in": 3365213,
-  "tokens_out": 198891
+  "chamadas": 523,
+  "tokens_in": 3320825,
+  "tokens_out": 166421
  },
  "alertas": {
-  "total": 181,
-  "fatos_repetidos_sem_aviso": 120
+  "total": 98,
+  "fatos_repetidos_sem_aviso": 49
  },
  "atraso_alerta_min": {
-  "mediana": 3.54070459206899,
-  "p90": 13.025758143266042,
-  "max": 180.9476728161176,
+  "mediana": 3.367644997437795,
+  "p90": 9.20806440114975,
+  "max": 19.290005453427632,
   "mais_lentos": [
    {
-    "min": 181,
+    "min": 19,
+    "fonte": "UOL",
+    "titulo": "Pacote fiscal melhora primário, mas não segura dívida ante PIB, diz IFI"
+   },
+   {
+    "min": 19,
     "fonte": "O Globo",
-    "titulo": "Ministro da Fazenda diz que projeto de aumento do teto do Simples pode causar perda de arrecadação até R$ 100 bi por ano"
+    "titulo": "Após emplacar aliado, Geraldo Alckmin articula atuação conjunta de Defesa e Segurança em fronteiras"
    },
    {
-    "min": 175,
-    "fonte": "CBN",
-    "titulo": "Durigan diz que isenção a produtores rurais pode elevar em 0,5% a alíquota geral da CBS"
-   },
-   {
-    "min": 175,
-    "fonte": "Valor",
-    "titulo": "Indicações para o BC serão ‘nomes técnicos’, mas ficarão para 2027, diz Durigan"
+    "min": 18,
+    "fonte": "Estadão",
+    "titulo": "Presidente da Fiemg critica governo Lula por reduzir verba do Sistema S"
    }
   ]
  },
  "atraso_coleta_min": {
   "CBN": {
-   "mediana": 7.7,
-   "p90": 61.3,
-   "n": 58
+   "mediana": 7.6,
+   "p90": 14.3,
+   "n": 54
   },
   "Estadão": {
    "mediana": 9.2,
-   "p90": 17.6,
-   "n": 96
+   "p90": 17.7,
+   "n": 68
   },
   "Folha": {
-   "mediana": 4.8,
-   "p90": 6.6,
-   "n": 272
+   "mediana": 4.5,
+   "p90": 5.9,
+   "n": 223
   },
   "G1": {
-   "mediana": 4.0,
-   "p90": 6.3,
-   "n": 60
+   "mediana": 3.0,
+   "p90": 5.4,
+   "n": 41
   },
   "O Globo": {
-   "mediana": 7.9,
-   "p90": 16.5,
-   "n": 362
+   "mediana": 7.7,
+   "p90": 13.4,
+   "n": 374
   },
   "PlatôBR": {
-   "mediana": 1.1,
-   "p90": 1.8,
-   "n": 16
+   "mediana": 1.2,
+   "p90": 1.4,
+   "n": 12
   },
   "Poder360": {
-   "mediana": 1.4,
-   "p90": 2.5,
-   "n": 126
+   "mediana": 1.5,
+   "p90": 2.9,
+   "n": 109
   },
   "SBT News": {
-   "mediana": 2.6,
-   "p90": 4.6,
-   "n": 86
+   "mediana": 2.5,
+   "p90": 4.1,
+   "n": 76
   },
   "UOL": {
-   "mediana": 4.0,
-   "p90": 11.8,
-   "n": 645
+   "mediana": 4.1,
+   "p90": 12.4,
+   "n": 540
   },
   "Valor": {
-   "mediana": 5.5,
-   "p90": 9.7,
-   "n": 269
+   "mediana": 6.8,
+   "p90": 8.6,
+   "n": 294
   },
   "Veja": {
-   "mediana": 2.2,
-   "p90": 5.6,
-   "n": 213
+   "mediana": 2.0,
+   "p90": 4.4,
+   "n": 199
   }
  },
- "gerado": "2026-12-18 06:45",
- "texto": "Robô de notícias — saúde de 17/12 00:00 a 18/12 00:00\n\nCiclos: 646 (0 com problema); maior intervalo sem ciclo bom: 3 min; duração média 14 s.\nGemini: 553 chamadas, 3,365,213 tokens de entrada, 198,891 de saída.\nAlertas: 181; fatos repetidos por outros veículos (sem notificação): 120.\n\nERROS E FALHAS\n- Gemini recusou — gemini-flash-lite-latest: 295x (00:02–23:57). Ex.: HTTP 503\n- Gemini recusou — gemini-3.5-flash-lite: 252x (00:02–23:57). Ex.: HTTP 503\n- fonte não respondeu — Veja: 230x (01:01–23:18). Ex.: https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- fonte não respondeu — Valor (impresso): 139x (00:02–05:05). Ex.: https://valor.globo.com/impresso/20261217/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261217/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n- fonte respondeu sem notícias — Valor (impresso): 139x (00:02–05:05). Ex.: https://valor.globo.com/impresso/{data}/\n- Telegram — getUpdates: 16x (22:14–22:14). Ex.: Bad Gateway\n- fonte não respondeu — UOL: 11x (02:07–20:39). Ex.: https://rss.uol.com.br/feed/noticias.xml: The read operation timed out\n- fonte respondeu sem notícias — UOL: 4x (06:56–15:05). Ex.: https://rss.uol.com.br/feed/economia.xml\n- fonte respondeu sem notícias — Valor: 2x (21:01–21:03). Ex.: https://valor.globo.com/rss/valor/\n- fonte não respondeu — CNN Brasil: 1x (09:25–09:25). Ex.: https://www.cnnbrasil.com.br/ultimas-noticias/: Client error '403 Forbidden' for url 'https://www.cnnbrasil.com.br/ultimas-noticias/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- fonte não respondeu — Estadão: 1x (17:29–17:29). Ex.: https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/: _ssl.c:993: The handshake operation timed out\n- fonte não respondeu — Metrópoles: 1x (02:46–02:46). Ex.: https://www.metropoles.com/: Exceeded maximum allowed redirects.\n- fonte respondeu sem notícias — CNN Brasil: 1x (09:25–09:25). Ex.: https://www.cnnbrasil.com.br/ultimas-noticias/\n- fonte respondeu sem notícias — G1: 1x (19:30–19:30). Ex.: https://g1.globo.com/rss/g1/economia/\n- fonte respondeu sem notícias — Metrópoles: 1x (02:46–02:46). Ex.: https://www.metropoles.com/\n- fonte respondeu sem notícias — PlatôBR: 1x (03:37–03:37). Ex.: https://platobr.com.br/feed\n- fonte respondeu sem notícias — SBT News: 1x (09:29–09:29). Ex.: https://sbtnews.sbt.com.br/rss.xml\n\nATRASO (minutos)\nDo horário de publicação ao alerta: mediana 4, 90% até 13, máximo 181.\n  · 181 min — O Globo: Ministro da Fazenda diz que projeto de aumento do teto do Simples pode causar perda de arrecadação até R$ 100 bi por ano\n  · 175 min — CBN: Durigan diz que isenção a produtores rurais pode elevar em 0,5% a alíquota geral da CBS\n  · 175 min — Valor: Indicações para o BC serão ‘nomes técnicos’, mas ficarão para 2027, diz Durigan\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 7.7 / 61.3 (n=58)\n  · Estadão: 9.2 / 17.6 (n=96)\n  · Folha: 4.8 / 6.6 (n=272)\n  · G1: 4.0 / 6.3 (n=60)\n  · O Globo: 7.9 / 16.5 (n=362)\n  · PlatôBR: 1.1 / 1.8 (n=16)\n  · Poder360: 1.4 / 2.5 (n=126)\n  · SBT News: 2.6 / 4.6 (n=86)\n  · UOL: 4.0 / 11.8 (n=645)\n  · Valor: 5.5 / 9.7 (n=269)\n  · Veja: 2.2 / 5.6 (n=213)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
+ "gerado": "2026-12-19 06:45",
+ "texto": "Robô de notícias — saúde de 18/12 00:00 a 19/12 00:00\n\nCiclos: 644 (0 com problema); maior intervalo sem ciclo bom: 4 min; duração média 14 s.\nGemini: 523 chamadas, 3,320,825 tokens de entrada, 166,421 de saída.\nAlertas: 98; fatos repetidos por outros veículos (sem notificação): 49.\n\nERROS E FALHAS\n- Gemini recusou — gemini-flash-lite-latest: 242x (00:00–23:51). Ex.: HTTP 503\n- Gemini recusou — gemini-3.5-flash-lite: 198x (00:00–23:51). Ex.: HTTP 503\n- fonte não respondeu — Veja: 175x (02:59–22:28). Ex.: https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- fonte não respondeu — Valor (impresso): 141x (00:02–05:08). Ex.: https://valor.globo.com/impresso/20261218/: timed out\n- fonte respondeu sem notícias — Valor (impresso): 141x (00:02–05:08). Ex.: https://valor.globo.com/impresso/{data}/\n- fonte não respondeu — SBT News: 37x (21:01–22:21). Ex.: https://sbtnews.sbt.com.br/rss.xml: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)\n- Telegram — getUpdates: 13x (22:14–22:14). Ex.: Bad Gateway\n- fonte não respondeu — G1: 5x (01:10–01:15). Ex.: https://g1.globo.com/rss/g1/politica/: timed out\n- fonte não respondeu — UOL: 5x (02:18–04:46). Ex.: https://rss.uol.com.br/feed/noticias.xml: The read operation timed out\n- fonte não respondeu — Valor: 5x (01:12–01:17). Ex.: https://valor.globo.com/rss/valor/opiniao/: timed out\n- fonte não respondeu — O Globo: 3x (01:07–01:15). Ex.: https://oglobo.globo.com/rss/oglobo: timed out\n- fonte respondeu sem notícias — UOL: 3x (00:41–17:03). Ex.: https://rss.uol.com.br/feed/noticias.xml\n- fonte não respondeu — CBN: 2x (19:44–19:51). Ex.: https://cbn.globo.com/rss/cbn: timed out\n- fonte não respondeu — PlatôBR: 1x (09:00–09:00). Ex.: https://platobr.com.br/feed: The read operation timed out\n- fonte não respondeu — Poder360: 1x (22:26–22:26). Ex.: https://www.poder360.com.br/feed/: The read operation timed out\n- fonte respondeu sem notícias — G1: 1x (03:55–03:55). Ex.: https://g1.globo.com/rss/g1/economia/\n- fonte respondeu sem notícias — SBT News: 1x (20:08–20:08). Ex.: https://sbtnews.sbt.com.br/rss.xml\n\nATRASO (minutos)\nDo horário de publicação ao alerta: mediana 3, 90% até 9, máximo 19.\n  · 19 min — UOL: Pacote fiscal melhora primário, mas não segura dívida ante PIB, diz IFI\n  · 19 min — O Globo: Após emplacar aliado, Geraldo Alckmin articula atuação conjunta de Defesa e Segurança em fronteiras\n  · 18 min — Estadão: Presidente da Fiemg critica governo Lula por reduzir verba do Sistema S\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 7.6 / 14.3 (n=54)\n  · Estadão: 9.2 / 17.7 (n=68)\n  · Folha: 4.5 / 5.9 (n=223)\n  · G1: 3.0 / 5.4 (n=41)\n  · O Globo: 7.7 / 13.4 (n=374)\n  · PlatôBR: 1.2 / 1.4 (n=12)\n  · Poder360: 1.5 / 2.9 (n=109)\n  · SBT News: 2.5 / 4.1 (n=76)\n  · UOL: 4.1 / 12.4 (n=540)\n  · Valor: 6.8 / 8.6 (n=294)\n  · Veja: 2.0 / 4.4 (n=199)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
 }
