@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 12:59",
+"atualizado": "19/12 13:01",
 "alertas": [
 {
 "id": 1537,
@@ -3759,23 +3759,6 @@
 "outros": []
 },
 {
-"id": 1329,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Banco Central vê risco em projeto que protege contas de políticos",
-"link": "https://sbtnews.sbt.com.br/noticia/economia/banco-central-ve-risco-em-projeto-que-protege-contas-de-politicos",
-"sub": "Galípolo diz que projeto pode gerar “duplo comando” entre legislação brasileira e normas internacionais de combate à lavagem de dinheiro; texto vai para sanção",
-"hora": "17/12 12:57",
-"p": 1797523056,
-"outros": [
-{
-"f": "O Globo",
-"t": "BC diz que regras para contas de políticos seguem convenções internacionais",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/bc-diz-que-regras-para-contas-de-politicos-seguem-convencoes-internacionais.ghtml"
-}
-]
-},
-{
 "id": 1330,
 "nota": 8,
 "fonte": "Folha",
@@ -3784,17 +3767,6 @@
 "sub": "O governo do Distrito Federal vai assumir dívidas do BRB (Banco de Brasília ), inclusive cerca de R$ 24 bilhões em depósitos judiciais , e usar recursos de fundos constitucionais para assegurar os pagamentos, disse nesta quinta-feira (17) o ministro Dario Durigan (Fazenda). Leia mais (12/17/2026 - 1",
 "hora": "17/12 12:57",
 "p": 1797523020,
-"outros": []
-},
-{
-"id": 1328,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Durigan critica subsídio a combustíveis e diz que Trabuco poderá ter grau de investimento no País",
-"link": "https://www.estadao.com.br/economia/durigan-critica-subsidio-a-combustiveis-e-diz-que-trabuco-podera-ter-grau-de-investimento-no-pais/",
-"sub": "Durigan critica subsídios a combustíveis e sinaliza grau de investimento caso o ajuste fiscal avance.",
-"hora": "17/12 12:44",
-"p": 1797522289,
 "outros": []
 },
 {
