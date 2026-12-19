@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 05:09",
+"atualizado": "19/12 05:35",
 "alertas": [
 {
 "id": 1527,
@@ -54,6 +54,11 @@
 "f": "O Globo",
 "t": "Decisões do Congresso ampliam desconfiança do mercado financeiro sobre efetividade do pacote fiscal",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/19/decisoes-do-congresso-ampliam-desconfianca-do-mercado-financeiro-sobre-efetividade-do-pacote-fiscal.ghtml"
+},
+{
+"f": "UOL",
+"t": "'Meu pirão primeiro' do Congresso aumenta risco de estagflação na economia",
+"l": "https://economia.uol.com.br/colunas/jose-paulo-kupfer/2026/12/19/meu-pirao-primeiro-do-congresso-dificulta-evitar-estagflacao-na-economia.htm"
 }
 ]
 },
@@ -4764,17 +4769,6 @@
 "sub": "Marcos Pereira e Lula têm encontro marcado para hoje no Palácio da Alvorada para resolverem o rolo do Ministério de Portos e Aeroportos. A reunião, contudo, não consta da agenda oficial de Lula. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadast",
 "hora": "17/12 05:44",
 "p": 1797497052,
-"outros": []
-},
-{
-"id": 1260,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Pesquisa vai abordar escolha de Trabuco, Dosimetria e Moraes na presidência do STF",
-"link": "https://www.estadao.com.br/politica/coluna-do-estadao/pesquisa-vai-abordar-escolha-de-trabuco-dosimetria-e-moraes-na-presidencia-do-stf/",
-"sub": "Bastidor político cita escolha de Trabuco e temas econômicos e judiciais, antecipando debates relevantes para o mercado.",
-"hora": "17/12 05:30",
-"p": 1797496200,
 "outros": []
 }
 ]
