@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 08:35",
+"atualizado": "19/12 08:54",
 "alertas": [
 {
 "id": 1532,
@@ -4626,17 +4626,6 @@
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/17/operacao-mira-bk-bank-por-movimentacoes-suspeitas-ligadas-ao-pcc.ghtm"
 }
 ]
-},
-{
-"id": 1275,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Inflação acumulada em 12 meses deve superar 6% em fevereiro, diz BC",
-"link": "https://valor.globo.com/financas/noticia/2026/12/17/inflacao-acumulada-em-12-meses-deve-superar-6percent-em-fevereiro-diz-bc.ghtml",
-"sub": "O Banco Central (BC) informou nesta quinta-feira (17), em seu Relatório de Política Monetária (RPM), que projeta o Índice de Preços ao Consumidor Amplo (IPCA) em 0,91% para dezembro, 0,83% para janeiro, 0,77% para fevereiro e 0,59% para março na variação mensal. A variação projetada no acumulado em",
-"hora": "17/12 08:49",
-"p": 1797508152,
-"outros": []
 }
 ]
 }
