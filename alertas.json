@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 15:45",
+"atualizado": "19/12 15:51",
 "alertas": [
 {
 "id": 1541,
@@ -10,7 +10,13 @@
 "sub": "Manchete atualizada (antes: “Reforma tributária: governo acolhe pedido de confederações e vai propor que novo imposto federal sobre consumo comece em 1º de março”). O Ministério da Fazenda informou neste sábado (19) que, em conjunto com a Advocacia Geral da União e o Comitê Gestor do IBS, representa",
 "hora": "19/12 15:38",
 "p": 1797705527,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Governo propõe adiar cobrança da reforma tributária para março",
+"l": "https://www.poder360.com.br/poder-economia/governo-propoe-adiar-cobranca-da-reforma-tributaria-para-marco/"
+}
+]
 },
 {
 "id": 1542,
@@ -2982,17 +2988,6 @@
 "sub": "Para o presidente do Banco Central, a sociedade impõe restrições ao ajuste fiscal que tornam difícil sanear as contas",
 "hora": "17/12 15:50",
 "p": 1797533449,
-"outros": []
-},
-{
-"id": 1376,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Lula 4 trocará comandantes militares; saiba quem deve assumir",
-"link": "https://oglobo.globo.com/blogs/vera-magalhaes/post/2026/12/lula-4-trocara-comandantes-militares-saiba-quem-deve-assumir.ghtml",
-"sub": "Além da confirmação de Márcio Elias Rosa como ministro da Defesa do governo Lula 4, também foi batido o martelo quanto à troca dos comandantes das Forças Armadas, e a escolha dos nomes também está praticamente certa. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matér",
-"hora": "17/12 15:46",
-"p": 1797533173,
 "outros": []
 },
 {
