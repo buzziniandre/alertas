@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 03:35",
+"atualizado": "19/12 04:03",
 "alertas": [
 {
 "id": 1526,
@@ -4828,28 +4828,6 @@
 "hora": "17/12 04:30",
 "p": 1797492600,
 "outros": []
-},
-{
-"id": 1255,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "STF começa a julgar hoje pedidos para adiar nova fase da reforma tributária",
-"link": "https://www.cnnbrasil.com.br/politica/stf-comeca-a-julgar-hoje-pedidos-para-adiar-nova-fase-da-reforma-tributaria/",
-"sub": "Início do julgamento no STF sobre adiamento da reforma tributária traz incerteza fiscal e inflacionária imediata.",
-"hora": "17/12 04:02",
-"p": 1797490939,
-"outros": [
-{
-"f": "O Globo",
-"t": "Impostos sobre os combustíveis mudam em janeiro",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/impostos-sobre-os-combustiveis-mudam-em-janeiro.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Plenário do STF: saiba quais ações estão na pauta desta 5ª feira",
-"l": "https://www.poder360.com.br/poder-justica/plenario-do-stf-saiba-quais-acoes-estao-na-pauta-desta-5a-feira-16/"
-}
-]
 }
 ]
 }
