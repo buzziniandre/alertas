@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 15:23",
+"atualizado": "19/12 15:32",
 "alertas": [
 {
 "id": 1538,
@@ -3093,17 +3093,6 @@
 "outros": []
 },
 {
-"id": 1370,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Governo não enviará neste ano ao Congresso projeto sobre supersalários, diz Durigan",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/17/governo-nao-enviara-neste-ano-ao-congresso-projeto-sobre-supersalarios-diz-durigan.ghtml",
-"sub": "O governo não enviará este ano ao Congresso Nacional o projeto de lei que regula os supersalários, informou, nesta quinta-feira (17), o ministro da Fazenda, Dario Durigan, durante café da manhã com a imprensa. Como mostrou o Valor, o governo elaborou um projeto de lei com um rol taxativo do que pode",
-"hora": "17/12 12:43",
-"p": 1797522189,
-"outros": []
-},
-{
 "id": 1371,
 "nota": 8,
 "fonte": "Valor",
@@ -3113,43 +3102,6 @@
 "hora": "17/12 12:37",
 "p": 1797521870,
 "outros": []
-},
-{
-"id": 1369,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Ministro da Fazenda diz que projeto de aumento do teto do Simples pode causar perda de arrecadação até R$ 100 bi por ano",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/17/ministro-da-fazenda-diz-que-projeto-de-aumento-do-teto-do-simples-pode-causar-perda-de-arrecadacao-ate-r-100-bi-por-ano.ghtml",
-"sub": "O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira que o projeto de lei que eleva o teto de faturamento do Simples Nacional, em tramitação no Congresso, pode provocar uma perda de arrecadação de até R$ 100 bilhões por ano para a União, estados e municípios. Durigan disse que o projeto",
-"hora": "17/12 12:29",
-"p": 1797521375,
-"outros": [
-{
-"f": "O Globo",
-"t": "Governo deve fechar o ano com déficit de até R$ 60 bilhões, dentro da meta fiscal, diz ministro da Fazenda",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-o-ano-com-deficit-de-ate-r-60-bilhoes-dentro-da-meta-fiscal-diz-ministro-da-fazenda.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Durigan: aumento de teto do Simples pode ter impacto de até R$ 100 bilhões",
-"l": "https://www.metropoles.com/brasil/durigan-aumento-de-teto-do-simples-pode-ter-impacto-de-ate-r-100-bilhoes"
-},
-{
-"f": "Folha",
-"t": "Simples deve ser reduzido, não ampliado",
-"l": "https://www1.folha.uol.com.br/colunas/braulio-borges/2026/12/simples-deve-ser-reduzido-nao-ampliado.shtml"
-},
-{
-"f": "Folha",
-"t": "Ampliação do Simples pode ter impacto de R$ 100 bi a partir de 2029, diz Durigan",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/ampliacao-do-simples-pode-ter-impacto-de-r-100-bi-a-partir-de-2029-diz-durigan.shtml"
-},
-{
-"f": "SBT News",
-"t": "Apesar de críticas da Fazenda, relator mantém aumento do teto do Simples",
-"l": "https://sbtnews.sbt.com.br/noticia/economia/apesar-de-criticas-da-fazenda-relator-mantem-aumento-do-teto-do-simples"
-}
-]
 }
 ]
 }
