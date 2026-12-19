@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 18:44",
+"atualizado": "19/12 18:50",
 "alertas": [
 {
 "id": 1549,
@@ -159,7 +159,7 @@
 },
 {
 "f": "CBN",
-"t": "Governo vai propor ao STF adiamento da cobrança dos novos impostos da Reforma Tributária",
+"t": "Reforma Tributária: governo vai propor ao STF adiamento da cobrança dos novos tributos",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/19/governo-vai-propor-ao-stf-adiamento-da-cobranca-dos-novos-impostos-da-reforma-tributaria.ghtml"
 }
 ]
@@ -2745,33 +2745,6 @@
 "f": "Poder360",
 "t": "Michelle declara apoio a Marinho na disputa pela presidência do Senado",
 "l": "https://www.poder360.com.br/poder-congresso/michelle-declara-apoio-a-marinho-na-disputa-pela-presidencia-do-senado/"
-}
-]
-},
-{
-"id": 1402,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Governo e Banco Central proíbem escritórios virtuais para bancos e fintechs",
-"link": "https://economia.uol.com.br/noticias/redacao/2026/12/17/governo-banco-central-cmn-escritorios-virtuais-bancos-fintechs.ghtm",
-"sub": "Conselho Monetário Nacional (CMN) proibiu nesta quinta-feira (17) que bancos, fintechs e administradoras de consórcios funcionem apenas com escritórios virtuais. A partir de agora, todas as institui...",
-"hora": "17/12 18:47",
-"p": 1797544020,
-"outros": [
-{
-"f": "Valor",
-"t": "CMN proíbe escritórios virtuais como sede de instituições financeiras",
-"l": "https://valor.globo.com/financas/noticia/2026/12/17/cmn-probe-escritrios-virtuais-como-sede-de-instituies-financeiras.ghtml"
-},
-{
-"f": "O Globo",
-"t": "BC proíbe escritório virtual e endurece regras para autorizar instituições financeiras",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/bc-proibe-escritorio-virtual-e-endurece-regras-para-autorizar-instituicoes-financeiras.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "CMN proíbe bancos de manter sede em escritórios virtuais",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cmn-proibe-bancos-de-manter-sede-em-escritorios-virtuais/"
 }
 ]
 }
