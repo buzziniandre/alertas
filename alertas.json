@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 17:28",
+"atualizado": "19/12 17:54",
 "alertas": [
 {
 "id": 1547,
@@ -10,7 +10,13 @@
 "sub": "Iniciativa atende a pedido de confederações nacionais de setores econômicos e estende o período de testes até 1º de março",
 "hora": "19/12 16:38",
 "p": 1797709124,
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "Governo aceita adiar início da reforma tributária para março de 2027",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/governo-aceita-adiar-inicio-da-reforma-tributaria-para-marco-de-2027"
+}
+]
 },
 {
 "id": 1548,
@@ -31,6 +37,11 @@
 "f": "Valor",
 "t": "Prazo adicional para reforma tributária pode ser usado para ampla campanha de informação, diz Appy",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/19/prazo-adicional-para-reforma-tributria-pode-ser-usado-para-ampla-campanha-de-informao-diz-appy.ghtml"
+},
+{
+"f": "Valor",
+"t": "Prazo maior pode evitar ‘impacto desnecessário’ da reforma tributária na inflação, diz Eduardo Fleury",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/19/prazo-maior-pode-evitar-impacto-desnecessrio-da-reforma-tributria-na-inflao-diz-eduardo-fleury.ghtml"
 }
 ]
 },
@@ -103,6 +114,11 @@
 "f": "CNN Brasil",
 "t": "Governo propõe acordo para adiar início de novos impostos da Reforma Tributária para março",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-acordo-para-adiar-inicio-de-novos-impostos-da-reforma-tributaria-para-marco/"
+},
+{
+"f": "Metrópoles",
+"t": "Setores apoiam pedido do governo para adiar início da Reforma Tributária",
+"l": "https://www.metropoles.com/brasil/setores-apoiam-pedido-do-governo-para-adiar-inicio-da-reforma-tributaria"
 }
 ]
 },
@@ -179,6 +195,11 @@
 "f": "CNN Brasil",
 "t": "Fachin cria órgão dentro do CNJ para análise de possíveis irregularidades em precatórios",
 "l": "https://www.cnnbrasil.com.br/politica/fachin-cria-orgao-dentro-do-cnj-para-analise-de-possiveis-irregularidades-em-precatorios/"
+},
+{
+"f": "Veja",
+"t": "CNJ institui Câmara de Precatórios com novas regras para minar irregularidades",
+"l": "https://veja.abril.com.br/economia/cnj-institui-camara-de-precatorios-com-novas-regras-para-minar-irregularidades/"
 }
 ]
 },
@@ -2767,17 +2788,6 @@
 "l": "https://www.poder360.com.br/poder-china/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-ate-2042/"
 }
 ]
-},
-{
-"id": 1396,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Relator propõe teto de R$ 7 milhões no Simples e taxa sobre pejotização",
-"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/17/relator-propoe-teto-de-r-7-milhoes-no-simples-e-taxa-sobre-pejotizacao.htm",
-"sub": "O deputado federal Jorge Goetten (Republicanos-SC) propôs aumentar de R$ 4,8 milhões para R$ 7 milhões o teto de faturamento para enquadramento das empresas no Simples Nacional. A proposta seria implementada gradualmente até 2029. A proposta também cria uma contribuição previdenciária de 10% para em",
-"hora": "17/12 17:50",
-"p": 1797540626,
-"outros": []
 },
 {
 "id": 1399,
