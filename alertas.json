@@ -1,6 +1,17 @@
 {
-"atualizado": "19/12 10:02",
+"atualizado": "19/12 10:10",
 "alertas": [
+{
+"id": 1534,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Fachin estipula regras para suspender pagamento de precatórios irregulares",
+"link": "https://www.metropoles.com/colunas/manoela-alcantara/fachin-estipula-regras-para-suspender-pagamento-de-precatorios-irregulares",
+"sub": "Resolução do CNJ prevê suspensão do pagamento de precatórios sob suspeita de fraude, duplicidade de cobrança ou erros nos cálculos",
+"hora": "19/12 10:09",
+"p": 1797685745,
+"outros": []
+},
 {
 "id": 1533,
 "nota": 7,
@@ -4382,23 +4393,6 @@
 "f": "G1",
 "t": "Quem é Márcio Elias Rosa, ex-número 2 de Alckmin anunciado como novo ministro da Defesa",
 "l": "https://g1.globo.com/politica/noticia/2026/12/17/quem-e-marcio-elias-rosa-anunciado-como-novo-ministro-da-defesa-do-proximo-mandato-de-lula.ghtml"
-}
-]
-},
-{
-"id": 1287,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Governo anuncia Elias Rosa para ministro da Defesa no 4º mandato de Lula",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/lula-oficializa-elias-rosa-como-novo-ministro-da-defesa-no-quarto-mandato.ghtm",
-"sub": "Manchete atualizada (antes: “Lula escolhe Elias Rosa como novo Ministro da Defesa no quarto mandato”). O presidente Lula confirmou hoje que Márcio Elias Rosa será o novo ministro da Defesa a partir de 2027.",
-"hora": "17/12 10:10",
-"p": 1797513030,
-"outros": [
-{
-"f": "Folha",
-"t": "Lula confirma Márcio Elias Rosa, aliado de Alckmin, como ministro da Defesa",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-marcio-elias-rosa-aliado-de-alckmin-como-ministro-da-defesa.shtml"
 }
 ]
 },
