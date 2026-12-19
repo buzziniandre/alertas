@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 23:38",
+"atualizado": "18/12 23:49",
 "alertas": [
 {
 "id": 1523,
@@ -4969,48 +4969,6 @@
 "f": "O Globo",
 "t": "O G20 dos desaforos",
 "l": "https://oglobo.globo.com/blogs/miriam-leitao/coluna/2026/12/o-g20-dos-desaforos.ghtml"
-}
-]
-},
-{
-"id": 1245,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Governo do DF pede ao STF suspensão de processo que obrigava FGC e União a socorrer BRB",
-"link": "https://www.estadao.com.br/economia/governo-do-df-pede-ao-stf-que-suspenda-de-processo-que-obrigava-fgc-e-uniao-a-socorrer-brb/",
-"sub": "Governo do DF recua no pedido de socorro ao BRB, reduzindo risco de impacto fiscal direto na União.",
-"hora": "16/12 23:39",
-"p": 1797475168,
-"outros": [
-{
-"f": "Folha",
-"t": "'Os políticos estão pressionando', diz diretor do BC em mensagem sobre o Master",
-"l": "https://c-level.folha.uol.com.br/financas/2026/12/os-politicos-estao-pressionando-diz-diretor-do-bc-em-mensagem-sobre-o-master.shtml"
-},
-{
-"f": "O Globo",
-"t": "Em conversas com Vorcaro, Tanure admite ser sócio do Master e discute aportes em empresas",
-"l": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/em-conversas-com-vorcaro-tanure-admite-ser-socio-do-master-e-discute-aportes-em-empresas.ghtml"
-},
-{
-"f": "UOL",
-"t": "Governo do DF pede ao STF suspensăo de processo sobre socorro ao BRB",
-"l": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/17/governo-do-df-pede-ao-stf-suspensao-de-processo-que-obrigava-fgc-e-uniao-a-socorrer-brb.htm"
-},
-{
-"f": "SBT News",
-"t": "Caso Master: Fachin quer ouvir PGR antes de STF retomar sessão sobre Moraes",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/caso-master-fachin-quer-ouvir-pgr-antes-de-stf-retomar-sessao-sobre-moraes"
-},
-{
-"f": "Metrópoles",
-"t": "Fachin aciona PGR antes de retomar julgamento sobre Moraes no Caso Master",
-"l": "https://www.metropoles.com/colunas/manoela-alcantara/fachin-aciona-pgr-antes-de-retomar-julgamento-sobre-moraes-no-caso-master"
-},
-{
-"f": "CNN Brasil",
-"t": "Master: Fachin pede parecer da PGR antes de retomar julgamento sobre Moraes",
-"l": "https://www.cnnbrasil.com.br/blogs/luisa-martins/politica/master-fachin-pede-parecer-da-pgr-antes-de-retomar-julgamento-sobre-moraes/"
 }
 ]
 }
