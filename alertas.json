@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 20:02",
+"atualizado": "19/12 20:04",
 "alertas": [
 {
 "id": 1553,
@@ -2628,48 +2628,6 @@
 "f": "UOL",
 "t": "Diplomado, Cleitinho diz que decretar calamidade financeira de MG",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/diplomacao-cleitinho-azevedo-governo-mg.ghtm"
-}
-]
-},
-{
-"id": 1408,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Congresso derruba veto de Lula e libera reajustes a servidores do Judiciário, MP, Senado e TCU",
-"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/17/congresso-derruba-veto-de-lula-e-libera-reajustes-a-servidores-do-judiciario-mp-senado-e-tcu.htm",
-"sub": "O Congresso Nacional derrubou nesta quinta-feira, 17, um veto do presidente Luiz Inácio Lula da Silva (PT) ao reajuste dos salários dos servidores do Judiciário, do Ministério Público federal e do Conselho Nacional do Ministério Público.",
-"hora": "17/12 19:59",
-"p": 1797548340,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Congresso derruba vetos e libera reajustes no Judiciário, MPU, Senado e TCU",
-"l": "https://www.metropoles.com/brasil/congresso-derruba-vetos-e-libera-reajustes-no-judiciario-mpu-senado-e-tcu"
-},
-{
-"f": "SBT News",
-"t": "Congresso derruba vetos de Lula a reajustes de servidores do Judiciário",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/congresso-derruba-vetos-de-lula-a-reajustes-de-servidores-do-judiciario"
-},
-{
-"f": "CBN",
-"t": "Congresso derruba vetos e aprova aumento de salários do Judiciário e Senado",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/17/congresso-derruba-vetos-e-aprova-aumento-de-salarios-do-judiciario-e-senado.ghtml"
-},
-{
-"f": "Estadão",
-"t": "Congresso derruba vetos a reajustes salariais de servidores uma semana após aprovar ajuste fiscal",
-"l": "https://www.estadao.com.br/economia/congresso-derruba-vetos-a-reajustes-salariais-de-servidores-uma-semana-apos-aprovar-ajuste-fiscal/"
-},
-{
-"f": "Poder360",
-"t": "Congresso derruba vetos e libera reajuste a funcionários do Judiciário",
-"l": "https://www.poder360.com.br/poder-congresso/congresso-derruba-vetos-e-libera-reajuste-a-funcionarios-do-judiciario/"
-},
-{
-"f": "Valor",
-"t": "Congresso derruba vetos de Lula e mantém aumento a servidores do Senado, Judiciário, MP e TCU",
-"l": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-derruba-vetos-de-lula-e-mantem-aumento-a-servidores-do-senado-judiciario-mp-e-tcu.ghtml"
 }
 ]
 }
