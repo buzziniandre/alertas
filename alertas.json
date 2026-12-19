@@ -1,6 +1,17 @@
 {
-"atualizado": "18/12 21:05",
+"atualizado": "18/12 21:12",
 "alertas": [
+{
+"id": 1519,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Após filiação ao PT, Lula confirma que Boulos seguirá na Secretaria-Geral no próximo governo",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/18/apos-filiacao-ao-pt-lula-confirma-que-boulos-seguira-na-secretaria-geral-no-proximo-governo.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva confirmou nesta sexta-feira (18) a permanência de Guilherme Boulos à frente da Secretaria-Geral da Presidência no próximo mandato, a partir de janeiro de 2027. O anúncio aconteceu durante o ato de filiação do ministro ao Partido dos Trabalhadores (PT), em São B",
+"hora": "18/12 21:05",
+"p": 1797638740,
+"outros": []
+},
 {
 "id": 1512,
 "nota": 7,
@@ -370,7 +381,13 @@
 "sub": "O salário mínimo do Brasil a partir de 1º de janeiro de 2027 deve ser de R$ 1.743, cifra que representa um aumento de R$ 122 (ou de 7,5%) na comparação com o valor de 2026. Leia mais (12/18/2026 - 16h52)",
 "hora": "18/12 16:52",
 "p": 1797623520,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Salário mínimo será de R$ 1.743 em 2027, com aumento de R$ 122",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/18/salrio-mnimo-ser-de-r-1743-em-2027-com-aumento-de-r-122.ghtml"
+}
+]
 },
 {
 "id": 1504,
