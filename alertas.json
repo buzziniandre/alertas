@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 21:14",
+"atualizado": "18/12 21:30",
 "alertas": [
 {
 "id": 1520,
@@ -21,7 +21,13 @@
 "sub": "O presidente Luiz Inácio Lula da Silva confirmou nesta sexta-feira (18) a permanência de Guilherme Boulos à frente da Secretaria-Geral da Presidência no próximo mandato, a partir de janeiro de 2027. O anúncio aconteceu durante o ato de filiação do ministro ao Partido dos Trabalhadores (PT), em São B",
 "hora": "18/12 21:05",
 "p": 1797638740,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Boulos: Divergências passadas com PT ocorriam porque queríamos um partido 'mais à esquerda'",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/18/boulos-divergencias-passadas-com-pt-ocorriam-porque-queriamos-um-partido-mais-a-esquerda.htm"
+}
+]
 },
 {
 "id": 1512,
@@ -5151,28 +5157,6 @@
 "sub": "O BNDES (Banco Nacional de Desenvolvimento Econômico e Social) ganhou mais quatro anos para oferecer linhas de financiamento com custo subsidiado para projetos de inovação tecnológica e digitalização vinculados à nova política industrial do governo Lula (PT), a NIB (Nova Indústria Brasil). Leia mais",
 "hora": "16/12 21:34",
 "p": 1797467640,
-"outros": []
-},
-{
-"id": 1226,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "CNJ cria grupo para mapear ações de risco fiscal à União",
-"link": "https://www.poder360.com.br/poder-justica/cnj-cria-grupo-para-mapear-acoes-de-risco-fiscal-a-uniao/",
-"sub": "Coordenado por conselheiro do CNJ, grupo reúne AGU, PGFN e MPF e tem 180 dias para entregar diagnóstico",
-"hora": "16/12 21:28",
-"p": 1797467312,
-"outros": []
-},
-{
-"id": 1225,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Relator propõe elevar teto de faturamento do Simples para até R$ 7 milhões, em 2029",
-"link": "https://valor.globo.com/politica/noticia/2026/12/16/relator-propoe-elevar-teto-de-faturamento-do-simples-para-ate-r-7-milhoes-em-2029.ghtml",
-"sub": "O relator do projeto que amplia os limites de faturamento do Simples Nacional, deputado Jorge Goetten (Republicanos-SC), propõe elevar o teto da sexta e última faixa dos atuais R$ 4,8 milhões para R$ 5,4 milhões, em julho de 2027, R$ 6 milhões, em 2028, e R$ 7 milhões, em 2029. A atualização gradual",
-"hora": "16/12 21:24",
-"p": 1797467080,
 "outros": []
 },
 {
