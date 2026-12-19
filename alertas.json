@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 22:17",
+"atualizado": "18/12 22:37",
 "alertas": [
 {
 "id": 1521,
@@ -30,6 +30,16 @@
 "f": "Estadão",
 "t": "Lula diz que aumento de emendas é ‘quase um assalto’ e que essa será a ‘primeira briga’ do governo",
 "l": "https://www.estadao.com.br/politica/lula-diz-que-aumento-de-emendas-e-quase-um-assalto-e-que-essa-sera-a-primeira-briga-do-governo/"
+},
+{
+"f": "UOL",
+"t": "Lula: Emendas podem ser a nossa primeira briga no novo mandato",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/18/lula-emendas-podem-ser-a-nossa-primeira-briga-no-novo-mandato.htm"
+},
+{
+"f": "Veja",
+"t": "A reação de Lula ao valor recorde para emendas parlamentares em 2027",
+"l": "https://veja.abril.com.br/politica/a-reacao-de-lula-ao-valor-recorde-para-emendas-parlamentares-em-2027/"
 }
 ]
 },
@@ -85,6 +95,16 @@
 "f": "Veja",
 "t": "Lula anuncia Alencar Santana como novo líder do governo na Câmara",
 "l": "https://veja.abril.com.br/politica/lula-anuncia-alencar-santana-como-novo-lider-do-governo-na-camara/"
+},
+{
+"f": "Valor",
+"t": "Lula anuncia Alencar Santana (PT-SP) como líder do governo da Câmara",
+"l": "https://valor.globo.com/politica/noticia/2026/12/18/lula-anuncia-alencar-santana-pt-sp-como-lder-do-governo-da-cmara.ghtml"
+},
+{
+"f": "UOL",
+"t": "Alencar Santana será líder do governo na Câmara a partir do ano que vem",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/lula-escolhe-deputado-do-pt-para-liderar-governo-na-camara.ghtm"
 }
 ]
 },
@@ -5055,17 +5075,6 @@
 "l": "https://g1.globo.com/economia/noticia/2026/12/17/consumidores-pagarao-r478-bilhoes-em-subsidios-na-conta-de-energia-eletrica-em-2027-entenda.ghtml"
 }
 ]
-},
-{
-"id": 1239,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Senado aprova redução de 40% nos tributos para cias aéreas; renúncia estimada é de R$ 1,5 bi",
-"link": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/16/senado-aprova-reducao-de-40-nos-tributos-para-cias-aereas-renuncia-estimada-e-de-r-15-bi.htm",
-"sub": "O Senado aprovou nesta quarta-feira, 16, por 61 a 8, o Projeto de Lei Complementar com uma redução de 40% nas alíquotas do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS) para companhias aéreas enquadradas como regionais. O texto segue para sanção.",
-"hora": "16/12 21:51",
-"p": 1797468660,
-"outros": []
 }
 ]
 }
