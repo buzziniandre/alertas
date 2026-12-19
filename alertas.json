@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 21:45",
+"atualizado": "18/12 21:47",
 "alertas": [
 {
 "id": 1521,
@@ -5063,33 +5063,6 @@
 "hora": "16/12 21:51",
 "p": 1797468660,
 "outros": []
-},
-{
-"id": 1232,
-"nota": 7,
-"fonte": "PlatôBR",
-"titulo": "Celina recua no STF e aposta em negociação com Fazenda para socorrer BRB",
-"link": "https://platobr.com.br/celina-suspende-ofensiva-judicial-enquanto-negocia-socorro-ao-brb",
-"sub": "A governadora Celina Leão (PP) determinou, na noite desta quarta-feira, 16, que a Procuradoria-Geral do Distrito Federal (PGDF) suspenda qualquer iniciativa judicial relacionada ao BRB enquanto estiverem em curso as negociações para encontrar uma saída para a crise do banco. As conversas com o gover",
-"hora": "16/12 21:46",
-"p": 1797468360,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "GDF pede a Fux suspensão de processo contra União no caso do BRB",
-"l": "https://www.metropoles.com/colunas/grande-angular/gdf-pede-a-fux-suspensao-de-processo-contra-uniao-no-caso-do-brb"
-},
-{
-"f": "Metrópoles",
-"t": "Dino devolve processo sobre Moraes no caso Master ao plenário do STF",
-"l": "https://www.metropoles.com/brasil/dino-devolve-processo-sobre-moraes-no-caso-master-ao-plenario-do-stf"
-},
-{
-"f": "PlatôBR",
-"t": "Sem sinal da Caixa, futuro do BRB ainda depende de outra votação na CLDF",
-"l": "https://platobr.com.br/sem-sinal-da-caixa-futuro-do-brb-ainda-depende-de-outra-votacao-na-cldf"
-}
-]
 }
 ]
 }
