@@ -1,6 +1,28 @@
 {
-"atualizado": "19/12 15:34",
+"atualizado": "19/12 15:36",
 "alertas": [
+{
+"id": 1540,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Reforma tributária: governo acolhe pedido de confederações e vai propor que novo imposto federal sobre consumo comece em 1º de março",
+"link": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml",
+"sub": "O Ministério da Fazenda informou neste sábado (19) que, em conjunto com a Advocacia Geral da União e o Comitê Gestor do IBS, acolheu pedido das Confederações Nacionais representativas de todos os setores econômicos brasileiros para propor ao Supremo Tribunal Federal um Acordo Judicial nos processos",
+"hora": "19/12 15:35",
+"p": 1797705306,
+"outros": []
+},
+{
+"id": 1539,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula participa de live em meio à expectativa de anúncios de ministros",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/19/lula-participa-de-live-em-meio-a-expectativa-de-anuncios-de-ministros.ghtm",
+"sub": "O presidente Lula (PT) participa amanhã de uma transmissão ao vivo, às 11h, ao lado do deputado federal André Janones (Rede-MG), na chamada live do \"Exército do Lula\", em meio à expectativa do anúncio de novos nomes para a composição da Esplanada a partir de janeiro de 2027.",
+"hora": "19/12 15:34",
+"p": 1797705278,
+"outros": []
+},
 {
 "id": 1538,
 "nota": 7,
