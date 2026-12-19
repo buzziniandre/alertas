@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 15:43",
+"atualizado": "19/12 15:45",
 "alertas": [
 {
 "id": 1541,
@@ -10,6 +10,17 @@
 "sub": "Manchete atualizada (antes: “Reforma tributária: governo acolhe pedido de confederações e vai propor que novo imposto federal sobre consumo comece em 1º de março”). O Ministério da Fazenda informou neste sábado (19) que, em conjunto com a Advocacia Geral da União e o Comitê Gestor do IBS, representa",
 "hora": "19/12 15:38",
 "p": 1797705527,
+"outros": []
+},
+{
+"id": 1542,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Governo vai pedir ao STF adiamento por 2 meses de nova etapa da reforma tributária",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-vai-pedir-ao-stf-adiamento-por-2-meses-de-nova-etapa-da-reforma-tributaria.shtml",
+"sub": "O Ministério da Fazenda prepara uma proposta para adiar o início da reforma tributária por dois meses, apurou a Folha com um integrante do governo que trabalha na construção do texto. O acordo deve ser levado STF (Supremo Tribunal Federal) na segunda-feira (21). Leia mais (12/19/2026 - 15h38)",
+"hora": "19/12 15:38",
+"p": 1797705480,
 "outros": []
 },
 {
