@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 18:16",
+"atualizado": "19/12 18:31",
 "alertas": [
 {
 "id": 1549,
@@ -64,6 +64,11 @@
 "f": "Valor",
 "t": "Prazo maior pode evitar ‘impacto desnecessário’ da reforma tributária na inflação, diz Eduardo Fleury",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/19/prazo-maior-pode-evitar-impacto-desnecessrio-da-reforma-tributria-na-inflao-diz-eduardo-fleury.ghtml"
+},
+{
+"f": "Estadão",
+"t": "Adiamento da reforma tributária alivia empresas, mas gera dúvidas constitucionais, diz tributarista",
+"l": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-alivia-empresas-mas-gera-duvidas-constitucionais-diz-tributarista/"
 }
 ]
 },
@@ -141,6 +146,11 @@
 "f": "Metrópoles",
 "t": "Setores apoiam pedido do governo para adiar início da Reforma Tributária",
 "l": "https://www.metropoles.com/brasil/setores-apoiam-pedido-do-governo-para-adiar-inicio-da-reforma-tributaria"
+},
+{
+"f": "CBN",
+"t": "Governo vai propor ao STF adiamento da cobrança dos novos impostos da Reforma Tributária",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/19/governo-vai-propor-ao-stf-adiamento-da-cobranca-dos-novos-impostos-da-reforma-tributaria.ghtml"
 }
 ]
 },
@@ -2765,59 +2775,6 @@
 "hora": "17/12 18:40",
 "p": 1797543603,
 "outros": []
-},
-{
-"id": 1400,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Aguinaldo Ribeiro é dado como certo no MDIC após acordo do governo com PP para socorrer BRB",
-"link": "https://www.estadao.com.br/economia/aguinaldo-ribeiro-e-dado-como-certo-no-mdic-apos-acordo-do-governo-com-pp-para-socorrer-brb/",
-"sub": "Nomeação de Aguinaldo Ribeiro para o MDIC consolida acordo político com PP e estabiliza base governista.",
-"hora": "17/12 18:17",
-"p": 1797542276,
-"outros": []
-},
-{
-"id": 1399,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Petróleo fecha em alta de 4% com novos ataques no Golfo Pérsico; Brent encosta em US$ 90",
-"link": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/17/petroleo-fecha-em-alta-de-mais-de-3-com-novos-ataques-no-golfo-persico.htm",
-"sub": "Os contratos futuros do petróleo fecharam em alta nesta quinta-feira, 17, estendendo os ganhos da sessão passando, com o Brent se aproximando novamente dos US$ 90 o barril. Investidores monitoram a intensificação dos ataques a navios-tanque no Estreito de Ormuz e em outras partes do Golfo Pérsico.",
-"hora": "17/12 16:52",
-"p": 1797537120,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Cuba denuncia \"escalada agressiva\" dos EUA e alerta para resposta a ataque",
-"l": "https://www.cnnbrasil.com.br/internacional/cuba-denuncia-escalada-agressiva-dos-eua-e-alerta-para-resposta-a-ataque/"
-},
-{
-"f": "UOL",
-"t": "Petróleo fecha em alta, impulsionado por ataques a navios no Oriente Médio",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/17/petroleo-fecha-em-alta-impulsionado-por-ataques-a-navios-no-oriente-medio.htm"
-},
-{
-"f": "CNN Brasil",
-"t": "Petróleo fecha em alta de mais de 3% com novos ataques no Golfo Pérsico",
-"l": "https://www.cnnbrasil.com.br/economia/money/mercado/petroleo-fecha-em-alta-de-mais-de-3-com-novos-ataques-no-golfo-persico/"
-},
-{
-"f": "UOL",
-"t": "Irã afirma que quatro navios explodiram após colidir com minas em Ormuz",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/17/ira-afirma-que-quatro-navios-explodiram-apos-colidir-com-minas-em-ormuz.htm"
-},
-{
-"f": "Poder360",
-"t": "Irã atingiu pelo menos 8 petroleiros em um único dia",
-"l": "https://www.poder360.com.br/poder-internacional/ira-atingiu-pelo-menos-8-petroleiros-em-um-unico-dia/"
-},
-{
-"f": "Valor",
-"t": "Olympus deixará Irã por instabilidade gerada pela guerra contra EUA e Israel",
-"l": "https://valor.globo.com/empresas/noticia/2026/12/18/olympus-deixar-ir-por-instabilidade-gerada-pela-guerra-contra-eua-e-israel.ghtml"
-}
-]
 }
 ]
 }
