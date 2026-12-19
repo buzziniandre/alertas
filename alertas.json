@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 21:47",
+"atualizado": "18/12 21:49",
 "alertas": [
 {
 "id": 1521,
@@ -17,6 +17,17 @@
 "l": "https://www1.folha.uol.com.br/poder/2026/12/lula-associa-emendas-a-assalto-e-diz-que-boulos-e-erika-hilton-chegam-ao-pt-em-primeira-classe.shtml"
 }
 ]
+},
+{
+"id": 1522,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Congresso aprova 21 medidas em uma semana diminuindo potência do pacote de ajuste fiscal",
+"link": "https://www.estadao.com.br/economia/congresso-aprova-21-medidas-em-uma-semana-diminuindo-potencia-do-pacote-de-ajuste-fiscal/",
+"sub": "Congresso esvazia pacote fiscal ao aprovar medidas que reduzem o impacto do ajuste, elevando risco fiscal.",
+"hora": "18/12 21:42",
+"p": 1797640958,
+"outros": []
 },
 {
 "id": 1519,
