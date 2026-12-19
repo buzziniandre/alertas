@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 12:29",
+"atualizado": "19/12 12:35",
 "alertas": [
 {
 "id": 1537,
@@ -3928,28 +3928,6 @@
 "hora": "17/12 12:34",
 "p": 1797521681,
 "outros": []
-},
-{
-"id": 1317,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Lula anuncia permanência de Padilha no Ministério da Saúde",
-"link": "https://www.cnnbrasil.com.br/politica/lula-anuncia-permanencia-de-padilha-no-ministerio-da-saude/",
-"sub": "Lula confirma Padilha na Saúde no próximo mandato, definindo mais um nome da Esplanada.",
-"hora": "17/12 12:33",
-"p": 1797521599,
-"outros": [
-{
-"f": "UOL",
-"t": "Lula confirma permanência de Padilha na Saúde e diz que Esplanada está '99% pronta'",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/17/lula-confirma-permanencia-de-padilha-na-saude-e-diz-que-esplanada-esta-99-pronta.htm"
-},
-{
-"f": "Folha",
-"t": "Lula anuncia permanência de Padilha na Saúde e diz que equipe está 99% decidida",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-anuncia-permanencia-de-padilha-na-saude-e-diz-que-equipe-esta-99-decidida.shtml"
-}
-]
 },
 {
 "id": 1369,
