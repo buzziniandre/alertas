@@ -1,6 +1,17 @@
 {
-"atualizado": "19/12 19:36",
+"atualizado": "19/12 19:40",
 "alertas": [
+{
+"id": 1552,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Aliadas de Janja são cotadas para ocupar cargos no Lula 4",
+"link": "https://www.cnnbrasil.com.br/politica/aliadas-de-janja-sao-cotadas-para-ocupar-cargos-no-lula-4/",
+"sub": "Novos nomes cotados para cargos no primeiro escalão do governo Lula 4.",
+"hora": "19/12 19:40",
+"p": 1797720047,
+"outros": []
+},
 {
 "id": 1551,
 "nota": 7,
@@ -84,6 +95,16 @@
 "f": "SBT News",
 "t": "Governo aceita adiar início da reforma tributária para março de 2027",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/governo-aceita-adiar-inicio-da-reforma-tributaria-para-marco-de-2027"
+},
+{
+"f": "O Globo",
+"t": "Especialistas veem como positivo o acordo para adiar Reforma Tributária, mas alertam para instabilidade jurídica",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/19/especialistas-veem-como-positivo-o-acordo-para-adiar-reforma-tributaria-mas-alertam-para-instabilidade-juridica.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Governo anuncia acordo para adiar Reforma Tributária para março",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/19/governo-anuncia-acordo-para-adiar-entrada-em-vigor-do-cbs-para-marco.ghtml"
 }
 ]
 },
@@ -211,11 +232,6 @@
 "hora": "19/12 15:50",
 "p": 1797706202,
 "outros": [
-{
-"f": "O Globo",
-"t": "Governo anuncia acordo para adiar entrada em vigor de novos impostos da Reforma Tributária para março",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/19/governo-anuncia-acordo-para-adiar-entrada-em-vigor-do-cbs-para-marco.ghtml"
-},
 {
 "f": "Poder360",
 "t": "Confederações elogiam governo por propor adiar reforma tributária",
