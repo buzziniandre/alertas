@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 08:28",
+"atualizado": "19/12 08:35",
 "alertas": [
 {
 "id": 1532,
@@ -4637,23 +4637,6 @@
 "hora": "17/12 08:49",
 "p": 1797508152,
 "outros": []
-},
-{
-"id": 1274,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Orçamento 2027: Relator apresenta parecer com R$ 68,9 bilhões em emendas parlamentares",
-"link": "https://www.estadao.com.br/economia/orcamento-2027-relator-apresenta-parecer-com-r-689-bilhoes-emendas-parlamentares/",
-"sub": "Relator apresenta parecer do Orçamento 2027 com R$ 68,9 bi em emendas, impactando o debate fiscal.",
-"hora": "17/12 08:20",
-"p": 1797506423,
-"outros": [
-{
-"f": "Valor",
-"t": "Relator incorpora ao Orçamento de 2027 pedidos do governo para atender promessas de campanha de Lula",
-"l": "https://valor.globo.com/politica/noticia/2026/12/17/relator-incorpora-ao-orcamento-de-2027-pedidos-do-governo-para-atender-promessas-de-campanha-de-lula.ghtml"
-}
-]
 }
 ]
 }
