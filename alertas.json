@@ -1,6 +1,17 @@
 {
-"atualizado": "19/12 18:50",
+"atualizado": "19/12 18:53",
 "alertas": [
+{
+"id": 1550,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Trabuco está à frente das negociações sobre possível adiamento da reforma tributária",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/19/trabuco-esta-a-frente-das-negociacoes-sobre-possivel-adiamento-da-reforma-tributaria-segundo-fontes.ghtml",
+"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, vem conduzindo, pelo lado do governo federal, as negociações sobre o possível adiamento do início da reforma tributária, disseram duas fontes ao Valor. Neste sábado (19), o Ministério da Fazenda acolheu pedido de associações empresariais para que se",
+"hora": "19/12 18:42",
+"p": 1797716529,
+"outros": []
+},
 {
 "id": 1549,
 "nota": 7,
