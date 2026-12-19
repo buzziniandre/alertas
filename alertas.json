@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 15:12",
+"atualizado": "19/12 15:23",
 "alertas": [
 {
 "id": 1538,
@@ -3058,23 +3058,6 @@
 "hora": "17/12 15:29",
 "p": 1797532172,
 "outros": []
-},
-{
-"id": 1368,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Orçamento 2027: comissão aprova recorde de emendas e verbas para Lula 4",
-"link": "https://www.metropoles.com/brasil/orcamento-2027-comissao-aprova-687-bilhoes-em-emendas",
-"sub": "Manchete atualizada (antes: “Orçamento 2027: comissão aprova texto-base com R$ 68,7 bilhões em emendas”). Proposta reserva R$ 68,7 bilhões para emendas e R$ 24,2 bilhões extras para promessas do petista. Também prevê revisão de benefícios",
-"hora": "17/12 15:21",
-"p": 1797531676,
-"outros": [
-{
-"f": "SBT News",
-"t": "Lula terá de lutar para reduzir emendas parlamentares, diz Zarattini",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-tera-de-lutar-para-reduzir-emendas-parlamentares-diz-zarattini"
-}
-]
 },
 {
 "id": 1393,
