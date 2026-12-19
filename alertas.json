@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 16:00",
+"atualizado": "19/12 16:02",
 "alertas": [
 {
 "id": 1541,
@@ -2950,28 +2950,6 @@
 "hora": "17/12 16:01",
 "p": 1797534063,
 "outros": []
-},
-{
-"id": 1380,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Elias Rosa participa de 1ª agenda como futuro ministro da Defesa e conversa com comandantes das Forças Armadas",
-"link": "https://valor.globo.com/politica/noticia/2026/12/17/elias-rosa-participa-de-1-agenda-como-futuro-ministro-da-defesa-e-conversa-com-comandantes-das-foras-armadas.ghtml",
-"sub": "O ministro do Desenvolvimento, Indústria, Comércio e Serviços (Mdic), Márcio Elias Rosa, participou nesta quinta-feira (17) do primeiro evento como futuro chefe do Ministério da Defesa, cargo que ocupará a partir de 2027. Ao lado do presidente Luiz Inácio Lula da Silva, ele esteve em cerimônia de ap",
-"hora": "17/12 16:00",
-"p": 1797534006,
-"outros": [
-{
-"f": "UOL",
-"t": "Charleaux: Militares definem tripé de exigências a novo ministro da Defesa",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/charleaux-militares-definem-tripe-de-exigencias-a-novo-ministro-da-defesa.ghtm"
-},
-{
-"f": "CBN",
-"t": "Lula anuncia Márcio Elias na Defesa e confirma permanência de Padilha na Saúde",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/17/lula-anuncia-marcio-elias-na-defesa-e-confirma-permanencia-de-padilha-na-saude.ghtml"
-}
-]
 },
 {
 "id": 1393,
