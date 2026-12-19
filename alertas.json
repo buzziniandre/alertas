@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 12:48",
+"atualizado": "19/12 12:50",
 "alertas": [
 {
 "id": 1537,
@@ -3820,17 +3820,6 @@
 "outros": []
 },
 {
-"id": 1323,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Durigan: proposta de acordo prevê segregar R$ 24 bilhões do BRB",
-"link": "https://www.metropoles.com/brasil/durigan-proposta-de-acordo-preve-segregar-r-24-bilhoes-do-brb",
-"sub": "Afirmação foi realizada durante um café com jornalistas realizado na sede do ministério. Banco vive crise desde negócios com o Master",
-"hora": "17/12 12:48",
-"p": 1797522514,
-"outros": []
-},
-{
 "id": 1324,
 "nota": 7,
 "fonte": "Veja",
@@ -3846,17 +3835,6 @@
 "l": "https://www.poder360.com.br/poder-governo/lula-diz-que-seu-novo-governo-esta-99-pronto/"
 }
 ]
-},
-{
-"id": 1322,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Líder do PT quer taxar altas rendas para compensar aumento do teto do Simples",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/lider-do-pt-quer-taxar-altas-rendas-para-compensar-aumento-do-teto-do-simples.shtml",
-"sub": "O líder do PT na Câmara, Pedro Uczai (SC) , apresentou nesta quinta-feira (17) uma proposta para taxar grandes rendas, como forma de compensar a perda de arrecadação pelo aumento do teto do Simples Nacional . A mudança no regime tributário está para ser votada na Casa, mas travou diante da falta de",
-"hora": "17/12 12:45",
-"p": 1797522300,
-"outros": []
 },
 {
 "id": 1328,
