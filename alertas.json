@@ -1,6 +1,17 @@
 {
-"atualizado": "19/12 20:00",
+"atualizado": "19/12 20:02",
 "alertas": [
+{
+"id": 1553,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula se irrita com pressão para indicar ministros de novo governo",
+"link": "https://www.cnnbrasil.com.br/politica/lula-se-irrita-com-pressao-para-indicar-ministros-de-novo-governo/",
+"sub": "Lula demonstra irritação com pressões na montagem ministerial, sinalizando atritos nas negociações políticas.",
+"hora": "19/12 20:02",
+"p": 1797721350,
+"outros": []
+},
 {
 "id": 1552,
 "nota": 7,
@@ -2659,38 +2670,6 @@
 "f": "Valor",
 "t": "Congresso derruba vetos de Lula e mantém aumento a servidores do Senado, Judiciário, MP e TCU",
 "l": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-derruba-vetos-de-lula-e-mantem-aumento-a-servidores-do-senado-judiciario-mp-e-tcu.ghtml"
-}
-]
-},
-{
-"id": 1407,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Gol avança em financiamento de até R$ 2,7 bilhões do BNDES",
-"link": "https://aeromagazine.uol.com.br/artigo/gol-financiamento-bndes-27-bilhoes-fnac.html",
-"sub": "Gol Linhas Aéreas contrata garantia bancária para viabilizar financiamento de até R$ 2,7 bilhões do BNDES com recursos do Fundo Nacional de Aviação Civil",
-"hora": "17/12 19:40",
-"p": 1797547247,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Renegociação de dívidas rurais passa a incluir débitos desde 2021",
-"l": "https://www.cnnbrasil.com.br/agro/renegociacao-de-dividas-rurais-passa-a-incluir-debitos-desde-2021/"
-},
-{
-"f": "Valor",
-"t": "Gol assegura garantia bancária para financiamento de R$ 2,66 bilhões junto ao BNDES",
-"l": "https://valor.globo.com/empresas/noticia/2026/12/17/gol-assegura-garantia-bancria-para-financiamento-de-r-266-bilhes-junto-ao-bndes.ghtml"
-},
-{
-"f": "UOL",
-"t": "Gol firma garantia para financiamento de até R$ 2,7 bi com BNDES",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/17/gol-assegura-garantia-bancaria-para-financiamento-de-r-27-bilhoes-no-bndes.ghtm"
-},
-{
-"f": "CNN Brasil",
-"t": "Gol consegue garantia para financiamento de R$ 2,7 bi via BNDES",
-"l": "https://www.cnnbrasil.com.br/infra/gol-consegue-garantia-para-financiamento-de-r-27-bi-via-bndes/"
 }
 ]
 }
