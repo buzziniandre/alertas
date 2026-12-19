@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 08:59",
+"atualizado": "19/12 09:01",
 "alertas": [
 {
 "id": 1532,
@@ -43,7 +43,13 @@
 "sub": "Ministro do Planejamento diz que relatório não considera medidas de ajuste fiscal já aprovadas, contento “uma série de equívocos”",
 "hora": "19/12 05:55",
 "p": 1797670519,
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Bruno Moretti defende superávit fiscal e rebate previsões do IFI",
+"l": "https://www.estadao.com.br/economia/bruno-moretti-defende-superavit-fiscal-e-rebate-previsoes-do-ifi/"
+}
+]
 },
 {
 "id": 1528,
@@ -4541,17 +4547,6 @@
 "sub": "Senado deve votar PEC do fim da reeleição nesta quinta-feira",
 "hora": "17/12 09:10",
 "p": 1797509416,
-"outros": []
-},
-{
-"id": 1277,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "Ministro dos Transportes é cotado para equipe de Trabuco na Fazenda",
-"link": "https://www.cnnbrasil.com.br/politica/ministro-dos-transportes-e-cotado-para-equipe-de-trabuco-na-fazenda/",
-"sub": "Ministro cotado para equipe econômica de Trabuco na Fazenda gera expectativas de mercado.",
-"hora": "17/12 09:01",
-"p": 1797508860,
 "outros": []
 },
 {
