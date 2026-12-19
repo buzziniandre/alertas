@@ -1,6 +1,17 @@
 {
-"atualizado": "19/12 14:52",
+"atualizado": "19/12 14:54",
 "alertas": [
+{
+"id": 1538,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula participa de live amanhã em meio à expectativa sobre anúncios de Ministérios",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/19/lula-participa-de-live-amanha-em-meio-a-expectativa-sobre-anuncios-de-ministerios.htm",
+"sub": "O presidente Luiz Inácio Lula da Silva participa amanhã de uma transmissão ao vivo, às 11h, ao lado do deputado federal André Janones, na chamada live do \"Exército do Lula\". No momento, há expectativa de novos nomes para a composição da Esplanada a partir de janeiro de 2027. O presidente confirmou n",
+"hora": "19/12 14:42",
+"p": 1797702120,
+"outros": []
+},
 {
 "id": 1537,
 "nota": 7,
@@ -2715,17 +2726,6 @@
 "outros": []
 },
 {
-"id": 1359,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Deputado diz que Lula poupou órgão do PT de corte no sistema S e aciona TCU",
-"link": "https://www.metropoles.com/colunas/ramiro-brites/deputado-diz-que-lula-poupou-orgao-do-pt-de-corte-no-sistema-s-e-aciona-tcu",
-"sub": "Receita Federal deve dobrar retenção de imposto pago por empresas ao Sistema S; Deputado diz que Sebrae, comandado por petista, será poupado",
-"hora": "17/12 16:40",
-"p": 1797536429,
-"outros": []
-},
-{
 "id": 1391,
 "nota": 7,
 "fonte": "Estadão",
@@ -3247,17 +3247,6 @@
 "outros": []
 },
 {
-"id": 1360,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Orçamento 2027: Congresso infla orçamento de ministérios negociados com o Centrão no Lula 4",
-"link": "https://www.estadao.com.br/economia/orcamento-2027-congresso-infla-orcamento-de-ministerios-negociados-com-o-centrao-no-lula-4/",
-"sub": "Congresso infla orçamento de ministérios do Centrão no Lula 4, elevando riscos fiscais.",
-"hora": "17/12 14:53",
-"p": 1797529996,
-"outros": []
-},
-{
 "id": 1367,
 "nota": 7,
 "fonte": "Valor",
@@ -3318,39 +3307,6 @@
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/17/orcamento-de-2027-com-superavit-efetivo-de-r-438-bi-e-r-687-bi-em-emendas.ghtml"
 }
 ]
-},
-{
-"id": 1358,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Governo decidiu não enviar projeto dos supersalários após resistência do Congresso, afirma Durigan",
-"link": "https://www.estadao.com.br/politica/governo-decidiu-nao-enviar-projeto-dos-supersalarios-apos-resistencia-do-congresso-afirma-durigan/",
-"sub": "Governo decide não enviar projeto dos supersalários após resistência do Congresso, diz Durigan.",
-"hora": "17/12 14:42",
-"p": 1797529340,
-"outros": [
-{
-"f": "O Globo",
-"t": "Governo desiste de enviar projeto contra supersalários neste ano após alerta de líderes do Congresso, diz ministro da Fazenda",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/governo-desiste-de-enviar-projeto-contra-supersalarios-neste-ano-apos-alerta-de-lideres-do-congresso-diz-ministro-da-fazenda.ghtml"
-},
-{
-"f": "UOL",
-"t": "Governo decidiu não enviar projeto dos supersalários após resistência do Congresso, diz Durigan",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/17/governo-decidiu-nao-enviar-projeto-dos-supersalarios-apos-resistencia-do-congresso-diz-durigan.htm"
-}
-]
-},
-{
-"id": 1357,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Escolha de aliado de Alckmin para comandar Defesa mostra força do vice e tem apoio da caserna",
-"link": "https://www.estadao.com.br/politica/escolha-de-aliado-de-alckmin-para-comandar-defesa-mostra-forca-do-vice-e-tem-apoio-da-caserna/",
-"sub": "Escolha de aliado de Alckmin para a Defesa consolida força do vice e apoio da caserna.",
-"hora": "17/12 14:40",
-"p": 1797529227,
-"outros": []
 },
 {
 "id": 1382,
