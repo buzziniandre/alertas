@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 12:40",
+"atualizado": "19/12 12:44",
 "alertas": [
 {
 "id": 1537,
@@ -43,7 +43,13 @@
 "sub": "STF aprova proposta que barra pautas-bomba do Congresso, reduzindo risco fiscal e pressões sobre a curva de juros.",
 "hora": "19/12 11:50",
 "p": 1797691818,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "STF aprova proposta que barra 'pautas-bomba' do Congresso",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/19/stf-aprova-proposta-que-barra-pautas-bomba-do-congresso.htm"
+}
+]
 },
 {
 "id": 1534,
@@ -3883,17 +3889,6 @@
 "sub": "O governo não enviará este ano ao Congresso Nacional o projeto de lei que regula os supersalários, informou, nesta quinta-feira (17), o ministro da Fazenda, Dario Durigan, durante café da manhã com a imprensa. Como mostrou o Valor, o governo elaborou um projeto de lei com um rol taxativo do que pode",
 "hora": "17/12 12:43",
 "p": 1797522189,
-"outros": []
-},
-{
-"id": 1320,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Governo anuncia Márcio Elias Rosa, aliado de Alckmin, como ministro da Defesa",
-"link": "https://www.metropoles.com/brasil/governo-confirma-marcio-elias-rosa-no-ministerio-da-defesa",
-"sub": "Manchete atualizada (antes: “Márcio Elias Rosa é atual ministro do Desenvolvimento, Indústria, Comércio e Serviços e aliado do vice-presidente Geraldo Alckmin”).",
-"hora": "17/12 12:42",
-"p": 1797522167,
 "outros": []
 },
 {
