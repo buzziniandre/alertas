@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 08:54",
+"atualizado": "19/12 08:59",
 "alertas": [
 {
 "id": 1532,
@@ -4564,68 +4564,6 @@
 "hora": "17/12 08:58",
 "p": 1797508706,
 "outros": []
-},
-{
-"id": 1276,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "BC decreta liquidação extrajudicial de fintech suspeita de envolvimento com PCC",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/17/bc-decreta-liquidacao-extrajudicial-de-fintech-suspeita-de-envolvimento-com-pcc.ghtml",
-"sub": "O Banco Central decretou nesta quinta-feira a liquidação extrajudicial da da BK Instituição de Pagamento S.A. por “graves violações” aos deveres legais e essenciais ao regular funcionamento de instituições de pagamento. A fintech é suspeita de ter ligações com o PCC, conforme investigação da Operaçã",
-"hora": "17/12 08:53",
-"p": 1797508428,
-"outros": [
-{
-"f": "Valor",
-"t": "Banco Central decreta Liquidação Extrajudicial da BK Instituição de Pagamento",
-"l": "https://valor.globo.com/financas/noticia/2026/12/17/banco-central-decreta-liquidao-extrajudicial-da-bk-instituio-de-pagamento.ghtml"
-},
-{
-"f": "G1",
-"t": "Banco Central decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro",
-"l": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-liquidacao-extrajudicial-instituicao-de-pagamento.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Banco Central decreta liquidação de fintech suspeita de ligação ao PCC",
-"l": "https://www.metropoles.com/brasil/bk-bank-banco-central-decreta-liquidacao-de-fintech-suspeita-de-ligacao-ao-pcc"
-},
-{
-"f": "CNN Brasil",
-"t": "Banco Central decreta nova liquidação extrajudicial nesta quinta-feira (17)",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/banco-central-decreta-nova-liquidacao-extrajudicial-nesta-quinta-feira-17/"
-},
-{
-"f": "Folha",
-"t": "BC decreta liquidação de fintech alvo de operação contra PCC na Faria Lima",
-"l": "https://c-level.folha.uol.com.br/financas/2026/12/bc-decreta-liquidacao-de-fintech-alvo-de-operacao-contra-pcc-na-faria-lima.shtml"
-},
-{
-"f": "Valor",
-"t": "Liquidada pelo BC, fintech BK Bank foi descrita pela PF como ‘banco paralelo do PCC’",
-"l": "https://valor.globo.com/financas/noticia/2026/12/17/liquidada-pelo-bc-fintech-bk-bank-foi-descrita-pela-pf-como-banco-paralelo-do-pcc.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "BC decreta liquidação extrajudicial da BK Instituição de Pagamento",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/bc-decreta-liquidacao-extrajudicial-da-bk-instituicao-de-pagamento/"
-},
-{
-"f": "SBT News",
-"t": "BC liquida fintech investigada por ligação com o crime organizado",
-"l": "https://sbtnews.sbt.com.br/noticia/brasil/bc-liquida-fintech-investigada-por-ligacao-com-o-crime-organizado"
-},
-{
-"f": "UOL",
-"t": "Moraes-Vorcaro: Fachin manda PGR se manifestar, e julgamento fica para 2027",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/caso-moraes-vorcaro-fachin-sacramenta-que-julgamento-fica-para-2027.ghtm"
-},
-{
-"f": "UOL",
-"t": "Que é o BK Bank, liquidado hoje pelo Banco Central",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/17/operacao-mira-bk-bank-por-movimentacoes-suspeitas-ligadas-ao-pcc.ghtm"
-}
-]
 }
 ]
 }
