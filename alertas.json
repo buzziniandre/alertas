@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 15:10",
+"atualizado": "19/12 15:12",
 "alertas": [
 {
 "id": 1538,
@@ -3086,68 +3086,6 @@
 "hora": "17/12 15:06",
 "p": 1797530793,
 "outros": []
-},
-{
-"id": 1367,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Relatório do Orçamento 2027 prevê R$ 13 bilhões para investimentos estruturantes",
-"link": "https://valor.globo.com/politica/noticia/2026/12/17/relatorio-do-orcamento-2027-preve-r-13-bilhoes-para-investimentos-estruturantes.ghtml",
-"sub": "O relatório-geral do Projeto de Lei Orçamentária Anual (PLOA) de 2027, apresentado nesta quinta-feira (17) pelo senador Eduardo Braga (MDB-AM), prevê R$ 13 bilhões para o financiamento de investimentos estruturantes. Os recursos deverão ser destinados ao fundo, de natureza privada, criado pela Propo",
-"hora": "17/12 14:43",
-"p": 1797529396,
-"outros": [
-{
-"f": "Poder360",
-"t": "Comissão aprova Orçamento de R$ 7,5 tri com cortes fiscais em 2027",
-"l": "https://www.poder360.com.br/poder-congresso/comissao-aprova-orcamento-de-r-75-tri-com-cortes-fiscais-em-2027/"
-},
-{
-"f": "Estadão",
-"t": "Comissão do Congresso aprova Orçamento 2027 com recorde de R$ 69 bilhões em emendas parlamentares",
-"l": "https://www.estadao.com.br/economia/comissao-do-congresso-aprova-orcamento-2027-com-recorde-de-r-69-bilhoes-em-emendas-parlamentares/"
-},
-{
-"f": "CNN Brasil",
-"t": "Comissão aprova texto-base do Orçamento de 2027 com recorde de emendas",
-"l": "https://www.cnnbrasil.com.br/politica/comissao-aprova-projeto-do-orcamento-de-2027/"
-},
-{
-"f": "SBT News",
-"t": "Comissão mista aprova relatório do Orçamento de 2027",
-"l": "https://sbtnews.sbt.com.br/noticia/economia/comissao-mista-aprova-relatorio-do-orcamento-de-2027"
-},
-{
-"f": "UOL",
-"t": "Comissão aprova Orçamento de 2027 com recorde de R$ 68,7 bi em emendas",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/17/orcamento-2027-comissao-mista.ghtm"
-},
-{
-"f": "CNN Brasil",
-"t": "Com cortes, agricultura terá mais recursos no Orçamento de 2027",
-"l": "https://www.cnnbrasil.com.br/agro/com-cortes-agricultura-tera-mais-recursos-no-orcamento-de-2027/"
-},
-{
-"f": "CBN",
-"t": "Comissão aprova orçamento com aumento para Bolsa Família e R$ 68 milhões em emendas",
-"l": "https://cbn.globo.com/economia/noticia/2026/12/17/comissao-aprova-orcamento-com-aumento-para-bolsa-familia-e-r-68-milhoes-em-emendas.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Orçamento tem recorde de R$ 69 bi em emendas e relator nega compensação",
-"l": "https://www.poder360.com.br/poder-congresso/orcamento-tem-recorde-de-r-69-bi-em-emendas-e-relator-nega-compensacao/"
-},
-{
-"f": "G1",
-"t": "Comissão do Congresso aprova Orçamento com R$ 68,7 bilhões em emendas e recursos sob influência de parlamentares",
-"l": "https://g1.globo.com/politica/noticia/2026/12/17/comissao-do-congresso-aprova-orcamento-com-r-687-bi-para-emendas-e-reforco-no-bolsa-familia.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Comissão do Congresso aprova Orçamento com recorde de R$ 68,7 bi em emendas, apesar da pressão do ajuste",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/orcamento-de-2027-com-superavit-efetivo-de-r-438-bi-e-r-687-bi-em-emendas.ghtml"
-}
-]
 },
 {
 "id": 1382,
