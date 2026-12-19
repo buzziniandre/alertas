@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 22:00",
+"atualizado": "18/12 22:17",
 "alertas": [
 {
 "id": 1521,
@@ -17,9 +17,19 @@
 "l": "https://www1.folha.uol.com.br/poder/2026/12/lula-associa-emendas-a-assalto-e-diz-que-boulos-e-erika-hilton-chegam-ao-pt-em-primeira-classe.shtml"
 },
 {
+"f": "CBN",
+"t": "Lula diz que R$ 68 bilhões em emendas são “quase um assalto”",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/18/lula-diz-que-r-68-bilhoes-em-emendas-sao-quase-um-assalto.ghtml"
+},
+{
 "f": "UOL",
 "t": "Lula critica R$ 68 bi em emendas do Congresso: 'Um assalto'",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/lula-critica-r-68-bi-em-emendas-do-congresso-um-assalto.ghtm"
+},
+{
+"f": "Estadão",
+"t": "Lula diz que aumento de emendas é ‘quase um assalto’ e que essa será a ‘primeira briga’ do governo",
+"l": "https://www.estadao.com.br/politica/lula-diz-que-aumento-de-emendas-e-quase-um-assalto-e-que-essa-sera-a-primeira-briga-do-governo/"
 }
 ]
 },
@@ -65,6 +75,16 @@
 "f": "Poder360",
 "t": "Lula anuncia Alencar Santana como líder do governo na Câmara",
 "l": "https://www.poder360.com.br/poder-governo/lula-anuncia-alencar-santana-como-lider-do-governo-na-camara/"
+},
+{
+"f": "Metrópoles",
+"t": "Lula anuncia Alencar Santana como próximo líder do PT na Câmara",
+"l": "https://www.metropoles.com/brasil/lula-anuncia-alencar-santana-como-proximo-lider-do-pt-na-camara"
+},
+{
+"f": "Veja",
+"t": "Lula anuncia Alencar Santana como novo líder do governo na Câmara",
+"l": "https://veja.abril.com.br/politica/lula-anuncia-alencar-santana-como-novo-lider-do-governo-na-camara/"
 }
 ]
 },
@@ -5035,17 +5055,6 @@
 "l": "https://g1.globo.com/economia/noticia/2026/12/17/consumidores-pagarao-r478-bilhoes-em-subsidios-na-conta-de-energia-eletrica-em-2027-entenda.ghtml"
 }
 ]
-},
-{
-"id": 1238,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Câmara muda texto após pressão do governo e cita taxação de big techs para compensar benefícios",
-"link": "https://www.estadao.com.br/economia/governo-nega-brecha-em-pacote-fiscal-e-fala-em-medidas-legais-apos-aprovacao-de-jabutis-na-camara/",
-"sub": "Manchete atualizada (antes: “Governo nega brecha em pacote fiscal e fala em ‘medidas legais’ após aprovação de jabutis na Câmara”).",
-"hora": "16/12 22:14",
-"p": 1797470063,
-"outros": []
 },
 {
 "id": 1239,
