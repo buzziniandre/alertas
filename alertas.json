@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 04:03",
+"atualizado": "19/12 04:34",
 "alertas": [
 {
 "id": 1526,
@@ -10,7 +10,13 @@
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) deve manter Jorge Messias à frente da Advocacia-Geral da União (AGU) no seu próximo mandato. Além de contar com o ministro de confiança na equipe, a permanência de Messias na função permitirá que ele busque rearticular uma candidatura caso Lula venha a ins",
 "hora": "19/12 02:50",
 "p": 1797659411,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Com \"99%\" do ministério pronto, Lula ainda precisa resolver indefinições",
+"l": "https://www.metropoles.com/brasil/com-99-do-ministerio-pronto-lula-ainda-precisa-resolver-indefinicoes"
+}
+]
 },
 {
 "id": 1525,
@@ -32,7 +38,13 @@
 "sub": "Na contramão do pacote de ajuste fiscal, o Senado e a Câmara dos Deputados aprovaram em três dias nesta semana uma série de medidas que colocam em xeque o compromisso do Legislativo com o equilíbrio das contas públicas, ampliando despesas, renúncias fiscais, reajustes salariais para servidores, subs",
 "hora": "18/12 23:00",
 "p": 1797645600,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Decisões do Congresso ampliam desconfiança do mercado financeiro sobre efetividade do pacote fiscal",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/19/decisoes-do-congresso-ampliam-desconfianca-do-mercado-financeiro-sobre-efetividade-do-pacote-fiscal.ghtml"
+}
+]
 },
 {
 "id": 1524,
@@ -4775,48 +4787,6 @@
 "hora": "17/12 04:30",
 "p": 1797492659,
 "outros": []
-},
-{
-"id": 1256,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "OMC volta a discutir pedido do Brasil contra tarifaço dos EUA",
-"link": "https://www.metropoles.com/mundo/omc-volta-a-discutir-pedido-do-brasil-contra-tarifaco-dos-eua",
-"sub": "Órgão de Solução de Controvérsias volta a analisar pedido do Brasil para que a OMC julgue tarifaço aplicado pelos EUA a produtos brasileiros",
-"hora": "17/12 04:30",
-"p": 1797492612,
-"outros": [
-{
-"f": "Valor",
-"t": "Painel do Brasil contra os EUA atrai outros 46 países na OMC",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/17/painel-do-brasil-contra-os-eua-atrai-outros-46-paises-na-omc.ghtml"
-},
-{
-"f": "G1",
-"t": "OMC autoriza painel para analisar tarifas dos EUA contra o Brasil",
-"l": "https://g1.globo.com/economia/noticia/2026/12/17/omc-tarifas-eua-brasil.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "OMC concorda com painel para analisar tarifas dos EUA contra o Brasil",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/omc-concorda-com-painel-para-analisar-tarifas-dos-eua-contra-o-brasil/"
-},
-{
-"f": "Folha",
-"t": "Órgão da OMC aceita pedido do Brasil e cria painel para avaliar tarifas de Trump",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/orgao-da-omc-aceita-pedido-do-brasil-e-cria-painel-para-avaliar-tarifas-de-trump.shtml"
-},
-{
-"f": "O Globo",
-"t": "OMC aceita pedido do Brasil de escalar disputa contra EUA por tarifaço. Outros 45 países pedem para participar",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/omc-aceita-pedido-do-brasil-de-escalar-disputa-contra-eua-por-tarifaco-outros-45-paises-pedem-para-participar.ghtml"
-},
-{
-"f": "Poder360",
-"t": "OMC vai avaliar o tarifaço dos EUA contra o Brasil",
-"l": "https://www.poder360.com.br/poder-governo/omc-abre-painel-para-julgar-tarifaco-dos-eua-contra-o-brasil/"
-}
-]
 },
 {
 "id": 1257,
