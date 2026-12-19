@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 21:49",
+"atualizado": "18/12 22:00",
 "alertas": [
 {
 "id": 1521,
@@ -15,6 +15,11 @@
 "f": "Folha",
 "t": "Lula associa emendas a 'assalto' e diz que Boulos e Erika Hilton chegam ao PT em 'primeira classe'",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/lula-associa-emendas-a-assalto-e-diz-que-boulos-e-erika-hilton-chegam-ao-pt-em-primeira-classe.shtml"
+},
+{
+"f": "UOL",
+"t": "Lula critica R$ 68 bi em emendas do Congresso: 'Um assalto'",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/lula-critica-r-68-bi-em-emendas-do-congresso-um-assalto.ghtm"
 }
 ]
 },
@@ -5040,28 +5045,6 @@
 "sub": "Manchete atualizada (antes: “Governo nega brecha em pacote fiscal e fala em ‘medidas legais’ após aprovação de jabutis na Câmara”).",
 "hora": "16/12 22:14",
 "p": 1797470063,
-"outros": []
-},
-{
-"id": 1233,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Governo planeja veto a aumento do teto de faturamento do Simples Nacional",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/16/governo-indica-veto-ampliao-do-simples-sem-compensao-fiscal.ghtml",
-"sub": "Manchete atualizada (antes: “Governo indica veto à ampliação do Simples sem compensação fiscal”). O governo federal deverá vetar, por inconstitucionalidade, a ampliação dos limites de faturamento do Simples Nacional caso a medida seja aprovada pelo Congresso sem compensação pela perda de arrecadação",
-"hora": "16/12 21:58",
-"p": 1797469134,
-"outros": []
-},
-{
-"id": 1234,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Disputa pelo comando do MEC expõe conflitos na base petista",
-"link": "https://valor.globo.com/politica/noticia/2026/12/16/impasse-sobre-fonteles-no-mec-cria-rusga-no-pt-e-faz-lula-adiar-anuncios-de-novos-ministros.ghtml",
-"sub": "Manchete atualizada (antes: “Impasse sobre Fonteles no MEC cria rusga no PT e faz Lula adiar anúncios de novos ministros”). Divergências sobre a possível ida do governador reeleito do Piauí, Rafael Fonteles (PT), para o Ministério da Educação (MEC) foram o principal motivo para que o presidente Luiz",
-"hora": "16/12 21:58",
-"p": 1797469134,
 "outros": []
 },
 {
