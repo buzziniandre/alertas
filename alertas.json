@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 10:10",
+"atualizado": "19/12 10:17",
 "alertas": [
 {
 "id": 1534,
@@ -210,6 +210,11 @@
 "f": "CBN",
 "t": "Lula critica liberação de R$ 68 bi em emendas parlamentares: 'quase um assalto'",
 "l": "https://cbn.globo.com/brasil/noticia/2026/12/19/lula-critica-liberacao-de-r-68-bi-em-emendas-parlamentares-quase-um-assalto.ghtml"
+},
+{
+"f": "Poder360",
+"t": "R$ 68,7 bilhões de emendas é quase um assalto, diz Lula",
+"l": "https://www.poder360.com.br/poder-governo/r-687-bilhoes-de-emendas-e-quase-um-assalto-diz-lula/"
 }
 ]
 },
@@ -4367,44 +4372,6 @@
 "sub": "Governo estuda reciprocidade contra UE por veto a carnes, gerando tensão comercial com impacto cambial.",
 "hora": "17/12 10:17",
 "p": 1797513443,
-"outros": []
-},
-{
-"id": 1289,
-"nota": 8,
-"fonte": "Veja",
-"titulo": "Lula anuncia novo ministro da Defesa",
-"link": "https://veja.abril.com.br/politica/lula-anuncia-novo-ministro-da-defesa/",
-"sub": "Elias Rosa já fazia parte do governo, no comando do Ministério do Desenvolvimento, Indústria, Comércio e Serviços",
-"hora": "17/12 10:14",
-"p": 1797513298,
-"outros": [
-{
-"f": "SBT News",
-"t": "Governo confirma Márcio Elias Rosa para o Ministério da Defesa",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/governo-confirma-marcio-elias-rosa-para-o-ministerio-da-defesa"
-},
-{
-"f": "G1",
-"t": "Novo ministro da Defesa é celebrado pelas Forças Armadas",
-"l": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/17/novo-ministro-da-defesa-e-celebrado-pelas-forcas-armadas.ghtml"
-},
-{
-"f": "G1",
-"t": "Quem é Márcio Elias Rosa, ex-número 2 de Alckmin anunciado como novo ministro da Defesa",
-"l": "https://g1.globo.com/politica/noticia/2026/12/17/quem-e-marcio-elias-rosa-anunciado-como-novo-ministro-da-defesa-do-proximo-mandato-de-lula.ghtml"
-}
-]
-},
-{
-"id": 1288,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Relator do Orçamento prevê R$ 68 bilhões em emendas em 2027, 37,6% maior que neste ano",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/17/relator-do-orcamento-preve-r-68-bilhoes-em-emendas-em-2027-376percent-maior-que-neste-ano.ghtml",
-"sub": "O relator-geral do Orçamento de 2027, senador Eduardo Braga (MDB-AM), apresentou parecer que prevê R$ 68,7 bilhões para atender a emendas parlamentares. O montante não considera a redução de 10% nessas despesas estabelecida pelo pacote de ajuste fiscal aprovado pelo Congresso. A aplicação do corte f",
-"hora": "17/12 10:09",
-"p": 1797512941,
 "outros": []
 }
 ]
