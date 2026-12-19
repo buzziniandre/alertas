@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 08:19",
+"atualizado": "19/12 08:22",
 "alertas": [
 {
 "id": 1532,
@@ -194,7 +194,13 @@
 "sub": "Congresso esvazia pacote fiscal ao aprovar medidas que reduzem o impacto do ajuste, elevando risco fiscal.",
 "hora": "18/12 21:42",
 "p": 1797640958,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Congresso piora expectativas sobre contas públicas com aprovação de pacote de benesses",
+"l": "https://valor.globo.com/politica/noticia/2026/12/19/congresso-piora-expectativas-sobre-contas-pblicas-com-aprovao-de-pacote-de-benesses.ghtml"
+}
+]
 },
 {
 "id": 1519,
@@ -4646,23 +4652,6 @@
 "f": "Poder360",
 "t": "Banco Central reduz projeção de crescimento do PIB de 2027 para 0,7%",
 "l": "https://www.poder360.com.br/poder-economia/banco-central-reduz-projecao-de-crescimento-do-pib-de-2027-para-07/"
-}
-]
-},
-{
-"id": 1271,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "Banco Central prevê que inflação deve se distanciar \"ainda mais\" da meta",
-"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/banco-central-preve-que-inflacao-deve-se-distanciar-ainda-mais-da-meta/",
-"sub": "Sinalização de desancoragem das expectativas de inflação pressiona curva de juros e câmbio.",
-"hora": "17/12 08:20",
-"p": 1797506443,
-"outros": [
-{
-"f": "O Globo",
-"t": "Inflação tem 100% de chance de estourar a meta este ano e fica ao menos até meados de 2029 acima de 3%, diz BC",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/inflacao-tem-100percent-de-chance-de-estourar-a-meta-este-ano-e-fica-ao-menos-ate-meados-de-2029-acima-de-3percent-diz-bc.ghtml"
 }
 ]
 },
