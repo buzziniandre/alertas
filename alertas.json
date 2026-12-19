@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 08:06",
+"atualizado": "19/12 08:08",
 "alertas": [
 {
 "id": 1532,
@@ -758,7 +758,13 @@
 "sub": "Secretário Daniel Cardoso Leal vê oportunidade com o vencimento de R$ 1,18 trilhão em títulos remunerados pela taxa básica de juros",
 "hora": "18/12 16:00",
 "p": 1797620429,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Tesouro mira reduzir o peso da Selic na dívida em 2027",
+"l": "https://valor.globo.com/financas/intraday/post/2026/12/tesouro-mira-reduzir-o-peso-da-selic-na-divida-em-2027.ghtml"
+}
+]
 },
 {
 "id": 1491,
@@ -4724,33 +4730,6 @@
 "f": "UOL",
 "t": "Banco Central corta pela metade previsão de crescimento do PIB em 2027",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/17/relatorio-de-politica-monetaria-4t25.ghtm"
-}
-]
-},
-{
-"id": 1268,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Banco Central corta projeção de crescimento do PIB para 0,7% em 2027, pior resultado em sete anos, e prevê mais inflação",
-"link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-corta-projecao-de-crescimento-do-pib-para-07percent-em-2027-pior-resultado-em-sete-anos-e-preve-mais-inflacao.ghtml",
-"sub": "O Banco Central (BC) reduziu sua estimativa para o crescimento do Produto Interno Bruto (PIB) neste ano de 1,8% para 1,7%. Para 2027, o primeiro da nova gestão do presidente Luiz Inácio Lula da Silva, a autoridade monetária baixou a projeção de alta da economia de 1,4% pra 0,7% — o pior resultado em",
-"hora": "17/12 08:01",
-"p": 1797505318,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Banco Central reduz projeção de crescimento do PIB de 2027 para 0,7%",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/banco-central-reduz-projecao-de-crescimento-do-pib-de-2027-para-07/"
-},
-{
-"f": "SBT News",
-"t": "Banco Central corta projeção de crescimento do PIB de 2027 pela metade",
-"l": "https://sbtnews.sbt.com.br/noticia/economia/banco-central-corta-projecao-de-crescimento-do-pib-de-2027-pela-metade"
-},
-{
-"f": "Metrópoles",
-"t": "BC eleva projeção de inflação e reduz estimativa do PIB para 2026 e 2027",
-"l": "https://www.metropoles.com/brasil/bc-reduz-projecoes-para-pib-de-2026-e-2027"
 }
 ]
 }
