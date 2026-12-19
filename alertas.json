@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 19:16",
+"atualizado": "19/12 19:27",
 "alertas": [
 {
 "id": 1550,
@@ -41,6 +41,16 @@
 "f": "O Globo",
 "t": "Lula publica MP para viabilizar acordo de socorro ao BRB homologado pelo STF",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/19/lula-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb-homologado-pelo-stf.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Lula publica MP que autoriza crédito de R$ 3 bilhões ao BRB",
+"l": "https://www.poder360.com.br/poder-governo/lula-publica-mp-que-autoriza-credito-de-r-3-bilhoes-ao-brb/"
+},
+{
+"f": "CNN Brasil",
+"t": "Governo Lula publica MP após acordo do BRB ser homologado por Fux no STF",
+"l": "https://www.cnnbrasil.com.br/politica/governo-lula-publica-mp-apos-acordo-do-brb-ser-homologado-por-fux-no-stf/"
 }
 ]
 },
@@ -2676,53 +2686,6 @@
 "f": "CNN Brasil",
 "t": "Gol consegue garantia para financiamento de R$ 2,7 bi via BNDES",
 "l": "https://www.cnnbrasil.com.br/infra/gol-consegue-garantia-para-financiamento-de-r-27-bi-via-bndes/"
-}
-]
-},
-{
-"id": 1405,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Congresso derruba veto que permite a 91% dos municípios receberem emendas mesmo sem prestar contas",
-"link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derruba-veto-que-permite-a-91percent-dos-municipios-receberem-emendas-mesmo-sem-prestar-contas.ghtml",
-"sub": "Sessão do Congresso votou vetos presidenciais nesta quinta-feira (17) Vinicius Loures/Câmara dos Deputados O Congresso Nacional derrubou o veto do presidente Luiz Inácio Lula da Silva (PT) que impedia que municípios que não prestarem contas recebam emendas parlamentares definidas pelo Congresso Naci",
-"hora": "17/12 19:24",
-"p": 1797546250,
-"outros": [
-{
-"f": "O Globo",
-"t": "Com aval do governo, Congresso derruba vetos de Lula a reajustes de servidores seis dias após aprovar ajuste fiscal",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/congresso-derruba-vetos-de-lula-a-reajustes-de-servidores-seis-dias-apos-aprovar-ajuste-fiscal.ghtml"
-},
-{
-"f": "G1",
-"t": "Congresso derruba 17 vetos de Lula incluindo reajustes para o Poder Judiciário e regras de portes de armas para policiais",
-"l": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derrubou-12-vetos-de-lula-incluindo-reajustes-para-o-poder-judiciario-e-regras-de-portes-de-armas-para-policiais.ghtml"
-},
-{
-"f": "Folha",
-"t": "Congresso derruba vetos de Lula e confirma aumento salarial a servidores do Judiciário, Senado, MP e TCU",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-derruba-vetos-de-lula-e-confirma-aumento-salarial-a-servidores-do-judiciario-senado-mp-e-tcu.shtml"
-},
-{
-"f": "O Globo",
-"t": "Congresso derruba veto de Lula e permite a 91% dos municípios receber recursos federais mesmo com contas pendentes",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/congresso-derruba-veto-de-lula-e-permite-a-91percent-dos-municipios-receber-recursos-federais-mesmo-com-contas-pendentes.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Congresso derruba vetos e retoma reajustes para o Judiciário, Senado e TCU",
-"l": "https://www.cnnbrasil.com.br/politica/congresso-derruba-vetos-e-retoma-reajustes-para-o-judiciario-senado-e-tcu/"
-},
-{
-"f": "CNN Brasil",
-"t": "Congresso derruba veto de Lula e libera repasses a municípios inadimplentes",
-"l": "https://www.cnnbrasil.com.br/politica/congresso-derruba-veto-de-lula-e-libera-repasses-a-municipios-inadimplentes/"
-},
-{
-"f": "Folha",
-"t": "Congresso derruba veto e libera emendas a pequenos municípios inadimplentes",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/congresso-derruba-veto-e-libera-emendas-a-pequenos-municipios-inadimplentes.shtml"
 }
 ]
 }
