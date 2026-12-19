@@ -1,5 +1,5 @@
 {
-"atualizado": "18/12 22:41",
+"atualizado": "18/12 22:48",
 "alertas": [
 {
 "id": 1521,
@@ -40,6 +40,16 @@
 "f": "Veja",
 "t": "A reação de Lula ao valor recorde para emendas parlamentares em 2027",
 "l": "https://veja.abril.com.br/politica/a-reacao-de-lula-ao-valor-recorde-para-emendas-parlamentares-em-2027/"
+},
+{
+"f": "Folha",
+"t": "Leitores criticam recorde de emendas e aumento salarial no Congresso",
+"l": "https://www1.folha.uol.com.br/paineldoleitor/2026/12/leitores-criticam-recorde-de-emendas-e-aumento-salarial-no-congresso.shtml"
+},
+{
+"f": "Metrópoles",
+"t": "Lula diz que R$ 68,7 bilhões em emendas parlamentares é “quase um assalto”",
+"l": "https://www.metropoles.com/sao-paulo/lula-diz-que-r-687-bilhoes-em-emendas-parlamentares-e-quase-um-assalto"
 }
 ]
 },
@@ -5031,33 +5041,6 @@
 "hora": "16/12 23:00",
 "p": 1797472800,
 "outros": []
-},
-{
-"id": 1241,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Câmara aprova projeto que faz consumidor pagar por energia de baterias e pode encarecer conta de luz",
-"link": "https://www.estadao.com.br/economia/camara-aprova-projeto-que-faz-consumidor-pagar-por-energia-de-baterias-e-encarece-conta-de-luz/",
-"sub": "Aprovação de projeto que repassa custos de baterias aos consumidores, pressionando tarifas de energia e inflação.",
-"hora": "16/12 22:31",
-"p": 1797471101,
-"outros": [
-{
-"f": "Valor",
-"t": "Câmara aprova inclusão de consumidores em rateio de custos de sistemas de energia em baterias",
-"l": "https://valor.globo.com/politica/noticia/2026/12/16/cmara-aprova-incluso-de-consumidores-em-rateio-de-custos-de-sistemas-de-energia-em-baterias.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Câmara aprova projeto que muda regras de custeio das baterias",
-"l": "https://www.poder360.com.br/poder-congresso/camara-aprova-projeto-que-muda-regras-de-custeio-das-baterias/"
-},
-{
-"f": "Folha",
-"t": "Câmara aprova divisão de custo de baterias na conta de luz, mas exclui compensação maior por cortes na geração",
-"l": "https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/camara-aprova-divisao-de-custo-de-baterias-na-conta-de-luz-mas-exclui-compensacao-maior-por-cortes-na-geracao.shtml"
-}
-]
 }
 ]
 }
