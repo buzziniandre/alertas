@@ -1,6 +1,17 @@
 {
-"atualizado": "19/12 04:38",
+"atualizado": "19/12 05:09",
 "alertas": [
+{
+"id": 1527,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula prioriza sintonia política ao escolher assessor da Presidência para chefiar Itamaraty",
+"link": "https://www.cnnbrasil.com.br/blogs/jussara-soares/politica/lula-prioriza-sintonia-politica-ao-escolher-assessor-da-presidencia-para-chefiar-itamaraty/",
+"sub": "Lula confirma escolha de assessor para o Itamaraty buscando sintonia política.",
+"hora": "19/12 05:09",
+"p": 1797667753,
+"outros": []
+},
 {
 "id": 1526,
 "nota": 8,
@@ -4764,17 +4775,6 @@
 "sub": "Bastidor político cita escolha de Trabuco e temas econômicos e judiciais, antecipando debates relevantes para o mercado.",
 "hora": "17/12 05:30",
 "p": 1797496200,
-"outros": []
-},
-{
-"id": 1259,
-"nota": 7,
-"fonte": "Valor (impresso)",
-"titulo": "Imposto do petróleo vai durar mais 2 meses",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/17/imposto-do-petroleo-vai-durar-mais-2-meses.ghtml",
-"sub": "A Câmara de Comércio Exterior (Camex), do governo federal, aprovou nesta quarta-feira (16) a prorrogação por dois meses da alíquota de 12% do Imposto de Exportação sobre o petróleo. A vigência terminaria em 31 de dezembro e foi estendida até o fim de fevereiro. Essa alíquota vem sendo aplicada desde",
-"hora": "17/12 05:00",
-"p": 1797494402,
 "outros": []
 }
 ]
