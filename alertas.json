@@ -1,6 +1,23 @@
 {
-"atualizado": "18/12 21:41",
+"atualizado": "18/12 21:45",
 "alertas": [
+{
+"id": 1521,
+"nota": 7,
+"fonte": "G1",
+"titulo": "'É quase um assalto', diz Lula sobre o valor de emendas parlamentares do Orçamento de 2027",
+"link": "https://g1.globo.com/politica/noticia/2026/12/18/essa-pode-ser-a-primeira-briga-nossa-no-primeiro-mandato-diz-lula-sobre-o-valor-de-emendas-parlamentares-do-orcamento-de-2027.ghtml",
+"sub": "Manchete atualizada (antes: “'Essa pode ser a primeira briga nossa no primeiro mandato', diz Lula sobre o valor de emendas parlamentares do Orçamento de 2027”). Lula e parlamentares que eram do PSOL e se filiaram ao PT em evento no ABC Paulista João de Mari/g1 O presidente Luiz Inácio Lula da Silva ",
+"hora": "18/12 21:45",
+"p": 1797641134,
+"outros": [
+{
+"f": "Folha",
+"t": "Lula associa emendas a 'assalto' e diz que Boulos e Erika Hilton chegam ao PT em 'primeira classe'",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-associa-emendas-a-assalto-e-diz-que-boulos-e-erika-hilton-chegam-ao-pt-em-primeira-classe.shtml"
+}
+]
+},
 {
 "id": 1519,
 "nota": 7,
@@ -17,17 +34,6 @@
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/18/boulos-divergencias-passadas-com-pt-ocorriam-porque-queriamos-um-partido-mais-a-esquerda.htm"
 }
 ]
-},
-{
-"id": 1521,
-"nota": 7,
-"fonte": "G1",
-"titulo": "'Essa pode ser a primeira briga nossa no primeiro mandato', diz Lula sobre o valor de emendas parlamentares do Orçamento de 2027",
-"link": "https://g1.globo.com/politica/noticia/2026/12/18/essa-pode-ser-a-primeira-briga-nossa-no-primeiro-mandato-diz-lula-sobre-o-valor-de-emendas-parlamentares-do-orcamento-de-2027.ghtml",
-"sub": "Lula e parlamentares que eram do PSOL e se filiaram ao PT em evento no ABC Paulista João de Mari/g1 O presidente Luiz Inácio Lula da Silva (PT) criticou nesta sexta-feira (18) o montante destinado às emendas parlamentares no Orçamento da União de 2027, aprovado pelo Congresso Nacional. \"Eu fiquei sa",
-"hora": "18/12 21:34",
-"p": 1797640484,
-"outros": []
 },
 {
 "id": 1520,
