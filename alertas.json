@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 20:52",
+"atualizado": "19/12 20:59",
 "alertas": [
 {
 "id": 1553,
@@ -191,6 +191,16 @@
 "f": "Poder360",
 "t": "Confederações elogiam governo por propor adiar reforma tributária",
 "l": "https://www.poder360.com.br/poder-economia/confederacoes-elogiam-governo-por-propor-adiar-reforma-tributaria/"
+},
+{
+"f": "CNN Brasil",
+"t": "CNI, CNC, CNA e CNT dizem que adiamento da tributária contribui para transição mais segura",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cni-cnc-cna-e-cnt-dizem-que-adiamento-da-tributaria-contribui-para-transicao-mais-segura/"
+},
+{
+"f": "CNN Brasil",
+"t": "Adiamento da reforma tributária vai ajudar a organizar transição, diz tributarista",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-vai-ajudar-a-organizar-transicao-diz-tributarista/"
 }
 ]
 },
@@ -289,7 +299,13 @@
 "sub": "O presidente Lula (PT) participa amanhã de uma transmissão ao vivo, às 11h, ao lado do deputado federal André Janones (Rede-MG), na chamada live do \"Exército do Lula\", em meio à expectativa do anúncio de novos nomes para a composição da Esplanada a partir de janeiro de 2027.",
 "hora": "19/12 15:34",
 "p": 1797705278,
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "Lula fará live neste domingo em meio à expectativa sobre ministérios",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-fara-live-neste-domingo-em-meio-a-expectativa-sobre-ministerios"
+}
+]
 },
 {
 "id": 1538,
@@ -2540,17 +2556,6 @@
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/congresso-derruba-veto-a-programa-de-primeiro-emprego-para-jovens.ghtm"
 }
 ]
-},
-{
-"id": 1415,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Receita inclui 38 benefícios fiscais em declaração a partir de 2027",
-"link": "https://economia.uol.com.br/noticias/redacao/2026/12/17/receita-inclui-38-beneficios-fiscais-em-declaracao-a-partir-de-2027.ghtm",
-"sub": "A Receita Federal incluiu 38 benefícios tributários na lista de itens que devem ser informados na Dirbi (Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária) a partir do período de apuração de janeiro de 2027, informou o Governo Federal.",
-"hora": "17/12 20:53",
-"p": 1797551583,
-"outros": []
 }
 ]
 }
