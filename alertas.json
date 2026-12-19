@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 20:28",
+"atualizado": "19/12 20:30",
 "alertas": [
 {
 "id": 1553,
@@ -2574,23 +2574,6 @@
 "hora": "17/12 20:33",
 "p": 1797550380,
 "outros": []
-},
-{
-"id": 1412,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Congresso mantém regra de concessão do Bolsa Família a trabalhadores safristas",
-"link": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-mantem-regra-de-concessao-do-bolsa-familia-a-trabalhadores-safristas.ghtml",
-"sub": "O Congresso Nacional derrubou o veto do presidente Luiz Inácio Lula da Silva (PT) que proibia que a remuneração de trabalhadores temporários de colheita deixasse de ser considerada no critério de concessão do Bolsa Família, o que deve aumentar o número de beneficiários do programa. O projeto, de aut",
-"hora": "17/12 20:26",
-"p": 1797549961,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Congresso derruba veto e mantém Bolsa Família para safristas",
-"l": "https://www.cnnbrasil.com.br/agro/congresso-derruba-veto-e-mantem-bolsa-familia-para-safristas/"
-}
-]
 }
 ]
 }
