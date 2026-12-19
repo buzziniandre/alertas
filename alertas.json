@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 13:31",
+"atualizado": "19/12 13:33",
 "alertas": [
 {
 "id": 1537,
@@ -3505,17 +3505,6 @@
 "outros": []
 },
 {
-"id": 1344,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Durigan defende novo ajuste fiscal e diz que nada está fora da mesa",
-"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/17/durigan-defende-novo-ajuste-fiscal-e-diz-que-nada-esta-fora-da-mesa.htm",
-"sub": "O ministro da Fazenda, Dario Durigan, defendeu que o próximo governo faça um novo ajuste fiscal e disse que não há medidas descartadas. \"Nada está fora da mesa\", disse, ao comentar o trabalho que caberá ao futuro ministro da Fazenda, Luiz Carlos Trabuco.",
-"hora": "17/12 13:30",
-"p": 1797525041,
-"outros": []
-},
-{
 "id": 1345,
 "nota": 8,
 "fonte": "UOL",
@@ -3539,50 +3528,6 @@
 "f": "CBN",
 "t": "Banco Central reduz pela metade previsão de crescimento da economia para 2027",
 "l": "https://cbn.globo.com/brasilia/noticia/2026/12/17/banco-central-reduz-pela-metade-previsao-de-crescimento-da-economia-para-2027.ghtml"
-}
-]
-},
-{
-"id": 1343,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Projeto que aumenta teto do Simples pode ter impacto de R$ 100 bi por ano, diz Durigan",
-"link": "https://www.estadao.com.br/economia/projeto-que-aumenta-teto-do-simples-pode-ter-impacto-de-r-100-bi-por-ano-diz-durigan/",
-"sub": "Durigan reitera impacto fiscal bilionário de R$ 100 bi/ano com ampliação do Simples, pressionando a curva de juros.",
-"hora": "17/12 13:17",
-"p": 1797524234,
-"outros": [
-{
-"f": "Valor",
-"t": "Durigan diz que impacto da ampliação do Simples pode chegar a R$ 100 bi a partir de 2029",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/17/durigan-diz-que-impacto-da-ampliacao-do-simples-pode-chegar-a-r-100-bi-a-partir-de-2029.ghtml"
-}
-]
-},
-{
-"id": 1342,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Lula anuncia que Alexandre Padilha continua como ministro da Saúde",
-"link": "https://mais.uol.com.br/v/17433677",
-"sub": "presidente Lula confirmou hoje (17) a permanência de Alexandre Padilha (PT) à frente do Ministério da Saúde, para o seu quarto mandato no governo federal. O anúncio foi feito durante evento de homen...",
-"hora": "17/12 13:14",
-"p": 1797524069,
-"outros": [
-{
-"f": "O Globo",
-"t": "Lula confirma Padilha na Saúde e inicia série de nomeações de ministros do PT",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/17/lula-confirma-padilha-na-saude-e-governo-chega-a-quatro-ministros-anunciados.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Lula diz que está com 99% do Ministério pronto para o quarto mandato",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/17/lula-diz-que-esta-com-99percent-do-ministerio-pronto-para-o-quarto-mandato.ghtml"
-},
-{
-"f": "Valor",
-"t": "Lula anuncia recondução de Alexandre Padilha como ministro da Saúde",
-"l": "https://valor.globo.com/politica/noticia/2026/12/17/lula-anuncia-reconducao-de-alexandre-padilha-como-ministro-da-saude.ghtml"
 }
 ]
 },
