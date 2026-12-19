@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 16:42",
+"atualizado": "19/12 16:53",
 "alertas": [
 {
 "id": 1547,
@@ -21,7 +21,13 @@
 "sub": "Iniciativa atende a pedido de confederações nacionais de setores econômicos e estende o período de testes até 1º de março",
 "hora": "19/12 16:38",
 "p": 1797709124,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Confederações elogiam governo por proposta para adiar reforma tributária",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/19/confederacoes-elogiam-governo-por-proposta-para-adiar-reforma-tributaria.ghtm"
+}
+]
 },
 {
 "id": 1546,
@@ -114,6 +120,21 @@
 "f": "Poder360",
 "t": "Confederações elogiam governo por propor adiar reforma tributária",
 "l": "https://www.poder360.com.br/reforma-tributaria-2027/confederacoes-elogiam-governo-por-propor-adiar-reforma-tributaria/"
+},
+{
+"f": "Estadão",
+"t": "Quais argumentos as empresas usaram para convencer o governo a adiar a reforma tributária?",
+"l": "https://www.estadao.com.br/economia/quais-argumentos-as-empresas-usaram-para-convencer-o-governo-a-adiar-a-reforma-tributaria/"
+},
+{
+"f": "Valor",
+"t": "Adiamento da reforma tributária reduz riscos e dá mais tempo às empresas para ajustes, defendem confederações",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/19/adiamento-da-reforma-tributaria-reduz-riscos-e-da-mais-tempo-as-empresas-para-ajustes-defendem-confederacoes.ghtml"
+},
+{
+"f": "G1",
+"t": "Reforma tributária: entenda o que são CBS e IBS e o que muda em 2027",
+"l": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml"
 }
 ]
 },
@@ -209,6 +230,11 @@
 "f": "Folha",
 "t": "CNJ regulamenta mecanismo que permite suspender pagamento de precatórios",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/cnj-regulamenta-mecanismo-que-permite-suspender-pagamento-de-precatorios.shtml"
+},
+{
+"f": "Valor",
+"t": "CNJ estabelece novas regras para suspender precatórios com suspeita de fraude",
+"l": "https://valor.globo.com/legislacao/noticia/2026/12/19/cnj-estabelece-novas-regras-para-suspender-precatorios-com-suspeita-de-fraude.ghtml"
 }
 ]
 },
@@ -2823,17 +2849,6 @@
 "l": "https://valor.globo.com/empresas/noticia/2026/12/18/olympus-deixar-ir-por-instabilidade-gerada-pela-guerra-contra-eua-e-israel.ghtml"
 }
 ]
-},
-{
-"id": 1392,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Investimento federal projetado em relatório do Orçamento de 2027 cresce menos que inflação projetada",
-"link": "https://oglobo.globo.com/economia/fabio-graner/noticia/2026/12/17/investimento-federal-projetado-em-relatorio-do-orcamento-de-2027-cresce-menos-que-inflacao-projetada.ghtml",
-"sub": "O volume reservado para investimentos diretos do governo em 2027 previsto no relatório do senador Eduardo Braga ficou em R$ 84,8 bilhões, uma alta de 4,9% na comparação com o previsto para obras públicas no orçamento de 2026. O crescimento não cobre a inflação projetada para este ano (5,3% ) e mostr",
-"hora": "17/12 16:43",
-"p": 1797536587,
-"outros": []
 },
 {
 "id": 1393,
