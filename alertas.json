@@ -1,6 +1,17 @@
 {
-"atualizado": "19/12 09:01",
+"atualizado": "19/12 09:12",
 "alertas": [
+{
+"id": 1533,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "STF tem maioria para aprovar proposta de Gilmar que barra pautas-bomba",
+"link": "https://www.poder360.com.br/poder-justica/stf-tem-maioria-para-aprovar-proposta-de-gilmar-que-barra-pautas-bomba/",
+"sub": "Julgamento estava em plenário virtual desde 11 de dezembro; o governo federal defendeu regras apresentadas por ministro",
+"hora": "19/12 09:10",
+"p": 1797682231,
+"outros": []
+},
 {
 "id": 1532,
 "nota": 7,
