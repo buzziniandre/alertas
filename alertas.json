@@ -1,6 +1,17 @@
 {
-"atualizado": "19/12 16:29",
+"atualizado": "19/12 16:33",
 "alertas": [
+{
+"id": 1546,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Um corpo estendido no chão",
+"link": "https://www1.folha.uol.com.br/colunas/muniz-sodre/2026/12/um-corpo-estendido-no-chao.shtml",
+"sub": "O Ministério da Segurança Pública , ao lado da Fazenda, o mais estratégico de Lula 4.0, está nas mãos de Geraldo Alckmin . Governador paulista durante 14 anos, enfrentou problemas de segurança, foi objeto de críticas por leniência com o crescimento do PCC , mas anuncia que entrará \"para valer\" no co",
+"hora": "19/12 16:30",
+"p": 1797708600,
+"outros": []
+},
 {
 "id": 1545,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "Manchete atualizada (antes: “Governo vai pedir ao STF adiamento por 2 meses de nova etapa da reforma tributária”). O Ministério da Fazenda fechou uma proposta para adiar o início da reforma tributária por dois meses, apurou a Folha com um integrante do governo que trabalha na construção do texto. O ",
 "hora": "19/12 16:16",
 "p": 1797707763,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Confederações elogiam governo por propor adiar reforma tributária",
+"l": "https://www.poder360.com.br/poder-economia/confederacoes-elogiam-governo-por-propor-adiar-reforma-tributaria/"
+}
+]
 },
 {
 "id": 1543,
@@ -2800,17 +2817,6 @@
 "sub": "PT propõe taxar grandes fortunas para compensar aumento do Simples, gerando impacto fiscal de R$ 20 bilhões.",
 "hora": "17/12 16:31",
 "p": 1797535907,
-"outros": []
-},
-{
-"id": 1390,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Líder do PT quer tributar grandes rendimentos para compensar ampliação do Simples",
-"link": "https://valor.globo.com/politica/noticia/2026/12/17/lider-do-pt-quer-tributar-grandes-rendimentos-para-compensar-ampliacao-do-simples.ghtml",
-"sub": "O líder do Partido dos Trabalhadores (PT) na Câmara dos Deputados, Pedro Uczai (SC), apresentou uma proposta de tributação voltada a grandes rendimentos para compensar a perda financeira decorrente da ampliação do limite do Simples Nacional. Em tramitação na Câmara, a votação do projeto que amplia o",
-"hora": "17/12 16:27",
-"p": 1797535627,
 "outros": []
 },
 {
