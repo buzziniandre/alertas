@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 20:45",
+"atualizado": "19/12 20:52",
 "alertas": [
 {
 "id": 1553,
@@ -89,6 +89,16 @@
 "f": "Valor",
 "t": "Governo publica MP para viabilizar acordo de socorro ao BRB",
 "l": "https://valor.globo.com/financas/noticia/2026/12/19/governo-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb.ghtml"
+},
+{
+"f": "Estadão",
+"t": "Governo Lula publica MP para viabilizar socorro de R$ 3 bilhões da Caixa ao BRB",
+"l": "https://www.estadao.com.br/economia/governo-lula-publica-mp-para-viabilizar-socorro-de-r-3-bilhoes-da-caixa-ao-brb/"
+},
+{
+"f": "CNN Brasil",
+"t": "Fux flexibiliza regras para empréstimo ao governo do DF em acordo de socorro ao BRB",
+"l": "https://www.cnnbrasil.com.br/politica/fux-flexibiliza-regras-para-emprestimo-ao-governo-do-df-em-acordo-de-socorro-ao-brb/"
 }
 ]
 },
@@ -2541,28 +2551,6 @@
 "hora": "17/12 20:53",
 "p": 1797551583,
 "outros": []
-},
-{
-"id": 1414,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Congresso derruba vetos e amplia custeio do transporte público",
-"link": "https://www.poder360.com.br/poder-congresso/congresso-derruba-vetos-e-amplia-custeio-do-transporte-publico/",
-"sub": "União, Estados e municípios terão responsabilidade compartilhada pelo setor, mas governo federal não será obrigado a subsidiar tarifas",
-"hora": "17/12 20:50",
-"p": 1797551402,
-"outros": [
-{
-"f": "O Globo",
-"t": "Congresso derruba veto a lei que flexibiliza CLT para contratação de jovens",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/congresso-derruba-veto-a-lei-que-flexibiliza-clt-para-contratacao-de-jovens.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Congresso derruba veto e cria contrato de primeiro emprego com FGTS menor",
-"l": "https://www.metropoles.com/brasil/congresso-derruba-veto-e-cria-contrato-de-primeiro-emprego-com-fgts-menor"
-}
-]
 }
 ]
 }
