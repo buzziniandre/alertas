@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 09:16",
+"atualizado": "19/12 09:18",
 "alertas": [
 {
 "id": 1533,
@@ -4486,33 +4486,6 @@
 "f": "G1",
 "t": "Relator do Orçamento propõe recorde de R$ 68,7 bilhões emendas parlamentares",
 "l": "https://g1.globo.com/politica/noticia/2026/12/17/relator-do-orcamento-propoe-recorde-de-r-687-bilhoes-emendas-parlamentares.ghtml"
-}
-]
-},
-{
-"id": 1281,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "BC corta projeção de PIB em 2027 à metade, para 0,7%",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/17/bc-reduz-projecao-de-pib-de-2026-a-17percent-e-de-2027-a-07percent.ghtml",
-"sub": "Manchete atualizada (antes: “BC reduz projeção de PIB de 2026 a 1,7% e de 2027 a 0,7%”). O Banco Central reduziu a projeção para o crescimento do Produto Interno Bruto (PIB) deste ano de 1,8% para 1,7% nesta quinta-feira. A revisão consta do Relatório de Política Monetária (RPM). Para 2027, a estima",
-"hora": "17/12 09:16",
-"p": 1797509800,
-"outros": [
-{
-"f": "Estadão",
-"t": "BC corta pela metade projeção para o crescimento do PIB brasileiro em 2027",
-"l": "https://www.estadao.com.br/economia/bc-corta-projecao-crescimento-pib-2027/"
-},
-{
-"f": "Valor",
-"t": "BC corta previsão de crescimento do PIB de 2027 de 1,4% para 0,7%",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/17/banco-central-revisa-projecao-de-crescimento-do-pib-de-2026-de-18percent-para-17percent.ghtml"
-},
-{
-"f": "Veja",
-"t": "Banco Central corta pela metade projeção do PIB de 2027 e vê inflação de 5,1%",
-"l": "https://veja.abril.com.br/economia/banco-central-corta-pela-metade-projecao-do-pib-de-2027-e-ve-inflacao-de-51/"
 }
 ]
 },
