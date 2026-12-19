@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 13:33",
+"atualizado": "19/12 13:36",
 "alertas": [
 {
 "id": 1537,
@@ -277,6 +277,11 @@
 "f": "Poder360",
 "t": "R$ 68,7 bilhões de emendas é quase um assalto, diz Lula",
 "l": "https://www.poder360.com.br/poder-governo/r-687-bilhoes-de-emendas-e-quase-um-assalto-diz-lula/"
+},
+{
+"f": "O Globo",
+"t": "Lula critica os R$ 68 milhões de emendas previstos no Orçamento de 2027: 'É quase um assalto'",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/19/lula-critica-os-r-68-milhoes-de-emendas-previstos-no-orcamento-de-2027-e-quase-um-assalto.ghtml"
 }
 ]
 },
@@ -3503,33 +3508,6 @@
 "hora": "17/12 13:36",
 "p": 1797525418,
 "outros": []
-},
-{
-"id": 1345,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Banco Central reduziu pela metade a previsão de crescimento do PIB de 2027",
-"link": "https://mais.uol.com.br/v/17433681",
-"sub": "BC (Banco Central) reduziu de 1,4% para 0,7% a projeção de crescimento do PIB (Produto Interno Bruto) de 2027, mostra o Relatório de Política Monetária divulgado hoje (17). Para este ano, a expectat...",
-"hora": "17/12 13:22",
-"p": 1797524554,
-"outros": [
-{
-"f": "O Globo",
-"t": "Um terço das instituições pesquisadas pelo BC vê risco de contração da economia em 2027",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/um-terco-das-instituicoes-pesquisadas-pelo-bc-ve-risco-de-contracao-da-economia-em-2027.ghtml"
-},
-{
-"f": "CBN",
-"t": "BC reduz projeção do PIB de 2027 para 0,7%, mas Galípolo elogia pacote de ajuste fiscal",
-"l": "https://cbn.globo.com/economia/noticia/2026/12/17/bc-reduz-projecao-do-pib-de-2027-para-07percent-mas-galipolo-elogia-pacote-de-ajuste-fiscal.ghtml"
-},
-{
-"f": "CBN",
-"t": "Banco Central reduz pela metade previsão de crescimento da economia para 2027",
-"l": "https://cbn.globo.com/brasilia/noticia/2026/12/17/banco-central-reduz-pela-metade-previsao-de-crescimento-da-economia-para-2027.ghtml"
-}
-]
 },
 {
 "id": 1382,
