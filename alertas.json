@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 11:47",
+"atualizado": "19/12 11:58",
 "alertas": [
 {
 "id": 1534,
@@ -4087,23 +4087,6 @@
 "hora": "17/12 12:06",
 "p": 1797519989,
 "outros": []
-},
-{
-"id": 1308,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Lula confirma Márcio Elias Rosa no Ministério da Defesa",
-"link": "https://tnonline.uol.com.br/noticias/politica/lula-confirma-marcio-elias-rosa-no-ministerio-da-defesa-1183107",
-"sub": "presidente Luiz Inácio Lula da Silva (PT) confirmou, na manhã desta quinta-feira (17), Márcio Elias Rosa como o novo titular do Ministério da Defesa a partir de janeiro de 2027. O anúncio foi oficia...",
-"hora": "17/12 11:48",
-"p": 1797518933,
-"outros": [
-{
-"f": "Folha",
-"t": "Lula completa transição na Defesa após década de crise",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-completa-transicao-na-defesa-apos-decada-de-crise.shtml"
-}
-]
 }
 ]
 }
