@@ -1,6 +1,17 @@
 {
-"atualizado": "19/12 19:27",
+"atualizado": "19/12 19:36",
 "alertas": [
+{
+"id": 1551,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "PSB e PCdoB tentam convencer Lula a entregar ministérios de ‘porteira fechada’",
+"link": "https://veja.abril.com.br/politica/psb-e-pcdob-tentam-convencer-lula-a-entregar-ministerios-de-porteira-fechada/",
+"sub": "Aliados do governo querem controle sobre órgãos subordinados às pastas da Ciência, Tecnologia e Inovação e do Meio Ambiente",
+"hora": "19/12 19:35",
+"p": 1797719704,
+"outros": []
+},
 {
 "id": 1550,
 "nota": 7,
@@ -51,6 +62,11 @@
 "f": "CNN Brasil",
 "t": "Governo Lula publica MP após acordo do BRB ser homologado por Fux no STF",
 "l": "https://www.cnnbrasil.com.br/politica/governo-lula-publica-mp-apos-acordo-do-brb-ser-homologado-por-fux-no-stf/"
+},
+{
+"f": "Valor",
+"t": "Governo publica MP para viabilizar acordo de socorro ao BRB",
+"l": "https://valor.globo.com/financas/noticia/2026/12/19/governo-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb.ghtml"
 }
 ]
 },
