@@ -1,6 +1,28 @@
 {
-"atualizado": "18/12 23:03",
+"atualizado": "18/12 23:05",
 "alertas": [
+{
+"id": 1523,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Congresso piora expectativas sobre contas públicas com aprovação de pacote de benesses",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-piora-expectativas-sobre-contas-publicas-com-aprovacao-de-pacote-de-benesses.shtml",
+"sub": "Na contramão do pacote de ajuste fiscal, o Senado e a Câmara dos Deputados aprovaram em três dias nesta semana uma série de medidas que colocam em xeque o compromisso do Legislativo com o equilíbrio das contas públicas, ampliando despesas, renúncias fiscais, reajustes salariais para servidores, subs",
+"hora": "18/12 23:00",
+"p": 1797645600,
+"outros": []
+},
+{
+"id": 1524,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Lula deve manter Messias na AGU e avalia advogados para Controladoria-Geral da União",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/lula-deve-manter-messias-na-agu-e-avalia-advogados-para-controladoria-geral-da-uniao.shtml",
+"sub": "O presidente Lula (PT) deve manter Jorge Messias à frente da Advocacia-Geral da União ( AGU ) no seu próximo mandato. Além de contar com o ministro de confiança na equipe, a permanência de Messias na função permitirá que ele busque rearticular uma candidatura caso Lula venha a insistir em sua indica",
+"hora": "18/12 23:00",
+"p": 1797645600,
+"outros": []
+},
 {
 "id": 1521,
 "nota": 7,
