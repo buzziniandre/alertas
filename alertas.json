@@ -1,6 +1,17 @@
 {
-"atualizado": "19/12 17:54",
+"atualizado": "19/12 18:05",
 "alertas": [
+{
+"id": 1549,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula publica MP após acordo do BRB ser homologado por Fux no STF",
+"link": "https://www.metropoles.com/colunas/grande-angular/lula-publica-mp-apos-acordo-do-brb-ser-homologado-por-fux-no-stf",
+"sub": "Medida Provisória foi publicada neste sábado e institui regime transitório para preservar integridade dos depósitos judiciais junto ao BRB",
+"hora": "19/12 18:03",
+"p": 1797714202,
+"outros": []
+},
 {
 "id": 1547,
 "nota": 7,
