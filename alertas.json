@@ -1,6 +1,17 @@
 {
-"atualizado": "19/12 16:13",
+"atualizado": "19/12 16:16",
 "alertas": [
+{
+"id": 1545,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Governo fecha acordo para adiar por 2 meses nova etapa da reforma tributária",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-vai-pedir-ao-stf-adiamento-por-2-meses-de-nova-etapa-da-reforma-tributaria.shtml",
+"sub": "Manchete atualizada (antes: “Governo vai pedir ao STF adiamento por 2 meses de nova etapa da reforma tributária”). O Ministério da Fazenda fechou uma proposta para adiar o início da reforma tributária por dois meses, apurou a Folha com um integrante do governo que trabalha na construção do texto. O ",
+"hora": "19/12 16:16",
+"p": 1797707763,
+"outros": []
+},
 {
 "id": 1543,
 "nota": 7,
@@ -29,14 +40,14 @@
 "p": 1797706203,
 "outros": [
 {
-"f": "G1",
-"t": "Reforma tributária: governo e estados propõem adiar novo tributo federal sobre consumo e imposto do pecado para março",
-"l": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml"
-},
-{
 "f": "Metrópoles",
 "t": "Governo aceita acordo e pede ao STF para adiar início da reforma tributária",
 "l": "https://www.metropoles.com/brasil/governo-anuncia-acordo-para-adiar-reforma-tributaria-para-marco"
+},
+{
+"f": "G1",
+"t": "Reforma tributária: governo e estados propõem adiar novo tributo federal sobre consumo e imposto do pecado para março",
+"l": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml"
 },
 {
 "f": "CNN Brasil",
@@ -61,17 +72,6 @@
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/19/governo-anuncia-acordo-para-adiar-entrada-em-vigor-do-cbs-para-marco.ghtml"
 }
 ]
-},
-{
-"id": 1542,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Governo vai pedir ao STF adiamento por 2 meses de nova etapa da reforma tributária",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-vai-pedir-ao-stf-adiamento-por-2-meses-de-nova-etapa-da-reforma-tributaria.shtml",
-"sub": "O Ministério da Fazenda prepara uma proposta para adiar o início da reforma tributária por dois meses, apurou a Folha com um integrante do governo que trabalha na construção do texto. O acordo deve ser levado STF (Supremo Tribunal Federal) na segunda-feira (21). Leia mais (12/19/2026 - 15h38)",
-"hora": "19/12 15:38",
-"p": 1797705480,
-"outros": []
 },
 {
 "id": 1539,
@@ -2886,28 +2886,6 @@
 "f": "Metrópoles",
 "t": "Lula agradece Múcio após anunciar sucessor na Defesa: \"Grande sabedoria\"",
 "l": "https://www.metropoles.com/brasil/lula-agradece-mucio-apos-anunciar-sucessor-na-defesa-grande-sabedoria"
-}
-]
-},
-{
-"id": 1385,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Senadores articulam mandato de 10 anos em PEC do fim da reeleição",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/senadores-articulam-votacao-de-mandato-de-dez-anos-sem-reeleicao.htm",
-"sub": "Com o ano legislativo praticamente no fim, senadores articulam alterar o texto da PEC (Proposta de Emenda à Constituição) que acaba com a reeleição para ampliar de oito para dez anos o mandato no Senado. A proposta modificada pode ser votada em plenário ainda nesta quinta-feira (17), na última seman",
-"hora": "17/12 16:11",
-"p": 1797534710,
-"outros": [
-{
-"f": "SBT News",
-"t": "Mandato de 10 anos para senadores trava PEC do fim da reeleição",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/negociacao-por-mandato-de-10-anos-para-senadores-trava-debate-sobre-pec-do-fim-da-reeleicao"
-},
-{
-"f": "Poder360",
-"t": "Fim da reeleição tem votos no Senado, mas segue incerto na Câmara",
-"l": "https://www.poder360.com.br/poder-congresso/fim-da-reeleicao-tem-votos-no-senado-mas-segue-incerto-na-camara/"
 }
 ]
 },
