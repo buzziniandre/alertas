@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 18:53",
+"atualizado": "19/12 19:16",
 "alertas": [
 {
 "id": 1550,
@@ -2723,39 +2723,6 @@
 "f": "Folha",
 "t": "Congresso derruba veto e libera emendas a pequenos municípios inadimplentes",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/congresso-derruba-veto-e-libera-emendas-a-pequenos-municipios-inadimplentes.shtml"
-}
-]
-},
-{
-"id": 1404,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Ceron deve deixar Fazenda e ficar fora da equipe de Trabuco",
-"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/17/ceron-deve-deixar-fazenda-e-ficar-fora-da-equipe-de-trabuco.htm",
-"sub": "O atual secretário-executivo do Ministério da Fazenda, Rogério Ceron, deve deixar o Ministério da Fazenda até o fim deste ano. Com isso, ele não integrará a equipe do futuro ministro Luiz Carlos Trabuco, segundo apurou a coluna.",
-"hora": "17/12 19:14",
-"p": 1797545687,
-"outros": []
-},
-{
-"id": 1403,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "Michelle Bolsonaro declara apoio a Marinho para a presidência do Senado",
-"link": "https://cbn.globo.com/politica/noticia/2026/12/17/michelle-bolsonaro-declara-apoio-a-marinho-para-a-presidencia-do-senado.ghtml",
-"sub": "A ex-primeira-dama e senadora eleita pelo Distrito Federal, Michelle Bolsonaro, declarou apoio a Rogério Marinho (PL), para a presidência do Senado Federal. Nesta quinta-feira (17), a senadora publicou em suas redes sociais uma foto ao lado de Marinho e também do presidente do PL, Valdemar Costa Net",
-"hora": "17/12 19:02",
-"p": 1797544957,
-"outros": [
-{
-"f": "SBT News",
-"t": "Michelle Bolsonaro declara apoio a Rogério Marinho à presidência do Senado",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/michelle-bolsonaro-declara-apoio-a-rogerio-marinho-a-presidencia-do-senado"
-},
-{
-"f": "Poder360",
-"t": "Michelle declara apoio a Marinho na disputa pela presidência do Senado",
-"l": "https://www.poder360.com.br/poder-congresso/michelle-declara-apoio-a-marinho-na-disputa-pela-presidencia-do-senado/"
 }
 ]
 }
