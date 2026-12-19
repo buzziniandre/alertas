@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 16:07",
+"atualizado": "19/12 16:13",
 "alertas": [
 {
 "id": 1543,
@@ -19,20 +19,42 @@
 ]
 },
 {
-"id": 1541,
+"id": 1544,
 "nota": 7,
-"fonte": "G1",
-"titulo": "Reforma tributária: governo federal e estados vão propor adiar novo imposto federal sobre consumo para março",
-"link": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml",
-"sub": "Manchete atualizada (antes: “Reforma tributária: governo acolhe pedido de confederações e vai propor que novo imposto federal sobre consumo comece em 1º de março”). O Ministério da Fazenda informou neste sábado (19) que, em conjunto com a Advocacia Geral da União e o Comitê Gestor do IBS, representa",
-"hora": "19/12 15:38",
-"p": 1797705527,
+"fonte": "Estadão",
+"titulo": "Fazenda aceita acordo e pede ao STF para adiar início da reforma tributária para março de 2027",
+"link": "https://www.estadao.com.br/economia/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027/",
+"sub": "Fazenda formaliza pedido de adiamento da cobrança da reforma tributária para março de 2027 junto ao Supremo Tribunal Federal.",
+"hora": "19/12 15:50",
+"p": 1797706203,
 "outros": [
 {
-"f": "Poder360",
-"t": "Governo propõe adiar cobrança da reforma tributária para março",
-"l": "https://www.poder360.com.br/poder-economia/governo-propoe-adiar-cobranca-da-reforma-tributaria-para-marco/"
+"f": "G1",
+"t": "Reforma tributária: governo e estados propõem adiar novo tributo federal sobre consumo e imposto do pecado para março",
+"l": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml"
 },
+{
+"f": "Metrópoles",
+"t": "Governo aceita acordo e pede ao STF para adiar início da reforma tributária",
+"l": "https://www.metropoles.com/brasil/governo-anuncia-acordo-para-adiar-reforma-tributaria-para-marco"
+},
+{
+"f": "CNN Brasil",
+"t": "Governo propõe acordo para adiar início de novos impostos da Reforma Tributária para março",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-acordo-para-adiar-inicio-de-novos-impostos-da-reforma-tributaria-para-marco/"
+}
+]
+},
+{
+"id": 1541,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Governo propõe adiar cobrança da reforma tributária para março",
+"link": "https://www.poder360.com.br/poder-economia/governo-propoe-adiar-cobranca-da-reforma-tributaria-para-marco/",
+"sub": "Acordo depende de homologação do STF e visa a estender testes por 2 meses, mantendo os impostos atuais até fevereiro",
+"hora": "19/12 15:50",
+"p": 1797706202,
+"outros": [
 {
 "f": "O Globo",
 "t": "Governo anuncia acordo para adiar entrada em vigor de novos impostos da Reforma Tributária para março",
