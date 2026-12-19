@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 10:17",
+"atualizado": "19/12 10:28",
 "alertas": [
 {
 "id": 1534,
@@ -4331,17 +4331,6 @@
 "outros": []
 },
 {
-"id": 1291,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Senado aprova isenção fiscal para Fifa e seleções na Copa Feminina",
-"link": "https://www.poder360.com.br/poder-congresso/senado-aprova-isencao-fiscal-para-fifa-e-selecoes-na-copa-feminina/",
-"sub": "Segundo estimativa do governo federal, benefícios devem resultar em renúncia fiscal de R$ 123,97 milhões de 2026 a 2028",
-"hora": "17/12 10:23",
-"p": 1797513781,
-"outros": []
-},
-{
 "id": 1293,
 "nota": 7,
 "fonte": "Estadão",
@@ -4362,17 +4351,6 @@
 "l": "https://www.metropoles.com/colunas/andreza-matais/lula-ignora-sugestao-de-mucio-de-ter-pela-1a-vez-uma-mulher-na-defesa"
 }
 ]
-},
-{
-"id": 1290,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Governo Lula estuda abertura de processo para aplicar reciprocidade contra UE após veto a carnes",
-"link": "https://www.estadao.com.br/economia/agronegocios/governo-estuda-abertura-processo-reciprocidade-ue-veto-carnes/",
-"sub": "Governo estuda reciprocidade contra UE por veto a carnes, gerando tensão comercial com impacto cambial.",
-"hora": "17/12 10:17",
-"p": 1797513443,
-"outros": []
 }
 ]
 }
