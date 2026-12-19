@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 00:06",
+"atualizado": "19/12 00:09",
 "alertas": [
 {
 "id": 1525,
@@ -4922,66 +4922,6 @@
 "hora": "17/12 00:10",
 "p": 1797477000,
 "outros": []
-},
-{
-"id": 1246,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Após aprovar ajuste fiscal, Congresso pode derrubar vetos de Lula a reajustes de servidores",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/17/apos-aprovar-ajuste-fiscal-congresso-pode-derrubar-vetos-de-lula-a-reajustes-de-servidores.ghtml",
-"sub": "Dias após aprovar um pacote de ajuste fiscal que prevê mecanismos de contenção das despesas com pessoal dos três Poderes, o Congresso Nacional pode derrubar nesta quinta-feira vetos do presidente Luiz Inácio Lula da Silva (PT) a aumentos salariais de servidores do Judiciário, do Senado Federal, do T",
-"hora": "17/12 00:00",
-"p": 1797476400,
-"outros": []
-},
-{
-"id": 1247,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Congresso analisa Orçamento de 2027 e deve incorporar efeitos do pacote fiscal",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/17/congresso-analisa-orcamento-de-2027-e-deve-incorporar-efeitos-do-pacote-fiscal.ghtml",
-"sub": "O Congresso Nacional analisa nesta quinta-feira os dois projetos que vão orientar a execução do Orçamento de 2027: o projeto de Lei de diretrizes orçamentárias (PLDO) e o projeto de lei orçamentária anual (PLOA). A sessão conjunta de deputados e senadores está marcada para o meio-dia, e a pauta incl",
-"hora": "17/12 00:00",
-"p": 1797476400,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Congresso faz esforço para aprovar Orçamento de R$ 7,45 trilhões para 2027",
-"l": "https://www.cnnbrasil.com.br/politica/congresso-faz-esforco-para-aprovar-orcamento-de-r-745-trilhoes-para-2027/"
-},
-{
-"f": "CNN Brasil",
-"t": "Congresso vota nesta quinta Orçamento de 2027 com medidas de ajuste fiscal",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/congresso-vota-nesta-quinta-orcamento-de-2027-com-medidas-de-ajuste-fiscal/"
-},
-{
-"f": "CNN Brasil",
-"t": "Congresso vota Orçamento de 2027 com R$ 21,6 bi para Agricultura e Pesca",
-"l": "https://www.cnnbrasil.com.br/agro/congresso-vota-orcamento-de-2027-com-r-216-bi-para-agricultura-e-pesca/"
-}
-]
-},
-{
-"id": 1248,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "De Miami a Genebra: Após Lula contrapor Trump na cúpula do G20, disputa do Brasil contra os EUA na OMC vai escalar",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/17/de-miami-a-genebra-apos-lula-contrapor-trump-na-cupula-do-g20-disputa-do-brasil-contra-os-eua-na-omc-vai-escalar.ghtml",
-"sub": "Dias após o presidente Luiz Inácio Lula da Silva confrontar o presidente Donald Trump durante a cúpula do G20, o grupo das 20 maiores economias do mundo, a disputa do Brasil contra os EUA na Organização Mundial do Comércio (OMC), sobre o tarifaço imposto por Washington sobre as exportações brasileir",
-"hora": "17/12 00:00",
-"p": 1797476400,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Retaliações aos EUA são \"estratégias de pressão\", diz ex-secretário",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/retaliacoes-aos-eua-sao-estrategias-de-pressao-diz-ex-secretario/"
-},
-{
-"f": "O Globo",
-"t": "O G20 dos desaforos",
-"l": "https://oglobo.globo.com/blogs/miriam-leitao/coluna/2026/12/o-g20-dos-desaforos.ghtml"
-}
-]
 }
 ]
 }
