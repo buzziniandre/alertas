@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 15:07",
+"atualizado": "19/12 15:10",
 "alertas": [
 {
 "id": 1538,
@@ -3077,23 +3077,6 @@
 ]
 },
 {
-"id": 1366,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Lula participa de almoço das Forças Armadas com Elias Rosa e Múcio",
-"link": "https://www.poder360.com.br/poder-governo/lula-participa-de-almoco-das-forcas-armadas-com-elias-rosa-e-mucio/",
-"sub": "Futuro ministro da Defesa participou de 1º evento ao lado de oficiais-generais em Brasília",
-"hora": "17/12 15:07",
-"p": 1797530849,
-"outros": [
-{
-"f": "UOL",
-"t": "Lula participa de almoço com cúpula das Forças Armadas junto de futuro ministro da Defesa",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/17/lula-participa-de-almoco-com-cupula-das-forcas-armadas-junto-de-futuro-ministro-da-defesa.htm"
-}
-]
-},
-{
 "id": 1393,
 "nota": 8,
 "fonte": "UOL",
@@ -3103,93 +3086,6 @@
 "hora": "17/12 15:06",
 "p": 1797530793,
 "outros": []
-},
-{
-"id": 1365,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "TSE forma maioria contra Deltan Dallagnol e Paraná pode ter nova eleição para o Senado",
-"link": "https://tnonline.uol.com.br/noticias/parana/tse-forma-maioria-contra-deltan-dallagnol-e-parana-pode-ter-nova-eleicao-para-o-senado-1183162",
-"sub": "Tribunal Superior Eleitoral (TSE) formou maioria nesta quinta-feira (17) para rejeitar o registro de candidatura de Deltan Dallagnol (Novo), eleito senador pelo Paraná nas eleições de 2026. Quatro m...",
-"hora": "17/12 15:04",
-"p": 1797530674,
-"outros": [
-{
-"f": "O Globo",
-"t": "TSE tem maioria para declarar Deltan inelegível, negar registro e anular votos; Mendonça pede vista",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/17/tse-deltan.ghtml"
-},
-{
-"f": "CBN",
-"t": "TSE forma maioria contra candidatura de Dallagnol, mas Mendonça pede vista e suspende julgamento",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/17/tse-forma-maioria-contra-candidatura-de-dallagnol-mas-mendonca-pede-vista-e-suspende-julgamento.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Deltan Dallagnol é diplomado senador após disputa entre Fux e Dino no STF e pedido de vista de Mendonça no TSE",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/17/deltan-dallagnol-e-diplomado-senador-apos-disputa-entre-fux-e-dino-no-stf-e-pedido-de-vista-de-mendonca-no-tse.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Primeira Turma do STF avisa TRE-PR sobre decisão que veta Deltan, mas tribunal confirma eleição com base em decisão de Fux",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/17/stf-deltan-nova-decisao.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Dallagnol é diplomado senador mesmo com maioria contra no TSE",
-"l": "https://www.poder360.com.br/poder-eleicoes-2026/dallagnol-e-diplomado-senador-mesmo-com-maioria-contra-no-tse/"
-},
-{
-"f": "O Globo",
-"t": "Em meio a disputa judicial, Deltan Dallagnol celebra diplomação para senador: 'Este mandato não é meu. É do povo'",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/17/em-meio-a-disputa-judicial-deltan-dallagnol-celebra-diplomacao-este-mandato-nao-e-meu-e-do-povo.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Deltan é diplomado senador após TSE formar maioria para barrar candidatura",
-"l": "https://www.metropoles.com/brasil/deltan-dallagnol-e-diplomado-senador-em-meio-a-impasses-no-stf-e-tse"
-},
-{
-"f": "Veja",
-"t": "Ameaçado no STF, Deltan Dallagnol é diplomado e se ajoelha em cerimônia no TRE-PR",
-"l": "https://veja.abril.com.br/politica/ameacado-no-stf-deltan-dallagnol-e-diplomado-e-se-ajoelha-em-cerimonia-no-tre-pr/"
-},
-{
-"f": "Estadão",
-"t": "Deltan é diplomado senador pelo Paraná mesmo após TSE formar maioria contra sua candidatura",
-"l": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/deltan-e-diplomado-senador-pelo-parana-mesmo-apos-tse-formar-maioria-contra-sua-candidatura/"
-},
-{
-"f": "Valor",
-"t": "TSE forma maioria para barrar candidatura de Deltan Dallagnol; Mendonça interrompe julgamento",
-"l": "https://valor.globo.com/politica/noticia/2026/12/17/mendona-pede-vista-mas-tse-j-tem-4-votos-contra-candidatura-de-dallagnol.ghtml"
-},
-{
-"f": "UOL",
-"t": "A trapalhada de Nunes Marques e a queda anunciada de Dallagnol",
-"l": "https://noticias.uol.com.br/colunas/walter-maierovitch/2026/12/17/a-trapalhada-de-nunes-marques-e-a-queda-anunciada-de-dallagnol.htm"
-},
-{
-"f": "CBN",
-"t": "Deltan Dallagnol é diplomado senador; TSE tem maioria contra a candidatura",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/17/deltan-dallagnol-e-diplomado-senador-tse-tem-maioria-contra-a-candidatura.ghtml"
-},
-{
-"f": "G1",
-"t": "'Vamos lutar até o fim por esse mandato', diz Deltan Dallagnol após diplomação no Paraná",
-"l": "https://g1.globo.com/pr/parana/noticia/2026/12/17/vamos-lutar-ate-o-fim-por-esse-mandato-diz-deltan-dallagnol-apos-diplomacao-no-parana.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Gleisi critica Deltan após TSE formar maioria para declará-lo inelegível: 'Estelionato eleitoral'",
-"l": "https://oglobo.globo.com/blogs/sonar-a-escuta-das-redes/post/2026/12/gleisi-critica-deltan-apos-tse-formar-maioria-para-declara-lo-inelegivel-estelionato-eleitoral.ghtml"
-},
-{
-"f": "G1",
-"t": "TSE barra diplomação de Deltan Dallagnol após ministros formarem maioria para rejeitar candidatura",
-"l": "https://g1.globo.com/politica/noticia/2026/12/17/tse-barra-diplomacao-de-deltan-dallagnol-apos-ministros-formarem-maioria-para-rejeitar-candidatura.ghtml"
-}
-]
 },
 {
 "id": 1367,
