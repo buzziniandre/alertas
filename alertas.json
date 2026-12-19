@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 18:07",
+"atualizado": "19/12 18:16",
 "alertas": [
 {
 "id": 1549,
@@ -10,7 +10,18 @@
 "sub": "Medida Provisória foi publicada neste sábado e institui regime transitório para preservar integridade dos depósitos judiciais junto ao BRB",
 "hora": "19/12 18:03",
 "p": 1797714202,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Governo Lula publica medida provisória que regulamenta acordo para socorrer BRB",
+"l": "https://c-level.folha.uol.com.br/financas/2026/12/governo-lula-publica-medida-provisoria-que-regulamenta-acordo-para-socorrer-brb.shtml"
+},
+{
+"f": "G1",
+"t": "Lula assina Medida Provisória que dá garantias jurídicas para acordo que busca salvar BRB",
+"l": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/19/lula-assina-medida-provisoria-que-da-garantias-juridicas-para-acordo-que-busca-salvar-brb.ghtml"
+}
+]
 },
 {
 "id": 1547,
@@ -2765,23 +2776,6 @@
 "hora": "17/12 18:17",
 "p": 1797542276,
 "outros": []
-},
-{
-"id": 1398,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Relator mantém aumento de teto do Simples, cria contribuição sobre MEIs, mas não estima impacto fiscal",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/relator-mantem-aumento-de-teto-do-simples-cria-contribuicao-sobre-meis-mas-nao-estima-impacto-fiscal.shtml",
-"sub": "O novo relatório do projeto que amplia os limites de faturamento do Simples Nacional manteve a previsão de elevar gradualmente o teto do regime dos atuais R$ 4,8 milhões para R$ 7 milhões em 2029, apesar dos alertas do Ministério da Fazenda, que estima um impacto fiscal anual que pode chegar a R$ 10",
-"hora": "17/12 18:11",
-"p": 1797541860,
-"outros": [
-{
-"f": "UOL",
-"t": "Após pressão do governo, Motta diz que Câmara não votará aumento do Simples",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/17/apos-pressao-do-governo-motta-diz-que-camara-nao-votara-aumento-do-simples.ghtm"
-}
-]
 },
 {
 "id": 1399,
