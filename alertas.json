@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 14:59",
+"atualizado": "19/12 15:07",
 "alertas": [
 {
 "id": 1538,
@@ -3188,39 +3188,6 @@
 "f": "G1",
 "t": "TSE barra diplomação de Deltan Dallagnol após ministros formarem maioria para rejeitar candidatura",
 "l": "https://g1.globo.com/politica/noticia/2026/12/17/tse-barra-diplomacao-de-deltan-dallagnol-apos-ministros-formarem-maioria-para-rejeitar-candidatura.ghtml"
-}
-]
-},
-{
-"id": 1364,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Subir juros não vai sensibilizar Trump a abrir estreito de Hormuz e não vai resolver El Niño, diz Galípolo",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/subir-juros-nao-vai-sensibilizar-trump-a-abrir-estreito-de-hormuz-e-nao-vai-resolver-el-nino-diz-galipolo.shtml",
-"sub": "A cúpula do Banco Central defendeu nesta quinta-feira (17) a estratégia do Copom (Comitê de Política Monetária) de manter a taxa básica de juros ( Selic ) parada em 13,75% ao ano, diante de um cenário de maior inflação e menor crescimento da atividade econômica em meio a incertezas domésticas e glob",
-"hora": "17/12 15:03",
-"p": 1797530580,
-"outros": []
-},
-{
-"id": 1363,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Alvo da Operação Carbono Oculto por ligações com o PCC, fintech BK Bank é liquidada pelo BC",
-"link": "https://www.estadao.com.br/economia/alvo-da-operacao-carbono-oculto-por-ligacoes-com-o-pcc-fintech-bk-bank-e-liquidada-pelo-bc/",
-"sub": "BC liquida fintech BK Bank, ligada ao PCC na Operação Carbono Oculto, em ação de intervenção no sistema financeiro.",
-"hora": "17/12 14:57",
-"p": 1797530248,
-"outros": [
-{
-"f": "Veja",
-"t": "Banco Central decreta liquidação extrajudicial do BK Bank",
-"l": "https://veja.abril.com.br/economia/banco-central-decreta-liquidacao-extrajudicial-do-bk-bank/"
-},
-{
-"f": "Poder360",
-"t": "Tanure fala em sociedade com Vorcaro em mensagens sobre Master",
-"l": "https://www.poder360.com.br/poder-justica/tanure-fala-em-sociedade-com-vorcaro-em-mensagens-sobre-master/"
 }
 ]
 },
