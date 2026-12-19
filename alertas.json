@@ -1,6 +1,17 @@
 {
-"atualizado": "19/12 05:35",
+"atualizado": "19/12 05:41",
 "alertas": [
+{
+"id": 1528,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Tarifa sobre jatos da Embraer pode encarecer voos nos EUA",
+"link": "https://www.poder360.com.br/poder-internacional/tarifa-sobre-jatos-da-embraer-pode-encarecer-voos-nos-eua/",
+"sub": "Proposta de Trump de taxar em 10% aeronaves brasileiras pode elevar custos de companhias aéreas sem beneficiar fabricantes norte-americanos",
+"hora": "19/12 05:40",
+"p": 1797669611,
+"outros": []
+},
 {
 "id": 1527,
 "nota": 7,
