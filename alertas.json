@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 10:46",
+"atualizado": "19/12 10:59",
 "alertas": [
 {
 "id": 1534,
@@ -4139,43 +4139,6 @@
 "outros": []
 },
 {
-"id": 1296,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Galípolo diz que solução para crise do BRB deve priorizar clientes e credores",
-"link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/encontrar-solucao-para-o-brb-visa-preservar-clientes-e-credores-diz-presidente-do-banco-central.ghtml",
-"sub": "Manchete atualizada (antes: “Encontrar solução para o BRB visa preservar clientes e credores, diz presidente do Banco Central”). O presidente do Banco Central (BC), Gabriel Galípolo, afirmou nesta quinta-feira (17) que a busca por uma solução para a crise do Banco de Brasília (BRB) deve ter como pri",
-"hora": "17/12 11:37",
-"p": 1797518265,
-"outros": [
-{
-"f": "O Globo",
-"t": "'Liquidação não é punição', diz diretor do BC sobre caso BRB",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/liquidacao-nao-e-punicao-diz-diretor-do-bc-sobre-caso-brb.ghtml"
-},
-{
-"f": "Folha",
-"t": "BRB reduziu de tamanho e virou problema menor para sistema financeiro, diz Galípolo",
-"l": "https://c-level.folha.uol.com.br/financas/2026/12/brb-reduziu-de-tamanho-e-virou-problema-menor-para-sistema-financeiro-diz-galipolo.shtml"
-},
-{
-"f": "Estadão",
-"t": "BRB tem participação pequena no sistema, mas impacto em entes públicos preocupa, diz Galípolo",
-"l": "https://www.estadao.com.br/economia/brb-tem-participacao-pequena-no-sistema-mas-impacto-em-entes-publicos-preocupa-diz-galipolo/"
-},
-{
-"f": "Metrópoles",
-"t": "Galípolo: solução para o BRB deve preservar recursos de clientes e credores",
-"l": "https://www.metropoles.com/brasil/galipolo-solucao-para-brb-deve-preservar-recursos-de-clientes-e-credores"
-},
-{
-"f": "Poder360",
-"t": "Solução visa a preservar clientes e credores, diz Galípolo sobre BRB",
-"l": "https://www.poder360.com.br/poder-economia/solucao-visa-a-preservar-clientes-e-credores-diz-galipolo-sobre-brb/"
-}
-]
-},
-{
 "id": 1303,
 "nota": 7,
 "fonte": "CNN Brasil",
@@ -4185,33 +4148,6 @@
 "hora": "17/12 11:37",
 "p": 1797518265,
 "outros": []
-},
-{
-"id": 1295,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Galípolo diz que equilibrar contas públicas é 'muito difícil', mas vê melhora após pacotes fiscais",
-"link": "https://g1.globo.com/economia/noticia/2026/12/17/presidente-do-banco-central-diz-desafio-de-reequilibrar-contas-publicas-e-dificil-mas-aponta-melhora-com-os-pacotes-fiscais.ghtml",
-"sub": "Manchete atualizada (antes: “Presidente do Banco Central diz desafio de reequilibrar contas públicas é difícil, mas aponta melhora com os pacotes fiscais”). O presidente do Banco Central (BC), Gabriel Galípolo, avaliou nesta quinta-feira (17) que o desafio de reequilibrar as contas públicas no Brasi",
-"hora": "17/12 11:35",
-"p": 1797518133,
-"outros": [
-{
-"f": "O Globo",
-"t": "Galípolo: com pressões da sociedade, ajuste pedido à equipe econômica é 'impossível'",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/17/galipolo-com-pressoes-da-sociedade-ajuste-pedido-a-equipe-economica-e-impossivel.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Galípolo elogia ajuste fiscal do governo Lula: “Passos na direção certa”",
-"l": "https://www.metropoles.com/brasil/galipolo-elogia-ajuste-fiscal-do-governo-lula-passos-na-direcao-certa"
-},
-{
-"f": "CNN Brasil",
-"t": "Galípolo: Medidas são positivas, mas desafio fiscal é “muito difícil”",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/galipolo-medidas-sao-positivas-mas-desafio-fiscal-e-muito-dificil/"
-}
-]
 },
 {
 "id": 1302,
@@ -4279,28 +4215,6 @@
 "hora": "17/12 11:08",
 "p": 1797516488,
 "outros": []
-},
-{
-"id": 1297,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Orçamento 2027: relator apresenta parecer com R$ 68,7 bilhões em emendas e revisão de benefícios",
-"link": "https://www.metropoles.com/brasil/orcamento-de-2027-preve-r-687-bilhoes-em-emendas-e-minimo-de-r-1-743",
-"sub": "Manchete atualizada (antes: “Relator apresenta parecer do Orçamento 2027 com R$ 68,7 bilhões em emendas”).",
-"hora": "17/12 10:58",
-"p": 1797515895,
-"outros": [
-{
-"f": "Estadão",
-"t": "Orçamento 2027: Bancada do Amazonas, Estado do relator, será campeã de emendas parlamentares",
-"l": "https://www.estadao.com.br/economia/orcamento-2027-bancada-do-amazonas-estado-do-relator-sera-campea-de-emendas-parlamentares/"
-},
-{
-"f": "SBT News",
-"t": "Orçamento: relator propõe recorde de R$ 68,7 bi em emendas para 2027",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/orcamento-relator-propoe-recorde-de-r-68-7-bi-em-emendas-para-2027"
-}
-]
 }
 ]
 }
