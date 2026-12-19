@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 09:20",
+"atualizado": "19/12 09:38",
 "alertas": [
 {
 "id": 1533,
@@ -4471,23 +4471,6 @@
 "hora": "17/12 09:57",
 "p": 1797512220,
 "outros": []
-},
-{
-"id": 1283,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Relator do Orçamento apresenta parecer com R$ 68,9 bilhões em emendas parlamentares",
-"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/17/relator-do-orcamento-apresenta-parecer-com-r-689-bilhoes-em-emendas-parlamentares.htm",
-"sub": "O relator do Orçamento de 2027 no Congresso Nacional, senador Eduardo Braga (MDB-AM), apresentou o relatório final da peça orçamentária com R$ 68,9 bilhões em emendas parlamentares para o ano que vem.",
-"hora": "17/12 09:25",
-"p": 1797510300,
-"outros": [
-{
-"f": "G1",
-"t": "Relator do Orçamento propõe recorde de R$ 68,7 bilhões emendas parlamentares",
-"l": "https://g1.globo.com/politica/noticia/2026/12/17/relator-do-orcamento-propoe-recorde-de-r-687-bilhoes-emendas-parlamentares.ghtml"
-}
-]
 }
 ]
 }
