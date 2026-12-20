@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 20:59",
+"atualizado": "19/12 21:01",
 "alertas": [
 {
 "id": 1553,
@@ -2539,23 +2539,6 @@
 "hora": "17/12 21:03",
 "p": 1797552226,
 "outros": []
-},
-{
-"id": 1416,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Congresso derruba veto de Lula sobre lei de incentivo ao primeiro emprego",
-"link": "https://www.cnnbrasil.com.br/politica/congresso-derruba-veto-de-lula-sobre-lei-de-incentivo-ao-primeiro-emprego/",
-"sub": "Derrubada de veto sobre incentivo ao primeiro emprego gera impacto fiscal adicional não previsto no orçamento de 2027.",
-"hora": "17/12 20:59",
-"p": 1797551962,
-"outros": [
-{
-"f": "UOL",
-"t": "Congresso derruba veto a programa que reduz FGTS para contratar jovem de 18 a 29 anos",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/congresso-derruba-veto-a-programa-de-primeiro-emprego-para-jovens.ghtm"
-}
-]
 }
 ]
 }
