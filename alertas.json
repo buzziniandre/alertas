@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 18:16",
+"atualizado": "20/12 18:44",
 "alertas": [
 {
 "id": 1578,
@@ -1274,58 +1274,6 @@
 "hora": "18/12 19:31",
 "p": 1797633060,
 "outros": []
-},
-{
-"id": 1515,
-"nota": 9,
-"fonte": "UOL",
-"titulo": "Trabuco deixa presidência do conselho do Bradesco para assumir Fazenda",
-"link": "https://economia.uol.com.br/noticias/redacao/2026/12/18/trabuco-deixa-presidencia-do-conselho-do-bradesco-para-assumir-fazenda.ghtm",
-"sub": "Luiz Carlos Trabuco Cappi, 75, renunciou nesta sexta-feira (18) à presidência do conselho de administração do Bradesco, encerrando uma trajetória de 57 anos no banco. O executivo vai assumir o Ministério da Fazenda em janeiro de 2027, no quarto mandato do presidente Luiz Inácio Lula da Silva (PT).",
-"hora": "18/12 18:40",
-"p": 1797630054,
-"outros": [
-{
-"f": "Valor",
-"t": "Luiz Carlos Trabuco renuncia ao cargo de presidente do conselho de administração do Bradesco",
-"l": "https://valor.globo.com/financas/noticia/2026/12/18/luiz-carlos-trabuco-renuncia-ao-cargo-de-presidente-do-conselho-de-administracao-do-bradesco.ghtml"
-},
-{
-"f": "Folha",
-"t": "Trabuco renuncia e Glüher assume presidência do conselho do Bradesco",
-"l": "https://c-level.folha.uol.com.br/financas/2026/12/trabuco-renuncia-e-gluher-assume-presidencia-do-conselho-do-bradesco.shtml"
-},
-{
-"f": "Estadão",
-"t": "Bradesco: Trabuco oficializa saída do conselho de administração e Glüher assume cargo",
-"l": "https://www.estadao.com.br/economia/negocios/bradesco-trabuco-oficializa-saida-do-conselho-de-administracao-e-gluher-assume-cargo/"
-},
-{
-"f": "O Globo",
-"t": "Trabuco deixa conselho do Bradesco para virar ministro, e banco escolhe veterano para o seu lugar",
-"l": "https://oglobo.globo.com/blogs/capital/post/2026/12/trabuco-deixa-conselho-do-bradesco-para-virar-ministro-e-banco-escolhe-veterano-para-o-seu-lugar.ghtml"
-},
-{
-"f": "SBT News",
-"t": "Bradesco formaliza renúncia de Trabuco para assumir Fazenda",
-"l": "https://sbtnews.sbt.com.br/noticia/economia/trabuco-apresenta-renuncia-no-conselho-do-bradesco-para-assumir-fazenda"
-},
-{
-"f": "Poder360",
-"t": "Rumo à Fazenda, Trabuco deixa presidência do conselho do Bradesco",
-"l": "https://www.poder360.com.br/poder-economia/rumo-a-fazenda-trabuco-deixa-presidencia-do-conselho-do-bradesco/"
-},
-{
-"f": "CNN Brasil",
-"t": "Trabuco renuncia à presidência do conselho do Bradesco para assumir Fazenda",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-renuncia-a-presidencia-do-conselho-do-bradesco-para-assumir-fazenda/"
-},
-{
-"f": "Veja",
-"t": "Trabuco oficializa saída do Bradesco para assumir o Ministério da Fazenda",
-"l": "https://veja.abril.com.br/economia/trabuco-oficializa-saida-do-bradesco-para-assumir-o-ministerio-da-fazenda/"
-}
-]
 }
 ]
 }
