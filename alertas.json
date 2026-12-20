@@ -1,6 +1,17 @@
 {
-"atualizado": "20/12 12:21",
+"atualizado": "20/12 12:23",
 "alertas": [
+{
+"id": 1563,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Lula confirma Esther Dweck na Gestão, Luiz Marinho no Trabalho e Audo Faleiro no Itamaraty",
+"link": "https://g1.globo.com/politica/noticia/2026/12/20/lula-confirma-esther-dweck-na-gestao-e-luiz-marinho-no-trabalho.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) confirmou neste domingo (20) que Esther Dweck continuará no Ministério da Gestão e da Inovação e Luiz Marinho permanecerá no Ministério do Trabalho e Emprego durante seu próximo mandato. As confirmações foram feitas durante uma transmissão ao vivo com o de",
+"hora": "20/12 12:19",
+"p": 1797779964,
+"outros": []
+},
 {
 "id": 1562,
 "nota": 10,
