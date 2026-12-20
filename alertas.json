@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 12:54",
+"atualizado": "20/12 12:56",
 "alertas": [
 {
 "id": 1565,
@@ -83,6 +83,11 @@
 "f": "Veja",
 "t": "Lula anuncia permanência de mais três ministros no governo",
 "l": "https://veja.abril.com.br/politica/lula-anuncia-permanencia-de-mais-tres-ministros-no-governo/"
+},
+{
+"f": "Poder360",
+"t": "Vou anunciar todo mundo de uma vez, diz Lula sobre novos ministros",
+"l": "https://www.poder360.com.br/poder-governo/vou-anunciar-todo-mundo-de-uma-vez-diz-lula-sobre-novos-ministros/"
 }
 ]
 },
@@ -1808,17 +1813,6 @@
 "sub": "A Instituição Fiscal Independente (IFI) projeta que o pacote fiscal aprovado pelo governo deve melhorar o resultado primário em R$ 21,7 bilhões em 2027 e de R$ 27 bilhões a R$ 30 bilhões por ano de 2028 a 2030. Ainda assim, essa melhora não será suficiente para mudar a trajetória da dívida bruta, qu",
 "hora": "18/12 13:03",
 "p": 1797609780,
-"outros": []
-},
-{
-"id": 1470,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Cotados a ministros de Lula, presidentes de partido vão à diplomação em SP",
-"link": "https://www.metropoles.com/colunas/bruno-luiz/cotados-a-ministros-de-lula-presidentes-de-partido-vao-a-diplomacao-em-sp",
-"sub": "Kassab e João Campos negaram acerto com Lula, mas são cotados para assumir os ministérios das Cidades e da Ciência e Tecnologia em 2027.",
-"hora": "18/12 12:54",
-"p": 1797609244,
 "outros": []
 }
 ]
