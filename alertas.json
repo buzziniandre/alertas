@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 17:26",
+"atualizado": "20/12 17:35",
 "alertas": [
 {
 "id": 1576,
@@ -86,6 +86,11 @@
 "f": "Metrópoles",
 "t": "Sinditamaraty lista reivindicações para novo ministro indicado por Lula",
 "l": "https://www.metropoles.com/distrito-federal/sinditamaraty-lista-reivindicacoes-para-novo-ministro-indicado-por-lula"
+},
+{
+"f": "Metrópoles",
+"t": "Sinditamaraty lista reivindicações para novo ministro indicado por Lula",
+"l": "https://www.metropoles.com/colunas/grande-angular/sinditamaraty-lista-reivindicacoes-para-novo-ministro-indicado-por-lula"
 }
 ]
 },
@@ -1344,28 +1349,6 @@
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/18/lula-vai-mudar-comando-do-itamaraty-no-quarto-mandato.htm"
 }
 ]
-},
-{
-"id": 1511,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Lula escolhe assessor da Presidência para comandar o Itamaraty em novo governo",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/18/itamaraty-lula-escolhe-assessor-da-presidencia-para-ser-seu-chanceler-em-novo-governo.ghtml",
-"sub": "Manchete atualizada (antes: “Itamaraty: Lula escolhe assessor da Presidência para ser seu chanceler em novo governo”). O presidente Luiz Inácio Lula da Silva decidiu trocar o comando do Itamaraty. Escolhido por Lula, o nome do embaixador Audo Faleiro deve ser anunciado nos próximos dias. Número dois",
-"hora": "18/12 17:35",
-"p": 1797626108,
-"outros": []
-},
-{
-"id": 1510,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Revisão de precatórios no ajuste fiscal pode afetar até R$ 6,5 bi em pagamentos a vulneráveis",
-"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/revisao-de-precatorios-no-ajuste-fiscal-pode-afetar-ate-r-65-bi-em-pagamentos-a-vulneraveis.ghtml",
-"sub": "Aprovada às pressas pelo Congresso a pedido do governo, a PEC do ajuste fiscal permite a suspensão do pagamento de precatórios federais selecionados para revisão. Na prática, a medida coloca em risco ao menos parte de R$ 6,51 bilhões já programados para pagamento no ano que vem que estão diretamente",
-"hora": "18/12 17:26",
-"p": 1797625560,
-"outros": []
 }
 ]
 }
