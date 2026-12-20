@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 16:53",
+"atualizado": "20/12 16:55",
 "alertas": [
 {
 "id": 1572,
@@ -1467,23 +1467,6 @@
 "hora": "18/12 16:54",
 "p": 1797623651,
 "outros": []
-},
-{
-"id": 1502,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Salário mínimo deve ser de R$ 1.743 em 2027, com aumento de R$ 122",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/salario-minimo-deve-ser-de-r-1743-em-2027-com-aumento-de-r-122.shtml",
-"sub": "O salário mínimo do Brasil a partir de 1º de janeiro de 2027 deve ser de R$ 1.743, cifra que representa um aumento de R$ 122 (ou de 7,5%) na comparação com o valor de 2026. Leia mais (12/18/2026 - 16h52)",
-"hora": "18/12 16:52",
-"p": 1797623520,
-"outros": [
-{
-"f": "Valor",
-"t": "Salário mínimo será de R$ 1.743 em 2027, com aumento de R$ 122",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/18/salrio-mnimo-ser-de-r-1743-em-2027-com-aumento-de-r-122.ghtml"
-}
-]
 },
 {
 "id": 1504,
