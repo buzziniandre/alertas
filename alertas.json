@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 15:54",
+"atualizado": "20/12 16:02",
 "alertas": [
 {
 "id": 1571,
@@ -1595,23 +1595,6 @@
 "hora": "18/12 16:04",
 "p": 1797620640,
 "outros": []
-},
-{
-"id": 1493,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Tesouro quer reduzir fatia da dívida atrelada à Selic em 2027",
-"link": "https://www.poder360.com.br/poder-economia/tesouro-quer-reduzir-fatia-da-divida-atrelada-a-selic-em-2027/",
-"sub": "Secretário Daniel Cardoso Leal vê oportunidade com o vencimento de R$ 1,18 trilhão em títulos remunerados pela taxa básica de juros",
-"hora": "18/12 16:00",
-"p": 1797620429,
-"outros": [
-{
-"f": "Valor",
-"t": "Tesouro mira reduzir o peso da Selic na dívida em 2027",
-"l": "https://valor.globo.com/financas/intraday/post/2026/12/tesouro-mira-reduzir-o-peso-da-selic-na-divida-em-2027.ghtml"
-}
-]
 }
 ]
 }
