@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 20:05",
+"atualizado": "20/12 20:29",
 "alertas": [
 {
 "id": 1581,
@@ -7,9 +7,9 @@
 "fonte": "Metrópoles",
 "titulo": "Governo consegue adiar pauta-bomba de aumento do teto do Simples para 2027",
 "link": "https://www.metropoles.com/brasil/governo-consegue-adiar-pauta-bomba-de-aumento-do-teto-do-simples-para-2027",
-"sub": "Governo consegue adiar pauta-bomba de aumento do teto do Simples para 2027, reduzindo impacto fiscal de curto prazo.",
-"hora": "20/12 20:05",
-"p": 1797807927,
+"sub": "Renúncias e aumento de despesas aprovados sem lastro orçamentário indicado podem ser impactados por discussão sobre o tema no STF",
+"hora": "20/12 20:04",
+"p": 1797807859,
 "outros": []
 },
 {
@@ -1280,17 +1280,6 @@
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/19/alencar-santana-confirma-convite-de-lula-para-lideranca-do-governo-na-camara-a-partir-de-2027.htm"
 }
 ]
-},
-{
-"id": 1518,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Cotado para ministro, Pomini não passa em análise prévia do Planalto",
-"link": "https://www.metropoles.com/colunas/andreza-matais/cotado-para-ministro-pomini-nao-passa-em-analise-previa-do-planalto",
-"sub": "Lula prefere Marcos Pereira para Portos e Aeroportos, mas presidente do Republicanos insiste em emplacar o chefe do Porto de Santos",
-"hora": "18/12 20:27",
-"p": 1797636443,
-"outros": []
 }
 ]
 }
