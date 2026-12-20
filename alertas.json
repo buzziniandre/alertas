@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 12:32",
+"atualizado": "20/12 12:41",
 "alertas": [
 {
 "id": 1565,
@@ -23,6 +23,11 @@
 "p": 1797780421,
 "outros": [
 {
+"f": "O Globo",
+"t": "Lula confirma permanência de Esther Dweck, Marinho e Margareth em Ministério no quarto mandato",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/20/lula-confirma-permanencia-de-esther-dweck-marinho-e-margareth-em-ministerio-no-quarto-mandato.ghtml"
+},
+{
 "f": "SBT News",
 "t": "Lula confirma mais quatro ministros para a próxima Esplanada",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/lula-confirma-mais-quatro-ministros-para-a-proxima-esplanada"
@@ -36,6 +41,11 @@
 "f": "UOL",
 "t": "Lula confirma Faleiro no Itamaraty e mantém Esther, Marinho e Margareth",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/lula-confirma-novos-ministros-para-quarto-mandato.ghtm"
+},
+{
+"f": "CNN Brasil",
+"t": "Lula confirma permanência de Esther Dweck, Margareth Menezes e Luiz Marinho no 4º mandato e anuncia Audo Faleiro no Itamaraty",
+"l": "https://www.cnnbrasil.com.br/politica/lula-confirma-permanencia-de-esther-dweck-margareth-menezes-e-luiz-marinho-no-4o-mandato-e-anuncia-audo-faleiro-no-itamaraty/"
 }
 ]
 },
@@ -53,6 +63,16 @@
 "f": "O Globo",
 "t": "Lula confirma escolha de Audo Faleiro no Itamaraty e opção 'caseira' para comando da política externa em novo governo",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/20/lula-confirma-escolha-de-audo-faleiro-no-itamaraty-e-opcao-caseira-para-comando-da-politica-externa-em-novo-governo.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Lula confirma permanência de ministros em novo governo; veja os nomes anunciados",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/20/lula-confirma-permanencia-de-ministros-em-novo-governo-veja-os-nomes-anunciados.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Lula anuncia Audo Faleiro para o lugar de Vieira no Itamaraty",
+"l": "https://www.poder360.com.br/poder-governo/lula-anuncia-audo-faleiro-para-o-lugar-de-vieira-no-itamaraty/"
 }
 ]
 },
@@ -303,6 +323,11 @@
 "f": "Metrópoles",
 "t": "Fux diz que acordo sobre BRB abrevia litígio e assegura resultado eficiente",
 "l": "https://www.metropoles.com/colunas/grande-angular/fux-diz-que-acordo-sobre-brb-abrevia-litigio-e-assegura-resultado-eficiente"
+},
+{
+"f": "Metrópoles",
+"t": "Celina se reunirá com servidores para detalhar medidas do acordo do BRB",
+"l": "https://www.metropoles.com/distrito-federal/celina-se-reunira-com-servidores-do-brb-para-detalhar-plano-de-recuperacao"
 }
 ]
 },
@@ -1800,23 +1825,6 @@
 "f": "O Globo",
 "t": "Acordo da União com DF para salvar BRB prevê empréstimo de R$ 3 bi da Caixa",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/18/acordo-da-uniao-com-df-para-salvar-brb-preve-emprestimo-de-r-3-bi-da-caixa.ghtml"
-}
-]
-},
-{
-"id": 1468,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Governo arrecadou R$ 7,397 bi no ano com IR sobre dividendos, diz Receita",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/18/de-janeiro-a-novembro-arrecadacao-e-de-r-7397-bi-com-dividendos-do-irrf-diz-receita.ghtml",
-"sub": "Manchete atualizada (antes: “De janeiro a novembro, arrecadação é de R$ 7,397 bi com dividendos do IRRF, diz Receita”). O governo federal arrecadou R$ 7,397 bilhões de janeiro a novembro deste ano com a retenção do Imposto de Renda na fonte (IRRF) sobre o pagamento de dividendos, informou a Receita ",
-"hora": "18/12 12:40",
-"p": 1797608448,
-"outros": [
-{
-"f": "O Globo",
-"t": "Taxação de dividendos para compensar isenção do IR arrecada até novembro apenas um quarto do previsto inicialmente",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/18/taxacao-de-dividendos-para-compensar-isencao-do-ir-arrecada-ate-novembro-apenas-um-quarto-do-previsto-inicialmente.ghtml"
 }
 ]
 }
