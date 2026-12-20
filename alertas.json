@@ -1,6 +1,17 @@
 {
-"atualizado": "20/12 15:40",
+"atualizado": "20/12 15:49",
 "alertas": [
+{
+"id": 1571,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Funcionários do Itamaraty pedem verba e concursos a Audo Faleiro",
+"link": "https://www.poder360.com.br/poder-governo/funcionarios-do-itamaraty-pedem-verba-e-concursos-a-audo-faleiro/",
+"sub": "Em carta aberta, sindicato lista 10 prioridades e aponta falta de pessoal nas carreiras de chancelaria",
+"hora": "20/12 15:48",
+"p": 1797792528,
+"outros": []
+},
 {
 "id": 1570,
 "nota": 7,
@@ -21,7 +32,13 @@
 "sub": "O ministro das Relações Exteriores, Mauro Vieira, publicou hoje (20) uma mensagem de despedida ao encerrar sua gestão no Itamaraty. A publicação veio após o presidente Luiz Inácio Lula da Silva (PT) anunciar que indicou o embaixador Audo Faleiro para assumir o comando da pasta durante seu 4º mandato",
 "hora": "20/12 15:32",
 "p": 1797791538,
-"outros": []
+"outros": [
+{
+"f": "G1",
+"t": "De saída do Itamaraty, Mauro Vieira deseja sorte a sucessor, agradece Lula e diz que Brasil saiu do 'isolamento internacional'",
+"l": "https://g1.globo.com/politica/politico/noticia/2026/12/20/de-saida-do-itamaraty-mauro-vieira-deseja-sorte-a-sucessor-agradece-lula-e-diz-que-brasil-saiu-do-isolamento-internacional.ghtml"
+}
+]
 },
 {
 "id": 1567,
