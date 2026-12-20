@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 15:49",
+"atualizado": "20/12 15:54",
 "alertas": [
 {
 "id": 1571,
@@ -1610,33 +1610,6 @@
 "f": "Valor",
 "t": "Tesouro mira reduzir o peso da Selic na dívida em 2027",
 "l": "https://valor.globo.com/financas/intraday/post/2026/12/tesouro-mira-reduzir-o-peso-da-selic-na-divida-em-2027.ghtml"
-}
-]
-},
-{
-"id": 1491,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Dívida pública pode chegar a R$ 11,5 trilhões em 2027, estima Fazenda",
-"link": "https://sbtnews.sbt.com.br/noticia/economia/divida-publica-pode-chegar-a-r-11-5-trilhoes-em-2027-estima-fazenda",
-"sub": "Tesouro Nacional projeta alta de 10,1% a 16,2% do endividamento federal; estratégia prevê reduzir a participação de títulos atrelados à Selic",
-"hora": "18/12 15:49",
-"p": 1797619750,
-"outros": [
-{
-"f": "CBN",
-"t": "Tesouro prevê dívida em até R$ 11,5 trilhões em 2027",
-"l": "https://cbn.globo.com/economia/noticia/2026/12/18/tesouro-preve-divida-em-ate-r-115-trilhoes-em-2027.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Dívida pública pode chegar a R$ 11,5 trilhões em 2027, diz Tesouro",
-"l": "https://www.metropoles.com/brasil/divida-publica-pode-chegar-a-r-115-trilhoes-em-2027-diz-tesouro"
-},
-{
-"f": "Veja",
-"t": "Sob pressão dos juros, dívida federal pode atingir R$ 11,5 trilhões em 2027",
-"l": "https://veja.abril.com.br/economia/sob-pressao-dos-juros-divida-federal-pode-atingir-r-115-trilhoes-em-2027/"
 }
 ]
 }
