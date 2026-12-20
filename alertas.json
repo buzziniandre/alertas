@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 21:48",
+"atualizado": "19/12 21:57",
 "alertas": [
 {
 "id": 1553,
@@ -398,6 +398,11 @@
 "f": "Valor",
 "t": "CNJ estabelece novas regras para suspender precatórios com suspeita de fraude",
 "l": "https://valor.globo.com/legislacao/noticia/2026/12/19/cnj-estabelece-novas-regras-para-suspender-precatorios-com-suspeita-de-fraude.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
+"l": "https://www.poder360.com.br/poder-justica/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios/"
 }
 ]
 },
@@ -2378,53 +2383,6 @@
 "f": "CNN Brasil",
 "t": "Congresso aprova LDO e define regras para cortes de emendas parlamentares",
 "l": "https://www.cnnbrasil.com.br/politica/congresso-aprova-ldo-e-define-regras-para-cortes-de-emendas-parlamentares/"
-}
-]
-},
-{
-"id": 1423,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Comissão Mista de Orçamento aprova R$ 68,7 bilhões em emendas parlamentares",
-"link": "https://valor.globo.com/politica/noticia/2026/12/17/cmo-aprova-orcamento-2027-com-previsao-de-r-687-bi-em-emendas-parlamentares.ghtml",
-"sub": "Manchete atualizada (antes: “CMO aprova Orçamento 2027 com previsão de R$ 68,7 bi em emendas parlamentares”). Em meio ao desafio do governo federal de estabilizar a dívida e reorganizar as contas públicas, a Comissão Mista de Orçamento (CMO) aprovou, na quinta-feira (17), o relatório final do Projet",
-"hora": "17/12 21:56",
-"p": 1797555395,
-"outros": [
-{
-"f": "Folha",
-"t": "Congresso apresenta orçamento com recorde de emendas, que podem chegar a quase R$ 69 bilhões",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/congresso-apresenta-orcamento-com-recorde-de-emendas-que-podem-chegar-a-quase-r-69-bilhoes.shtml"
-},
-{
-"f": "UOL",
-"t": "Congresso ignora ajuste e aprova Orçamento com valor recorde para emendas",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/17/congresso-aprova-orcamento-2027.ghtm"
-},
-{
-"f": "UOL",
-"t": "Congresso aprova LDO de 2027 com meta de superávit de R$ 73 bilhões",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/17/congresso-aprova-ldo-2027.ghtm"
-},
-{
-"f": "Metrópoles",
-"t": "Congresso aprova diretrizes do Orçamento de 2027 com meta de superávit",
-"l": "https://www.metropoles.com/brasil/congresso-aprova-diretrizes-do-orcamento-de-2027-com-meta-de-superavit"
-},
-{
-"f": "Folha",
-"t": "Congresso aprova Orçamento sob efeito de pacote fiscal de Lula, com alta de receitas e superávit",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-amplia-previsao-de-receitas-em-r-31-bi-no-orcamento-de-2027-e-emendas-vao-a-r-69-bi.shtml"
-},
-{
-"f": "G1",
-"t": "Congresso aprova orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas e recursos sob influência de parlamentares",
-"l": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bilhoes-em-emendas-e-recursos-sob-influencia-de-parlamentares.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bi em emendas",
-"l": "https://www.cnnbrasil.com.br/politica/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bi-em-emendas/"
 }
 ]
 }
