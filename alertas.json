@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 04:13",
+"atualizado": "20/12 05:05",
 "alertas": [
 {
 "id": 1556,
@@ -216,6 +216,11 @@
 "f": "G1",
 "t": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
 "l": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Crise à vista",
+"l": "https://oglobo.globo.com/blogs/merval-pereira/coluna/2026/12/crise-a-vista.ghtml"
 }
 ]
 },
@@ -2159,17 +2164,6 @@
 "sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
 "hora": "18/12 05:00",
 "p": 1797580801,
-"outros": []
-},
-{
-"id": 1434,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "MEI terá teto de R$ 110 mil em 2027; prazo para adesão termina em janeiro",
-"link": "https://sbtnews.sbt.com.br/noticia/economia/mei-tera-teto-de-r-110-mil-em-2027-prazo-para-adesao-termina-em-janeiro",
-"sub": "Novo limite de faturamento permite retorno de empreendedores desenquadrados; pagamento do DAS referente a dezembro vence no dia 20",
-"hora": "18/12 05:00",
-"p": 1797580800,
 "outros": []
 },
 {
