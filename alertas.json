@@ -1,6 +1,17 @@
 {
-"atualizado": "19/12 23:03",
+"atualizado": "19/12 23:05",
 "alertas": [
+{
+"id": 1554,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Lula faz você achar que deve, mas entreguei além das expectativas, diz Haddad",
+"link": "https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/lula-faz-voce-achar-que-deve-mas-entreguei-alem-das-expectativas-diz-haddad.shtml",
+"sub": "Fernando Haddad recebeu a Folha na semana passada em sua casa, em São Paulo , para uma entrevista -a primeira desde que, num encontro com Lula , ficou decidido que ele não participaria do quarto governo do petista. Leia mais (12/19/2026 - 23h00)",
+"hora": "19/12 23:00",
+"p": 1797732000,
+"outros": []
+},
 {
 "id": 1553,
 "nota": 7,
