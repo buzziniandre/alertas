@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 11:10",
+"atualizado": "20/12 11:32",
 "alertas": [
 {
 "id": 1561,
@@ -1910,17 +1910,6 @@
 "l": "https://veja.abril.com.br/economia/ifi-ve-efeito-limitado-de-medidas-fiscais-e-projeta-divida-publica-em-109-do-pib-em-2037/"
 }
 ]
-},
-{
-"id": 1456,
-"nota": 8,
-"fonte": "SBT News",
-"titulo": "Órgão do Senado contesta projeção do governo sobre PEC fiscal",
-"link": "https://sbtnews.sbt.com.br/noticia/economia/orgao-senado-projecao-governo-pec-fiscal",
-"sub": "IFI estima redução de R$ 9,3 bilhões nas despesas públicas em 2027, ante os R$ 30,7 bilhões projetados pelo Executivo; incertezas sobre precatórios pesam",
-"hora": "18/12 11:30",
-"p": 1797604200,
-"outros": []
 }
 ]
 }
