@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 05:07",
+"atualizado": "20/12 05:10",
 "alertas": [
 {
 "id": 1557,
@@ -7,9 +7,9 @@
 "fonte": "Metrópoles",
 "titulo": "Lula diz que vai \"embaralhar\" Esplanada para não revelar sucessor",
 "link": "https://www.metropoles.com/colunas/gustavo-zucchi/lula-diz-que-vai-embaralhar-esplanada-para-nao-revelar-sucessor",
-"sub": "Lula sinaliza estratégia sobre anúncios da Esplanada, mantendo incerteza sobre nomes-chave.",
-"hora": "20/12 05:07",
-"p": 1797754068,
+"sub": "Para petistas, Lula avisou que não deixará claro nas indicações aos ministérios quem está sendo avaliado como seu possível sucessor em 2030",
+"hora": "20/12 05:00",
+"p": 1797753626,
 "outros": []
 },
 {
@@ -2165,84 +2165,6 @@
 "hora": "18/12 05:30",
 "p": 1797582600,
 "outros": []
-},
-{
-"id": 1440,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Banco Central piora projeções e espera cumprir meta apenas em 2028",
-"link": "https://valor.globo.com/financas/noticia/2026/12/18/banco-central-piora-projecoes-e-espera-cumprir-meta-apenas-em-2028.ghtml",
-"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "18/12 05:00",
-"p": 1797580801,
-"outros": []
-},
-{
-"id": 1435,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Lula escolhe Rosa, do Mdic, para a Defesa",
-"link": "https://valor.globo.com/impresso/noticia/2026/12/18/lula-escolhe-rosa-do-mdic-para-a-defesa.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva anunciou que o ministro do Desenvolvimento, Indústria, Comércio e Serviços (Mdic), Márcio Elias Rosa, assumirá o Ministério da Defesa em seu 4º mandato. Também foi confirmada a permanência de Alexandre Padilha no Ministério da Saúde. O atual ministro da Defesa,",
-"hora": "18/12 05:00",
-"p": 1797580800,
-"outros": [
-{
-"f": "O Globo",
-"t": "Só paulistas foram anunciados até agora para o Lula 4; veja quem pode vir de outros estados",
-"l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/so-paulistas-foram-anunciados-ate-agora-para-o-lula-4-veja-quem-pode-vir-de-outros-estados.ghtml"
-}
-]
-},
-{
-"id": 1436,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "BC corta pela metade previsão de alta do PIB para 2027",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/18/bc-corta-pela-metade-previsao-de-alta-do-pib-para-2027.ghtml",
-"sub": "O Banco Central (BC) revisou para baixo a projeção de crescimento do Produto Interno Bruto (PIB) em 2027, de 1,4% para 0,7%, segundo o Relatório de Política Monetária (RPM) do quarto trimestre, divulgado nesta quinta-feira (17). Para 2026, o BC reduziu a estimativa de expansão de 1,8% para 1,7%. As",
-"hora": "18/12 05:00",
-"p": 1797580800,
-"outros": []
-},
-{
-"id": 1437,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "BC traça cenário indigesto para 2027, com mais inflação e menos PIB",
-"link": "https://valor.globo.com/opiniao/coluna/bc-traca-cenario-indigesto-para-2027-com-mais-inflacao-e-menos-pib.ghtml",
-"sub": "Arthur Menescal/Bloomberg No Relatório de Política Monetária divulgado ontem, o Banco Central (BC) traça um cenário indigesto para o ano que vem, com mais inflação, menos crescimento e muitas incertezas. Na comparação com as projeções feitas em setembro, as estimativas para o Índice Nacional de Preç",
-"hora": "18/12 05:00",
-"p": 1797580800,
-"outros": []
-},
-{
-"id": 1438,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "‘Nada está fora da mesa’ no ajuste fiscal, afirma Durigan",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/18/nada-esta-fora-da-mesa-no-ajuste-fiscal-afirma-durigan.ghtml",
-"sub": "De saída do Ministério da Fazenda, o ministro Dario Durigan disse nesta quinta-feira (17) que “nada está fora da mesa” nas discussões sobre o ajuste fiscal no próximo ano. Respondia a uma pergunta sobre o fato de o Palácio do Planalto haver divulgado que Previdência, os Benefícios de Prestação Conti",
-"hora": "18/12 05:00",
-"p": 1797580800,
-"outros": []
-},
-{
-"id": 1439,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Orçamento é aprovado com R$ 68,7 bi em emendas",
-"link": "https://valor.globo.com/impresso/noticia/2026/12/18/orcamento-e-aprovado-com-r-687-bi-em-emendas.ghtml",
-"sub": "O Congresso aprovou ontem, em sessão conjunta, o Orçamento de 2027 com um volume recorde de emendas parlamentares e previsão de superávit primário de R$ 108,5 bilhões. Os textos ainda vão à sanção presidencial. Em meio ao desafio do governo federal de estabilizar a dívida e reorganizar as contas púb",
-"hora": "18/12 05:00",
-"p": 1797580800,
-"outros": [
-{
-"f": "UOL",
-"t": "Congresso aprova Orçamento com recorde de R$ 68,7 bi em emendas",
-"l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/18/congresso-aprova-orcamento-com-recorde-de-r-687-bi-em-emendas.htm"
-}
-]
 }
 ]
 }
