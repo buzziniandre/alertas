@@ -1,257 +1,218 @@
 {
  "periodo": [
-  "18/12 00:00",
-  "19/12 00:00"
+  "19/12 00:00",
+  "20/12 00:00"
  ],
  "ciclos": {
-  "total": 644,
+  "total": 660,
   "falhos": 0,
-  "maior_intervalo_sem_ciclo_bom_min": 4,
-  "duracao_media_s": 14
+  "maior_intervalo_sem_ciclo_bom_min": 3,
+  "duracao_media_s": 11
  },
  "eventos": [
   {
-   "tipo": "gemini",
-   "fonte": "gemini-flash-lite-latest",
-   "n": 242,
-   "de": "00:00",
-   "ate": "23:51",
-   "exemplo": "HTTP 503"
-  },
-  {
-   "tipo": "gemini",
-   "fonte": "gemini-3.5-flash-lite",
-   "n": 198,
-   "de": "00:00",
-   "ate": "23:51",
-   "exemplo": "HTTP 503"
-  },
-  {
-   "tipo": "fonte",
-   "fonte": "Veja",
-   "n": 175,
-   "de": "02:59",
-   "ate": "22:28",
-   "exemplo": "https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-  },
-  {
    "tipo": "fonte",
    "fonte": "Valor (impresso)",
-   "n": 141,
-   "de": "00:02",
-   "ate": "05:08",
-   "exemplo": "https://valor.globo.com/impresso/20261218/: timed out"
+   "n": 660,
+   "de": "00:00",
+   "ate": "23:59",
+   "exemplo": "https://valor.globo.com/impresso/20261219/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261219/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   {
    "tipo": "fonte_vazia",
    "fonte": "Valor (impresso)",
-   "n": 141,
-   "de": "00:02",
-   "ate": "05:08",
+   "n": 660,
+   "de": "00:00",
+   "ate": "23:59",
    "exemplo": "https://valor.globo.com/impresso/{data}/"
   },
   {
    "tipo": "fonte",
    "fonte": "SBT News",
-   "n": 37,
-   "de": "21:01",
-   "ate": "22:21",
-   "exemplo": "https://sbtnews.sbt.com.br/rss.xml: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)"
+   "n": 133,
+   "de": "05:20",
+   "ate": "16:24",
+   "exemplo": "https://sbtnews.sbt.com.br/rss.xml: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)"
+  },
+  {
+   "tipo": "fonte",
+   "fonte": "Veja",
+   "n": 65,
+   "de": "08:01",
+   "ate": "21:57",
+   "exemplo": "https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+  },
+  {
+   "tipo": "gemini",
+   "fonte": "gemini-flash-lite-latest",
+   "n": 40,
+   "de": "00:02",
+   "ate": "14:08",
+   "exemplo": "HTTP 503"
+  },
+  {
+   "tipo": "gemini",
+   "fonte": "gemini-3.5-flash-lite",
+   "n": 38,
+   "de": "00:02",
+   "ate": "12:02",
+   "exemplo": "HTTP 503"
+  },
+  {
+   "tipo": "fonte",
+   "fonte": "UOL",
+   "n": 10,
+   "de": "00:09",
+   "ate": "14:39",
+   "exemplo": "https://rss.uol.com.br/feed/noticias.xml: The read operation timed out"
+  },
+  {
+   "tipo": "fonte_vazia",
+   "fonte": "UOL",
+   "n": 7,
+   "de": "00:00",
+   "ate": "20:32",
+   "exemplo": "https://rss.uol.com.br/feed/noticias.xml"
   },
   {
    "tipo": "telegram",
    "fonte": "getUpdates",
-   "n": 13,
+   "n": 6,
    "de": "22:14",
    "ate": "22:14",
    "exemplo": "Bad Gateway"
   },
   {
    "tipo": "fonte",
-   "fonte": "G1",
-   "n": 5,
-   "de": "01:10",
-   "ate": "01:15",
-   "exemplo": "https://g1.globo.com/rss/g1/politica/: timed out"
-  },
-  {
-   "tipo": "fonte",
-   "fonte": "UOL",
-   "n": 5,
-   "de": "02:18",
-   "ate": "04:46",
-   "exemplo": "https://rss.uol.com.br/feed/noticias.xml: The read operation timed out"
-  },
-  {
-   "tipo": "fonte",
-   "fonte": "Valor",
-   "n": 5,
-   "de": "01:12",
-   "ate": "01:17",
-   "exemplo": "https://valor.globo.com/rss/valor/opiniao/: timed out"
-  },
-  {
-   "tipo": "fonte",
-   "fonte": "O Globo",
-   "n": 3,
-   "de": "01:07",
-   "ate": "01:15",
-   "exemplo": "https://oglobo.globo.com/rss/oglobo: timed out"
-  },
-  {
-   "tipo": "fonte_vazia",
-   "fonte": "UOL",
-   "n": 3,
-   "de": "00:41",
-   "ate": "17:03",
-   "exemplo": "https://rss.uol.com.br/feed/noticias.xml"
-  },
-  {
-   "tipo": "fonte",
-   "fonte": "CBN",
-   "n": 2,
-   "de": "19:44",
-   "ate": "19:51",
-   "exemplo": "https://cbn.globo.com/rss/cbn: timed out"
-  },
-  {
-   "tipo": "fonte",
-   "fonte": "PlatôBR",
+   "fonte": "Estadão",
    "n": 1,
-   "de": "09:00",
-   "ate": "09:00",
-   "exemplo": "https://platobr.com.br/feed: The read operation timed out"
-  },
-  {
-   "tipo": "fonte",
-   "fonte": "Poder360",
-   "n": 1,
-   "de": "22:26",
-   "ate": "22:26",
-   "exemplo": "https://www.poder360.com.br/feed/: The read operation timed out"
-  },
-  {
-   "tipo": "fonte_vazia",
-   "fonte": "G1",
-   "n": 1,
-   "de": "03:55",
-   "ate": "03:55",
-   "exemplo": "https://g1.globo.com/rss/g1/economia/"
+   "de": "02:21",
+   "ate": "02:21",
+   "exemplo": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/politica/: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010)"
   },
   {
    "tipo": "fonte_vazia",
    "fonte": "SBT News",
    "n": 1,
-   "de": "20:08",
-   "ate": "20:08",
+   "de": "17:30",
+   "ate": "17:30",
    "exemplo": "https://sbtnews.sbt.com.br/rss.xml"
+  },
+  {
+   "tipo": "github",
+   "fonte": "alertas.json",
+   "n": 1,
+   "de": "13:20",
+   "ate": "13:20",
+   "exemplo": "The write operation timed out"
   }
  ],
- "fontes_sem_noticia": [],
+ "fontes_sem_noticia": [
+  "Valor (impresso)"
+ ],
  "lidos_por_fonte": {
-  "CBN": 54,
-  "CNN Brasil": 239,
-  "Estadão": 69,
-  "Folha": 223,
-  "G1": 41,
-  "Metrópoles": 405,
-  "O Globo": 376,
-  "PlatôBR": 16,
-  "Poder360": 109,
-  "SBT News": 76,
-  "UOL": 541,
-  "Valor": 294,
-  "Valor (impresso)": 1,
-  "Veja": 200
+  "CBN": 18,
+  "CNN Brasil": 127,
+  "Estadão": 26,
+  "Folha": 130,
+  "G1": 14,
+  "Metrópoles": 210,
+  "O Globo": 172,
+  "PlatôBR": 7,
+  "Poder360": 95,
+  "SBT News": 40,
+  "UOL": 300,
+  "Valor": 44,
+  "Veja": 87
  },
  "gemini": {
-  "chamadas": 523,
-  "tokens_in": 3320825,
-  "tokens_out": 166421
+  "chamadas": 421,
+  "tokens_in": 2534026,
+  "tokens_out": 76267
  },
  "alertas": {
-  "total": 98,
-  "fatos_repetidos_sem_aviso": 49
+  "total": 30,
+  "fatos_repetidos_sem_aviso": 25
  },
  "atraso_alerta_min": {
-  "mediana": 3.367644997437795,
-  "p90": 9.20806440114975,
-  "max": 19.290005453427632,
+  "mediana": 1.8817812561988831,
+  "p90": 12.898602187633514,
+  "max": 23.818742442131043,
   "mais_lentos": [
    {
-    "min": 19,
-    "fonte": "UOL",
-    "titulo": "Pacote fiscal melhora primário, mas não segura dívida ante PIB, diz IFI"
-   },
-   {
-    "min": 19,
-    "fonte": "O Globo",
-    "titulo": "Após emplacar aliado, Geraldo Alckmin articula atuação conjunta de Defesa e Segurança em fronteiras"
-   },
-   {
-    "min": 18,
+    "min": 24,
     "fonte": "Estadão",
-    "titulo": "Presidente da Fiemg critica governo Lula por reduzir verba do Sistema S"
+    "titulo": "Fazenda aceita acordo e pede ao STF para adiar início da reforma tributária para março de 2027"
+   },
+   {
+    "min": 17,
+    "fonte": "Estadão",
+    "titulo": "STF aprova proposta que barra ‘pautas-bomba’ do Congresso"
+   },
+   {
+    "min": 13,
+    "fonte": "UOL",
+    "titulo": "Lula participa de live amanhã em meio à expectativa sobre anúncios de Ministérios"
    }
   ]
  },
  "atraso_coleta_min": {
   "CBN": {
-   "mediana": 7.6,
-   "p90": 14.3,
-   "n": 54
+   "mediana": 11.3,
+   "p90": 22.2,
+   "n": 18
   },
   "Estadão": {
-   "mediana": 9.2,
-   "p90": 17.7,
-   "n": 68
+   "mediana": 11.7,
+   "p90": 29.4,
+   "n": 26
   },
   "Folha": {
-   "mediana": 4.5,
+   "mediana": 4.2,
    "p90": 5.9,
-   "n": 223
+   "n": 130
   },
   "G1": {
-   "mediana": 3.0,
-   "p90": 5.4,
-   "n": 41
+   "mediana": 2.9,
+   "p90": 4.9,
+   "n": 14
   },
   "O Globo": {
-   "mediana": 7.7,
-   "p90": 13.4,
-   "n": 374
+   "mediana": 7.2,
+   "p90": 11.5,
+   "n": 172
   },
   "PlatôBR": {
    "mediana": 1.2,
-   "p90": 1.4,
-   "n": 12
+   "p90": 2.4,
+   "n": 7
   },
   "Poder360": {
-   "mediana": 1.5,
-   "p90": 2.9,
-   "n": 109
+   "mediana": 1.6,
+   "p90": 2.6,
+   "n": 95
   },
   "SBT News": {
-   "mediana": 2.5,
-   "p90": 4.1,
-   "n": 76
+   "mediana": 3.2,
+   "p90": 5.6,
+   "n": 40
   },
   "UOL": {
    "mediana": 4.1,
-   "p90": 12.4,
-   "n": 540
+   "p90": 11.7,
+   "n": 300
   },
   "Valor": {
-   "mediana": 6.8,
-   "p90": 8.6,
-   "n": 294
+   "mediana": 6.1,
+   "p90": 10.1,
+   "n": 44
   },
   "Veja": {
-   "mediana": 2.0,
-   "p90": 4.4,
-   "n": 199
+   "mediana": 1.8,
+   "p90": 3.5,
+   "n": 87
   }
  },
- "gerado": "2026-12-19 06:45",
- "texto": "Robô de notícias — saúde de 18/12 00:00 a 19/12 00:00\n\nCiclos: 644 (0 com problema); maior intervalo sem ciclo bom: 4 min; duração média 14 s.\nGemini: 523 chamadas, 3,320,825 tokens de entrada, 166,421 de saída.\nAlertas: 98; fatos repetidos por outros veículos (sem notificação): 49.\n\nERROS E FALHAS\n- Gemini recusou — gemini-flash-lite-latest: 242x (00:00–23:51). Ex.: HTTP 503\n- Gemini recusou — gemini-3.5-flash-lite: 198x (00:00–23:51). Ex.: HTTP 503\n- fonte não respondeu — Veja: 175x (02:59–22:28). Ex.: https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- fonte não respondeu — Valor (impresso): 141x (00:02–05:08). Ex.: https://valor.globo.com/impresso/20261218/: timed out\n- fonte respondeu sem notícias — Valor (impresso): 141x (00:02–05:08). Ex.: https://valor.globo.com/impresso/{data}/\n- fonte não respondeu — SBT News: 37x (21:01–22:21). Ex.: https://sbtnews.sbt.com.br/rss.xml: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)\n- Telegram — getUpdates: 13x (22:14–22:14). Ex.: Bad Gateway\n- fonte não respondeu — G1: 5x (01:10–01:15). Ex.: https://g1.globo.com/rss/g1/politica/: timed out\n- fonte não respondeu — UOL: 5x (02:18–04:46). Ex.: https://rss.uol.com.br/feed/noticias.xml: The read operation timed out\n- fonte não respondeu — Valor: 5x (01:12–01:17). Ex.: https://valor.globo.com/rss/valor/opiniao/: timed out\n- fonte não respondeu — O Globo: 3x (01:07–01:15). Ex.: https://oglobo.globo.com/rss/oglobo: timed out\n- fonte respondeu sem notícias — UOL: 3x (00:41–17:03). Ex.: https://rss.uol.com.br/feed/noticias.xml\n- fonte não respondeu — CBN: 2x (19:44–19:51). Ex.: https://cbn.globo.com/rss/cbn: timed out\n- fonte não respondeu — PlatôBR: 1x (09:00–09:00). Ex.: https://platobr.com.br/feed: The read operation timed out\n- fonte não respondeu — Poder360: 1x (22:26–22:26). Ex.: https://www.poder360.com.br/feed/: The read operation timed out\n- fonte respondeu sem notícias — G1: 1x (03:55–03:55). Ex.: https://g1.globo.com/rss/g1/economia/\n- fonte respondeu sem notícias — SBT News: 1x (20:08–20:08). Ex.: https://sbtnews.sbt.com.br/rss.xml\n\nATRASO (minutos)\nDo horário de publicação ao alerta: mediana 3, 90% até 9, máximo 19.\n  · 19 min — UOL: Pacote fiscal melhora primário, mas não segura dívida ante PIB, diz IFI\n  · 19 min — O Globo: Após emplacar aliado, Geraldo Alckmin articula atuação conjunta de Defesa e Segurança em fronteiras\n  · 18 min — Estadão: Presidente da Fiemg critica governo Lula por reduzir verba do Sistema S\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 7.6 / 14.3 (n=54)\n  · Estadão: 9.2 / 17.7 (n=68)\n  · Folha: 4.5 / 5.9 (n=223)\n  · G1: 3.0 / 5.4 (n=41)\n  · O Globo: 7.7 / 13.4 (n=374)\n  · PlatôBR: 1.2 / 1.4 (n=12)\n  · Poder360: 1.5 / 2.9 (n=109)\n  · SBT News: 2.5 / 4.1 (n=76)\n  · UOL: 4.1 / 12.4 (n=540)\n  · Valor: 6.8 / 8.6 (n=294)\n  · Veja: 2.0 / 4.4 (n=199)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
+ "gerado": "2026-12-20 06:46",
+ "texto": "Robô de notícias — saúde de 19/12 00:00 a 20/12 00:00\n\nCiclos: 660 (0 com problema); maior intervalo sem ciclo bom: 3 min; duração média 11 s.\nGemini: 421 chamadas, 2,534,026 tokens de entrada, 76,267 de saída.\nAlertas: 30; fatos repetidos por outros veículos (sem notificação): 25.\n\nERROS E FALHAS\n- fonte não respondeu — Valor (impresso): 660x (00:00–23:59). Ex.: https://valor.globo.com/impresso/20261219/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261219/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n- fonte respondeu sem notícias — Valor (impresso): 660x (00:00–23:59). Ex.: https://valor.globo.com/impresso/{data}/\n- fonte não respondeu — SBT News: 133x (05:20–16:24). Ex.: https://sbtnews.sbt.com.br/rss.xml: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)\n- fonte não respondeu — Veja: 65x (08:01–21:57). Ex.: https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- Gemini recusou — gemini-flash-lite-latest: 40x (00:02–14:08). Ex.: HTTP 503\n- Gemini recusou — gemini-3.5-flash-lite: 38x (00:02–12:02). Ex.: HTTP 503\n- fonte não respondeu — UOL: 10x (00:09–14:39). Ex.: https://rss.uol.com.br/feed/noticias.xml: The read operation timed out\n- fonte respondeu sem notícias — UOL: 7x (00:00–20:32). Ex.: https://rss.uol.com.br/feed/noticias.xml\n- Telegram — getUpdates: 6x (22:14–22:14). Ex.: Bad Gateway\n- fonte não respondeu — Estadão: 1x (02:21–02:21). Ex.: https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/politica/: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010)\n- fonte respondeu sem notícias — SBT News: 1x (17:30–17:30). Ex.: https://sbtnews.sbt.com.br/rss.xml\n- gravação no GitHub — alertas.json: 1x (13:20–13:20). Ex.: The write operation timed out\n- Fontes sem nenhuma notícia no período: Valor (impresso)\n\nATRASO (minutos)\nDo horário de publicação ao alerta: mediana 2, 90% até 13, máximo 24.\n  · 24 min — Estadão: Fazenda aceita acordo e pede ao STF para adiar início da reforma tributária para março de 2027\n  · 17 min — Estadão: STF aprova proposta que barra ‘pautas-bomba’ do Congresso\n  · 13 min — UOL: Lula participa de live amanhã em meio à expectativa sobre anúncios de Ministérios\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 11.3 / 22.2 (n=18)\n  · Estadão: 11.7 / 29.4 (n=26)\n  · Folha: 4.2 / 5.9 (n=130)\n  · G1: 2.9 / 4.9 (n=14)\n  · O Globo: 7.2 / 11.5 (n=172)\n  · PlatôBR: 1.2 / 2.4 (n=7)\n  · Poder360: 1.6 / 2.6 (n=95)\n  · SBT News: 3.2 / 5.6 (n=40)\n  · UOL: 4.1 / 11.7 (n=300)\n  · Valor: 6.1 / 10.1 (n=44)\n  · Veja: 1.8 / 3.5 (n=87)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
 }
