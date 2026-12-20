@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 13:22",
+"atualizado": "20/12 13:24",
 "alertas": [
 {
 "id": 1565,
@@ -1775,43 +1775,6 @@
 "hora": "18/12 13:25",
 "p": 1797611100,
 "outros": []
-},
-{
-"id": 1473,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Ao lado de Trabuco, Lula diz que ninguém pode gastar mais do que ganha: ‘Se errar no cálculo, quem paga é o povo brasileiro'",
-"link": "https://g1.globo.com/politica/noticia/2026/12/18/ao-lado-de-trabuco-lula-diz-que-ninguem-pode-gastar-mais-do-que-ganha-se-errar-no-calculo-quem-paga-e-o-povo-brasileiro.ghtml",
-"sub": "Ao lado de Trabuco, Lula diz que ninguém pode gastar mais do que ganha: ‘se errar no cálculo, quem paga é o povo brasileiro'",
-"hora": "18/12 13:21",
-"p": 1797610874,
-"outros": [
-{
-"f": "Veja",
-"t": "Lula diz que é preciso ‘arrumar as contas’ e que tem ‘obsessão’ em fazer a economia crescer",
-"l": "https://veja.abril.com.br/economia/lula-diz-que-e-preciso-arrumar-as-contas-e-que-tem-obsessao-em-fazer-a-economia-crescer/"
-},
-{
-"f": "O Globo",
-"t": "Lula defende 'banqueiro na Fazenda' e ajuste nas contas públicas: 'Nenhum de nós deve gastar mais do que ganha'",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/18/lula-defende-banqueiro-na-fazenda-e-ajuste-fiscal-estou-fazendo-o-que-cada-um-deve-fazer-nenhum-de-nos-deve-gastar-mais-do-que-ganha.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Lula nega corte: “Nenhum de nós pode gastar mais do que a gente ganha”",
-"l": "https://www.poder360.com.br/poder-economia/lula-nega-corte-nenhum-de-nos-pode-gastar-mais-do-que-a-gente-ganha/"
-},
-{
-"f": "CNN Brasil",
-"t": "Ao lado de Trabuco, Lula diz que ajuste é para não \"gastar mais do que tem\"",
-"l": "https://www.cnnbrasil.com.br/politica/ao-lado-de-trabuco-lula-diz-que-ajuste-e-para-nao-gastar-mais-do-que-tem/"
-},
-{
-"f": "CBN",
-"t": "Lula defende cortes e diz que governo não pode gastar mais do que arrecada",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/18/lula-defende-cortes-e-diz-que-governo-nao-pode-gastar-mais-do-que-arrecada.ghtml"
-}
-]
 }
 ]
 }
