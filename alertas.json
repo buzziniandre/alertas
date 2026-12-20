@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 06:51",
+"atualizado": "20/12 07:08",
 "alertas": [
 {
 "id": 1558,
@@ -2109,23 +2109,6 @@
 "hora": "18/12 07:21",
 "p": 1797589260,
 "outros": []
-},
-{
-"id": 1446,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Cleitinho anuncia deputada do PL para Secretaria de Desenvolvimento Social",
-"link": "https://www.metropoles.com/minas-gerais/cleitinho-anuncia-deputada-do-pl-para-secretaria-de-desenvolvimento-social",
-"sub": "Escolhida por Cleitinho, Marília Amaral (PL) é deputada estadual eleita e esposa do deputado federal Cabo Junio Amaral (PL)",
-"hora": "18/12 07:04",
-"p": 1797588295,
-"outros": [
-{
-"f": "UOL",
-"t": "Cleitinho anuncia deputada do PL antiaborto para comandar secretaria em MG",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/escolhida-para-secretaria-em-minas-deputada-defende-pauta-pro-vida.ghtm"
-}
-]
 }
 ]
 }
