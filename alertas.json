@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 14:26",
+"atualizado": "20/12 14:46",
 "alertas": [
 {
 "id": 1567,
@@ -92,6 +92,11 @@
 "f": "UOL",
 "t": "Novo chanceler de Lula é figura ativa no PT e traz agenda de mudanças",
 "l": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/20/novo-chanceler-de-lula-e-figura-dentro-do-pt-e-traz-agenda-de-mudancas.htm"
+},
+{
+"f": "UOL",
+"t": "Lula anuncia Audo Faleiro como chanceler",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/20/lula-anuncia-audo-faleiro-como-chanceler.htm"
 }
 ]
 },
@@ -178,6 +183,11 @@
 "f": "Poder360",
 "t": "Lula ganha gravata feita com materiais recicláveis",
 "l": "https://www.poder360.com.br/poder-governo/lula-ganha-gravata-feita-com-materiais-reciclaveis/"
+},
+{
+"f": "Veja",
+"t": "As novas atrações musicais confirmadas por Janja na posse de Lula",
+"l": "https://veja.abril.com.br/brasil/as-novas-atracoes-musicais-confirmadas-por-janja-na-posse-de-lula/"
 }
 ]
 },
@@ -595,6 +605,11 @@
 "f": "UOL",
 "t": "Adiamento da reforma aos 45 minutos do 2º tempo é retrato do Brasil",
 "l": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/20/adiamento-da-reforma-aos-45-minutos-do-2-tempo-e-retrato-do-brasil.htm"
+},
+{
+"f": "Estadão",
+"t": "Acordo para adiar reforma tributária é protocolado no STF e pode ter aval ainda em 2026",
+"l": "https://www.estadao.com.br/economia/acordo-para-adiar-reforma-tributaria-e-protocolado-no-stf-e-pode-ter-aval-ainda-em-2026/"
 }
 ]
 },
@@ -1623,48 +1638,6 @@
 "f": "CNN Brasil",
 "t": "Lula escolhe Audo Faleiro para chefiar Itamaraty",
 "l": "https://www.cnnbrasil.com.br/blogs/isabel-mega/politica/lula-escolhe-audo-faleiro-para-chefiar-itamaraty/"
-}
-]
-},
-{
-"id": 1484,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Dívida pública federal deve variar entre R$ 10,9 trilhões e R$ 11,5 trilhões em 2027, diz Tesouro",
-"link": "https://valor.globo.com/financas/noticia/2026/12/18/divida-publica-federal-deve-variar-entre-r-109-trilhoes-e-r-115-trilhoes-em-2027-diz-tesouro.ghtml",
-"sub": "O Tesouro Nacional estabeleceu em R$ 10,9 trilhões e R$ 11,5 trilhões o piso e o teto da Dívida Pública Federal (DPF) para 2027, respectivamente. Os números fazem parte do Plano Anual de Financiamento (PAF), divulgado nesta sexta-feira. Matéria exclusiva para assinantes. Para ter acesso completo, ac",
-"hora": "18/12 14:41",
-"p": 1797615714,
-"outros": [
-{
-"f": "UOL",
-"t": "Tesouro prevê que dívida pública federal crescerá a até R$11,5 tri em 2027",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/18/tesouro-preve-que-divida-publica-federal-crescera-a-ate-r115-tri-em-2027.htm"
-},
-{
-"f": "UOL",
-"t": "Tesouro prevê dívida em até R$ 11,5 tri e quer reduzir peso da Selic",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/18/tesouro-preve-divida-em-ate-r-115-tri-e-quer-reduzir-peso-da-selic.ghtm"
-},
-{
-"f": "CNN Brasil",
-"t": "Tesouro prevê dívida pública de até R$ 11,5 trilhões em 2027",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/tesouro-preve-divida-publica-de-ate-r-115-trilhoes-em-2027/"
-},
-{
-"f": "G1",
-"t": "Dívida pública pode chegar a R$ 11,5 trilhões em 2027, prevê Tesouro Nacional",
-"l": "https://g1.globo.com/economia/noticia/2026/12/18/divida-publica-pode-chegar-a-r-115-trilhoes-em-2027-preve-tesouro-nacional.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Dívida pública federal pode chegar a R$ 11,5 trilhões em 2027",
-"l": "https://www.poder360.com.br/poder-economia/divida-publica-federal-pode-chegar-a-r-115-trilhoes-em-2027/"
-},
-{
-"f": "UOL",
-"t": "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027",
-"l": "https://tnonline.uol.com.br/noticias/cotidiano/divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027-1183543"
 }
 ]
 }
