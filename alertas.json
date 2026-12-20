@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 16:09",
+"atualizado": "20/12 16:13",
 "alertas": [
 {
 "id": 1571,
@@ -1562,28 +1562,6 @@
 "hora": "18/12 16:19",
 "p": 1797621590,
 "outros": []
-},
-{
-"id": 1495,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Lula decide que Audo Faleiro assumirá o comando do Itamaraty no lugar de Mauro Vieira",
-"link": "https://g1.globo.com/politica/noticia/2026/12/18/audo-faleiro-deve-assumir-comando-do-itamaraty-no-lugar-de-mauro-vieira-no-novo-mandato-de-lula.ghtml",
-"sub": "Manchete atualizada (antes: “Audo Faleiro deve assumir o comando do Itamaraty no lugar de Mauro Vieira no novo mandato de Lula”). Palácio do Itamaraty Reprodução/ Agência Brasília O assessor-chefe-adjunto da Assessoria Especial da Presidência, Audo Faleiro, deve assumir o Ministério das Relações Ext",
-"hora": "18/12 16:13",
-"p": 1797621224,
-"outros": [
-{
-"f": "UOL",
-"t": "Lula decide substituir Mauro Vieira e escolhe diplomata assessor da Presidência para Itamaraty",
-"l": "https://www1.folha.uol.com.br/mundo/2026/12/lula-decide-substituir-mauro-vieira-e-escolhe-diplomata-assessor-da-presidencia-para-itamaraty.shtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Quem é o diplomata Audo Faleiro, futuro chefe do Itamaraty",
-"l": "https://www.cnnbrasil.com.br/politica/quem-e-o-diplomata-audo-faleiro-futuro-chefe-do-itamaraty/"
-}
-]
 }
 ]
 }
