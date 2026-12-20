@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 17:02",
+"atualizado": "20/12 17:04",
 "alertas": [
 {
 "id": 1572,
@@ -1425,23 +1425,6 @@
 "f": "CNN Brasil",
 "t": "Fux homologa acordo entre União e GDF para socorrer o BRB",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fux-homologa-acordo-entre-uniao-e-gdf-para-socorrer-o-brb/"
-}
-]
-},
-{
-"id": 1506,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "GDF criará estatal para assumir ativos do Master em poder do BRB",
-"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/gdf-criara-estatal-para-assumir-ativos-do-master-em-poder-do-brb/",
-"sub": "GDF criará estatal para assumir ativos do Banco Master em poder do BRB.",
-"hora": "18/12 17:03",
-"p": 1797624222,
-"outros": [
-{
-"f": "SBT News",
-"t": "DF terá estatal para assumir ativos do BRB ligados ao Master",
-"l": "https://sbtnews.sbt.com.br/noticia/economia/df-tera-estatal-para-assumir-ativos-do-brb-ligados-ao-master"
 }
 ]
 }
