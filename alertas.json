@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 00:08",
+"atualizado": "20/12 00:32",
 "alertas": [
 {
 "id": 1555,
@@ -2271,33 +2271,6 @@
 "hora": "18/12 00:57",
 "p": 1797566263,
 "outros": []
-},
-{
-"id": 1429,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Alcolumbre descarta votação este ano do fim da reeleição e de mudanças nas indicações para agências reguladoras",
-"link": "https://g1.globo.com/politica/noticia/2026/12/18/alcolumbre-descarta-votacao-este-ano-do-fim-da-reeleicao-e-de-mudancas-nas-indicacoes-para-agencias-reguladoras.ghtml",
-"sub": "Presidente do Senado, Davi Alcolumbre (União-AP). Waldemir Barreto/Agência Senado O presidente do Senado, Davi Alcolumbre (União-AP), descartou nesta quinta-feira (17) a votação ainda este ano de dois projetos que estavam sendo negociados pelos senadores. A primeira proposta muda a Constituição Fede",
-"hora": "18/12 00:23",
-"p": 1797564186,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Alcolumbre descarta votar fim da reeleição ainda em 2026",
-"l": "https://www.metropoles.com/brasil/alcolumbre-descarta-votar-fim-da-reeleicao-ainda-em-2026"
-},
-{
-"f": "UOL",
-"t": "Alcolumbre: PEC do fim da reeleição não será votada em 2026 por falta de acordo",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/18/alcolumbre-pec-do-fim-da-reeleicao-nao-sera-votada-em-2026-por-falta-de-acordo.htm"
-},
-{
-"f": "Estadão",
-"t": "PEC do fim da reeleição não será votada em 2026 por falta de acordo, diz Alcolumbre",
-"l": "https://www.estadao.com.br/politica/pec-da-reeleicao-nao-sera-votada-em-2026-por-falta-de-acordo-diz-alcolumbre-nprp/"
-}
-]
 }
 ]
 }
