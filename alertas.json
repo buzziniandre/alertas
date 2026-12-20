@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 09:45",
+"atualizado": "20/12 10:18",
 "alertas": [
 {
 "id": 1559,
@@ -21,7 +21,18 @@
 "sub": "Prestes a deixar o comando do Ministério da Defesa, José Mucio é o segundo ministro mais longevo da história da pasta. Apenas Nelson Jobim ficou mais tempo no cargo — pouco mais de quatro anos, de 2007 a 2011, nos governos Lula e Dilma Rousseff. Matéria exclusiva para assinantes. Para ter acesso com",
 "hora": "20/12 09:40",
 "p": 1797770400,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Como José Mucio quebrou o gelo da relação com os comandantes militares",
+"l": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/como-jose-mucio-quebrou-o-gelo-da-relacao-com-os-comandantes-militares.ghtml"
+},
+{
+"f": "Veja",
+"t": "O balanço pessoal de José Múcio ao fechar ciclo de quatro anos no Ministério da Defesa",
+"l": "https://veja.abril.com.br/brasil/o-balanco-pessoal-de-jose-mucio-ao-fechar-ciclo-de-quatro-anos-no-ministerio-da-defesa/"
+}
+]
 },
 {
 "id": 1558,
@@ -282,6 +293,11 @@
 "f": "CBN",
 "t": "Entidades empresariais apoiam proposta de adiar cobrança da Reforma Tributária por 60 dias",
 "l": "https://cbn.globo.com/economia/noticia/2026/12/20/entidades-empresariais-apoiam-proposta-de-adiar-cobranca-da-reforma-tributaria-por-60-dias.ghtml"
+},
+{
+"f": "Valor",
+"t": "O que ainda falta ser definido na reforma tributária. Entenda",
+"l": "https://valor.globo.com/legislacao/noticia/2026/12/20/o-que-ainda-falta-ser-definido-na-reforma-tributaria-entenda.ghtml"
 }
 ]
 },
@@ -2050,17 +2066,6 @@
 "l": "https://www.metropoles.com/brasil/embraer-vai-montar-16-novos-cacas-supersonicos-gripen-da-fab"
 }
 ]
-},
-{
-"id": 1451,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Lula encaminha escolha de novos chefes militares; nome para Exército está indefinido",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/lula-encaminha-escolha-de-novos-chefes-militares-nome-para-exercito-esta-indefinido.shtml",
-"sub": "O presidente Lula ( PT ) deve trocar, para o próximo mandato, os três comandantes das Forças Armadas. Os comandos da Marinha e da Aeronáutica estão encaminhados, enquanto o novo nome que ficará à frente do Exército ainda não está totalmente definido. Leia mais (12/18/2026 - 10h11)",
-"hora": "18/12 10:11",
-"p": 1797599460,
-"outros": []
 }
 ]
 }
