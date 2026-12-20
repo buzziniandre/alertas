@@ -1,6 +1,17 @@
 {
-"atualizado": "20/12 09:23",
+"atualizado": "20/12 09:43",
 "alertas": [
+{
+"id": 1559,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Haddad não descarta candidatura em 2030, exalta legado e diz que Lula 4 pode começar em recessão técnica",
+"link": "https://www.cnnbrasil.com.br/politica/haddad-nao-descarta-candidatura-em-2030-exalta-legado-e-diz-que-lula-4-pode-comecar-em-recessao-tecnica/",
+"sub": "Haddad alerta que Lula 4 pode iniciar em recessão técnica, sinalizando desafios fiscais e de atividade para 2027.",
+"hora": "20/12 09:43",
+"p": 1797770589,
+"outros": []
+},
 {
 "id": 1558,
 "nota": 7,
@@ -315,6 +326,11 @@
 "f": "UOL",
 "t": "Governo quer adiar para março nova fase da reforma tributária",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/19/governo-quer-adiar-para-marco-nova-fase-da-reforma-tributaria.ghtm"
+},
+{
+"f": "Valor",
+"t": "O que muda com o possível adiamento da reforma tributária, segundo especialistas",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/20/o-que-muda-com-o-adiamento-da-reforma-tributaria-segundo-especialistas.ghtml"
 }
 ]
 },
