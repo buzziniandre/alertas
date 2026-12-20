@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 14:46",
+"atualizado": "20/12 14:57",
 "alertas": [
 {
 "id": 1567,
@@ -21,7 +21,13 @@
 "sub": "Manchete atualizada (antes: “Lula confirma Faleiro no Itamaraty; Marinho, Esther e Margareth permanecem”).",
 "hora": "20/12 12:30",
 "p": 1797780602,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Mauro Vieira se despede do Itamaraty e agradece a Lula",
+"l": "https://www.poder360.com.br/poder-governo/mauro-vieira-se-despede-do-itamaraty-e-agradece-a-lula/"
+}
+]
 },
 {
 "id": 1566,
@@ -97,6 +103,11 @@
 "f": "UOL",
 "t": "Lula anuncia Audo Faleiro como chanceler",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/20/lula-anuncia-audo-faleiro-como-chanceler.htm"
+},
+{
+"f": "CNN Brasil",
+"t": "Vieira agradece Lula e se despede do Itamaraty após anúncio de Faleiro: \"Profunda gratidão\"",
+"l": "https://www.cnnbrasil.com.br/politica/vieira-agradece-lula-e-se-despede-do-itamaraty-apos-anuncio-de-faleiro-profunda-gratidao/"
 }
 ]
 },
@@ -1612,34 +1623,6 @@
 "hora": "18/12 15:11",
 "p": 1797617476,
 "outros": []
-},
-{
-"id": 1487,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Lula deve trocar Mauro Vieira por Audo Faleiro no Itamaraty",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/lula-deve-trocar-mauro-vieira-por-audo-faleiro-no-itamaraty",
-"sub": "Embaixador ganhou a confiança do presidente e conquistou apoio dentro do PT; anúncio deve ocorrer nos próximos dias",
-"hora": "18/12 14:54",
-"p": 1797616483,
-"outros": []
-},
-{
-"id": 1486,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Lula escolhe Audo Faleiro para assumir comando do Itamaraty",
-"link": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/18/lula-escolhe-audo-faleiro-diplomata-do-povo-para-assumir-o-itamaraty.htm",
-"sub": "epois de semanas de especulações e uma usina de rumores dentro do Itamaraty, o presidente finalmente decidiu o futuro do Itamaraty: o embaixador Audo Faleiro será ministro das Relações Exteriores no ...",
-"hora": "18/12 14:52",
-"p": 1797616360,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Lula escolhe Audo Faleiro para chefiar Itamaraty",
-"l": "https://www.cnnbrasil.com.br/blogs/isabel-mega/politica/lula-escolhe-audo-faleiro-para-chefiar-itamaraty/"
-}
-]
 }
 ]
 }
