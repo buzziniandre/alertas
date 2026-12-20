@@ -1,6 +1,17 @@
 {
-"atualizado": "20/12 17:46",
+"atualizado": "20/12 18:05",
 "alertas": [
+{
+"id": 1577,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "STF prepara julgamento que coloca em discussão o poder do Congresso sobre o Orçamento",
+"link": "https://www.estadao.com.br/politica/stf-prepara-julgamento-que-coloca-em-discussao-o-poder-do-congresso-sobre-o-orcamento/",
+"sub": "STF prepara julgamento sobre poder do Congresso no Orçamento, com forte impacto fiscal potencial.",
+"hora": "20/12 18:00",
+"p": 1797800400,
+"outros": []
+},
 {
 "id": 1576,
 "nota": 7,
@@ -134,6 +145,16 @@
 "f": "UOL",
 "t": "Mauro Vieira se despede do Itamaraty após Lula anunciar troca na chancelaria",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/20/mauro-vieira-se-despede-do-itamaraty-apos-lula-anunciar-troca-na-chancelaria.htm"
+},
+{
+"f": "Veja",
+"t": "De saía do Itamaraty, Mauro Vieira agradece a Lula e diz que Brasil deixou isolamento internacional",
+"l": "https://veja.abril.com.br/brasil/de-saia-do-itamaraty-mauro-vieira-agradece-a-lula-e-diz-que-brasil-deixou-isolamento-internacional/"
+},
+{
+"f": "Veja",
+"t": "De saída do Itamaraty, Mauro Vieira agradece a Lula e diz que Brasil deixou isolamento internacional",
+"l": "https://veja.abril.com.br/brasil/de-saida-do-itamaraty-mauro-vieira-agradece-a-lula-e-diz-que-brasil-deixou-isolamento-internacional/"
 }
 ]
 },
