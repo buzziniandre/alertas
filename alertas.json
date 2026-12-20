@@ -1,6 +1,23 @@
 {
-"atualizado": "20/12 15:19",
+"atualizado": "20/12 15:34",
 "alertas": [
+{
+"id": 1568,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Mauro Vieira se despede do Itamaraty e agradece Lula: 'Foi uma honra'",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/mauro-vieira-se-despede-do-itamaraty-e-agradece-a-lula-em-post.ghtm",
+"sub": "O ministro das Relações Exteriores, Mauro Vieira, publicou hoje (20) uma mensagem de despedida ao encerrar sua gestão no Itamaraty. A publicação veio após o presidente Luiz Inácio Lula da Silva (PT) anunciar que indicou o embaixador Audo Faleiro para assumir o comando da pasta durante seu 4º mandato",
+"hora": "20/12 15:32",
+"p": 1797791538,
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Quem é Audo Faleiro, escolhido por Lula para chefiar o Itamaraty em 2027",
+"l": "https://www.metropoles.com/brasil/quem-e-audo-faleiro-escolhido-por-lula-para-chefiar-o-itamaraty-em-2027"
+}
+]
+},
 {
 "id": 1567,
 "nota": 7,
@@ -26,6 +43,11 @@
 "f": "Poder360",
 "t": "Mauro Vieira se despede do Itamaraty e agradece a Lula",
 "l": "https://www.poder360.com.br/poder-governo/mauro-vieira-se-despede-do-itamaraty-e-agradece-a-lula/"
+},
+{
+"f": "Metrópoles",
+"t": "Mauro Vieira fala em gratidão a Lula após anúncio de troca no Itamaraty",
+"l": "https://www.metropoles.com/brasil/mauro-vieira-fala-em-gratidao-a-lula-apos-anuncio-de-troca-no-itamaraty"
 }
 ]
 },
