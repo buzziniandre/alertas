@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 21:05",
+"atualizado": "19/12 21:12",
 "alertas": [
 {
 "id": 1553,
@@ -2471,63 +2471,6 @@
 "hora": "17/12 21:13",
 "p": 1797552780,
 "outros": []
-},
-{
-"id": 1418,
-"nota": 8,
-"fonte": "PlatôBR",
-"titulo": "A engenharia bilionária negociada por Celina com a União e o FGC para salvar o BRB",
-"link": "https://platobr.com.br/a-engenharia-bilionaria-negociada-por-celina-com-a-uniao-e-o-fgc-para-salvar-o-brb",
-"sub": "O acordo anunciado pela governadora Celina Leão (PP) para salvar o BRB passa pela retirada de aproximadamente R$ 24 bilhões em obrigações do balanço da instituição. A solução negociada com o Ministério da Fazenda, o Banco Central, a Caixa Econômica Federal e o Fundo Garantidor de Créditos (FGC) pres",
-"hora": "17/12 21:09",
-"p": 1797552540,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "PF prende Leo Valverde, investigado por elo entre Ibaneis e Vorcaro",
-"l": "https://www.cnnbrasil.com.br/blogs/elijonasmaia/politica/pf-prende-leo-valverde-investigado-por-elo-entre-ibaneis-e-vorcaro/"
-},
-{
-"f": "Valor",
-"t": "PF prende empresário suspeito de ser operador de Ibaneis Rocha no caso Master",
-"l": "https://valor.globo.com/politica/noticia/2026/12/17/pf-prende-empresrio-suspeito-de-ser-operador-de-ibaneis-rocha-no-caso-master.ghtml"
-},
-{
-"f": "G1",
-"t": "Vorcaro pede para participar de conciliações sobre restituição do BRB e diz ser credor do banco – e não devedor",
-"l": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/18/vorcaro-pede-para-participar-de-conciliacoes-sobre-restituicao-do-brb-e-diz-ser-credor-do-banco-e-nao-devedor.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Socorro ao BRB: o que está acertado e o que ainda precisa ser definido no acordo com o governo federal",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/18/socorro-ao-brb-o-que-esta-acertado-e-o-que-ainda-precisa-ser-definido-no-acordo-com-o-governo-federal.ghtml"
-},
-{
-"f": "PlatôBR",
-"t": "Do encontro com Janja ao socorro ao BRB: os passos de Celina para ter paz com Lula",
-"l": "https://platobr.com.br/do-encontro-com-janja-ao-socorro-ao-brb-os-passos-de-celina-para-ter-paz-com-lula"
-},
-{
-"f": "PlatôBR",
-"t": "As duas medidas que Celina pretende aprovar na CLDF após acordo sobre o BRB",
-"l": "https://platobr.com.br/as-duas-medidas-que-celina-pretende-aprovar-na-cldf-apos-acordo-sobre-o-brb"
-},
-{
-"f": "O Globo",
-"t": "PF prende empresário apontado como intermediário de Ibaneis em negócios com Vorcaro",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/18/pf-prende-empresario-leonardo-valverde-ibaneis.ghtml"
-},
-{
-"f": "Folha",
-"t": "Filho do presidente da Caixa negociou contrato com Vorcaro meses antes de Master tentar operação com banco público",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/filho-do-presidente-da-caixa-negociou-contrato-com-vorcaro-meses-antes-de-master-tentar-operacao-com-banco-publico.shtml"
-},
-{
-"f": "UOL",
-"t": "Fux dá prazo até 13h para PGR e tribunais analisarem acordo do BRB",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/18/fux-da-prazo-ate-13h-para-pgr-e-tribunais-analisarem-acordo-do-brb.ghtm"
-}
-]
 }
 ]
 }
