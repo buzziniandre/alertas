@@ -1,6 +1,17 @@
 {
-"atualizado": "20/12 18:05",
+"atualizado": "20/12 18:14",
 "alertas": [
+{
+"id": 1578,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Veja os ministros confirmados para o governo Lula 4",
+"link": "https://www.cnnbrasil.com.br/politica/veja-os-ministros-confirmados-para-o-governo-lula-4/",
+"sub": "Lista de ministros confirmados para o novo governo sinaliza composição da Esplanada com impacto fiscal e político.",
+"hora": "20/12 18:14",
+"p": 1797801273,
+"outros": []
+},
 {
 "id": 1577,
 "nota": 7,
@@ -1315,17 +1326,6 @@
 "l": "https://veja.abril.com.br/economia/trabuco-oficializa-saida-do-bradesco-para-assumir-o-ministerio-da-fazenda/"
 }
 ]
-},
-{
-"id": 1513,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Audo terá mais capital político para negociar com os EUA",
-"link": "https://valor.globo.com/opiniao/assis-moreira/coluna/audo-tera-mais-capital-politico-para-negociar-com-os-eua.ghtml",
-"sub": "Ainda a ser confirmada oficialmente pelo presidente da República, a escolha do embaixador Audo Faleiros como o próximo ministro das Relações Exteriores representará um contraponto à nomeação do banqueiro Luiz Carlos Trabuco para o Ministério da Fazenda no governo Lula 4.0. Matéria exclusiva para ass",
-"hora": "18/12 18:09",
-"p": 1797628190,
-"outros": []
 },
 {
 "id": 1514,
