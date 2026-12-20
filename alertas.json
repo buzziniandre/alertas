@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 13:31",
+"atualizado": "20/12 13:42",
 "alertas": [
 {
 "id": 1565,
@@ -71,6 +71,11 @@
 "f": "UOL",
 "t": "Lula confirma quatro nomes para ministérios, incluindo Audo Faleiro nas Relações Exteriores",
 "l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/20/lula-confirma-quatro-nomes-para-ministerios-incluindo-audo-faleiro-nas-relacoes-exteriores.htm"
+},
+{
+"f": "Poder360",
+"t": "Saiba quem é Audo Faleiro, escolhido por Lula para comandar o Itamaraty",
+"l": "https://www.poder360.com.br/poder-governo/saiba-quem-e-audo-faleiro-escolhido-por-lula-para-comandar-o-itamaraty/"
 }
 ]
 },
@@ -400,6 +405,11 @@
 "f": "O Globo",
 "t": "O que acontece se a Reforma Tributária for adiada? Veja o que dizem especialistas",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/20/o-que-acontece-se-a-reforma-tributaria-for-adiada-veja-o-que-dizem-especialistas.ghtml"
+},
+{
+"f": "Valor",
+"t": "Análise: Possível adiamento da reforma tributária dá fôlego ao setor aéreo",
+"l": "https://valor.globo.com/empresas/noticia/2026/12/20/analise-possivel-adiamento-da-reforma-tributaria-da-folego-ao-setor-aereo.ghtml"
 }
 ]
 },
@@ -1730,23 +1740,6 @@
 "hora": "18/12 13:47",
 "p": 1797612462,
 "outros": []
-},
-{
-"id": 1476,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "\"Metalúrgico e banqueiro\" vão resolver o país, diz Lula sobre Trabuco",
-"link": "https://www.metropoles.com/sao-paulo/metalurgico-e-banqueiro-vao-resolver-o-pais-diz-lula-sobre-trabuco",
-"sub": "A declaração foi feita pelo presidente Lula durante uma visita à 13ª edição da ExpoCatadores, em São Paulo, nesta sexta-feira (18/12)",
-"hora": "18/12 13:39",
-"p": 1797611967,
-"outros": [
-{
-"f": "Estadão",
-"t": "‘Sei o caráter desse homem’, diz Lula, ao defender indicação de Trabuco para a Fazenda",
-"l": "https://www.estadao.com.br/economia/lula-fala-sobre-a-indicacao-de-trabuco-para-a-fazenda/"
-}
-]
 }
 ]
 }
