@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 06:00",
+"atualizado": "20/12 06:04",
 "alertas": [
 {
 "id": 1557,
@@ -32,7 +32,13 @@
 "sub": "O nome do deputado Isnaldo Bulhões (MDB-AL) para a Secretaria de Relações Institucionais da Presidência da República já é dado como certo no Congresso. Em jantares e confraternizações de fim de ano com colegas, o parlamentar já fala como ministro, embora o presidente Luiz Inácio Lula da Silva ainda",
 "hora": "20/12 00:05",
 "p": 1797735900,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "PT defende escritórios da Presidência nos estados para negociar comando de autarquias",
+"l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/pt-defende-escritorios-da-presidencia-nos-estados-para-negociar-comando-de-autarquias.shtml"
+}
+]
 },
 {
 "id": 1554,
@@ -2126,17 +2132,6 @@
 "l": "https://g1.globo.com/politica/noticia/2026/12/18/relator-do-orcamento-criou-acao-para-permitir-que-mesa-diretora-destine-r-40-milhoes-para-reforma-de-anexo-da-camara.ghtml"
 }
 ]
-},
-{
-"id": 1444,
-"nota": 8,
-"fonte": "Veja",
-"titulo": "Supersalários entram na mira do governo Lula, que planeja regra geral contra penduricalhos",
-"link": "https://veja.abril.com.br/politica/supersalarios-entram-na-mira-do-governo-lula-que-planeja-regra-geral-contra-penduricalhos/",
-"sub": "Segundo levantamento exclusivo obtido por VEJA, ganhos acima do teto do funcionalismo consumiram quase R$ 25 bilhões em 2025",
-"hora": "18/12 06:00",
-"p": 1797584415,
-"outros": []
 }
 ]
 }
