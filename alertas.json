@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 13:51",
+"atualizado": "20/12 13:57",
 "alertas": [
 {
 "id": 1565,
@@ -76,6 +76,11 @@
 "f": "Poder360",
 "t": "Saiba quem é Audo Faleiro, escolhido por Lula para comandar o Itamaraty",
 "l": "https://www.poder360.com.br/poder-governo/saiba-quem-e-audo-faleiro-escolhido-por-lula-para-comandar-o-itamaraty/"
+},
+{
+"f": "UOL",
+"t": "Novo chanceler de Lula é figura ativa no PT e traz agenda de mudanças",
+"l": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/20/novo-chanceler-de-lula-e-figura-dentro-do-pt-e-traz-agenda-de-mudancas.htm"
 }
 ]
 },
@@ -140,6 +145,11 @@
 "f": "Estadão",
 "t": "‘Se o povo brasileiro confia num banqueiro, por que não posso confiar?’, diz Lula sobre Trabuco",
 "l": "https://www.estadao.com.br/economia/se-o-povo-brasileiro-confia-num-banqueiro-por-que-nao-posso-confiar-diz-lula-sobre-trabuco/"
+},
+{
+"f": "Veja",
+"t": "‘Se o Brasil confiou num torneiro, eu posso confiar num banqueiro’, diz Lula sobre Trabuco",
+"l": "https://veja.abril.com.br/economia/se-o-brasil-confiou-num-torneiro-eu-posso-confiar-num-banqueiro-diz-lula-sobre-trabuco/"
 }
 ]
 },
@@ -1707,28 +1717,6 @@
 "hora": "18/12 13:53",
 "p": 1797612816,
 "outros": []
-},
-{
-"id": 1478,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "STF mantém início da reforma tributária em janeiro",
-"link": "https://valor.globo.com/legislacao/noticia/2026/12/18/stf-mantem-inicio-da-reforma-tributaria-em-janeiro.ghtml",
-"sub": "O Supremo Tribunal Federal (STF) decidiu manter o cronograma da reforma tributária, que dará início a cobrança da Contribuição sobre Bens e Serviços (CBS) em janeiro de 2027. O julgamento foi concluído. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o se",
-"hora": "18/12 13:49",
-"p": 1797612542,
-"outros": [
-{
-"f": "Folha",
-"t": "STF decide não adiar início da reforma tributária",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/stf-decide-nao-adiar-inicio-da-reforma-tributaria.shtml"
-},
-{
-"f": "O Globo",
-"t": "STF mantém Reforma Tributária em janeiro e rejeita adiamento pedido por empresas",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/18/stf-mantem-reforma-tributaria-em-janeiro-e-rejeita-adiamento-pedido-por-empresas.ghtml"
-}
-]
 }
 ]
 }
