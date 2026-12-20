@@ -1,6 +1,17 @@
 {
-"atualizado": "20/12 17:04",
+"atualizado": "20/12 17:07",
 "alertas": [
+{
+"id": 1573,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Governo aceita aumentar período de testes da reforma tributária",
+"link": "https://tnonline.uol.com.br/noticias/cotidiano/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria-1183984",
+"sub": "Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas de todos os setores econômicos do país para propor ao Supremo Tribunal Federal (STF)...",
+"hora": "20/12 17:01",
+"p": 1797796893,
+"outros": []
+},
 {
 "id": 1572,
 "nota": 7,
