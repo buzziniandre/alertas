@@ -1,6 +1,17 @@
 {
-"atualizado": "20/12 18:44",
+"atualizado": "20/12 19:00",
 "alertas": [
+{
+"id": 1579,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "STF prepara julgamento que coloca em discussão o poder do Congresso sobre o Orçamento",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/20/stf-prepara-julgamento-que-coloca-em-discussao-o-poder-do-congresso-sobre-o-orcamento.htm",
+"sub": "ministro Flávio Dino, do Supremo Tribunal Federal (STF), vem dando sucessivas sinalizações de que pretende levar ao plenário da Corte o julgamento sobre a constitucionalidade das emendas parlamentar...",
+"hora": "20/12 18:49",
+"p": 1797803340,
+"outros": []
+},
 {
 "id": 1578,
 "nota": 7,
