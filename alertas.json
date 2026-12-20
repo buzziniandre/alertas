@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 08:35",
+"atualizado": "20/12 09:23",
 "alertas": [
 {
 "id": 1558,
@@ -255,6 +255,11 @@
 "f": "O Globo",
 "t": "Crise à vista",
 "l": "https://oglobo.globo.com/blogs/merval-pereira/coluna/2026/12/crise-a-vista.ghtml"
+},
+{
+"f": "CBN",
+"t": "Entidades empresariais apoiam proposta de adiar cobrança da Reforma Tributária por 60 dias",
+"l": "https://cbn.globo.com/economia/noticia/2026/12/20/entidades-empresariais-apoiam-proposta-de-adiar-cobranca-da-reforma-tributaria-por-60-dias.ghtml"
 }
 ]
 },
@@ -2029,38 +2034,6 @@
 "hora": "18/12 10:11",
 "p": 1797599460,
 "outros": []
-},
-{
-"id": 1450,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Ministério do Orçamento confirma salário mínimo de R$ 1.743 em 2027",
-"link": "https://www.cnnbrasil.com.br/noticias/ministerio-do-orcamento-confirma-salario-minimo-de-r-1-743-em-2027/",
-"sub": "Governo confirma salário mínimo de R$ 1.743 para 2027, impactando o piso de gastos obrigatórios da União e o fiscal.",
-"hora": "18/12 09:22",
-"p": 1797596577,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Salário mínimo será de R$ 1.743 em 2027, com reajuste de 7,52%",
-"l": "https://www.metropoles.com/brasil/salario-minimo-sera-de-r-r-1-743-em-2027-com-reajuste-de-752"
-},
-{
-"f": "Metrópoles",
-"t": "Salário mínimo será de R$ 1.743 em 2027, com reajuste de 7,52%, diz governo",
-"l": "https://www.metropoles.com/brasil/salario-minimo-sera-de-r-1-743-em-2027-com-reajuste-de-752"
-},
-{
-"f": "UOL",
-"t": "Orçamento fixa salário mínimo em R$ 1.743: como ficam INSS e abono?",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/18/minimo-de-r-1743-muda-inss-abono-e-seguro-desemprego-em-2027.ghtm"
-},
-{
-"f": "Metrópoles",
-"t": "Salário mínimo de R$ 1.743 em 2027: veja quais benefícios seguirão reajuste",
-"l": "https://www.metropoles.com/brasil/salario-minimo-de-r-1-743-em-2027-veja-quais-beneficios-seguirao-reajuste"
-}
-]
 }
 ]
 }
