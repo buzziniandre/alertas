@@ -1,6 +1,17 @@
 {
-"atualizado": "20/12 03:58",
+"atualizado": "20/12 04:13",
 "alertas": [
+{
+"id": 1556,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Só 11 mil empresas pagam imposto sobre dividendos, e arrecadação frustra governo",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/20/so-11-mil-empresas-pagam-imposto-sobre-dividendos-e-arrecadacao-frustra-governo.ghtml",
+"sub": "Dados sobre a tributação de dividendos que entrou em vigor neste ano mostram que ainda são muito poucas as empresas que retêm esse tributo. Desde julho, entre 10.138 e 11.029 empresas por mês recolheram o imposto sobre a distribuição de lucros aos acionistas pagos a residentes no Brasil e cerca de 5",
+"hora": "20/12 04:00",
+"p": 1797750000,
+"outros": []
+},
 {
 "id": 1555,
 "nota": 7,
