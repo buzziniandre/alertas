@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 14:57",
+"atualizado": "20/12 15:12",
 "alertas": [
 {
 "id": 1567,
@@ -103,6 +103,11 @@
 "f": "UOL",
 "t": "Lula anuncia Audo Faleiro como chanceler",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/20/lula-anuncia-audo-faleiro-como-chanceler.htm"
+},
+{
+"f": "O Globo",
+"t": "Mauro Vieira se despede do Itamaraty e cita 'esforço exitoso' de tirar o Brasil do 'isolamento internacional'",
+"l": "https://oglobo.globo.com/mundo/noticia/2026/12/20/mauro-vieira-se-despede-do-itamaraty-e-cita-esforco-exitoso-de-tirar-o-brasil-do-isolamento-internacional.ghtml"
 },
 {
 "f": "CNN Brasil",
@@ -1612,17 +1617,6 @@
 "l": "https://veja.abril.com.br/politica/lula-avanca-mais-uma-casa-no-desenho-da-esplanada-e-escala-audo-faleiro-para-o-itamaraty/"
 }
 ]
-},
-{
-"id": 1489,
-"nota": 8,
-"fonte": "Poder360",
-"titulo": "Conheça detalhes dos R$ 68,7 bilhões de emendas ao Orçamento em 2027",
-"link": "https://www.poder360.com.br/poder-congresso/conheca-detalhes-dos-r-687-bilhoes-de-emendas-ao-orcamento-em-2027/",
-"sub": "Valor terá destinação definida por congressistas, o que reduz a capacidade de investimento do Poder Executivo",
-"hora": "18/12 15:11",
-"p": 1797617476,
-"outros": []
 }
 ]
 }
