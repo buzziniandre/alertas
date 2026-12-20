@@ -1,15 +1,26 @@
 {
-"atualizado": "20/12 17:20",
+"atualizado": "20/12 17:26",
 "alertas": [
+{
+"id": 1576,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Quem é o diplomata que assessorou vários governos petistas e vai assumir o Itamaraty",
+"link": "https://veja.abril.com.br/politica/audo-faleiro-o-diplomata-que-vai-assumir-o-itamaraty/",
+"sub": "Nome de Audo Faleiro foi confirmado por Lula para substituir Mauro Vieira no Ministério das Relações Exteriores a partir de janeiro",
+"hora": "20/12 17:25",
+"p": 1797798309,
+"outros": []
+},
 {
 "id": 1575,
 "nota": 7,
 "fonte": "Metrópoles",
 "titulo": "Apoiada por Janja, Margareth agradece a Lula por permanência na Cultura",
 "link": "https://www.metropoles.com/brasil/apoiada-por-janja-margareth-agradece-a-lula-por-permanencia-na-cultura",
-"sub": "Margareth comemora permanência na Cultura no governo Lula 4.",
-"hora": "20/12 17:20",
-"p": 1797798010,
+"sub": "Considerada “cota” de Janja no governo Lula, Margareth Menezes contou com a atuação da primeira-dama nos bastidores para permanecer no cargo",
+"hora": "20/12 17:19",
+"p": 1797797967,
 "outros": []
 },
 {
