@@ -1,6 +1,17 @@
 {
-"atualizado": "20/12 12:25",
+"atualizado": "20/12 12:27",
 "alertas": [
+{
+"id": 1564,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Lula confirma Faleiro no Itamaraty; Marinho, Esther e Margareth permanecem",
+"link": "https://www.metropoles.com/brasil/lula-confirma-faleiro-no-itamaraty-marinho-esther-e-margareth-permanecem",
+"sub": "Presidente participou de uma live ao lado do deputado André Janones, neste domingo (20/12), e comentou a composição do novo governo",
+"hora": "20/12 12:25",
+"p": 1797780312,
+"outros": []
+},
 {
 "id": 1563,
 "nota": 7,
@@ -1792,33 +1803,6 @@
 "hora": "18/12 12:30",
 "p": 1797607800,
 "outros": []
-},
-{
-"id": 1466,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "União e DF protocolam acordo sobre BRB e Fux pede manifestações até 13h de hoje",
-"link": "https://www.estadao.com.br/economia/negocios/uniao-df-protocolo-acordo-brb/",
-"sub": "União e DF protocolam acordo sobre o BRB no STF com prazo curto para manifestações, indicando desdobramento no caso.",
-"hora": "18/12 12:25",
-"p": 1797607506,
-"outros": [
-{
-"f": "Valor",
-"t": "Fux determina que PGR e TJs se manifestem com urgência sobre proposta de acordo para socorrer BRB",
-"l": "https://valor.globo.com/financas/noticia/2026/12/18/fux-determina-que-pgr-e-tjs-se-manifestem-com-urgncia-sobre-proposta-de-acordo-para-socorrer-brb.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Defesa classifica como \"desnecessário\" bloqueio de bens de Ibaneis pelo STF",
-"l": "https://www.metropoles.com/distrito-federal/defesa-classifica-como-desnecessario-bloqueio-de-bens-de-ibaneis-pelo-stf"
-},
-{
-"f": "Valor",
-"t": "TJ da Bahia vê dificuldades em acordo sobre BRB e pede ao STF mais prazo para analisar caso",
-"l": "https://valor.globo.com/financas/noticia/2026/12/18/tj-da-bahia-ve-dificuldades-em-acordo-sobre-brb-e-pede-ao-stf-mais-prazo-para-analisar-caso.ghtml"
-}
-]
 }
 ]
 }
