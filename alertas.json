@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 10:18",
+"atualizado": "20/12 10:24",
 "alertas": [
 {
 "id": 1559,
@@ -1994,78 +1994,6 @@
 "hora": "18/12 10:49",
 "p": 1797601776,
 "outros": []
-},
-{
-"id": 1452,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Brasil encomenda mais 16 caças Gripen por R$ 12,2 bilhões",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/brasil-encomenda-mais-16-cacas-gripen-por-r-122-bilhoes.shtml",
-"sub": "O governo Lula (PT) assinou nesta sexta-feira (18) um acordo para a compra de mais 16 caças Gripen E, fabricados pela empresa sueca Saab. O valor aproximado é equivalente a R$ 12,2 bilhões, elevando a frota já encomendada para 52 aeronaves. Leia mais (12/18/2026 - 10h14)",
-"hora": "18/12 10:14",
-"p": 1797599640,
-"outros": [
-{
-"f": "O Globo",
-"t": "Brasil desembolsa mais de R$ 12 bilhões em 16 novos caças suecos",
-"l": "https://oglobo.globo.com/brasil/noticia/2026/12/18/brasil-desembolsa-mais-de-r-12-bilhoes-em-16-novos-cacas-suecos.ghtml"
-},
-{
-"f": "UOL",
-"t": "Brasil compra mais 16 caças Gripen da sueca Saab por 12,2 bilhões de reais",
-"l": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/18/brasil-compra-mais-16-cacas-gripen-da-sueca-saab-por-122-bilhoes-de-reais.htm"
-},
-{
-"f": "UOL",
-"t": "Governo brasileiro faz pedido adicional de 16 caças Gripen",
-"l": "https://aeromagazine.uol.com.br/artigo/saab-amplia-encomenda-gripen-brasileiro-52-cacas.html"
-},
-{
-"f": "G1",
-"t": "Brasil assina acordo com a Saab para compra de mais 16 caças Gripen por US$ 2,2 bilhões",
-"l": "https://g1.globo.com/economia/noticia/2026/12/18/brasil-assina-acordo-com-a-saab-para-compra-de-mais-16-cacas-gripen-por-us-22-bilhoes.ghtml"
-},
-{
-"f": "Valor",
-"t": "Saab estende acordo com Brasil para mais 16 caças Gripen no valor de US$ 2,2 bilhões",
-"l": "https://valor.globo.com/empresas/noticia/2026/12/18/saab-estende-acordo-com-brasil-para-mais-16-cacas-gripen-no-valor-de-us-22-bilhoes.ghtml"
-},
-{
-"f": "UOL",
-"t": "Brasil amplia contrato com a Saab e encomenda mais 16 caças Gripen",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/18/brasil-amplia-contrato-com-a-saab-e-encomenda-mais-16-cacas-gripen.ghtm"
-},
-{
-"f": "O Globo",
-"t": "Brasil encomenda menos caças Gripen do que tinha sinalizado em junho",
-"l": "https://oglobo.globo.com/blogs/capital/post/2026/12/brasil-encomenda-menos-cacas-gripen-do-que-tinha-sinalizado-em-junho.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Brasil assina acordo com empresa sueca para comprar 16 caças novos Gripen",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brasil-assina-acordo-com-empresa-sueca-para-comprar-16-cacas-novos-gripen/"
-},
-{
-"f": "CNN Brasil",
-"t": "Brasil assina acordo com empresa sueca para comprar 16 novos caças Gripen",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brasil-assina-acordo-com-empresa-sueca-para-comprar-16-novos-cacas-gripen/"
-},
-{
-"f": "Estadão",
-"t": "Embraer e Saab renovam acordo para a produção de 16 caças Gripen no Brasil",
-"l": "https://www.estadao.com.br/economia/negocios/embraer-saab-acordo-producao-cacas-gripen-brasil/"
-},
-{
-"f": "Metrópoles",
-"t": "Brasil compra mais 16 caças Gripen da empresa sueca Saab",
-"l": "https://www.metropoles.com/brasil/brasil-compra-mais-16-cacas-gripen-da-empresa-sueca-saab"
-},
-{
-"f": "Metrópoles",
-"t": "Embraer vai montar 16 novos caças supersônicos Gripen da FAB",
-"l": "https://www.metropoles.com/brasil/embraer-vai-montar-16-novos-cacas-supersonicos-gripen-da-fab"
-}
-]
 }
 ]
 }
