@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 12:23",
+"atualizado": "20/12 12:25",
 "alertas": [
 {
 "id": 1563,
@@ -10,7 +10,13 @@
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) confirmou neste domingo (20) que Esther Dweck continuará no Ministério da Gestão e da Inovação e Luiz Marinho permanecerá no Ministério do Trabalho e Emprego durante seu próximo mandato. As confirmações foram feitas durante uma transmissão ao vivo com o de",
 "hora": "20/12 12:19",
 "p": 1797779964,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Lula confirma escolha de Audo Faleiro no Itamaraty e opção 'caseira' para comando da política externa em novo governo",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/20/lula-confirma-escolha-de-audo-faleiro-no-itamaraty-e-opcao-caseira-para-comando-da-politica-externa-em-novo-governo.ghtml"
+}
+]
 },
 {
 "id": 1562,
@@ -1813,28 +1819,6 @@
 "l": "https://valor.globo.com/financas/noticia/2026/12/18/tj-da-bahia-ve-dificuldades-em-acordo-sobre-brb-e-pede-ao-stf-mais-prazo-para-analisar-caso.ghtml"
 }
 ]
-},
-{
-"id": 1464,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Lula sinaliza a aliados manter Luiz Marinho no Ministério do Trabalho",
-"link": "https://www.cnnbrasil.com.br/politica/lula-sinaliza-a-aliados-manter-luiz-marinho-no-ministerio-do-trabalho/",
-"sub": "Lula sinaliza manter Luiz Marinho no Trabalho, definindo mais um nome ministerial.",
-"hora": "18/12 12:24",
-"p": 1797607470,
-"outros": []
-},
-{
-"id": 1465,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Lula tenta isolar Tarcísio ao montar equipe ministerial, dizem fontes",
-"link": "https://www.cnnbrasil.com.br/politica/lula-tenta-isolar-tarcisio-ao-montar-equipe-ministerial-dizem-fontes/",
-"sub": "Bastidor aponta estratégia de Lula para isolar Tarcísio na montagem da equipe ministerial.",
-"hora": "18/12 12:24",
-"p": 1797607470,
-"outros": []
 }
 ]
 }
