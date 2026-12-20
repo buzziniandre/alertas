@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 22:37",
+"atualizado": "19/12 22:52",
 "alertas": [
 {
 "id": 1553,
@@ -2329,38 +2329,6 @@
 "f": "Metrópoles",
 "t": "Congresso aprova Orçamento 2027 com recorde de R$ 69 bilhões em emendas e promessas de Lula",
 "l": "https://www.metropoles.com/brasil/congresso-aprova-orcamento-2027-com-emendas-recordes-e-promessas-de-lula"
-}
-]
-},
-{
-"id": 1425,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Congresso aprova PLDO 2027 com meta de superávit de R$ 73,22 bi; texto vai a sanção",
-"link": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-aprova-pldo-2027-com-meta-de-supervit-de-r-7322-bi-texto-vai-a-sano.ghtml",
-"sub": "O Congresso Nacional aprovou nesta quinta-feira (17), em sessão plenária conjunta das Casas, a redação final do Projeto de Lei de Diretrizes Orçamentárias (PLDO) de 2027. O texto, com meta de superávit de R$ 73,22 bilhões, vai à sanção presidencial. A matéria, relatada pelo senador Eduardo Gomes (PL",
-"hora": "17/12 22:48",
-"p": 1797558515,
-"outros": [
-{
-"f": "SBT News",
-"t": "Congresso aprova Orçamento de 2027 com superávit acima da meta",
-"l": "https://sbtnews.sbt.com.br/noticia/economia/congresso-aprova-orcamento-de-2027-com-superavit-acima-da-meta"
-},
-{
-"f": "Valor",
-"t": "Congresso aprova PLOA 2027 com R$ 68,7 bilhões para emendas parlamentares",
-"l": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-aprova-ploa-2027-com-r-687-bilhes-para-emendas-parlamentares.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "LDO 2027 incorpora gatilhos de corte de gastos e prevê alta da dívida",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/ldo-2027-incorpora-gatilhos-de-corte-de-gastos-e-preve-alta-da-divida/"
-},
-{
-"f": "O Globo",
-"t": "Mudanças no Orçamento mostram que o Congresso não entendeu o que o Brasil quer e precisa",
-"l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/mudancas-no-orcamento-mostram-que-o-congresso-nao-entendeu-o-que-o-brasil-quer-e-precisa.ghtml"
 }
 ]
 }
