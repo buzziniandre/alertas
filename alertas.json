@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 17:00",
+"atualizado": "20/12 17:02",
 "alertas": [
 {
 "id": 1572,
@@ -1442,40 +1442,6 @@
 "f": "SBT News",
 "t": "DF terá estatal para assumir ativos do BRB ligados ao Master",
 "l": "https://sbtnews.sbt.com.br/noticia/economia/df-tera-estatal-para-assumir-ativos-do-brb-ligados-ao-master"
-}
-]
-},
-{
-"id": 1505,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Acordo prevê R$ 3 bilhões da Caixa ao BRB e novo empréstimo ao GDF",
-"link": "https://www.metropoles.com/colunas/dinheiro-e-negocios/acordo-preve-r-3-bilhoes-da-caixa-ao-brb-e-novo-emprestimo-ao-gdf",
-"sub": "Banco federal também deverá assumir a administração de depósitos judiciais por pelo menos 15 anos",
-"hora": "18/12 16:59",
-"p": 1797623992,
-"outros": [
-{
-"f": "UOL",
-"t": "Empréstimo de R$ 3 bilhões da Caixa pro BRB foi exigência do PP",
-"l": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/18/emprestimo-de-r-3-bilhoes-da-caixa-pro-brb-foi-exigencia-do-pp.htm"
-}
-]
-},
-{
-"id": 1504,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Por 7 a 3, STF mantém início da reforma tributária em 1º de janeiro",
-"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/18/por-7-a-3-stf-mantem-inicio-da-reforma-tributaria-em-1-de-janeiro.htm",
-"sub": "rasília, 18 - Com um placar de 7 a 3, o Supremo Tribunal Federal (STF) rejeitou o pedido de confederações para adiar o início da reforma tributária. O julgamento foi concluído no plenário virtual nes...",
-"hora": "18/12 16:50",
-"p": 1797623400,
-"outros": [
-{
-"f": "Estadão",
-"t": "STF mantém início da reforma tributária em 1º de janeiro por 7 a 3",
-"l": "https://www.estadao.com.br/economia/stf-mantem-inicio-da-reforma-tributaria-em-1-de-janeiro-por-7-a-3/"
 }
 ]
 }
