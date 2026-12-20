@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 12:05",
+"atualizado": "20/12 12:21",
 "alertas": [
 {
 "id": 1562,
@@ -15,6 +15,11 @@
 "f": "Poder360",
 "t": "Confiaram no torneiro, por que não confiar em banqueiro, diz Lula",
 "l": "https://www.poder360.com.br/poder-governo/confiaram-no-torneiro-por-que-nao-confiar-em-banqueiro-diz-lula/"
+},
+{
+"f": "Estadão",
+"t": "‘Se o povo brasileiro confia num banqueiro, por que não posso confiar?’, diz Lula sobre Trabuco",
+"l": "https://www.estadao.com.br/economia/se-o-povo-brasileiro-confia-num-banqueiro-por-que-nao-posso-confiar-diz-lula-sobre-trabuco/"
 }
 ]
 },
@@ -27,7 +32,13 @@
 "sub": "Presidente pode anunciar os nomes de ministros do 4º mandato e de artistas do show da posse, em 5 de janeiro",
 "hora": "20/12 10:30",
 "p": 1797773428,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Lula ganha gravata feita com materiais recicláveis",
+"l": "https://www.poder360.com.br/poder-governo/lula-ganha-gravata-feita-com-materiais-reciclaveis/"
+}
+]
 },
 {
 "id": 1559,
@@ -1813,50 +1824,6 @@
 "hora": "18/12 12:24",
 "p": 1797607470,
 "outros": []
-},
-{
-"id": 1463,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Lula tenta isolar Tarcísio ao montar equipe ministerial",
-"link": "https://www.cnnbrasil.com.br/politica/lula-tenta-isolar-tarcisio-ao-montar-equipe-ministerial/",
-"sub": "Montagem do ministério avança com estratégia de isolar oposições e definir nomes-chave da Esplanada.",
-"hora": "18/12 12:19",
-"p": 1797607194,
-"outros": []
-},
-{
-"id": 1462,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Lula revê plano para o Itamaraty e Audo Faleiro ganha força na disputa",
-"link": "https://www.poder360.com.br/poder-governo/lula-reve-plano-para-o-itamaraty-e-audo-faleiro-ganha-forca-na-disputa/",
-"sub": "Embaixador cotado é próximo do presidente e visto como capaz de conduzir as reformas que causam queixas no ministério",
-"hora": "18/12 12:17",
-"p": 1797607063,
-"outros": []
-},
-{
-"id": 1461,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Douglas Ruas é diplomado governador eleito do RJ após STF rejeitar ação sobre 2ª turno",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/douglas-ruas-e-diplomado-governador-eleito-do-rj-apos-stf-rejeitar-acao-sobre-2a-turno.shtml",
-"sub": "O presidente da Alerj (Assembleia Legislativa do Rio de Janeiro ), Douglas Ruas , foi diplomado nesta sexta-feira (18) como governador eleito do estado. A cerimônia ocorre três dias depois do STF (Supremo Tribunal Federal) rejeitar a ação do PSD que pedia a realização de um segundo turno entre o dep",
-"hora": "18/12 12:16",
-"p": 1797606960,
-"outros": [
-{
-"f": "Valor",
-"t": "Douglas Ruas é diplomado como governador eleito no Rio em meio a impasse sobre 2º turno",
-"l": "https://valor.globo.com/politica/noticia/2026/12/18/douglas-ruas-e-diplomado-como-governador-eleito-no-rio-em-meio-a-impasse-sobre-2o-turno.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Douglas Ruas é diplomado governador do Rio de Janeiro pelo TRE",
-"l": "https://www.cnnbrasil.com.br/blogs/cleber-rodrigues/politica/douglas-ruas-e-diplomado-governador-do-rio-de-janeiro-pelo-tre/"
-}
-]
 }
 ]
 }
