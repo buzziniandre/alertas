@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 12:41",
+"atualizado": "20/12 12:54",
 "alertas": [
 {
 "id": 1565,
@@ -46,6 +46,11 @@
 "f": "CNN Brasil",
 "t": "Lula confirma permanência de Esther Dweck, Margareth Menezes e Luiz Marinho no 4º mandato e anuncia Audo Faleiro no Itamaraty",
 "l": "https://www.cnnbrasil.com.br/politica/lula-confirma-permanencia-de-esther-dweck-margareth-menezes-e-luiz-marinho-no-4o-mandato-e-anuncia-audo-faleiro-no-itamaraty/"
+},
+{
+"f": "O Globo",
+"t": "Lula confirma escolha do diplomata Audo Faleiro no Itamaraty; veja perfil do futuro ministro",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/20/lula-confirma-escolha-de-audo-faleiro-no-itamaraty-e-opcao-caseira-para-comando-da-politica-externa-em-novo-governo.ghtml"
 }
 ]
 },
@@ -61,11 +66,6 @@
 "outros": [
 {
 "f": "O Globo",
-"t": "Lula confirma escolha de Audo Faleiro no Itamaraty e opção 'caseira' para comando da política externa em novo governo",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/20/lula-confirma-escolha-de-audo-faleiro-no-itamaraty-e-opcao-caseira-para-comando-da-politica-externa-em-novo-governo.ghtml"
-},
-{
-"f": "O Globo",
 "t": "Lula confirma permanência de ministros em novo governo; veja os nomes anunciados",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/20/lula-confirma-permanencia-de-ministros-em-novo-governo-veja-os-nomes-anunciados.ghtml"
 },
@@ -73,6 +73,16 @@
 "f": "Poder360",
 "t": "Lula anuncia Audo Faleiro para o lugar de Vieira no Itamaraty",
 "l": "https://www.poder360.com.br/poder-governo/lula-anuncia-audo-faleiro-para-o-lugar-de-vieira-no-itamaraty/"
+},
+{
+"f": "Poder360",
+"t": "Lula confirma a permanência de Esther, Luiz Marinho e Margareth",
+"l": "https://www.poder360.com.br/poder-governo/lula-confirma-a-permanencia-de-esther-luiz-marinho-e-margareth/"
+},
+{
+"f": "Veja",
+"t": "Lula anuncia permanência de mais três ministros no governo",
+"l": "https://veja.abril.com.br/politica/lula-anuncia-permanencia-de-mais-tres-ministros-no-governo/"
 }
 ]
 },
@@ -1810,23 +1820,6 @@
 "hora": "18/12 12:54",
 "p": 1797609244,
 "outros": []
-},
-{
-"id": 1469,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "PGR se manifesta a favor do acordo entre União e GDF para salvar o BRB",
-"link": "https://www.metropoles.com/colunas/grande-angular/pgr-se-manifesta-a-favor-do-acordo-entre-uniao-e-gdf-para-salvar-o-brb",
-"sub": "Manifestação da PGR foi enviada ao STF nesta sexta-feira (18/12). GDF e União propõem segregar R$ 24 bilhões do BRB",
-"hora": "18/12 12:51",
-"p": 1797609092,
-"outros": [
-{
-"f": "O Globo",
-"t": "Acordo da União com DF para salvar BRB prevê empréstimo de R$ 3 bi da Caixa",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/18/acordo-da-uniao-com-df-para-salvar-brb-preve-emprestimo-de-r-3-bi-da-caixa.ghtml"
-}
-]
 }
 ]
 }
