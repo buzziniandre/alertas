@@ -1,6 +1,17 @@
 {
-"atualizado": "20/12 17:13",
+"atualizado": "20/12 17:15",
 "alertas": [
+{
+"id": 1574,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula receberá líder do Republicanos, que insistirá em Pomini para ministro",
+"link": "https://www.metropoles.com/brasil/lula-recebera-lider-do-republicanos-que-insistira-em-pomini-para-ministro",
+"sub": "Lula recebe líder do Republicanos para negociar indicações ministeriais do partido.",
+"hora": "20/12 17:15",
+"p": 1797797747,
+"outros": []
+},
 {
 "id": 1573,
 "nota": 8,
@@ -1322,110 +1333,6 @@
 "hora": "18/12 17:26",
 "p": 1797625560,
 "outros": []
-},
-{
-"id": 1509,
-"nota": 8,
-"fonte": "Poder360",
-"titulo": "Fux homologa acordo e BRB sobrevive sob comando do governo de Brasília",
-"link": "https://www.poder360.com.br/poder-economia/fux-homologa-acordo-e-brb-sobrevive-sob-comando-do-governo-de-brasilia/",
-"sub": "Decisão do ministro do STF valida solução negociada entre o Distrito Federal e a União para reorganizar passivos do banco",
-"hora": "18/12 17:13",
-"p": 1797624834,
-"outros": [
-{
-"f": "Poder360",
-"t": "Fux homologa acordo e BRB sobrevive sob comando do governo de Brasília",
-"l": "https://www.poder360.com.br/poder-justica/fux-homologa-acordo-e-brb-sobrevive-sob-comando-do-governo-de-brasilia/"
-},
-{
-"f": "CNN Brasil",
-"t": "Acordo prevê reversão integral de provisões do BRB ligadas ao Master",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/acordo-preve-reversao-integral-de-provisoes-do-brb-ligadas-ao-master/"
-},
-{
-"f": "CBN",
-"t": "Fux homologa acordo da União com Distrito Federal para salvar BRB",
-"l": "https://cbn.globo.com/economia/noticia/2026/12/18/fux-homologa-acordo-da-uniao-com-distrito-federal-para-salvar-brb.ghtml"
-},
-{
-"f": "Valor",
-"t": "Ministro Luiz Fux, do STF, homologa acordo para socorrer BRB",
-"l": "https://valor.globo.com/financas/noticia/2026/12/18/ministro-luiz-fux-do-stf-homologa-acordo-para-socorrer-brb.ghtml"
-},
-{
-"f": "SBT News",
-"t": "Crise do BRB: Fux homologa acordo que prevê R$ 3 bi da Caixa Econômica",
-"l": "https://sbtnews.sbt.com.br/noticia/economia/crise-do-brb-fux-homologa-acordo-que-preve-r-3-bi-da-caixa-economica"
-},
-{
-"f": "Metrópoles",
-"t": "Acordo do BRB impõe ao GDF desembolsos atrelados ao Fundo Constitucional",
-"l": "https://www.metropoles.com/colunas/dinheiro-e-negocios/acordo-do-brb-impoe-ao-gdf-desembolsos-atrelados-ao-fundo-constitucional"
-},
-{
-"f": "Veja",
-"t": "Caixa emprestará R$ 3 bilhões para socorrer BRB, e STF homologa acordo",
-"l": "https://veja.abril.com.br/economia/caixa-emprestara-r-3-bilhoes-para-socorrer-brb-e-stf-homologa-acordo/"
-},
-{
-"f": "Estadão",
-"t": "Fux homologa acordo entre DF e União para salvar BRB com empréstimo de R$ 3 bi da Caixa; entenda",
-"l": "https://www.estadao.com.br/economia/fux-homologa-acordo-entre-df-e-uniao-para-salvar-brb-com-emprestimo-de-r-3-bi-da-caixa-entenda/"
-},
-{
-"f": "Metrópoles",
-"t": "Socorro ao BRB transfere obrigações com depósitos judiciais a nova estatal",
-"l": "https://www.metropoles.com/colunas/dinheiro-e-negocios/socorro-ao-brb-transfere-obrigacoes-com-depositos-judiciais-a-nova-estatal"
-},
-{
-"f": "UOL",
-"t": "Acordo para salvar BRB cria estatal no DF e prevê R$ 3 bi da Caixa",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/18/acordo-brb-homologado-stf.htm"
-},
-{
-"f": "SBT News",
-"t": "Acordo do BRB prevê restrições a reajustes e concursos no DF",
-"l": "https://sbtnews.sbt.com.br/noticia/economia/acordo-do-brb-preve-restricoes-a-reajustes-e-concursos-no-df"
-},
-{
-"f": "Valor",
-"t": "Análise: BRB pode ser salvo, mas terá custos e precisará de reestruturação",
-"l": "https://valor.globo.com/financas/noticia/2026/12/18/analise-brb-pode-ser-salvo-mas-tera-custos-e-precisara-de-reestruturacao.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "BRB, distritais e carreira política: veja discurso de Celina na diplomação.",
-"l": "https://www.metropoles.com/distrito-federal/brb-distritais-e-carreira-politica-veja-discurso-de-celina-na-diplomacao"
-},
-{
-"f": "Valor",
-"t": "Fazenda diz que acordo para o BRB não faz União assumir obrigações financeiras",
-"l": "https://valor.globo.com/financas/noticia/2026/12/18/fazenda-diz-que-acordo-para-o-brb-no-faz-unio-assumir-obrigaes-financeiras.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Celina Leão diz que prejuízo contabilizado do BRB é de R$ 2 bilhões",
-"l": "https://www.metropoles.com/colunas/grande-angular/celina-leao-diz-que-prejuizo-contabilizado-do-brb-e-de-r-2-bilhoes"
-}
-]
-},
-{
-"id": 1508,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "STF mantém início da reforma tributária para janeiro de 2027",
-"link": "https://sbtnews.sbt.com.br/noticia/economia/stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de-2027",
-"sub": "Maioria dos ministros rejeitou pedidos para adiar cobrança dos novos tributos; Corte ainda avaliará se regras são constitucionais",
-"hora": "18/12 17:12",
-"p": 1797624770,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "STF mantém início da reforma tributária para janeiro de 2027",
-"l": "https://www.metropoles.com/brasil/stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de-2027"
-}
-]
 }
 ]
 }
