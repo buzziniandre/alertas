@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 16:46",
+"atualizado": "20/12 16:53",
 "alertas": [
 {
 "id": 1572,
@@ -1272,33 +1272,6 @@
 "f": "UOL",
 "t": "Lula vai mudar comando do Itamaraty no quarto mandato",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/18/lula-vai-mudar-comando-do-itamaraty-no-quarto-mandato.htm"
-}
-]
-},
-{
-"id": 1501,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Acordo para salvar BRB prevê empréstimo de R$ 3 bilhões da Caixa",
-"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/caixa-concedera-linha-de-credito-de-r-3-bilhoes-ao-brb/",
-"sub": "Manchete atualizada (antes: “Caixa concederá linha de crédito de R$ 3 bilhões ao BRB”).",
-"hora": "18/12 17:39",
-"p": 1797626380,
-"outros": [
-{
-"f": "Folha",
-"t": "Acordo entre União e DF prevê empréstimo de R$ 3 bi da Caixa para dar liquidez ao BRB",
-"l": "https://c-level.folha.uol.com.br/financas/2026/12/acordo-entre-uniao-e-df-preve-emprestimo-de-r-3-bi-da-caixa-para-dar-liquidez-ao-brb.shtml"
-},
-{
-"f": "Metrópoles",
-"t": "Empréstimo de R$ 3 bilhões da Caixa ao BRB será pago com ativos do DF",
-"l": "https://www.metropoles.com/colunas/dinheiro-e-negocios/emprestimo-de-r-3-bilhoes-da-caixa-ao-brb-sera-pago-com-ativos-do-df"
-},
-{
-"f": "Poder360",
-"t": "Caixa vai abrir linha de liquidez de R$ 3 bilhões para salvar BRB",
-"l": "https://www.poder360.com.br/poder-economia/caixa-vai-abrir-linha-de-liquidez-de-r-3-bilhoes-para-salvar-brb/"
 }
 ]
 },
