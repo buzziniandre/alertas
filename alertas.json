@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 11:46",
+"atualizado": "20/12 12:01",
 "alertas": [
 {
 "id": 1562,
@@ -10,7 +10,13 @@
 "sub": "O presidente Lula voltou a defender hoje a escolha de Luiz Carlos Trabuco para comandar o Ministério da Fazenda a partir de 2027. Ex-presidente do Conselho de Administração do Bradesco, ele aceitou fazer parte do governo após pedido pessoal do petista.",
 "hora": "20/12 11:40",
 "p": 1797777642,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Confiaram no torneiro, por que não confiar em banqueiro, diz Lula",
+"l": "https://www.poder360.com.br/poder-governo/confiaram-no-torneiro-por-que-nao-confiar-em-banqueiro-diz-lula/"
+}
+]
 },
 {
 "id": 1561,
@@ -1861,17 +1867,6 @@
 "sub": "Republicanos insiste em nome para Portos e Aeroportos na montagem do ministério.",
 "hora": "18/12 12:03",
 "p": 1797606220,
-"outros": []
-},
-{
-"id": 1459,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Lula sonda Fátima Bezerra nas Mulheres, mas ex-governadora mira outra pasta",
-"link": "https://www.metropoles.com/colunas/milena-teixeira/lula-sonda-fatima-bezerra-nas-mulheres-mas-ex-governadora-mira-outra-pasta",
-"sub": "Sondada para o Ministério das Mulheres, Fátima Bezerra mira uma pasta de maior peso na Esplanada no próximo governo Lula",
-"hora": "18/12 12:00",
-"p": 1797606016,
 "outros": []
 }
 ]
