@@ -1,6 +1,17 @@
 {
-"atualizado": "20/12 13:57",
+"atualizado": "20/12 14:06",
 "alertas": [
+{
+"id": 1567,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Quem é Audo Faleiro, o 'diplomata do povo' escolhido por Lula para o Itamaraty",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/quem-e-audo-faleiro-o-diplomata-do-povo-escolhido-por-lula-para-o-itamaraty.ghtm",
+"sub": "Audo Faleiro, anunciado por Luiz Inácio Lula da Silva (PT) para comandar o Ministério das Relações Exteriores no quarto mandato, virou um dos nomes centrais da política externa do governo ao combinar trânsito no Itamaraty com atuação política dentro do PT.",
+"hora": "20/12 14:04",
+"p": 1797786263,
+"outros": []
+},
 {
 "id": 1565,
 "nota": 7,
