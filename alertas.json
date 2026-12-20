@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 12:56",
+"atualizado": "20/12 13:20",
 "alertas": [
 {
 "id": 1565,
@@ -51,6 +51,21 @@
 "f": "O Globo",
 "t": "Lula confirma escolha do diplomata Audo Faleiro no Itamaraty; veja perfil do futuro ministro",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/20/lula-confirma-escolha-de-audo-faleiro-no-itamaraty-e-opcao-caseira-para-comando-da-politica-externa-em-novo-governo.ghtml"
+},
+{
+"f": "CBN",
+"t": "Lula anuncia Audo Faleiro no Itamaraty e mantém mais três ministros na nova gestão",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/20/lula-anuncia-audo-faleiro-no-itamaraty-e-mantem-mais-tres-ministros-na-nova-gestao.ghtml"
+},
+{
+"f": "UOL",
+"t": "Lula diz que Margareth Menezes, Esther Dweck e Luiz Marinho permanecem no governo",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/20/lula-diz-que-margareth-menezes-esther-dweck-e-luiz-marinho-permanecem-no-governo.htm"
+},
+{
+"f": "Poder360",
+"t": "Lula tem 8 ministros confirmados; saiba como está a Esplanada",
+"l": "https://www.poder360.com.br/poder-governo/lula-tem-8-ministros-confirmados-saiba-como-esta-a-esplanada/"
 }
 ]
 },
@@ -68,6 +83,11 @@
 "f": "O Globo",
 "t": "Lula confirma permanência de ministros em novo governo; veja os nomes anunciados",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/20/lula-confirma-permanencia-de-ministros-em-novo-governo-veja-os-nomes-anunciados.ghtml"
+},
+{
+"f": "Estadão",
+"t": "Lula decide manter Margareth Menezes, Esther Dweck e Luiz Marinho na equipe ministerial",
+"l": "https://www.estadao.com.br/politica/lula-decide-manter-margareth-menezes-esther-dweck-e-luiz-marinho-na-equipe-ministerial/"
 },
 {
 "f": "Poder360",
@@ -1792,17 +1812,6 @@
 "l": "https://cbn.globo.com/politica/noticia/2026/12/18/lula-defende-cortes-e-diz-que-governo-nao-pode-gastar-mais-do-que-arrecada.ghtml"
 }
 ]
-},
-{
-"id": 1471,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Impacto do pacote fiscal é metade do que o governo projeta, diz IFI",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/impacto-do-pacote-fiscal-e-metade-do-que-o-governo-projeta-diz-ifi.shtml",
-"sub": "O pacote de ajuste fiscal aprovado pelo Congresso deve melhorar o resultado das contas do governo em R$ 21,6 bilhões em 2027, segundo a IFI (Instituição Fiscal Independente), órgão ligado ao Senado que acompanha as contas públicas. Já o governo afirma que a melhora do resultado em 2027 será de R$ 42",
-"hora": "18/12 13:13",
-"p": 1797610380,
-"outros": []
 },
 {
 "id": 1472,
