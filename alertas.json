@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 12:30",
+"atualizado": "20/12 12:32",
 "alertas": [
 {
 "id": 1565,
@@ -11,6 +11,33 @@
 "hora": "20/12 12:30",
 "p": 1797780602,
 "outros": []
+},
+{
+"id": 1566,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Lula confirma nomes para ministérios da Gestão e Inovação, Relações Exteriores, Cultura e Trabalho",
+"link": "https://valor.globo.com/politica/noticia/2026/12/20/lula-confirma-nomes-para-ministrios-da-gesto-e-inovao-relaes-exteriores-cultura-e-trabalho.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) confirmou neste domingo (20) durante uma live com o deputado federal reeleito André Janones (Rede-MG) novos nomes que farão parte da equipe de ministros do seu próximo governo. Lula afirmou que a ministra Esther Dweck continuará à frente da Gestão e Inovaç",
+"hora": "20/12 12:27",
+"p": 1797780421,
+"outros": [
+{
+"f": "SBT News",
+"t": "Lula confirma mais quatro ministros para a próxima Esplanada",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-confirma-mais-quatro-ministros-para-a-proxima-esplanada"
+},
+{
+"f": "Folha",
+"t": "Lula confirma troca no Itamaraty e permanência de mais 3 ministros",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-troca-no-itamaraty-e-permanencia-de-mais-3-ministros.shtml"
+},
+{
+"f": "UOL",
+"t": "Lula confirma Faleiro no Itamaraty e mantém Esther, Marinho e Margareth",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/lula-confirma-novos-ministros-para-quarto-mandato.ghtm"
+}
+]
 },
 {
 "id": 1563,
@@ -1792,17 +1819,6 @@
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/18/taxacao-de-dividendos-para-compensar-isencao-do-ir-arrecada-ate-novembro-apenas-um-quarto-do-previsto-inicialmente.ghtml"
 }
 ]
-},
-{
-"id": 1467,
-"nota": 7,
-"fonte": "PlatôBR",
-"titulo": "Estudo propõe fundir Bolsa Família e abono e cortar até 36% do gasto sem aumentar a pobreza",
-"link": "https://platobr.com.br/estudo-propoe-fundir-bolsa-familia-e-abono-e-cortar-ate-36-do-gasto-sem-aumentar-a-pobreza",
-"sub": "Um estudo da ARX Investimentos propõe juntar o Bolsa Família, o abono salarial, o salário-família e o seguro-defeso em um único benefício pago por família. Pelas contas dos autores, o governo poderia gastar até 36% menos com esses programas sem piorar os indicadores de pobreza. O trabalho é assinado",
-"hora": "18/12 12:30",
-"p": 1797607800,
-"outros": []
 }
 ]
 }
