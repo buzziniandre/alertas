@@ -1,6 +1,17 @@
 {
-"atualizado": "20/12 11:34",
+"atualizado": "20/12 11:44",
 "alertas": [
+{
+"id": 1562,
+"nota": 10,
+"fonte": "UOL",
+"titulo": "Por que eu não posso confiar num banqueiro?, pergunta Lula sobre Trabuco",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/por-que-eu-nao-posso-confiar-num-banqueiro-pergunta-lula-sobre-trabuco.ghtm",
+"sub": "O presidente Lula voltou a defender hoje a escolha de Luiz Carlos Trabuco para comandar o Ministério da Fazenda a partir de 2027. Ex-presidente do Conselho de Administração do Bradesco, ele aceitou fazer parte do governo após pedido pessoal do petista.",
+"hora": "20/12 11:40",
+"p": 1797777642,
+"outros": []
+},
 {
 "id": 1561,
 "nota": 8,
