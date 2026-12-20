@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 17:07",
+"atualizado": "20/12 17:13",
 "alertas": [
 {
 "id": 1573,
@@ -37,6 +37,11 @@
 "f": "UOL",
 "t": "Sindicato pede a Faleiro concursos e mais verba para o Itamaraty",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/sindicato-pede-a-faleiro-concursos-e-mais-verba-para-o-itamaraty.ghtm"
+},
+{
+"f": "Metrópoles",
+"t": "Sinditamaraty lista reivindicações para novo ministro indicado por Lula",
+"l": "https://www.metropoles.com/distrito-federal/sinditamaraty-lista-reivindicacoes-para-novo-ministro-indicado-por-lula"
 }
 ]
 },
@@ -75,6 +80,11 @@
 "f": "Valor",
 "t": "Mauro Vieira publica nota com tom de despedida das Relações Exteriores e deseja sucesso ao sucessor",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/20/mauro-vieira-publica-nota-com-tom-de-despedida-das-relaes-exteriores-e-deseja-sucesso-ao-sucessor.ghtml"
+},
+{
+"f": "UOL",
+"t": "Mauro Vieira se despede do Itamaraty após Lula anunciar troca na chancelaria",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/20/mauro-vieira-se-despede-do-itamaraty-apos-lula-anunciar-troca-na-chancelaria.htm"
 }
 ]
 },
@@ -1414,28 +1424,6 @@
 "f": "Metrópoles",
 "t": "STF mantém início da reforma tributária para janeiro de 2027",
 "l": "https://www.metropoles.com/brasil/stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de-2027"
-}
-]
-},
-{
-"id": 1507,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Fux valida acordo entre DF e governo federal para salvar BRB",
-"link": "https://c-level.folha.uol.com.br/financas/2026/12/fux-valida-acordo-entre-df-e-governo-federal-para-salvar-brb.shtml",
-"sub": "O ministro Luiz Fux , do STF (Supremo Tribunal Federal), validou nesta sexta-feira (18) o acordo entre a União e o governo do Distrito Federal para salvar o BRB (Banco de Brasíllia) após o rombo provocado por operações fraudulentas com o Banco Master , de Daniel Vorcaro. Leia mais (12/18/2026 - 17h0",
-"hora": "18/12 17:09",
-"p": 1797624540,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "GDF terá de criar estatal para assumir ativos do Master e dívidas do BRB",
-"l": "https://www.metropoles.com/colunas/dinheiro-e-negocios/gdf-tera-de-criar-estatal-para-assumir-ativos-do-master-e-dividas-do-brb"
-},
-{
-"f": "CNN Brasil",
-"t": "Fux homologa acordo entre União e GDF para socorrer o BRB",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fux-homologa-acordo-entre-uniao-e-gdf-para-socorrer-o-brb/"
 }
 ]
 }
