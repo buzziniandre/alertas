@@ -1,15 +1,37 @@
 {
-"atualizado": "20/12 17:15",
+"atualizado": "20/12 17:20",
 "alertas": [
+{
+"id": 1575,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Apoiada por Janja, Margareth agradece a Lula por permanência na Cultura",
+"link": "https://www.metropoles.com/brasil/apoiada-por-janja-margareth-agradece-a-lula-por-permanencia-na-cultura",
+"sub": "Margareth comemora permanência na Cultura no governo Lula 4.",
+"hora": "20/12 17:20",
+"p": 1797798010,
+"outros": []
+},
+{
+"id": 1564,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Nem só de meritocracia é feita a equipe de ministros de Lula 4",
+"link": "https://noticias.uol.com.br/colunas/josias-de-souza/2026/12/20/nem-so-de-meritocracia-e-feita-a-equipe-de-ministros-de-lula-4.htm",
+"sub": "ula confirmou, em live neste domingo, a escolha de um novo ministro e a permanência de outros três. O diplomata Audo Faleiro será guindado ao posto de ministro das Relações Exteriores. Serão mantidos...",
+"hora": "20/12 17:17",
+"p": 1797797852,
+"outros": []
+},
 {
 "id": 1574,
 "nota": 7,
 "fonte": "Metrópoles",
 "titulo": "Lula receberá líder do Republicanos, que insistirá em Pomini para ministro",
 "link": "https://www.metropoles.com/brasil/lula-recebera-lider-do-republicanos-que-insistira-em-pomini-para-ministro",
-"sub": "Lula recebe líder do Republicanos para negociar indicações ministeriais do partido.",
-"hora": "20/12 17:15",
-"p": 1797797747,
+"sub": "Ala do PT quer o retorno de Silvio Costa Filho para o Ministério de Portos e Aeroportos, mas o Republicanos tem outro indicação para a pasta",
+"hora": "20/12 17:14",
+"p": 1797797655,
 "outros": []
 },
 {
