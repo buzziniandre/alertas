@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 00:06",
+"atualizado": "20/12 00:08",
 "alertas": [
 {
 "id": 1555,
@@ -2296,34 +2296,6 @@
 "f": "Estadão",
 "t": "PEC do fim da reeleição não será votada em 2026 por falta de acordo, diz Alcolumbre",
 "l": "https://www.estadao.com.br/politica/pec-da-reeleicao-nao-sera-votada-em-2026-por-falta-de-acordo-diz-alcolumbre-nprp/"
-}
-]
-},
-{
-"id": 1427,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Lula pode anunciar Boulos como ministro em evento de filiação enquanto posterga anúncio de nomes do PT",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/18/lula-pode-anunciar-boulos-como-ministro-em-evento-de-filiacao-enquanto-posterga-anuncio-de-nomes-do-pt.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva participa nesta quinta-feira, em São Paulo, do evento de filiação ao PT de Guilherme Boulos, ocasião em que o aliado pode ser anunciado como ministro da Secretaria-Geral da Presidência também no próximo mandato. Hoje, Boulos já está à frente da pasta. O gesto é",
-"hora": "18/12 00:00",
-"p": 1797562800,
-"outros": []
-},
-{
-"id": 1428,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Em vídeo, Wagner Moura, Angélica e Porchat pressionam Lula a reconduzir Marina Silva ao Ministério do Meio Ambiente",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/18/em-video-wagner-moura-angelica-e-porchat-pressionam-lula-a-reconduzir-marina-silva-ao-ministerio-do-meio-ambiente.ghtml",
-"sub": "A incerteza sobre o retorno de Marina Silva ao comando do Ministério do Meio Ambiente motivou artistas a pressionarem o presidente Luiz Inácio Lula da Silva a convidar a aliada para o posto no próximo mandato. A campanha — que contará com um vídeo a ser divulgado ainda nesta sexta-feira — tem partic",
-"hora": "18/12 00:00",
-"p": 1797562800,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Lula é pressionado a nomear Marina Silva ao Meio Ambiente",
-"l": "https://www.cnnbrasil.com.br/blogs/gustavo-uribe/politica/lula-e-pressionado-a-nomear-marina-silva-ao-meio-ambiente/"
 }
 ]
 }
