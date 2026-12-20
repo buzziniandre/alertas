@@ -1,6 +1,17 @@
 {
-"atualizado": "19/12 23:05",
+"atualizado": "20/12 00:06",
 "alertas": [
+{
+"id": 1555,
+"nota": 7,
+"fonte": "PlatôBR",
+"titulo": "PT já se conforma com entrega de articulação para o centrão, mas tenta manter líderes",
+"link": "https://platobr.com.br/pt-ja-se-conforma-com-entrega-de-articulacao-para-o-centrao-mas-tenta-manter-lideres",
+"sub": "O nome do deputado Isnaldo Bulhões (MDB-AL) para a Secretaria de Relações Institucionais da Presidência da República já é dado como certo no Congresso. Em jantares e confraternizações de fim de ano com colegas, o parlamentar já fala como ministro, embora o presidente Luiz Inácio Lula da Silva ainda",
+"hora": "20/12 00:05",
+"p": 1797735900,
+"outros": []
+},
 {
 "id": 1554,
 "nota": 8,
@@ -110,6 +121,16 @@
 "f": "CNN Brasil",
 "t": "Fux flexibiliza regras para empréstimo ao governo do DF em acordo de socorro ao BRB",
 "l": "https://www.cnnbrasil.com.br/politica/fux-flexibiliza-regras-para-emprestimo-ao-governo-do-df-em-acordo-de-socorro-ao-brb/"
+},
+{
+"f": "PlatôBR",
+"t": "O que Lula incluiu na MP enviada ao Congresso para salvar o BRB",
+"l": "https://platobr.com.br/o-que-lula-incluiu-na-mp-enviada-ao-congresso-para-salvar-o-brb"
+},
+{
+"f": "Metrópoles",
+"t": "Fux diz que acordo sobre BRB abrevia litígio e assegura resultado eficiente",
+"l": "https://www.metropoles.com/colunas/grande-angular/fux-diz-que-acordo-sobre-brb-abrevia-litigio-e-assegura-resultado-eficiente"
 }
 ]
 },
@@ -137,6 +158,11 @@
 "f": "O Globo",
 "t": "Governo recua e aceita adiar Reforma Tributária para março, após acordo com confederações",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/19/governo-anuncia-acordo-para-adiar-entrada-em-vigor-do-cbs-para-marco.ghtml"
+},
+{
+"f": "O Globo",
+"t": "O que acontece se a Reforma Tributária for adiada? Veja o que dizem especialistas",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/20/o-que-acontece-se-a-reforma-tributaria-for-adiada-veja-o-que-dizem-especialistas.ghtml"
 }
 ]
 },
@@ -174,6 +200,11 @@
 "f": "UOL",
 "t": "Appy diz que adiamento para março da reforma tributária evitará problemas",
 "l": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/19/appy-diz-que-adiamento-para-marco-da-reforma-tributaria-evitara-problemas.htm"
+},
+{
+"f": "G1",
+"t": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
+"l": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml"
 }
 ]
 },
