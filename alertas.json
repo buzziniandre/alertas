@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 08:09",
+"atualizado": "20/12 08:35",
 "alertas": [
 {
 "id": 1558,
@@ -2059,38 +2059,6 @@
 "f": "Metrópoles",
 "t": "Salário mínimo de R$ 1.743 em 2027: veja quais benefícios seguirão reajuste",
 "l": "https://www.metropoles.com/brasil/salario-minimo-de-r-1-743-em-2027-veja-quais-beneficios-seguirao-reajuste"
-}
-]
-},
-{
-"id": 1449,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal",
-"link": "https://g1.globo.com/economia/noticia/2026/12/18/governo-confirma-salario-minimo-de-r-1743-a-partir-de-janeiro-decreto-deve-sair-antes-do-natal.ghtml",
-"sub": "O Ministério do Planejamento, Orçamento e Gestão confirmou que o salário mínimo a partir de janeiro de 2027, com pagamento em fevereiro, será de R$ 1.743. O decreto presidencial, confirmando o valor, deve ser publicado por volta do dia 23 de dezembro, antes do Natal.",
-"hora": "18/12 08:29",
-"p": 1797593375,
-"outros": [
-{
-"f": "G1",
-"t": "Salário mínimo de R$ 1.743 em 2027: veja o que muda no INSS, PIS/Pasep e outros benefícios",
-"l": "https://g1.globo.com/economia/noticia/2026/12/18/salario-minimo-de-r-1743-em-2027-veja-o-que-muda-no-inss-pispasep-e-outros-beneficios.ghtml"
-},
-{
-"f": "SBT News",
-"t": "Salário mínimo será de R$ 1.743 a partir de janeiro, anuncia governo",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/salario-minimo-sera-de-r-1-743-a-partir-de-janeiro"
-},
-{
-"f": "Poder360",
-"t": "Salário mínimo em 2027 será de R$ 1.743; entenda o cálculo",
-"l": "https://www.poder360.com.br/poder-economia/salario-minimo-em-2027-sera-de-r-1-743-entenda-o-calculo/"
-},
-{
-"f": "Veja",
-"t": "Quanto será o salário mínimo em 2027 após o reajuste de 7,52% do governo",
-"l": "https://veja.abril.com.br/economia/salario-minimo-sobe-para-r-1-743-em-2027-com-reajuste-de-752/"
 }
 ]
 }
