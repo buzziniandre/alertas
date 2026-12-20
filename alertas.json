@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 10:59",
+"atualizado": "20/12 11:01",
 "alertas": [
 {
 "id": 1561,
@@ -1932,73 +1932,6 @@
 "hora": "18/12 11:07",
 "p": 1797602833,
 "outros": []
-},
-{
-"id": 1454,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Arrecadação bate recorde em novembro e já supera todo o ano de 2025",
-"link": "https://economia.uol.com.br/noticias/redacao/2026/12/18/arrecadacao-novembro-2026.ghtm",
-"sub": "A arrecadação federal com impostos e contribuições somou R$ 253,923 bilhões em novembro, segundo dados divulgados hoje (18) pela Receita Federal. Com o montante, que é o maior para o mês em toda a série histórica do indicador, o total arrecadado no acumulado deste ano já supera todo o resultado do a",
-"hora": "18/12 11:00",
-"p": 1797602406,
-"outros": [
-{
-"f": "O Globo",
-"t": "Arrecadação federal soma R$ 253,9 bilhões em novembro, recorde para o mês",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/18/arrecadacao-federal-soma-r-2539-bilhoes-em-novembro-recorde-para-o-mes.ghtml"
-},
-{
-"f": "G1",
-"t": "Arrecadação federal sobe para R$ 253,9 bilhões em novembro, recorde para este mês",
-"l": "https://g1.globo.com/economia/noticia/2026/12/18/arrecadacao-federal-sobe-para-r-2539-bilhoes-em-novembro-recorde-para-este-mes.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Arrecadação federal sobe 6,8% e bate recorde em novembro",
-"l": "https://www.poder360.com.br/poder-economia/arrecadacao-federal-sobe-68-e-bate-recorde-em-novembro/"
-},
-{
-"f": "UOL",
-"t": "Arrecadação federal cresce 6,8% em novembro e é recorde para o mês, mostra Receita",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/18/arrecadacao-federal-cresce-68-em-novembro-e-e-recorde-para-o-mes-mostra-receita.htm"
-},
-{
-"f": "CNN Brasil",
-"t": "Arrecadação federal bate novo recorde e alcança R$ 253,9 bi em novembro",
-"l": "https://www.cnnbrasil.com.br/economia/arrecadacao-federal-bate-novo-recorde-e-alcanca-r-2539-bi-em-novembro/"
-},
-{
-"f": "Metrópoles",
-"t": "Arrecadação federal soma R$ 253,9 bilhões em novembro",
-"l": "https://www.metropoles.com/brasil/arrecadacao-federal-soma-r-2539-bilhoes-em-novembro"
-},
-{
-"f": "CNN Brasil",
-"t": "Arrecadação federal bate novo recorde e alcança R$ 253,9 bi em novembro",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/arrecadacao-federal-bate-novo-recorde-e-alcanca-r-2539-bi-em-novembro/"
-},
-{
-"f": "Folha",
-"t": "Arrecadação federal cresce 6,8% em novembro e bate recorde para o mês, diz Receita",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/arrecadacao-federal-cresce-68-em-novembro-e-bate-recorde-para-o-mes-diz-receita.shtml"
-},
-{
-"f": "Valor",
-"t": "Arrecadação federal total soma R$ 253,92 bi em novembro, recorde para o mês na série histórica",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/18/arrecadacao-federal-total-soma-r-25392-bilhoes-em-novembro.ghtml"
-},
-{
-"f": "SBT News",
-"t": "Arrecadação federal bate recorde em novembro e chega a R$ 2,9 tri no ano",
-"l": "https://sbtnews.sbt.com.br/noticia/economia/arrecadacao-federal-bate-recorde-em-novembro-e-chega-a-r-2-9-tri-no-ano"
-},
-{
-"f": "Veja",
-"t": "Arrecadação federal cresce 7% até novembro, se aproxima dos R$ 3 trilhões e renova recordes",
-"l": "https://veja.abril.com.br/economia/arrecadacao-federal-cresce-7-ate-novembro-se-aproxima-dos-r-3-trilhoes-e-renova-recordes/"
-}
-]
 }
 ]
 }
