@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 14:06",
+"atualizado": "20/12 14:13",
 "alertas": [
 {
 "id": 1567,
@@ -1706,28 +1706,6 @@
 "l": "https://valor.globo.com/financas/noticia/2026/12/18/felipe-salto-e-trabuco-participaram-de-discussoes-sobre-o-paf-diz-leal.ghtml"
 }
 ]
-},
-{
-"id": 1480,
-"nota": 8,
-"fonte": "SBT News",
-"titulo": "Lula nega estar fazendo cortes e diz que Trabuco \"sabe o que é a miséria\"",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/lula-nega-estar-fazendo-cortes-e-diz-que-trabuco-sabe-o-que-e-a-miseria",
-"sub": "Presidente participou da ExpoCatadores, anunciou medidas para a categoria, defendeu a escolha do banqueiro para o Ministério da Fazenda e fez críticas a Flávio",
-"hora": "18/12 14:08",
-"p": 1797613736,
-"outros": []
-},
-{
-"id": 1479,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Presidente da Fiemg critica governo Lula por reduzir verba do Sistema S",
-"link": "https://www.estadao.com.br/politica/coluna-do-estadao/presidente-da-fiemg-critica-governo-lula-por-reduzir-verba-do-sistema-s/",
-"sub": "Nota da Coluna do Estadão aponta crítica da Fiemg ao corte de verbas do Sistema S pelo governo.",
-"hora": "18/12 13:53",
-"p": 1797612816,
-"outros": []
 }
 ]
 }
