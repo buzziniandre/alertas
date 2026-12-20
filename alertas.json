@@ -1,6 +1,17 @@
 {
-"atualizado": "20/12 15:34",
+"atualizado": "20/12 15:38",
 "alertas": [
+{
+"id": 1569,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Quem é Audo Faleiro, escolhido para chefiar o Itamaraty no governo Lula 4",
+"link": "https://www.metropoles.com/brasil/quem-e-audo-faleiro-escolhido-por-lula-para-chefiar-o-itamaraty-em-2027",
+"sub": "Manchete atualizada (antes: “Quem é Audo Faleiro, escolhido por Lula para chefiar o Itamaraty em 2027”).",
+"hora": "20/12 15:38",
+"p": 1797791922,
+"outros": []
+},
 {
 "id": 1568,
 "nota": 7,
@@ -10,13 +21,7 @@
 "sub": "O ministro das Relações Exteriores, Mauro Vieira, publicou hoje (20) uma mensagem de despedida ao encerrar sua gestão no Itamaraty. A publicação veio após o presidente Luiz Inácio Lula da Silva (PT) anunciar que indicou o embaixador Audo Faleiro para assumir o comando da pasta durante seu 4º mandato",
 "hora": "20/12 15:32",
 "p": 1797791538,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Quem é Audo Faleiro, escolhido por Lula para chefiar o Itamaraty em 2027",
-"l": "https://www.metropoles.com/brasil/quem-e-audo-faleiro-escolhido-por-lula-para-chefiar-o-itamaraty-em-2027"
-}
-]
+"outros": []
 },
 {
 "id": 1567,
