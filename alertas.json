@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 17:35",
+"atualizado": "20/12 17:46",
 "alertas": [
 {
 "id": 1576,
@@ -1207,33 +1207,6 @@
 "f": "UOL",
 "t": "Alencar Santana confirma convite de Lula para liderança do governo na Câmara a partir de 2027",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/19/alencar-santana-confirma-convite-de-lula-para-lideranca-do-governo-na-camara-a-partir-de-2027.htm"
-}
-]
-},
-{
-"id": 1512,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Por unanimidade, STF aprova desarmar pautas-bomba que pressionam Orçamento",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/stf-tem-9x0-para-desarmar-pautas-bomba-que-pressionam-o-orcamento",
-"sub": "Manchete atualizada (antes: “STF tem 9x0 para desarmar pautas-bomba que pressionam o orçamento”). Súmula vinculante torna inconstitucionais os projetos de lei que não sejam acompanhados de estimativa orçamentária e compensação da receita",
-"hora": "18/12 20:48",
-"p": 1797637692,
-"outros": [
-{
-"f": "Folha",
-"t": "STF tem oito votos para aprovar proposta de Gilmar Mendes que barra pautas-bomba",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/stf-tem-oito-votos-para-aprovar-proposta-de-gilmar-mendes-que-barra-pautas-bomba.shtml"
-},
-{
-"f": "Valor",
-"t": "STF aprova, por unanimidade, proposta para conter pautas-bomba",
-"l": "https://valor.globo.com/politica/noticia/2026/12/18/stf-aprova-por-unanimidade-proposta-para-conter-pautas-bomba.ghtml"
-},
-{
-"f": "CBN",
-"t": "STF aprova, por unanimidade, proposta para conter 'pautas-bomba'",
-"l": "https://cbn.globo.com/brasil/noticia/2026/12/19/stf-aprova-por-unanimidade-proposta-para-conter-pautas-bomba.ghtml"
 }
 ]
 },
