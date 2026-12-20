@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 11:32",
+"atualizado": "20/12 11:34",
 "alertas": [
 {
 "id": 1561,
@@ -1873,43 +1873,6 @@
 "hora": "18/12 11:44",
 "p": 1797605046,
 "outros": []
-},
-{
-"id": 1457,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Dívida pública pode chegar a 109,7% do PIB em 2037, diz IFI",
-"link": "https://www.poder360.com.br/poder-economia/divida-publica-pode-chegar-a-1097-do-pib-em-2037-diz-ifi/",
-"sub": "Instituição projeta alta do endividamento de 26,9 pontos percentuais em 11 anos, apesar da melhora no resultado primário",
-"hora": "18/12 11:30",
-"p": 1797604235,
-"outros": [
-{
-"f": "G1",
-"t": "Ajuste gradual das contas públicas não seria suficiente para conter alta na dívida, estima órgão do Senado Federal",
-"l": "https://g1.globo.com/economia/noticia/2026/12/18/ajuste-gradual-das-contas-publicas-nao-seria-suficiente-para-conter-alta-na-divida-estima-orgao-do-senado-federal.ghtml"
-},
-{
-"f": "Valor",
-"t": "Medidas de ajuste aprovadas em 2026 são insuficientes para estabilizar dívida pública, diz IFI",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/18/medidas-de-ajuste-aprovadas-em-2026-sao-insuficientes-para-estabilizar-divida-publica-diz-ifi.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Órgão ligado ao Senado prevê dívida de 109,7% do PIB em 2037 e cobra ajuste",
-"l": "https://www.metropoles.com/brasil/orgao-ligado-ao-senado-preve-divida-de-1097-do-pib-em-2037-e-cobra-ajuste"
-},
-{
-"f": "Estadão",
-"t": "Pacote fiscal melhora primário em R$ 22 bi em 2027, mas dívida vai a 110% do PIB em 2037, diz IFI",
-"l": "https://www.estadao.com.br/economia/ifi-pacote-fiscal-melhora-primario-divida-pib/"
-},
-{
-"f": "Veja",
-"t": "IFI vê efeito limitado de medidas fiscais e projeta dívida pública em 109% do PIB em 2037",
-"l": "https://veja.abril.com.br/economia/ifi-ve-efeito-limitado-de-medidas-fiscais-e-projeta-divida-publica-em-109-do-pib-em-2037/"
-}
-]
 }
 ]
 }
