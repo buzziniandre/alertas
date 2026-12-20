@@ -1,5 +1,5 @@
 {
-"atualizado": "19/12 21:57",
+"atualizado": "19/12 22:37",
 "alertas": [
 {
 "id": 1553,
@@ -2361,28 +2361,6 @@
 "f": "O Globo",
 "t": "Mudanças no Orçamento mostram que o Congresso não entendeu o que o Brasil quer e precisa",
 "l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/mudancas-no-orcamento-mostram-que-o-congresso-nao-entendeu-o-que-o-brasil-quer-e-precisa.ghtml"
-}
-]
-},
-{
-"id": 1424,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "LDO: Congresso blinda fundo partidário, garante emendas para derrotados e flexibiliza ajuste fiscal",
-"link": "https://www.estadao.com.br/economia/ldo-congresso-blinda-fundo-partidario-garante-emendas-para-derrotados-e-flexibiliza-ajuste-fiscal/",
-"sub": "Congresso flexibiliza gatilhos do ajuste fiscal na LDO, aumentando risco de descontrole das contas públicas em 2027.",
-"hora": "17/12 22:35",
-"p": 1797557725,
-"outros": [
-{
-"f": "G1",
-"t": "Congresso aprova LDO de 2027 com proteção a agências reguladoras e sistema para acompanhar emendas",
-"l": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-aprova-ldo-de-2027-com-protecao-a-agencias-reguladoras-e-sistema-para-acompanhar-emendas.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Congresso aprova LDO e define regras para cortes de emendas parlamentares",
-"l": "https://www.cnnbrasil.com.br/politica/congresso-aprova-ldo-e-define-regras-para-cortes-de-emendas-parlamentares/"
 }
 ]
 }
