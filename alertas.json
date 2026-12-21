@@ -1,6 +1,28 @@
 {
-"atualizado": "21/12 12:44",
+"atualizado": "21/12 12:57",
 "alertas": [
+{
+"id": 1615,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Gilmar vota para vetar ministros do STF de suspender decisões de colegas e para limitar decisões monocráticas",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/21/gilmar-vota-para-vetar-ministros-dos-supremo-de-derrubar-decisoes-de-colegas.ghtml",
+"sub": "Manchete atualizada (antes: “Gilmar vota para vetar ministros dos Supremo de derrubar decisões de colegas”). O ministro do Supremo Tribunal Federal (STF) Gilmar Mendes votou nesta segunda-feira para proibir ministros da Corte de derrubarem decisões de colegas. No texto, Gilmar também defendeu a limi",
+"hora": "21/12 12:57",
+"p": 1797868670,
+"outros": []
+},
+{
+"id": 1614,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "STF pode julgar ainda nesta semana acordo para adiar em dois meses reforma tributária",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/21/stf-pode-julgar-ainda-nesta-semana-acordo-para-adiar-em-dois-meses-reforma-tributria.ghtml",
+"sub": "O Supremo Tribunal Federal (STF) pode decidir ainda nesta semana se homologa ou não o acordo apresentado pela União com confederações empresariais para adiar em dois meses o início do período de testes da reforma tributária sobre consumo. A proposta foi apresentada ao relator, ministro Dias Toffoli,",
+"hora": "21/12 12:52",
+"p": 1797868334,
+"outros": []
+},
 {
 "id": 1613,
 "nota": 7,
@@ -34,14 +56,14 @@
 "p": 1797867283,
 "outros": [
 {
-"f": "O Globo",
-"t": "Gilmar vota para vetar ministros dos Supremo de derrubar decisões de colegas",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/21/gilmar-vota-para-vetar-ministros-dos-supremo-de-derrubar-decisoes-de-colegas.ghtml"
-},
-{
 "f": "CNN Brasil",
 "t": "Gilmar vota para impedir ministros do STF de derrubar decisões de colegas",
 "l": "https://www.cnnbrasil.com.br/politica/gilmar-vota-para-impedir-ministros-do-stf-de-derrubar-decisoes-de-colegas/"
+},
+{
+"f": "SBT News",
+"t": "Após caso Dallagnol, Gilmar vota para limitar decisões individuais no STF",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/apos-caso-dallagnol-gilmar-vota-para-limitar-decisoes-individuais-no-stf"
 }
 ]
 },
@@ -144,11 +166,6 @@
 "p": 1797858481,
 "outros": [
 {
-"f": "Estadão",
-"t": "Fachin convoca sessão extraordinária virtual pra decidir sobre guerra de liminares no STF",
-"l": "https://www.estadao.com.br/politica/fachin-convoca-sessao-extraordinaria-virtual-pra-decidir-sobre-guerra-de-liminares-no-stf/"
-},
-{
 "f": "UOL",
 "t": "Fachin convoca sessão extraordinária virtual pra decidir sobre guerra de liminares no STF",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/21/fachin-convoca-sessao-extraordinaria-virtual-pra-decidir-sobre-guerra-de-liminares-no-stf.htm"
@@ -157,6 +174,11 @@
 "f": "Metrópoles",
 "t": "Gilmar vota para proibir ministros do STF de derrubarem decisões de colegas",
 "l": "https://www.metropoles.com/colunas/manoela-alcantara/gilmar-ministros-stf-derrubarem-decisoes"
+},
+{
+"f": "Estadão",
+"t": "Fachin convoca sessão extraordinária virtual pra decidir sobre guerra de liminares no STF",
+"l": "https://www.estadao.com.br/politica/fachin-convoca-sessao-extraordinaria-virtual-pra-decidir-sobre-guerra-de-liminares-no-stf/"
 }
 ]
 },
@@ -229,6 +251,11 @@
 "f": "Veja",
 "t": "Lula, o BRB e os tribunais",
 "l": "https://veja.abril.com.br/economia/lula-o-brb-e-os-tribunais/"
+},
+{
+"f": "Metrópoles",
+"t": "Deputados votarão, em 23/12, criação de empresa prevista em acordo do BRB",
+"l": "https://www.metropoles.com/colunas/grande-angular/deputados-votarao-em-23-12-criacao-de-empresa-prevista-em-acordo-do-brb"
 }
 ]
 },
