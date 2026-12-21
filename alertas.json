@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 17:06",
+"atualizado": "21/12 17:35",
 "alertas": [
+{
+"id": 1653,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Projeto de estatal para absorver dívidas do BRB deve ser votado pela Câmara nesta quarta (23)",
+"link": "https://cbn.globo.com/brasilia/noticia/2026/12/21/projeto-de-estatal-para-absorver-dividas-do-brb-deve-ser-votado-pela-camara-nesta-quarta-23.ghtml",
+"sub": "Após a homologação pelo Supremo Tribunal Federal do acordo firmado entre a União e o Governo do Distrito Federal para viabilizar uma solução para a crise do Banco de Brasília, a Câmara Legislativa deve votar na próxima quarta-feira (23), em sessão extraordinária, o projeto de lei que cria uma nova e",
+"hora": "21/12 17:24",
+"p": 1797884641,
+"outros": []
+},
 {
 "id": 1652,
 "nota": 7,
