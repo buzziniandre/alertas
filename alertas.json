@@ -1,5 +1,5 @@
 {
-"atualizado": "21/12 05:09",
+"atualizado": "21/12 05:42",
 "alertas": [
 {
 "id": 1590,
@@ -7,9 +7,9 @@
 "fonte": "Valor (impresso)",
 "titulo": "Lula escolhe Audo Faleiro para o Itamaraty",
 "link": "https://valor.globo.com/impresso/noticia/2026/12/21/lula-escolhe-audo-faleiro-para-o-itamaraty.ghtml",
-"sub": "Lula confirma Audo Faleiro no Itamaraty, definindo peça importante da equipe do novo governo.",
-"hora": "21/12 05:07",
-"p": 1797840450,
+"sub": "O presidente Luiz Inácio Lula da Silva confirmou mais nomes para a equipe de ministros. Audo Faleiro, braço direito de Celso Amorim, comandará a pasta de Relações Exteriores, no lugar de Mauro Vieira. Esther Dweck continuará à frente da Gestão e Inovação, bem como Margareth Menezes na Cultura e Luiz",
+"hora": "21/12 05:00",
+"p": 1797840000,
 "outros": [
 {
 "f": "Valor (impresso)",
@@ -29,9 +29,9 @@
 "fonte": "Valor (impresso)",
 "titulo": "Adiamento da reforma tributária terá efeito fiscal de cerca de R$ 10 bi",
 "link": "https://valor.globo.com/impresso/noticia/2026/12/21/adiamento-da-reforma-tributaria-tera-efeito-fiscal-de-cerca-de-r-10-bi.ghtml",
-"sub": "Efeito fiscal de R$ 10 bi com adiamento da reforma tributária mexe com expectativas fiscais.",
-"hora": "21/12 05:07",
-"p": 1797840450,
+"sub": "O adiamento da implementação da reforma tributária deve ter impacto fiscal líquido em torno de R$ 10 bilhões para a União, podendo ser pouco inferior a esse valor, segundo a equipe econômica. Como o superávit previsto para 2027 ultrapassa em R$ 35,3 bilhões o centro da meta fiscal, de 0,5% do PIB, a",
+"hora": "21/12 05:00",
+"p": 1797840000,
 "outros": []
 },
 {
@@ -40,9 +40,9 @@
 "fonte": "Valor (impresso)",
 "titulo": "Justiça Federal adia por 90 dias pagamento da CBS",
 "link": "https://valor.globo.com/legislacao/noticia/2026/12/21/justica-federal-adia-por-90-dias-pagamento-da-cbs.ghtml",
-"sub": "Justiça Federal adia por 90 dias o pagamento da CBS, afetando fluxo de arrecadação e expectativa fiscal.",
-"hora": "21/12 05:07",
-"p": 1797840450,
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "21/12 05:00",
+"p": 1797840000,
 "outros": []
 },
 {
@@ -1210,17 +1210,6 @@
 "l": "https://www.estadao.com.br/economia/bruno-moretti-defende-superavit-fiscal-e-rebate-previsoes-do-ifi/"
 }
 ]
-},
-{
-"id": 1528,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Tarifa sobre jatos da Embraer pode encarecer voos nos EUA",
-"link": "https://www.poder360.com.br/poder-internacional/tarifa-sobre-jatos-da-embraer-pode-encarecer-voos-nos-eua/",
-"sub": "Proposta de Trump de taxar em 10% aeronaves brasileiras pode elevar custos de companhias aéreas sem beneficiar fabricantes norte-americanos",
-"hora": "19/12 05:40",
-"p": 1797669611,
-"outros": []
 }
 ]
 }
