@@ -1,5 +1,5 @@
 {
-"atualizado": "21/12 16:14",
+"atualizado": "21/12 16:17",
 "alertas": [
 {
 "id": 1646,
@@ -1706,33 +1706,6 @@
 "hora": "19/12 16:30",
 "p": 1797708600,
 "outros": []
-},
-{
-"id": 1545,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Governo fecha acordo para adiar por 2 meses nova etapa da reforma tributária",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-vai-pedir-ao-stf-adiamento-por-2-meses-de-nova-etapa-da-reforma-tributaria.shtml",
-"sub": "Manchete atualizada (antes: “Governo vai pedir ao STF adiamento por 2 meses de nova etapa da reforma tributária”). O Ministério da Fazenda fechou uma proposta para adiar o início da reforma tributária por dois meses, apurou a Folha com um integrante do governo que trabalha na construção do texto. O ",
-"hora": "19/12 16:16",
-"p": 1797707763,
-"outros": [
-{
-"f": "Poder360",
-"t": "Confederações elogiam governo por propor adiar reforma tributária",
-"l": "https://www.poder360.com.br/poder-economia/confederacoes-elogiam-governo-por-propor-adiar-reforma-tributaria/"
-},
-{
-"f": "CNN Brasil",
-"t": "CNI, CNC, CNA e CNT dizem que adiamento da tributária contribui para transição mais segura",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cni-cnc-cna-e-cnt-dizem-que-adiamento-da-tributaria-contribui-para-transicao-mais-segura/"
-},
-{
-"f": "CNN Brasil",
-"t": "Adiamento da reforma tributária vai ajudar a organizar transição, diz tributarista",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-vai-ajudar-a-organizar-transicao-diz-tributarista/"
-}
-]
 }
 ]
 }
