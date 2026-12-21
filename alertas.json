@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 13:44",
+"atualizado": "21/12 13:49",
 "alertas": [
+{
+"id": 1619,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Reforma tributária: Toffoli analisa acordo e pode levar a plenário virtual",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/toffoli-analisa-acordo-da-tributaria-e-pode-levar-a-plenario-virtual.ghtm",
+"sub": "O ministro Dias Toffoli, relator no STF (Supremo Tribunal Federal) das discussões sobre a reforma tributária, está analisando o pedido de homologação do acordo costurado entre o governo e setores econômicos para adiar o início da cobrança de CBS e IBS para 1º de março de 2027.",
+"hora": "21/12 13:45",
+"p": 1797871526,
+"outros": []
+},
 {
 "id": 1618,
 "nota": 7,
