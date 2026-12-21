@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 17:35",
+"atualizado": "21/12 17:50",
 "alertas": [
+{
+"id": 1654,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Bancada do PT pede dados ao TJ e líder diz que votará contra acordo do BRB",
+"link": "https://www.metropoles.com/colunas/grande-angular/bancada-do-pt-pede-dados-ao-tj-e-lider-diz-que-votara-contra-acordo-do-brb",
+"sub": "O acordo prevê que depósitos judiciais serão enviados para a empresa pública, que terá um Fundo de Reserva Extraordinário para quitá-lo",
+"hora": "21/12 17:48",
+"p": 1797886122,
+"outros": []
+},
 {
 "id": 1653,
 "nota": 7,
@@ -59,6 +70,11 @@
 "f": "UOL",
 "t": "Sem ministério nem mandato, José Guimarães assumirá secretaria no Ceará",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/sem-ministerio-e-mandato-guimaraes-assumira-secretaria-no-ceara.ghtm"
+},
+{
+"f": "CNN Brasil",
+"t": "De saída da SRI, José Guimarães assumirá secretaria no governo do Ceará em 2027",
+"l": "https://www.cnnbrasil.com.br/politica/de-saida-da-sri-jose-guimaraes-assumira-secretaria-no-governo-do-ceara-em-2027/"
 }
 ]
 },
@@ -115,7 +131,13 @@
 "sub": "Cotado para assumir o Ministério da Educação no quarto mandato do presidente Luiz Inácio Lula da Silva (PT), o governador do Piauí, Rafael Fonteles (PT), lidera o ranking anual de aprovação dos governadores brasileiros elaborado pela AtlasIntel e divulgado nesta segunda-feira, 21. O petista é aprova",
 "hora": "21/12 15:46",
 "p": 1797878760,
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Apenas 12 dos 27 governadores são aprovados pela população; Fonteles fica em 1º lugar em ranking",
+"l": "https://www.estadao.com.br/politica/apenas-12-dos-27-governadores-sao-aprovados-pela-populacao-segundo-a-atlasintel-nprp/"
+}
+]
 },
 {
 "id": 1643,
@@ -246,6 +268,11 @@
 "f": "O Globo",
 "t": "A atuação de Trabuco no adiamento da reforma tributária e seus significados",
 "l": "https://oglobo.globo.com/economia/fabio-graner/noticia/2026/12/21/a-atuacao-de-trabuco-no-adiamento-da-reforma-tributaria-e-seus-significados.ghtml"
+},
+{
+"f": "UOL",
+"t": "Adiamento da Reforma Tributária empurra cobrança de três novos impostos para março de 2027",
+"l": "https://tnonline.uol.com.br/noticias/cotidiano/adiamento-da-reforma-tributaria-empurra-cobranca-de-tres-novos-impostos-para-marco-de-2027-1184133"
 }
 ]
 },
