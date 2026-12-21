@@ -1,6 +1,33 @@
 {
-"atualizado": "21/12 19:42",
+"atualizado": "21/12 19:59",
 "alertas": [
+{
+"id": 1657,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "STF tem 3 a 0 para manter adiamento de tributos da Reforma Tributária",
+"link": "https://www.metropoles.com/colunas/manoela-alcantara/stf-reforma-tributaria-julgamento-virtual",
+"sub": "Manchete atualizada (antes: “Fux acompanha Toffoli para adiar cobrança de tributos da Reforma Tributária”). Mendonça e Fux acompanharam o voto de Dias Toffoli. Julgamento virtual será encerrado às 18h desta terça-feira (22/12)",
+"hora": "21/12 19:59",
+"p": 1797893993,
+"outros": [
+{
+"f": "Valor",
+"t": "Toffoli e Fux votam para validar acordo que adia implementação da reforma tributária",
+"l": "https://valor.globo.com/legislacao/noticia/2026/12/21/toffoli-e-fux-votam-para-validar-acordo-que-adia-implementacao-da-reforma-tributaria.ghtml"
+},
+{
+"f": "Veja",
+"t": "Fux acompanha Toffoli, e STF tem dois votos a favor de adiamento da reforma tributária",
+"l": "https://veja.abril.com.br/brasil/stf-adiamento-reforma-tributaria/"
+},
+{
+"f": "Estadão",
+"t": "Fux acompanha Toffoli e endossa acordo que adia reforma tributária para 1º de março de 2027",
+"l": "https://www.estadao.com.br/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027/"
+}
+]
+},
 {
 "id": 1659,
 "nota": 7,
@@ -22,33 +49,6 @@
 "hora": "21/12 18:54",
 "p": 1797890045,
 "outros": []
-},
-{
-"id": 1657,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Fux acompanha Toffoli para adiar cobrança de tributos da Reforma Tributária",
-"link": "https://www.metropoles.com/colunas/manoela-alcantara/stf-reforma-tributaria-julgamento-virtual",
-"sub": "Manchete atualizada (antes: “STF tem 2 a 0 para manter adiamento de tributos da Reforma Tributária”). Fux acompanhou Toffoli, que adiou de janeiro para março de 2027 a cobrança dos novos tributos. Julgamento termina nesta terça-feira",
-"hora": "21/12 18:40",
-"p": 1797889228,
-"outros": [
-{
-"f": "Valor",
-"t": "Toffoli e Fux votam para validar acordo que adia implementação da reforma tributária",
-"l": "https://valor.globo.com/legislacao/noticia/2026/12/21/toffoli-e-fux-votam-para-validar-acordo-que-adia-implementacao-da-reforma-tributaria.ghtml"
-},
-{
-"f": "Veja",
-"t": "Fux acompanha Toffoli, e STF tem dois votos a favor de adiamento da reforma tributária",
-"l": "https://veja.abril.com.br/brasil/stf-adiamento-reforma-tributaria/"
-},
-{
-"f": "Estadão",
-"t": "Fux acompanha Toffoli e endossa acordo que adia reforma tributária para 1º de março de 2027",
-"l": "https://www.estadao.com.br/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027/"
-}
-]
 },
 {
 "id": 1656,
