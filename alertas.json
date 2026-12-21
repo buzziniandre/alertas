@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 21:27",
+"atualizado": "20/12 21:43",
 "alertas": [
 {
 "id": 1582,
@@ -1148,73 +1148,6 @@
 "hora": "18/12 23:00",
 "p": 1797645600,
 "outros": []
-},
-{
-"id": 1521,
-"nota": 7,
-"fonte": "G1",
-"titulo": "'É quase um assalto', diz Lula sobre o valor de emendas parlamentares do Orçamento de 2027",
-"link": "https://g1.globo.com/politica/noticia/2026/12/18/essa-pode-ser-a-primeira-briga-nossa-no-primeiro-mandato-diz-lula-sobre-o-valor-de-emendas-parlamentares-do-orcamento-de-2027.ghtml",
-"sub": "Manchete atualizada (antes: “'Essa pode ser a primeira briga nossa no primeiro mandato', diz Lula sobre o valor de emendas parlamentares do Orçamento de 2027”). Lula e parlamentares que eram do PSOL e se filiaram ao PT em evento no ABC Paulista João de Mari/g1 O presidente Luiz Inácio Lula da Silva ",
-"hora": "18/12 21:45",
-"p": 1797641134,
-"outros": [
-{
-"f": "Folha",
-"t": "Lula associa emendas a 'assalto' e diz que Boulos e Erika Hilton chegam ao PT em 'primeira classe'",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-associa-emendas-a-assalto-e-diz-que-boulos-e-erika-hilton-chegam-ao-pt-em-primeira-classe.shtml"
-},
-{
-"f": "CBN",
-"t": "Lula diz que R$ 68 bilhões em emendas são “quase um assalto”",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/18/lula-diz-que-r-68-bilhoes-em-emendas-sao-quase-um-assalto.ghtml"
-},
-{
-"f": "UOL",
-"t": "Lula critica R$ 68 bi em emendas do Congresso: 'Um assalto'",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/lula-critica-r-68-bi-em-emendas-do-congresso-um-assalto.ghtm"
-},
-{
-"f": "Estadão",
-"t": "Lula diz que aumento de emendas é ‘quase um assalto’ e que essa será a ‘primeira briga’ do governo",
-"l": "https://www.estadao.com.br/politica/lula-diz-que-aumento-de-emendas-e-quase-um-assalto-e-que-essa-sera-a-primeira-briga-do-governo/"
-},
-{
-"f": "UOL",
-"t": "Lula: Emendas podem ser a nossa primeira briga no novo mandato",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/18/lula-emendas-podem-ser-a-nossa-primeira-briga-no-novo-mandato.htm"
-},
-{
-"f": "Veja",
-"t": "A reação de Lula ao valor recorde para emendas parlamentares em 2027",
-"l": "https://veja.abril.com.br/politica/a-reacao-de-lula-ao-valor-recorde-para-emendas-parlamentares-em-2027/"
-},
-{
-"f": "Folha",
-"t": "Leitores criticam recorde de emendas e aumento salarial no Congresso",
-"l": "https://www1.folha.uol.com.br/paineldoleitor/2026/12/leitores-criticam-recorde-de-emendas-e-aumento-salarial-no-congresso.shtml"
-},
-{
-"f": "Metrópoles",
-"t": "Lula diz que R$ 68,7 bilhões em emendas parlamentares é “quase um assalto”",
-"l": "https://www.metropoles.com/sao-paulo/lula-diz-que-r-687-bilhoes-em-emendas-parlamentares-e-quase-um-assalto"
-},
-{
-"f": "CBN",
-"t": "Lula critica liberação de R$ 68 bi em emendas parlamentares: 'quase um assalto'",
-"l": "https://cbn.globo.com/brasil/noticia/2026/12/19/lula-critica-liberacao-de-r-68-bi-em-emendas-parlamentares-quase-um-assalto.ghtml"
-},
-{
-"f": "Poder360",
-"t": "R$ 68,7 bilhões de emendas é quase um assalto, diz Lula",
-"l": "https://www.poder360.com.br/poder-governo/r-687-bilhoes-de-emendas-e-quase-um-assalto-diz-lula/"
-},
-{
-"f": "O Globo",
-"t": "Lula critica os R$ 68 milhões de emendas previstos no Orçamento de 2027: 'É quase um assalto'",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/19/lula-critica-os-r-68-milhoes-de-emendas-previstos-no-orcamento-de-2027-e-quase-um-assalto.ghtml"
-}
-]
 },
 {
 "id": 1522,
