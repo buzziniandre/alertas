@@ -1,6 +1,50 @@
 {
-"atualizado": "21/12 04:25",
+"atualizado": "21/12 05:07",
 "alertas": [
+{
+"id": 1590,
+"nota": 7,
+"fonte": "Valor (impresso)",
+"titulo": "Lula escolhe Audo Faleiro para o Itamaraty",
+"link": "https://valor.globo.com/impresso/noticia/2026/12/21/lula-escolhe-audo-faleiro-para-o-itamaraty.ghtml",
+"sub": "Lula confirma Audo Faleiro no Itamaraty, definindo peça importante da equipe do novo governo.",
+"hora": "21/12 05:07",
+"p": 1797840450,
+"outros": [
+{
+"f": "Valor (impresso)",
+"t": "Lula troca comando do Itamaraty e confirma mais ministros",
+"l": "https://valor.globo.com/politica/noticia/2026/12/21/lula-troca-comando-do-itamaraty-e-confirma-mais-ministros.ghtml"
+},
+{
+"f": "Valor (impresso)",
+"t": "Audo Faleiro substitui Mauro Vieira",
+"l": "https://valor.globo.com/politica/noticia/2026/12/21/audo-faleiro-substitui-mauro-vieira.ghtml"
+}
+]
+},
+{
+"id": 1591,
+"nota": 7,
+"fonte": "Valor (impresso)",
+"titulo": "Adiamento da reforma tributária terá efeito fiscal de cerca de R$ 10 bi",
+"link": "https://valor.globo.com/impresso/noticia/2026/12/21/adiamento-da-reforma-tributaria-tera-efeito-fiscal-de-cerca-de-r-10-bi.ghtml",
+"sub": "Efeito fiscal de R$ 10 bi com adiamento da reforma tributária mexe com expectativas fiscais.",
+"hora": "21/12 05:07",
+"p": 1797840450,
+"outros": []
+},
+{
+"id": 1592,
+"nota": 7,
+"fonte": "Valor (impresso)",
+"titulo": "Justiça Federal adia por 90 dias pagamento da CBS",
+"link": "https://valor.globo.com/legislacao/noticia/2026/12/21/justica-federal-adia-por-90-dias-pagamento-da-cbs.ghtml",
+"sub": "Justiça Federal adia por 90 dias o pagamento da CBS, afetando fluxo de arrecadação e expectativa fiscal.",
+"hora": "21/12 05:07",
+"p": 1797840450,
+"outros": []
+},
 {
 "id": 1589,
 "nota": 7,
