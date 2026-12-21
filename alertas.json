@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 15:40",
+"atualizado": "21/12 15:54",
 "alertas": [
+{
+"id": 1644,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Cotado para MEC, Fonteles lidera ranking governadores, com 72,6% de aprovação, aponta pesquisa",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/21/cotado-para-mec-fonteles-lidera-ranking-governadores-com-726-de-aprovacao-aponta-pesquisa.htm",
+"sub": "Cotado para assumir o Ministério da Educação no quarto mandato do presidente Luiz Inácio Lula da Silva (PT), o governador do Piauí, Rafael Fonteles (PT), lidera o ranking anual de aprovação dos governadores brasileiros elaborado pela AtlasIntel e divulgado nesta segunda-feira, 21. O petista é aprova",
+"hora": "21/12 15:46",
+"p": 1797878760,
+"outros": []
+},
 {
 "id": 1643,
 "nota": 7,
@@ -115,6 +126,11 @@
 "f": "Estadão",
 "t": "Toffoli homologa acordo que adia reforma tributária para 1º de março de 2027",
 "l": "https://www.estadao.com.br/economia/toffoli-homologa-acordo-que-adia-reforma-tributaria/"
+},
+{
+"f": "UOL",
+"t": "Toffoli homologa acordo para adiar entrada em vigor da reforma tributária para março",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/21/toffoli-homologa-acordo-para-adiar-entrada-em-vigor-da-reforma-tributaria-para-marco.htm"
 }
 ]
 },
