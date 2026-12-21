@@ -1,5 +1,5 @@
 {
-"atualizado": "21/12 00:10",
+"atualizado": "21/12 02:56",
 "alertas": [
 {
 "id": 1586,
@@ -137,7 +137,13 @@
 "sub": "Nome de Audo Faleiro foi confirmado por Lula para substituir Mauro Vieira no Ministério das Relações Exteriores a partir de janeiro",
 "hora": "20/12 17:25",
 "p": 1797798309,
-"outros": []
+"outros": [
+{
+"f": "PlatôBR",
+"t": "Escolha de Audo Faleiro para Itamaraty sinaliza disposição para embate crítico com Trump",
+"l": "https://platobr.com.br/escolha-de-audo-faleiro-para-itamaraty-sinaliza-disposicao-para-embate-critico-com-trump"
+}
+]
 },
 {
 "id": 1575,
@@ -1148,23 +1154,6 @@
 "hora": "19/12 05:09",
 "p": 1797667753,
 "outros": []
-},
-{
-"id": 1526,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Lula deve manter Messias na AGU e avalia advogados para Controladoria-Geral da União",
-"link": "https://valor.globo.com/politica/noticia/2026/12/19/lula-deve-manter-messias-na-agu-e-avalia-advogados-para-controladoria-geral-da-unio.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) deve manter Jorge Messias à frente da Advocacia-Geral da União (AGU) no seu próximo mandato. Além de contar com o ministro de confiança na equipe, a permanência de Messias na função permitirá que ele busque rearticular uma candidatura caso Lula venha a ins",
-"hora": "19/12 02:50",
-"p": 1797659411,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Com \"99%\" do ministério pronto, Lula ainda precisa resolver indefinições",
-"l": "https://www.metropoles.com/brasil/com-99-do-ministerio-pronto-lula-ainda-precisa-resolver-indefinicoes"
-}
-]
 }
 ]
 }
