@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 13:06",
+"atualizado": "21/12 13:42",
 "alertas": [
+{
+"id": 1617,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Governo vê impacto de até R$ 16,9 bi com adiamento da reforma",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/governo-ve-impacto-de-ate-r-16-9-bi-com-adiamento-da-reforma",
+"sub": "Acordo encaminhado ao STF prevê redução nos repasses a dois fundos para mitigar os efeitos do adiamento sobre as contas públicas",
+"hora": "21/12 13:35",
+"p": 1797870915,
+"outros": []
+},
 {
 "id": 1616,
 "nota": 7,
@@ -31,6 +42,21 @@
 "f": "Valor",
 "t": "STF: Gilmar Mendes vota para proibir que ministros derrubem liminares de colegas",
 "l": "https://valor.globo.com/politica/noticia/2026/12/21/stf-gilmar-mendes-vota-para-proibir-que-ministros-derrubem-liminares-de-colegas.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Gilmar vê risco de “autofagia” no STF e critica Fux em voto",
+"l": "https://www.poder360.com.br/poder-justica/gilmar-ve-risco-de-autofagia-no-stf-e-critica-fux-em-voto/"
+},
+{
+"f": "CBN",
+"t": "Gilmar Mendes vota para proibir que ministros do STF derrubem decisões de colegas",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/21/gilmar-mendes-vota-para-proibir-que-ministros-do-stf-derrubem-decisoes-de-colegas.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Leia a íntegra do voto de Gilmar para frear “guerra de liminares” no STF",
+"l": "https://www.poder360.com.br/poder-integras/leia-a-integra-do-voto-de-gilmar-para-frear-guerra-de-liminares-no-stf/"
 }
 ]
 },
@@ -54,7 +80,18 @@
 "sub": "Julgamento de proposta ocorre após 'guerra de decisões' entre Flávio Dino e Luiz Fux no caso de Deltan Dallagnol",
 "hora": "21/12 12:42",
 "p": 1797867733,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "STF: Gilmar vota por proibir ministros de cassar decisões uns dos outros",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/stf-gilmar-vota-por-proibir-ministros-de-cassar-decisoes-uns-dos-outros.htm"
+},
+{
+"f": "Metrópoles",
+"t": "Gilmar critica Fux e diz que decisões contra colegas “desagregam a Corte”",
+"l": "https://www.metropoles.com/colunas/manoela-alcantara/gilmar-critica-fux-e-diz-que-decisoes-contra-colegas-desagregam-a-corte"
+}
+]
 },
 {
 "id": 1612,
@@ -86,6 +123,16 @@
 "f": "SBT News",
 "t": "Após caso Dallagnol, Gilmar vota para limitar decisões individuais no STF",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/apos-caso-dallagnol-gilmar-vota-para-limitar-decisoes-individuais-no-stf"
+},
+{
+"f": "Veja",
+"t": "Fachin convoca ministros, um a um, para votar derrubada de liminares",
+"l": "https://veja.abril.com.br/politica/fachin-convoca-ministros-um-a-um-para-votar-derrubada-de-liminares/"
+},
+{
+"f": "Folha",
+"t": "STF começa julgamento e Gilmar vota para vedar decisões de ministro contra ordens de colegas",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/fachin-convoca-sessao-extraordinaria-para-decidir-se-ministro-pode-anular-decisao-de-colega.shtml"
 }
 ]
 },
@@ -153,7 +200,13 @@
 "sub": "O ministro Dias Toffoli já está analisando o acordo firmado entre o governo federal e as confederações nacionais que adia de 1º de janeiro para 1º de março o início da implementação da Reforma Tributária. No sábado, o Comitê Gestor do IBS, em conjunto com o Ministério da Fazenda e a Advocacia-Geral",
 "hora": "21/12 11:10",
 "p": 1797862209,
-"outros": []
+"outros": [
+{
+"f": "G1",
+"t": "Dólar e Ibovespa sobem com possível adiamento da reforma tributária no radar",
+"l": "https://g1.globo.com/economia/noticia/2026/12/21/dolar-ibovespa.ghtml"
+}
+]
 },
 {
 "id": 1603,
@@ -208,13 +261,7 @@
 "sub": "Manchete atualizada (antes: “Fachin marca sessão para analisar decisões monocráticas”). O presidente do STF (Supremo Tribunal Federal), Edson Fachin, convocou uma sessão virtual extraordinária do plenário para analisar limites de decisões monocráticas da Corte. O julgamento virtual começa às 12h des",
 "hora": "21/12 09:55",
 "p": 1797857706,
-"outros": [
-{
-"f": "Folha",
-"t": "Fachin convoca sessão extraordinária para decidir se ministro pode anular decisão de colega",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/fachin-convoca-sessao-extraordinaria-para-decidir-se-ministro-pode-anular-decisao-de-colega.shtml"
-}
-]
+"outros": []
 },
 {
 "id": 1599,
@@ -368,7 +415,13 @@
 "sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
 "hora": "21/12 05:00",
 "p": 1797840000,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Justiça de SP suspende cobrança da CBS por 90 dias para confecção",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/21/justica-de-sp-suspende-cobranca-da-cbs-por-90-dias-para-confeccao.ghtm"
+}
+]
 },
 {
 "id": 1589,
