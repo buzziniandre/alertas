@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 06:37",
+"atualizado": "21/12 07:05",
 "alertas": [
+{
+"id": 1595,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Reforma Tributária: Adiamento pode ter impacto fiscal de até R$11,3 bi, segundo governo",
+"link": "https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml",
+"sub": "Prédio do STF, em Brasília Fabio Rodrigues Pozzebom/Agência Brasil O adiamento por dois meses do início da Reforma Tributária pode ter um impacto fiscal de até R$ 11,3 bilhões, segundo estimativas que constam de uma proposta de acordo apresentada ao Supremo Tribunal Federal (STF). No último sábado (",
+"hora": "21/12 07:00",
+"p": 1797847200,
+"outros": []
+},
 {
 "id": 1594,
 "nota": 7,
