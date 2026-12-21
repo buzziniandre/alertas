@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 14:11",
+"atualizado": "21/12 14:16",
 "alertas": [
+{
+"id": 1608,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Os recados de Gilmar Mendes no julgamento sobre os limites para decisões monocráticas de ministros do STF",
+"link": "https://www.cnnbrasil.com.br/politica/os-recados-de-gilmar-mendes-no-julgamento-sobre-os-limites-para-decisoes-monocraticas-de-ministros-do-stf/",
+"sub": "Gilmar vota para restringir decisões conflitantes no STF, avançando em pauta de previsibilidade fiscal.",
+"hora": "21/12 14:16",
+"p": 1797873368,
+"outros": []
+},
 {
 "id": 1624,
 "nota": 7,
