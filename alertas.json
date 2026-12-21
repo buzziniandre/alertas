@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 18:56",
+"atualizado": "21/12 19:07",
 "alertas": [
+{
+"id": 1659,
+"nota": 7,
+"fonte": "PlatôBR",
+"titulo": "Com três ministérios, MDB assume núcleo estratégico no Lula 4",
+"link": "https://platobr.com.br/com-tres-ministerios-mdb-assume-nucleo-estrategico-no-lula-4",
+"sub": "O MDB terá no quarto mandato de Lula uma influência política que vai além do número de ministérios. O presidente acertou com a cúpula da legenda a indicação do deputado federal Isnaldo Bulhões (AL) para a Secretaria de Relações Institucionais (SRI) e do senador Marcelo Castro (PI) para a liderança d",
+"hora": "21/12 19:06",
+"p": 1797890760,
+"outros": []
+},
 {
 "id": 1658,
 "nota": 7,
@@ -349,6 +360,16 @@
 "f": "UOL",
 "t": "Adiamento da Reforma Tributária empurra cobrança de três novos impostos para março de 2027",
 "l": "https://tnonline.uol.com.br/noticias/cotidiano/adiamento-da-reforma-tributaria-empurra-cobranca-de-tres-novos-impostos-para-marco-de-2027-1184133"
+},
+{
+"f": "Poder360",
+"t": "Saiba o que muda com o adiamento da reforma tributária",
+"l": "https://www.poder360.com.br/poder-economia/saiba-o-que-muda-com-o-adiamento-da-reforma-tributaria/"
+},
+{
+"f": "Metrópoles",
+"t": "Com 2 a 0 no STF, veja o que muda para o contribuinte com adiamento da Reforma Tributária",
+"l": "https://www.metropoles.com/brasil/impostos-reforma-tributaria"
 }
 ]
 },
@@ -607,13 +628,7 @@
 "sub": "Acordo encaminhado ao STF prevê redução nos repasses a dois fundos para mitigar os efeitos do adiamento sobre as contas públicas",
 "hora": "21/12 13:35",
 "p": 1797870915,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Quais impostos serão impactados com o adiamento da Reforma Tributária",
-"l": "https://www.metropoles.com/brasil/impostos-reforma-tributaria"
-}
-]
+"outros": []
 },
 {
 "id": 1616,
