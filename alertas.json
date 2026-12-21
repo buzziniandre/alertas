@@ -1,6 +1,28 @@
 {
-"atualizado": "21/12 16:32",
+"atualizado": "21/12 16:34",
 "alertas": [
+{
+"id": 1649,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Sem ministério e mandato em 2027, Guimarães assumirá secretaria no Ceará",
+"link": "https://www.metropoles.com/brasil/sem-ministerio-e-mandato-em-2027-guimaraes-assumira-secretaria-no-ceara",
+"sub": "Petista abriu mão de disputar as eleições de outubro para assumir a articulação política de Lula, que ficará com o MDB no próximo ano",
+"hora": "21/12 16:32",
+"p": 1797881544,
+"outros": []
+},
+{
+"id": 1648,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "STF homologa acordo de R$ 1 bilhão entre União e Rondônia",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/stf-homologa-acordo-de-r-1-bilhao-entre-uniao-e-rondonia.ghtm",
+"sub": "O ministro Gilmar Mendes, do STF (Supremo Tribunal Federal), homologou um acordo de R$ 1 bilhão entre a União e Rondônia sobre o ressarcimento ao estado por gastos com servidores do antigo território federal.",
+"hora": "21/12 16:32",
+"p": 1797881540,
+"outros": []
+},
 {
 "id": 1647,
 "nota": 7,
@@ -1716,17 +1738,6 @@
 "l": "https://valor.globo.com/empresas/noticia/2026/12/20/abbd-de-bebidas-destiladas-sada-proposta-de-adiar-reforma-tributria-e-diz-que-foco-agora-regulamentar-imposto-seletivo.ghtml"
 }
 ]
-},
-{
-"id": 1546,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Um corpo estendido no chão",
-"link": "https://www1.folha.uol.com.br/colunas/muniz-sodre/2026/12/um-corpo-estendido-no-chao.shtml",
-"sub": "O Ministério da Segurança Pública , ao lado da Fazenda, o mais estratégico de Lula 4.0, está nas mãos de Geraldo Alckmin . Governador paulista durante 14 anos, enfrentou problemas de segurança, foi objeto de críticas por leniência com o crescimento do PCC , mas anuncia que entrará \"para valer\" no co",
-"hora": "19/12 16:30",
-"p": 1797708600,
-"outros": []
 }
 ]
 }
