@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 15:54",
+"atualizado": "21/12 15:58",
 "alertas": [
+{
+"id": 1645,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula escolhe Jader Filho para Comunicações e Renan Filho para Transportes",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/21/lula-escolhe-jader-filho-para-comunicacoes-e-renan-filho-para-transportes.htm",
+"sub": "O presidente Luiz Inácio Lula da Silva definiu mais três nomes para integrar seu governo a partir de 2027. Jader Filho será o ministro das Comunicações. Renan Filho volta a ocupar a pasta dos Transportes e Isnaldo Bulhões Junior ficará com a Secretaria de Relações Institucionais.",
+"hora": "21/12 15:48",
+"p": 1797878880,
+"outros": []
+},
 {
 "id": 1644,
 "nota": 7,
@@ -81,6 +92,11 @@
 "f": "Folha",
 "t": "Câmara aprova projeto que permite fatiar emendas à assistência social e enviá-las a mais de um município",
 "l": "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/camara-aprova-projeto-que-permite-fatiar-emendas-a-assistencia-social-e-envia-las-a-mais-de-um-municipio.shtml"
+},
+{
+"f": "UOL",
+"t": "Câmara libera divisão de emenda para mais fundos de assistência social",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/camara-libera-divisao-de-emenda-para-mais-fundos-de-assistencia-social.ghtm"
 }
 ]
 },
