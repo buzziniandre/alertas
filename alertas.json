@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 18:06",
+"atualizado": "21/12 18:13",
 "alertas": [
+{
+"id": 1655,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Toffoli e Fux votam para adiar início da reforma tributária para março",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/21/stf-primeiros-votos-adiamento-reforma-tributaria.ghtm",
+"sub": "Manchete atualizada (antes: “STF começa julgamento para adiar reforma tributária; Toffoli vota a favor”). Supremo Tribunal Federal (STF) abriu às 18h desta segunda-feira (21) a votação do adiamento da reforma tributária para 1º de março de 2027. Relator das ações, o ministro Dias Toffoli votou a fav",
+"hora": "21/12 18:13",
+"p": 1797887616,
+"outros": []
+},
 {
 "id": 1654,
 "nota": 7,
@@ -136,6 +147,11 @@
 "f": "Estadão",
 "t": "Apenas 12 dos 27 governadores são aprovados pela população; Fonteles fica em 1º lugar em ranking",
 "l": "https://www.estadao.com.br/politica/apenas-12-dos-27-governadores-sao-aprovados-pela-populacao-segundo-a-atlasintel-nprp/"
+},
+{
+"f": "Poder360",
+"t": "Rafael Fonteles (PT) lidera ranking de aprovação de governadores",
+"l": "https://www.poder360.com.br/poder-brasil/rafael-fonteles-pt-lidera-ranking-de-aprovacao-de-governadores/"
 }
 ]
 },
@@ -273,11 +289,6 @@
 "f": "UOL",
 "t": "Adiamento da Reforma Tributária empurra cobrança de três novos impostos para março de 2027",
 "l": "https://tnonline.uol.com.br/noticias/cotidiano/adiamento-da-reforma-tributaria-empurra-cobranca-de-tres-novos-impostos-para-marco-de-2027-1184133"
-},
-{
-"f": "UOL",
-"t": "STF começa julgamento para adiar reforma tributária; Toffoli vota a favor",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/21/stf-primeiros-votos-adiamento-reforma-tributaria.ghtm"
 }
 ]
 },
