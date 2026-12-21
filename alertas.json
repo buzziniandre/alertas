@@ -1,22 +1,27 @@
 {
-"atualizado": "21/12 09:48",
+"atualizado": "21/12 09:55",
 "alertas": [
+{
+"id": 1600,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Fachin pauta sessão sobre decisões monocráticas após guerra de liminares",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/fachin-marca-sessao-para-analisar-decisoes-monocraticas.htm",
+"sub": "Manchete atualizada (antes: “Fachin marca sessão para analisar decisões monocráticas”). O presidente do STF (Supremo Tribunal Federal), Edson Fachin, convocou uma sessão virtual extraordinária do plenário para analisar limites de decisões monocráticas da Corte. O julgamento virtual começa às 12h des",
+"hora": "21/12 09:55",
+"p": 1797857706,
+"outros": []
+},
 {
 "id": 1599,
 "nota": 7,
-"fonte": "UOL",
-"titulo": "Fachin marca sessão para analisar decisões monocráticas",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/fachin-marca-sessao-para-analisar-decisoes-monocraticas.htm",
-"sub": "O presidente do STF (Supremo Tribunal Federal), Edson Fachin, convocou uma sessão virtual extraordinária do plenário para analisar limites de decisões monocráticas da Corte. O julgamento virtual começa às 12h desta segunda-feira (21) e termina às 12h de 8 de janeiro.",
-"hora": "21/12 09:45",
-"p": 1797857105,
-"outros": [
-{
-"f": "Poder360",
-"t": "Leia a íntegra do despacho de Fachin sobre decisões monocráticas",
-"l": "https://www.poder360.com.br/poder-integras/leia-a-integra-do-despacho-de-fachin-sobre-decisoes-monocraticas/"
-}
-]
+"fonte": "Poder360",
+"titulo": "Leia a íntegra do despacho de Fachin sobre decisões monocráticas",
+"link": "https://www.poder360.com.br/poder-integras/leia-a-integra-do-despacho-de-fachin-sobre-decisoes-monocraticas/",
+"sub": "Presidente do STF convocou sessão extraordinária do plenário virtual para discutir os limites da atuação individual dos ministros",
+"hora": "21/12 09:46",
+"p": 1797857179,
+"outros": []
 },
 {
 "id": 1598,
@@ -204,6 +209,11 @@
 "f": "Metrópoles",
 "t": "Governo estima impacto de até R$ 11,3 bilhões ao adiar reforma tributária",
 "l": "https://www.metropoles.com/brasil/governo-estima-impacto-de-ate-r-113-bilhoes-ao-adiar-reforma-tributaria"
+},
+{
+"f": "CNN Brasil",
+"t": "Adiar reforma tributária pode ter impacto de até R$ 11,3 bi, segundo governo",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiar-reforma-tributaria-pode-ter-impacto-de-ate-r-113-bi-segundo-governo/"
 }
 ]
 },
