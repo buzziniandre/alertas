@@ -1,5 +1,5 @@
 {
-"atualizado": "21/12 14:29",
+"atualizado": "21/12 14:32",
 "alertas": [
 {
 "id": 1631,
@@ -10,7 +10,13 @@
 "sub": "Decisão suspende por 2 meses a entrada em vigor da CBS, do IBS e do Imposto Seletivo; Plenário ainda terá de referendar medida",
 "hora": "21/12 14:27",
 "p": 1797874058,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "O que o adiamento da reforma tributária revelou",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/o-que-o-adiamento-da-reforma-tributaria-revelou.shtml"
+}
+]
 },
 {
 "id": 1630,
@@ -21,6 +27,17 @@
 "sub": "Manchete atualizada (antes: “Toffoli homologa acordo para adiar nova etapa da Reforma Tributária para março”). O início da cobrança dos novos tributos previstos na reforma tributária sobre o consumo ficou para 1º de março de 2027. A data foi definida nesta segunda-feira pelo ministro Dias Toffoli, d",
 "hora": "21/12 14:25",
 "p": 1797873912,
+"outros": []
+},
+{
+"id": 1632,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Câmara aprova projeto que flexibiliza regras de distribuição de emendas parlamentares de bancada",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/21/camara-aprova-projeto-que-flexibiliza-regras-de-distribuicao-de-emendas-parlamentares-de-bancada.ghtml",
+"sub": "A Câmara dos Deputados aprovou nesta segunda-feira um projeto de lei complementar que flexibiliza as regras de distribuição das emendas parlamentares de bancada estadual. O texto permite que os congressistas destinem recursos de uma mesma emenda a diferentes municípios para financiar ações de assist",
+"hora": "21/12 14:24",
+"p": 1797873875,
 "outros": []
 },
 {
