@@ -1,15 +1,26 @@
 {
-"atualizado": "21/12 18:38",
+"atualizado": "21/12 18:40",
 "alertas": [
 {
-"id": 1656,
+"id": 1657,
 "nota": 7,
 "fonte": "Metrópoles",
 "titulo": "Fux acompanha Toffoli para adiar cobrança de tributos da Reforma Tributária",
 "link": "https://www.metropoles.com/colunas/manoela-alcantara/stf-reforma-tributaria-julgamento-virtual",
-"sub": "Manchete atualizada (antes: “STF tem 2 a 0 para manter adiamento de tributos da Reforma Tributária”).",
-"hora": "21/12 18:38",
-"p": 1797889094,
+"sub": "Manchete atualizada (antes: “STF tem 2 a 0 para manter adiamento de tributos da Reforma Tributária”). Fux acompanhou Toffoli, que adiou de janeiro para março de 2027 a cobrança dos novos tributos. Julgamento termina nesta terça-feira",
+"hora": "21/12 18:40",
+"p": 1797889228,
+"outros": []
+},
+{
+"id": 1656,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "STF: Fux segue Toffoli por adiamento da reforma tributária",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/stf-fux-segue-toffoli-por-adiamento-da-reforma-tributaria",
+"sub": "Ministros votam para validar acordo que posterga para março de 2027 a cobrança dos novos tributos; julgamento termina nesta terça-feira (22)",
+"hora": "21/12 18:39",
+"p": 1797889157,
 "outros": []
 },
 {
