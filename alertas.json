@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 12:37",
+"atualizado": "21/12 12:44",
 "alertas": [
+{
+"id": 1613,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Gilmar Mendes vota para STF proibir que ministros derrubem decisões de colegas",
+"link": "https://veja.abril.com.br/brasil/gilmar-mendes-vota-para-stf-proibir-que-ministros-derrubem-decisoes-de-colegas/",
+"sub": "Julgamento de proposta ocorre após 'guerra de decisões' entre Flávio Dino e Luiz Fux no caso de Deltan Dallagnol",
+"hora": "21/12 12:42",
+"p": 1797867733,
+"outros": []
+},
 {
 "id": 1612,
 "nota": 7,
@@ -21,7 +32,18 @@
 "sub": "Manchete atualizada (antes: “Gilmar vota para restringir decisões conflitantes de ministros no STF”). STF começa a discutir regras que evitem decisões individuais O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), votou nesta segunda-feira (21) para proibir decisões individuais de integran",
 "hora": "21/12 12:34",
 "p": 1797867283,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Gilmar vota para vetar ministros dos Supremo de derrubar decisões de colegas",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/21/gilmar-vota-para-vetar-ministros-dos-supremo-de-derrubar-decisoes-de-colegas.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Gilmar vota para impedir ministros do STF de derrubar decisões de colegas",
+"l": "https://www.cnnbrasil.com.br/politica/gilmar-vota-para-impedir-ministros-do-stf-de-derrubar-decisoes-de-colegas/"
+}
+]
 },
 {
 "id": 1609,
