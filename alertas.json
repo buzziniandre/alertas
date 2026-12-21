@@ -1,5 +1,5 @@
 {
-"atualizado": "21/12 14:16",
+"atualizado": "21/12 14:20",
 "alertas": [
 {
 "id": 1608,
@@ -10,7 +10,52 @@
 "sub": "Gilmar vota para restringir decisões conflitantes no STF, avançando em pauta de previsibilidade fiscal.",
 "hora": "21/12 14:16",
 "p": 1797873368,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "STF tem 1 X 0 para proibir ministros de anularem decisões de colegas",
+"l": "https://www.poder360.com.br/poder-justica/stf-tem-1-x-0-para-proibir-ministros-de-anularem-decisoes-de-colegas/"
+}
+]
+},
+{
+"id": 1627,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "STF: Toffoli homologa acordo para adiar implementação da reforma tributária",
+"link": "https://valor.globo.com/legislacao/noticia/2026/12/21/stf-toffoli-homologa-acordo-para-adiar-implementao-da-reforma-tributria.ghtml",
+"sub": "O ministro do Supremo Tribunal Federal (STF) Dias Toffoli homologou nesta segunda-feira (21) o acordo apresentado pela União e confederações empresariais para adiar em dois meses o início do período de testes da reforma tributária sobre o consumo. Matéria exclusiva para assinantes. Para ter acesso c",
+"hora": "21/12 14:14",
+"p": 1797873284,
+"outros": [
+{
+"f": "O Globo",
+"t": "Toffoli homologa acordo para adiar nova etapa da Reforma Tributária para março",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/21/toffoli-homologa-acordo-para-adiar-nova-etapa-da-reforma-tributaria-para-marco.ghtml"
+}
+]
+},
+{
+"id": 1626,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "STF: Toffoli oficializa adiamento da reforma tributária",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/stf-toffoli-oficializa-adiamento-da-reforma-tributaria",
+"sub": "Cobrança dos novos tributos sobre o consumo começará em março de 2027; decisão tem efeito imediato e será submetida ao plenário da Corte",
+"hora": "21/12 14:09",
+"p": 1797872983,
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Toffoli homologa acordo e adia cobrança de impostos da reforma tributária",
+"l": "https://www.metropoles.com/colunas/manoela-alcantara/toffoli-homologa-acordo-e-adia-cobranca-de-impostos-da-reforma-tributaria"
+},
+{
+"f": "CNN Brasil",
+"t": "STF homologa acordo e reforma tributária é adiada para março de 2027",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/stf-homologa-acordo-e-reforma-tributaria-e-adiada-para-marco-de-2027/"
+}
+]
 },
 {
 "id": 1624,
@@ -55,33 +100,6 @@
 "hora": "21/12 14:00",
 "p": 1797872412,
 "outros": []
-},
-{
-"id": 1626,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Reforma tributária fica para 1º de março, sem possibilidade de nova prorrogação, decide Toffoli",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/21/toffoli-homologa-acordo-para-adiar-nova-etapa-da-reforma-tributaria-para-marco.ghtml",
-"sub": "O início da cobrança dos novos tributos previstos na reforma tributária sobre o consumo ficou para 1º de março de 2027. A data foi definida nesta segunda-feira pelo ministro Dias Toffoli, do Supremo Tribunal Federal (STF), ao homologar o acordo firmado entre o governo federal e entidades empresariai",
-"hora": "21/12 14:00",
-"p": 1797872409,
-"outros": [
-{
-"f": "SBT News",
-"t": "STF: Toffoli oficializa adiamento da reforma tributária",
-"l": "https://sbtnews.sbt.com.br/noticia/economia/stf-toffoli-oficializa-adiamento-da-reforma-tributaria"
-},
-{
-"f": "Metrópoles",
-"t": "Toffoli homologa acordo e adia cobrança de impostos da reforma tributária",
-"l": "https://www.metropoles.com/colunas/manoela-alcantara/toffoli-homologa-acordo-e-adia-cobranca-de-impostos-da-reforma-tributaria"
-},
-{
-"f": "CNN Brasil",
-"t": "STF homologa acordo e reforma tributária é adiada para março de 2027",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/stf-homologa-acordo-e-reforma-tributaria-e-adiada-para-marco-de-2027/"
-}
-]
 },
 {
 "id": 1621,
