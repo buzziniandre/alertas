@@ -1,5 +1,5 @@
 {
-"atualizado": "21/12 16:07",
+"atualizado": "21/12 16:14",
 "alertas": [
 {
 "id": 1646,
@@ -1731,53 +1731,6 @@
 "f": "CNN Brasil",
 "t": "Adiamento da reforma tributária vai ajudar a organizar transição, diz tributarista",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-vai-ajudar-a-organizar-transicao-diz-tributarista/"
-}
-]
-},
-{
-"id": 1544,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Fazenda aceita acordo e pede ao STF para adiar início da reforma tributária para março de 2027",
-"link": "https://www.estadao.com.br/economia/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027/",
-"sub": "Fazenda formaliza pedido de adiamento da cobrança da reforma tributária para março de 2027 junto ao Supremo Tribunal Federal.",
-"hora": "19/12 15:50",
-"p": 1797706203,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Governo aceita acordo e pede ao STF para adiar início da reforma tributária",
-"l": "https://www.metropoles.com/brasil/governo-anuncia-acordo-para-adiar-reforma-tributaria-para-marco"
-},
-{
-"f": "G1",
-"t": "Reforma tributária: governo e estados propõem adiar novo tributo federal sobre consumo e imposto do pecado para março",
-"l": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Governo propõe acordo para adiar início de novos impostos da Reforma Tributária para março",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-acordo-para-adiar-inicio-de-novos-impostos-da-reforma-tributaria-para-marco/"
-},
-{
-"f": "Metrópoles",
-"t": "Setores apoiam pedido do governo para adiar início da Reforma Tributária",
-"l": "https://www.metropoles.com/brasil/setores-apoiam-pedido-do-governo-para-adiar-inicio-da-reforma-tributaria"
-},
-{
-"f": "CBN",
-"t": "Reforma Tributária: governo vai propor ao STF adiamento da cobrança dos novos tributos",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/19/governo-vai-propor-ao-stf-adiamento-da-cobranca-dos-novos-impostos-da-reforma-tributaria.ghtml"
-},
-{
-"f": "UOL",
-"t": "Adiamento da reforma aos 45 minutos do 2º tempo é retrato do Brasil",
-"l": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/20/adiamento-da-reforma-aos-45-minutos-do-2-tempo-e-retrato-do-brasil.htm"
-},
-{
-"f": "Estadão",
-"t": "Acordo para adiar reforma tributária é protocolado no STF e pode ter aval ainda em 2026",
-"l": "https://www.estadao.com.br/economia/acordo-para-adiar-reforma-tributaria-e-protocolado-no-stf-e-pode-ter-aval-ainda-em-2026/"
 }
 ]
 }
