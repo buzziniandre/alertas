@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 23:04",
+"atualizado": "20/12 23:06",
 "alertas": [
 {
 "id": 1584,
@@ -1136,39 +1136,6 @@
 "sub": "O presidente Luiz Inácio Lula da Silva deve se reunir nos próximos dias com o ministro de Minas e Energia, Alexandre Silveira, para tratar sobre a composição de seu quarto mandato. Na conversa, o petista deverá comunicar o aliado do PSD de que ele não integrará a Esplanada dos Ministérios a partir d",
 "hora": "19/12 00:01",
 "p": 1797649260,
-"outros": []
-},
-{
-"id": 1523,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Congresso piora expectativas sobre contas públicas com aprovação de pacote de benesses",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-piora-expectativas-sobre-contas-publicas-com-aprovacao-de-pacote-de-benesses.shtml",
-"sub": "Na contramão do pacote de ajuste fiscal, o Senado e a Câmara dos Deputados aprovaram em três dias nesta semana uma série de medidas que colocam em xeque o compromisso do Legislativo com o equilíbrio das contas públicas, ampliando despesas, renúncias fiscais, reajustes salariais para servidores, subs",
-"hora": "18/12 23:00",
-"p": 1797645600,
-"outros": [
-{
-"f": "O Globo",
-"t": "Decisões do Congresso ampliam desconfiança do mercado financeiro sobre efetividade do pacote fiscal",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/19/decisoes-do-congresso-ampliam-desconfianca-do-mercado-financeiro-sobre-efetividade-do-pacote-fiscal.ghtml"
-},
-{
-"f": "UOL",
-"t": "'Meu pirão primeiro' do Congresso aumenta risco de estagflação na economia",
-"l": "https://economia.uol.com.br/colunas/jose-paulo-kupfer/2026/12/19/meu-pirao-primeiro-do-congresso-dificulta-evitar-estagflacao-na-economia.htm"
-}
-]
-},
-{
-"id": 1524,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Lula deve manter Messias na AGU e avalia advogados para Controladoria-Geral da União",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/lula-deve-manter-messias-na-agu-e-avalia-advogados-para-controladoria-geral-da-uniao.shtml",
-"sub": "O presidente Lula (PT) deve manter Jorge Messias à frente da Advocacia-Geral da União ( AGU ) no seu próximo mandato. Além de contar com o ministro de confiança na equipe, a permanência de Messias na função permitirá que ele busque rearticular uma candidatura caso Lula venha a insistir em sua indica",
-"hora": "18/12 23:00",
-"p": 1797645600,
 "outros": []
 }
 ]
