@@ -1,6 +1,17 @@
 {
-"atualizado": "20/12 23:06",
+"atualizado": "20/12 23:48",
 "alertas": [
+{
+"id": 1585,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Adiamento da reforma tributária pode custar até R$ 11,3 bi aos cofres do governo federal em 2027",
+"link": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-pode-custar-ate-r-113-bi-aos-cofres-do-governo-federal-em-2027/",
+"sub": "Estimativa oficial de impacto fiscal de até R$ 11,3 bilhões pelo adiamento da tributária mexe com a curva DI.",
+"hora": "20/12 23:30",
+"p": 1797820250,
+"outros": []
+},
 {
 "id": 1584,
 "nota": 7,
