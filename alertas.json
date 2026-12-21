@@ -1,30 +1,25 @@
 {
-"atualizado": "21/12 19:59",
+"atualizado": "21/12 20:04",
 "alertas": [
 {
-"id": 1657,
+"id": 1656,
 "nota": 7,
 "fonte": "Metrópoles",
-"titulo": "STF tem 3 a 0 para manter adiamento de tributos da Reforma Tributária",
+"titulo": "Mendonça e Fux votam com Toffoli para manter adiamento de impostos da Reforma Tributária",
 "link": "https://www.metropoles.com/colunas/manoela-alcantara/stf-reforma-tributaria-julgamento-virtual",
-"sub": "Manchete atualizada (antes: “Fux acompanha Toffoli para adiar cobrança de tributos da Reforma Tributária”). Mendonça e Fux acompanharam o voto de Dias Toffoli. Julgamento virtual será encerrado às 18h desta terça-feira (22/12)",
-"hora": "21/12 19:59",
-"p": 1797893993,
+"sub": "Manchete atualizada (antes: “Fux acompanha Toffoli para adiar cobrança de tributos da Reforma Tributária”).",
+"hora": "21/12 20:04",
+"p": 1797894258,
 "outros": [
 {
-"f": "Valor",
-"t": "Toffoli e Fux votam para validar acordo que adia implementação da reforma tributária",
-"l": "https://valor.globo.com/legislacao/noticia/2026/12/21/toffoli-e-fux-votam-para-validar-acordo-que-adia-implementacao-da-reforma-tributaria.ghtml"
+"f": "SBT News",
+"t": "STF: Fux segue Toffoli por adiamento da reforma tributária",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/stf-fux-segue-toffoli-por-adiamento-da-reforma-tributaria"
 },
 {
-"f": "Veja",
-"t": "Fux acompanha Toffoli, e STF tem dois votos a favor de adiamento da reforma tributária",
-"l": "https://veja.abril.com.br/brasil/stf-adiamento-reforma-tributaria/"
-},
-{
-"f": "Estadão",
-"t": "Fux acompanha Toffoli e endossa acordo que adia reforma tributária para 1º de março de 2027",
-"l": "https://www.estadao.com.br/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027/"
+"f": "CBN",
+"t": "STF tem dois votos para adiar início da cobrança de novos tributos da Reforma Tributária",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/21/stf-tem-dois-votos-para-adiar-inicio-da-cobranca-de-novos-tributos-da-reforma-tributaria.ghtml"
 }
 ]
 },
@@ -51,19 +46,24 @@
 "outros": []
 },
 {
-"id": 1656,
+"id": 1657,
 "nota": 7,
-"fonte": "SBT News",
-"titulo": "STF: Fux segue Toffoli por adiamento da reforma tributária",
-"link": "https://sbtnews.sbt.com.br/noticia/economia/stf-fux-segue-toffoli-por-adiamento-da-reforma-tributaria",
-"sub": "Ministros votam para validar acordo que posterga para março de 2027 a cobrança dos novos tributos; julgamento termina nesta terça-feira (22)",
-"hora": "21/12 18:39",
-"p": 1797889157,
+"fonte": "Valor",
+"titulo": "Toffoli e Fux votam para validar acordo que adia implementação da reforma tributária",
+"link": "https://valor.globo.com/legislacao/noticia/2026/12/21/toffoli-e-fux-votam-para-validar-acordo-que-adia-implementacao-da-reforma-tributaria.ghtml",
+"sub": "Os ministros do Supremo Tribunal Federal (STF) Dias Toffoli e Luiz Fux votaram nesta segunda-feira (21) para validar o acordo apresentado pela União e confederações empresariais para adiar em dois meses o início do período de testes da reforma tributária sobre consumo. O acordo foi homologado mais c",
+"hora": "21/12 18:46",
+"p": 1797889583,
 "outros": [
 {
-"f": "CBN",
-"t": "STF tem dois votos para adiar início da cobrança de novos tributos da Reforma Tributária",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/21/stf-tem-dois-votos-para-adiar-inicio-da-cobranca-de-novos-tributos-da-reforma-tributaria.ghtml"
+"f": "Veja",
+"t": "Fux acompanha Toffoli, e STF tem dois votos a favor de adiamento da reforma tributária",
+"l": "https://veja.abril.com.br/brasil/stf-adiamento-reforma-tributaria/"
+},
+{
+"f": "Estadão",
+"t": "Fux acompanha Toffoli e endossa acordo que adia reforma tributária para 1º de março de 2027",
+"l": "https://www.estadao.com.br/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027/"
 }
 ]
 },
@@ -376,11 +376,6 @@
 "f": "Poder360",
 "t": "Saiba o que muda com o adiamento da reforma tributária",
 "l": "https://www.poder360.com.br/poder-economia/saiba-o-que-muda-com-o-adiamento-da-reforma-tributaria/"
-},
-{
-"f": "Metrópoles",
-"t": "Com 2 a 0 no STF, veja o que muda para o contribuinte com adiamento da Reforma Tributária",
-"l": "https://www.metropoles.com/brasil/impostos-reforma-tributaria"
 }
 ]
 },
@@ -1703,17 +1698,6 @@
 "l": "https://www.poder360.com.br/poder-governo/haddad-diz-ter-entregado-a-lula-resultados-alem-das-expectativas/"
 }
 ]
-},
-{
-"id": 1553,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Lula se irrita com pressão para indicar ministros de novo governo",
-"link": "https://www.cnnbrasil.com.br/politica/lula-se-irrita-com-pressao-para-indicar-ministros-de-novo-governo/",
-"sub": "Lula demonstra irritação com pressões na montagem ministerial, sinalizando atritos nas negociações políticas.",
-"hora": "19/12 20:02",
-"p": 1797721350,
-"outros": []
 }
 ]
 }
