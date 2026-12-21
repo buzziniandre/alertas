@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 05:42",
+"atualizado": "21/12 05:57",
 "alertas": [
+{
+"id": 1593,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "O novo comandante do Exército e o critério da antiguidade",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-novo-comandante-do-exercito-e-o-criterio-da-antiguidade.ghtml",
+"sub": "O comandante do Exército a partir de janeiro será o general Francisco Montenegro. É o quinto mais antigo entre os quatro estrelas do Alto Comando. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "21/12 05:48",
+"p": 1797842906,
+"outros": []
+},
 {
 "id": 1590,
 "nota": 7,
@@ -1193,23 +1204,6 @@
 "hora": "19/12 06:00",
 "p": 1797670800,
 "outros": []
-},
-{
-"id": 1529,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Moretti critica projeções da IFI e fala em superavit de R$ 80 bi em 2027",
-"link": "https://www.poder360.com.br/poder-economia/moretti-critica-projecoes-da-ifi-e-fala-em-superavit-de-r-80-bi-em-2027/",
-"sub": "Ministro do Planejamento diz que relatório não considera medidas de ajuste fiscal já aprovadas, contento “uma série de equívocos”",
-"hora": "19/12 05:55",
-"p": 1797670519,
-"outros": [
-{
-"f": "Estadão",
-"t": "Bruno Moretti defende superávit fiscal e rebate previsões do IFI",
-"l": "https://www.estadao.com.br/economia/bruno-moretti-defende-superavit-fiscal-e-rebate-previsoes-do-ifi/"
-}
-]
 }
 ]
 }
