@@ -1,5 +1,5 @@
 {
-"atualizado": "21/12 16:39",
+"atualizado": "21/12 16:41",
 "alertas": [
 {
 "id": 1651,
@@ -1654,43 +1654,6 @@
 "f": "Metrópoles",
 "t": "Celina se reunirá com servidores para detalhar medidas do acordo do BRB",
 "l": "https://www.metropoles.com/distrito-federal/celina-se-reunira-com-servidores-do-brb-para-detalhar-plano-de-recuperacao"
-}
-]
-},
-{
-"id": 1547,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Governo adia início da Reforma Tributária para março de 2027",
-"link": "https://veja.abril.com.br/economia/governo-adia-inicio-da-reforma-tributaria-para-marco-de-2027/",
-"sub": "Iniciativa atende a pedido de confederações nacionais de setores econômicos e estende o período de testes até 1º de março",
-"hora": "19/12 16:38",
-"p": 1797709124,
-"outros": [
-{
-"f": "SBT News",
-"t": "Governo aceita adiar início da reforma tributária para março de 2027",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/governo-aceita-adiar-inicio-da-reforma-tributaria-para-marco-de-2027"
-},
-{
-"f": "O Globo",
-"t": "Especialistas veem como positivo o acordo para adiar Reforma Tributária, mas alertam para instabilidade jurídica",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/19/especialistas-veem-como-positivo-o-acordo-para-adiar-reforma-tributaria-mas-alertam-para-instabilidade-juridica.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Governo recua e aceita adiar Reforma Tributária para março, após acordo com confederações",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/19/governo-anuncia-acordo-para-adiar-entrada-em-vigor-do-cbs-para-marco.ghtml"
-},
-{
-"f": "O Globo",
-"t": "O que acontece se a Reforma Tributária for adiada? Veja o que dizem especialistas",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/20/o-que-acontece-se-a-reforma-tributaria-for-adiada-veja-o-que-dizem-especialistas.ghtml"
-},
-{
-"f": "Valor",
-"t": "Análise: Possível adiamento da reforma tributária dá fôlego ao setor aéreo",
-"l": "https://valor.globo.com/empresas/noticia/2026/12/20/analise-possivel-adiamento-da-reforma-tributaria-da-folego-ao-setor-aereo.ghtml"
 }
 ]
 },
