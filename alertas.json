@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 14:20",
+"atualizado": "21/12 14:23",
 "alertas": [
+{
+"id": 1628,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Lula fecha acordo com MDB e convida Jader Filho, Renan Filho e Isnaldo Bulhões para ministérios",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/lula-fecha-acordo-com-mdb-e-convida-jader-filho-renan-filho-e-isnaldo-bulhoes-para-ministerios.shtml",
+"sub": "O presidente Lula (PT) convidou formalmente nesta segunda-feira (21) mais dois integrantes do MDB para integrar o primeiro escalão de sua nova gestão, e o partido deverá ter três ministros e o líder do governo no Congresso. Leia mais (12/21/2026 - 14h19)",
+"hora": "21/12 14:19",
+"p": 1797873540,
+"outros": []
+},
 {
 "id": 1608,
 "nota": 7,
@@ -28,6 +39,11 @@
 "hora": "21/12 14:14",
 "p": 1797873284,
 "outros": [
+{
+"f": "UOL",
+"t": "Toffoli homologa acordo e adia cobrança de impostos da reforma tributária",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/toffoli-homologa-acordo-da-tributaria-e-pede-sessao-virtual-no-recesso.ghtm"
+},
 {
 "f": "O Globo",
 "t": "Toffoli homologa acordo para adiar nova etapa da Reforma Tributária para março",
