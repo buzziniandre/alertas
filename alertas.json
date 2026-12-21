@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 16:34",
+"atualizado": "21/12 16:37",
 "alertas": [
+{
+"id": 1650,
+"nota": 10,
+"fonte": "Folha",
+"titulo": "Trabuco pode manter participação no Bradesco ao ir para o governo",
+"link": "https://c-level.folha.uol.com.br/financas/2026/12/trabuco-pode-manter-participacao-no-bradesco-ao-ir-para-o-governo.shtml",
+"sub": "A holding que concentra as participações dos executivos do Bradesco mudou seu estatuto e passou a permitir que Luiz Carlos Trabuco mantenha suas ações ao deixar o banco para assumir o Ministério da Fazenda. A informação foi confirmada por Alexandre Glüher, que assumiu a presidência do conselho de ad",
+"hora": "21/12 16:34",
+"p": 1797881640,
+"outros": []
+},
 {
 "id": 1649,
 "nota": 7,
