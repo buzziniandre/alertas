@@ -1,5 +1,5 @@
 {
-"atualizado": "21/12 12:09",
+"atualizado": "21/12 12:21",
 "alertas": [
 {
 "id": 1606,
@@ -1282,28 +1282,6 @@
 "hora": "19/12 14:42",
 "p": 1797702120,
 "outros": []
-},
-{
-"id": 1537,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "CNJ cria câmara para apurar suspeitas de fraude em precatórios",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/19/cnj-cria-camara-para-apurar-suspeitas-de-fraude-em-precatorios.ghtm",
-"sub": "O presidente do CNJ (Conselho Nacional de Justiça), ministro Edson Fachin, instituiu na sexta-feira (18) uma câmara para analisar questionamentos sobre a regularidade de precatórios.",
-"hora": "19/12 12:17",
-"p": 1797693451,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Fachin cria órgão dentro do CNJ para análise de possíveis irregularidades em precatórios",
-"l": "https://www.cnnbrasil.com.br/politica/fachin-cria-orgao-dentro-do-cnj-para-analise-de-possiveis-irregularidades-em-precatorios/"
-},
-{
-"f": "Veja",
-"t": "CNJ institui Câmara de Precatórios com novas regras para minar irregularidades",
-"l": "https://veja.abril.com.br/economia/cnj-institui-camara-de-precatorios-com-novas-regras-para-minar-irregularidades/"
-}
-]
 }
 ]
 }
