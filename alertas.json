@@ -1,6 +1,23 @@
 {
-"atualizado": "21/12 09:24",
+"atualizado": "21/12 09:48",
 "alertas": [
+{
+"id": 1599,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Fachin marca sessão para analisar decisões monocráticas",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/fachin-marca-sessao-para-analisar-decisoes-monocraticas.htm",
+"sub": "O presidente do STF (Supremo Tribunal Federal), Edson Fachin, convocou uma sessão virtual extraordinária do plenário para analisar limites de decisões monocráticas da Corte. O julgamento virtual começa às 12h desta segunda-feira (21) e termina às 12h de 8 de janeiro.",
+"hora": "21/12 09:45",
+"p": 1797857105,
+"outros": [
+{
+"f": "Poder360",
+"t": "Leia a íntegra do despacho de Fachin sobre decisões monocráticas",
+"l": "https://www.poder360.com.br/poder-integras/leia-a-integra-do-despacho-de-fachin-sobre-decisoes-monocraticas/"
+}
+]
+},
 {
 "id": 1598,
 "nota": 7,
@@ -21,7 +38,13 @@
 "sub": "O BRB (Banco de Brasília) confirmou, em dois fatos relevantes publicados aos acionistas, as decisões de reestruturação financeira da instituição celebradas na semana passada.",
 "hora": "21/12 07:49",
 "p": 1797850151,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "BRB confirma adesão de 5 tribunais a acordo de reestruturação",
+"l": "https://www.poder360.com.br/poder-economia/brb-confirma-adesao-de-5-tribunais-a-acordo-de-reestruturacao/"
+}
+]
 },
 {
 "id": 1596,
@@ -43,7 +66,13 @@
 "sub": "Prédio do STF, em Brasília Fabio Rodrigues Pozzebom/Agência Brasil O adiamento por dois meses do início da Reforma Tributária pode ter um impacto fiscal de até R$ 11,3 bilhões, segundo estimativas que constam de uma proposta de acordo apresentada ao Supremo Tribunal Federal (STF). No último sábado (",
 "hora": "21/12 07:00",
 "p": 1797847200,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Reforma Tributária: por que o pedido adiamento foi necessário e como explicar a perda de arrecadação",
+"l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/reforma-tributaria-por-que-o-pedido-adiamento-foi-necessario-e-como-explicar-a-perda-de-arrecadacao.ghtml"
+}
+]
 },
 {
 "id": 1594,
