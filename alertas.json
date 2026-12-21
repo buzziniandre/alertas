@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 20:52",
+"atualizado": "21/12 20:54",
 "alertas": [
+{
+"id": 1663,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Dino suspende julgamento sobre adiamento de tributos da Reforma Tributária",
+"link": "https://www.metropoles.com/colunas/manoela-alcantara/stf-reforma-tributaria-julgamento-virtual",
+"sub": "Manchete atualizada (antes: “Mendonça e Fux votam com Toffoli para manter adiamento de impostos da Reforma Tributária”).",
+"hora": "21/12 20:54",
+"p": 1797897289,
+"outros": []
+},
 {
 "id": 1662,
 "nota": 7,
@@ -404,11 +415,6 @@
 "f": "Poder360",
 "t": "Saiba o que muda com o adiamento da reforma tributária",
 "l": "https://www.poder360.com.br/poder-economia/saiba-o-que-muda-com-o-adiamento-da-reforma-tributaria/"
-},
-{
-"f": "Metrópoles",
-"t": "Dino suspende julgamento sobre adiamento de tributos da Reforma Tributária",
-"l": "https://www.metropoles.com/colunas/manoela-alcantara/stf-reforma-tributaria-julgamento-virtual"
 }
 ]
 },
