@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 10:12",
+"atualizado": "21/12 10:17",
 "alertas": [
+{
+"id": 1601,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Fachin convoca sessão extrordinária do STF para analisar proposta de proibir guerra de decisões entre ministros",
+"link": "https://valor.globo.com/politica/noticia/2026/12/21/fachin-convoca-sessao-extrordinaria-do-stf-para-analisar-proposta-de-proibir-guerra-de-decisoes-entre-ministros.ghtml",
+"sub": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, convocou nesta segunda-feira (21) uma sessão virtual extraordinária no plenário para analisar a proposta do ministro Gilmar Mendes para proibir a um magistrado da Corte cassar individualmente a decisão de um colega. A solicitação",
+"hora": "21/12 10:08",
+"p": 1797858481,
+"outros": []
+},
 {
 "id": 1600,
 "nota": 7,
