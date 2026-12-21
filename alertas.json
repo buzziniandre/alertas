@@ -1,5 +1,5 @@
 {
-"atualizado": "20/12 21:12",
+"atualizado": "20/12 21:14",
 "alertas": [
 {
 "id": 1581,
@@ -1219,48 +1219,6 @@
 "f": "Valor",
 "t": "Congresso piora expectativas sobre contas públicas com aprovação de pacote de benesses",
 "l": "https://valor.globo.com/politica/noticia/2026/12/19/congresso-piora-expectativas-sobre-contas-pblicas-com-aprovao-de-pacote-de-benesses.ghtml"
-}
-]
-},
-{
-"id": 1520,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Lula anuncia deputado Alencar Santana como líder do governo",
-"link": "https://www.cnnbrasil.com.br/politica/lula-anuncia-deputado-alencar-santana-como-lider-do-governo/",
-"sub": "Nomeação de líder do governo na Câmara é peça chave para articulação do pacote fiscal e pautas econômicas.",
-"hora": "18/12 21:14",
-"p": 1797639286,
-"outros": [
-{
-"f": "Poder360",
-"t": "Lula anuncia Alencar Santana como líder do governo na Câmara",
-"l": "https://www.poder360.com.br/poder-governo/lula-anuncia-alencar-santana-como-lider-do-governo-na-camara/"
-},
-{
-"f": "Metrópoles",
-"t": "Lula anuncia Alencar Santana como próximo líder do PT na Câmara",
-"l": "https://www.metropoles.com/brasil/lula-anuncia-alencar-santana-como-proximo-lider-do-pt-na-camara"
-},
-{
-"f": "Veja",
-"t": "Lula anuncia Alencar Santana como novo líder do governo na Câmara",
-"l": "https://veja.abril.com.br/politica/lula-anuncia-alencar-santana-como-novo-lider-do-governo-na-camara/"
-},
-{
-"f": "Valor",
-"t": "Lula anuncia Alencar Santana (PT-SP) como líder do governo da Câmara",
-"l": "https://valor.globo.com/politica/noticia/2026/12/18/lula-anuncia-alencar-santana-pt-sp-como-lder-do-governo-da-cmara.ghtml"
-},
-{
-"f": "UOL",
-"t": "Alencar Santana será líder do governo na Câmara a partir do ano que vem",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/lula-escolhe-deputado-do-pt-para-liderar-governo-na-camara.ghtm"
-},
-{
-"f": "UOL",
-"t": "Alencar Santana confirma convite de Lula para liderança do governo na Câmara a partir de 2027",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/19/alencar-santana-confirma-convite-de-lula-para-lideranca-do-governo-na-camara-a-partir-de-2027.htm"
 }
 ]
 }
