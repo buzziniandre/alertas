@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 18:13",
+"atualizado": "21/12 18:38",
 "alertas": [
+{
+"id": 1656,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Fux acompanha Toffoli para adiar cobrança de tributos da Reforma Tributária",
+"link": "https://www.metropoles.com/colunas/manoela-alcantara/stf-reforma-tributaria-julgamento-virtual",
+"sub": "Manchete atualizada (antes: “STF tem 2 a 0 para manter adiamento de tributos da Reforma Tributária”).",
+"hora": "21/12 18:38",
+"p": 1797889094,
+"outros": []
+},
 {
 "id": 1655,
 "nota": 7,
@@ -10,7 +21,23 @@
 "sub": "Manchete atualizada (antes: “STF começa julgamento para adiar reforma tributária; Toffoli vota a favor”). Supremo Tribunal Federal (STF) abriu às 18h desta segunda-feira (21) a votação do adiamento da reforma tributária para 1º de março de 2027. Relator das ações, o ministro Dias Toffoli votou a fav",
 "hora": "21/12 18:13",
 "p": 1797887616,
-"outros": []
+"outros": [
+{
+"f": "G1",
+"t": "STF julga data de entrada em vigor da reforma tributária; Fux acompanha Toffoli pelo adiamento para 1º de março de 2027",
+"l": "https://g1.globo.com/economia/noticia/2026/12/21/stf-julgamento-adiamento-reforma-administrativa-marco-de-2027.ghtml"
+},
+{
+"f": "Folha",
+"t": "Fux segue Toffoli e vota por adiar reforma tributária para março",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/fux-segue-toffoli-e-vota-por-adiar-reforma-tributaria-para-marco.shtml"
+},
+{
+"f": "CNN Brasil",
+"t": "STF tem 2 votos para manter acordo que adia reforma tributária para março de 2027",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/stf-julga-acordo-que-adia-reforma-tributaria-para-marco-de-2027/"
+}
+]
 },
 {
 "id": 1654,
