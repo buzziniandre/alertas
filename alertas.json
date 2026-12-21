@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 14:40",
+"atualizado": "21/12 14:47",
 "alertas": [
+{
+"id": 1636,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Câmara aprova projeto que amplia destinação de emendas à assistência social",
+"link": "https://www.poder360.com.br/poder-congresso/camara-aprova-projeto-que-amplia-destinacao-de-emendas-a-assistencia-social/",
+"sub": "Proposta permite distribuir recursos de uma mesma emenda de bancada entre fundos municipais e elimina limite mínimo por parcela",
+"hora": "21/12 14:46",
+"p": 1797875209,
+"outros": []
+},
 {
 "id": 1635,
 "nota": 7,
@@ -70,7 +81,13 @@
 "sub": "Manchete atualizada (antes: “Toffoli homologa acordo para adiar nova etapa da Reforma Tributária para março”). O início da cobrança dos novos tributos previstos na reforma tributária sobre o consumo ficou para 1º de março de 2027. A data foi definida nesta segunda-feira pelo ministro Dias Toffoli, d",
 "hora": "21/12 14:25",
 "p": 1797873912,
-"outros": []
+"outros": [
+{
+"f": "Veja",
+"t": "Toffoli aceita pedido do governo e adia início da reforma tributária",
+"l": "https://veja.abril.com.br/economia/toffoli-aceita-pedido-do-governo-e-adia-inicio-da-reforma-tributaria/"
+}
+]
 },
 {
 "id": 1632,
@@ -125,6 +142,11 @@
 "f": "UOL",
 "t": "Quem é Esther Dweck, mantida por Lula para 4º mandato",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/ministra-mantida-por-lula-comandou-concurso-unificado.ghtm"
+},
+{
+"f": "UOL",
+"t": "Lula decide que Isnaldo Bulhões (MDB)vai comandar a articulação política",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/lula-decide-que-isnaldo-bulhoes-mdb-chefiara-as-relacoes-institucionais.ghtm"
 }
 ]
 },
