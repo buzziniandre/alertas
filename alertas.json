@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 10:22",
+"atualizado": "21/12 11:08",
 "alertas": [
+{
+"id": 1603,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula planeja anúncios a conta-gotas por pauta positiva",
+"link": "https://www.cnnbrasil.com.br/blogs/gustavo-uribe/politica/lula-planeja-anuncios-a-conta-gotas-por-pauta-positiva/",
+"sub": "Calendário de anúncio de ministros a conta-gotas pelo governo afeta expectativas fiscais.",
+"hora": "21/12 11:08",
+"p": 1797862125,
+"outros": []
+},
 {
 "id": 1602,
 "nota": 8,
@@ -21,7 +32,18 @@
 "sub": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, convocou nesta segunda-feira (21) uma sessão virtual extraordinária no plenário para analisar a proposta do ministro Gilmar Mendes para proibir a um magistrado da Corte cassar individualmente a decisão de um colega. A solicitação",
 "hora": "21/12 10:08",
 "p": 1797858481,
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Fachin convoca sessão extraordinária virtual pra decidir sobre guerra de liminares no STF",
+"l": "https://www.estadao.com.br/politica/fachin-convoca-sessao-extraordinaria-virtual-pra-decidir-sobre-guerra-de-liminares-no-stf/"
+},
+{
+"f": "UOL",
+"t": "Fachin convoca sessão extraordinária virtual pra decidir sobre guerra de liminares no STF",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/21/fachin-convoca-sessao-extraordinaria-virtual-pra-decidir-sobre-guerra-de-liminares-no-stf.htm"
+}
+]
 },
 {
 "id": 1600,
@@ -82,6 +104,16 @@
 "f": "Poder360",
 "t": "BRB confirma adesão de 5 tribunais a acordo de reestruturação",
 "l": "https://www.poder360.com.br/poder-economia/brb-confirma-adesao-de-5-tribunais-a-acordo-de-reestruturacao/"
+},
+{
+"f": "UOL",
+"t": "Oncoclínicas aciona Justiça por venda de ações via fundos do BRB",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/21/oncoclinicas-aciona-justica-por-venda-de-acoes-via-fundos-do-brb.ghtm"
+},
+{
+"f": "Veja",
+"t": "Lula, o BRB e os tribunais",
+"l": "https://veja.abril.com.br/economia/lula-o-brb-e-os-tribunais/"
 }
 ]
 },
