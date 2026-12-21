@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 16:44",
+"atualizado": "21/12 17:06",
 "alertas": [
+{
+"id": 1652,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Projeto de lei limita poder do governo sobre mistura do diesel",
+"link": "https://www.poder360.com.br/poder-congresso/projeto-de-lei-limita-poder-do-governo-sobre-mistura-do-diesel/",
+"sub": "Texto lançado nesta 2ª feira (21.dez) transforma cronograma de expansão do biodiesel em política permanente, engessando CNPE",
+"hora": "21/12 17:05",
+"p": 1797883528,
+"outros": []
+},
 {
 "id": 1651,
 "nota": 8,
@@ -32,7 +43,13 @@
 "sub": "Petista abriu mão de disputar as eleições de outubro para assumir a articulação política de Lula, que ficará com o MDB no próximo ano",
 "hora": "21/12 16:32",
 "p": 1797881544,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Sem ministério nem mandato, José Guimarães assumirá secretaria no Ceará",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/sem-ministerio-e-mandato-guimaraes-assumira-secretaria-no-ceara.ghtm"
+}
+]
 },
 {
 "id": 1648,
@@ -476,7 +493,13 @@
 "sub": "Acordo encaminhado ao STF prevê redução nos repasses a dois fundos para mitigar os efeitos do adiamento sobre as contas públicas",
 "hora": "21/12 13:35",
 "p": 1797870915,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Quais impostos serão impactados com o adiamento da Reforma Tributária",
+"l": "https://www.metropoles.com/brasil/impostos-reforma-tributaria"
+}
+]
 },
 {
 "id": 1616,
