@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 12:57",
+"atualizado": "21/12 13:06",
 "alertas": [
+{
+"id": 1616,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Lula discute ministérios com cotados do MDB e do Republicanos",
+"link": "https://www.poder360.com.br/poder-governo/lula-discute-ministerios-com-cotados-do-mdb-e-republicanos/",
+"sub": "Petista recebeu no Alvorada Isnaldo Bulhões, Renan Filho, Jader Filho, além de Marcos Pereira",
+"hora": "21/12 13:05",
+"p": 1797869132,
+"outros": []
+},
 {
 "id": 1615,
 "nota": 7,
@@ -10,7 +21,18 @@
 "sub": "Manchete atualizada (antes: “Gilmar vota para vetar ministros dos Supremo de derrubar decisões de colegas”). O ministro do Supremo Tribunal Federal (STF) Gilmar Mendes votou nesta segunda-feira para proibir ministros da Corte de derrubarem decisões de colegas. No texto, Gilmar também defendeu a limi",
 "hora": "21/12 12:57",
 "p": 1797868670,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Gilmar vota a favor de questão de ordem para impedir 'guerra de liminares'",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/21/gilmar-vota-a-favor-de-questao-de-ordem-para-impedir-guerra-de-liminares.htm"
+},
+{
+"f": "Valor",
+"t": "STF: Gilmar Mendes vota para proibir que ministros derrubem liminares de colegas",
+"l": "https://valor.globo.com/politica/noticia/2026/12/21/stf-gilmar-mendes-vota-para-proibir-que-ministros-derrubem-liminares-de-colegas.ghtml"
+}
+]
 },
 {
 "id": 1614,
@@ -174,11 +196,6 @@
 "f": "Metrópoles",
 "t": "Gilmar vota para proibir ministros do STF de derrubarem decisões de colegas",
 "l": "https://www.metropoles.com/colunas/manoela-alcantara/gilmar-ministros-stf-derrubarem-decisoes"
-},
-{
-"f": "Estadão",
-"t": "Fachin convoca sessão extraordinária virtual pra decidir sobre guerra de liminares no STF",
-"l": "https://www.estadao.com.br/politica/fachin-convoca-sessao-extraordinaria-virtual-pra-decidir-sobre-guerra-de-liminares-no-stf/"
 }
 ]
 },
