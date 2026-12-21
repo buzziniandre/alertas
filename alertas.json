@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 14:01",
+"atualizado": "21/12 14:06",
 "alertas": [
+{
+"id": 1624,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula indica que dará liderança do governo no Congresso ao MDB",
+"link": "https://www.cnnbrasil.com.br/blogs/gustavo-uribe/politica/lula-indica-que-dara-lideranca-do-governo-no-congresso-ao-mdb/",
+"sub": "Lula indica entrega de liderança do governo no Congresso ao MDB na montagem ministerial.",
+"hora": "21/12 14:06",
+"p": 1797872775,
+"outros": []
+},
 {
 "id": 1623,
 "nota": 8,
