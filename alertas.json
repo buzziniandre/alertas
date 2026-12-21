@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 07:49",
+"atualizado": "21/12 07:51",
 "alertas": [
+{
+"id": 1597,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "BRB confirma acordo no STF e medida provisória para reestruturação",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/21/brb-confirma-acordo-no-stf-e-medida-provisoria-para-reestruturacao.ghtm",
+"sub": "O BRB (Banco de Brasília) confirmou, em dois fatos relevantes publicados aos acionistas, as decisões de reestruturação financeira da instituição celebradas na semana passada.",
+"hora": "21/12 07:49",
+"p": 1797850151,
+"outros": []
+},
 {
 "id": 1596,
 "nota": 7,
