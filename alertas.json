@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 14:23",
+"atualizado": "21/12 14:25",
 "alertas": [
+{
+"id": 1630,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Reforma Tributária é adiada para 1º de março, sem possibilidade de nova prorrogação, decide Toffoli",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/21/toffoli-homologa-acordo-para-adiar-nova-etapa-da-reforma-tributaria-para-marco.ghtml",
+"sub": "Manchete atualizada (antes: “Toffoli homologa acordo para adiar nova etapa da Reforma Tributária para março”). O início da cobrança dos novos tributos previstos na reforma tributária sobre o consumo ficou para 1º de março de 2027. A data foi definida nesta segunda-feira pelo ministro Dias Toffoli, d",
+"hora": "21/12 14:25",
+"p": 1797873912,
+"outros": []
+},
 {
 "id": 1628,
 "nota": 7,
@@ -43,11 +54,23 @@
 "f": "UOL",
 "t": "Toffoli homologa acordo e adia cobrança de impostos da reforma tributária",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/toffoli-homologa-acordo-da-tributaria-e-pede-sessao-virtual-no-recesso.ghtm"
+}
+]
 },
 {
-"f": "O Globo",
-"t": "Toffoli homologa acordo para adiar nova etapa da Reforma Tributária para março",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/21/toffoli-homologa-acordo-para-adiar-nova-etapa-da-reforma-tributaria-para-marco.ghtml"
+"id": 1629,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Presidente do MDB confirma Renan, Jader e Isnaldo como ministros no quarto mandato de Lula",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/21/presidente-do-mdb-confirma-renan-jader-e-isnaldo-como-ministros-no-quarto-mandato-de-lula.ghtml",
+"sub": "O presidente do MDB, Baleia Rossi, confirmou, após se reunir com o presidente Luiz Inácio Lula da Silva nesta segunda-feira, que o partido ocupará os ministérios dos Transportes, das Comunicações e das Relações Institucionais no quarto mandato do petista. Além disso, segundo o dirigente, o senador M",
+"hora": "21/12 14:12",
+"p": 1797873158,
+"outros": [
+{
+"f": "UOL",
+"t": "Quem é Esther Dweck, mantida por Lula para 4º mandato",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/ministra-mantida-por-lula-comandou-concurso-unificado.ghtm"
 }
 ]
 },
