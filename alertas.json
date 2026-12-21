@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 11:22",
+"atualizado": "21/12 12:00",
 "alertas": [
+{
+"id": 1605,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "CNJ cria órgão que pode travar pagamento de precatórios contestados pelo governo",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/21/cnj-cria-orgao-que-pode-travar-pagamento-de-precatorios-contestados-pelo-governo.ghtml",
+"sub": "O Conselho Nacional de Justiça (CNJ) regulamentou na última sexta-feira o órgão que irá julgar contestações de dívidas judiciais, os chamados precatórios. Com a criação da Câmara de Conformidade de Precatórios, os pagamentos contestados ficarão travados durante a análise, o que, nas projeções do Min",
+"hora": "21/12 11:48",
+"p": 1797864481,
+"outros": []
+},
 {
 "id": 1604,
 "nota": 7,
@@ -291,6 +302,11 @@
 "f": "CNN Brasil",
 "t": "Adiar reforma tributária pode ter impacto de até R$ 11,3 bi, segundo governo",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiar-reforma-tributaria-pode-ter-impacto-de-ate-r-113-bi-segundo-governo/"
+},
+{
+"f": "CNN Brasil",
+"t": "Abrafrigo alerta para risco de falências no setor frigorífico com reforma tributária",
+"l": "https://www.cnnbrasil.com.br/agro/abrafrigo-alerta-para-risco-de-falencias-no-setor-frigorifico-com-reforma-tributaria/"
 }
 ]
 },
@@ -414,7 +430,13 @@
 "sub": "Considerada “cota” de Janja no governo Lula, Margareth Menezes contou com a atuação da primeira-dama nos bastidores para permanecer no cargo",
 "hora": "20/12 17:19",
 "p": 1797797967,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Margareth manterá número 2 no Ministério da Cultura",
+"l": "https://www.metropoles.com/colunas/milena-teixeira/margareth-mantera-numero-2-no-ministerio-da-cultura"
+}
+]
 },
 {
 "id": 1564,
