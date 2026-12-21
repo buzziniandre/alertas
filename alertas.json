@@ -1,5 +1,5 @@
 {
-"atualizado": "21/12 15:36",
+"atualizado": "21/12 15:38",
 "alertas": [
 {
 "id": 1642,
@@ -181,6 +181,11 @@
 "f": "CNN Brasil",
 "t": "Câmara aprova projeto que permite dividir emendas de bancada entre fundos municipais",
 "l": "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-que-permite-dividir-emendas-de-bancada-entre-fundos-municipais/"
+},
+{
+"f": "Valor",
+"t": "Câmara aprova flexibilizar distribuição de emendas de bancada",
+"l": "https://valor.globo.com/politica/noticia/2026/12/21/cmara-aprova-flexibilizar-distribuio-de-emendas-de-bancada.ghtml"
 }
 ]
 },
@@ -1773,23 +1778,6 @@
 "f": "G1",
 "t": "Reforma tributária: entenda o que são CBS e IBS e o que muda em 2027",
 "l": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml"
-}
-]
-},
-{
-"id": 1539,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Lula participa de live em meio à expectativa de anúncios de ministros",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/19/lula-participa-de-live-em-meio-a-expectativa-de-anuncios-de-ministros.ghtm",
-"sub": "O presidente Lula (PT) participa amanhã de uma transmissão ao vivo, às 11h, ao lado do deputado federal André Janones (Rede-MG), na chamada live do \"Exército do Lula\", em meio à expectativa do anúncio de novos nomes para a composição da Esplanada a partir de janeiro de 2027.",
-"hora": "19/12 15:34",
-"p": 1797705278,
-"outros": [
-{
-"f": "SBT News",
-"t": "Lula fará live neste domingo em meio à expectativa sobre ministérios",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-fara-live-neste-domingo-em-meio-a-expectativa-sobre-ministerios"
 }
 ]
 }
