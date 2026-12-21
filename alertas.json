@@ -1,5 +1,5 @@
 {
-"atualizado": "21/12 12:04",
+"atualizado": "21/12 12:09",
 "alertas": [
 {
 "id": 1606,
@@ -1302,23 +1302,6 @@
 "f": "Veja",
 "t": "CNJ institui Câmara de Precatórios com novas regras para minar irregularidades",
 "l": "https://veja.abril.com.br/economia/cnj-institui-camara-de-precatorios-com-novas-regras-para-minar-irregularidades/"
-}
-]
-},
-{
-"id": 1536,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "STF aprova proposta que barra ‘pautas-bomba’ do Congresso",
-"link": "https://www.estadao.com.br/economia/stf-aprova-proposta-que-barra-pautas-bomba-do-congresso-npr/",
-"sub": "STF aprova proposta que barra pautas-bomba do Congresso, reduzindo risco fiscal e pressões sobre a curva de juros.",
-"hora": "19/12 11:50",
-"p": 1797691818,
-"outros": [
-{
-"f": "UOL",
-"t": "STF aprova proposta que barra 'pautas-bomba' do Congresso",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/19/stf-aprova-proposta-que-barra-pautas-bomba-do-congresso.htm"
 }
 ]
 }
