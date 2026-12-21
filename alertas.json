@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 15:01",
+"atualizado": "21/12 15:08",
 "alertas": [
+{
+"id": 1639,
+"nota": 8,
+"fonte": "Veja",
+"titulo": "Lula convida Jader, Renan Filho e Isnaldo para ministérios",
+"link": "https://veja.abril.com.br/politica/lula-convida-jader-renan-filho-e-isnaldo-para-ministerios/",
+"sub": "Marcelo Castro também deve assumir a liderança do governo no Congresso",
+"hora": "21/12 15:05",
+"p": 1797876353,
+"outros": []
+},
 {
 "id": 1637,
 "nota": 7,
@@ -175,6 +186,11 @@
 "f": "UOL",
 "t": "Lula decide que Isnaldo Bulhões (MDB)vai comandar a articulação política",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/lula-decide-que-isnaldo-bulhoes-mdb-chefiara-as-relacoes-institucionais.ghtm"
+},
+{
+"f": "Poder360",
+"t": "Renan Filho, Jader e Isnaldo Bulhões serão ministros do Lula 4",
+"l": "https://www.poder360.com.br/poder-governo/renan-filho-jader-e-isnaldo-bulhoes-serao-ministros-do-lula-4/"
 }
 ]
 },
