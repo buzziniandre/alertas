@@ -1,5 +1,5 @@
 {
-"atualizado": "21/12 19:07",
+"atualizado": "21/12 19:38",
 "alertas": [
 {
 "id": 1659,
@@ -42,6 +42,11 @@
 "f": "Veja",
 "t": "Fux acompanha Toffoli, e STF tem dois votos a favor de adiamento da reforma tributária",
 "l": "https://veja.abril.com.br/brasil/stf-adiamento-reforma-tributaria/"
+},
+{
+"f": "Estadão",
+"t": "Fux acompanha Toffoli e endossa acordo que adia reforma tributária para 1º de março de 2027",
+"l": "https://www.estadao.com.br/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027/"
 }
 ]
 },
@@ -54,7 +59,13 @@
 "sub": "Ministros votam para validar acordo que posterga para março de 2027 a cobrança dos novos tributos; julgamento termina nesta terça-feira (22)",
 "hora": "21/12 18:39",
 "p": 1797889157,
-"outros": []
+"outros": [
+{
+"f": "CBN",
+"t": "STF tem dois votos para adiar início da cobrança de novos tributos da Reforma Tributária",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/21/stf-tem-dois-votos-para-adiar-inicio-da-cobranca-de-novos-tributos-da-reforma-tributaria.ghtml"
+}
+]
 },
 {
 "id": 1655,
@@ -1713,17 +1724,6 @@
 "sub": "Novos nomes cotados para cargos no primeiro escalão do governo Lula 4.",
 "hora": "19/12 19:40",
 "p": 1797720047,
-"outros": []
-},
-{
-"id": 1551,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "PSB e PCdoB tentam convencer Lula a entregar ministérios de ‘porteira fechada’",
-"link": "https://veja.abril.com.br/politica/psb-e-pcdob-tentam-convencer-lula-a-entregar-ministerios-de-porteira-fechada/",
-"sub": "Aliados do governo querem controle sobre órgãos subordinados às pastas da Ciência, Tecnologia e Inovação e do Meio Ambiente",
-"hora": "19/12 19:35",
-"p": 1797719704,
 "outros": []
 }
 ]
