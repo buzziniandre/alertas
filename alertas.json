@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 15:14",
+"atualizado": "21/12 15:25",
 "alertas": [
+{
+"id": 1641,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Quem é o ex-metalúrgico que segue no comando do Ministério do Trabalho",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/ex-metalurgico-segue-no-trabalho-com-jornada-e-aplicativos-na-agenda.ghtm",
+"sub": "O presidente Lula confirmou Luiz Marinho no Ministério do Trabalho e Emprego para o mandato que começa em janeiro de 2027, segundo o Jota.",
+"hora": "21/12 15:22",
+"p": 1797877342,
+"outros": []
+},
 {
 "id": 1640,
 "nota": 7,
@@ -32,7 +43,13 @@
 "sub": "Proposta permite distribuir recursos de uma mesma emenda de bancada entre fundos municipais e elimina limite mínimo por parcela",
 "hora": "21/12 14:46",
 "p": 1797875209,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Câmara aprova projeto que permite fatiar emendas à assistência social e enviá-las a mais de um município",
+"l": "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/camara-aprova-projeto-que-permite-fatiar-emendas-a-assistencia-social-e-envia-las-a-mais-de-um-municipio.shtml"
+}
+]
 },
 {
 "id": 1638,
@@ -148,6 +165,11 @@
 "f": "Metrópoles",
 "t": "Câmara aprova flexibilização na distribuição de emendas de bancada",
 "l": "https://www.metropoles.com/brasil/camara-aprova-flexibilizacao-na-distribuicao-de-emendas-de-bancada"
+},
+{
+"f": "CNN Brasil",
+"t": "Câmara aprova projeto que permite dividir emendas de bancada entre fundos municipais",
+"l": "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-que-permite-dividir-emendas-de-bancada-entre-fundos-municipais/"
 }
 ]
 },
