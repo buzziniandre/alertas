@@ -1,5 +1,5 @@
 {
-"atualizado": "21/12 17:50",
+"atualizado": "21/12 18:06",
 "alertas": [
 {
 "id": 1654,
@@ -273,6 +273,11 @@
 "f": "UOL",
 "t": "Adiamento da Reforma Tributária empurra cobrança de três novos impostos para março de 2027",
 "l": "https://tnonline.uol.com.br/noticias/cotidiano/adiamento-da-reforma-tributaria-empurra-cobranca-de-tres-novos-impostos-para-marco-de-2027-1184133"
+},
+{
+"f": "UOL",
+"t": "STF começa julgamento para adiar reforma tributária; Toffoli vota a favor",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/21/stf-primeiros-votos-adiamento-reforma-tributaria.ghtm"
 }
 ]
 },
@@ -1645,78 +1650,6 @@
 "hora": "19/12 18:42",
 "p": 1797716529,
 "outros": []
-},
-{
-"id": 1549,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Lula publica MP após acordo do BRB ser homologado por Fux no STF",
-"link": "https://www.metropoles.com/colunas/grande-angular/lula-publica-mp-apos-acordo-do-brb-ser-homologado-por-fux-no-stf",
-"sub": "Medida Provisória foi publicada neste sábado e institui regime transitório para preservar integridade dos depósitos judiciais junto ao BRB",
-"hora": "19/12 18:03",
-"p": 1797714202,
-"outros": [
-{
-"f": "Folha",
-"t": "Governo Lula publica medida provisória que regulamenta acordo para socorrer BRB",
-"l": "https://c-level.folha.uol.com.br/financas/2026/12/governo-lula-publica-medida-provisoria-que-regulamenta-acordo-para-socorrer-brb.shtml"
-},
-{
-"f": "G1",
-"t": "Lula assina Medida Provisória que dá garantias jurídicas para acordo que busca salvar BRB",
-"l": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/19/lula-assina-medida-provisoria-que-da-garantias-juridicas-para-acordo-que-busca-salvar-brb.ghtml"
-},
-{
-"f": "UOL",
-"t": "Lula edita MP após STF homologar acordo sobre depósitos no BRB",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/19/lula-edita-mp-apos-stf-homologar-acordo-sobre-depositos-no-brb.ghtm"
-},
-{
-"f": "O Globo",
-"t": "Lula publica MP para viabilizar acordo de socorro ao BRB homologado pelo STF",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/19/lula-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb-homologado-pelo-stf.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Lula publica MP que autoriza crédito de R$ 3 bilhões ao BRB",
-"l": "https://www.poder360.com.br/poder-governo/lula-publica-mp-que-autoriza-credito-de-r-3-bilhoes-ao-brb/"
-},
-{
-"f": "CNN Brasil",
-"t": "Governo Lula publica MP após acordo do BRB ser homologado por Fux no STF",
-"l": "https://www.cnnbrasil.com.br/politica/governo-lula-publica-mp-apos-acordo-do-brb-ser-homologado-por-fux-no-stf/"
-},
-{
-"f": "Valor",
-"t": "Governo publica MP para viabilizar acordo de socorro ao BRB",
-"l": "https://valor.globo.com/financas/noticia/2026/12/19/governo-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb.ghtml"
-},
-{
-"f": "Estadão",
-"t": "Governo Lula publica MP para viabilizar socorro de R$ 3 bilhões da Caixa ao BRB",
-"l": "https://www.estadao.com.br/economia/governo-lula-publica-mp-para-viabilizar-socorro-de-r-3-bilhoes-da-caixa-ao-brb/"
-},
-{
-"f": "CNN Brasil",
-"t": "Fux flexibiliza regras para empréstimo ao governo do DF em acordo de socorro ao BRB",
-"l": "https://www.cnnbrasil.com.br/politica/fux-flexibiliza-regras-para-emprestimo-ao-governo-do-df-em-acordo-de-socorro-ao-brb/"
-},
-{
-"f": "PlatôBR",
-"t": "O que Lula incluiu na MP enviada ao Congresso para salvar o BRB",
-"l": "https://platobr.com.br/o-que-lula-incluiu-na-mp-enviada-ao-congresso-para-salvar-o-brb"
-},
-{
-"f": "Metrópoles",
-"t": "Fux diz que acordo sobre BRB abrevia litígio e assegura resultado eficiente",
-"l": "https://www.metropoles.com/colunas/grande-angular/fux-diz-que-acordo-sobre-brb-abrevia-litigio-e-assegura-resultado-eficiente"
-},
-{
-"f": "Metrópoles",
-"t": "Celina se reunirá com servidores para detalhar medidas do acordo do BRB",
-"l": "https://www.metropoles.com/distrito-federal/celina-se-reunira-com-servidores-do-brb-para-detalhar-plano-de-recuperacao"
-}
-]
 }
 ]
 }
