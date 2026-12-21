@@ -1,10 +1,10 @@
 {
  "periodo": [
-  "19/12 00:00",
-  "20/12 00:00"
+  "20/12 00:00",
+  "21/12 00:00"
  ],
  "ciclos": {
-  "total": 660,
+  "total": 659,
   "falhos": 0,
   "maior_intervalo_sem_ciclo_bom_min": 3,
   "duracao_media_s": 11
@@ -13,206 +13,166 @@
   {
    "tipo": "fonte",
    "fonte": "Valor (impresso)",
-   "n": 660,
-   "de": "00:00",
-   "ate": "23:59",
-   "exemplo": "https://valor.globo.com/impresso/20261219/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261219/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+   "n": 659,
+   "de": "00:01",
+   "ate": "23:58",
+   "exemplo": "https://valor.globo.com/impresso/20261220/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261220/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   {
    "tipo": "fonte_vazia",
    "fonte": "Valor (impresso)",
-   "n": 660,
-   "de": "00:00",
-   "ate": "23:59",
+   "n": 659,
+   "de": "00:01",
+   "ate": "23:58",
    "exemplo": "https://valor.globo.com/impresso/{data}/"
   },
   {
    "tipo": "fonte",
-   "fonte": "SBT News",
-   "n": 133,
-   "de": "05:20",
-   "ate": "16:24",
-   "exemplo": "https://sbtnews.sbt.com.br/rss.xml: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)"
-  },
-  {
-   "tipo": "fonte",
    "fonte": "Veja",
-   "n": 65,
-   "de": "08:01",
-   "ate": "21:57",
+   "n": 68,
+   "de": "08:00",
+   "ate": "21:56",
    "exemplo": "https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-  },
-  {
-   "tipo": "gemini",
-   "fonte": "gemini-flash-lite-latest",
-   "n": 40,
-   "de": "00:02",
-   "ate": "14:08",
-   "exemplo": "HTTP 503"
-  },
-  {
-   "tipo": "gemini",
-   "fonte": "gemini-3.5-flash-lite",
-   "n": 38,
-   "de": "00:02",
-   "ate": "12:02",
-   "exemplo": "HTTP 503"
-  },
-  {
-   "tipo": "fonte",
-   "fonte": "UOL",
-   "n": 10,
-   "de": "00:09",
-   "ate": "14:39",
-   "exemplo": "https://rss.uol.com.br/feed/noticias.xml: The read operation timed out"
-  },
-  {
-   "tipo": "fonte_vazia",
-   "fonte": "UOL",
-   "n": 7,
-   "de": "00:00",
-   "ate": "20:32",
-   "exemplo": "https://rss.uol.com.br/feed/noticias.xml"
   },
   {
    "tipo": "telegram",
    "fonte": "getUpdates",
-   "n": 6,
+   "n": 14,
    "de": "22:14",
    "ate": "22:14",
    "exemplo": "Bad Gateway"
   },
   {
    "tipo": "fonte",
-   "fonte": "Estadão",
-   "n": 1,
-   "de": "02:21",
-   "ate": "02:21",
-   "exemplo": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/politica/: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010)"
+   "fonte": "UOL",
+   "n": 11,
+   "de": "00:23",
+   "ate": "23:22",
+   "exemplo": "https://rss.uol.com.br/feed/noticias.xml: The read operation timed out"
   },
   {
    "tipo": "fonte_vazia",
-   "fonte": "SBT News",
-   "n": 1,
-   "de": "17:30",
-   "ate": "17:30",
-   "exemplo": "https://sbtnews.sbt.com.br/rss.xml"
+   "fonte": "UOL",
+   "n": 6,
+   "de": "12:58",
+   "ate": "23:43",
+   "exemplo": "https://rss.uol.com.br/feed/economia.xml"
   },
   {
-   "tipo": "github",
-   "fonte": "alertas.json",
+   "tipo": "gemini",
+   "fonte": "gemini-flash-lite-latest",
    "n": 1,
-   "de": "13:20",
-   "ate": "13:20",
-   "exemplo": "The write operation timed out"
+   "de": "12:34",
+   "ate": "12:34",
+   "exemplo": "HTTP 503"
   }
  ],
  "fontes_sem_noticia": [
   "Valor (impresso)"
  ],
  "lidos_por_fonte": {
-  "CBN": 18,
-  "CNN Brasil": 127,
-  "Estadão": 26,
+  "CBN": 12,
+  "CNN Brasil": 96,
+  "Estadão": 23,
   "Folha": 130,
-  "G1": 14,
-  "Metrópoles": 210,
-  "O Globo": 172,
-  "PlatôBR": 7,
-  "Poder360": 95,
-  "SBT News": 40,
-  "UOL": 300,
-  "Valor": 44,
-  "Veja": 87
+  "G1": 24,
+  "Metrópoles": 184,
+  "O Globo": 157,
+  "PlatôBR": 5,
+  "Poder360": 83,
+  "SBT News": 32,
+  "UOL": 264,
+  "Valor": 34,
+  "Veja": 70
  },
  "gemini": {
-  "chamadas": 421,
-  "tokens_in": 2534026,
-  "tokens_out": 76267
+  "chamadas": 407,
+  "tokens_in": 2260654,
+  "tokens_out": 71162
  },
  "alertas": {
-  "total": 30,
-  "fatos_repetidos_sem_aviso": 25
+  "total": 31,
+  "fatos_repetidos_sem_aviso": 28
  },
  "atraso_alerta_min": {
-  "mediana": 1.8817812561988831,
-  "p90": 12.898602187633514,
-  "max": 23.818742442131043,
+  "mediana": 2.097020987669627,
+  "p90": 11.102317802111308,
+  "max": 17.327284304300942,
   "mais_lentos": [
-   {
-    "min": 24,
-    "fonte": "Estadão",
-    "titulo": "Fazenda aceita acordo e pede ao STF para adiar início da reforma tributária para março de 2027"
-   },
    {
     "min": 17,
     "fonte": "Estadão",
-    "titulo": "STF aprova proposta que barra ‘pautas-bomba’ do Congresso"
+    "titulo": "Adiamento da reforma tributária pode custar até R$ 11,3 bi aos cofres do governo federal em 2027"
    },
    {
-    "min": 13,
-    "fonte": "UOL",
-    "titulo": "Lula participa de live amanhã em meio à expectativa sobre anúncios de Ministérios"
+    "min": 14,
+    "fonte": "O Globo",
+    "titulo": "Só 11 mil empresas pagam imposto sobre dividendos, e arrecadação frustra governo"
+   },
+   {
+    "min": 11,
+    "fonte": "O Globo",
+    "titulo": "Adiamento da Reforma Tributária pode ter impacto fiscal de até R$ 11,3 bilhões, estima governo"
    }
   ]
  },
  "atraso_coleta_min": {
   "CBN": {
-   "mediana": 11.3,
-   "p90": 22.2,
-   "n": 18
+   "mediana": 7.7,
+   "p90": 24.9,
+   "n": 12
   },
   "Estadão": {
-   "mediana": 11.7,
-   "p90": 29.4,
-   "n": 26
+   "mediana": 13.5,
+   "p90": 27.6,
+   "n": 23
   },
   "Folha": {
-   "mediana": 4.2,
-   "p90": 5.9,
+   "mediana": 4.6,
+   "p90": 5.8,
    "n": 130
   },
   "G1": {
-   "mediana": 2.9,
-   "p90": 4.9,
-   "n": 14
+   "mediana": 5.1,
+   "p90": 6.9,
+   "n": 24
   },
   "O Globo": {
-   "mediana": 7.2,
-   "p90": 11.5,
-   "n": 172
+   "mediana": 8.2,
+   "p90": 13.5,
+   "n": 157
   },
   "PlatôBR": {
-   "mediana": 1.2,
-   "p90": 2.4,
-   "n": 7
+   "mediana": 0.4,
+   "p90": 1.9,
+   "n": 5
   },
   "Poder360": {
    "mediana": 1.6,
-   "p90": 2.6,
-   "n": 95
+   "p90": 2.4,
+   "n": 83
   },
   "SBT News": {
-   "mediana": 3.2,
-   "p90": 5.6,
-   "n": 40
+   "mediana": 3.1,
+   "p90": 4.5,
+   "n": 32
   },
   "UOL": {
-   "mediana": 4.1,
-   "p90": 11.7,
-   "n": 300
+   "mediana": 4.3,
+   "p90": 12.2,
+   "n": 264
   },
   "Valor": {
-   "mediana": 6.1,
-   "p90": 10.1,
-   "n": 44
+   "mediana": 6.0,
+   "p90": 9.5,
+   "n": 34
   },
   "Veja": {
-   "mediana": 1.8,
-   "p90": 3.5,
-   "n": 87
+   "mediana": 2.2,
+   "p90": 3.8,
+   "n": 70
   }
  },
- "gerado": "2026-12-20 06:46",
- "texto": "Robô de notícias — saúde de 19/12 00:00 a 20/12 00:00\n\nCiclos: 660 (0 com problema); maior intervalo sem ciclo bom: 3 min; duração média 11 s.\nGemini: 421 chamadas, 2,534,026 tokens de entrada, 76,267 de saída.\nAlertas: 30; fatos repetidos por outros veículos (sem notificação): 25.\n\nERROS E FALHAS\n- fonte não respondeu — Valor (impresso): 660x (00:00–23:59). Ex.: https://valor.globo.com/impresso/20261219/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261219/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n- fonte respondeu sem notícias — Valor (impresso): 660x (00:00–23:59). Ex.: https://valor.globo.com/impresso/{data}/\n- fonte não respondeu — SBT News: 133x (05:20–16:24). Ex.: https://sbtnews.sbt.com.br/rss.xml: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)\n- fonte não respondeu — Veja: 65x (08:01–21:57). Ex.: https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- Gemini recusou — gemini-flash-lite-latest: 40x (00:02–14:08). Ex.: HTTP 503\n- Gemini recusou — gemini-3.5-flash-lite: 38x (00:02–12:02). Ex.: HTTP 503\n- fonte não respondeu — UOL: 10x (00:09–14:39). Ex.: https://rss.uol.com.br/feed/noticias.xml: The read operation timed out\n- fonte respondeu sem notícias — UOL: 7x (00:00–20:32). Ex.: https://rss.uol.com.br/feed/noticias.xml\n- Telegram — getUpdates: 6x (22:14–22:14). Ex.: Bad Gateway\n- fonte não respondeu — Estadão: 1x (02:21–02:21). Ex.: https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/politica/: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010)\n- fonte respondeu sem notícias — SBT News: 1x (17:30–17:30). Ex.: https://sbtnews.sbt.com.br/rss.xml\n- gravação no GitHub — alertas.json: 1x (13:20–13:20). Ex.: The write operation timed out\n- Fontes sem nenhuma notícia no período: Valor (impresso)\n\nATRASO (minutos)\nDo horário de publicação ao alerta: mediana 2, 90% até 13, máximo 24.\n  · 24 min — Estadão: Fazenda aceita acordo e pede ao STF para adiar início da reforma tributária para março de 2027\n  · 17 min — Estadão: STF aprova proposta que barra ‘pautas-bomba’ do Congresso\n  · 13 min — UOL: Lula participa de live amanhã em meio à expectativa sobre anúncios de Ministérios\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 11.3 / 22.2 (n=18)\n  · Estadão: 11.7 / 29.4 (n=26)\n  · Folha: 4.2 / 5.9 (n=130)\n  · G1: 2.9 / 4.9 (n=14)\n  · O Globo: 7.2 / 11.5 (n=172)\n  · PlatôBR: 1.2 / 2.4 (n=7)\n  · Poder360: 1.6 / 2.6 (n=95)\n  · SBT News: 3.2 / 5.6 (n=40)\n  · UOL: 4.1 / 11.7 (n=300)\n  · Valor: 6.1 / 10.1 (n=44)\n  · Veja: 1.8 / 3.5 (n=87)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
+ "gerado": "2026-12-21 06:46",
+ "texto": "Robô de notícias — saúde de 20/12 00:00 a 21/12 00:00\n\nCiclos: 659 (0 com problema); maior intervalo sem ciclo bom: 3 min; duração média 11 s.\nGemini: 407 chamadas, 2,260,654 tokens de entrada, 71,162 de saída.\nAlertas: 31; fatos repetidos por outros veículos (sem notificação): 28.\n\nERROS E FALHAS\n- fonte não respondeu — Valor (impresso): 659x (00:01–23:58). Ex.: https://valor.globo.com/impresso/20261220/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261220/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n- fonte respondeu sem notícias — Valor (impresso): 659x (00:01–23:58). Ex.: https://valor.globo.com/impresso/{data}/\n- fonte não respondeu — Veja: 68x (08:00–21:56). Ex.: https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- Telegram — getUpdates: 14x (22:14–22:14). Ex.: Bad Gateway\n- fonte não respondeu — UOL: 11x (00:23–23:22). Ex.: https://rss.uol.com.br/feed/noticias.xml: The read operation timed out\n- fonte respondeu sem notícias — UOL: 6x (12:58–23:43). Ex.: https://rss.uol.com.br/feed/economia.xml\n- Gemini recusou — gemini-flash-lite-latest: 1x (12:34–12:34). Ex.: HTTP 503\n- Fontes sem nenhuma notícia no período: Valor (impresso)\n\nATRASO (minutos)\nDo horário de publicação ao alerta: mediana 2, 90% até 11, máximo 17.\n  · 17 min — Estadão: Adiamento da reforma tributária pode custar até R$ 11,3 bi aos cofres do governo federal em 2027\n  · 14 min — O Globo: Só 11 mil empresas pagam imposto sobre dividendos, e arrecadação frustra governo\n  · 11 min — O Globo: Adiamento da Reforma Tributária pode ter impacto fiscal de até R$ 11,3 bilhões, estima governo\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 7.7 / 24.9 (n=12)\n  · Estadão: 13.5 / 27.6 (n=23)\n  · Folha: 4.6 / 5.8 (n=130)\n  · G1: 5.1 / 6.9 (n=24)\n  · O Globo: 8.2 / 13.5 (n=157)\n  · PlatôBR: 0.4 / 1.9 (n=5)\n  · Poder360: 1.6 / 2.4 (n=83)\n  · SBT News: 3.1 / 4.5 (n=32)\n  · UOL: 4.3 / 12.2 (n=264)\n  · Valor: 6.0 / 9.5 (n=34)\n  · Veja: 2.2 / 3.8 (n=70)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
 }
