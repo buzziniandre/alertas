@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 12:32",
+"atualizado": "21/12 12:34",
 "alertas": [
+{
+"id": 1611,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Gilmar Mendes vota para proibir que ministros suspendam decisões de colegas no STF",
+"link": "https://g1.globo.com/politica/noticia/2026/12/21/gilmar-vota-para-restringir-decisoes-conflitantes-de-ministros-no-stf.ghtml",
+"sub": "Manchete atualizada (antes: “Gilmar vota para restringir decisões conflitantes de ministros no STF”). STF começa a discutir regras que evitem decisões individuais O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), votou nesta segunda-feira (21) para proibir decisões individuais de integran",
+"hora": "21/12 12:34",
+"p": 1797867283,
+"outros": []
+},
 {
 "id": 1609,
 "nota": 7,
@@ -21,17 +32,6 @@
 "sub": "A renegociação de dívidas rurais ganhou uma segunda janela. A Lei nº 15.577, publicada no Diário Oficial da União em 8 de dezembro, converteu a Medida Provisória 1.376/2026 em norma permanente, com três vetos presidenciais, e reabre a contratação das linhas especiais de crédito por 120 dias, contado",
 "hora": "21/12 12:26",
 "p": 1797866783,
-"outros": []
-},
-{
-"id": 1608,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Gilmar vota para restringir decisões conflitantes de ministros no STF",
-"link": "https://g1.globo.com/politica/noticia/2026/12/21/gilmar-vota-para-restringir-decisoes-conflitantes-de-ministros-no-stf.ghtml",
-"sub": "Gilmar vota para restringir decisões conflitantes no STF, avançando em pauta de previsibilidade fiscal.",
-"hora": "21/12 12:25",
-"p": 1797866733,
 "outros": []
 },
 {
