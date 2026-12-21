@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 15:38",
+"atualizado": "21/12 15:40",
 "alertas": [
+{
+"id": 1643,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Manifesto de organizações indígenas defende continuidade de Eloy Terena na pasta",
+"link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/manifesto-de-organizacoes-indigenas-defende-continuidade-de-eloy-terena-na-pasta.ghtml",
+"sub": "A duas semanas da posse do presidente Lula para seu quarto mandato, um manifesto assinado por caciques, lideranças e representantes de associações, conselhos e organizações indígenas foi encaminhado nesta segunda-feira ao presidente, ao vice-presidente Geraldo Alckmin e ao ministro da Secretaria-Ger",
+"hora": "21/12 15:39",
+"p": 1797878356,
+"outros": []
+},
 {
 "id": 1642,
 "nota": 7,
@@ -1746,38 +1757,6 @@
 "f": "Estadão",
 "t": "Acordo para adiar reforma tributária é protocolado no STF e pode ter aval ainda em 2026",
 "l": "https://www.estadao.com.br/economia/acordo-para-adiar-reforma-tributaria-e-protocolado-no-stf-e-pode-ter-aval-ainda-em-2026/"
-}
-]
-},
-{
-"id": 1541,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Governo propõe adiar cobrança da reforma tributária para março",
-"link": "https://www.poder360.com.br/poder-economia/governo-propoe-adiar-cobranca-da-reforma-tributaria-para-marco/",
-"sub": "Acordo depende de homologação do STF e visa a estender testes por 2 meses, mantendo os impostos atuais até fevereiro",
-"hora": "19/12 15:50",
-"p": 1797706202,
-"outros": [
-{
-"f": "Poder360",
-"t": "Confederações elogiam governo por propor adiar reforma tributária",
-"l": "https://www.poder360.com.br/reforma-tributaria-2027/confederacoes-elogiam-governo-por-propor-adiar-reforma-tributaria/"
-},
-{
-"f": "Estadão",
-"t": "Quais argumentos as empresas usaram para convencer o governo a adiar a reforma tributária?",
-"l": "https://www.estadao.com.br/economia/quais-argumentos-as-empresas-usaram-para-convencer-o-governo-a-adiar-a-reforma-tributaria/"
-},
-{
-"f": "Valor",
-"t": "Adiamento da reforma tributária reduz riscos e dá mais tempo às empresas para ajustes, defendem confederações",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/19/adiamento-da-reforma-tributaria-reduz-riscos-e-da-mais-tempo-as-empresas-para-ajustes-defendem-confederacoes.ghtml"
-},
-{
-"f": "G1",
-"t": "Reforma tributária: entenda o que são CBS e IBS e o que muda em 2027",
-"l": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml"
 }
 ]
 }
