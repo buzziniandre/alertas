@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 07:29",
+"atualizado": "21/12 07:49",
 "alertas": [
+{
+"id": 1596,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "STF vai analisar acordo entre governo e empresários para adiar Reforma Tributária",
+"link": "https://veja.abril.com.br/economia/stf-vai-analisar-acordo-entre-governo-e-empresarios-para-adiar-reforma-tributaria/",
+"sub": "Medida prevê adiamento da Reforma Tributária para o dia 1° de março de 2027",
+"hora": "21/12 07:47",
+"p": 1797850035,
+"outros": []
+},
 {
 "id": 1595,
 "nota": 7,
