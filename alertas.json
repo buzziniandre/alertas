@@ -1,5 +1,5 @@
 {
-"atualizado": "21/12 09:55",
+"atualizado": "21/12 10:12",
 "alertas": [
 {
 "id": 1600,
@@ -10,18 +10,30 @@
 "sub": "Manchete atualizada (antes: “Fachin marca sessão para analisar decisões monocráticas”). O presidente do STF (Supremo Tribunal Federal), Edson Fachin, convocou uma sessão virtual extraordinária do plenário para analisar limites de decisões monocráticas da Corte. O julgamento virtual começa às 12h des",
 "hora": "21/12 09:55",
 "p": 1797857706,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Fachin convoca sessão extraordinária para decidir se ministro pode anular decisão de colega",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/fachin-convoca-sessao-extraordinaria-para-decidir-se-ministro-pode-anular-decisao-de-colega.shtml"
+}
+]
 },
 {
 "id": 1599,
 "nota": 7,
-"fonte": "Poder360",
-"titulo": "Leia a íntegra do despacho de Fachin sobre decisões monocráticas",
-"link": "https://www.poder360.com.br/poder-integras/leia-a-integra-do-despacho-de-fachin-sobre-decisoes-monocraticas/",
-"sub": "Presidente do STF convocou sessão extraordinária do plenário virtual para discutir os limites da atuação individual dos ministros",
-"hora": "21/12 09:46",
-"p": 1797857179,
-"outros": []
+"fonte": "CBN",
+"titulo": "Fachin convoca sessão sobre decisões individuais após 'guerra' de liminares entre Dino e Fux",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/21/fachin-convoca-sessao-sobre-decisoes-individuais-apos-guerra-de-liminares-entre-dino-e-fux.ghtml",
+"sub": "O presidente do Supremo Tribunal Federal, ministro Edson Fachin, convocou uma sessão virtual extraordinária do Plenário para definir os limites das decisões individuais dos ministros da Corte. A decisão vem após a guerra das liminares da semana passada entre Flávio Dino e Luiz Fux sobre a suspensão",
+"hora": "21/12 09:45",
+"p": 1797857142,
+"outros": [
+{
+"f": "Poder360",
+"t": "Leia a íntegra do despacho de Fachin sobre decisões monocráticas",
+"l": "https://www.poder360.com.br/poder-integras/leia-a-integra-do-despacho-de-fachin-sobre-decisoes-monocraticas/"
+}
+]
 },
 {
 "id": 1598,
@@ -1231,33 +1243,6 @@
 "f": "UOL",
 "t": "STF aprova proposta que barra 'pautas-bomba' do Congresso",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/19/stf-aprova-proposta-que-barra-pautas-bomba-do-congresso.htm"
-}
-]
-},
-{
-"id": 1534,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Fachin estipula regras para suspender pagamento de precatórios irregulares",
-"link": "https://www.metropoles.com/colunas/manoela-alcantara/fachin-estipula-regras-para-suspender-pagamento-de-precatorios-irregulares",
-"sub": "Resolução do CNJ prevê suspensão do pagamento de precatórios sob suspeita de fraude, duplicidade de cobrança ou erros nos cálculos",
-"hora": "19/12 10:09",
-"p": 1797685745,
-"outros": [
-{
-"f": "Folha",
-"t": "CNJ regulamenta mecanismo que permite suspender pagamento de precatórios",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/cnj-regulamenta-mecanismo-que-permite-suspender-pagamento-de-precatorios.shtml"
-},
-{
-"f": "Valor",
-"t": "CNJ estabelece novas regras para suspender precatórios com suspeita de fraude",
-"l": "https://valor.globo.com/legislacao/noticia/2026/12/19/cnj-estabelece-novas-regras-para-suspender-precatorios-com-suspeita-de-fraude.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
-"l": "https://www.poder360.com.br/poder-justica/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios/"
 }
 ]
 }
