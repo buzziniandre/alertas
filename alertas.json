@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 14:32",
+"atualizado": "21/12 14:36",
 "alertas": [
+{
+"id": 1633,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "STF: Fachin agenda sessão virtual para análise de acordo para adiamento da implementação da reforma tributária",
+"link": "https://valor.globo.com/legislacao/noticia/2026/12/21/stf-toffoli-homologa-acordo-para-adiar-implementao-da-reforma-tributria.ghtml",
+"sub": "Manchete atualizada (antes: “STF: Toffoli homologa acordo para adiar implementação da reforma tributária”). O ministro do Supremo Tribunal Federal (STF) Dias Toffoli homologou hoje o acordo apresentado pela União e confederações empresariais para adiar em dois meses o início do período de testes da ",
+"hora": "21/12 14:36",
+"p": 1797874590,
+"outros": []
+},
 {
 "id": 1631,
 "nota": 7,
@@ -12,9 +23,19 @@
 "p": 1797874058,
 "outros": [
 {
+"f": "CBN",
+"t": "Toffoli homologa acordo que adia para março cobrança de novos tributos da Reforma Tributária",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/21/toffoli-homologa-acordo-que-adia-cobranca-de-novos-tributos-da-reforma-tributaria.ghtml"
+},
+{
 "f": "Folha",
 "t": "O que o adiamento da reforma tributária revelou",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/o-que-o-adiamento-da-reforma-tributaria-revelou.shtml"
+},
+{
+"f": "UOL",
+"t": "Toffoli adia reforma tributária para março; STF julga no virtual hoje",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/toffoli-homologa-acordo-da-tributaria-e-pede-sessao-virtual-no-recesso.ghtm"
 }
 ]
 },
@@ -65,23 +86,6 @@
 "f": "Poder360",
 "t": "STF tem 1 X 0 para proibir ministros de anularem decisões de colegas",
 "l": "https://www.poder360.com.br/poder-justica/stf-tem-1-x-0-para-proibir-ministros-de-anularem-decisoes-de-colegas/"
-}
-]
-},
-{
-"id": 1627,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "STF: Toffoli homologa acordo para adiar implementação da reforma tributária",
-"link": "https://valor.globo.com/legislacao/noticia/2026/12/21/stf-toffoli-homologa-acordo-para-adiar-implementao-da-reforma-tributria.ghtml",
-"sub": "O ministro do Supremo Tribunal Federal (STF) Dias Toffoli homologou nesta segunda-feira (21) o acordo apresentado pela União e confederações empresariais para adiar em dois meses o início do período de testes da reforma tributária sobre o consumo. Matéria exclusiva para assinantes. Para ter acesso c",
-"hora": "21/12 14:14",
-"p": 1797873284,
-"outros": [
-{
-"f": "UOL",
-"t": "Toffoli homologa acordo e adia cobrança de impostos da reforma tributária",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/toffoli-homologa-acordo-da-tributaria-e-pede-sessao-virtual-no-recesso.ghtm"
 }
 ]
 },
