@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 16:17",
+"atualizado": "21/12 16:32",
 "alertas": [
+{
+"id": 1647,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "PCdoB quer Ibama para aceitar o MMA",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/pcdob-quer-ibama-para-aceitar-o-mma.ghtml",
+"sub": "Luciana Santos (PCdoB) deve ter uma conversa com Lula entre hoje e amanhã, para possivelmente selar seu futuro no próximo governo. Ao menos é essa a expectativa em seu entorno. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "21/12 16:21",
+"p": 1797880860,
+"outros": []
+},
 {
 "id": 1646,
 "nota": 7,
@@ -158,6 +169,11 @@
 "f": "UOL",
 "t": "Toffoli homologa acordo para adiar entrada em vigor da reforma tributária para março",
 "l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/21/toffoli-homologa-acordo-para-adiar-entrada-em-vigor-da-reforma-tributaria-para-marco.htm"
+},
+{
+"f": "O Globo",
+"t": "A atuação de Trabuco no adiamento da reforma tributária e seus significados",
+"l": "https://oglobo.globo.com/economia/fabio-graner/noticia/2026/12/21/a-atuacao-de-trabuco-no-adiamento-da-reforma-tributaria-e-seus-significados.ghtml"
 }
 ]
 },
@@ -366,6 +382,11 @@
 "f": "CBN",
 "t": "Lula confirma ao MDB três ministérios e liderança do governo no Congresso",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/21/lula-confirma-tres-ministerios-para-o-mdb-partido-tambem-indica-novo-lider-do-governo-no-congresso.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Conheça os nomes do MDB escolhidos por Lula para integrarem governo em 2027",
+"l": "https://www.metropoles.com/brasil/conheca-os-nomes-do-mdb-escolhidos-por-lula-para-integrarem-governo-em-2027"
 }
 ]
 },
