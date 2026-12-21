@@ -1,5 +1,5 @@
 {
-"atualizado": "21/12 14:56",
+"atualizado": "21/12 15:01",
 "alertas": [
 {
 "id": 1637,
@@ -21,6 +21,17 @@
 "sub": "Proposta permite distribuir recursos de uma mesma emenda de bancada entre fundos municipais e elimina limite mínimo por parcela",
 "hora": "21/12 14:46",
 "p": 1797875209,
+"outros": []
+},
+{
+"id": 1638,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Lula escolhe Jader Filho para Comunicações e Renan Filho para Transportes",
+"link": "https://www.estadao.com.br/politica/lula-escolhe-jader-filho-para-comunicacoes-e-renan-filho-para-transportes/",
+"sub": "Definição oficial de Jader Filho e Renan Filho para pastas estratégicas reforça acordo político com o MDB.",
+"hora": "21/12 14:42",
+"p": 1797874970,
 "outros": []
 },
 {
@@ -220,7 +231,13 @@
 "sub": "Manchete atualizada (antes: “Lula dá 3 ministérios e liderança do governo no Congresso para o MDB”).",
 "hora": "21/12 14:01",
 "p": 1797872509,
-"outros": []
+"outros": [
+{
+"f": "CBN",
+"t": "Lula confirma ao MDB três ministérios e liderança do governo no Congresso",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/21/lula-confirma-tres-ministerios-para-o-mdb-partido-tambem-indica-novo-lider-do-governo-no-congresso.ghtml"
+}
+]
 },
 {
 "id": 1621,
