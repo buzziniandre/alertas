@@ -1,6 +1,28 @@
 {
-"atualizado": "21/12 00:07",
+"atualizado": "21/12 00:10",
 "alertas": [
+{
+"id": 1586,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Lula deve anunciar restante da equipe do novo governo nesta semana; saiba quais pastas ainda faltam ser definidas",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/21/lula-deve-anunciar-restante-da-equipe-do-novo-governo-nesta-semana-saiba-quais-pastas-ainda-faltam-ser-definidas.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) deve anunciar nesta semana os demais nomes que irão compor o primeiro escalão de seu quarto mandato, que terá início no dia 5 de janeiro. Durante uma transmissão ao vivo com o deputado federal André Janones (Avante-MG), neste domingo, o petista afirmou que",
+"hora": "21/12 00:00",
+"p": 1797822000,
+"outros": []
+},
+{
+"id": 1587,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "STF deve analisar proposta de adiar Reforma Tributária após acordo do governo com confederações empresariais",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/21/stf-deve-analisar-proposta-de-adiar-reforma-tributaria-apos-acordo-do-governo-com-confederacoes-empresariais.ghtml",
+"sub": "O Supremo Tribunal Federal (STF) deve voltar a analisar o calendário de implementação da Reforma Tributária após o governo do presidente Luiz Inácio Lula da Silva firmar um acordo com confederações empresariais para adiar de 1º de janeiro para 1º de março de 2027 o início da cobrança dos novos tribu",
+"hora": "21/12 00:00",
+"p": 1797822000,
+"outros": []
+},
 {
 "id": 1585,
 "nota": 7,
