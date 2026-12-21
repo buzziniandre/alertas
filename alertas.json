@@ -1,15 +1,15 @@
 {
-"atualizado": "21/12 15:08",
+"atualizado": "21/12 15:14",
 "alertas": [
 {
-"id": 1639,
-"nota": 8,
-"fonte": "Veja",
-"titulo": "Lula convida Jader, Renan Filho e Isnaldo para ministérios",
-"link": "https://veja.abril.com.br/politica/lula-convida-jader-renan-filho-e-isnaldo-para-ministerios/",
-"sub": "Marcelo Castro também deve assumir a liderança do governo no Congresso",
-"hora": "21/12 15:05",
-"p": 1797876353,
+"id": 1640,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Cotado para pasta da Justiça apoia mandato de 12 anos para ministros do STF",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/cotado-para-justica-apoia-mandato-de-12-anos-para-ministros-do-stf.ghtm",
+"sub": "O advogado Marco Aurélio Carvalho, cotado para o Ministério da Justiça, já endossou propostas para fazer uma reforma no STF (Supremo Tribunal Federal), como fixar tempo para mandatos e a adoção de um código de ética.",
+"hora": "21/12 15:12",
+"p": 1797876740,
 "outros": []
 },
 {
@@ -43,7 +43,13 @@
 "sub": "Definição oficial de Jader Filho e Renan Filho para pastas estratégicas reforça acordo político com o MDB.",
 "hora": "21/12 14:42",
 "p": 1797874970,
-"outros": []
+"outros": [
+{
+"f": "Veja",
+"t": "Lula fecha acordo com o MDB, que terá três ministérios e vai liderar o governo no Congresso",
+"l": "https://veja.abril.com.br/politica/lula-convida-jader-renan-filho-e-isnaldo-para-ministerios/"
+}
+]
 },
 {
 "id": 1635,
@@ -137,7 +143,13 @@
 "sub": "A Câmara dos Deputados aprovou nesta segunda-feira um projeto de lei complementar que flexibiliza as regras de distribuição das emendas parlamentares de bancada estadual. O texto permite que os congressistas destinem recursos de uma mesma emenda a diferentes municípios para financiar ações de assist",
 "hora": "21/12 14:24",
 "p": 1797873875,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Câmara aprova flexibilização na distribuição de emendas de bancada",
+"l": "https://www.metropoles.com/brasil/camara-aprova-flexibilizacao-na-distribuicao-de-emendas-de-bancada"
+}
+]
 },
 {
 "id": 1628,
@@ -191,6 +203,11 @@
 "f": "Poder360",
 "t": "Renan Filho, Jader e Isnaldo Bulhões serão ministros do Lula 4",
 "l": "https://www.poder360.com.br/poder-governo/renan-filho-jader-e-isnaldo-bulhoes-serao-ministros-do-lula-4/"
+},
+{
+"f": "Valor",
+"t": "Presidente do MDB confirma Renan, Jader Filho e Isnaldo Bulhões como ministros do Lula 4",
+"l": "https://valor.globo.com/politica/noticia/2026/12/21/presidente-do-mdb-confirma-renan-jader-filho-e-isnaldo-bulhoes-como-ministros-no-lula-4.ghtml"
 }
 ]
 },
@@ -213,6 +230,11 @@
 "f": "CNN Brasil",
 "t": "STF homologa acordo e reforma tributária é adiada para março de 2027",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/stf-homologa-acordo-e-reforma-tributaria-e-adiada-para-marco-de-2027/"
+},
+{
+"f": "Veja",
+"t": "Reforma tributária é adiada para março: veja o que muda para empresas e contribuintes",
+"l": "https://veja.abril.com.br/economia/reforma-tributaria-e-adiada-para-marco-veja-o-que-muda-para-empresas-e-contribuintes/"
 }
 ]
 },
