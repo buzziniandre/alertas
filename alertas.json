@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 04:10",
+"atualizado": "21/12 04:25",
 "alertas": [
+{
+"id": 1589,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula deve retomar reuniões com o Centrão e tenta fechar desenho da Esplanada antes do Natal",
+"link": "https://www.cnnbrasil.com.br/politica/lula-retoma-reunioes-com-o-centrao-e-tenta-fechar-desenho-da-esplanada-antes-do-natal/",
+"sub": "Negociações com o Centrão para fechar a Esplanada definem o desenho político e fiscal do novo mandato.",
+"hora": "21/12 04:25",
+"p": 1797837956,
+"outros": []
+},
 {
 "id": 1588,
 "nota": 7,
