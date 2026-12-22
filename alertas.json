@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 12:07",
+"atualizado": "22/12 12:18",
 "alertas": [
+{
+"id": 1685,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Presidente do MDB confirma Isnaldo, Jader e Renan Filho como ministros no 4º mandato de Lula",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/22/presidente-do-mdb-confirma-isnaldo-jader-e-renan-filho-como-ministros-no-4-mandato-de-lula.htm",
+"sub": "presidente do MDB, Baleia Rossi, confirmou que o partido terá três ministérios no quarto mandato do presidente Luiz Inácio Lula da Silva (PT). O deputado federal Isnaldo Bulhões (MDB-AL) assumirá a ...",
+"hora": "22/12 12:09",
+"p": 1797952140,
+"outros": []
+},
 {
 "id": 1684,
 "nota": 7,
@@ -32,7 +43,13 @@
 "sub": "A Advocacia-Geral da União (AGU) estima que o adiamento da Reforma Tributária poderá provocar um rombo de R$ 11,3 bilhões",
 "hora": "22/12 11:18",
 "p": 1797949091,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Setor produtivo vê adiamento da tributária como positivo, mas ressalta prazo apertado",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/setor-produtivo-ve-adiamento-da-tributaria-como-positivo-mas-ressalta-prazo-apertado/"
+}
+]
 },
 {
 "id": 1681,
@@ -53,6 +70,11 @@
 "f": "UOL",
 "t": "Guimarães diz que deixa ministério por motivo de saúde; pasta irá para MDB",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/guimaraes-diz-que-deixa-ministerio-por-motivo-de-saude-pasta-ira-para-mdb.htm"
+},
+{
+"f": "Folha",
+"t": "'Quem for para o governo é para ser 100% governo', diz ministro após Lula tirar articulação política do PT",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/quem-for-para-o-governo-e-para-ser-100-governo-diz-ministro-apos-lula-tirar-articulacao-politica-do-pt.shtml"
 }
 ]
 },
@@ -657,7 +679,13 @@
 "sub": "O presidente Luiz Inácio Lula da Silva definiu mais três nomes para integrar seu governo a partir de 2027. Jader Filho será o ministro das Comunicações. Renan Filho volta a ocupar a pasta dos Transportes e Isnaldo Bulhões Junior ficará com a Secretaria de Relações Institucionais.",
 "hora": "21/12 15:48",
 "p": 1797878880,
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Presidente do MDB confirma Isnaldo, Jader e Renan Filho como ministros no quarto mandato de Lula",
+"l": "https://www.estadao.com.br/politica/presidente-do-mdb-confirma-isnaldo-jader-e-renan-filho-como-ministros-no-quarto-mandato-de-lula/"
+}
+]
 },
 {
 "id": 1644,
