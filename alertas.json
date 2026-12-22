@@ -1,5 +1,5 @@
 {
-"atualizado": "22/12 18:07",
+"atualizado": "22/12 18:10",
 "alertas": [
 {
 "id": 1712,
@@ -10,6 +10,17 @@
 "sub": "Nove anos após falar em traidores de Dilma, presidente convida Aguinaldo Ribeiro para ministério; lei que paga artistas fica para fevereiro",
 "hora": "22/12 18:05",
 "p": 1797973526,
+"outros": []
+},
+{
+"id": 1713,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Lula se reúne com João Campos e o convida para ministério",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/lula-se-reune-com-joao-campos-e-o-convida-para-ministerio.ghtml",
+"sub": "Lula e João Campos se reuniram nesta segunda-feira em Brasília. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "22/12 18:01",
+"p": 1797973260,
 "outros": []
 },
 {
