@@ -1,5 +1,5 @@
 {
-"atualizado": "22/12 17:17",
+"atualizado": "22/12 17:22",
 "alertas": [
 {
 "id": 1705,
@@ -10,6 +10,17 @@
 "sub": "O governador em exercício Ricardo Couto anunciou que o Estado do Rio fechará o ano de 2026 com superávit de R$ 6 bilhões, ante uma previsão de R$ 19 bilhões de déficit. Além disso, o Palácio Guanabara firmou um acordo com a Petrobras para o pagamento de quase R$ 7 bilhões sobre valores de royalties",
 "hora": "22/12 17:13",
 "p": 1797970438,
+"outros": []
+},
+{
+"id": 1706,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Samuel Pessôa deve fazer parte da equipe de Trabuco no Ministério da Fazenda, diz fonte",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/22/samuel-pessa-deve-fazer-parte-da-equipe-do-ministrio-da-fazenda-diz-fonte.ghtml",
+"sub": "O economista Samuel Pessôa deverá integrar a equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco, e poderá assumir a Secretaria de Política Econômica (SPE), segundo fontes a par do assunto. A expectativa é que o anúncio seja feito, no máximo, até segunda-feira (28), mas há a expectativa de que",
+"hora": "22/12 17:11",
+"p": 1797970277,
 "outros": []
 },
 {
@@ -2061,23 +2072,6 @@
 "f": "PlatôBR",
 "t": "Escolha de Audo Faleiro para Itamaraty sinaliza disposição para embate crítico com Trump",
 "l": "https://platobr.com.br/escolha-de-audo-faleiro-para-itamaraty-sinaliza-disposicao-para-embate-critico-com-trump"
-}
-]
-},
-{
-"id": 1575,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Apoiada por Janja, Margareth agradece a Lula por permanência na Cultura",
-"link": "https://www.metropoles.com/brasil/apoiada-por-janja-margareth-agradece-a-lula-por-permanencia-na-cultura",
-"sub": "Considerada “cota” de Janja no governo Lula, Margareth Menezes contou com a atuação da primeira-dama nos bastidores para permanecer no cargo",
-"hora": "20/12 17:19",
-"p": 1797797967,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Margareth manterá número 2 no Ministério da Cultura",
-"l": "https://www.metropoles.com/colunas/milena-teixeira/margareth-mantera-numero-2-no-ministerio-da-cultura"
 }
 ]
 }
