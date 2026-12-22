@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 08:43",
+"atualizado": "22/12 08:57",
 "alertas": [
+{
+"id": 1676,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Presidente do Corinthians defende a Lula indicação de Carvalho para Ministério da Justiça",
+"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/presidente-do-corinthians-defende-a-lula-indicacao-de-carvalho-para-ministerio-da-justica.shtml",
+"sub": "Presidente licenciado do Corinthians , Osmar Stabile enviou uma carta ao presidente Luiz Inácio Lula da Silva defendendo a indicação do advogado Marco Aurélio de Carvalho como ministro da Justiça. Leia mais (12/22/2026 - 08h52)",
+"hora": "22/12 08:52",
+"p": 1797940320,
+"outros": []
+},
 {
 "id": 1675,
 "nota": 7,
@@ -182,11 +193,6 @@
 "l": "https://veja.abril.com.br/brasil/andre-mendonca-pede-vista-e-suspende-julgamento-sobre-guerra-de-decisoes-no-stf/"
 },
 {
-"f": "Veja",
-"t": "As críticas de Fux a Gilmar em voto contrário no julgamento da ‘guerra de decisões’",
-"l": "https://veja.abril.com.br/brasil/fux-vota-contra-proposta-de-gilmar-para-restringir-decisoes-individuais/"
-},
-{
 "f": "O Globo",
 "t": "STF suspende julgamento sobre restrições a decisões individuais após pedido de vista de Mendonça",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/22/stf-suspende-julgamento-sobre-restricoes-a-decisoes-individuais-apos-pedido-de-vista-de-mendonca.ghtml"
@@ -195,6 +201,11 @@
 "f": "CBN",
 "t": "Mendonça pede vista e suspende julgamento sobre decisões individuais no STF",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/22/mendonca-pede-vista-e-suspende-julgamento-sobre-decisoes-individuais-no-stf.ghtml"
+},
+{
+"f": "Veja",
+"t": "Fux diverge de Gilmar e empata julgamento da ‘guerra de decisões’",
+"l": "https://veja.abril.com.br/brasil/fux-vota-contra-proposta-de-gilmar-para-restringir-decisoes-individuais/"
 }
 ]
 },
