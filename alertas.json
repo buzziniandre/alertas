@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 06:07",
+"atualizado": "22/12 07:07",
 "alertas": [
+{
+"id": 1672,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Adiamento da reforma tributária pode beneficiar microempresas e prejudicar as grandes",
+"link": "https://valor.globo.com/legislacao/noticia/2026/12/22/adiamento-da-reforma-tributaria-pode-beneficiar-microempresas-e-prejudicar-as-grandes.ghtml",
+"sub": "Apesar de o ministro Flávio Dino ter pedido destaque no julgamento do Supremo Tribunal Federal (STF) sobre o acordo firmado entre entidades empresariais e o governo para que regras da reforma tributária só comecem a valer em março, em vez de janeiro, por ora, é válida a liminar do ministro Dias Toff",
+"hora": "22/12 07:00",
+"p": 1797933600,
+"outros": []
+},
 {
 "id": 1671,
 "nota": 7,
@@ -121,6 +132,11 @@
 "f": "Valor",
 "t": "Gilmar e Fux divergem sobre poderes no Supremo",
 "l": "https://valor.globo.com/impresso/noticia/2026/12/22/gilmar-e-fux-divergem-sobre-poderes-no-supremo.ghtml"
+},
+{
+"f": "Veja",
+"t": "Fux vota contra proposta de Gilmar para restringir decisões individuais",
+"l": "https://veja.abril.com.br/brasil/fux-vota-contra-proposta-de-gilmar-para-restringir-decisoes-individuais/"
 }
 ]
 },
