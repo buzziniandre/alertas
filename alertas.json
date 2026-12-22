@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 11:44",
+"atualizado": "22/12 11:57",
 "alertas": [
+{
+"id": 1683,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Dino vê insegurança jurídica em mudança do STF sobre adiamento de tributos",
+"link": "https://www.metropoles.com/colunas/manoela-alcantara/dino-ve-inseguranca-juridica-em-mudanca-do-stf-sobre-adiamento-de-tributos",
+"sub": "Ao pedir destaque, ministro questionou ausência do Congresso Nacional no acordo e os limites da atuação do Supremo",
+"hora": "22/12 11:57",
+"p": 1797951451,
+"outros": []
+},
 {
 "id": 1682,
 "nota": 8,
@@ -21,7 +32,18 @@
 "sub": "O ministro da Secretaria de Relações Institucionais, José Guimarães, anunciou que vai deixar o governo Lula. Responsável pela articulação política com o Congresso, ele aproveitou o anúncio para mandar um recado ao futuro titular da pasta e aos partidos que devem integrar a base governista. Segundo G",
 "hora": "22/12 11:14",
 "p": 1797948844,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Governo de frente ampla exige ‘lealdade e fidelidade’, diz ministro da articulação política",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/22/governo-de-frente-ampla-exige-lealdade-e-fidelidade-diz-ministro-da-articulacao-politica.ghtml"
+},
+{
+"f": "UOL",
+"t": "Guimarães diz que deixa ministério por motivo de saúde; pasta irá para MDB",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/guimaraes-diz-que-deixa-ministerio-por-motivo-de-saude-pasta-ira-para-mdb.htm"
+}
+]
 },
 {
 "id": 1680,
