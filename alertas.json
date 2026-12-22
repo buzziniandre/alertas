@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 17:26",
+"atualizado": "22/12 17:33",
 "alertas": [
+{
+"id": 1707,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Trabuco levará a Lula nomes de Santoro, Salto e Pessôa para equipe na Fazenda",
+"link": "https://mais.uol.com.br/v/17434804",
+"sub": "futuro ministro da Fazenda, Luiz Carlos Trabuco, levará ao presidente Lula (PT) os nomes que deverão compor sua equipe a partir de janeiro. A expectativa é que os nomes dos principais auxiliares da ...",
+"hora": "22/12 17:26",
+"p": 1797971211,
+"outros": []
+},
 {
 "id": 1705,
 "nota": 7,
@@ -21,7 +32,13 @@
 "sub": "O economista Samuel Pessôa deverá integrar a equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco, e poderá assumir a Secretaria de Política Econômica (SPE), segundo fontes a par do assunto. A expectativa é que o anúncio seja feito, no máximo, até segunda-feira (28), mas há a expectativa de que",
 "hora": "22/12 17:11",
 "p": 1797970277,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Juros futuros têm queda firme com chance de Samuel Pessôa integrar equipe de Trabuco",
+"l": "https://valor.globo.com/financas/noticia/2026/12/22/juros-futuros-tem-queda-firme-com-chance-de-samuel-pessoa-integrar-equipe-de-trabuco.ghtml"
+}
+]
 },
 {
 "id": 1703,
@@ -425,6 +442,11 @@
 "f": "Metrópoles",
 "t": "CLDF votará projeto de acordo sobre BRB em sessão híbrida nesta 4ª",
 "l": "https://www.metropoles.com/colunas/grande-angular/cldf-votara-projeto-de-acordo-sobre-brb-em-sessao-hibrida-nesta-4a"
+},
+{
+"f": "Metrópoles",
+"t": "Líder do PT estima custo anual de R$ 3 bilhões do GDF no acordo sobre BRB",
+"l": "https://www.metropoles.com/colunas/grande-angular/lider-do-pt-estima-custo-anual-de-r-3-bilhoes-do-gdf-no-acordo-sobre-brb"
 }
 ]
 },
