@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 10:54",
+"atualizado": "22/12 11:09",
 "alertas": [
+{
+"id": 1680,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula deve oferecer Meio Ambiente a Luciana Santos e dar MCTI a João Campos",
+"link": "https://www.metropoles.com/brasil/lula-deve-oferecer-meio-ambiente-a-luciana-santos-e-dar-mcti-a-joao-campos",
+"sub": "Lula planeja oferecer o Ministério do Meio Ambiente e o MCTI em nova rodada de negociações ministeriais.",
+"hora": "22/12 11:09",
+"p": 1797948589,
+"outros": []
+},
 {
 "id": 1679,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "Governo do DF envia projeto para viabilizar acordo de socorro do BRB, avançando nas tratativas de impacto fiscal indireto.",
 "hora": "22/12 10:53",
 "p": 1797947639,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "CLDF votará projeto de acordo sobre BRB em sessão híbrida nesta 4ª",
+"l": "https://www.metropoles.com/colunas/grande-angular/cldf-votara-projeto-de-acordo-sobre-brb-em-sessao-hibrida-nesta-4a"
+}
+]
 },
 {
 "id": 1678,
@@ -626,6 +643,11 @@
 "f": "Valor",
 "t": "Quaest: Rafael Fonteles lidera ranking de aprovação de governadores",
 "l": "https://valor.globo.com/politica/noticia/2026/12/22/quaest-rafael-fonteles-lidera-ranking-de-aprovacao-de-governadores.ghtml"
+},
+{
+"f": "Veja",
+"t": "Pesquisa mostra os governadores melhor e pior avaliados do país; veja ranking",
+"l": "https://veja.abril.com.br/politica/pesquisa-mostra-os-governadores-melhor-e-pior-avaliados-do-pais-veja-ranking/"
 }
 ]
 },
