@@ -1,5 +1,5 @@
 {
-"atualizado": "22/12 12:30",
+"atualizado": "22/12 12:32",
 "alertas": [
 {
 "id": 1685,
@@ -1888,93 +1888,6 @@
 "hora": "20/12 14:04",
 "p": 1797786263,
 "outros": []
-},
-{
-"id": 1566,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Lula confirma nomes para ministérios da Gestão e Inovação, Relações Exteriores, Cultura e Trabalho",
-"link": "https://valor.globo.com/politica/noticia/2026/12/20/lula-confirma-nomes-para-ministrios-da-gesto-e-inovao-relaes-exteriores-cultura-e-trabalho.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) confirmou neste domingo (20) durante uma live com o deputado federal reeleito André Janones (Rede-MG) novos nomes que farão parte da equipe de ministros do seu próximo governo. Lula afirmou que a ministra Esther Dweck continuará à frente da Gestão e Inovaç",
-"hora": "20/12 12:27",
-"p": 1797780421,
-"outros": [
-{
-"f": "O Globo",
-"t": "Lula confirma permanência de Esther Dweck, Marinho e Margareth em Ministério no quarto mandato",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/20/lula-confirma-permanencia-de-esther-dweck-marinho-e-margareth-em-ministerio-no-quarto-mandato.ghtml"
-},
-{
-"f": "SBT News",
-"t": "Lula confirma mais quatro ministros para a próxima Esplanada",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-confirma-mais-quatro-ministros-para-a-proxima-esplanada"
-},
-{
-"f": "Folha",
-"t": "Lula confirma troca no Itamaraty e permanência de mais 3 ministros",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-troca-no-itamaraty-e-permanencia-de-mais-3-ministros.shtml"
-},
-{
-"f": "UOL",
-"t": "Lula confirma Faleiro no Itamaraty e mantém Esther, Marinho e Margareth",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/lula-confirma-novos-ministros-para-quarto-mandato.ghtm"
-},
-{
-"f": "CNN Brasil",
-"t": "Lula confirma permanência de Esther Dweck, Margareth Menezes e Luiz Marinho no 4º mandato e anuncia Audo Faleiro no Itamaraty",
-"l": "https://www.cnnbrasil.com.br/politica/lula-confirma-permanencia-de-esther-dweck-margareth-menezes-e-luiz-marinho-no-4o-mandato-e-anuncia-audo-faleiro-no-itamaraty/"
-},
-{
-"f": "O Globo",
-"t": "Lula confirma escolha do diplomata Audo Faleiro no Itamaraty; veja perfil do futuro ministro",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/20/lula-confirma-escolha-de-audo-faleiro-no-itamaraty-e-opcao-caseira-para-comando-da-politica-externa-em-novo-governo.ghtml"
-},
-{
-"f": "CBN",
-"t": "Lula anuncia Audo Faleiro no Itamaraty e mantém mais três ministros na nova gestão",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/20/lula-anuncia-audo-faleiro-no-itamaraty-e-mantem-mais-tres-ministros-na-nova-gestao.ghtml"
-},
-{
-"f": "UOL",
-"t": "Lula diz que Margareth Menezes, Esther Dweck e Luiz Marinho permanecem no governo",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/20/lula-diz-que-margareth-menezes-esther-dweck-e-luiz-marinho-permanecem-no-governo.htm"
-},
-{
-"f": "Poder360",
-"t": "Lula tem 8 ministros confirmados; saiba como está a Esplanada",
-"l": "https://www.poder360.com.br/poder-governo/lula-tem-8-ministros-confirmados-saiba-como-esta-a-esplanada/"
-},
-{
-"f": "UOL",
-"t": "Lula confirma quatro nomes para ministérios, incluindo Audo Faleiro nas Relações Exteriores",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/20/lula-confirma-quatro-nomes-para-ministerios-incluindo-audo-faleiro-nas-relacoes-exteriores.htm"
-},
-{
-"f": "Poder360",
-"t": "Saiba quem é Audo Faleiro, escolhido por Lula para comandar o Itamaraty",
-"l": "https://www.poder360.com.br/poder-governo/saiba-quem-e-audo-faleiro-escolhido-por-lula-para-comandar-o-itamaraty/"
-},
-{
-"f": "UOL",
-"t": "Novo chanceler de Lula é figura ativa no PT e traz agenda de mudanças",
-"l": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/20/novo-chanceler-de-lula-e-figura-dentro-do-pt-e-traz-agenda-de-mudancas.htm"
-},
-{
-"f": "UOL",
-"t": "Lula anuncia Audo Faleiro como chanceler",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/20/lula-anuncia-audo-faleiro-como-chanceler.htm"
-},
-{
-"f": "O Globo",
-"t": "Mauro Vieira se despede do Itamaraty e cita 'esforço exitoso' de tirar o Brasil do 'isolamento internacional'",
-"l": "https://oglobo.globo.com/mundo/noticia/2026/12/20/mauro-vieira-se-despede-do-itamaraty-e-cita-esforco-exitoso-de-tirar-o-brasil-do-isolamento-internacional.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Vieira agradece Lula e se despede do Itamaraty após anúncio de Faleiro: \"Profunda gratidão\"",
-"l": "https://www.cnnbrasil.com.br/politica/vieira-agradece-lula-e-se-despede-do-itamaraty-apos-anuncio-de-faleiro-profunda-gratidao/"
-}
-]
 }
 ]
 }
