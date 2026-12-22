@@ -1,6 +1,28 @@
 {
-"atualizado": "22/12 18:14",
+"atualizado": "22/12 18:28",
 "alertas": [
+{
+"id": 1714,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Samuel Pessôa e George Santoro devem fazer parte da equipe de Trabuco, diz fonte",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/22/samuel-pessa-deve-fazer-parte-da-equipe-do-ministrio-da-fazenda-diz-fonte.ghtml",
+"sub": "Manchete atualizada (antes: “Samuel Pessôa deve fazer parte da equipe de Trabuco no Ministério da Fazenda, diz fonte”). O economista Samuel Pessôa deverá integrar a equipe econômica do futuro ministro da Fazenda, Luiz Carlos Trabuco, e poderá assumir a Secretaria de Política Econômica (SPE), segundo",
+"hora": "22/12 18:28",
+"p": 1797974886,
+"outros": []
+},
+{
+"id": 1706,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Taxas têm queda firme com rumores de que Samuel Pessôa poderia integrar equipe de Trabuco",
+"link": "https://valor.globo.com/financas/noticia/2026/12/22/juros-futuros-tem-queda-firme-com-chance-de-samuel-pessoa-integrar-equipe-de-trabuco.ghtml",
+"sub": "Manchete atualizada (antes: “Juros futuros têm queda firme com chance de Samuel Pessôa integrar equipe de Trabuco”). A possível indicação do economista Samuel Pessôa para a equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco, animou o mercado de juros na sessão desta terça-feira. Ainda que sej",
+"hora": "22/12 18:12",
+"p": 1797973941,
+"outros": []
+},
 {
 "id": 1712,
 "nota": 7,
@@ -92,23 +114,6 @@
 "f": "Valor",
 "t": "Acordo envolvendo Petrobras pode render R$ 7 bi ao Rio no início de 2027, diz Ricardo Couto",
 "l": "https://valor.globo.com/politica/noticia/2026/12/22/acordo-envolvendo-petrobras-pode-render-r-7-bi-ao-rio-no-incio-de-2027-diz-ricardo-couto.ghtml"
-}
-]
-},
-{
-"id": 1706,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Samuel Pessôa deve fazer parte da equipe de Trabuco no Ministério da Fazenda, diz fonte",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/22/samuel-pessa-deve-fazer-parte-da-equipe-do-ministrio-da-fazenda-diz-fonte.ghtml",
-"sub": "O economista Samuel Pessôa deverá integrar a equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco, e poderá assumir a Secretaria de Política Econômica (SPE), segundo fontes a par do assunto. A expectativa é que o anúncio seja feito, no máximo, até segunda-feira (28), mas há a expectativa de que",
-"hora": "22/12 17:11",
-"p": 1797970277,
-"outros": [
-{
-"f": "Valor",
-"t": "Taxas têm queda firme com rumores de que Samuel Pessôa poderia integrar equipe de Trabuco",
-"l": "https://valor.globo.com/financas/noticia/2026/12/22/juros-futuros-tem-queda-firme-com-chance-de-samuel-pessoa-integrar-equipe-de-trabuco.ghtml"
 }
 ]
 },
@@ -279,6 +284,11 @@
 "f": "UOL",
 "t": "Mano Ferreira: Marcos Pereira mira Tarcísio ao negar convite de Lula",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/mano-ferreira-marcos-pereira-mira-tarcisio-ao-negar-convite-de-lula.ghtm"
+},
+{
+"f": "UOL",
+"t": "Marcos Pereira nega convite de Lula com objetivo de apaziguar situação de Tarcísio | Mano Ferreira",
+"l": "https://mais.uol.com.br/v/17434844"
 }
 ]
 },
@@ -454,6 +464,11 @@
 "f": "CNN Brasil",
 "t": "Setor produtivo vê adiamento da tributária como positivo, mas ressalta prazo apertado",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/setor-produtivo-ve-adiamento-da-tributaria-como-positivo-mas-ressalta-prazo-apertado/"
+},
+{
+"f": "O Globo",
+"t": "Reforma Tributária: adiamento autorizado pelo STF levanta debate sobre o papel dos Poderes. Entenda",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/22/reforma-tributaria-adiamento-autorizado-pelo-stf-levanta-debate-sobre-o-papel-dos-poderes-entenda.ghtml"
 }
 ]
 },
