@@ -1,5 +1,5 @@
 {
-"atualizado": "21/12 23:55",
+"atualizado": "22/12 00:08",
 "alertas": [
 {
 "id": 1666,
@@ -10,7 +10,18 @@
 "sub": "Ministro pediu vista após Gilmar Mendes e Luiz Fux divergirem sobre proposta que restringe os poderes individuais dos integrantes do STF",
 "hora": "21/12 23:53",
 "p": 1797908006,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Mendonça suspende julgamento sobre \"guerra de liminares\" no STF após divergência de Fux",
+"l": "https://www.cnnbrasil.com.br/politica/fux-rebate-criticas-de-gilmar-e-vota-contra-proposta-que-impede-ministros-de-derrubar-decisoes-de-colegas/"
+},
+{
+"f": "SBT News",
+"t": "STF: Mendonça pede vista sobre proposta para limitar decisões individuais",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/stf-fux-rejeita-proposta-gilmar-limitar-decisoes-individuais"
+}
+]
 },
 {
 "id": 1665,
@@ -473,6 +484,11 @@
 "f": "Poder360",
 "t": "Saiba o que muda com o adiamento da reforma tributária",
 "l": "https://www.poder360.com.br/poder-economia/saiba-o-que-muda-com-o-adiamento-da-reforma-tributaria/"
+},
+{
+"f": "O Globo",
+"t": "Reforma Tributária: quando começa a cobrança da CBS? Entenda a reviravolta no governo e no STF",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/22/reforma-tributaria-quando-comeca-a-cobranca-da-cbs-entenda-a-reviravolta-no-governo-e-no-stf.ghtml"
 }
 ]
 },
@@ -1756,23 +1772,6 @@
 "hora": "20/12 04:00",
 "p": 1797750000,
 "outros": []
-},
-{
-"id": 1555,
-"nota": 7,
-"fonte": "PlatôBR",
-"titulo": "PT já se conforma com entrega de articulação para o centrão, mas tenta manter líderes",
-"link": "https://platobr.com.br/pt-ja-se-conforma-com-entrega-de-articulacao-para-o-centrao-mas-tenta-manter-lideres",
-"sub": "O nome do deputado Isnaldo Bulhões (MDB-AL) para a Secretaria de Relações Institucionais da Presidência da República já é dado como certo no Congresso. Em jantares e confraternizações de fim de ano com colegas, o parlamentar já fala como ministro, embora o presidente Luiz Inácio Lula da Silva ainda",
-"hora": "20/12 00:05",
-"p": 1797735900,
-"outros": [
-{
-"f": "Folha",
-"t": "PT defende escritórios da Presidência nos estados para negociar comando de autarquias",
-"l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/pt-defende-escritorios-da-presidencia-nos-estados-para-negociar-comando-de-autarquias.shtml"
-}
-]
 }
 ]
 }
