@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 12:32",
+"atualizado": "22/12 12:34",
 "alertas": [
+{
+"id": 1686,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Quaest: Fonteles (PI) tem melhor avaliação e Roberto Cidade (AM) a menor aprovação do País",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/22/quaest-fonteles-pi-tem-melhor-avaliacao-e-roberto-cidade-am-a-menor-aprovacao-do-pais.htm",
+"sub": "O governador reeleito do Piauí Rafael Fonteles (PT), cotado para comandar o Ministério da Educação no governo Lula 4, é o primeiro colocado no ranking nacional de avaliação das administrações estaduais divulgado pela Quaest nesta terça-feira, 22. Fonteles aparece com 77% de aprovação e 9% de desapro",
+"hora": "22/12 12:29",
+"p": 1797953340,
+"outros": []
+},
 {
 "id": 1685,
 "nota": 7,
