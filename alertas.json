@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 15:51",
+"atualizado": "22/12 16:05",
 "alertas": [
+{
+"id": 1696,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Trabuco levará a Lula nomes de Santoro e Pessôa para equipe na Fazenda",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-levara-a-lula-nomes-de-santoro-e-pessoa-para-equipe-na-fazenda.shtml",
+"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco , levará ao presidente Lula (PT) os nomes que deverão compor sua equipe a partir de janeiro. A expectativa é que os nomes dos principais auxiliares da pasta sejam anunciados nos próximos dias. Leia mais (12/22/2026 - 16h02)",
+"hora": "22/12 16:02",
+"p": 1797966120,
+"outros": []
+},
 {
 "id": 1695,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "PGR defende liberação de bens de Anderson Pomini, cotado para Portos e Aeroportos, destravando impasse ministerial.",
 "hora": "22/12 15:38",
 "p": 1797964687,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "PGR diz que não há provas no caso INSS contra indicado a ministério",
+"l": "https://www.poder360.com.br/poder-justica/pgr-diz-que-nao-ha-provas-no-caso-inss-contra-indicado-a-ministerio/"
+}
+]
 },
 {
 "id": 1694,
