@@ -1,5 +1,5 @@
 {
-"atualizado": "21/12 21:03",
+"atualizado": "21/12 21:38",
 "alertas": [
 {
 "id": 1663,
@@ -12,11 +12,6 @@
 "p": 1797897289,
 "outros": [
 {
-"f": "O Globo",
-"t": "Dino pede destaque em julgamento para adiar cobrança de novos tributos da Reforma Tributária",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/21/dino-pede-destaque-em-julgamento-reforma-tributaria.ghtml"
-},
-{
 "f": "Veja",
 "t": "Dino pede destaque, e julgamento sobre adiamento da reforma tributária recomeçará no plenário físico do STF",
 "l": "https://veja.abril.com.br/brasil/stf-adiamento-reforma-tributaria/"
@@ -25,6 +20,31 @@
 "f": "SBT News",
 "t": "STF: Dino suspende julgamento sobre reforma tributária",
 "l": "https://sbtnews.sbt.com.br/noticia/economia/stf-fux-segue-toffoli-por-adiamento-da-reforma-tributaria"
+},
+{
+"f": "Folha",
+"t": "Dino interrompe julgamento, e reforma tributária segue adiada para março por decisão de Toffoli",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/fux-segue-toffoli-e-vota-por-adiar-reforma-tributaria-para-marco.shtml"
+},
+{
+"f": "Estadão",
+"t": "Dino suspende julgamento que adia reforma tributária; acordo continua válido",
+"l": "https://www.estadao.com.br/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027/"
+},
+{
+"f": "UOL",
+"t": "Dino pede destaque em análise sobre reforma tributária; início segue adiado",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/21/flavio-dino-inicio-da-reforma-tributaria.ghtm"
+},
+{
+"f": "Valor",
+"t": "STF tem 3 votos para adiar reforma tributária, mas Dino interrompe julgamento",
+"l": "https://valor.globo.com/legislacao/noticia/2026/12/21/toffoli-e-fux-votam-para-validar-acordo-que-adia-implementacao-da-reforma-tributaria.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Dino interrompe julgamento, e decisão de Toffoli para adiar cobrança de novos tributos da Reforma Tributária continua valendo",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/21/dino-pede-destaque-em-julgamento-reforma-tributaria.ghtml"
 }
 ]
 },
@@ -101,23 +121,6 @@
 "outros": []
 },
 {
-"id": 1657,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Toffoli e Fux votam para validar acordo que adia implementação da reforma tributária",
-"link": "https://valor.globo.com/legislacao/noticia/2026/12/21/toffoli-e-fux-votam-para-validar-acordo-que-adia-implementacao-da-reforma-tributaria.ghtml",
-"sub": "Os ministros do Supremo Tribunal Federal (STF) Dias Toffoli e Luiz Fux votaram nesta segunda-feira (21) para validar o acordo apresentado pela União e confederações empresariais para adiar em dois meses o início do período de testes da reforma tributária sobre consumo. O acordo foi homologado mais c",
-"hora": "21/12 18:46",
-"p": 1797889583,
-"outros": [
-{
-"f": "Estadão",
-"t": "Fux acompanha Toffoli e endossa acordo que adia reforma tributária para 1º de março de 2027",
-"l": "https://www.estadao.com.br/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027/"
-}
-]
-},
-{
 "id": 1655,
 "nota": 7,
 "fonte": "UOL",
@@ -131,11 +134,6 @@
 "f": "G1",
 "t": "STF julga data de entrada em vigor da reforma tributária; Fux acompanha Toffoli pelo adiamento para 1º de março de 2027",
 "l": "https://g1.globo.com/economia/noticia/2026/12/21/stf-julgamento-adiamento-reforma-administrativa-marco-de-2027.ghtml"
-},
-{
-"f": "Folha",
-"t": "Fux segue Toffoli e vota por adiar reforma tributária para março",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/fux-segue-toffoli-e-vota-por-adiar-reforma-tributaria-para-marco.shtml"
 },
 {
 "f": "CNN Brasil",
