@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 17:44",
+"atualizado": "22/12 17:47",
 "alertas": [
+{
+"id": 1709,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Republicanos apela a decisão da PGR para reverter veto de Lula a indicação",
+"link": "https://noticias.uol.com.br/colunas/marcela-mattos/2026/12/22/republicanos-usa-parecer-da-pgr-para-tentar-emplacar-pomini-em-ministerio.htm",
+"sub": "O partido Republicanos quer usar como álibi um parecer da PGR (Procuradoria-Geral da República) para tentar reverter o veto do presidente Lula e emplacar o presidente do Porto de Santos, Anderson Pomini, no Ministério de Portos e Aeroportos.",
+"hora": "22/12 17:44",
+"p": 1797972288,
+"outros": []
+},
 {
 "id": 1708,
 "nota": 8,
