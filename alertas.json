@@ -1,5 +1,5 @@
 {
-"atualizado": "22/12 17:22",
+"atualizado": "22/12 17:26",
 "alertas": [
 {
 "id": 1705,
@@ -2057,23 +2057,6 @@
 "hora": "20/12 18:00",
 "p": 1797800400,
 "outros": []
-},
-{
-"id": 1576,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Quem é o diplomata que assessorou vários governos petistas e vai assumir o Itamaraty",
-"link": "https://veja.abril.com.br/politica/audo-faleiro-o-diplomata-que-vai-assumir-o-itamaraty/",
-"sub": "Nome de Audo Faleiro foi confirmado por Lula para substituir Mauro Vieira no Ministério das Relações Exteriores a partir de janeiro",
-"hora": "20/12 17:25",
-"p": 1797798309,
-"outros": [
-{
-"f": "PlatôBR",
-"t": "Escolha de Audo Faleiro para Itamaraty sinaliza disposição para embate crítico com Trump",
-"l": "https://platobr.com.br/escolha-de-audo-faleiro-para-itamaraty-sinaliza-disposicao-para-embate-critico-com-trump"
-}
-]
 }
 ]
 }
