@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 07:23",
+"atualizado": "22/12 07:32",
 "alertas": [
+{
+"id": 1674,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Joesley, o padrinho poderoso",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/joesley-o-padrinho-poderoso.ghtml",
+"sub": "George Santoro, hoje o nome mais cotado para ser o secretário executivo de Luiz Carlos Trabuco, foi indicado ao futuro ministro da Fazenda por um personagem poderoso, que tem estado ativo (e bota ativo nisso) nestes tempos de transição: Joesley Batista. Matéria exclusiva para assinantes. Para ter ac",
+"hora": "22/12 07:23",
+"p": 1797934980,
+"outros": []
+},
 {
 "id": 1673,
 "nota": 7,
@@ -498,6 +509,11 @@
 "f": "Poder360",
 "t": "Rafael Fonteles (PT) lidera ranking de aprovação de governadores",
 "l": "https://www.poder360.com.br/poder-brasil/rafael-fonteles-pt-lidera-ranking-de-aprovacao-de-governadores/"
+},
+{
+"f": "O Globo",
+"t": "Quaest: Rafael Fonteles lidera ranking de aprovação de governadores do Brasil; veja lista",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/22/quaest-rafael-fonteles-lidera-ranking-de-aprovacao-de-governadores-do-brasil-veja-lista.ghtml"
 }
 ]
 },
