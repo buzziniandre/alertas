@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 17:13",
+"atualizado": "22/12 17:17",
 "alertas": [
+{
+"id": 1705,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Estado do Rio terminará ano com R$ 6 bilhões de superávit, diz Ricardo Couto",
+"link": "https://oglobo.globo.com/rio/noticia/2026/12/22/estado-do-rio-terminara-ano-com-r-6-bilhoes-de-superavit-diz-ricardo-couto.ghtml",
+"sub": "O governador em exercício Ricardo Couto anunciou que o Estado do Rio fechará o ano de 2026 com superávit de R$ 6 bilhões, ante uma previsão de R$ 19 bilhões de déficit. Além disso, o Palácio Guanabara firmou um acordo com a Petrobras para o pagamento de quase R$ 7 bilhões sobre valores de royalties",
+"hora": "22/12 17:13",
+"p": 1797970438,
+"outros": []
+},
 {
 "id": 1703,
 "nota": 7,
@@ -10,6 +21,17 @@
 "sub": "Jorge Goetten (Republicanos-SC) afirma que estimativa de impacto da ampliação do teto não ultrapassaria R$ 30 bilhões no projeto apresentado",
 "hora": "22/12 17:10",
 "p": 1797970221,
+"outros": []
+},
+{
+"id": 1704,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Trabuco levará nomes de George Santoro e Samuel Pessôa para Lula e pretende anunciar equipe nessa semana",
+"link": "https://oglobo.globo.com/economia/fabio-graner/noticia/2026/12/22/trabuco-vai-levar-nomes-de-george-santoro-e-samuel-pessoa-para-lula.ghtml",
+"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, finaliza a montagem de sua equipe econômica e pretende anunciar os principais nomes ainda nessa semana. Na lista a ser apresentada ao presidente Luiz Inácio Lula da Silva estão os nomes do atual ministro dos Transportes, George Santoro, para a funçã",
+"hora": "22/12 17:07",
+"p": 1797970052,
 "outros": []
 },
 {
@@ -103,6 +125,11 @@
 "f": "Poder360",
 "t": "PGR diz que não há provas no caso INSS contra indicado a ministério",
 "l": "https://www.poder360.com.br/poder-justica/pgr-diz-que-nao-ha-provas-no-caso-inss-contra-indicado-a-ministerio/"
+},
+{
+"f": "Veja",
+"t": "Decisão da PGR abre caminho para nome do Republicanos cotado a ministro",
+"l": "https://veja.abril.com.br/brasil/decisao-da-pgr-abre-caminho-para-nome-do-republicanos-cotado-a-ministro/"
 }
 ]
 },
@@ -2053,17 +2080,6 @@
 "l": "https://www.metropoles.com/colunas/milena-teixeira/margareth-mantera-numero-2-no-ministerio-da-cultura"
 }
 ]
-},
-{
-"id": 1574,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Lula receberá líder do Republicanos, que insistirá em Pomini para ministro",
-"link": "https://www.metropoles.com/brasil/lula-recebera-lider-do-republicanos-que-insistira-em-pomini-para-ministro",
-"sub": "Ala do PT quer o retorno de Silvio Costa Filho para o Ministério de Portos e Aeroportos, mas o Republicanos tem outro indicação para a pasta",
-"hora": "20/12 17:14",
-"p": 1797797655,
-"outros": []
 }
 ]
 }
