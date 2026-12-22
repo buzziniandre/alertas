@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 07:07",
+"atualizado": "22/12 07:23",
 "alertas": [
+{
+"id": 1673,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Dino pede destaque e leva julgamento sobre adiamento da Reforma Tributária ao plenário físico",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/22/dino-pede-destaque-e-leva-julgamento-sobre-adiamento-da-reforma-tributaria-ao-plenario-fisico.ghtml",
+"sub": "O ministro Flávio Dino, do Supremo Tribunal Federal, pediu destaque e levou para o plenário físico o julgamento sobre o adiamento da reforma tributária para março. Com isso, a votação virtual foi interrompida e terá de recomeçar do zero. Mesmo com a mudança, continua valendo a decisão do ministro Di",
+"hora": "22/12 07:11",
+"p": 1797934319,
+"outros": []
+},
 {
 "id": 1672,
 "nota": 7,
@@ -137,6 +148,11 @@
 "f": "Veja",
 "t": "Fux vota contra proposta de Gilmar para restringir decisões individuais",
 "l": "https://veja.abril.com.br/brasil/fux-vota-contra-proposta-de-gilmar-para-restringir-decisoes-individuais/"
+},
+{
+"f": "G1",
+"t": "Mendonça pede vista em processos para restringir decisões individuais; placar está 1x1",
+"l": "https://g1.globo.com/politica/noticia/2026/12/22/mendonca-pede-vista-em-processos-para-restringir-decisoes-individuais-placar-esta-1x1.ghtml"
 }
 ]
 },
