@@ -1,5 +1,5 @@
 {
-"atualizado": "22/12 09:43",
+"atualizado": "22/12 09:46",
 "alertas": [
 {
 "id": 1678,
@@ -234,6 +234,11 @@
 "f": "Veja",
 "t": "Fux diverge de Gilmar e empata julgamento da ‘guerra de decisões’",
 "l": "https://veja.abril.com.br/brasil/fux-vota-contra-proposta-de-gilmar-para-restringir-decisoes-individuais/"
+},
+{
+"f": "Valor",
+"t": "STF: Mendonça pede vista e suspende julgamento de proibir que ministros derrubem liminares de colegas",
+"l": "https://valor.globo.com/politica/noticia/2026/12/22/stf-mendona-pede-vista-e-suspende-julgamento-de-proibir-que-ministros-derrubem-liminares-de-colegas.ghtml"
 }
 ]
 },
@@ -1977,28 +1982,6 @@
 "f": "Veja",
 "t": "As novas atrações musicais confirmadas por Janja na posse de Lula",
 "l": "https://veja.abril.com.br/brasil/as-novas-atracoes-musicais-confirmadas-por-janja-na-posse-de-lula/"
-}
-]
-},
-{
-"id": 1560,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Mucio não será o ministro da Defesa mais longevo da história por apenas uma semana",
-"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/mucio-nao-sera-o-ministro-da-defesa-mais-longevo-da-historia-por-apenas-uma-semana.ghtml",
-"sub": "Prestes a deixar o comando do Ministério da Defesa, José Mucio é o segundo ministro mais longevo da história da pasta. Apenas Nelson Jobim ficou mais tempo no cargo — pouco mais de quatro anos, de 2007 a 2011, nos governos Lula e Dilma Rousseff. Matéria exclusiva para assinantes. Para ter acesso com",
-"hora": "20/12 09:40",
-"p": 1797770400,
-"outros": [
-{
-"f": "O Globo",
-"t": "Como José Mucio quebrou o gelo da relação com os comandantes militares",
-"l": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/como-jose-mucio-quebrou-o-gelo-da-relacao-com-os-comandantes-militares.ghtml"
-},
-{
-"f": "Veja",
-"t": "O balanço pessoal de José Múcio ao fechar ciclo de quatro anos no Ministério da Defesa",
-"l": "https://veja.abril.com.br/brasil/o-balanco-pessoal-de-jose-mucio-ao-fechar-ciclo-de-quatro-anos-no-ministerio-da-defesa/"
 }
 ]
 }
