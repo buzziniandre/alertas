@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 09:02",
+"atualizado": "22/12 09:34",
 "alertas": [
+{
+"id": 1678,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "BRB confirma adesão de cinco tribunais ao acordo de socorro ao banco",
+"link": "https://www.metropoles.com/distrito-federal/brb-confirma-adesao-de-cinco-tribunais-ao-acordo-de-socorro-ao-brb",
+"sub": "Acordo prevê a criação de uma empresa, crédito de R$ 3 bilhões da CEF ao BRB e a transferência de ativos vinculados ao Banco Master",
+"hora": "22/12 09:31",
+"p": 1797942690,
+"outros": []
+},
 {
 "id": 1677,
 "nota": 7,
@@ -76,7 +87,13 @@
 "sub": "O presidente Lula e o presidente do Republicanos, deputado Marcos Pereira, se reuniram na manhã desta segunda-feira (21) em busca de tentar resolver o impasse em torno da indicação da legenda para comandar o Ministério de Portos e Aeroportos.",
 "hora": "22/12 05:30",
 "p": 1797928200,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Republicanos insistirá em Pomini para ministério de Lula",
+"l": "https://www.cnnbrasil.com.br/politica/republicanos-insistira-em-pomini-para-ministerio-de-lula/"
+}
+]
 },
 {
 "id": 1669,
