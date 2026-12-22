@@ -1,5 +1,5 @@
 {
-"atualizado": "22/12 15:38",
+"atualizado": "22/12 15:42",
 "alertas": [
 {
 "id": 1695,
@@ -163,6 +163,11 @@
 "f": "UOL",
 "t": "Quaest: Fonteles lidera aprovação entre governadores; Tarcísio fica em 6° lugar",
 "l": "https://mais.uol.com.br/v/17434488"
+},
+{
+"f": "UOL",
+"t": "Pesquisa Quaest mostra abismo de 46 pontos na aprovação de governadores",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/pesquisa-mostra-abismo-de-46-pontos-na-aprovacao-de-governadores.ghtm"
 }
 ]
 },
@@ -2002,23 +2007,6 @@
 "f": "Metrópoles",
 "t": "Sinditamaraty lista reivindicações para novo ministro indicado por Lula",
 "l": "https://www.metropoles.com/colunas/grande-angular/sinditamaraty-lista-reivindicacoes-para-novo-ministro-indicado-por-lula"
-}
-]
-},
-{
-"id": 1570,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Quem é Audo Faleiro, escolhido para chefiar o Itamaraty no governo Lula 4",
-"link": "https://www.metropoles.com/brasil/quem-e-audo-faleiro-escolhido-por-lula-para-chefiar-o-itamaraty-em-2027",
-"sub": "Manchete atualizada (antes: “Quem é Audo Faleiro, escolhido por Lula para chefiar o Itamaraty em 2027”). Diplomata ingressou no Ministério das Relações Exteriores há três décadas. Ele substitui Mauro Vieira, que está à frente da pasta desde 2023",
-"hora": "20/12 15:40",
-"p": 1797792056,
-"outros": [
-{
-"f": "O Globo",
-"t": "Relação tensa com os EUA e aproximação com a China: o que esperar do futuro ministro do Itamaraty de Lula",
-"l": "https://oglobo.globo.com/mundo/noticia/2026/12/21/relacao-tensa-com-os-eua-e-aproximacao-com-a-china-o-que-esperar-do-futuro-ministro-do-itamaraty-de-lula.ghtml"
 }
 ]
 }
