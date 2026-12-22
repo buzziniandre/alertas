@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 05:10",
+"atualizado": "22/12 05:32",
 "alertas": [
+{
+"id": 1671,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Insistência na indicação de Pomini para Portos escala crise no Republicanos",
+"link": "https://noticias.uol.com.br/colunas/marcela-mattos/2026/12/22/insistencia-na-indicacao-de-pomini-para-portos-escala-crise-no-republicanos.htm",
+"sub": "O presidente Lula e o presidente do Republicanos, deputado Marcos Pereira, se reuniram na manhã desta segunda-feira (21) em busca de tentar resolver o impasse em torno da indicação da legenda para comandar o Ministério de Portos e Aeroportos.",
+"hora": "22/12 05:30",
+"p": 1797928200,
+"outros": []
+},
 {
 "id": 1669,
 "nota": 7,
