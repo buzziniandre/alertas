@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 16:25",
+"atualizado": "22/12 16:28",
 "alertas": [
+{
+"id": 1700,
+"nota": 9,
+"fonte": "CNN Brasil",
+"titulo": "Trabuco indicará Samuel Pessôa e George Santoro para equipe na Fazenda",
+"link": "https://www.cnnbrasil.com.br/blogs/larissa-rodrigues/economia/money/macroeconomia/trabuco-indicara-george-santoro-e-samuel-pessoa-para-equipe-na-fazenda/",
+"sub": "Trabuco confirma Samuel Pessôa e George Santoro na equipe da Fazenda, reduzindo incerteza fiscal.",
+"hora": "22/12 16:28",
+"p": 1797967687,
+"outros": []
+},
 {
 "id": 1699,
 "nota": 8,
