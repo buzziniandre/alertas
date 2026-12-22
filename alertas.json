@@ -1,5 +1,5 @@
 {
-"atualizado": "22/12 19:53",
+"atualizado": "22/12 19:56",
 "alertas": [
 {
 "id": 1719,
@@ -17,6 +17,17 @@
 "l": "https://www.poder360.com.br/poder-economia/petrobras-estende-prazo-de-comparacao-de-precos-ao-mercado-internacional/"
 }
 ]
+},
+{
+"id": 1720,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Em meio à expectativa de anúncio de equipe, Trabuco viaja para Brasília nesta quarta, diz fonte",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/22/em-meio-a-expectativa-de-anuncio-de-equipe-trabuco-viaja-para-brasilia-nesta-quarta-diz-fonte.ghtml",
+"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, viaja para Brasília amanhã (23), em meio à expectativa do anúncio dos nomes que vão compor sua equipe a partir de 2027. Ainda não há confirmação de quando será feito o anúncio. Como mostrou o Valor, a previsão é que a equipe de Trabuco seja anunciad",
+"hora": "22/12 19:46",
+"p": 1797979612,
+"outros": []
 },
 {
 "id": 1718,
