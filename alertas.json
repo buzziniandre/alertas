@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 07:32",
+"atualizado": "22/12 08:43",
 "alertas": [
+{
+"id": 1675,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Empresas arriscam cobrar imposto em dobro se não ajustarem emissão de notas",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/22/empresas-reforma-tributaria-emissao-notas-adiamento-stf.htm",
+"sub": "ncertezas sobre a entrada em vigor da reforma tributária pressionam empresas e profissionais de contabilidade e de finanças do mundo corporativo no Brasil. Ontem, o ministro Flávio Dino, do STF, pedi...",
+"hora": "22/12 08:41",
+"p": 1797939677,
+"outros": []
+},
 {
 "id": 1674,
 "nota": 8,
@@ -156,14 +167,34 @@
 "l": "https://valor.globo.com/impresso/noticia/2026/12/22/gilmar-e-fux-divergem-sobre-poderes-no-supremo.ghtml"
 },
 {
-"f": "Veja",
-"t": "Fux vota contra proposta de Gilmar para restringir decisões individuais",
-"l": "https://veja.abril.com.br/brasil/fux-vota-contra-proposta-de-gilmar-para-restringir-decisoes-individuais/"
-},
-{
 "f": "G1",
 "t": "Mendonça pede vista em processos para restringir decisões individuais; placar está 1x1",
 "l": "https://g1.globo.com/politica/noticia/2026/12/22/mendonca-pede-vista-em-processos-para-restringir-decisoes-individuais-placar-esta-1x1.ghtml"
+},
+{
+"f": "Estadão",
+"t": "Fux rejeita proposta de Gilmar para restringir decisões individuais no STF; Mendonça pede vista",
+"l": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/fux-rejeita-proposta-de-gilmar-para-restringir-decisoes-individuais-no-stf-mendonca-pede-vista/"
+},
+{
+"f": "Veja",
+"t": "André Mendonça pede vista e suspende julgamento sobre ‘guerra de decisões’ no STF",
+"l": "https://veja.abril.com.br/brasil/andre-mendonca-pede-vista-e-suspende-julgamento-sobre-guerra-de-decisoes-no-stf/"
+},
+{
+"f": "Veja",
+"t": "As críticas de Fux a Gilmar em voto contrário no julgamento da ‘guerra de decisões’",
+"l": "https://veja.abril.com.br/brasil/fux-vota-contra-proposta-de-gilmar-para-restringir-decisoes-individuais/"
+},
+{
+"f": "O Globo",
+"t": "STF suspende julgamento sobre restrições a decisões individuais após pedido de vista de Mendonça",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/22/stf-suspende-julgamento-sobre-restricoes-a-decisoes-individuais-apos-pedido-de-vista-de-mendonca.ghtml"
+},
+{
+"f": "CBN",
+"t": "Mendonça pede vista e suspende julgamento sobre decisões individuais no STF",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/22/mendonca-pede-vista-e-suspende-julgamento-sobre-decisoes-individuais-no-stf.ghtml"
 }
 ]
 },
@@ -372,7 +403,13 @@
 "sub": "Após a homologação pelo Supremo Tribunal Federal do acordo firmado entre a União e o Governo do Distrito Federal para viabilizar uma solução para a crise do Banco de Brasília, a Câmara Legislativa deve votar na próxima quarta-feira (23), em sessão extraordinária, o projeto de lei que cria uma nova e",
 "hora": "21/12 17:24",
 "p": 1797884641,
-"outros": []
+"outros": [
+{
+"f": "PlatôBR",
+"t": "Conheça detalhes do projeto de Celina encaminhado aos deputados distritais para salvar o BRB",
+"l": "https://platobr.com.br/conheca-os-detalhes-do-projeto-de-celina-encaminhado-aos-deputados-distritais-para-salvar-o-brb"
+}
+]
 },
 {
 "id": 1652,
@@ -514,6 +551,11 @@
 "f": "O Globo",
 "t": "Quaest: Rafael Fonteles lidera ranking de aprovação de governadores do Brasil; veja lista",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/22/quaest-rafael-fonteles-lidera-ranking-de-aprovacao-de-governadores-do-brasil-veja-lista.ghtml"
+},
+{
+"f": "UOL",
+"t": "Cotado para o MEC, Fonteles lidera aprovação entre governadores, diz Quaest",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/quaest-aprovacao-governadores.ghtm"
 }
 ]
 },
@@ -1125,13 +1167,7 @@
 "sub": "O ministro Dias Toffoli já está analisando o acordo firmado entre o governo federal e as confederações nacionais que adia de 1º de janeiro para 1º de março o início da implementação da Reforma Tributária. No sábado, o Comitê Gestor do IBS, em conjunto com o Ministério da Fazenda e a Advocacia-Geral",
 "hora": "21/12 11:10",
 "p": 1797862209,
-"outros": [
-{
-"f": "G1",
-"t": "Dólar e Ibovespa sobem com possível adiamento da reforma tributária no radar",
-"l": "https://g1.globo.com/economia/noticia/2026/12/21/dolar-ibovespa.ghtml"
-}
-]
+"outros": []
 },
 {
 "id": 1603,
