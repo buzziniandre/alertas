@@ -1,5 +1,5 @@
 {
-"atualizado": "22/12 19:10",
+"atualizado": "22/12 19:19",
 "alertas": [
 {
 "id": 1717,
@@ -10,7 +10,13 @@
 "sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, deve anunciar nesta quarta-feira (23) os principais integrantes de sua equipe econômica, com a escolha de nomes com experiência em gestão de governo e contas públicas. Segundo pessoas que acompanham a montagem da equipe, Trabuco deve anunciar George",
 "hora": "22/12 19:05",
 "p": 1797977144,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Trabuco tenta enviar sinais ao mercado, mas faz acenos ao governo na montagem da equipe da Fazenda",
+"l": "https://oglobo.globo.com/economia/fabio-graner/coluna/2026/12/trabuco-tenta-enviar-sinais-ao-mercado-mas-faz-acenos-ao-governo-na-montagem-da-equipe-da-fazenda.ghtml"
+}
+]
 },
 {
 "id": 1716,
@@ -2169,17 +2175,6 @@
 "sub": "Renúncias e aumento de despesas aprovados sem lastro orçamentário indicado podem ser impactados por discussão sobre o tema no STF",
 "hora": "20/12 20:04",
 "p": 1797807859,
-"outros": []
-},
-{
-"id": 1580,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Governo projeta impacto fiscal de até R$ 11,3 bi com adiamento da reforma tributária",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-projeta-impacto-fiscal-de-ate-r-113-bi-com-adiamento-da-reforma-tributaria.shtml",
-"sub": "O acordo para postergar o início da reforma tributária em dois meses prevê o adiamento de repasses a dois fundos de compensação, para reduzir o impacto fiscal da medida, que ficaria entre R$ 8,8 bilhões e R$ 11,3 bilhões em 2027. Leia mais (12/20/2026 - 19h17)",
-"hora": "20/12 19:17",
-"p": 1797805020,
 "outros": []
 }
 ]
