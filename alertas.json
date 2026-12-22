@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 11:16",
+"atualizado": "22/12 11:19",
 "alertas": [
+{
+"id": 1682,
+"nota": 8,
+"fonte": "Veja",
+"titulo": "Ibovespa cai com adiamento da Reforma Tributária no radar do mercado",
+"link": "https://veja.abril.com.br/economia/ibovespa-cai-com-adiamento-da-reforma-tributaria-no-radar-do-mercado/",
+"sub": "A Advocacia-Geral da União (AGU) estima que o adiamento da Reforma Tributária poderá provocar um rombo de R$ 11,3 bilhões",
+"hora": "22/12 11:18",
+"p": 1797949091,
+"outros": []
+},
 {
 "id": 1681,
 "nota": 7,
