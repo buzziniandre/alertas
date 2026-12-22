@@ -1,6 +1,28 @@
 {
-"atualizado": "22/12 04:13",
+"atualizado": "22/12 05:06",
 "alertas": [
+{
+"id": 1669,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Adiamento da CBS vai a sessão presencial no plenário do STF",
+"link": "https://valor.globo.com/impresso/noticia/2026/12/22/adiamento-da-cbs-vai-a-sessao-presencial-no-plenario-do-stf.ghtml",
+"sub": "O ministro Flávio Dino, do STF, pediu destaque no julgamento virtual que decidiria sobre o acordo entre União e entidades empresariais para adiar a cobrança da Contribuição sobre Bens e Serviços (CBS) para 1º de março. Com isso, o caso será retomado do zero, em sessão presencial, em data a ser defin",
+"hora": "22/12 05:00",
+"p": 1797926401,
+"outros": []
+},
+{
+"id": 1668,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Liminares derrubam medida do pacote de ajuste fiscal",
+"link": "https://valor.globo.com/legislacao/noticia/2026/12/22/liminares-derrubam-medida-do-pacote-de-ajuste-fiscal.ghtml",
+"sub": "Um tema do novo ajuste fiscal do governo, que prevê corte linear de benefícios fiscais e limita compensações tributárias, já começa a ser judicializado pelas empresas. Ao menos 18 delas conseguiram derrubar itens da nova lei, como o aumento de 20% sobre o lucro presumido - regime de apuração do Impo",
+"hora": "22/12 05:00",
+"p": 1797926400,
+"outros": []
+},
 {
 "id": 1667,
 "nota": 7,
@@ -20,6 +42,11 @@
 "f": "O Globo",
 "t": "Alívio, confusão e insegurança: como o adiamento da Reforma Tributária impacta as empresas",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/22/alivio-confusao-e-inseguranca-como-o-adiamento-da-reforma-tributaria-impacta-as-empresas.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Reforma tributária não é neutra e CBS vai arrecadar R$ 65 bilhões a mais, diz Bichara",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/reforma-tributaria-nao-e-neutra-e-cbs-vai-arrecadar-r-65-bilhoes-a-mais-diz-bichara/"
 }
 ]
 },
@@ -57,6 +84,21 @@
 "f": "O Globo",
 "t": "Entenda o que propõe o voto de Gilmar Mandes para proibir ministros do STF de suspender decisões de colegas",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/22/entenda-o-que-propoe-o-voto-de-gilmar-mandes-para-proibir-ministros-do-stf-de-suspender-decisoes-de-colegas.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Os supremos se enfrentam",
+"l": "https://oglobo.globo.com/blogs/merval-pereira/coluna/2026/12/os-supremos-se-enfrentam.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Mendonça pede vista e suspende julgamento sobre “guerra de liminares”",
+"l": "https://www.poder360.com.br/poder-justica/mendonca-pede-vista-e-suspende-julgamento-sobre-guerra-de-liminares/"
+},
+{
+"f": "Valor",
+"t": "Gilmar e Fux divergem sobre poderes no Supremo",
+"l": "https://valor.globo.com/impresso/noticia/2026/12/22/gilmar-e-fux-divergem-sobre-poderes-no-supremo.ghtml"
 }
 ]
 },
@@ -287,7 +329,13 @@
 "sub": "Manchete atualizada (antes: “Novo chairman do Bradesco vê 2027 mais desafiador que 2026, mas confia em trabalho de Trabuco”). Alexandre Glüher novo presidente do conselho do Bradesco Divulgação/Bradesco O novo presidente do conselho de administração do Bradesco, Alexandre Glüher, afirmou nesta segun",
 "hora": "21/12 16:39",
 "p": 1797881955,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Mercado espera que Trabuco alinhe políticas fiscal e monetária",
+"l": "https://valor.globo.com/publicacoes/especiais/tendencias-do-futuro/noticia/2026/12/22/mercado-espera-que-trabuco-alinhe-politicas-fiscal-e-monetaria.ghtml"
+}
+]
 },
 {
 "id": 1650,
@@ -331,7 +379,13 @@
 "sub": "O ministro Gilmar Mendes, do STF (Supremo Tribunal Federal), homologou um acordo de R$ 1 bilhão entre a União e Rondônia sobre o ressarcimento ao estado por gastos com servidores do antigo território federal.",
 "hora": "21/12 16:32",
 "p": 1797881540,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "STF aprova acordo de R$ 1 bi entre União e Rondônia",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/22/stf-aprova-acordo-de-r-1-bi-entre-uniao-e-rondonia.ghtml"
+}
+]
 },
 {
 "id": 1647,
@@ -537,6 +591,11 @@
 "f": "Metrópoles",
 "t": "Mesmo após destaque de Dino, adiamento da cobrança de tributos segue válido",
 "l": "https://www.metropoles.com/colunas/manoela-alcantara/mesmo-apos-destaque-de-dino-adiamento-da-cobranca-de-tributos-segue-valido"
+},
+{
+"f": "Valor",
+"t": "Reforma tributária tem início adiado, mas cenário é incerto",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/22/reforma-tributaria-tem-inicio-adiado-mas-cenario-e-incerto.ghtml"
 }
 ]
 },
@@ -685,6 +744,11 @@
 "f": "Valor",
 "t": "Presidente do MDB confirma Renan, Jader Filho e Isnaldo Bulhões como ministros do Lula 4",
 "l": "https://valor.globo.com/politica/noticia/2026/12/21/presidente-do-mdb-confirma-renan-jader-filho-e-isnaldo-bulhoes-como-ministros-no-lula-4.ghtml"
+},
+{
+"f": "Valor",
+"t": "MDB fica com três pastas no novo governo",
+"l": "https://valor.globo.com/impresso/noticia/2026/12/22/mdb-fica-com-tres-pastas-no-novo-governo.ghtml"
 }
 ]
 },
