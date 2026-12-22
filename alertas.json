@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 23:07",
+"atualizado": "21/12 23:55",
 "alertas": [
+{
+"id": 1666,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Mendonça suspende julgamento sobre ministros derrubarem decisões de colegas",
+"link": "https://www.metropoles.com/colunas/manoela-alcantara/mendonca-suspende-julgamento-sobre-ministros-derrubarem-decisoes-de-colegas",
+"sub": "Ministro pediu vista após Gilmar Mendes e Luiz Fux divergirem sobre proposta que restringe os poderes individuais dos integrantes do STF",
+"hora": "21/12 23:53",
+"p": 1797908006,
+"outros": []
+},
 {
 "id": 1665,
 "nota": 10,
@@ -838,11 +849,6 @@
 "f": "Veja",
 "t": "Fachin convoca ministros, um a um, para votar derrubada de liminares",
 "l": "https://veja.abril.com.br/politica/fachin-convoca-ministros-um-a-um-para-votar-derrubada-de-liminares/"
-},
-{
-"f": "Folha",
-"t": "STF começa julgamento e Gilmar vota para vedar decisões de ministro contra ordens de colegas",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/fachin-convoca-sessao-extraordinaria-para-decidir-se-ministro-pode-anular-decisao-de-colega.shtml"
 }
 ]
 },
