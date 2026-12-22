@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 19:19",
+"atualizado": "22/12 19:31",
 "alertas": [
+{
+"id": 1718,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Lula sinaliza que aceita indicação do Republicanos para ministério após resistir a nomeação",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/lula-sinaliza-que-aceita-indicacao-do-republicanos-para-ministerio-apos-resistir-a-nomeacao.shtml",
+"sub": "Após resistir à indicação do Republicanos, o presidente Lula (PT) sinalizou a integrantes do partido que aceita o nome do diretor-presidente da Autoridade Portuária de Santos, Anderson Pomini , para o Ministério de Portos e Aeroportos. Leia mais (12/22/2026 - 19h26)",
+"hora": "22/12 19:26",
+"p": 1797978360,
+"outros": []
+},
 {
 "id": 1717,
 "nota": 8,
@@ -220,7 +231,13 @@
 "sub": "Trabuco define Samuel Pessôa para a SPE, consolidando a equipe econômica com foco fiscal.",
 "hora": "22/12 16:20",
 "p": 1797967236,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Às vésperas do Natal, Samuel Pessôa dá algum alento à Faria Lima",
+"l": "https://valor.globo.com/financas/intraday/noticia/2026/12/22/as-vesperas-do-natal-samuel-pessoa-da-algum-alento-a-faria-lima.ghtml"
+}
+]
 },
 {
 "id": 1698,
