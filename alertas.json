@@ -1,5 +1,5 @@
 {
-"atualizado": "22/12 09:46",
+"atualizado": "22/12 10:31",
 "alertas": [
 {
 "id": 1678,
@@ -452,6 +452,11 @@
 "f": "PlatôBR",
 "t": "Conheça detalhes do projeto de Celina encaminhado aos deputados distritais para salvar o BRB",
 "l": "https://platobr.com.br/conheca-os-detalhes-do-projeto-de-celina-encaminhado-aos-deputados-distritais-para-salvar-o-brb"
+},
+{
+"f": "Valor",
+"t": "GDF envia à Câmara Legislativa projeto para implementar acordo de socorro ao BRB",
+"l": "https://valor.globo.com/financas/noticia/2026/12/22/gdf-envia-cmara-legislativa-projeto-para-implementar-acordo-de-socorro-ao-brb.ghtml"
 }
 ]
 },
@@ -605,6 +610,11 @@
 "f": "Poder360",
 "t": "Fonteles lidera ranking de aprovação de governadores, diz Quaest",
 "l": "https://www.poder360.com.br/poder-brasil/fonteles-lidera-ranking-de-aprovacao-de-governadores-diz-quaest/"
+},
+{
+"f": "Valor",
+"t": "Quaest: Rafael Fonteles lidera ranking de aprovação de governadores",
+"l": "https://valor.globo.com/politica/noticia/2026/12/22/quaest-rafael-fonteles-lidera-ranking-de-aprovacao-de-governadores.ghtml"
 }
 ]
 },
@@ -1960,28 +1970,6 @@
 "f": "Veja",
 "t": "‘Se o Brasil confiou num torneiro, eu posso confiar num banqueiro’, diz Lula sobre Trabuco",
 "l": "https://veja.abril.com.br/economia/se-o-brasil-confiou-num-torneiro-eu-posso-confiar-num-banqueiro-diz-lula-sobre-trabuco/"
-}
-]
-},
-{
-"id": 1561,
-"nota": 8,
-"fonte": "Poder360",
-"titulo": "Ao vivo: Lula e Janones fazem live",
-"link": "https://www.poder360.com.br/poder-governo/ao-vivo-lula-e-janones-fazem-live/",
-"sub": "Presidente pode anunciar os nomes de ministros do 4º mandato e de artistas do show da posse, em 5 de janeiro",
-"hora": "20/12 10:30",
-"p": 1797773428,
-"outros": [
-{
-"f": "Poder360",
-"t": "Lula ganha gravata feita com materiais recicláveis",
-"l": "https://www.poder360.com.br/poder-governo/lula-ganha-gravata-feita-com-materiais-reciclaveis/"
-},
-{
-"f": "Veja",
-"t": "As novas atrações musicais confirmadas por Janja na posse de Lula",
-"l": "https://veja.abril.com.br/brasil/as-novas-atracoes-musicais-confirmadas-por-janja-na-posse-de-lula/"
 }
 ]
 }
