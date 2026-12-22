@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 12:34",
+"atualizado": "22/12 12:51",
 "alertas": [
+{
+"id": 1687,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Marcos Pereira diz ter recusado convite de Lula para assumir ministério: \"Em respeito ao eleitor de centro-direita\"",
+"link": "https://www.cnnbrasil.com.br/politica/marcos-pereira-diz-ter-recusado-convite-de-lula-para-assumir-ministerio-em-respeito-ao-eleitor-de-centro-direita/",
+"sub": "Marcos Pereira rejeita convite para ministério de Lula citando centro-direita, afetando articulação política.",
+"hora": "22/12 12:51",
+"p": 1797954663,
+"outros": []
+},
 {
 "id": 1686,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "O governador reeleito do Piauí Rafael Fonteles (PT), cotado para comandar o Ministério da Educação no governo Lula 4, é o primeiro colocado no ranking nacional de avaliação das administrações estaduais divulgado pela Quaest nesta terça-feira, 22. Fonteles aparece com 77% de aprovação e 9% de desapro",
 "hora": "22/12 12:29",
 "p": 1797953340,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Quaest: Fonteles lidera aprovação entre governadores; Tarcísio fica em 6° lugar",
+"l": "https://mais.uol.com.br/v/17434488"
+}
+]
 },
 {
 "id": 1685,
@@ -75,6 +92,11 @@
 "f": "Folha",
 "t": "'Quem for para o governo é para ser 100% governo', diz ministro após Lula tirar articulação política do PT",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/quem-for-para-o-governo-e-para-ser-100-governo-diz-ministro-apos-lula-tirar-articulacao-politica-do-pt.shtml"
+},
+{
+"f": "Valor",
+"t": "Guimarães se despede da SRI e diz que Lula 4 deverá exigir lealdade dos partidos",
+"l": "https://valor.globo.com/politica/noticia/2026/12/22/guimaraes-deixa-relacoes-institucionais-e-diz-que-vai-servir-seu-estado-em-gestao-petista-no-ceara.ghtml"
 }
 ]
 },
