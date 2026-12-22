@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 14:31",
+"atualizado": "22/12 15:26",
 "alertas": [
+{
+"id": 1693,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula se reúne com cotada ao Meio Ambiente; ambientalistas rejeitam nome",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/lula-se-reune-com-cotada-ao-meio-ambiente-ambientalistas-rejeitam-nome.htm",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) se reúne na tarde desta terça-feira (22), com a ministra da Ciência, Tecnologia e Inovação, Luciana Santos (PCdoB), cotada para assumir o Ministério do Meio Ambiente na próxima composição do governo.",
+"hora": "22/12 15:24",
+"p": 1797963868,
+"outros": []
+},
 {
 "id": 1692,
 "nota": 8,
@@ -10,7 +21,13 @@
 "sub": "Presidente do Republicanos afirma que decisão foi tomada em respeito aos eleitores de centro-direita do partido",
 "hora": "22/12 14:27",
 "p": 1797960468,
-"outros": []
+"outros": [
+{
+"f": "Veja",
+"t": "Marcos Pereira rejeita ministério, mas nega pressão e diz desejar que ‘governo vá bem’",
+"l": "https://veja.abril.com.br/politica/marcos-pereira-rejeita-ministerio-mas-nega-pressao-e-diz-desejar-que-governo-va-bem/"
+}
+]
 },
 {
 "id": 1691,
@@ -97,6 +114,16 @@
 "f": "UOL",
 "t": "Presidente do Republicanos se diz grato a Lula, mas rejeita ministério",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/presidente-do-republicanos-se-diz-grato-a-lula-mas-rejeita-ministerio.ghtm"
+},
+{
+"f": "Folha",
+"t": "Presidente do Republicanos diz recusar convite de Lula em respeito a eleitor de centro-direita",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/presidente-do-republicanos-diz-recusar-convite-de-lula-em-respeito-a-eleitor-de-centro-direita.shtml"
+},
+{
+"f": "UOL",
+"t": "Marcos Pereira divulga vídeo dizendo que rejeita ser ministro de Lula",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/22/marcos-pereira-divulga-video-dizendo-que-rejeita-ser-ministro-de-lula.htm"
 }
 ]
 },
