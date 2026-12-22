@@ -1,15 +1,26 @@
 {
-"atualizado": "22/12 11:09",
+"atualizado": "22/12 11:16",
 "alertas": [
+{
+"id": 1681,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Ministro José Guimarães anuncia que deixará o governo Lula",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/22/ministro-jose-guimaraes-anuncia-que-deixara-o-governo-lula.ghtml",
+"sub": "O ministro da Secretaria de Relações Institucionais, José Guimarães, anunciou que vai deixar o governo Lula. Responsável pela articulação política com o Congresso, ele aproveitou o anúncio para mandar um recado ao futuro titular da pasta e aos partidos que devem integrar a base governista. Segundo G",
+"hora": "22/12 11:14",
+"p": 1797948844,
+"outros": []
+},
 {
 "id": 1680,
 "nota": 7,
 "fonte": "Metrópoles",
 "titulo": "Lula deve oferecer Meio Ambiente a Luciana Santos e dar MCTI a João Campos",
 "link": "https://www.metropoles.com/brasil/lula-deve-oferecer-meio-ambiente-a-luciana-santos-e-dar-mcti-a-joao-campos",
-"sub": "Lula planeja oferecer o Ministério do Meio Ambiente e o MCTI em nova rodada de negociações ministeriais.",
-"hora": "22/12 11:09",
-"p": 1797948589,
+"sub": "Ministra deve assumir pasta ambiental em negociação que abriria espaço para o presidente do PSB no governo; mudança afasta Marina Silva",
+"hora": "22/12 11:08",
+"p": 1797948495,
 "outros": []
 },
 {
