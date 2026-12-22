@@ -1,5 +1,5 @@
 {
-"atualizado": "22/12 13:47",
+"atualizado": "22/12 13:54",
 "alertas": [
 {
 "id": 1689,
@@ -10,6 +10,23 @@
 "sub": "Manchete atualizada (antes: “Presidente do Republicanos confirma recusa a Lula e diz que não se move por pressões”). O presidente nacional do Republicanos, Marcos Pereira, que foi sondado pelo presidente Luiz Inácio Lula da Silva (PT) para assumir o Ministério de Portos e Aeroportos, confirmou que r",
 "hora": "22/12 13:47",
 "p": 1797958041,
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Líder do Republicanos, Marcos Pereira recusa convite pra ministério de Lula",
+"l": "https://www.metropoles.com/brasil/lider-do-republicanos-marcos-pereira-recusa-convite-pra-ministerio-de-lula"
+}
+]
+},
+{
+"id": 1690,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Café: adiamento de novos tributos dá fôlego temporário ao agronegócio, diz Cecafé",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/22/cafe-adiamento-de-novos-tributos-da-folego-temporario-ao-agronegocio-diz-cecafe.htm",
+"sub": "ão Paulo, 22 - O acordo homologado pelo Supremo Tribunal Federal (STF) que adia de 1º de janeiro para 1º de março de 2027 a cobrança da CBS, do IBS e do Imposto Seletivo traz um alívio importante e d...",
+"hora": "22/12 13:42",
+"p": 1797957720,
 "outros": []
 },
 {
