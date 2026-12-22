@@ -1,5 +1,5 @@
 {
-"atualizado": "22/12 16:43",
+"atualizado": "22/12 16:46",
 "alertas": [
 {
 "id": 1701,
@@ -32,6 +32,17 @@
 "sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, quer anunciar nesta semana os nomes que vão compor sua equipe no governo Lula 4. Os nomes, segundo apurou a coluna, já foram convidados, mas ainda falta o aval do presidente Luiz Inácio Lula da Silva. A informação foi antecipada pela Bloomberg.",
 "hora": "22/12 16:23",
 "p": 1797967430,
+"outros": []
+},
+{
+"id": 1702,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Trabuco escolhe Samuel Pessôa para a Secretaria de Política Econômica da Fazenda",
+"link": "https://www.estadao.com.br/economia/trabuco-samuel-pessoa-secretaria-politica-economica-fazenda/",
+"sub": "Trabuco define Samuel Pessôa para a SPE, consolidando a equipe econômica com foco fiscal.",
+"hora": "22/12 16:20",
+"p": 1797967236,
 "outros": []
 },
 {
