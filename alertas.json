@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 18:00",
+"atualizado": "22/12 18:07",
 "alertas": [
+{
+"id": 1712,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula disse que bodega não vende caráter, mas dá MDIC a relator de IA",
+"link": "https://www.metropoles.com/colunas/matheus-leitao/lula-disse-que-bodega-nao-vende-carater-mas-da-mdic-a-relator-de-ia",
+"sub": "Nove anos após falar em traidores de Dilma, presidente convida Aguinaldo Ribeiro para ministério; lei que paga artistas fica para fevereiro",
+"hora": "22/12 18:05",
+"p": 1797973526,
+"outros": []
+},
 {
 "id": 1711,
 "nota": 8,
@@ -2122,17 +2133,6 @@
 "l": "https://www1.folha.uol.com.br/colunas/encaminhado-com-frequencia/2026/12/como-as-redes-reagiram-aos-novos-ministros-de-lula.shtml"
 }
 ]
-},
-{
-"id": 1577,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "STF prepara julgamento que coloca em discussão o poder do Congresso sobre o Orçamento",
-"link": "https://www.estadao.com.br/politica/stf-prepara-julgamento-que-coloca-em-discussao-o-poder-do-congresso-sobre-o-orcamento/",
-"sub": "STF prepara julgamento sobre poder do Congresso no Orçamento, com forte impacto fiscal potencial.",
-"hora": "20/12 18:00",
-"p": 1797800400,
-"outros": []
 }
 ]
 }
