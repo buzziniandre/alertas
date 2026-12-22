@@ -1,5 +1,5 @@
 {
-"atualizado": "22/12 18:10",
+"atualizado": "22/12 18:14",
 "alertas": [
 {
 "id": 1712,
@@ -87,7 +87,13 @@
 "sub": "O governador em exercício Ricardo Couto anunciou que o Estado do Rio fechará o ano de 2026 com superávit de R$ 6 bilhões, ante uma previsão de R$ 19 bilhões de déficit. Além disso, o Palácio Guanabara firmou um acordo com a Petrobras para o pagamento de quase R$ 7 bilhões sobre valores de royalties",
 "hora": "22/12 17:13",
 "p": 1797970438,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Acordo envolvendo Petrobras pode render R$ 7 bi ao Rio no início de 2027, diz Ricardo Couto",
+"l": "https://valor.globo.com/politica/noticia/2026/12/22/acordo-envolvendo-petrobras-pode-render-r-7-bi-ao-rio-no-incio-de-2027-diz-ricardo-couto.ghtml"
+}
+]
 },
 {
 "id": 1706,
@@ -101,7 +107,7 @@
 "outros": [
 {
 "f": "Valor",
-"t": "Juros futuros têm queda firme com chance de Samuel Pessôa integrar equipe de Trabuco",
+"t": "Taxas têm queda firme com rumores de que Samuel Pessôa poderia integrar equipe de Trabuco",
 "l": "https://valor.globo.com/financas/noticia/2026/12/22/juros-futuros-tem-queda-firme-com-chance-de-samuel-pessoa-integrar-equipe-de-trabuco.ghtml"
 }
 ]
@@ -2127,23 +2133,6 @@
 "hora": "20/12 18:49",
 "p": 1797803340,
 "outros": []
-},
-{
-"id": 1578,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Veja os ministros confirmados para o governo Lula 4",
-"link": "https://www.cnnbrasil.com.br/politica/veja-os-ministros-confirmados-para-o-governo-lula-4/",
-"sub": "Lista de ministros confirmados para o novo governo sinaliza composição da Esplanada com impacto fiscal e político.",
-"hora": "20/12 18:14",
-"p": 1797801273,
-"outros": [
-{
-"f": "Folha",
-"t": "Como as redes reagiram aos novos ministros de Lula",
-"l": "https://www1.folha.uol.com.br/colunas/encaminhado-com-frequencia/2026/12/como-as-redes-reagiram-aos-novos-ministros-de-lula.shtml"
-}
-]
 }
 ]
 }
