@@ -1,5 +1,5 @@
 {
-"atualizado": "21/12 20:54",
+"atualizado": "21/12 21:03",
 "alertas": [
 {
 "id": 1663,
@@ -10,7 +10,23 @@
 "sub": "Manchete atualizada (antes: “Mendonça e Fux votam com Toffoli para manter adiamento de impostos da Reforma Tributária”).",
 "hora": "21/12 20:54",
 "p": 1797897289,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Dino pede destaque em julgamento para adiar cobrança de novos tributos da Reforma Tributária",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/21/dino-pede-destaque-em-julgamento-reforma-tributaria.ghtml"
+},
+{
+"f": "Veja",
+"t": "Dino pede destaque, e julgamento sobre adiamento da reforma tributária recomeçará no plenário físico do STF",
+"l": "https://veja.abril.com.br/brasil/stf-adiamento-reforma-tributaria/"
+},
+{
+"f": "SBT News",
+"t": "STF: Dino suspende julgamento sobre reforma tributária",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/stf-fux-segue-toffoli-por-adiamento-da-reforma-tributaria"
+}
+]
 },
 {
 "id": 1662,
@@ -43,7 +59,13 @@
 "sub": "O Itamaraty confirmou que o futuro chanceler, Audo Faleiro, escolheu Vanessa Dolce de Faria como sua secretária-geral. É o posto mais alto abaixo do ministro, definido por Lula para comandar o Ministério das Relações Exteriores.",
 "hora": "21/12 20:20",
 "p": 1797895234,
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "Governo Lula escolha Vanessa Dolce como secretária-geral do Itamaraty",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty-no-governo-lula"
+}
+]
 },
 {
 "id": 1659,
@@ -54,6 +76,17 @@
 "sub": "O MDB terá no quarto mandato de Lula uma influência política que vai além do número de ministérios. O presidente acertou com a cúpula da legenda a indicação do deputado federal Isnaldo Bulhões (AL) para a Secretaria de Relações Institucionais (SRI) e do senador Marcelo Castro (PI) para a liderança d",
 "hora": "21/12 19:06",
 "p": 1797890760,
+"outros": []
+},
+{
+"id": 1656,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "STF tem dois votos para adiar início da cobrança de novos tributos da Reforma Tributária",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/21/stf-tem-dois-votos-para-adiar-inicio-da-cobranca-de-novos-tributos-da-reforma-tributaria.ghtml",
+"sub": "O Supremo Tribunal Federal (STF) já tem dois votos favoráveis à homologação do acordo que adia o início da cobrança dos novos tributos da Reforma Tributária. O ministro Luiz Fux acompanhou o voto do relator, Dias Toffoli, que homologou o acordo firmado entre o governo federal e entidades representat",
+"hora": "21/12 19:05",
+"p": 1797890727,
 "outros": []
 },
 {
@@ -85,23 +118,6 @@
 ]
 },
 {
-"id": 1656,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "STF: Fux segue Toffoli por adiamento da reforma tributária",
-"link": "https://sbtnews.sbt.com.br/noticia/economia/stf-fux-segue-toffoli-por-adiamento-da-reforma-tributaria",
-"sub": "Ministros votam para validar acordo que posterga para março de 2027 a cobrança dos novos tributos; julgamento termina nesta terça-feira (22)",
-"hora": "21/12 18:39",
-"p": 1797889157,
-"outros": [
-{
-"f": "CBN",
-"t": "STF tem dois votos para adiar início da cobrança de novos tributos da Reforma Tributária",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/21/stf-tem-dois-votos-para-adiar-inicio-da-cobranca-de-novos-tributos-da-reforma-tributaria.ghtml"
-}
-]
-},
-{
 "id": 1655,
 "nota": 7,
 "fonte": "UOL",
@@ -125,11 +141,6 @@
 "f": "CNN Brasil",
 "t": "STF tem 2 votos para manter acordo que adia reforma tributária para março de 2027",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/stf-julga-acordo-que-adia-reforma-tributaria-para-marco-de-2027/"
-},
-{
-"f": "Veja",
-"t": "STF tem três votos a favor de adiamento da reforma tributária",
-"l": "https://veja.abril.com.br/brasil/stf-adiamento-reforma-tributaria/"
 }
 ]
 },
