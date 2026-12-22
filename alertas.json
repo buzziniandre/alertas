@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 16:05",
+"atualizado": "22/12 16:07",
 "alertas": [
+{
+"id": 1697,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "PL amplia benefícios tributários para aviação regional",
+"link": "https://valor.globo.com/empresas/noticia/2026/12/22/pl-amplia-beneficios-tributarios-para-aviacao-regional.ghtml",
+"sub": "O setor aéreo encerrou a semana com uma vitória na reforma tributária. Sancionado pelo presidente Luiz Inácio Lula da Silva (PT), o PLP 321/2026 ampliou o corte de 40% nas alíquotas dos novos tributos (IBS e CBS) para além da aviação regional e abriu caminho para isentar voos internacionais mediante",
+"hora": "22/12 16:02",
+"p": 1797966134,
+"outros": []
+},
 {
 "id": 1696,
 "nota": 8,
