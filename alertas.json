@@ -1,5 +1,5 @@
 {
-"atualizado": "22/12 09:34",
+"atualizado": "22/12 09:43",
 "alertas": [
 {
 "id": 1678,
@@ -595,6 +595,11 @@
 "f": "UOL",
 "t": "Cotado para o MEC, Fonteles lidera aprovação entre governadores, diz Quaest",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/quaest-aprovacao-governadores.ghtm"
+},
+{
+"f": "Poder360",
+"t": "Fonteles lidera ranking de aprovação de governadores, diz Quaest",
+"l": "https://www.poder360.com.br/poder-brasil/fonteles-lidera-ranking-de-aprovacao-de-governadores-diz-quaest/"
 }
 ]
 },
@@ -1974,17 +1979,6 @@
 "l": "https://veja.abril.com.br/brasil/as-novas-atracoes-musicais-confirmadas-por-janja-na-posse-de-lula/"
 }
 ]
-},
-{
-"id": 1559,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Haddad não descarta candidatura em 2030, exalta legado e diz que Lula 4 pode começar em recessão técnica",
-"link": "https://www.cnnbrasil.com.br/politica/haddad-nao-descarta-candidatura-em-2030-exalta-legado-e-diz-que-lula-4-pode-comecar-em-recessao-tecnica/",
-"sub": "Haddad alerta que Lula 4 pode iniciar em recessão técnica, sinalizando desafios fiscais e de atividade para 2027.",
-"hora": "20/12 09:43",
-"p": 1797770589,
-"outros": []
 },
 {
 "id": 1560,
