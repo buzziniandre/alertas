@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 05:06",
+"atualizado": "22/12 05:08",
 "alertas": [
+{
+"id": 1670,
+"nota": 7,
+"fonte": "Valor (impresso)",
+"titulo": "CBS e IBS no cálculo do ICMS podem gerar nova guerra fiscal",
+"link": "https://valor.globo.com/legislacao/noticia/2026/12/22/cbs-e-ibs-no-calculo-do-icms-podem-gerar-nova-guerra-fiscal.ghtml",
+"sub": "Possível guerra fiscal com cálculo de IBS e CBS afeta projeções fiscais e inflacionárias.",
+"hora": "22/12 05:08",
+"p": 1797926913,
+"outros": []
+},
 {
 "id": 1669,
 "nota": 7,
@@ -334,6 +345,11 @@
 "f": "Valor",
 "t": "Mercado espera que Trabuco alinhe políticas fiscal e monetária",
 "l": "https://valor.globo.com/publicacoes/especiais/tendencias-do-futuro/noticia/2026/12/22/mercado-espera-que-trabuco-alinhe-politicas-fiscal-e-monetaria.ghtml"
+},
+{
+"f": "Valor (impresso)",
+"t": "Ano de 2027 será mais desafiador, diz Bradesco",
+"l": "https://valor.globo.com/financas/noticia/2026/12/22/ano-de-2027-sera-mais-desafiador-diz-bradesco.ghtml"
 }
 ]
 },
@@ -1867,17 +1883,6 @@
 "sub": "Governo planeja anunciar taxa malus para carros importados entre terça e quarta, gerando impacto fiscal e comercial.",
 "hora": "20/12 06:06",
 "p": 1797757604,
-"outros": []
-},
-{
-"id": 1557,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Lula diz que vai \"embaralhar\" Esplanada para não revelar sucessor",
-"link": "https://www.metropoles.com/colunas/gustavo-zucchi/lula-diz-que-vai-embaralhar-esplanada-para-nao-revelar-sucessor",
-"sub": "Para petistas, Lula avisou que não deixará claro nas indicações aos ministérios quem está sendo avaliado como seu possível sucessor em 2030",
-"hora": "20/12 05:00",
-"p": 1797753626,
 "outros": []
 }
 ]
