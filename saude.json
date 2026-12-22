@@ -1,178 +1,233 @@
 {
  "periodo": [
-  "20/12 00:00",
-  "21/12 00:00"
+  "21/12 00:00",
+  "22/12 00:00"
  ],
  "ciclos": {
-  "total": 659,
+  "total": 647,
   "falhos": 0,
-  "maior_intervalo_sem_ciclo_bom_min": 3,
-  "duracao_media_s": 11
+  "maior_intervalo_sem_ciclo_bom_min": 5,
+  "duracao_media_s": 14
  },
  "eventos": [
   {
+   "tipo": "telegram",
+   "fonte": "getUpdates",
+   "n": 235,
+   "de": "15:20",
+   "ate": "22:14",
+   "exemplo": "Unauthorized"
+  },
+  {
+   "tipo": "gemini",
+   "fonte": "gemini-flash-lite-latest",
+   "n": 144,
+   "de": "04:06",
+   "ate": "23:59",
+   "exemplo": "HTTP 503"
+  },
+  {
    "tipo": "fonte",
    "fonte": "Valor (impresso)",
-   "n": 659,
+   "n": 141,
    "de": "00:01",
-   "ate": "23:58",
-   "exemplo": "https://valor.globo.com/impresso/20261220/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261220/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+   "ate": "05:05",
+   "exemplo": "https://valor.globo.com/impresso/20261221/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261221/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   {
    "tipo": "fonte_vazia",
    "fonte": "Valor (impresso)",
-   "n": 659,
+   "n": 141,
    "de": "00:01",
-   "ate": "23:58",
+   "ate": "05:05",
    "exemplo": "https://valor.globo.com/impresso/{data}/"
   },
   {
    "tipo": "fonte",
    "fonte": "Veja",
-   "n": 68,
-   "de": "08:00",
-   "ate": "21:56",
+   "n": 128,
+   "de": "06:48",
+   "ate": "22:02",
    "exemplo": "https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   },
   {
-   "tipo": "telegram",
-   "fonte": "getUpdates",
-   "n": 14,
-   "de": "22:14",
-   "ate": "22:14",
-   "exemplo": "Bad Gateway"
+   "tipo": "gemini",
+   "fonte": "gemini-3.5-flash-lite",
+   "n": 111,
+   "de": "11:04",
+   "ate": "23:59",
+   "exemplo": "HTTP 503"
   },
   {
    "tipo": "fonte",
    "fonte": "UOL",
-   "n": 11,
-   "de": "00:23",
-   "ate": "23:22",
+   "n": 13,
+   "de": "03:29",
+   "ate": "22:13",
    "exemplo": "https://rss.uol.com.br/feed/noticias.xml: The read operation timed out"
   },
   {
    "tipo": "fonte_vazia",
    "fonte": "UOL",
-   "n": 6,
-   "de": "12:58",
-   "ate": "23:43",
-   "exemplo": "https://rss.uol.com.br/feed/economia.xml"
+   "n": 8,
+   "de": "00:49",
+   "ate": "23:11",
+   "exemplo": "https://rss.uol.com.br/feed/noticias.xml"
   },
   {
    "tipo": "gemini",
-   "fonte": "gemini-flash-lite-latest",
-   "n": 1,
-   "de": "12:34",
-   "ate": "12:34",
+   "fonte": "gemini-3.1-flash-lite",
+   "n": 7,
+   "de": "11:04",
+   "ate": "13:06",
    "exemplo": "HTTP 503"
+  },
+  {
+   "tipo": "gemini",
+   "fonte": "gemini-flash-latest",
+   "n": 7,
+   "de": "11:04",
+   "ate": "13:06",
+   "exemplo": "The read operation timed out"
+  },
+  {
+   "tipo": "gemini",
+   "fonte": "gemma-4-31b-it",
+   "n": 7,
+   "de": "11:06",
+   "ate": "13:06",
+   "exemplo": "The read operation timed out"
+  },
+  {
+   "tipo": "fonte",
+   "fonte": "CNN Brasil",
+   "n": 3,
+   "de": "08:00",
+   "ate": "08:05",
+   "exemplo": "https://www.cnnbrasil.com.br/ultimas-noticias/: Client error '403 Forbidden' for url 'https://www.cnnbrasil.com.br/ultimas-noticias/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+  },
+  {
+   "tipo": "fonte_vazia",
+   "fonte": "CNN Brasil",
+   "n": 3,
+   "de": "08:00",
+   "ate": "08:05",
+   "exemplo": "https://www.cnnbrasil.com.br/ultimas-noticias/"
+  },
+  {
+   "tipo": "fonte",
+   "fonte": "Poder360",
+   "n": 1,
+   "de": "15:17",
+   "ate": "15:17",
+   "exemplo": "https://www.poder360.com.br/feed/: The read operation timed out"
   }
  ],
- "fontes_sem_noticia": [
-  "Valor (impresso)"
- ],
+ "fontes_sem_noticia": [],
  "lidos_por_fonte": {
-  "CBN": 12,
-  "CNN Brasil": 96,
-  "Estadão": 23,
-  "Folha": 130,
-  "G1": 24,
-  "Metrópoles": 184,
-  "O Globo": 157,
-  "PlatôBR": 5,
-  "Poder360": 83,
-  "SBT News": 32,
-  "UOL": 264,
-  "Valor": 34,
-  "Veja": 70
+  "CBN": 38,
+  "CNN Brasil": 197,
+  "Estadão": 48,
+  "Folha": 194,
+  "G1": 32,
+  "Metrópoles": 313,
+  "O Globo": 261,
+  "PlatôBR": 8,
+  "Poder360": 123,
+  "SBT News": 62,
+  "UOL": 445,
+  "Valor": 178,
+  "Valor (impresso)": 42,
+  "Veja": 159
  },
  "gemini": {
-  "chamadas": 407,
-  "tokens_in": 2260654,
-  "tokens_out": 71162
+  "chamadas": 497,
+  "tokens_in": 3020585,
+  "tokens_out": 140483
  },
  "alertas": {
-  "total": 31,
-  "fatos_repetidos_sem_aviso": 28
+  "total": 81,
+  "fatos_repetidos_sem_aviso": 42
  },
  "atraso_alerta_min": {
-  "mediana": 2.097020987669627,
-  "p90": 11.102317802111308,
-  "max": 17.327284304300942,
+  "mediana": 2.313224907716115,
+  "p90": 10.624496952692668,
+  "max": 32.61410927772522,
   "mais_lentos": [
    {
-    "min": 17,
+    "min": 33,
+    "fonte": "CBN",
+    "titulo": "Lula deve concluir nesta segunda (21) a definição da equipe de ministros"
+   },
+   {
+    "min": 18,
     "fonte": "Estadão",
-    "titulo": "Adiamento da reforma tributária pode custar até R$ 11,3 bi aos cofres do governo federal em 2027"
+    "titulo": "Lula escolhe Jader Filho para Comunicações e Renan Filho para Transportes"
    },
    {
-    "min": 14,
+    "min": 13,
     "fonte": "O Globo",
-    "titulo": "Só 11 mil empresas pagam imposto sobre dividendos, e arrecadação frustra governo"
-   },
-   {
-    "min": 11,
-    "fonte": "O Globo",
-    "titulo": "Adiamento da Reforma Tributária pode ter impacto fiscal de até R$ 11,3 bilhões, estima governo"
+    "titulo": "Presidente do MDB confirma Renan, Jader e Isnaldo como ministros no quarto mandato de Lula"
    }
   ]
  },
  "atraso_coleta_min": {
   "CBN": {
-   "mediana": 7.7,
-   "p90": 24.9,
-   "n": 12
+   "mediana": 9.7,
+   "p90": 23.8,
+   "n": 38
   },
   "Estadão": {
-   "mediana": 13.5,
-   "p90": 27.6,
-   "n": 23
+   "mediana": 16.9,
+   "p90": 29.6,
+   "n": 48
   },
   "Folha": {
-   "mediana": 4.6,
-   "p90": 5.8,
-   "n": 130
+   "mediana": 4.2,
+   "p90": 6.2,
+   "n": 193
   },
   "G1": {
-   "mediana": 5.1,
-   "p90": 6.9,
-   "n": 24
-  },
-  "O Globo": {
-   "mediana": 8.2,
-   "p90": 13.5,
-   "n": 157
-  },
-  "PlatôBR": {
-   "mediana": 0.4,
-   "p90": 1.9,
-   "n": 5
-  },
-  "Poder360": {
-   "mediana": 1.6,
-   "p90": 2.4,
-   "n": 83
-  },
-  "SBT News": {
-   "mediana": 3.1,
-   "p90": 4.5,
+   "mediana": 3.3,
+   "p90": 5.5,
    "n": 32
   },
+  "O Globo": {
+   "mediana": 8.8,
+   "p90": 11.9,
+   "n": 261
+  },
+  "PlatôBR": {
+   "mediana": 1.2,
+   "p90": 2.3,
+   "n": 8
+  },
+  "Poder360": {
+   "mediana": 1.7,
+   "p90": 3.2,
+   "n": 123
+  },
+  "SBT News": {
+   "mediana": 2.7,
+   "p90": 4.5,
+   "n": 62
+  },
   "UOL": {
-   "mediana": 4.3,
-   "p90": 12.2,
-   "n": 264
+   "mediana": 4.4,
+   "p90": 10.6,
+   "n": 445
   },
   "Valor": {
-   "mediana": 6.0,
-   "p90": 9.5,
-   "n": 34
+   "mediana": 6.2,
+   "p90": 12.0,
+   "n": 178
   },
   "Veja": {
-   "mediana": 2.2,
-   "p90": 3.8,
-   "n": 70
+   "mediana": 1.9,
+   "p90": 4.0,
+   "n": 159
   }
  },
- "gerado": "2026-12-21 06:46",
- "texto": "Robô de notícias — saúde de 20/12 00:00 a 21/12 00:00\n\nCiclos: 659 (0 com problema); maior intervalo sem ciclo bom: 3 min; duração média 11 s.\nGemini: 407 chamadas, 2,260,654 tokens de entrada, 71,162 de saída.\nAlertas: 31; fatos repetidos por outros veículos (sem notificação): 28.\n\nERROS E FALHAS\n- fonte não respondeu — Valor (impresso): 659x (00:01–23:58). Ex.: https://valor.globo.com/impresso/20261220/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261220/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n- fonte respondeu sem notícias — Valor (impresso): 659x (00:01–23:58). Ex.: https://valor.globo.com/impresso/{data}/\n- fonte não respondeu — Veja: 68x (08:00–21:56). Ex.: https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- Telegram — getUpdates: 14x (22:14–22:14). Ex.: Bad Gateway\n- fonte não respondeu — UOL: 11x (00:23–23:22). Ex.: https://rss.uol.com.br/feed/noticias.xml: The read operation timed out\n- fonte respondeu sem notícias — UOL: 6x (12:58–23:43). Ex.: https://rss.uol.com.br/feed/economia.xml\n- Gemini recusou — gemini-flash-lite-latest: 1x (12:34–12:34). Ex.: HTTP 503\n- Fontes sem nenhuma notícia no período: Valor (impresso)\n\nATRASO (minutos)\nDo horário de publicação ao alerta: mediana 2, 90% até 11, máximo 17.\n  · 17 min — Estadão: Adiamento da reforma tributária pode custar até R$ 11,3 bi aos cofres do governo federal em 2027\n  · 14 min — O Globo: Só 11 mil empresas pagam imposto sobre dividendos, e arrecadação frustra governo\n  · 11 min — O Globo: Adiamento da Reforma Tributária pode ter impacto fiscal de até R$ 11,3 bilhões, estima governo\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 7.7 / 24.9 (n=12)\n  · Estadão: 13.5 / 27.6 (n=23)\n  · Folha: 4.6 / 5.8 (n=130)\n  · G1: 5.1 / 6.9 (n=24)\n  · O Globo: 8.2 / 13.5 (n=157)\n  · PlatôBR: 0.4 / 1.9 (n=5)\n  · Poder360: 1.6 / 2.4 (n=83)\n  · SBT News: 3.1 / 4.5 (n=32)\n  · UOL: 4.3 / 12.2 (n=264)\n  · Valor: 6.0 / 9.5 (n=34)\n  · Veja: 2.2 / 3.8 (n=70)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
+ "gerado": "2026-12-22 06:45",
+ "texto": "Robô de notícias — saúde de 21/12 00:00 a 22/12 00:00\n\nCiclos: 647 (0 com problema); maior intervalo sem ciclo bom: 5 min; duração média 14 s.\nGemini: 497 chamadas, 3,020,585 tokens de entrada, 140,483 de saída.\nAlertas: 81; fatos repetidos por outros veículos (sem notificação): 42.\n\nERROS E FALHAS\n- Telegram — getUpdates: 235x (15:20–22:14). Ex.: Unauthorized\n- Gemini recusou — gemini-flash-lite-latest: 144x (04:06–23:59). Ex.: HTTP 503\n- fonte não respondeu — Valor (impresso): 141x (00:01–05:05). Ex.: https://valor.globo.com/impresso/20261221/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261221/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n- fonte respondeu sem notícias — Valor (impresso): 141x (00:01–05:05). Ex.: https://valor.globo.com/impresso/{data}/\n- fonte não respondeu — Veja: 128x (06:48–22:02). Ex.: https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- Gemini recusou — gemini-3.5-flash-lite: 111x (11:04–23:59). Ex.: HTTP 503\n- fonte não respondeu — UOL: 13x (03:29–22:13). Ex.: https://rss.uol.com.br/feed/noticias.xml: The read operation timed out\n- fonte respondeu sem notícias — UOL: 8x (00:49–23:11). Ex.: https://rss.uol.com.br/feed/noticias.xml\n- Gemini recusou — gemini-3.1-flash-lite: 7x (11:04–13:06). Ex.: HTTP 503\n- Gemini recusou — gemini-flash-latest: 7x (11:04–13:06). Ex.: The read operation timed out\n- Gemini recusou — gemma-4-31b-it: 7x (11:06–13:06). Ex.: The read operation timed out\n- fonte não respondeu — CNN Brasil: 3x (08:00–08:05). Ex.: https://www.cnnbrasil.com.br/ultimas-noticias/: Client error '403 Forbidden' for url 'https://www.cnnbrasil.com.br/ultimas-noticias/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- fonte respondeu sem notícias — CNN Brasil: 3x (08:00–08:05). Ex.: https://www.cnnbrasil.com.br/ultimas-noticias/\n- fonte não respondeu — Poder360: 1x (15:17–15:17). Ex.: https://www.poder360.com.br/feed/: The read operation timed out\n\nATRASO (minutos)\nDo horário de publicação ao alerta: mediana 2, 90% até 11, máximo 33.\n  · 33 min — CBN: Lula deve concluir nesta segunda (21) a definição da equipe de ministros\n  · 18 min — Estadão: Lula escolhe Jader Filho para Comunicações e Renan Filho para Transportes\n  · 13 min — O Globo: Presidente do MDB confirma Renan, Jader e Isnaldo como ministros no quarto mandato de Lula\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 9.7 / 23.8 (n=38)\n  · Estadão: 16.9 / 29.6 (n=48)\n  · Folha: 4.2 / 6.2 (n=193)\n  · G1: 3.3 / 5.5 (n=32)\n  · O Globo: 8.8 / 11.9 (n=261)\n  · PlatôBR: 1.2 / 2.3 (n=8)\n  · Poder360: 1.7 / 3.2 (n=123)\n  · SBT News: 2.7 / 4.5 (n=62)\n  · UOL: 4.4 / 10.6 (n=445)\n  · Valor: 6.2 / 12.0 (n=178)\n  · Veja: 1.9 / 4.0 (n=159)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
 }
