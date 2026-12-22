@@ -1,5 +1,5 @@
 {
-"atualizado": "22/12 02:07",
+"atualizado": "22/12 04:13",
 "alertas": [
 {
 "id": 1667,
@@ -10,7 +10,18 @@
 "sub": "O adiamento da reforma tributária para 1º de março pode consumir quase um terço da folga que o governo do presidente Luiz Inácio Lula da Silva tem em relação ao centro da meta fiscal de 2027. Apesar de estimar um impacto negativo de até R$ 11,3 bilhões nas contas públicas, a equipe econômica avalia",
 "hora": "22/12 02:00",
 "p": 1797915601,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Adiamento necessário",
+"l": "https://oglobo.globo.com/blogs/miriam-leitao/coluna/2026/12/adiamento-necessario.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Alívio, confusão e insegurança: como o adiamento da Reforma Tributária impacta as empresas",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/22/alivio-confusao-e-inseguranca-como-o-adiamento-da-reforma-tributaria-impacta-as-empresas.ghtml"
+}
+]
 },
 {
 "id": 1666,
@@ -41,6 +52,11 @@
 "f": "UOL",
 "t": "Fux diverge de Gilmar no STF e critica proposta sobre decisões monocráticas",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/fux-diverge-de-gilmar-no-stf-e-critica-proposta-sobre-decisoes-monocraticas.ghtm"
+},
+{
+"f": "O Globo",
+"t": "Entenda o que propõe o voto de Gilmar Mandes para proibir ministros do STF de suspender decisões de colegas",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/22/entenda-o-que-propoe-o-voto-de-gilmar-mandes-para-proibir-ministros-do-stf-de-suspender-decisoes-de-colegas.ghtml"
 }
 ]
 },
@@ -232,7 +248,13 @@
 "sub": "O acordo prevê que depósitos judiciais serão enviados para a empresa pública, que terá um Fundo de Reserva Extraordinário para quitá-lo",
 "hora": "21/12 17:48",
 "p": 1797886122,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Vorcaro autorizou repasses de pelo menos R$ 43,7 milhões a empresa de cunhada de Hugo Motta",
+"l": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/vorcaro-autorizou-repasses-de-pelo-menos-r-437-milhoes-a-empresa-de-cunhada-de-hugo-motta.ghtml"
+}
+]
 },
 {
 "id": 1653,
@@ -510,6 +532,11 @@
 "f": "O Globo",
 "t": "Reforma Tributária: quando começa a cobrança da CBS? Entenda a reviravolta no governo e no STF",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/22/reforma-tributaria-quando-comeca-a-cobranca-da-cbs-entenda-a-reviravolta-no-governo-e-no-stf.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Mesmo após destaque de Dino, adiamento da cobrança de tributos segue válido",
+"l": "https://www.metropoles.com/colunas/manoela-alcantara/mesmo-apos-destaque-de-dino-adiamento-da-cobranca-de-tributos-segue-valido"
 }
 ]
 },
@@ -522,7 +549,13 @@
 "sub": "Manchete atualizada (antes: “STF: Toffoli homologa acordo para adiar implementação da reforma tributária”). O ministro do Supremo Tribunal Federal (STF) Dias Toffoli homologou hoje o acordo apresentado pela União e confederações empresariais para adiar em dois meses o início do período de testes da ",
 "hora": "21/12 14:36",
 "p": 1797874590,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Acordo por adiamento da reforma tributária segue válido até que novo julgamento seja marcado por Fachin",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/acordo-por-adiamento-da-reforma-tributaria-segue-valido-ate-que-novo-julgamento-seja-marcado-por-fachin/"
+}
+]
 },
 {
 "id": 1631,
@@ -1781,17 +1814,6 @@
 "sub": "Para petistas, Lula avisou que não deixará claro nas indicações aos ministérios quem está sendo avaliado como seu possível sucessor em 2030",
 "hora": "20/12 05:00",
 "p": 1797753626,
-"outros": []
-},
-{
-"id": 1556,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Só 11 mil empresas pagam imposto sobre dividendos, e arrecadação frustra governo",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/20/so-11-mil-empresas-pagam-imposto-sobre-dividendos-e-arrecadacao-frustra-governo.ghtml",
-"sub": "Dados sobre a tributação de dividendos que entrou em vigor neste ano mostram que ainda são muito poucas as empresas que retêm esse tributo. Desde julho, entre 10.138 e 11.029 empresas por mês recolheram o imposto sobre a distribuição de lucros aos acionistas pagos a residentes no Brasil e cerca de 5",
-"hora": "20/12 04:00",
-"p": 1797750000,
 "outros": []
 }
 ]
