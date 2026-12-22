@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 19:01",
+"atualizado": "22/12 19:10",
 "alertas": [
+{
+"id": 1717,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Trabuco deve anunciar equipe do Ministério da Fazenda na quarta",
+"link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/22/trabuco-deve-anunciar-equipe-do-ministerio-da-fazenda-na-quarta.ghtml",
+"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, deve anunciar nesta quarta-feira (23) os principais integrantes de sua equipe econômica, com a escolha de nomes com experiência em gestão de governo e contas públicas. Segundo pessoas que acompanham a montagem da equipe, Trabuco deve anunciar George",
+"hora": "22/12 19:05",
+"p": 1797977144,
+"outros": []
+},
 {
 "id": 1716,
 "nota": 7,
@@ -214,7 +225,13 @@
 "sub": "Os ativos domésticos apresentaram melhora na tarde desta terça-feira, em meio a relatos que circulam nas mesas de negociação de que o futuro ministro da Fazenda, Luiz Carlos Trabuco, já teria escolhido sua equipe. Segundo esses rumores, Samuel Pessôa deve assumir a Secretaria de Política Econômica,",
 "hora": "22/12 16:07",
 "p": 1797966426,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Ibovespa encerra longe das mínimas, com possível formação da equipe econômica de Lula",
+"l": "https://valor.globo.com/financas/noticia/2026/12/22/ibovespa-recua-mas-reduz-perdas-com-possivel-indicacao-de-samuel-pessoa-a-fazenda.ghtml"
+}
+]
 },
 {
 "id": 1697,
@@ -566,6 +583,11 @@
 "f": "Metrópoles",
 "t": "Líder do PT estima custo anual de R$ 3 bilhões do GDF no acordo sobre BRB",
 "l": "https://www.metropoles.com/colunas/grande-angular/lider-do-pt-estima-custo-anual-de-r-3-bilhoes-do-gdf-no-acordo-sobre-brb"
+},
+{
+"f": "UOL",
+"t": "Governadora do DF envia à Câmara projeto de urgência para socorrer o BRB",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/22/governadora-do-df-envia-a-camara-projeto-de-urgencia-para-socorrer-o-brb.ghtm"
 }
 ]
 },
