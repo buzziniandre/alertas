@@ -1,5 +1,5 @@
 {
-"atualizado": "22/12 15:42",
+"atualizado": "22/12 15:51",
 "alertas": [
 {
 "id": 1695,
@@ -1982,33 +1982,6 @@
 "hora": "20/12 16:40",
 "p": 1797795602,
 "outros": []
-},
-{
-"id": 1571,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Funcionários do Itamaraty pedem verba e concursos a Audo Faleiro",
-"link": "https://www.poder360.com.br/poder-governo/funcionarios-do-itamaraty-pedem-verba-e-concursos-a-audo-faleiro/",
-"sub": "Em carta aberta, sindicato lista 10 prioridades e aponta falta de pessoal nas carreiras de chancelaria",
-"hora": "20/12 15:48",
-"p": 1797792528,
-"outros": [
-{
-"f": "UOL",
-"t": "Sindicato pede a Faleiro concursos e mais verba para o Itamaraty",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/sindicato-pede-a-faleiro-concursos-e-mais-verba-para-o-itamaraty.ghtm"
-},
-{
-"f": "Metrópoles",
-"t": "Sinditamaraty lista reivindicações para novo ministro indicado por Lula",
-"l": "https://www.metropoles.com/distrito-federal/sinditamaraty-lista-reivindicacoes-para-novo-ministro-indicado-por-lula"
-},
-{
-"f": "Metrópoles",
-"t": "Sinditamaraty lista reivindicações para novo ministro indicado por Lula",
-"l": "https://www.metropoles.com/colunas/grande-angular/sinditamaraty-lista-reivindicacoes-para-novo-ministro-indicado-por-lula"
-}
-]
 }
 ]
 }
