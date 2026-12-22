@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 13:35",
+"atualizado": "22/12 13:47",
 "alertas": [
+{
+"id": 1689,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Presidente do Republicanos recusa convite de Lula e diz que não se move por pressões, mas por respeito a eleitor",
+"link": "https://valor.globo.com/politica/noticia/2026/12/22/presidente-do-republicanos-confirma-recusa-a-lula-e-diz-que-no-se-move-por-presses.ghtml",
+"sub": "Manchete atualizada (antes: “Presidente do Republicanos confirma recusa a Lula e diz que não se move por pressões”). O presidente nacional do Republicanos, Marcos Pereira, que foi sondado pelo presidente Luiz Inácio Lula da Silva (PT) para assumir o Ministério de Portos e Aeroportos, confirmou que r",
+"hora": "22/12 13:47",
+"p": 1797958041,
+"outros": []
+},
 {
 "id": 1688,
 "nota": 7,
@@ -28,11 +39,6 @@
 "hora": "22/12 12:51",
 "p": 1797954663,
 "outros": [
-{
-"f": "Valor",
-"t": "Presidente do Republicanos confirma recusa a Lula e diz que não se move por pressões",
-"l": "https://valor.globo.com/politica/noticia/2026/12/22/presidente-do-republicanos-confirma-recusa-a-lula-e-diz-que-no-se-move-por-presses.ghtml"
-},
 {
 "f": "G1",
 "t": "Marcos Pereira diz que recusou convite para ser ministro de Lula por respeito a eleitor de centro-direita",
@@ -130,6 +136,11 @@
 "f": "Veja",
 "t": "José Guimarães confirma saída do governo Lula e cita problema de saúde",
 "l": "https://veja.abril.com.br/politica/jose-guimaraes-confirma-saida-do-governo-lula-e-cita-problema-de-saude/"
+},
+{
+"f": "Estadão",
+"t": "Guimarães cobra ‘fidelidade e lealdade’ do Centrão após deixar articulação política no Lula 4",
+"l": "https://www.estadao.com.br/politica/guimaraes-cobra-fidelidade-e-lealdade-do-centrao-apos-deixar-articulacao-politica-no-lula-4/"
 }
 ]
 },
@@ -540,7 +551,13 @@
 "sub": "O MDB terá no quarto mandato de Lula uma influência política que vai além do número de ministérios. O presidente acertou com a cúpula da legenda a indicação do deputado federal Isnaldo Bulhões (AL) para a Secretaria de Relações Institucionais (SRI) e do senador Marcelo Castro (PI) para a liderança d",
 "hora": "21/12 19:06",
 "p": 1797890760,
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Lula fortalece MDB no quarto mandato e aliados históricos ficam fora do governo",
+"l": "https://www.estadao.com.br/politica/coluna-do-estadao/lula-fortalece-mdb-no-quarto-mandato-e-aliados-historicos-ficam-fora-do-governo/"
+}
+]
 },
 {
 "id": 1656,
