@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 10:31",
+"atualizado": "22/12 10:54",
 "alertas": [
+{
+"id": 1679,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Celina Leão envia à CLDF projeto para executar acordo entre União e BRB",
+"link": "https://www.cnnbrasil.com.br/politica/celina-leao-envia-a-cldf-projeto-que-trata-do-acordo-entre-uniao-e-brb/",
+"sub": "Governo do DF envia projeto para viabilizar acordo de socorro do BRB, avançando nas tratativas de impacto fiscal indireto.",
+"hora": "22/12 10:53",
+"p": 1797947639,
+"outros": []
+},
 {
 "id": 1678,
 "nota": 7,
