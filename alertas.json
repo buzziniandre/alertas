@@ -1,5 +1,5 @@
 {
-"atualizado": "22/12 11:19",
+"atualizado": "22/12 11:44",
 "alertas": [
 {
 "id": 1682,
@@ -256,11 +256,6 @@
 "l": "https://valor.globo.com/impresso/noticia/2026/12/22/gilmar-e-fux-divergem-sobre-poderes-no-supremo.ghtml"
 },
 {
-"f": "G1",
-"t": "Mendonça pede vista em processos para restringir decisões individuais; placar está 1x1",
-"l": "https://g1.globo.com/politica/noticia/2026/12/22/mendonca-pede-vista-em-processos-para-restringir-decisoes-individuais-placar-esta-1x1.ghtml"
-},
-{
 "f": "Estadão",
 "t": "Fux rejeita proposta de Gilmar para restringir decisões individuais no STF; Mendonça pede vista",
 "l": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/fux-rejeita-proposta-de-gilmar-para-restringir-decisoes-individuais-no-stf-mendonca-pede-vista/"
@@ -289,6 +284,11 @@
 "f": "Valor",
 "t": "STF: Mendonça pede vista e suspende julgamento de proibir que ministros derrubem liminares de colegas",
 "l": "https://valor.globo.com/politica/noticia/2026/12/22/stf-mendona-pede-vista-e-suspende-julgamento-de-proibir-que-ministros-derrubem-liminares-de-colegas.ghtml"
+},
+{
+"f": "Veja",
+"t": "Fachin afirma que tomará ‘providências necessárias’ após vista em julgamento sobre decisões liminares",
+"l": "https://veja.abril.com.br/brasil/fachin-afirma-que-tomara-providencias-necessarias-apos-vista-em-julgamento-sobre-decisoes-liminares/"
 }
 ]
 },
@@ -1998,33 +1998,6 @@
 "f": "Poder360",
 "t": "Vou anunciar todo mundo de uma vez, diz Lula sobre novos ministros",
 "l": "https://www.poder360.com.br/poder-governo/vou-anunciar-todo-mundo-de-uma-vez-diz-lula-sobre-novos-ministros/"
-}
-]
-},
-{
-"id": 1562,
-"nota": 10,
-"fonte": "UOL",
-"titulo": "Por que eu não posso confiar num banqueiro?, pergunta Lula sobre Trabuco",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/por-que-eu-nao-posso-confiar-num-banqueiro-pergunta-lula-sobre-trabuco.ghtm",
-"sub": "O presidente Lula voltou a defender hoje a escolha de Luiz Carlos Trabuco para comandar o Ministério da Fazenda a partir de 2027. Ex-presidente do Conselho de Administração do Bradesco, ele aceitou fazer parte do governo após pedido pessoal do petista.",
-"hora": "20/12 11:40",
-"p": 1797777642,
-"outros": [
-{
-"f": "Poder360",
-"t": "Confiaram no torneiro, por que não confiar em banqueiro, diz Lula",
-"l": "https://www.poder360.com.br/poder-governo/confiaram-no-torneiro-por-que-nao-confiar-em-banqueiro-diz-lula/"
-},
-{
-"f": "Estadão",
-"t": "‘Se o povo brasileiro confia num banqueiro, por que não posso confiar?’, diz Lula sobre Trabuco",
-"l": "https://www.estadao.com.br/economia/se-o-povo-brasileiro-confia-num-banqueiro-por-que-nao-posso-confiar-diz-lula-sobre-trabuco/"
-},
-{
-"f": "Veja",
-"t": "‘Se o Brasil confiou num torneiro, eu posso confiar num banqueiro’, diz Lula sobre Trabuco",
-"l": "https://veja.abril.com.br/economia/se-o-brasil-confiou-num-torneiro-eu-posso-confiar-num-banqueiro-diz-lula-sobre-trabuco/"
 }
 ]
 }
