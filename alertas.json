@@ -1,5 +1,5 @@
 {
-"atualizado": "22/12 12:27",
+"atualizado": "22/12 12:30",
 "alertas": [
 {
 "id": 1685,
@@ -21,17 +21,6 @@
 "sub": "Cotado para assumir o Ministério do Meio Ambiente (MMA), a presidente licenciada do PCdoB, Luciana Santos, se reúne nesta terça-feira com o presidente Luiz Inácio Lula da Silva para discutir a participação de seu partido no quarto mandato do petista. Atualmente, Luciana é titular da pasta de Ciência",
 "hora": "22/12 11:59",
 "p": 1797951559,
-"outros": []
-},
-{
-"id": 1683,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Dino vê insegurança jurídica em mudança do STF sobre adiamento de tributos",
-"link": "https://www.metropoles.com/colunas/manoela-alcantara/dino-ve-inseguranca-juridica-em-mudanca-do-stf-sobre-adiamento-de-tributos",
-"sub": "Ao pedir destaque, ministro questionou ausência do Congresso Nacional no acordo e os limites da atuação do Supremo",
-"hora": "22/12 11:57",
-"p": 1797951451,
 "outros": []
 },
 {
@@ -1899,28 +1888,6 @@
 "hora": "20/12 14:04",
 "p": 1797786263,
 "outros": []
-},
-{
-"id": 1565,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Lula confirma faleiro no Itamaraty e permanências de Marinho, Esther e Margareth como ministros",
-"link": "https://www.metropoles.com/brasil/lula-confirma-faleiro-no-itamaraty-marinho-esther-e-margareth-permanecem",
-"sub": "Manchete atualizada (antes: “Lula confirma Faleiro no Itamaraty; Marinho, Esther e Margareth permanecem”).",
-"hora": "20/12 12:30",
-"p": 1797780602,
-"outros": [
-{
-"f": "Poder360",
-"t": "Mauro Vieira se despede do Itamaraty e agradece a Lula",
-"l": "https://www.poder360.com.br/poder-governo/mauro-vieira-se-despede-do-itamaraty-e-agradece-a-lula/"
-},
-{
-"f": "Metrópoles",
-"t": "Mauro Vieira fala em gratidão a Lula após anúncio de troca no Itamaraty",
-"l": "https://www.metropoles.com/brasil/mauro-vieira-fala-em-gratidao-a-lula-apos-anuncio-de-troca-no-itamaraty"
-}
-]
 },
 {
 "id": 1566,
