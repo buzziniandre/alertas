@@ -1,6 +1,17 @@
 {
-"atualizado": "21/12 21:38",
+"atualizado": "21/12 21:53",
 "alertas": [
+{
+"id": 1664,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Setor de combustíveis pede veto a punições mais duras por preços abusivos",
+"link": "https://www.poder360.com.br/poder-energia/setor-de-combustiveis-pede-veto-a-punicoes-mais-duras-por-precos-abusivos/",
+"sub": "Carta de 15 organizações alerta para risco de desabastecimento; Lula tem até 11 de janeiro para decidir sobre o veto",
+"hora": "21/12 21:53",
+"p": 1797900790,
+"outros": []
+},
 {
 "id": 1663,
 "nota": 7,
@@ -22,11 +33,6 @@
 "l": "https://sbtnews.sbt.com.br/noticia/economia/stf-fux-segue-toffoli-por-adiamento-da-reforma-tributaria"
 },
 {
-"f": "Folha",
-"t": "Dino interrompe julgamento, e reforma tributária segue adiada para março por decisão de Toffoli",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/fux-segue-toffoli-e-vota-por-adiar-reforma-tributaria-para-marco.shtml"
-},
-{
 "f": "Estadão",
 "t": "Dino suspende julgamento que adia reforma tributária; acordo continua válido",
 "l": "https://www.estadao.com.br/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027/"
@@ -37,14 +43,34 @@
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/21/flavio-dino-inicio-da-reforma-tributaria.ghtm"
 },
 {
-"f": "Valor",
-"t": "STF tem 3 votos para adiar reforma tributária, mas Dino interrompe julgamento",
-"l": "https://valor.globo.com/legislacao/noticia/2026/12/21/toffoli-e-fux-votam-para-validar-acordo-que-adia-implementacao-da-reforma-tributaria.ghtml"
-},
-{
 "f": "O Globo",
 "t": "Dino interrompe julgamento, e decisão de Toffoli para adiar cobrança de novos tributos da Reforma Tributária continua valendo",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/21/dino-pede-destaque-em-julgamento-reforma-tributaria.ghtml"
+},
+{
+"f": "Folha",
+"t": "Dino leva ao plenário físico do STF ação sobre reforma tributária, mas adiamento para março segue valendo",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/fux-segue-toffoli-e-vota-por-adiar-reforma-tributaria-para-marco.shtml"
+},
+{
+"f": "Valor",
+"t": "Dino pede destaque e suspende julgamento sobre adiar reforma tributária para março",
+"l": "https://valor.globo.com/politica/noticia/2026/12/21/dino-pede-destaque-e-suspende-julgamento-sobre-adiar-reforma-tributria-para-maro.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Flávio Dino leva caso da reforma tributária ao plenário físico do STF",
+"l": "https://www.poder360.com.br/poder-justica/flavio-dino-leva-caso-da-reforma-tributaria-ao-plenario-fisico-do-stf/"
+},
+{
+"f": "G1",
+"t": "Dino leva julgamento sobre reforma tributária ao plenário físico; adiamento de Toffoli para março de 2027 segue valendo",
+"l": "https://g1.globo.com/economia/noticia/2026/12/21/stf-julgamento-adiamento-reforma-administrativa-marco-de-2027.ghtml"
+},
+{
+"f": "Valor",
+"t": "Dino interrompe julgamento sobre adiar reforma tributária, mas homologação está valendo",
+"l": "https://valor.globo.com/legislacao/noticia/2026/12/21/toffoli-e-fux-votam-para-validar-acordo-que-adia-implementacao-da-reforma-tributaria.ghtml"
 }
 ]
 },
@@ -57,7 +83,13 @@
 "sub": "UE oficializa veto à carne do Brasil a partir de setembro O presidente do Senado, Davi Alcolumbre (União-AP), defendeu nesta segunda-feira (21) que o Brasil adote medidas contra a União Europeia (UE) em resposta às restrições impostas pelo bloco às exportações brasileiras de carne, aves e mel. Alcol",
 "hora": "21/12 20:47",
 "p": 1797896853,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Alcolumbre cobra reação de Lula a restrições da UE à carne brasileira",
+"l": "https://www.metropoles.com/brasil/alcolumbre-cobra-reacao-de-lula-a-restricoes-da-ue-a-carne-brasileira"
+}
+]
 },
 {
 "id": 1661,
@@ -130,11 +162,6 @@
 "hora": "21/12 18:13",
 "p": 1797887616,
 "outros": [
-{
-"f": "G1",
-"t": "STF julga data de entrada em vigor da reforma tributária; Fux acompanha Toffoli pelo adiamento para 1º de março de 2027",
-"l": "https://g1.globo.com/economia/noticia/2026/12/21/stf-julgamento-adiamento-reforma-administrativa-marco-de-2027.ghtml"
-},
 {
 "f": "CNN Brasil",
 "t": "STF tem 2 votos para manter acordo que adia reforma tributária para março de 2027",
