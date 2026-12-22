@@ -1,6 +1,23 @@
 {
-"atualizado": "22/12 19:31",
+"atualizado": "22/12 19:53",
 "alertas": [
+{
+"id": 1719,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Petrobras descumpre política de preços e estende prazo de ajuste até junho de 2027",
+"link": "https://c-level.folha.uol.com.br/negocios/2026/12/petrobras-descumpre-politica-de-precos-e-estende-prazo-de-ajuste-ate-junho-de-2027.shtml",
+"sub": "A diretoria da Petrobras aprovou nesta terça-feira (22) uma extensão do prazo para cumprimento da política de preços dos combustíveis, prejudicada este ano pela escalada do preço do petróleo após o início da guerra no Irã . Leia mais (12/22/2026 - 19h49)",
+"hora": "22/12 19:49",
+"p": 1797979740,
+"outros": [
+{
+"f": "Poder360",
+"t": "Petrobras estende prazo de comparação de preços ao mercado internacional",
+"l": "https://www.poder360.com.br/poder-economia/petrobras-estende-prazo-de-comparacao-de-precos-ao-mercado-internacional/"
+}
+]
+},
 {
 "id": 1718,
 "nota": 7,
@@ -236,6 +253,11 @@
 "f": "Valor",
 "t": "Às vésperas do Natal, Samuel Pessôa dá algum alento à Faria Lima",
 "l": "https://valor.globo.com/financas/intraday/noticia/2026/12/22/as-vesperas-do-natal-samuel-pessoa-da-algum-alento-a-faria-lima.ghtml"
+},
+{
+"f": "Folha",
+"t": "Trabuco escolhe equipe eclética, com ideias divergentes, que não indica caminho na Fazenda",
+"l": "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/trabuco-escolhe-equipe-ecletica-com-ideias-divergentes-que-nao-indica-caminho-na-fazenda.shtml"
 }
 ]
 },
