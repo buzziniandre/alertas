@@ -1,17 +1,6 @@
 {
-"atualizado": "22/12 05:08",
+"atualizado": "22/12 05:10",
 "alertas": [
-{
-"id": 1670,
-"nota": 7,
-"fonte": "Valor (impresso)",
-"titulo": "CBS e IBS no cálculo do ICMS podem gerar nova guerra fiscal",
-"link": "https://valor.globo.com/legislacao/noticia/2026/12/22/cbs-e-ibs-no-calculo-do-icms-podem-gerar-nova-guerra-fiscal.ghtml",
-"sub": "Possível guerra fiscal com cálculo de IBS e CBS afeta projeções fiscais e inflacionárias.",
-"hora": "22/12 05:08",
-"p": 1797926913,
-"outros": []
-},
 {
 "id": 1669,
 "nota": 7,
@@ -30,6 +19,17 @@
 "titulo": "Liminares derrubam medida do pacote de ajuste fiscal",
 "link": "https://valor.globo.com/legislacao/noticia/2026/12/22/liminares-derrubam-medida-do-pacote-de-ajuste-fiscal.ghtml",
 "sub": "Um tema do novo ajuste fiscal do governo, que prevê corte linear de benefícios fiscais e limita compensações tributárias, já começa a ser judicializado pelas empresas. Ao menos 18 delas conseguiram derrubar itens da nova lei, como o aumento de 20% sobre o lucro presumido - regime de apuração do Impo",
+"hora": "22/12 05:00",
+"p": 1797926400,
+"outros": []
+},
+{
+"id": 1670,
+"nota": 7,
+"fonte": "Valor (impresso)",
+"titulo": "CBS e IBS no cálculo do ICMS podem gerar nova guerra fiscal",
+"link": "https://valor.globo.com/legislacao/noticia/2026/12/22/cbs-e-ibs-no-calculo-do-icms-podem-gerar-nova-guerra-fiscal.ghtml",
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
 "hora": "22/12 05:00",
 "p": 1797926400,
 "outros": []
