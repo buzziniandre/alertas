@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 08:57",
+"atualizado": "22/12 09:02",
 "alertas": [
+{
+"id": 1677,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Reforma: agro ganha tempo para tentar preservar créditos bilionários",
+"link": "https://veja.abril.com.br/economia/reforma-agro-ganha-tempo-para-tentar-preservar-creditos-bilionarios/",
+"sub": "Só as indústrias de soja e de laticínios têm um histórico de quase R$ 5 bilhões anuais em créditos tributários que deixarão de existir no formato atual",
+"hora": "22/12 09:00",
+"p": 1797940856,
+"outros": []
+},
 {
 "id": 1676,
 "nota": 7,
