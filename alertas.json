@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 17:47",
+"atualizado": "22/12 17:51",
 "alertas": [
+{
+"id": 1710,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Trabuco levará nomes a Lula e deve anunciar equipe da Fazenda esta semana",
+"link": "https://www.metropoles.com/brasil/trabuco-levara-nomes-a-lula-e-deve-anunciar-equipe-da-fazenda-esta-semana",
+"sub": "Anunciado como ministro da Fazenda a partir de 2027, Trabuco levará nomes de George Santoro e Samuel Pessôa para avaliação de Lula",
+"hora": "22/12 17:48",
+"p": 1797972539,
+"outros": []
+},
 {
 "id": 1709,
 "nota": 7,
@@ -333,6 +344,11 @@
 "f": "UOL",
 "t": "Marcos Pereira divulga vídeo dizendo que rejeita ser ministro de Lula",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/22/marcos-pereira-divulga-video-dizendo-que-rejeita-ser-ministro-de-lula.htm"
+},
+{
+"f": "CBN",
+"t": "Presidente do Republicanos, Marcos Pereira recusa convite de Lula para assumir ministério",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/22/presidente-do-republicanos-marcos-pereira-recusa-convite-de-lula-para-assumir-ministerio.ghtml"
 }
 ]
 },
@@ -355,6 +371,11 @@
 "f": "UOL",
 "t": "Pesquisa Quaest mostra abismo de 46 pontos na aprovação de governadores",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/pesquisa-mostra-abismo-de-46-pontos-na-aprovacao-de-governadores.ghtm"
+},
+{
+"f": "CBN",
+"t": "Rafael Fonteles (PT) lidera lista de governadores mais bem avaliados do Brasil",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/22/rafael-fonteles-pt-lidera-lista-de-governadores-mais-bem-avaliados-do-brasil.ghtml"
 }
 ]
 },
