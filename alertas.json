@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 05:58",
+"atualizado": "23/12 06:00",
 "alertas": [
+{
+"id": 1729,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Governo usa brecha na lei para postergar perda de R$ 11,3 bi",
+"link": "https://www.poder360.com.br/poder-economia/governo-usa-brecha-na-lei-para-postergar-perda-de-r-113-bi/",
+"sub": "Impacto do adiamento da reforma tributária será assimilado depois da sanção do Orçamento de 2027 pelo presidente Lula",
+"hora": "23/12 06:00",
+"p": 1798016408,
+"outros": []
+},
 {
 "id": 1728,
 "nota": 8,
