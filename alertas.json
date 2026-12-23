@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 06:00",
+"atualizado": "23/12 06:05",
 "alertas": [
 {
 "id": 1729,
@@ -10,6 +10,23 @@
 "sub": "Impacto do adiamento da reforma tributária será assimilado depois da sanção do Orçamento de 2027 pelo presidente Lula",
 "hora": "23/12 06:00",
 "p": 1798016408,
+"outros": [
+{
+"f": "Veja",
+"t": "Idas e vindas do governo geram incertezas sobre a aplicação da reforma tributária",
+"l": "https://veja.abril.com.br/economia/idas-e-vindas-do-governo-geram-incertezas-sobre-a-aplicacao-da-reforma-tributaria/"
+}
+]
+},
+{
+"id": 1730,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Tributação sobre dividendos não deve alcançar nem 30% da estimativa inicial, mostra levantamento",
+"link": "https://c-level.folha.uol.com.br/negocios/2026/12/tributacao-sobre-dividendos-nao-deve-alcancar-nem-30-da-estimativa-inicial-mostra-levantamento.shtml",
+"sub": "A arrecadação com a tributação de lucros e dividendos não deve alcançar nem 30% da estimativa original do governo para 2026, segundo estudo elaborado pelo economista José Roberto Afonso e outros pesquisadores da Finance Consultoria com base em dados da Receita Federal . Leia mais (12/23/2026 - 06h00",
+"hora": "23/12 06:00",
+"p": 1798016400,
 "outros": []
 },
 {
