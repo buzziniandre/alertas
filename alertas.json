@@ -1,17 +1,6 @@
 {
-"atualizado": "23/12 11:31",
+"atualizado": "23/12 11:34",
 "alertas": [
-{
-"id": 1748,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Lula recebe Trabuco para definir nomes da equipe econômica",
-"link": "https://www.metropoles.com/brasil/lula-recebe-trabuco-para-definir-nomes-da-equipe-economica",
-"sub": "Reunião de Trabuco com Lula define equipe econômica da Fazenda, trazendo clareza sobre o comando fiscal.",
-"hora": "23/12 11:31",
-"p": 1798036299,
-"outros": []
-},
 {
 "id": 1747,
 "nota": 7,
@@ -21,6 +10,28 @@
 "sub": "Agência de classificação de risco questiona a exposição do banco federal e a influência do governo sobre suas decisões de crédito",
 "hora": "23/12 11:30",
 "p": 1798036253,
+"outros": []
+},
+{
+"id": 1748,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Lula recebe Trabuco para definir nomes da equipe econômica",
+"link": "https://www.metropoles.com/brasil/lula-recebe-trabuco-para-definir-nomes-da-equipe-economica",
+"sub": "Reunião no Palácio da Alvorada deve definir os nomes que vão compor a equipe econômica do governo no próximo mandato",
+"hora": "23/12 11:29",
+"p": 1798036183,
+"outros": []
+},
+{
+"id": 1749,
+"nota": 10,
+"fonte": "O Globo",
+"titulo": "Trabuco se reúne com Lula pra tratar sobre equipe econômica",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/23/trabuco-se-reune-com-lula-pra-tratar-sobre-equipe-economica.ghtml",
+"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, chegou na manhã desta quarta-feira ao Palácio da Alvorada, em Brasília, para se reunir com o presidente Luiz Inácio Lula da Silva (PT). O encontro deve selar a composição da equipe econômica do quarto mandato do petista. A expectativa é que os nomes",
+"hora": "23/12 11:24",
+"p": 1798035856,
 "outros": []
 },
 {
@@ -251,7 +262,13 @@
 "sub": "O presidente Lula convidou o ministro do Desenvolvimento e Assistência Social, Wellington Dias, para ser o novo líder do governo no Senado. O convite foi aceito pelo ministro. De acordo com fontes do governo, a conversa aconteceu nesta terça-feira (22). Senador pelo Piauí, Wellington Dias atuará em",
 "hora": "23/12 08:35",
 "p": 1798025701,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Lula convida Wellington Dias para liderar governo no Senado",
+"l": "https://www.metropoles.com/colunas/milena-teixeira/lula-convida-wellington-dias-para-liderar-governo-no-senado"
+}
+]
 },
 {
 "id": 1731,
