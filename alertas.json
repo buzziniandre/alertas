@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 17:35",
+"atualizado": "23/12 17:51",
 "alertas": [
+{
+"id": 1779,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Lula anuncia Gleisi Hoffmann para comandar pasta do Bolsa Família",
+"link": "https://www.poder360.com.br/poder-governo/lula-anuncia-gleisi-hoffmann-para-comandar-pasta-do-bolsa-familia/",
+"sub": "Ex-presidente do PT substituirá Wellington Dias no Desenvolvimento e Assistência Social, Família e Combate à Fome",
+"hora": "23/12 17:49",
+"p": 1798058992,
+"outros": []
+},
 {
 "id": 1778,
 "nota": 7,
@@ -15,6 +26,11 @@
 "f": "O Globo",
 "t": "Lula mantém Jorge Messias na AGU e Vinicius Carvalho na CGU para quarto mandato",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-mantem-jorge-messias-na-agu-e-vinicius-carvalho-na-cgu-para-quarto-mandato.ghtml"
+},
+{
+"f": "UOL",
+"t": "Lula mantém Jorge Messias na AGU após rejeição ao STF",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-mantem-jorge-messias-na-agu-apos-rejeicao-ao-stf.ghtm"
 }
 ]
 },
@@ -170,6 +186,11 @@
 "f": "O Globo",
 "t": "Lula confirma Camilo Santana, Gleisi Hoffmann e mais sete ministros do seu novo governo; veja quem são",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-confirma-mais-nove-ministros-do-seu-novo-governo-veja-quem-sao.ghtml"
+},
+{
+"f": "UOL",
+"t": "Lula confirma Camilo, Gleisi e mais oito ministros para o quarto mandato",
+"l": "https://mais.uol.com.br/v/17435099"
 }
 ]
 },
@@ -205,7 +226,7 @@
 },
 {
 "f": "G1",
-"t": "Quem é Jack Rocha, deputada federal do ES que assumirá o Ministério da Igualdade Racial no governo Lula",
+"t": "'Senti que era uma convocação', diz Jack Rocha sobre convite para assumir o Ministério da Igualdade Racial",
 "l": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/23/quem-e-jack-rocha-deputada-federal-do-es-que-assumira-o-ministerio-da-igualdade-racial-no-governo-lula.ghtml"
 }
 ]
@@ -329,6 +350,11 @@
 "f": "CNN Brasil",
 "t": "Wellington Dias deixará Ministério do Desenvolvimento e será líder do governo no Senado",
 "l": "https://www.cnnbrasil.com.br/politica/wellington-dias-deixara-ministerio-do-desenvolvimento-e-sera-lider-do-governo-no-senado/"
+},
+{
+"f": "UOL",
+"t": "Wellington Dias deixa ministério para liderar governo no Senado",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/wellington-dias-deixa-ministerio-para-liderar-governo-no-senado.ghtm"
 }
 ]
 },
@@ -2202,23 +2228,6 @@
 "f": "CNN Brasil",
 "t": "STF tem 2 votos para manter acordo que adia reforma tributária para março de 2027",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/stf-julga-acordo-que-adia-reforma-tributaria-para-marco-de-2027/"
-}
-]
-},
-{
-"id": 1654,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Bancada do PT pede dados ao TJ e líder diz que votará contra acordo do BRB",
-"link": "https://www.metropoles.com/colunas/grande-angular/bancada-do-pt-pede-dados-ao-tj-e-lider-diz-que-votara-contra-acordo-do-brb",
-"sub": "O acordo prevê que depósitos judiciais serão enviados para a empresa pública, que terá um Fundo de Reserva Extraordinário para quitá-lo",
-"hora": "21/12 17:48",
-"p": 1797886122,
-"outros": [
-{
-"f": "O Globo",
-"t": "Vorcaro autorizou repasses de pelo menos R$ 43,7 milhões a empresa de cunhada de Hugo Motta",
-"l": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/vorcaro-autorizou-repasses-de-pelo-menos-r-437-milhoes-a-empresa-de-cunhada-de-hugo-motta.ghtml"
 }
 ]
 }
