@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 13:42",
+"atualizado": "23/12 13:44",
 "alertas": [
 {
 "id": 1758,
@@ -15,11 +15,6 @@
 "f": "G1",
 "t": "Quem é Samuel Pessôa, economista do BTG e pesquisador da FGV, anunciado para a equipe de Trabuco",
 "l": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-samuel-pessoa-economista-do-btg-e-pesquisador-da-fgv-anunciado-para-a-equipe-de-trabuco.ghtml"
-},
-{
-"f": "Estadão",
-"t": "Trabuco confirma Samuel Pessôa, George Santoro Felipe Salto e Laura Carvalho na Fazenda",
-"l": "https://www.estadao.com.br/economia/equipe-de-trabuco-tera-george-santoro-samuel-pessoa-e-laura-carvalho/"
 }
 ]
 },
@@ -102,6 +97,11 @@
 "f": "O Globo",
 "t": "Quem é Felipe Salto? Conheça o perfil do novo secretário do Tesouro Nacional",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/23/quem-e-felipe-salto-conheca-o-perfil-do-novo-secretario-do-tesouro-nacional.ghtml"
+},
+{
+"f": "SBT News",
+"t": "Trabuco define cúpula da Fazenda após reunião com Lula",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/trabuco-define-cupula-da-fazenda-apos-reuniao-com-lula"
 }
 ]
 },
@@ -2284,17 +2284,6 @@
 "sub": "O ministro Dias Toffoli, relator no STF (Supremo Tribunal Federal) das discussões sobre a reforma tributária, está analisando o pedido de homologação do acordo costurado entre o governo e setores econômicos para adiar o início da cobrança de CBS e IBS para 1º de março de 2027.",
 "hora": "21/12 13:45",
 "p": 1797871526,
-"outros": []
-},
-{
-"id": 1618,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Cotado para o MJ, Marco Aurélio endossou agenda anti-Supremo",
-"link": "https://www.metropoles.com/colunas/andreza-matais/cotado-para-o-mj-marco-aurelio-endossou-agenda-anti-supremo",
-"sub": "A eventual escolha de Marco Aurélio sinaliza que Lula adotará agenda anti-STF. Presidente é aconselhado a achar um \"Trabuco\" para Justiça",
-"hora": "21/12 13:43",
-"p": 1797871390,
 "outros": []
 }
 ]
