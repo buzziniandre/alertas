@@ -1,6 +1,28 @@
 {
-"atualizado": "23/12 14:10",
+"atualizado": "23/12 14:12",
 "alertas": [
+{
+"id": 1761,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Presidente licenciado do Corinthians pede a Lula Marco Aurélio na Justiça",
+"link": "https://www.poder360.com.br/poder-governo/presidente-licenciado-do-corinthians-pede-a-lula-marco-aurelio-na-justica/",
+"sub": "Em carta, Osmar Stabile defende a nomeação do advogado e coordenador do grupo Prerrogativas para o próximo governo",
+"hora": "23/12 14:10",
+"p": 1798045834,
+"outros": []
+},
+{
+"id": 1760,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Lula anuncia Rui Costa como novo ministro de Minas e Energia",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/lula-anuncia-rui-costa-como-novo-ministro-de-minas-e-energia.shtml",
+"sub": "O presidente Lula ( PT ) anunciou Rui Costa (PT) como novo ministro de Minas e Energia nesta quarta-feira (23). O ex-ministro da Casa Civil era o nome sugerido pelo PT da Bahia, um dos diretórios mais poderosos do partido. Leia mais (12/23/2026 - 14h08)",
+"hora": "23/12 14:08",
+"p": 1798045680,
+"outros": []
+},
 {
 "id": 1759,
 "nota": 7,
@@ -2247,33 +2269,6 @@
 "f": "Valor",
 "t": "MDB fica com três pastas no novo governo",
 "l": "https://valor.globo.com/impresso/noticia/2026/12/22/mdb-fica-com-tres-pastas-no-novo-governo.ghtml"
-}
-]
-},
-{
-"id": 1626,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "STF: Toffoli oficializa adiamento da reforma tributária",
-"link": "https://sbtnews.sbt.com.br/noticia/economia/stf-toffoli-oficializa-adiamento-da-reforma-tributaria",
-"sub": "Cobrança dos novos tributos sobre o consumo começará em março de 2027; decisão tem efeito imediato e será submetida ao plenário da Corte",
-"hora": "21/12 14:09",
-"p": 1797872983,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Toffoli homologa acordo e adia cobrança de impostos da reforma tributária",
-"l": "https://www.metropoles.com/colunas/manoela-alcantara/toffoli-homologa-acordo-e-adia-cobranca-de-impostos-da-reforma-tributaria"
-},
-{
-"f": "CNN Brasil",
-"t": "STF homologa acordo e reforma tributária é adiada para março de 2027",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/stf-homologa-acordo-e-reforma-tributaria-e-adiada-para-marco-de-2027/"
-},
-{
-"f": "Veja",
-"t": "Reforma tributária é adiada para março: veja o que muda para empresas e contribuintes",
-"l": "https://veja.abril.com.br/economia/reforma-tributaria-e-adiada-para-marco-veja-o-que-muda-para-empresas-e-contribuintes/"
 }
 ]
 }
