@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 09:48",
+"atualizado": "23/12 09:55",
 "alertas": [
 {
 "id": 1736,
@@ -545,6 +545,11 @@
 "f": "Folha",
 "t": "Trabuco escolhe equipe eclética, com ideias divergentes, que não indica caminho na Fazenda",
 "l": "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/trabuco-escolhe-equipe-ecletica-com-ideias-divergentes-que-nao-indica-caminho-na-fazenda.shtml"
+},
+{
+"f": "Valor",
+"t": "Análise: Confirmação de Samuel Pessôa será teste da autonomia de Trabuco",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/23/analise-confirmacao-de-samuel-pessoa-sera-teste-da-autonomia-de-trabuco.ghtml"
 }
 ]
 },
@@ -2210,17 +2215,6 @@
 "l": "https://www.metropoles.com/colunas/manoela-alcantara/gilmar-ministros-stf-derrubarem-decisoes"
 }
 ]
-},
-{
-"id": 1600,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Fachin pauta sessão sobre decisões monocráticas após guerra de liminares",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/fachin-marca-sessao-para-analisar-decisoes-monocraticas.htm",
-"sub": "Manchete atualizada (antes: “Fachin marca sessão para analisar decisões monocráticas”). O presidente do STF (Supremo Tribunal Federal), Edson Fachin, convocou uma sessão virtual extraordinária do plenário para analisar limites de decisões monocráticas da Corte. O julgamento virtual começa às 12h des",
-"hora": "21/12 09:55",
-"p": 1797857706,
-"outros": []
 }
 ]
 }
