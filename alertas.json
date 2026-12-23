@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 10:43",
+"atualizado": "23/12 10:50",
 "alertas": [
 {
 "id": 1744,
@@ -10,6 +10,17 @@
 "sub": "O atual ministro dos Transportes, George Santoro, deve assumir como secretário-executivo, número 2 da Fazenda",
 "hora": "23/12 10:42",
 "p": 1798033320,
+"outros": []
+},
+{
+"id": 1745,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Lula cede e aceita nome de Pomini para Portos e Aeroportos após 'não' de Marcos Pereira, dizem aliados",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-cede-e-aceita-nome-de-pomini-para-portos-e-aeroportos-apos-nao-de-marcos-pereira-dizem-aliados.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) aceitou as indicações do Republicanos para o comando dos ministérios de Portos e Aeroportos e da Pesca e Aquicultura em seu quarto mandato, segundo interlocutores da cúpula do partido. O presidente do Porto de Santos, Anderson Pomini, assumirá a primeira p",
+"hora": "23/12 10:41",
+"p": 1798033275,
 "outros": []
 },
 {
