@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 17:51",
+"atualizado": "23/12 17:53",
 "alertas": [
 {
 "id": 1779,
@@ -10,6 +10,17 @@
 "sub": "Ex-presidente do PT substituirá Wellington Dias no Desenvolvimento e Assistência Social, Família e Combate à Fome",
 "hora": "23/12 17:49",
 "p": 1798058992,
+"outros": []
+},
+{
+"id": 1780,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Fazenda confirma permanência de Mathias Alencastro, Cristina Reis e Daniele Cardoso na gestão Trabuco",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/23/fazenda-confirma-permanencia-de-mathias-alencastro-cristina-reis-e-daniele-cardoso-na-gestao-trabuco.ghtml",
+"sub": "O Ministério da Fazenda informou que o futuro ministro, Luiz Carlos Trabuco, confirmou a permanência de Mathias Alencastro, atual secretário de Assuntos Internacionais, na equipe econômica. Também seguem nos cargos Cristina Reis, secretária extraordinária do Mercado de Carbono, e Daniele Cardoso, se",
+"hora": "23/12 17:46",
+"p": 1798058813,
 "outros": []
 },
 {
