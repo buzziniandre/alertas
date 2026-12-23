@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 11:34",
+"atualizado": "23/12 11:45",
 "alertas": [
+{
+"id": 1750,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Lula aceita indicação do Republicanos e escolhe Anderson Pomini para comandar Ministério de Portos e Aeroportos",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/23/lula-aceita-indicacao-do-republicanos-e-escolhe-anderson-pomini-para-comandar-ministerio-de-portos-e-aeroportos.ghtml",
+"sub": "O presidente Lula aceitou a indicação do Republicanos para comandar o Ministério de Portos e Aeroportos. O escolhido é Anderson Pomini, atual presidente do Porto de Santos. Nesta semana, Lula se reuniu com o presidente nacional do partido, Marcos Pereira, que chegou a ser convidado para assumir a pa",
+"hora": "23/12 11:38",
+"p": 1798036715,
+"outros": []
+},
 {
 "id": 1747,
 "nota": 7,
