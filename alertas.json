@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 10:50",
+"atualizado": "23/12 11:06",
 "alertas": [
+{
+"id": 1746,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Trabuco se reúne com Lula nesta quarta para definir equipe econômica",
+"link": "https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/12/23/trabuco-se-reune-com-lula-nesta-quarta-para-definir-equipe-economica.ghtml",
+"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, apresenta às 11 da manhã desta quarta (23) os nomes da futura econômica ao presidente Lula. Segundo interlocutores, Trabuco buscou \"fazer preço\" com algumas das indicações. A ideia foi agradar o mercado, mostrando o compromisso com uma política fisc",
+"hora": "23/12 11:03",
+"p": 1798034599,
+"outros": []
+},
 {
 "id": 1744,
 "nota": 8,
@@ -185,6 +196,11 @@
 "f": "O Globo",
 "t": "IPCA-15 sobe em linha com as expectativas, mas composição surpreende negativamente",
 "l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/ipca-15-sobe-em-linha-com-as-expectativas-mas-composicao-surpreende-negativamente.ghtml"
+},
+{
+"f": "G1",
+"t": "Preço dos alimentos: o que ficou mais caro e o que barateou em 2026",
+"l": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/23/preco-dos-alimentos-o-que-ficou-mais-caro-e-o-que-barateou-em-2026.ghtml"
 }
 ]
 },
