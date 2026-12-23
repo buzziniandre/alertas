@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 09:15",
+"atualizado": "23/12 09:24",
 "alertas": [
 {
 "id": 1736,
@@ -52,6 +52,11 @@
 "f": "SBT News",
 "t": "Prévia da inflação fecha 2026 em 5,08%, maior alta desde 2022",
 "l": "https://sbtnews.sbt.com.br/noticia/economia/previa-da-inflacao-acelera-em-dezembro-e-fecha-2026-em-5-08"
+},
+{
+"f": "Metrópoles",
+"t": "Prévia da inflação sobe 0,67% em dezembro e fecha ano acima do teto da meta",
+"l": "https://www.metropoles.com/brasil/ipca-15-previa-da-inflacao-sobe-067-em-dezembro-e-fecha-ano-acima-do-teto-da-meta"
 }
 ]
 },
@@ -2208,17 +2213,6 @@
 "l": "https://www.poder360.com.br/poder-integras/leia-a-integra-do-despacho-de-fachin-sobre-decisoes-monocraticas/"
 }
 ]
-},
-{
-"id": 1598,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Lideranças são avisadas de que Lula fecha ministério até quarta-feira",
-"link": "https://www.metropoles.com/colunas/andreza-matais/liderancas-sao-avisadas-de-que-lula-fecha-ministerio-ate-quarta-feira",
-"sub": "Dirigentes do Congresso e do PT dizem que presidente pretende anunciar, na antevéspera do Natal, todos os ministros de seu quarto mandato",
-"hora": "21/12 09:21",
-"p": 1797855698,
-"outros": []
 }
 ]
 }
