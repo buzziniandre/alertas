@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 12:58",
+"atualizado": "23/12 13:03",
 "alertas": [
+{
+"id": 1757,
+"nota": 10,
+"fonte": "G1",
+"titulo": "Trabuco anuncia equipe econômica do próximo mandato de Lula",
+"link": "https://g1.globo.com/economia/noticia/2026/12/23/trabuco-anuncia-equipe-economica-do-proximo-mandato-de-lula.ghtml",
+"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou, nesta quarta-feira (23) os nomes que ocuparão postos estratégicos da pasta a partir de janeiro de 2027. George Santoro será o secretário-executivo, Felipe Salto comandará o Tesouro Nacional, Samuel Pessôa ficará à frente da Secretaria de P",
+"hora": "23/12 13:02",
+"p": 1798041763,
+"outros": []
+},
 {
 "id": 1756,
 "nota": 7,
