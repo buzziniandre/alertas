@@ -1,5 +1,5 @@
 {
-"atualizado": "22/12 20:07",
+"atualizado": "22/12 21:28",
 "alertas": [
 {
 "id": 1721,
@@ -26,6 +26,11 @@
 "f": "Poder360",
 "t": "Petrobras estende prazo de comparação de preços ao mercado internacional",
 "l": "https://www.poder360.com.br/poder-economia/petrobras-estende-prazo-de-comparacao-de-precos-ao-mercado-internacional/"
+},
+{
+"f": "Estadão",
+"t": "Petrobras estende prazo para avaliar defasagem de preços do diesel e da gasolina",
+"l": "https://www.estadao.com.br/economia/petrobras-estende-prazo-avaliar-defasagem-precos-diesel-gasolina/"
 }
 ]
 },
@@ -2214,17 +2219,6 @@
 "sub": "A promulgação da PEC da Segurança Pública e o anúncio do vice-presidente Geraldo Alckmin para comandar o futuro Ministério da Segurança Pública inauguram uma nova arquitetura federal. É uma oportunidade rara de dar ao Estado mais capacidade contra o crime organizado e de garantir que essa capacidade",
 "hora": "20/12 22:00",
 "p": 1797814800,
-"outros": []
-},
-{
-"id": 1582,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Adiamento da Reforma Tributária pode ter impacto fiscal de até R$ 11,3 bilhões, estima governo",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-pode-ter-impacto-fiscal-de-ate-r-113-bilhoes-estima-governo.ghtml",
-"sub": "O acordo firmado pelo governo do presidente Luiz Inácio Lula da Silva com confederações empresariais para adiar em dois meses o início da nova etapa da Reforma Tributária pode ter um impacto fiscal de até R$ 11,3 bilhões em 2027. A estimativa consta em documento encaminhado ao Supremo Tribunal Feder",
-"hora": "20/12 21:16",
-"p": 1797812212,
 "outros": []
 }
 ]
