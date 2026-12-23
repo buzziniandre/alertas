@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 15:42",
+"atualizado": "23/12 15:55",
 "alertas": [
 {
 "id": 1768,
@@ -32,7 +32,13 @@
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) declarou em um vídeo publicado na tarde desta quarta-feira, 23, nas redes sociais que a troca no Ministério de Minas e Energia para a composição do quarto governo se deu por uma \"circunstância política\". Mais cedo, Lula oficializou a troca de Alexandre Sil",
 "hora": "23/12 14:57",
 "p": 1798048620,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Lula confirma Rui Costa como novo ministro de Minas e Energia: 'Mudança é circunstância politica'",
+"l": "https://mais.uol.com.br/v/17435061"
+}
+]
 },
 {
 "id": 1764,
@@ -2043,53 +2049,6 @@
 "f": "Estadão",
 "t": "Presidente do MDB confirma Isnaldo, Jader e Renan Filho como ministros no quarto mandato de Lula",
 "l": "https://www.estadao.com.br/politica/presidente-do-mdb-confirma-isnaldo-jader-e-renan-filho-como-ministros-no-quarto-mandato-de-lula/"
-}
-]
-},
-{
-"id": 1644,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Cotado para MEC, Fonteles lidera ranking governadores, com 72,6% de aprovação, aponta pesquisa",
-"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/21/cotado-para-mec-fonteles-lidera-ranking-governadores-com-726-de-aprovacao-aponta-pesquisa.htm",
-"sub": "Cotado para assumir o Ministério da Educação no quarto mandato do presidente Luiz Inácio Lula da Silva (PT), o governador do Piauí, Rafael Fonteles (PT), lidera o ranking anual de aprovação dos governadores brasileiros elaborado pela AtlasIntel e divulgado nesta segunda-feira, 21. O petista é aprova",
-"hora": "21/12 15:46",
-"p": 1797878760,
-"outros": [
-{
-"f": "Estadão",
-"t": "Apenas 12 dos 27 governadores são aprovados pela população; Fonteles fica em 1º lugar em ranking",
-"l": "https://www.estadao.com.br/politica/apenas-12-dos-27-governadores-sao-aprovados-pela-populacao-segundo-a-atlasintel-nprp/"
-},
-{
-"f": "Poder360",
-"t": "Rafael Fonteles (PT) lidera ranking de aprovação de governadores",
-"l": "https://www.poder360.com.br/poder-brasil/rafael-fonteles-pt-lidera-ranking-de-aprovacao-de-governadores/"
-},
-{
-"f": "O Globo",
-"t": "Quaest: Rafael Fonteles lidera ranking de aprovação de governadores do Brasil; veja lista",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/22/quaest-rafael-fonteles-lidera-ranking-de-aprovacao-de-governadores-do-brasil-veja-lista.ghtml"
-},
-{
-"f": "UOL",
-"t": "Cotado para o MEC, Fonteles lidera aprovação entre governadores, diz Quaest",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/quaest-aprovacao-governadores.ghtm"
-},
-{
-"f": "Poder360",
-"t": "Fonteles lidera ranking de aprovação de governadores, diz Quaest",
-"l": "https://www.poder360.com.br/poder-brasil/fonteles-lidera-ranking-de-aprovacao-de-governadores-diz-quaest/"
-},
-{
-"f": "Valor",
-"t": "Quaest: Rafael Fonteles lidera ranking de aprovação de governadores",
-"l": "https://valor.globo.com/politica/noticia/2026/12/22/quaest-rafael-fonteles-lidera-ranking-de-aprovacao-de-governadores.ghtml"
-},
-{
-"f": "Veja",
-"t": "Pesquisa mostra os governadores melhor e pior avaliados do país; veja ranking",
-"l": "https://veja.abril.com.br/politica/pesquisa-mostra-os-governadores-melhor-e-pior-avaliados-do-pais-veja-ranking/"
 }
 ]
 }
