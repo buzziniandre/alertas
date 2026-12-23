@@ -1,6 +1,28 @@
 {
-"atualizado": "23/12 04:33",
+"atualizado": "23/12 05:06",
 "alertas": [
+{
+"id": 1728,
+"nota": 8,
+"fonte": "Valor (impresso)",
+"titulo": "Trabuco avança na escolha de equipe da Fazenda",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/23/trabuco-avanca-na-escolha-de-equipe-da-fazenda.ghtml",
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "23/12 05:00",
+"p": 1798012801,
+"outros": []
+},
+{
+"id": 1727,
+"nota": 8,
+"fonte": "Valor (impresso)",
+"titulo": "Trabuco avança na definição da equipe, que deverá ter Pessôa, Santoro, Laura Carvalho e Borges",
+"link": "https://valor.globo.com/impresso/noticia/2026/12/23/trabuco-avanca-na-definicao-da-equipe-que-devera-ter-pessoa-santoro-laura-carvalho-e-borges.ghtml",
+"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, avançou na definição dos nomes que deverão compor a sua equipe. Para a Secretaria de Política Econômica (SPE), o indicado deve ser Samuel Pessôa, pesquisador de perfil mais liberal do Instituto Brasileiro de Economia da Fundação Getulio Vargas (FGV",
+"hora": "23/12 05:00",
+"p": 1798012800,
+"outros": []
+},
 {
 "id": 1726,
 "nota": 7,
@@ -313,7 +335,13 @@
 "sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, deve anunciar nesta semana os integrantes de sua equipe econômica. Entre os nomes estão os economistas Samuel Pessôa e Felipe Salto, além do atual ministro dos Transportes, George Santoro. As indicações são aguardadas com expectativa pelo mercado fi",
 "hora": "22/12 16:34",
 "p": 1797968088,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Podcast discute perfil da Esplanada de Lula 4 e demora para anunciar novos ministros",
+"l": "https://www1.folha.uol.com.br/podcasts/2026/12/podcast-discute-perfil-da-esplanada-de-lula-4-e-demora-para-anunciar-novos-ministros.shtml"
+}
+]
 },
 {
 "id": 1700,
