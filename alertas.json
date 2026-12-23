@@ -1,6 +1,28 @@
 {
-"atualizado": "23/12 12:38",
+"atualizado": "23/12 12:45",
 "alertas": [
+{
+"id": 1755,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Ministros chegam ao Alvorada na expectativa de anúncio da composição da Esplanada para o Lula 4",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/23/ministros-chegam-ao-alvorada-na-expectativa-de-anuncio-da-composicao-da-esplanada-para-o-lula-4.htm",
+"sub": "Ministros atuais e os futuros auxiliares do presidente Luiz Inácio Lula da Silva (PT) estão chegando ao Palácio da Alvorada para se encontrar com o presidente nesta quarta-feira, 23. Há expectativa que o presidente anuncie a composição da Esplanada dos Ministérios para o seu quarto mandato até o fim",
+"hora": "23/12 12:35",
+"p": 1798040100,
+"outros": []
+},
+{
+"id": 1754,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Lula convida Pomini, diretor-presidente do Porto de Santos, para assumir Portos e Aeroportos, dizem fontes",
+"link": "https://valor.globo.com/politica/noticia/2026/12/23/lula-convida-pomini-diretor-presidente-do-porto-de-santos-para-assumir-portos-e-aeroportos-dizem-fontes.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) convidou o presidente da Autoridade Portuária de Santos, Anderson Pomini, para comandar o Ministério de Portos e Aeroportos durante seu quarto mandato, afirmaram fontes. A indicação atende a um pleito do Republicanos, após o presidente nacional do partido,",
+"hora": "23/12 12:34",
+"p": 1798040084,
+"outros": []
+},
 {
 "id": 1753,
 "nota": 8,
@@ -2229,28 +2251,6 @@
 "hora": "21/12 12:52",
 "p": 1797868334,
 "outros": []
-},
-{
-"id": 1613,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Gilmar Mendes vota para STF proibir que ministros derrubem decisões de colegas",
-"link": "https://veja.abril.com.br/brasil/gilmar-mendes-vota-para-stf-proibir-que-ministros-derrubem-decisoes-de-colegas/",
-"sub": "Julgamento de proposta ocorre após 'guerra de decisões' entre Flávio Dino e Luiz Fux no caso de Deltan Dallagnol",
-"hora": "21/12 12:42",
-"p": 1797867733,
-"outros": [
-{
-"f": "UOL",
-"t": "STF: Gilmar vota por proibir ministros de cassar decisões uns dos outros",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/stf-gilmar-vota-por-proibir-ministros-de-cassar-decisoes-uns-dos-outros.htm"
-},
-{
-"f": "Metrópoles",
-"t": "Gilmar critica Fux e diz que decisões contra colegas “desagregam a Corte”",
-"l": "https://www.metropoles.com/colunas/manoela-alcantara/gilmar-critica-fux-e-diz-que-decisoes-contra-colegas-desagregam-a-corte"
-}
-]
 }
 ]
 }
