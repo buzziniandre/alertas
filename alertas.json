@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 19:12",
+"atualizado": "23/12 19:39",
 "alertas": [
+{
+"id": 1790,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Marco Aurélio de Carvalho será ministro da Justiça no governo Lula 4",
+"link": "https://www.estadao.com.br/politica/marco-aurelio-de-carvalho-sera-ministro-da-justica-no-governo-lula-4/",
+"sub": "Anúncio oficial de Marco Aurélio de Carvalho como ministro da Justiça.",
+"hora": "23/12 19:32",
+"p": 1798065169,
+"outros": []
+},
 {
 "id": 1789,
 "nota": 7,
@@ -21,7 +32,23 @@
 "sub": "A Receita Federal e o Comitê Gestor do IBS (CGIBS) prorrogaram até 28 de fevereiro de 2027 o programa de conformidade de 2026, que prevê a não responsabilização dos contribuintes por eventuais erros na emissão de documentos fiscais durante o período de transição da reforma tributária, desde que seja",
 "hora": "23/12 19:03",
 "p": 1798063381,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Adiamento da reforma vale mesmo com destaque de Dino, diz governo",
+"l": "https://www.poder360.com.br/poder-economia/adiamento-da-reforma-vale-mesmo-com-destaque-de-dino-diz-governo/"
+},
+{
+"f": "O Globo",
+"t": "Reforma Tributária: apesar do adiamento para março, notas fiscais terão alíquotas de novos tributos a partir de janeiro",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/23/em-comunicado-receita-e-comite-gestor-do-ibs-detalham-transicao-para-novos-impostos-da-reforma-tributaria-apos-adiamento.ghtml"
+},
+{
+"f": "UOL",
+"t": "Receita e Comitê Gestor adiam prazo de adaptação da reforma tributária",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/23/reforma-tributaria-receita-comite-gestor-prazo-adaptacao.ghtm"
+}
+]
 },
 {
 "id": 1787,
@@ -80,6 +107,11 @@
 "f": "Metrópoles",
 "t": "CLDF aprova, em 1º turno, criação de empresa prevista em acordo do BRB",
 "l": "https://www.metropoles.com/colunas/grande-angular/cldf-vota-projeto-empresa-publica-brb"
+},
+{
+"f": "Valor",
+"t": "Câmara do DF aprova em 1º turno criação de estatal para assumir obrigações do BRB",
+"l": "https://valor.globo.com/financas/noticia/2026/12/23/cmara-do-df-aprova-em-1-turno-criao-de-estatal-para-assumir-obrigaes-do-brb.ghtml"
 }
 ]
 },
