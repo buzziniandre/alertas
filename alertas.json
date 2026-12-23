@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 00:12",
+"atualizado": "23/12 03:52",
 "alertas": [
+{
+"id": 1724,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Trabuco aguarda aval de Lula para anunciar equipe da Fazenda",
+"link": "https://www.cnnbrasil.com.br/politica/trabuco-aguarda-aval-de-lula-para-anunciar-equipe-da-fazenda/",
+"sub": "Bastidor sobre anúncio iminente da equipe econômica de Trabuco, aguardando apenas o aval final de Lula.",
+"hora": "23/12 03:52",
+"p": 1798008724,
+"outros": []
+},
 {
 "id": 1723,
 "nota": 7,
