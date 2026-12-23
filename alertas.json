@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 16:56",
+"atualizado": "23/12 17:05",
 "alertas": [
+{
+"id": 1775,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula cria Ministério da Pessoa Idosa e anuncia Benedita da Silva no comando",
+"link": "https://www.metropoles.com/brasil/lula-cria-ministerio-da-pessoa-idosa-e-anuncia-benedita-da-silva-no-comando",
+"sub": "Criação de novo ministério e nomeação de Benedita da Silva para a pasta da Pessoa Idosa.",
+"hora": "23/12 17:05",
+"p": 1798056348,
+"outros": []
+},
 {
 "id": 1774,
 "nota": 8,
@@ -10,7 +21,13 @@
 "sub": "Manchete atualizada (antes: “Lula confirma Camilo Santana na Casa Civil”). O presidente Luiz Inácio Lula da Silva confirmou a escolha do senador Camilo Santana (PT-CE) para comandar a Casa Civil em seu quarto mandato. Ex-governador do Ceará e ex-ministro da Educação, o parlamentar assumirá a pasta r",
 "hora": "23/12 16:56",
 "p": 1798055809,
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Lula confirma Camilo na Casa Civil e mantém Messias e Boulos no quarto mandato; veja outros nomes",
+"l": "https://www.estadao.com.br/politica/lula-confirma-camilo-na-casa-civil-e-mantem-messias-e-boulos-no-quarto-mandato-veja-outros-nomes/"
+}
+]
 },
 {
 "id": 1773,
@@ -47,6 +64,16 @@
 "f": "O Globo",
 "t": "De Camilo Santana à Gleisi Hoffmann: saiba quem são os ministros anunciados por Lula nesta quarta-feira",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/23/de-camilo-santana-a-gleisi-hoffmann-saiba-quem-sao-os-ministros-anunciados-por-lula-nesta-quarta-feira.ghtml"
+},
+{
+"f": "UOL",
+"t": "Secom divulga novos ministros para Lula 4; Camilo comandará Casa Civil e Gleisi, MDS",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/23/secom-divulga-novos-ministros-para-lula-4-camilo-comandara-casa-civil-e-gleisi-mds.htm"
+},
+{
+"f": "UOL",
+"t": "Lula anuncia Gleisi no comando do ministério do Bolsa Família",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-escolhe-gleisi-para-comandar-ministerio-do-bolsa-familia.ghtm"
 }
 ]
 },
@@ -191,6 +218,11 @@
 "f": "SBT News",
 "t": "Wellington Dias será o novo líder do governo Lula no Senado",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/wellington-dias-sera-o-novo-lider-do-governo-lula-no-senado"
+},
+{
+"f": "CNN Brasil",
+"t": "Wellington Dias deixará Ministério do Desenvolvimento e será líder do governo no Senado",
+"l": "https://www.cnnbrasil.com.br/politica/wellington-dias-deixara-ministerio-do-desenvolvimento-e-sera-lider-do-governo-no-senado/"
 }
 ]
 },
