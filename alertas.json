@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 10:22",
+"atualizado": "23/12 10:27",
 "alertas": [
+{
+"id": 1741,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "IPCA-15 acende alerta com pressão dos alimentos sobre os serviços",
+"link": "https://veja.abril.com.br/economia/ipca-15-acende-alerta-com-pressao-dos-alimentos-sobre-os-servicos/",
+"sub": "Prévia encerra 2026 em 5,08%, com piora na composição do índice e risco de novos repasses de custos em 2027",
+"hora": "23/12 10:26",
+"p": 1798032391,
+"outros": []
+},
 {
 "id": 1740,
 "nota": 8,
@@ -120,6 +131,11 @@
 "f": "Veja",
 "t": "Inflação acima de 5% complica planos de redução da Selic",
 "l": "https://veja.abril.com.br/coluna/macro-intelligence/inflacao-acima-de-5-complica-planos-de-reducao-da-selic/"
+},
+{
+"f": "O Globo",
+"t": "IPCA-15 sobe em linha com as expectativas, mas composição surpreende negativamente",
+"l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/ipca-15-sobe-em-linha-com-as-expectativas-mas-composicao-surpreende-negativamente.ghtml"
 }
 ]
 },
