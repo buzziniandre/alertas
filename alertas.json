@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 18:57",
+"atualizado": "23/12 19:06",
 "alertas": [
+{
+"id": 1787,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Escolha do novo ministério só terá desfecho na semana que vem",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/escolha-do-novo-ministerio-so-tera-desfecho-na-semana-que-vem.ghtml",
+"sub": "Lula não vai definir todo o seu ministério hoje. Nem amanhã. Vai deixar algumas poucas pastas para bater o martelo na segunda-feira que vem. Entre elas, a do Meio Ambiente, que está quase certo será ocupada pelo ex-governador do Acre Jorge Vianna, mas que Lula só anunciará oficialmente na segunda-fe",
+"hora": "23/12 18:54",
+"p": 1798062858,
+"outros": []
+},
 {
 "id": 1786,
 "nota": 7,
@@ -294,6 +305,11 @@
 "f": "Folha",
 "t": "Lula confirma Camilo, Gleisi e mais 8 e deve ter recorde de ministérios no 4º mandato",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-camilo-santana-na-casa-civil-gleisi-no-desenvolvimento-social-e-mais-8-ministros.shtml"
+},
+{
+"f": "O Globo",
+"t": "Lula anuncia 18 ministros para o quarto mandato; veja quais pastas ainda aguardam definição",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-anuncia-18-ministros-para-o-quarto-mandato-veja-quais-pastas-ainda-aguardam-definicao.ghtml"
 }
 ]
 },
