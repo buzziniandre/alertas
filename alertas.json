@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 12:24",
+"atualizado": "23/12 12:31",
 "alertas": [
 {
 "id": 1753,
@@ -300,6 +300,11 @@
 "f": "Metrópoles",
 "t": "Lula convida Wellington Dias para liderar governo no Senado",
 "l": "https://www.metropoles.com/colunas/milena-teixeira/lula-convida-wellington-dias-para-liderar-governo-no-senado"
+},
+{
+"f": "Valor",
+"t": "Wellington Dias será líder do governo no Senado",
+"l": "https://valor.globo.com/politica/noticia/2026/12/23/wellington-dias-ser-lder-do-governo-no-senado.ghtml"
 }
 ]
 },
@@ -2015,23 +2020,6 @@
 "outros": []
 },
 {
-"id": 1608,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Os recados de Gilmar Mendes no julgamento sobre os limites para decisões monocráticas de ministros do STF",
-"link": "https://www.cnnbrasil.com.br/politica/os-recados-de-gilmar-mendes-no-julgamento-sobre-os-limites-para-decisoes-monocraticas-de-ministros-do-stf/",
-"sub": "Gilmar vota para restringir decisões conflitantes no STF, avançando em pauta de previsibilidade fiscal.",
-"hora": "21/12 14:16",
-"p": 1797873368,
-"outros": [
-{
-"f": "Poder360",
-"t": "STF tem 1 X 0 para proibir ministros de anularem decisões de colegas",
-"l": "https://www.poder360.com.br/poder-justica/stf-tem-1-x-0-para-proibir-ministros-de-anularem-decisoes-de-colegas/"
-}
-]
-},
-{
 "id": 1629,
 "nota": 8,
 "fonte": "O Globo",
@@ -2301,17 +2289,6 @@
 "l": "https://veja.abril.com.br/politica/fachin-convoca-ministros-um-a-um-para-votar-derrubada-de-liminares/"
 }
 ]
-},
-{
-"id": 1609,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Lula recebe lideranças do Centrão para fechar desenho da nova Esplanada",
-"link": "https://www.metropoles.com/brasil/lula-recebe-liderancas-do-centrao-para-fechar-desenho-da-nova-esplanada",
-"sub": "Depois de anunciar oito nomes, presidente deve fechar a composição do novo governo até o final da semana",
-"hora": "21/12 12:28",
-"p": 1797866881,
-"outros": []
 },
 {
 "id": 1610,
