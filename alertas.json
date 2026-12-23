@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 16:43",
+"atualizado": "23/12 16:50",
 "alertas": [
 {
 "id": 1771,
@@ -15,6 +15,28 @@
 "f": "G1",
 "t": "Lula nomeia Gleisi para ministério do Desenvolvimento e Assistência Social",
 "l": "https://g1.globo.com/politica/noticia/2026/12/23/lula-nomeia-gleisi-para-ministerio-do-desenvolvimento-e-assistencia-social.ghtml"
+}
+]
+},
+{
+"id": 1772,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Ativista e deputada federal Jack Rocha será ministra da Igualdade Racial",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/23/ativista-e-deputada-federal-jack-rocha-sera-ministra-da-igualdade-racial.ghtml",
+"sub": "Reeleita deputada federal em outubro, a ativista Jack Rocha (PT-ES) irá assumir o Ministério da Igualdade Racial após convite do presidente reeleito Luiz Inácio Lula da Silva (PT). A escolha foi confirmada pelo Palácio do Planalto nesta quarta-feira. Jack Rocha já foi presidente estadual do PT no Es",
+"hora": "23/12 16:35",
+"p": 1798054548,
+"outros": [
+{
+"f": "O Globo",
+"t": "Planalto anuncia Miriam Belchior como ministra de secretaria de 'projetos estratégicos' no Lula 4",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/planalto-anuncia-miriam-belchior-como-ministra-de-secretaria-de-projetos-estrategicos-no-lula-4.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Lula confirma mais nove ministros do seu novo governo; veja quem são",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-confirma-mais-nove-ministros-do-seu-novo-governo-veja-quem-sao.ghtml"
 }
 ]
 },
@@ -47,6 +69,11 @@
 "f": "Veja",
 "t": "Lula anuncia mais dez novos ministros para compor seu governo em 2027",
 "l": "https://veja.abril.com.br/politica/lula-anuncia-mais-dez-novos-ministros-para-compor-seu-governo-em-2027/"
+},
+{
+"f": "Valor",
+"t": "Lula anuncia Camilo, Gleisi, Messias e mais cinco para novo ministério",
+"l": "https://valor.globo.com/politica/noticia/2026/12/23/lula-anuncia-camilo-gleisi-messias-e-mais-cinco-para-novo-ministerio.ghtml"
 },
 {
 "f": "CNN Brasil",
