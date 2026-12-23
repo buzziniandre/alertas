@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 12:56",
+"atualizado": "23/12 12:58",
 "alertas": [
 {
 "id": 1756,
@@ -2219,54 +2219,6 @@
 "sub": "Petista recebeu no Alvorada Isnaldo Bulhões, Renan Filho, Jader Filho, além de Marcos Pereira",
 "hora": "21/12 13:05",
 "p": 1797869132,
-"outros": []
-},
-{
-"id": 1615,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Gilmar vota para vetar ministros do STF de suspender decisões de colegas e para limitar decisões monocráticas",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/21/gilmar-vota-para-vetar-ministros-dos-supremo-de-derrubar-decisoes-de-colegas.ghtml",
-"sub": "Manchete atualizada (antes: “Gilmar vota para vetar ministros dos Supremo de derrubar decisões de colegas”). O ministro do Supremo Tribunal Federal (STF) Gilmar Mendes votou nesta segunda-feira para proibir ministros da Corte de derrubarem decisões de colegas. No texto, Gilmar também defendeu a limi",
-"hora": "21/12 12:57",
-"p": 1797868670,
-"outros": [
-{
-"f": "UOL",
-"t": "Gilmar vota a favor de questão de ordem para impedir 'guerra de liminares'",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/21/gilmar-vota-a-favor-de-questao-de-ordem-para-impedir-guerra-de-liminares.htm"
-},
-{
-"f": "Valor",
-"t": "STF: Gilmar Mendes vota para proibir que ministros derrubem liminares de colegas",
-"l": "https://valor.globo.com/politica/noticia/2026/12/21/stf-gilmar-mendes-vota-para-proibir-que-ministros-derrubem-liminares-de-colegas.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Gilmar vê risco de “autofagia” no STF e critica Fux em voto",
-"l": "https://www.poder360.com.br/poder-justica/gilmar-ve-risco-de-autofagia-no-stf-e-critica-fux-em-voto/"
-},
-{
-"f": "CBN",
-"t": "Gilmar Mendes vota para proibir que ministros do STF derrubem decisões de colegas",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/21/gilmar-mendes-vota-para-proibir-que-ministros-do-stf-derrubem-decisoes-de-colegas.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Leia a íntegra do voto de Gilmar para frear “guerra de liminares” no STF",
-"l": "https://www.poder360.com.br/poder-integras/leia-a-integra-do-voto-de-gilmar-para-frear-guerra-de-liminares-no-stf/"
-}
-]
-},
-{
-"id": 1614,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "STF pode julgar ainda nesta semana acordo para adiar em dois meses reforma tributária",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/21/stf-pode-julgar-ainda-nesta-semana-acordo-para-adiar-em-dois-meses-reforma-tributria.ghtml",
-"sub": "O Supremo Tribunal Federal (STF) pode decidir ainda nesta semana se homologa ou não o acordo apresentado pela União com confederações empresariais para adiar em dois meses o início do período de testes da reforma tributária sobre consumo. A proposta foi apresentada ao relator, ministro Dias Toffoli,",
-"hora": "21/12 12:52",
-"p": 1797868334,
 "outros": []
 }
 ]
