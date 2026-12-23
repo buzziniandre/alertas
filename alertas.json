@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 20:20",
+"atualizado": "23/12 20:22",
 "alertas": [
 {
 "id": 1795,
@@ -21,6 +21,17 @@
 "sub": "Adiantamento ou atraso no preenchimento de pastas-chave do governo afeta expectativas fiscais e políticas.",
 "hora": "23/12 20:15",
 "p": 1798067726,
+"outros": []
+},
+{
+"id": 1796,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Advogado de Lulinha, Marco Aurélio de Carvalho assumirá Ministério da Justiça",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/23/advogado-de-lulinha-marco-aurelio-de-carvalho-assumira-ministerio-da-justica.ghtml",
+"sub": "O advogado Marco Aurélio de Carvalho, líder do Grupo Prerrogativas, assumirá o Ministério da Justiça (MJ) no quarto mandato do presidente Luiz Inácio Lula da Silva. O convite foi feito pelo petista nesta semana e o anúncio deve acontecer depois do Natal. Carvalho é advogado de Fábio Luís Lula da Sil",
+"hora": "23/12 20:14",
+"p": 1798067652,
 "outros": []
 },
 {
