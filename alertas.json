@@ -1,6 +1,43 @@
 {
-"atualizado": "23/12 16:38",
+"atualizado": "23/12 16:40",
 "alertas": [
+{
+"id": 1770,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Lula confirma Camilo Santana na Casa Civil",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-confirma-camilo-santana-na-casa-civil-mas-reduz-protagonismo-de-ex-governador-e-deixa-disputa-pela-sucessao-aberta.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva confirmou a escolha do senador Camilo Santana (PT-CE) para comandar a Casa Civil em seu quarto mandato. Ex-governador do Ceará e ex-ministro da Educação, o parlamentar assumirá a pasta responsável por coordenar os demais ministérios da Esplanada e ditará o ritm",
+"hora": "23/12 16:27",
+"p": 1798054058,
+"outros": [
+{
+"f": "O Globo",
+"t": "Planalto anuncia Reginaldo Lopes como ministro da Secom no quarto mandato de Lula",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/planalto-anuncia-reginaldo-lopes-como-ministro-da-secom-no-quarto-mandato-de-lula.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Lula anuncia Gleisi Hoffmann no comando de ministério responsável pelo Bolsa Família",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-anuncia-gleisi-hoffmann-no-comando-de-ministerio-responsavel-pelo-bolsa-familia.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Benedita da Silva é anunciada como ministra de nova pasta voltada para políticas públicas para os idosos",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/benedita-da-silva-e-anunciada-como-ministra-de-nova-pasta-voltada-para-politicas-publicas-para-os-idosos.ghtml"
+},
+{
+"f": "Veja",
+"t": "Lula anuncia mais dez novos ministros para compor seu governo em 2027",
+"l": "https://veja.abril.com.br/politica/lula-anuncia-mais-dez-novos-ministros-para-compor-seu-governo-em-2027/"
+},
+{
+"f": "CNN Brasil",
+"t": "Lula confirma dez nomes para compor Esplanada dos Ministérios no próximo ano; lista inclui Gleisi, Boulos e Camilo",
+"l": "https://www.cnnbrasil.com.br/politica/lula-confirma-dez-nomes-para-compor-esplanada-dos-ministerios-no-proximo-ano-lista-inclui-gleisi-boulos-e-camilo/"
+}
+]
+},
 {
 "id": 1769,
 "nota": 8,
@@ -2008,28 +2045,6 @@
 "hora": "21/12 17:05",
 "p": 1797883528,
 "outros": []
-},
-{
-"id": 1651,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Novo presidente do conselho do Bradesco prevê 2027 desafiador e diz que Trabuco 'não terá vida fácil' na Fazenda",
-"link": "https://g1.globo.com/economia/noticia/2026/12/21/bradesco-gluher-2027-desafiador.ghtml",
-"sub": "Manchete atualizada (antes: “Novo chairman do Bradesco vê 2027 mais desafiador que 2026, mas confia em trabalho de Trabuco”). Alexandre Glüher novo presidente do conselho do Bradesco Divulgação/Bradesco O novo presidente do conselho de administração do Bradesco, Alexandre Glüher, afirmou nesta segun",
-"hora": "21/12 16:39",
-"p": 1797881955,
-"outros": [
-{
-"f": "Valor",
-"t": "Mercado espera que Trabuco alinhe políticas fiscal e monetária",
-"l": "https://valor.globo.com/publicacoes/especiais/tendencias-do-futuro/noticia/2026/12/22/mercado-espera-que-trabuco-alinhe-politicas-fiscal-e-monetaria.ghtml"
-},
-{
-"f": "Valor (impresso)",
-"t": "Ano de 2027 será mais desafiador, diz Bradesco",
-"l": "https://valor.globo.com/financas/noticia/2026/12/22/ano-de-2027-sera-mais-desafiador-diz-bradesco.ghtml"
-}
-]
 }
 ]
 }
