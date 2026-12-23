@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 18:20",
+"atualizado": "23/12 18:32",
 "alertas": [
+{
+"id": 1784,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Câmara do DF aprova criação de estatal para aliviar contas do BRB",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/camara-do-df-aprova-criacao-de-estatal-para-aliviar-contas-do-brb",
+"sub": "Projeto enviado com urgência pelo governadora Celina Leão institui empresa que assumirá ativos fraudulentos e depósitos judiciais mantidos com o Master",
+"hora": "23/12 18:27",
+"p": 1798061266,
+"outros": []
+},
 {
 "id": 1783,
 "nota": 7,
