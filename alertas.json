@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 14:35",
+"atualizado": "23/12 14:37",
 "alertas": [
 {
 "id": 1763,
@@ -2172,23 +2172,6 @@
 "f": "Valor",
 "t": "Reforma tributária tem início adiado, mas cenário é incerto",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/22/reforma-tributaria-tem-inicio-adiado-mas-cenario-e-incerto.ghtml"
-}
-]
-},
-{
-"id": 1633,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "STF: Fachin agenda sessão virtual para análise de acordo para adiamento da implementação da reforma tributária",
-"link": "https://valor.globo.com/legislacao/noticia/2026/12/21/stf-toffoli-homologa-acordo-para-adiar-implementao-da-reforma-tributria.ghtml",
-"sub": "Manchete atualizada (antes: “STF: Toffoli homologa acordo para adiar implementação da reforma tributária”). O ministro do Supremo Tribunal Federal (STF) Dias Toffoli homologou hoje o acordo apresentado pela União e confederações empresariais para adiar em dois meses o início do período de testes da ",
-"hora": "21/12 14:36",
-"p": 1797874590,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Acordo por adiamento da reforma tributária segue válido até que novo julgamento seja marcado por Fachin",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/acordo-por-adiamento-da-reforma-tributaria-segue-valido-ate-que-novo-julgamento-seja-marcado-por-fachin/"
 }
 ]
 }
