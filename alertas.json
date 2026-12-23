@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 20:10",
+"atualizado": "23/12 20:15",
 "alertas": [
+{
+"id": 1793,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Lula segura anúncio de ministros da Justiça e Educação",
+"link": "https://www.cnnbrasil.com.br/politica/lula-segura-anuncio-de-ministros-da-justica-e-educacao/",
+"sub": "Adiantamento ou atraso no preenchimento de pastas-chave do governo afeta expectativas fiscais e políticas.",
+"hora": "23/12 20:15",
+"p": 1798067726,
+"outros": []
+},
 {
 "id": 1792,
 "nota": 7,
