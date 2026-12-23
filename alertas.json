@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 13:03",
+"atualizado": "23/12 13:05",
 "alertas": [
+{
+"id": 1758,
+"nota": 10,
+"fonte": "CNN Brasil",
+"titulo": "Trabuco confirma Samuel Pessôa, George Santoro e Laura Carvalho na Fazenda",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-confirma-samuel-pessoa-george-santoro-e-laura-carvalho-na-fazenda/",
+"sub": "Trabuco confirma Samuel Pessôa, George Santoro e Laura Carvalho na Fazenda, definindo a equipe econômica.",
+"hora": "23/12 13:05",
+"p": 1798041950,
+"outros": []
+},
 {
 "id": 1757,
 "nota": 10,
