@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 14:03",
+"atualizado": "23/12 14:07",
 "alertas": [
 {
 "id": 1759,
@@ -7,14 +7,29 @@
 "fonte": "Metrópoles",
 "titulo": "Governo anuncia Rui Costa como ministro de Minas e Energia no Lula 4",
 "link": "https://www.metropoles.com/brasil/governo-anuncia-rui-costa-como-ministro-de-minas-e-energia-no-lula-4",
-"sub": "Anúncio de Rui Costa como ministro de Minas e Energia mexe com diretrizes de preços e setor elétrico.",
-"hora": "23/12 14:03",
-"p": 1798045392,
+"sub": "Confirmação ocorreu durante uma reunião entre o presidente Lula, Rui Costa e o atual titular da pasta, Alexandre Silveira",
+"hora": "23/12 14:01",
+"p": 1798045319,
 "outros": [
+{
+"f": "O Globo",
+"t": "Lula confirma Rui Costa no Ministério de Minas e Energia no lugar de Alexandre Silveira",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-confirma-rui-costa-no-ministerio-de-minas-e-energia-no-lugar-de-alexandre-silveira.ghtml"
+},
+{
+"f": "G1",
+"t": "Planalto anuncia Rui Costa como futuro ministro de Minas e Energia",
+"l": "https://g1.globo.com/politica/noticia/2026/12/23/planalto-anuncia-rui-costa-como-futuro-ministro-de-minas-e-energia.ghtml"
+},
 {
 "f": "CNN Brasil",
 "t": "Lula confirma Rui Costa no comando do Ministério de Minas e Energia",
 "l": "https://www.cnnbrasil.com.br/politica/lula-confirma-rui-costa-no-comando-do-ministerio-de-minas-e-energia/"
+},
+{
+"f": "CBN",
+"t": "Lula confirma que Rui Costa comandará Ministério de Minas e Energia",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/23/lula-confirma-que-rui-costa-comandara-ministerio-de-minas-e-energia.ghtml"
 }
 ]
 },
@@ -37,6 +52,11 @@
 "f": "Estadão",
 "t": "Trabuco confirma Samuel Pessôa, George Santoro Felipe Salto e Laura Carvalho na Fazenda",
 "l": "https://www.estadao.com.br/economia/equipe-de-trabuco-tera-george-santoro-samuel-pessoa-e-laura-carvalho/"
+},
+{
+"f": "O Globo",
+"t": "Quem é Samuel Pessôa? Conheça o perfil do novo secretário de Política Econômica da Fazenda",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/23/quem-e-samuel-pessoa-conheca-o-perfil-do-novo-secretario-de-politica-economica-da-fazenda.ghtml"
 }
 ]
 },
@@ -2246,17 +2266,6 @@
 "l": "https://veja.abril.com.br/economia/reforma-tributaria-e-adiada-para-marco-veja-o-que-muda-para-empresas-e-contribuintes/"
 }
 ]
-},
-{
-"id": 1624,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Lula indica que dará liderança do governo no Congresso ao MDB",
-"link": "https://www.cnnbrasil.com.br/blogs/gustavo-uribe/politica/lula-indica-que-dara-lideranca-do-governo-no-congresso-ao-mdb/",
-"sub": "Lula indica entrega de liderança do governo no Congresso ao MDB na montagem ministerial.",
-"hora": "21/12 14:06",
-"p": 1797872775,
-"outros": []
 },
 {
 "id": 1625,
