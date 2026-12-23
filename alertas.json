@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 13:12",
+"atualizado": "23/12 13:42",
 "alertas": [
 {
 "id": 1758,
@@ -10,7 +10,18 @@
 "sub": "Trabuco confirma Samuel Pessôa, George Santoro e Laura Carvalho na Fazenda, definindo a equipe econômica.",
 "hora": "23/12 13:05",
 "p": 1798041950,
-"outros": []
+"outros": [
+{
+"f": "G1",
+"t": "Quem é Samuel Pessôa, economista do BTG e pesquisador da FGV, anunciado para a equipe de Trabuco",
+"l": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-samuel-pessoa-economista-do-btg-e-pesquisador-da-fgv-anunciado-para-a-equipe-de-trabuco.ghtml"
+},
+{
+"f": "Estadão",
+"t": "Trabuco confirma Samuel Pessôa, George Santoro Felipe Salto e Laura Carvalho na Fazenda",
+"l": "https://www.estadao.com.br/economia/equipe-de-trabuco-tera-george-santoro-samuel-pessoa-e-laura-carvalho/"
+}
+]
 },
 {
 "id": 1757,
@@ -23,14 +34,74 @@
 "p": 1798041763,
 "outros": [
 {
+"f": "Metrópoles",
+"t": "Trabuco anuncia equipe econômica na Fazenda para o Lula 4",
+"l": "https://www.metropoles.com/brasil/trabuco-anuncia-equipe-economica-na-fazenda-para-o-lula-4"
+},
+{
+"f": "O Globo",
+"t": "Trabuco confirma nomes de sua equipe após reunião com Lula",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/23/trabuco-confirma-nomes-de-sua-equipe-apos-reuniao-com-lula.ghtml"
+},
+{
 "f": "Folha",
 "t": "Trabuco anuncia nova equipe da Fazenda com Santoro, Pessôa e Salto",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-se-reune-com-lula-para-fechar-equipe-do-ministerio-da-fazenda.shtml"
 },
 {
-"f": "Metrópoles",
-"t": "Trabuco anuncia equipe econômica na Fazenda para o Lula 4",
-"l": "https://www.metropoles.com/brasil/trabuco-anuncia-equipe-economica-na-fazenda-para-o-lula-4"
+"f": "UOL",
+"t": "Trabuco confirma Santoro e Samuel Pessôa na sua equipa na Fazenda",
+"l": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/23/trabuco-confirma-santoro-e-samuel-pessoa-na-sua-equipa-na-fazenda.htm"
+},
+{
+"f": "G1",
+"t": "Trabuco anuncia Felipe Salto no Tesouro Nacional; veja suas propostas para meta de inflação e ajuste das contas públicas",
+"l": "https://g1.globo.com/economia/noticia/2026/12/23/trabuco-anuncia-felipe-salto-no-tesouro-nacional-veja-suas-propostas-para-meta-de-inflacao-e-ajuste-das-contas-publicas.ghtml"
+},
+{
+"f": "Valor",
+"t": "Trabuco anuncia nomes que vão compor equipe econômica a partir de 2027",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/23/trabuco-anuncia-nomes-que-vo-compor-equipe-econmica-a-partir-de-2027.ghtml"
+},
+{
+"f": "G1",
+"t": "Quem é Felipe Salto, especialista em contas públicas anunciado para a equipe de Trabuco",
+"l": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-felipe-salto-especialista-em-contas-publicas-anunciado-para-a-equipe-de-trabuco.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Trabuco anuncia equipe com Santoro como nº 2 na Fazenda",
+"l": "https://www.poder360.com.br/poder-economia/trabuco-anuncia-equipe-com-santoro-como-no-2-na-fazenda/"
+},
+{
+"f": "Veja",
+"t": "Trabuco anuncia equipe econômica com Felipe Salto, Samuel Pessôa e Laura Carvalho",
+"l": "https://veja.abril.com.br/economia/trabuco-anuncia-equipe-economicacom-felipe-salto-samuel-pessoa-e-laura-carvalho/"
+},
+{
+"f": "Valor",
+"t": "Conheça quem são os principais nomes anunciados por Trabuco para o Ministério da Fazenda",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/23/conhea-quem-so-os-principais-nomes-anunciados-por-trabuco-para-o-ministrio-da-fazenda.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Quem é Bráulio Borges, indicado para equipe econômica da Fazenda? Conheça o perfil do novo secretário",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/23/quem-e-braulio-borges-indicado-para-equipe-economica-da-fazenda-conheca-o-perfil-do-novo-secretario.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Quem é George Santoro, atual ministro dos Transportes e escolhido por Trabuco para ser o 'número 2' da Fazenda",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/23/quem-e-george-santoro-atual-ministro-dos-transportes-e-escolhido-por-trabuco-para-ser-o-numero-2-da-fazenda.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Quem é Laura Carvalho, economista que vai integrar a equipe da Fazenda? Conheça o perfil",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/23/quem-e-laura-carvalho-economista-que-vai-integrar-a-equipe-da-fazenda-conheca-o-perfil.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Quem é Felipe Salto? Conheça o perfil do novo secretário do Tesouro Nacional",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/23/quem-e-felipe-salto-conheca-o-perfil-do-novo-secretario-do-tesouro-nacional.ghtml"
 }
 ]
 },
@@ -300,11 +371,6 @@
 "l": "https://valor.globo.com/brasil/noticia/2026/12/23/ipca-15-sobe-067percent-em-dezembro-e-fecha-2026-com-alta-de-508percent.ghtml"
 },
 {
-"f": "Valor",
-"t": "Juros futuros têm alta após IPCA-15 mostrar inflação de serviços pressionada",
-"l": "https://valor.globo.com/financas/noticia/2026/12/23/juros-futuros-tem-alta-apos-ipca-15-mostrar-inflacao-de-servicos-pressionada.ghtml"
-},
-{
 "f": "Veja",
 "t": "Tomate, passagens aéreas e energia elétrica puxam alta da inflação em dezembro",
 "l": "https://veja.abril.com.br/economia/tomate-passagens-aereas-e-energia-eletrica-puxam-alta-da-inflacao-em-dezembro/"
@@ -338,6 +404,11 @@
 "f": "Valor",
 "t": "Prévia da inflação reforça expectativa de preços pressionados no início de 2027, diz ASA",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/23/prvia-da-inflao-refora-expectativa-de-preos-pressionados-no-incio-de-2027-diz-asa.ghtml"
+},
+{
+"f": "O Globo",
+"t": "O que mais pesou no bolso e o que aliviou em 2026? Tomate subiu 188%; veja os destaques da inflação",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/23/o-que-mais-pesou-no-bolso-e-o-que-aliviou-em-2026-tomate-subiu-188percent-veja-os-destaques-da-inflacao.ghtml"
 }
 ]
 },
@@ -2224,17 +2295,6 @@
 "sub": "A eventual escolha de Marco Aurélio sinaliza que Lula adotará agenda anti-STF. Presidente é aconselhado a achar um \"Trabuco\" para Justiça",
 "hora": "21/12 13:43",
 "p": 1797871390,
-"outros": []
-},
-{
-"id": 1617,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Governo vê impacto de até R$ 16,9 bi com adiamento da reforma",
-"link": "https://sbtnews.sbt.com.br/noticia/economia/governo-ve-impacto-de-ate-r-16-9-bi-com-adiamento-da-reforma",
-"sub": "Acordo encaminhado ao STF prevê redução nos repasses a dois fundos para mitigar os efeitos do adiamento sobre as contas públicas",
-"hora": "21/12 13:35",
-"p": 1797870915,
 "outros": []
 }
 ]
