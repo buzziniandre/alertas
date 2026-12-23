@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 19:08",
+"atualizado": "23/12 19:10",
 "alertas": [
+{
+"id": 1788,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Receita e Comitê Gestor ampliam prazo para empresas se adaptarem à reforma tributária",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/23/receita-e-comit-gestor-ampliam-prazo-para-empresas-se-adaptarem-reforma-tributria.ghtml",
+"sub": "A Receita Federal e o Comitê Gestor do IBS (CGIBS) prorrogaram até 28 de fevereiro de 2027 o programa de conformidade de 2026, que prevê a não responsabilização dos contribuintes por eventuais erros na emissão de documentos fiscais durante o período de transição da reforma tributária, desde que seja",
+"hora": "23/12 19:03",
+"p": 1798063381,
+"outros": []
+},
 {
 "id": 1787,
 "nota": 7,
@@ -310,6 +321,11 @@
 "f": "O Globo",
 "t": "Lula anuncia 18 ministros para o quarto mandato; veja quais pastas ainda aguardam definição",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-anuncia-18-ministros-para-o-quarto-mandato-veja-quais-pastas-ainda-aguardam-definicao.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Com Camilo, Boulos e Gleisi, Lula tem 18 ministros anunciados para o quarto mandato",
+"l": "https://www.metropoles.com/brasil/com-boulos-camilo-e-gleisi-lula-anuncia-10-ministros-do-quarto-mandato"
 }
 ]
 },
@@ -421,11 +437,6 @@
 "f": "G1",
 "t": "Saiba quem é Camilo Santana, senador e ex-governador do Ceará que será ministro da Casa Civil de Lula",
 "l": "https://g1.globo.com/politica/noticia/2026/12/23/saiba-quem-e-camilo-santana-senador-e-ex-governador-do-ceara-que-sera-ministro-da-casa-civil-de-lula.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Com Boulos, Camilo e Gleisi, Lula anuncia 10 ministros do quarto mandato",
-"l": "https://www.metropoles.com/brasil/com-boulos-camilo-e-gleisi-lula-anuncia-10-ministros-do-quarto-mandato"
 },
 {
 "f": "Poder360",
