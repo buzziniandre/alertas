@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 09:24",
+"atualizado": "23/12 09:48",
 "alertas": [
 {
 "id": 1736,
@@ -54,9 +54,34 @@
 "l": "https://sbtnews.sbt.com.br/noticia/economia/previa-da-inflacao-acelera-em-dezembro-e-fecha-2026-em-5-08"
 },
 {
+"f": "CBN",
+"t": "IPCA-15: prévia da inflação fecha 2026 em 5,08% e fica acima do teto da meta",
+"l": "https://cbn.globo.com/economia/noticia/2026/12/23/ipca-15-previa-da-inflacao-fecha-2026-em-508percent-e-fica-acima-do-teto-da-meta.ghtml"
+},
+{
 "f": "Metrópoles",
 "t": "Prévia da inflação sobe 0,67% em dezembro e fecha ano acima do teto da meta",
 "l": "https://www.metropoles.com/brasil/ipca-15-previa-da-inflacao-sobe-067-em-dezembro-e-fecha-ano-acima-do-teto-da-meta"
+},
+{
+"f": "Valor",
+"t": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 com alta de 5,08%",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/23/ipca-15-sobe-067percent-em-dezembro-e-fecha-2026-com-alta-de-508percent.ghtml"
+},
+{
+"f": "Valor",
+"t": "Juros futuros têm alta após IPCA-15 mostrar inflação de serviços pressionada",
+"l": "https://valor.globo.com/financas/noticia/2026/12/23/juros-futuros-tem-alta-apos-ipca-15-mostrar-inflacao-de-servicos-pressionada.ghtml"
+},
+{
+"f": "Veja",
+"t": "Tomate, passagens aéreas e energia elétrica puxam alta da inflação em dezembro",
+"l": "https://veja.abril.com.br/economia/tomate-passagens-aereas-e-energia-eletrica-puxam-alta-da-inflacao-em-dezembro/"
+},
+{
+"f": "CNN Brasil",
+"t": "Alimentos sobem 1,34% no IPCA 15 de dezembro e pressionam a inflação",
+"l": "https://www.cnnbrasil.com.br/agro/alimentos-sobem-134-no-ipca-15-de-dezembro-e-pressionam-a-inflacao/"
 }
 ]
 },
@@ -2196,23 +2221,6 @@
 "hora": "21/12 09:55",
 "p": 1797857706,
 "outros": []
-},
-{
-"id": 1599,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "Fachin convoca sessão sobre decisões individuais após 'guerra' de liminares entre Dino e Fux",
-"link": "https://cbn.globo.com/politica/noticia/2026/12/21/fachin-convoca-sessao-sobre-decisoes-individuais-apos-guerra-de-liminares-entre-dino-e-fux.ghtml",
-"sub": "O presidente do Supremo Tribunal Federal, ministro Edson Fachin, convocou uma sessão virtual extraordinária do Plenário para definir os limites das decisões individuais dos ministros da Corte. A decisão vem após a guerra das liminares da semana passada entre Flávio Dino e Luiz Fux sobre a suspensão",
-"hora": "21/12 09:45",
-"p": 1797857142,
-"outros": [
-{
-"f": "Poder360",
-"t": "Leia a íntegra do despacho de Fachin sobre decisões monocráticas",
-"l": "https://www.poder360.com.br/poder-integras/leia-a-integra-do-despacho-de-fachin-sobre-decisoes-monocraticas/"
-}
-]
 }
 ]
 }
