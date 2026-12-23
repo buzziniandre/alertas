@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 14:21",
+"atualizado": "23/12 14:23",
 "alertas": [
 {
 "id": 1762,
@@ -43,6 +43,11 @@
 "f": "Valor",
 "t": "Lula anuncia Rui Costa para Ministério de Minas e Energia",
 "l": "https://valor.globo.com/politica/noticia/2026/12/23/lula-anuncia-rui-costa-para-ministerio-de-minas-e-energia.ghtml"
+},
+{
+"f": "Estadão",
+"t": "Governo oficializa Rui Costa como ministro de Minas e Energia no Lula 4",
+"l": "https://www.estadao.com.br/politica/governo-oficializa-rui-costa-como-ministro-de-minas-e-energia-no-lula-4/"
 }
 ]
 },
@@ -2246,17 +2251,6 @@
 "l": "https://valor.globo.com/politica/noticia/2026/12/21/cmara-aprova-flexibilizar-distribuio-de-emendas-de-bancada.ghtml"
 }
 ]
-},
-{
-"id": 1628,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Lula fecha acordo com MDB e convida Jader Filho, Renan Filho e Isnaldo Bulhões para ministérios",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/lula-fecha-acordo-com-mdb-e-convida-jader-filho-renan-filho-e-isnaldo-bulhoes-para-ministerios.shtml",
-"sub": "O presidente Lula (PT) convidou formalmente nesta segunda-feira (21) mais dois integrantes do MDB para integrar o primeiro escalão de sua nova gestão, e o partido deverá ter três ministros e o líder do governo no Congresso. Leia mais (12/21/2026 - 14h19)",
-"hora": "21/12 14:19",
-"p": 1797873540,
-"outros": []
 },
 {
 "id": 1629,
