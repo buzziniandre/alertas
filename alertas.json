@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 16:27",
+"atualizado": "23/12 16:38",
 "alertas": [
 {
 "id": 1769,
@@ -40,6 +40,21 @@
 "f": "Metrópoles",
 "t": "Com Boulos, Camilo e Gleisi, Lula anuncia 10 ministros do quarto mandato",
 "l": "https://www.metropoles.com/brasil/com-boulos-camilo-e-gleisi-lula-anuncia-10-ministros-do-quarto-mandato"
+},
+{
+"f": "Poder360",
+"t": "Lula anuncia 10 ministros do seu 4º governo",
+"l": "https://www.poder360.com.br/poder-governo/lula-anuncia-10-ministros-do-seu-4o-governo/"
+},
+{
+"f": "UOL",
+"t": "Lula confirma Camilo, Gleisi e mais oito ministros para o quarto mandato",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-confirma-camilo-gleisi-e-mais-oito-ministros-para-o-quarto-mandato.ghtm"
+},
+{
+"f": "Folha",
+"t": "Lula confirma Camilo Santana na Casa Civil, Gleisi no Desenvolvimento Social e mais 8 ministros",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-camilo-santana-na-casa-civil-gleisi-no-desenvolvimento-social-e-mais-8-ministros.shtml"
 }
 ]
 },
@@ -2015,67 +2030,6 @@
 "l": "https://valor.globo.com/financas/noticia/2026/12/22/ano-de-2027-sera-mais-desafiador-diz-bradesco.ghtml"
 }
 ]
-},
-{
-"id": 1650,
-"nota": 10,
-"fonte": "Folha",
-"titulo": "Trabuco pode manter participação no Bradesco ao ir para o governo",
-"link": "https://c-level.folha.uol.com.br/financas/2026/12/trabuco-pode-manter-participacao-no-bradesco-ao-ir-para-o-governo.shtml",
-"sub": "A holding que concentra as participações dos executivos do Bradesco mudou seu estatuto e passou a permitir que Luiz Carlos Trabuco mantenha suas ações ao deixar o banco para assumir o Ministério da Fazenda. A informação foi confirmada por Alexandre Glüher, que assumiu a presidência do conselho de ad",
-"hora": "21/12 16:34",
-"p": 1797881640,
-"outros": []
-},
-{
-"id": 1649,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Sem ministério e mandato em 2027, Guimarães assumirá secretaria no Ceará",
-"link": "https://www.metropoles.com/brasil/sem-ministerio-e-mandato-em-2027-guimaraes-assumira-secretaria-no-ceara",
-"sub": "Petista abriu mão de disputar as eleições de outubro para assumir a articulação política de Lula, que ficará com o MDB no próximo ano",
-"hora": "21/12 16:32",
-"p": 1797881544,
-"outros": [
-{
-"f": "UOL",
-"t": "Sem ministério nem mandato, José Guimarães assumirá secretaria no Ceará",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/sem-ministerio-e-mandato-guimaraes-assumira-secretaria-no-ceara.ghtm"
-},
-{
-"f": "CNN Brasil",
-"t": "De saída da SRI, José Guimarães assumirá secretaria no governo do Ceará em 2027",
-"l": "https://www.cnnbrasil.com.br/politica/de-saida-da-sri-jose-guimaraes-assumira-secretaria-no-governo-do-ceara-em-2027/"
-}
-]
-},
-{
-"id": 1648,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "STF homologa acordo de R$ 1 bilhão entre União e Rondônia",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/stf-homologa-acordo-de-r-1-bilhao-entre-uniao-e-rondonia.ghtm",
-"sub": "O ministro Gilmar Mendes, do STF (Supremo Tribunal Federal), homologou um acordo de R$ 1 bilhão entre a União e Rondônia sobre o ressarcimento ao estado por gastos com servidores do antigo território federal.",
-"hora": "21/12 16:32",
-"p": 1797881540,
-"outros": [
-{
-"f": "Valor",
-"t": "STF aprova acordo de R$ 1 bi entre União e Rondônia",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/22/stf-aprova-acordo-de-r-1-bi-entre-uniao-e-rondonia.ghtml"
-}
-]
-},
-{
-"id": 1647,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "PCdoB quer Ibama para aceitar o MMA",
-"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/pcdob-quer-ibama-para-aceitar-o-mma.ghtml",
-"sub": "Luciana Santos (PCdoB) deve ter uma conversa com Lula entre hoje e amanhã, para possivelmente selar seu futuro no próximo governo. Ao menos é essa a expectativa em seu entorno. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "21/12 16:21",
-"p": 1797880860,
-"outros": []
 }
 ]
 }
