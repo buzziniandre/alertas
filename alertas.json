@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 12:45",
+"atualizado": "23/12 12:56",
 "alertas": [
+{
+"id": 1756,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Lula descarta presidente do PCdoB no Meio Ambiente e se reúne com ex-governador do Acre",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-descarta-presidente-do-pcdob-no-meio-ambiente-e-se-reune-com-ex-governador-do-acre.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva descartou a possibilidade de a presidente licenciada do PCdoB, Luciana Santos, assumir o comando do Ministério do Meio Ambiente. Os dois se reuniram na terça-feira no Palácio da Alvorada. No fim da manhã desta quarta-feira, Lula recebeu na residência oficial o",
+"hora": "23/12 12:51",
+"p": 1798041070,
+"outros": []
+},
 {
 "id": 1755,
 "nota": 7,
@@ -32,7 +43,13 @@
 "sub": "Manchete atualizada (antes: “Trabuco se reúne com Lula para fechar equipe do Ministério da Fazenda”). O futuro ministro da Fazenda, Luiz Carlos Trabuco , se reúne com o presidente Lula na manhã desta quarta-feira (23) para confirmar a montagem da equipe da pasta. Os dois estão no Palácio da Alvorada",
 "hora": "23/12 12:15",
 "p": 1798038915,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Governo Lula: aprovação oscila para 47%, desaprovação vai a 45%; escolha de Trabuco vista como ótima",
+"l": "https://mais.uol.com.br/v/17435011"
+}
+]
 },
 {
 "id": 1751,
