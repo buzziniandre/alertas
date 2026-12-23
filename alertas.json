@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 12:33",
+"atualizado": "23/12 12:35",
 "alertas": [
 {
 "id": 1753,
@@ -2262,33 +2262,6 @@
 "hora": "21/12 12:35",
 "p": 1797867300,
 "outros": []
-},
-{
-"id": 1611,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Gilmar Mendes vota para proibir que ministros suspendam decisões de colegas no STF",
-"link": "https://g1.globo.com/politica/noticia/2026/12/21/gilmar-vota-para-restringir-decisoes-conflitantes-de-ministros-no-stf.ghtml",
-"sub": "Manchete atualizada (antes: “Gilmar vota para restringir decisões conflitantes de ministros no STF”). STF começa a discutir regras que evitem decisões individuais O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), votou nesta segunda-feira (21) para proibir decisões individuais de integran",
-"hora": "21/12 12:34",
-"p": 1797867283,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Gilmar vota para impedir ministros do STF de derrubar decisões de colegas",
-"l": "https://www.cnnbrasil.com.br/politica/gilmar-vota-para-impedir-ministros-do-stf-de-derrubar-decisoes-de-colegas/"
-},
-{
-"f": "SBT News",
-"t": "Após caso Dallagnol, Gilmar vota para limitar decisões individuais no STF",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/apos-caso-dallagnol-gilmar-vota-para-limitar-decisoes-individuais-no-stf"
-},
-{
-"f": "Veja",
-"t": "Fachin convoca ministros, um a um, para votar derrubada de liminares",
-"l": "https://veja.abril.com.br/politica/fachin-convoca-ministros-um-a-um-para-votar-derrubada-de-liminares/"
-}
-]
 }
 ]
 }
