@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 14:56",
+"atualizado": "23/12 15:03",
 "alertas": [
 {
 "id": 1764,
@@ -587,6 +587,11 @@
 "f": "G1",
 "t": "Wellington Dias vai assumir liderança do governo no Senado a convite de Lula",
 "l": "https://g1.globo.com/pi/piaui/noticia/2026/12/23/wellington-dias-lideranca-governo-senado-convite-lula.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Wellington Dias será novo líder do governo Lula no Senado",
+"l": "https://www.poder360.com.br/poder-congresso/wellington-dias-sera-novo-lider-do-governo-lula-no-senado/"
 }
 ]
 },
@@ -2088,23 +2093,6 @@
 "hora": "21/12 15:12",
 "p": 1797876740,
 "outros": []
-},
-{
-"id": 1638,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Lula escolhe Jader Filho para Comunicações e Renan Filho para Transportes",
-"link": "https://www.estadao.com.br/politica/lula-escolhe-jader-filho-para-comunicacoes-e-renan-filho-para-transportes/",
-"sub": "Definição oficial de Jader Filho e Renan Filho para pastas estratégicas reforça acordo político com o MDB.",
-"hora": "21/12 14:42",
-"p": 1797874970,
-"outros": [
-{
-"f": "Veja",
-"t": "Lula fecha acordo com o MDB, que terá três ministérios e vai liderar o governo no Congresso",
-"l": "https://veja.abril.com.br/politica/lula-convida-jader-renan-filho-e-isnaldo-para-ministerios/"
-}
-]
 }
 ]
 }
