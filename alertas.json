@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 22:15",
+"atualizado": "22/12 22:55",
 "alertas": [
+{
+"id": 1723,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Subsecretário de política fiscal deve ser nomeado chefe de gabinete de Trabuco",
+"link": "https://oglobo.globo.com/economia/fabio-graner/noticia/2026/12/22/subsecretario-de-politica-fiscal-deve-ser-nomeado-chefe-de-gabinete-de-trabuco.ghtml",
+"sub": "Atual subsecretário de política fiscal do ministério da Fazenda, o economista Rodrigo Toneto deverá ser chefe de gabinete de Luiz Carlos Trabuco na pasta, com a tarefa de organizar a agenda e a interlocução do ministro dentro e fora do governo. Ele é servidor de carreira do Instituto de Pesquisa Eco",
+"hora": "22/12 22:49",
+"p": 1797990564,
+"outros": []
+},
 {
 "id": 1722,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "Valores serão reajustados em janeiro para sete estados e, em fevereiro e março, para todo o país; gratuidade do botijão permanece",
 "hora": "22/12 22:11",
 "p": 1797988301,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Gás do Povo terá novos preços de referência em 2027; botijão segue gratuito",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/22/gas-do-povo-muda-precos-de-referencia-e-mantem-botijao-gratis.ghtm"
+}
+]
 },
 {
 "id": 1721,
@@ -219,6 +236,11 @@
 "f": "Valor",
 "t": "Acordo envolvendo Petrobras pode render R$ 7 bi ao Rio no início de 2027, diz Ricardo Couto",
 "l": "https://valor.globo.com/politica/noticia/2026/12/22/acordo-envolvendo-petrobras-pode-render-r-7-bi-ao-rio-no-incio-de-2027-diz-ricardo-couto.ghtml"
+},
+{
+"f": "Folha",
+"t": "Governador interino do RJ prevê superávit de R$ 6 bi neste ano e defende gestão sem 'amarras políticas'",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/governador-interino-do-rj-preve-superavit-de-r-6-bi-neste-ano-e-defende-gestao-sem-amarras-politicas.shtml"
 }
 ]
 },
