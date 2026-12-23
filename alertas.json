@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 19:10",
+"atualizado": "23/12 19:12",
 "alertas": [
+{
+"id": 1789,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Lula deve ter conversa com atual ministro da Educação antes de anunciar Fonteles para o próximo mandato",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-deve-ter-conversa-com-atual-ministro-da-educacao-antes-de-anunciar-fonteles-para-o-proximo-mandato.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva deve ter uma conversa com o atual ministro da Educação (MEC), Leonardo Barchini, antes de anunciar o governador do Piauí, Rafael Fonteles, para o comando da pasta em seu quarto mandato. Barchini se aproximou de Lula desde que assumiu o MEC, em abril, após a saí",
+"hora": "23/12 19:04",
+"p": 1798063445,
+"outros": []
+},
 {
 "id": 1788,
 "nota": 7,
