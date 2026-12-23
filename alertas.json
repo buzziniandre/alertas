@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 18:02",
+"atualizado": "23/12 18:13",
 "alertas": [
 {
 "id": 1781,
@@ -86,6 +86,11 @@
 "f": "UOL",
 "t": "Lula escolhe Benedita para comandar Ministério da Pessoa Idosa",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-escolhe-benedita-para-comandar-ministerio-da-pessoa-idosa.ghtm"
+},
+{
+"f": "Valor",
+"t": "Benedita da Silva comandará novo Ministério dos Direitos e Proteção à Pessoa Idosa",
+"l": "https://valor.globo.com/politica/noticia/2026/12/23/benedita-da-silva-comandar-novo-ministrio-dos-direitos-e-proteo-pessoa-idosa.ghtml"
 }
 ]
 },
@@ -2235,23 +2240,6 @@
 "hora": "21/12 18:54",
 "p": 1797890045,
 "outros": []
-},
-{
-"id": 1655,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Toffoli e Fux votam para adiar início da reforma tributária para março",
-"link": "https://economia.uol.com.br/noticias/redacao/2026/12/21/stf-primeiros-votos-adiamento-reforma-tributaria.ghtm",
-"sub": "Manchete atualizada (antes: “STF começa julgamento para adiar reforma tributária; Toffoli vota a favor”). Supremo Tribunal Federal (STF) abriu às 18h desta segunda-feira (21) a votação do adiamento da reforma tributária para 1º de março de 2027. Relator das ações, o ministro Dias Toffoli votou a fav",
-"hora": "21/12 18:13",
-"p": 1797887616,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "STF tem 2 votos para manter acordo que adia reforma tributária para março de 2027",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/stf-julga-acordo-que-adia-reforma-tributaria-para-marco-de-2027/"
-}
-]
 }
 ]
 }
