@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 17:30",
+"atualizado": "23/12 17:35",
 "alertas": [
 {
 "id": 1778,
@@ -10,7 +10,13 @@
 "sub": "Titulares da Secretaria-Geral da Presidência, da AGU e da CGU estão entre os 10 nomes anunciados pelo Planalto",
 "hora": "23/12 17:28",
 "p": 1798057701,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Lula mantém Jorge Messias na AGU e Vinicius Carvalho na CGU para quarto mandato",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-mantem-jorge-messias-na-agu-e-vinicius-carvalho-na-cgu-para-quarto-mandato.ghtml"
+}
+]
 },
 {
 "id": 1777,
@@ -159,6 +165,11 @@
 "f": "O Globo",
 "t": "Gleisi Hoffmann é anunciada no comando de ministério responsável pelo Bolsa Família do novo governo de Lula",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-anuncia-gleisi-hoffmann-no-comando-de-ministerio-responsavel-pelo-bolsa-familia.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Lula confirma Camilo Santana, Gleisi Hoffmann e mais sete ministros do seu novo governo; veja quem são",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-confirma-mais-nove-ministros-do-seu-novo-governo-veja-quem-sao.ghtml"
 }
 ]
 },
@@ -176,11 +187,6 @@
 "f": "O Globo",
 "t": "Planalto anuncia Miriam Belchior como ministra de secretaria de 'projetos estratégicos' no Lula 4",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/23/planalto-anuncia-miriam-belchior-como-ministra-de-secretaria-de-projetos-estrategicos-no-lula-4.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Lula confirma mais nove ministros do seu novo governo; veja quem são",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-confirma-mais-nove-ministros-do-seu-novo-governo-veja-quem-sao.ghtml"
 },
 {
 "f": "G1",
@@ -2213,28 +2219,6 @@
 "f": "O Globo",
 "t": "Vorcaro autorizou repasses de pelo menos R$ 43,7 milhões a empresa de cunhada de Hugo Motta",
 "l": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/vorcaro-autorizou-repasses-de-pelo-menos-r-437-milhoes-a-empresa-de-cunhada-de-hugo-motta.ghtml"
-}
-]
-},
-{
-"id": 1653,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "Projeto de estatal para absorver dívidas do BRB deve ser votado pela Câmara nesta quarta (23)",
-"link": "https://cbn.globo.com/brasilia/noticia/2026/12/21/projeto-de-estatal-para-absorver-dividas-do-brb-deve-ser-votado-pela-camara-nesta-quarta-23.ghtml",
-"sub": "Após a homologação pelo Supremo Tribunal Federal do acordo firmado entre a União e o Governo do Distrito Federal para viabilizar uma solução para a crise do Banco de Brasília, a Câmara Legislativa deve votar na próxima quarta-feira (23), em sessão extraordinária, o projeto de lei que cria uma nova e",
-"hora": "21/12 17:24",
-"p": 1797884641,
-"outros": [
-{
-"f": "PlatôBR",
-"t": "Conheça detalhes do projeto de Celina encaminhado aos deputados distritais para salvar o BRB",
-"l": "https://platobr.com.br/conheca-os-detalhes-do-projeto-de-celina-encaminhado-aos-deputados-distritais-para-salvar-o-brb"
-},
-{
-"f": "Valor",
-"t": "GDF envia à Câmara Legislativa projeto para implementar acordo de socorro ao BRB",
-"l": "https://valor.globo.com/financas/noticia/2026/12/22/gdf-envia-cmara-legislativa-projeto-para-implementar-acordo-de-socorro-ao-brb.ghtml"
 }
 ]
 }
