@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 11:45",
+"atualizado": "23/12 11:52",
 "alertas": [
+{
+"id": 1751,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Dívidas previdenciárias de MEIs serão perdoadas automaticamente em 2027",
+"link": "https://www.metropoles.com/brasil/dividas-previdenciarias-de-meis-serao-perdoadas-automaticamente-em-2027",
+"sub": "Perdão de dívidas previdenciárias de MEIs traz impacto fiscal direto nas contas públicas de 2027.",
+"hora": "23/12 11:52",
+"p": 1798037534,
+"outros": []
+},
 {
 "id": 1750,
 "nota": 7,
