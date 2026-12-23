@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 07:50",
+"atualizado": "23/12 07:52",
 "alertas": [
 {
 "id": 1729,
@@ -2121,38 +2121,6 @@
 "hora": "21/12 09:21",
 "p": 1797855698,
 "outros": []
-},
-{
-"id": 1597,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "BRB confirma acordo no STF e medida provisória para reestruturação",
-"link": "https://economia.uol.com.br/noticias/redacao/2026/12/21/brb-confirma-acordo-no-stf-e-medida-provisoria-para-reestruturacao.ghtm",
-"sub": "O BRB (Banco de Brasília) confirmou, em dois fatos relevantes publicados aos acionistas, as decisões de reestruturação financeira da instituição celebradas na semana passada.",
-"hora": "21/12 07:49",
-"p": 1797850151,
-"outros": [
-{
-"f": "Poder360",
-"t": "BRB confirma adesão de 5 tribunais a acordo de reestruturação",
-"l": "https://www.poder360.com.br/poder-economia/brb-confirma-adesao-de-5-tribunais-a-acordo-de-reestruturacao/"
-},
-{
-"f": "UOL",
-"t": "Oncoclínicas aciona Justiça por venda de ações via fundos do BRB",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/21/oncoclinicas-aciona-justica-por-venda-de-acoes-via-fundos-do-brb.ghtm"
-},
-{
-"f": "Veja",
-"t": "Lula, o BRB e os tribunais",
-"l": "https://veja.abril.com.br/economia/lula-o-brb-e-os-tribunais/"
-},
-{
-"f": "Metrópoles",
-"t": "Deputados votarão, em 23/12, criação de empresa prevista em acordo do BRB",
-"l": "https://www.metropoles.com/colunas/grande-angular/deputados-votarao-em-23-12-criacao-de-empresa-prevista-em-acordo-do-brb"
-}
-]
 }
 ]
 }
