@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 14:26",
+"atualizado": "23/12 14:30",
 "alertas": [
 {
 "id": 1762,
@@ -2178,33 +2178,6 @@
 "f": "CNN Brasil",
 "t": "Acordo por adiamento da reforma tributária segue válido até que novo julgamento seja marcado por Fachin",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/acordo-por-adiamento-da-reforma-tributaria-segue-valido-ate-que-novo-julgamento-seja-marcado-por-fachin/"
-}
-]
-},
-{
-"id": 1631,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Toffoli homologa acordo e adia início da reforma tributária para março",
-"link": "https://www.poder360.com.br/poder-economia/toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-para-marco/",
-"sub": "Decisão suspende por 2 meses a entrada em vigor da CBS, do IBS e do Imposto Seletivo; Plenário ainda terá de referendar medida",
-"hora": "21/12 14:27",
-"p": 1797874058,
-"outros": [
-{
-"f": "CBN",
-"t": "Toffoli homologa acordo que adia para março cobrança de novos tributos da Reforma Tributária",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/21/toffoli-homologa-acordo-que-adia-cobranca-de-novos-tributos-da-reforma-tributaria.ghtml"
-},
-{
-"f": "Folha",
-"t": "O que o adiamento da reforma tributária revelou",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/o-que-o-adiamento-da-reforma-tributaria-revelou.shtml"
-},
-{
-"f": "UOL",
-"t": "Toffoli adia reforma tributária para março; STF julga no virtual hoje",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/toffoli-homologa-acordo-da-tributaria-e-pede-sessao-virtual-no-recesso.ghtm"
 }
 ]
 },
