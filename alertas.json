@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 07:05",
+"atualizado": "23/12 07:50",
 "alertas": [
 {
 "id": 1729,
@@ -329,6 +329,11 @@
 "f": "Folha",
 "t": "Governador interino do RJ prevê superávit de R$ 6 bi neste ano e defende gestão sem 'amarras políticas'",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/governador-interino-do-rj-preve-superavit-de-r-6-bi-neste-ano-e-defende-gestao-sem-amarras-politicas.shtml"
+},
+{
+"f": "O Globo",
+"t": "Governo interino do Rio deixará R$ 7 bilhões em caixa",
+"l": "https://oglobo.globo.com/rio/noticia/2026/12/23/governo-interino-do-rio-deixara-r-7-bilhoes-em-caixa.ghtml"
 }
 ]
 },
@@ -2148,17 +2153,6 @@
 "l": "https://www.metropoles.com/colunas/grande-angular/deputados-votarao-em-23-12-criacao-de-empresa-prevista-em-acordo-do-brb"
 }
 ]
-},
-{
-"id": 1596,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "STF vai analisar acordo entre governo e empresários para adiar Reforma Tributária",
-"link": "https://veja.abril.com.br/economia/stf-vai-analisar-acordo-entre-governo-e-empresarios-para-adiar-reforma-tributaria/",
-"sub": "Medida prevê adiamento da Reforma Tributária para o dia 1° de março de 2027",
-"hora": "21/12 07:47",
-"p": 1797850035,
-"outros": []
 }
 ]
 }
