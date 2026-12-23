@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 13:08",
+"atualizado": "23/12 13:12",
 "alertas": [
 {
 "id": 1758,
@@ -21,7 +21,18 @@
 "sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou, nesta quarta-feira (23) os nomes que ocuparão postos estratégicos da pasta a partir de janeiro de 2027. George Santoro será o secretário-executivo, Felipe Salto comandará o Tesouro Nacional, Samuel Pessôa ficará à frente da Secretaria de P",
 "hora": "23/12 13:02",
 "p": 1798041763,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Trabuco anuncia nova equipe da Fazenda com Santoro, Pessôa e Salto",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-se-reune-com-lula-para-fechar-equipe-do-ministerio-da-fazenda.shtml"
+},
+{
+"f": "Metrópoles",
+"t": "Trabuco anuncia equipe econômica na Fazenda para o Lula 4",
+"l": "https://www.metropoles.com/brasil/trabuco-anuncia-equipe-economica-na-fazenda-para-o-lula-4"
+}
+]
 },
 {
 "id": 1756,
@@ -32,6 +43,17 @@
 "sub": "O presidente Luiz Inácio Lula da Silva descartou a possibilidade de a presidente licenciada do PCdoB, Luciana Santos, assumir o comando do Ministério do Meio Ambiente. Os dois se reuniram na terça-feira no Palácio da Alvorada. No fim da manhã desta quarta-feira, Lula recebeu na residência oficial o",
 "hora": "23/12 12:51",
 "p": 1798041070,
+"outros": []
+},
+{
+"id": 1753,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Governo Lula: aprovação oscila para 47%, desaprovação vai a 45%; escolha de Trabuco vista como ótima",
+"link": "https://mais.uol.com.br/v/17435011",
+"sub": "aprovação do governo do presidente Luiz Inácio Lula da Silva (PT) oscilou, dentro da margem de erro, de 48% para 47%, na passagem de novembro para dezembro, mostra levantamento divulgado pela Quaest...",
+"hora": "23/12 12:44",
+"p": 1798040651,
 "outros": []
 },
 {
@@ -55,23 +77,6 @@
 "hora": "23/12 12:34",
 "p": 1798040084,
 "outros": []
-},
-{
-"id": 1753,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Trabuco se reúne com Lula para fechar equipe da Fazenda; veja novos nomes",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-se-reune-com-lula-para-fechar-equipe-do-ministerio-da-fazenda.shtml",
-"sub": "Manchete atualizada (antes: “Trabuco se reúne com Lula para fechar equipe do Ministério da Fazenda”). O futuro ministro da Fazenda, Luiz Carlos Trabuco , se reúne com o presidente Lula na manhã desta quarta-feira (23) para confirmar a montagem da equipe da pasta. Os dois estão no Palácio da Alvorada",
-"hora": "23/12 12:15",
-"p": 1798038915,
-"outros": [
-{
-"f": "UOL",
-"t": "Governo Lula: aprovação oscila para 47%, desaprovação vai a 45%; escolha de Trabuco vista como ótima",
-"l": "https://mais.uol.com.br/v/17435011"
-}
-]
 },
 {
 "id": 1751,
