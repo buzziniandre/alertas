@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 10:00",
+"atualizado": "23/12 10:18",
 "alertas": [
+{
+"id": 1739,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula cede ao Republicanos e aceitará Pomini e Galdino como ministros",
+"link": "https://www.metropoles.com/brasil/lula-cede-ao-republicanos-e-aceitara-pomini-e-galdino-como-ministros",
+"sub": "Lula aceita nomes do Republicanos para ministérios, avançando na composição da base e articulação política.",
+"hora": "23/12 10:18",
+"p": 1798031893,
+"outros": []
+},
 {
 "id": 1738,
 "nota": 7,
@@ -93,6 +104,11 @@
 "f": "CNN Brasil",
 "t": "Alimentos sobem 1,34% no IPCA 15 de dezembro e pressionam a inflação",
 "l": "https://www.cnnbrasil.com.br/agro/alimentos-sobem-134-no-ipca-15-de-dezembro-e-pressionam-a-inflacao/"
+},
+{
+"f": "Veja",
+"t": "Inflação acima de 5% complica planos de redução da Selic",
+"l": "https://veja.abril.com.br/coluna/macro-intelligence/inflacao-acima-de-5-complica-planos-de-reducao-da-selic/"
 }
 ]
 },
@@ -2204,28 +2220,6 @@
 "hora": "21/12 10:16",
 "p": 1797858961,
 "outros": []
-},
-{
-"id": 1601,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Fachin convoca sessão extrordinária do STF para analisar proposta de proibir guerra de decisões entre ministros",
-"link": "https://valor.globo.com/politica/noticia/2026/12/21/fachin-convoca-sessao-extrordinaria-do-stf-para-analisar-proposta-de-proibir-guerra-de-decisoes-entre-ministros.ghtml",
-"sub": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, convocou nesta segunda-feira (21) uma sessão virtual extraordinária no plenário para analisar a proposta do ministro Gilmar Mendes para proibir a um magistrado da Corte cassar individualmente a decisão de um colega. A solicitação",
-"hora": "21/12 10:08",
-"p": 1797858481,
-"outros": [
-{
-"f": "UOL",
-"t": "Fachin convoca sessão extraordinária virtual pra decidir sobre guerra de liminares no STF",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/21/fachin-convoca-sessao-extraordinaria-virtual-pra-decidir-sobre-guerra-de-liminares-no-stf.htm"
-},
-{
-"f": "Metrópoles",
-"t": "Gilmar vota para proibir ministros do STF de derrubarem decisões de colegas",
-"l": "https://www.metropoles.com/colunas/manoela-alcantara/gilmar-ministros-stf-derrubarem-decisoes"
-}
-]
 }
 ]
 }
