@@ -1,6 +1,48 @@
 {
-"atualizado": "23/12 16:09",
+"atualizado": "23/12 16:27",
 "alertas": [
+{
+"id": 1769,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Lula anuncia senador Camilo Santana como novo ministro da Casa Civil e outros ministros do governo",
+"link": "https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-senador-camilo-santana-como-novo-ministro-da-casa-civil-e-outros-ministros.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) anunciou o senador Camilo Santana (PT-CE) como ministro-chefe da Casa Civil no seu quarto mandato, que se inicia em 5 de janeiro de 2027. O nome de Camilo já vinha sendo especulado como o principal candidato a ser escolhido desde o fim das eleições. O sena",
+"hora": "23/12 16:21",
+"p": 1798053715,
+"outros": [
+{
+"f": "G1",
+"t": "Lula anuncia Reginaldo Lopes como ministro da Secretaria de Comunicação da Presidência",
+"l": "https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-reginaldo-lopes-como-ministro-da-secretaria-de-comunicacao-da-presidencia.ghtml"
+},
+{
+"f": "G1",
+"t": "Lula anuncia que Benedita da Silva vai chefiar o Ministério dos Direitos e Proteção à Pessoa Idosa",
+"l": "https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-que-benedita-da-silva-vai-chefiar-o-ministerio-dos-idosos.ghtml"
+},
+{
+"f": "G1",
+"t": "Lula anuncia deputada federal Jack Rocha como ministra da Igualdade Racial",
+"l": "https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-deputada-federal-jack-rocha-como-ministra-da-igualdade-racial.ghtml"
+},
+{
+"f": "G1",
+"t": "Lula anuncia que Guilherme Boulos continua como ministro da Secretaria-Geral da Presidência",
+"l": "https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-que-guilherme-boulos-continua-como-ministro-da-secretaria-geral-da-presidencia.ghtml"
+},
+{
+"f": "G1",
+"t": "Saiba quem é Camilo Santana, senador e ex-governador do Ceará que será ministro da Casa Civil de Lula",
+"l": "https://g1.globo.com/politica/noticia/2026/12/23/saiba-quem-e-camilo-santana-senador-e-ex-governador-do-ceara-que-sera-ministro-da-casa-civil-de-lula.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Com Boulos, Camilo e Gleisi, Lula anuncia 10 ministros do quarto mandato",
+"l": "https://www.metropoles.com/brasil/com-boulos-camilo-e-gleisi-lula-anuncia-10-ministros-do-quarto-mandato"
+}
+]
+},
 {
 "id": 1768,
 "nota": 7,
@@ -21,7 +63,13 @@
 "sub": "O ministro do Desenvolvimento Social, Wellington Dias (PT), deixará a pasta para assumir a liderança do governo no Senado. A informação foi confirmada pelo ministério nesta quarta-feira (23). A principal cotada para assumir a pasta é Gleisi Hoffmann (PT-PR). Leia mais (12/23/2026 - 15h06)",
 "hora": "23/12 15:06",
 "p": 1798049160,
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "Wellington Dias será o novo líder do governo Lula no Senado",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/wellington-dias-sera-o-novo-lider-do-governo-lula-no-senado"
+}
+]
 },
 {
 "id": 1766,
@@ -144,11 +192,6 @@
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-confirma-rui-costa-no-ministerio-de-minas-e-energia-no-lugar-de-alexandre-silveira.ghtml"
 },
 {
-"f": "G1",
-"t": "Planalto anuncia Rui Costa como futuro ministro de Minas e Energia",
-"l": "https://g1.globo.com/politica/noticia/2026/12/23/planalto-anuncia-rui-costa-como-futuro-ministro-de-minas-e-energia.ghtml"
-},
-{
 "f": "CNN Brasil",
 "t": "Lula confirma Rui Costa no comando do Ministério de Minas e Energia",
 "l": "https://www.cnnbrasil.com.br/politica/lula-confirma-rui-costa-no-comando-do-ministerio-de-minas-e-energia/"
@@ -167,6 +210,16 @@
 "f": "Poder360",
 "t": "Lula anuncia Rui Costa como ministro de Minas e Energia",
 "l": "https://www.poder360.com.br/poder-governo/lula-anuncia-rui-costa-como-ministro-de-minas-e-energia/"
+},
+{
+"f": "UOL",
+"t": "Lula confirma Rui Costa no comando do Ministério de Minas e Energia a partir de 2027",
+"l": "https://tnonline.uol.com.br/noticias/cotidiano/lula-confirma-rui-costa-no-comando-do-ministerio-de-minas-e-energia-a-partir-de-2027-1184745"
+},
+{
+"f": "G1",
+"t": "Lula anuncia Rui Costa como ministro de Minas e Energia no próximo mandato",
+"l": "https://g1.globo.com/politica/noticia/2026/12/23/planalto-anuncia-rui-costa-como-futuro-ministro-de-minas-e-energia.ghtml"
 }
 ]
 },
@@ -364,13 +417,7 @@
 "sub": "Agência de classificação de risco questiona a exposição do banco federal e a influência do governo sobre suas decisões de crédito",
 "hora": "23/12 11:30",
 "p": 1798036253,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Com 12 deputados por vídeo e 10 em plenário, CLDF vota projeto do BRB",
-"l": "https://www.metropoles.com/colunas/grande-angular/cldf-vota-projeto-empresa-publica-brb"
-}
-]
+"outros": []
 },
 {
 "id": 1748,
