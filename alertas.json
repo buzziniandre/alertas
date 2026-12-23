@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 14:42",
+"atualizado": "23/12 14:44",
 "alertas": [
 {
 "id": 1764,
@@ -10,6 +10,17 @@
 "sub": "Após disputa com Silveira pelo comando da pasta, Rui Costa começa a desenhar sua equipe e mira um aliado para a secretaria-executiva",
 "hora": "23/12 14:41",
 "p": 1798047706,
+"outros": []
+},
+{
+"id": 1765,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Governo oficializa Rui Costa como ministro de Minas e Energia",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/23/governo-oficializa-rui-costa-como-ministro-de-minas-e-energia.htm",
+"sub": "A Secretaria de Comunicação Social da Presidência (Secom) oficializou nesta quarta-feira, 23, em nota, a indicação do senador eleito Rui Costa (PT-BA) para assumir o Ministério de Minas e Energia do quarto mandato do presidente Luiz Inácio Lula da Silva (PT) a partir de janeiro deste ano.",
+"hora": "23/12 14:32",
+"p": 1798047120,
 "outros": []
 },
 {
