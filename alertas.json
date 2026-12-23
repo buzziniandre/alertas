@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 15:37",
+"atualizado": "23/12 15:42",
 "alertas": [
 {
 "id": 1768,
@@ -188,6 +188,11 @@
 "f": "O Globo",
 "t": "Quem é Samuel Pessôa? Conheça o perfil do novo secretário de Política Econômica da Fazenda",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/23/quem-e-samuel-pessoa-conheca-o-perfil-do-novo-secretario-de-politica-economica-da-fazenda.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Trabuco terá na equipe economista ligada à Open Society",
+"l": "https://www.poder360.com.br/poder-economia/trabuco-tera-na-equipe-economista-ligada-a-open-society/"
 }
 ]
 },
@@ -2087,17 +2092,6 @@
 "l": "https://veja.abril.com.br/politica/pesquisa-mostra-os-governadores-melhor-e-pior-avaliados-do-pais-veja-ranking/"
 }
 ]
-},
-{
-"id": 1643,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Manifesto de organizações indígenas defende continuidade de Eloy Terena na pasta",
-"link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/manifesto-de-organizacoes-indigenas-defende-continuidade-de-eloy-terena-na-pasta.ghtml",
-"sub": "A duas semanas da posse do presidente Lula para seu quarto mandato, um manifesto assinado por caciques, lideranças e representantes de associações, conselhos e organizações indígenas foi encaminhado nesta segunda-feira ao presidente, ao vice-presidente Geraldo Alckmin e ao ministro da Secretaria-Ger",
-"hora": "21/12 15:39",
-"p": 1797878356,
-"outros": []
 }
 ]
 }
