@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 19:39",
+"atualizado": "23/12 19:59",
 "alertas": [
+{
+"id": 1791,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Alexandre Silveira recusa diretoria de Itaipu e segue com futuro indefinido no Lula 4",
+"link": "https://www.cnnbrasil.com.br/blogs/edilene-lopes/politica/alexandre-silveira-recusa-diretoria-de-itaipu-e-segue-com-futuro-indefinido-no-lula-4/",
+"sub": "Alexandre Silveira recusa diretoria de Itaipu, mantendo indefinição sobre seu futuro na Esplanada do Lula 4.",
+"hora": "23/12 19:59",
+"p": 1798066783,
+"outros": []
+},
 {
 "id": 1790,
 "nota": 8,
@@ -112,6 +123,16 @@
 "f": "Valor",
 "t": "Câmara do DF aprova em 1º turno criação de estatal para assumir obrigações do BRB",
 "l": "https://valor.globo.com/financas/noticia/2026/12/23/cmara-do-df-aprova-em-1-turno-criao-de-estatal-para-assumir-obrigaes-do-brb.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Câmara do DF aprova em 1 turno proposta para salvar o BRB",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/23/camara-do-df-aprova-em-1-turno-proposta-para-salvar-o-brb.ghtml"
+},
+{
+"f": "UOL",
+"t": "Câmara do DF aprova criação de estatal para assumir as obrigações do BRB",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/23/camara-do-df-aprova-estatal-para-assumir-obrigacoes-do-brb.ghtm"
 }
 ]
 },
@@ -276,6 +297,11 @@
 "f": "Metrópoles",
 "t": "Conheça Camilo Santana, indicado para Casa Civil do Lula 4",
 "l": "https://www.metropoles.com/brasil/conheca-camilo-santana-indicado-para-casa-civil-do-lula-4"
+},
+{
+"f": "UOL",
+"t": "Confirmado na Casa Civil, Camilo promete dedicação e fala em 'time unido'",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/novo-chefe-da-casa-civil-promete-dedicacao-e-fala-em-time-unido.ghtm"
 }
 ]
 },
