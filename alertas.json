@@ -1,15 +1,26 @@
 {
-"atualizado": "23/12 11:52",
+"atualizado": "23/12 12:01",
 "alertas": [
+{
+"id": 1752,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Trabuco se reúne com Lula para fechar equipe do Ministério da Fazenda",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-se-reune-com-lula-para-fechar-equipe-do-ministerio-da-fazenda.shtml",
+"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco , se reúne com o presidente Lula na manhã desta quarta-feira (23) para confirmar a montagem da equipe da pasta. Os dois estão no Palácio da Alvorada, onde fecharão o desenho das secretarias sob a gestão do novo chefe da equipe econômica. Leia mais (1",
+"hora": "23/12 11:58",
+"p": 1798037880,
+"outros": []
+},
 {
 "id": 1751,
 "nota": 7,
 "fonte": "Metrópoles",
 "titulo": "Dívidas previdenciárias de MEIs serão perdoadas automaticamente em 2027",
 "link": "https://www.metropoles.com/brasil/dividas-previdenciarias-de-meis-serao-perdoadas-automaticamente-em-2027",
-"sub": "Perdão de dívidas previdenciárias de MEIs traz impacto fiscal direto nas contas públicas de 2027.",
-"hora": "23/12 11:52",
-"p": 1798037534,
+"sub": "Medida prevê o cancelamento de débitos vencidos até outubro de 2026; cerca de 4 milhões de microempreendedores devem ser beneficiados",
+"hora": "23/12 11:51",
+"p": 1798037484,
 "outros": []
 },
 {
@@ -2333,17 +2344,6 @@
 "sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, tem ouvido de aliados que deve se cercar de pessoas capazes de garantir o diálogo com o Congresso e com os partidos de esquerda, sobretudo o PT. A escolha dos secretários obedecerá a essa lógica, afirmaram ao PlatôBR pessoas próximas de Trabuco. Com",
 "hora": "21/12 12:04",
 "p": 1797865440,
-"outros": []
-},
-{
-"id": 1605,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "CNJ cria órgão que pode travar pagamento de precatórios contestados pelo governo",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/21/cnj-cria-orgao-que-pode-travar-pagamento-de-precatorios-contestados-pelo-governo.ghtml",
-"sub": "O Conselho Nacional de Justiça (CNJ) regulamentou na última sexta-feira o órgão que irá julgar contestações de dívidas judiciais, os chamados precatórios. Com a criação da Câmara de Conformidade de Precatórios, os pagamentos contestados ficarão travados durante a análise, o que, nas projeções do Min",
-"hora": "21/12 11:48",
-"p": 1797864481,
 "outros": []
 }
 ]
