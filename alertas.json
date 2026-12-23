@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 05:06",
+"atualizado": "23/12 05:09",
 "alertas": [
 {
 "id": 1728,
@@ -2170,56 +2170,6 @@
 "hora": "21/12 05:48",
 "p": 1797842906,
 "outros": []
-},
-{
-"id": 1590,
-"nota": 7,
-"fonte": "Valor (impresso)",
-"titulo": "Lula escolhe Audo Faleiro para o Itamaraty",
-"link": "https://valor.globo.com/impresso/noticia/2026/12/21/lula-escolhe-audo-faleiro-para-o-itamaraty.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva confirmou mais nomes para a equipe de ministros. Audo Faleiro, braço direito de Celso Amorim, comandará a pasta de Relações Exteriores, no lugar de Mauro Vieira. Esther Dweck continuará à frente da Gestão e Inovação, bem como Margareth Menezes na Cultura e Luiz",
-"hora": "21/12 05:00",
-"p": 1797840000,
-"outros": [
-{
-"f": "Valor (impresso)",
-"t": "Lula troca comando do Itamaraty e confirma mais ministros",
-"l": "https://valor.globo.com/politica/noticia/2026/12/21/lula-troca-comando-do-itamaraty-e-confirma-mais-ministros.ghtml"
-},
-{
-"f": "Valor (impresso)",
-"t": "Audo Faleiro substitui Mauro Vieira",
-"l": "https://valor.globo.com/politica/noticia/2026/12/21/audo-faleiro-substitui-mauro-vieira.ghtml"
-}
-]
-},
-{
-"id": 1591,
-"nota": 7,
-"fonte": "Valor (impresso)",
-"titulo": "Adiamento da reforma tributária terá efeito fiscal de cerca de R$ 10 bi",
-"link": "https://valor.globo.com/impresso/noticia/2026/12/21/adiamento-da-reforma-tributaria-tera-efeito-fiscal-de-cerca-de-r-10-bi.ghtml",
-"sub": "O adiamento da implementação da reforma tributária deve ter impacto fiscal líquido em torno de R$ 10 bilhões para a União, podendo ser pouco inferior a esse valor, segundo a equipe econômica. Como o superávit previsto para 2027 ultrapassa em R$ 35,3 bilhões o centro da meta fiscal, de 0,5% do PIB, a",
-"hora": "21/12 05:00",
-"p": 1797840000,
-"outros": []
-},
-{
-"id": 1592,
-"nota": 7,
-"fonte": "Valor (impresso)",
-"titulo": "Justiça Federal adia por 90 dias pagamento da CBS",
-"link": "https://valor.globo.com/legislacao/noticia/2026/12/21/justica-federal-adia-por-90-dias-pagamento-da-cbs.ghtml",
-"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "21/12 05:00",
-"p": 1797840000,
-"outros": [
-{
-"f": "UOL",
-"t": "Justiça de SP suspende cobrança da CBS por 90 dias para confecção",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/21/justica-de-sp-suspende-cobranca-da-cbs-por-90-dias-para-confeccao.ghtm"
-}
-]
 }
 ]
 }
