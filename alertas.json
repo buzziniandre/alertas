@@ -1,6 +1,17 @@
 {
-"atualizado": "22/12 22:06",
+"atualizado": "22/12 22:15",
 "alertas": [
+{
+"id": 1722,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Gás do Povo terá novos preços de referência em 2027; entenda o que muda",
+"link": "https://sbtnews.sbt.com.br/noticia/brasil/gas-do-povo-novos-precos-referencia-2027",
+"sub": "Valores serão reajustados em janeiro para sete estados e, em fevereiro e março, para todo o país; gratuidade do botijão permanece",
+"hora": "22/12 22:11",
+"p": 1797988301,
+"outros": []
+},
 {
 "id": 1721,
 "nota": 8,
