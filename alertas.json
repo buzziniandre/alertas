@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 14:37",
+"atualizado": "23/12 14:40",
 "alertas": [
 {
 "id": 1763,
@@ -26,6 +26,11 @@
 "f": "SBT News",
 "t": "Lula oficializa Rui Costa no Ministério de Minas e Energia",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/lula-oficializa-rui-costa-no-ministerio-de-minas-e-energia"
+},
+{
+"f": "Veja",
+"t": "Lula oficializa Rui Costa como novo ministro de Minas e Energia",
+"l": "https://veja.abril.com.br/politica/lula-oficializa-rui-costa-como-novo-ministro-de-minas-e-energia/"
 }
 ]
 },
@@ -2122,58 +2127,6 @@
 "hora": "21/12 14:39",
 "p": 1797874780,
 "outros": []
-},
-{
-"id": 1634,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Toffoli homologa adiamento da Reforma Tributária para 1º de março de 2027; decisão vai ao plenário do STF",
-"link": "https://g1.globo.com/economia/noticia/2026/12/21/ministro-dias-toffoli-homologa-adiamento-da-reforma-tributaria.ghtml",
-"sub": "Manchete atualizada (antes: “Ministro Dias Toffoli homologa adiamento da Reforma Tributária”). Reforma tributária muda regras para renda com aluguel O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologu nesta segunda-feira (21) o acordo para adiar o início da reforma tributária para 1",
-"hora": "21/12 14:38",
-"p": 1797874724,
-"outros": [
-{
-"f": "Estadão",
-"t": "Toffoli homologa acordo que adia reforma tributária para 1º de março de 2027",
-"l": "https://www.estadao.com.br/economia/toffoli-homologa-acordo-que-adia-reforma-tributaria/"
-},
-{
-"f": "UOL",
-"t": "Toffoli homologa acordo para adiar entrada em vigor da reforma tributária para março",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/21/toffoli-homologa-acordo-para-adiar-entrada-em-vigor-da-reforma-tributaria-para-marco.htm"
-},
-{
-"f": "O Globo",
-"t": "A atuação de Trabuco no adiamento da reforma tributária e seus significados",
-"l": "https://oglobo.globo.com/economia/fabio-graner/noticia/2026/12/21/a-atuacao-de-trabuco-no-adiamento-da-reforma-tributaria-e-seus-significados.ghtml"
-},
-{
-"f": "UOL",
-"t": "Adiamento da Reforma Tributária empurra cobrança de três novos impostos para março de 2027",
-"l": "https://tnonline.uol.com.br/noticias/cotidiano/adiamento-da-reforma-tributaria-empurra-cobranca-de-tres-novos-impostos-para-marco-de-2027-1184133"
-},
-{
-"f": "Poder360",
-"t": "Saiba o que muda com o adiamento da reforma tributária",
-"l": "https://www.poder360.com.br/poder-economia/saiba-o-que-muda-com-o-adiamento-da-reforma-tributaria/"
-},
-{
-"f": "O Globo",
-"t": "Reforma Tributária: quando começa a cobrança da CBS? Entenda a reviravolta no governo e no STF",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/22/reforma-tributaria-quando-comeca-a-cobranca-da-cbs-entenda-a-reviravolta-no-governo-e-no-stf.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Mesmo após destaque de Dino, adiamento da cobrança de tributos segue válido",
-"l": "https://www.metropoles.com/colunas/manoela-alcantara/mesmo-apos-destaque-de-dino-adiamento-da-cobranca-de-tributos-segue-valido"
-},
-{
-"f": "Valor",
-"t": "Reforma tributária tem início adiado, mas cenário é incerto",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/22/reforma-tributaria-tem-inicio-adiado-mas-cenario-e-incerto.ghtml"
-}
-]
 }
 ]
 }
