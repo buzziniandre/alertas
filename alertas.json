@@ -1,6 +1,23 @@
 {
-"atualizado": "23/12 13:49",
+"atualizado": "23/12 14:03",
 "alertas": [
+{
+"id": 1759,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Governo anuncia Rui Costa como ministro de Minas e Energia no Lula 4",
+"link": "https://www.metropoles.com/brasil/governo-anuncia-rui-costa-como-ministro-de-minas-e-energia-no-lula-4",
+"sub": "Anúncio de Rui Costa como ministro de Minas e Energia mexe com diretrizes de preços e setor elétrico.",
+"hora": "23/12 14:03",
+"p": 1798045392,
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Lula confirma Rui Costa no comando do Ministério de Minas e Energia",
+"l": "https://www.cnnbrasil.com.br/politica/lula-confirma-rui-costa-no-comando-do-ministerio-de-minas-e-energia/"
+}
+]
+},
 {
 "id": 1758,
 "nota": 10,
@@ -447,6 +464,11 @@
 "f": "Valor",
 "t": "Wellington Dias será líder do governo no Senado",
 "l": "https://valor.globo.com/politica/noticia/2026/12/23/wellington-dias-ser-lder-do-governo-no-senado.ghtml"
+},
+{
+"f": "G1",
+"t": "Wellington Dias vai assumir liderança do governo no Senado a convite de Lula",
+"l": "https://g1.globo.com/pi/piaui/noticia/2026/12/23/wellington-dias-lideranca-governo-senado-convite-lula.ghtml"
 }
 ]
 },
@@ -2245,39 +2267,6 @@
 "sub": "O ministro Dias Toffoli , do STF (Supremo Tribunal Federal), deu aval nesta segunda-feira (21) ao acordo fechado pelo Ministério da Fazenda para adiar o início da reforma tributária por dois meses. Ele pediu que a decisão seja confirmada pelo plenário da corte, em sessão extraordinária ainda não con",
 "hora": "21/12 14:06",
 "p": 1797872760,
-"outros": []
-},
-{
-"id": 1623,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Lula dá SRI, Transportes e Comunicações ao MDB, além de liderança do governo no Congresso",
-"link": "https://www.metropoles.com/brasil/lula-da-3-ministerios-e-lideranca-do-governo-no-congresso-para-o-mdb",
-"sub": "Manchete atualizada (antes: “Lula dá 3 ministérios e liderança do governo no Congresso para o MDB”).",
-"hora": "21/12 14:01",
-"p": 1797872509,
-"outros": [
-{
-"f": "CBN",
-"t": "Lula confirma ao MDB três ministérios e liderança do governo no Congresso",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/21/lula-confirma-tres-ministerios-para-o-mdb-partido-tambem-indica-novo-lider-do-governo-no-congresso.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Conheça os nomes do MDB escolhidos por Lula para integrarem governo em 2027",
-"l": "https://www.metropoles.com/brasil/conheca-os-nomes-do-mdb-escolhidos-por-lula-para-integrarem-governo-em-2027"
-}
-]
-},
-{
-"id": 1621,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Lula se reúne com presidentes do MDB e do Republicanos para discutir montagem de Ministério",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/21/lula-se-reune-com-presidentes-do-mdb-e-do-republicanos-para-discutir-montagem-de-ministerio.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva recebeu nesta segunda-feira no Palácio da Alvorada os presidentes do MDB, Baleia Rossi, e do Republicanos, Marcos Pereira, para discutir a montagem do Ministério de seu quarto mandato. Do MDB, devem ser contemplados o senador Renan Filho (AL) com a pasta dos Tr",
-"hora": "21/12 13:56",
-"p": 1797872200,
 "outros": []
 }
 ]
