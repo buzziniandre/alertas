@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 20:53",
+"atualizado": "23/12 20:56",
 "alertas": [
 {
 "id": 1795,
@@ -2299,68 +2299,6 @@
 "hora": "21/12 21:53",
 "p": 1797900790,
 "outros": []
-},
-{
-"id": 1663,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Dino suspende julgamento sobre adiamento de tributos da Reforma Tributária",
-"link": "https://www.metropoles.com/colunas/manoela-alcantara/stf-reforma-tributaria-julgamento-virtual",
-"sub": "Manchete atualizada (antes: “Mendonça e Fux votam com Toffoli para manter adiamento de impostos da Reforma Tributária”).",
-"hora": "21/12 20:54",
-"p": 1797897289,
-"outros": [
-{
-"f": "Veja",
-"t": "Dino pede destaque, e julgamento sobre adiamento da reforma tributária recomeçará no plenário físico do STF",
-"l": "https://veja.abril.com.br/brasil/stf-adiamento-reforma-tributaria/"
-},
-{
-"f": "SBT News",
-"t": "STF: Dino suspende julgamento sobre reforma tributária",
-"l": "https://sbtnews.sbt.com.br/noticia/economia/stf-fux-segue-toffoli-por-adiamento-da-reforma-tributaria"
-},
-{
-"f": "Estadão",
-"t": "Dino suspende julgamento que adia reforma tributária; acordo continua válido",
-"l": "https://www.estadao.com.br/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027/"
-},
-{
-"f": "UOL",
-"t": "Dino pede destaque em análise sobre reforma tributária; início segue adiado",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/21/flavio-dino-inicio-da-reforma-tributaria.ghtm"
-},
-{
-"f": "O Globo",
-"t": "Dino interrompe julgamento, e decisão de Toffoli para adiar cobrança de novos tributos da Reforma Tributária continua valendo",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/21/dino-pede-destaque-em-julgamento-reforma-tributaria.ghtml"
-},
-{
-"f": "Folha",
-"t": "Dino leva ao plenário físico do STF ação sobre reforma tributária, mas adiamento para março segue valendo",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/fux-segue-toffoli-e-vota-por-adiar-reforma-tributaria-para-marco.shtml"
-},
-{
-"f": "Valor",
-"t": "Dino pede destaque e suspende julgamento sobre adiar reforma tributária para março",
-"l": "https://valor.globo.com/politica/noticia/2026/12/21/dino-pede-destaque-e-suspende-julgamento-sobre-adiar-reforma-tributria-para-maro.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Flávio Dino leva caso da reforma tributária ao plenário físico do STF",
-"l": "https://www.poder360.com.br/poder-justica/flavio-dino-leva-caso-da-reforma-tributaria-ao-plenario-fisico-do-stf/"
-},
-{
-"f": "G1",
-"t": "Dino leva julgamento sobre reforma tributária ao plenário físico; adiamento de Toffoli para março de 2027 segue valendo",
-"l": "https://g1.globo.com/economia/noticia/2026/12/21/stf-julgamento-adiamento-reforma-administrativa-marco-de-2027.ghtml"
-},
-{
-"f": "Valor",
-"t": "Dino interrompe julgamento sobre adiar reforma tributária, mas homologação está valendo",
-"l": "https://valor.globo.com/legislacao/noticia/2026/12/21/toffoli-e-fux-votam-para-validar-acordo-que-adia-implementacao-da-reforma-tributaria.ghtml"
-}
-]
 }
 ]
 }
