@@ -1,6 +1,28 @@
 {
-"atualizado": "23/12 11:22",
+"atualizado": "23/12 11:31",
 "alertas": [
+{
+"id": 1748,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Lula recebe Trabuco para definir nomes da equipe econômica",
+"link": "https://www.metropoles.com/brasil/lula-recebe-trabuco-para-definir-nomes-da-equipe-economica",
+"sub": "Reunião de Trabuco com Lula define equipe econômica da Fazenda, trazendo clareza sobre o comando fiscal.",
+"hora": "23/12 11:31",
+"p": 1798036299,
+"outros": []
+},
+{
+"id": 1747,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Moody’s alerta para socorro sem teto financeiro da Caixa ao BRB",
+"link": "https://veja.abril.com.br/economia/moodys-alerta-para-socorro-sem-teto-financeiro-da-caixa-ao-brb/",
+"sub": "Agência de classificação de risco questiona a exposição do banco federal e a influência do governo sobre suas decisões de crédito",
+"hora": "23/12 11:30",
+"p": 1798036253,
+"outros": []
+},
 {
 "id": 1746,
 "nota": 8,
