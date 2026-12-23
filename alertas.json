@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 14:44",
+"atualizado": "23/12 14:49",
 "alertas": [
 {
 "id": 1764,
@@ -2099,28 +2099,6 @@
 "hora": "21/12 14:52",
 "p": 1797875563,
 "outros": []
-},
-{
-"id": 1636,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Câmara aprova projeto que amplia destinação de emendas à assistência social",
-"link": "https://www.poder360.com.br/poder-congresso/camara-aprova-projeto-que-amplia-destinacao-de-emendas-a-assistencia-social/",
-"sub": "Proposta permite distribuir recursos de uma mesma emenda de bancada entre fundos municipais e elimina limite mínimo por parcela",
-"hora": "21/12 14:46",
-"p": 1797875209,
-"outros": [
-{
-"f": "Folha",
-"t": "Câmara aprova projeto que permite fatiar emendas à assistência social e enviá-las a mais de um município",
-"l": "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/camara-aprova-projeto-que-permite-fatiar-emendas-a-assistencia-social-e-envia-las-a-mais-de-um-municipio.shtml"
-},
-{
-"f": "UOL",
-"t": "Câmara libera divisão de emenda para mais fundos de assistência social",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/camara-libera-divisao-de-emenda-para-mais-fundos-de-assistencia-social.ghtm"
-}
-]
 },
 {
 "id": 1638,
