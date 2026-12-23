@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 10:29",
+"atualizado": "23/12 10:34",
 "alertas": [
+{
+"id": 1743,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Lula cede ao Republicanos e Pomini deve ser ministro de Portos e Aeroportos",
+"link": "https://www.poder360.com.br/poder-governo/lula-cede-ao-republicanos-e-pomini-deve-ser-ministro-de-portos-e-aeroportos/",
+"sub": "Presidente aceitou nome do chefe do Porto de Santos, indicação inicial de Marcos Pereira, que enfrentava resistência no governo",
+"hora": "23/12 10:33",
+"p": 1798032811,
+"outros": []
+},
 {
 "id": 1742,
 "nota": 7,
@@ -137,6 +148,11 @@
 "f": "CNN Brasil",
 "t": "Alimentos sobem 1,34% no IPCA 15 de dezembro e pressionam a inflação",
 "l": "https://www.cnnbrasil.com.br/agro/alimentos-sobem-134-no-ipca-15-de-dezembro-e-pressionam-a-inflacao/"
+},
+{
+"f": "Estadão",
+"t": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 acima do teto da meta",
+"l": "https://www.estadao.com.br/economia/ipca-15-sobe-067-em-dezembro-e-fecha-2026-acima-do-teto-da-meta/"
 },
 {
 "f": "Veja",
