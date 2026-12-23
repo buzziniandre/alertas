@@ -1,16 +1,38 @@
 {
-"atualizado": "23/12 17:08",
+"atualizado": "23/12 17:12",
 "alertas": [
+{
+"id": 1777,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Decisão da Petrobras sobre preços de combustíveis é vista como negativa e ‘gol de mão’ por analistas",
+"link": "https://valor.globo.com/empresas/noticia/2026/12/23/deciso-da-petrobras-sobre-preos-de-combustveis-vista-como-negativa-e-gol-de-mo-por-analistas.ghtml",
+"sub": "A decisão anunciada pela Petrobras ontem (22) de estender o período de apuração da estratégia comercial para diesel e gasolina não foi bem recebida por analistas de mercado. Na prática, segundo apurou a reportagem, foi uma forma encontrada pela diretoria de contornar a regra original, que prevê que",
+"hora": "23/12 17:07",
+"p": 1798056434,
+"outros": []
+},
 {
 "id": 1775,
 "nota": 7,
 "fonte": "Metrópoles",
 "titulo": "Lula cria Ministério da Pessoa Idosa e anuncia Benedita da Silva no comando",
 "link": "https://www.metropoles.com/brasil/lula-cria-ministerio-da-pessoa-idosa-e-anuncia-benedita-da-silva-no-comando",
-"sub": "Criação de novo ministério e nomeação de Benedita da Silva para a pasta da Pessoa Idosa.",
-"hora": "23/12 17:05",
-"p": 1798056348,
-"outros": []
+"sub": "Nova pasta integrará a Esplanada a partir de janeiro de 2027 e será comandada pela deputada federal Benedita da Silva (PT-RJ)",
+"hora": "23/12 17:04",
+"p": 1798056293,
+"outros": [
+{
+"f": "Poder360",
+"t": "Lula confirma Benedita em ministério voltado para idosos",
+"l": "https://www.poder360.com.br/poder-governo/lula-confirma-benedita-em-ministerio-voltado-para-idosos/"
+},
+{
+"f": "UOL",
+"t": "Lula escolhe Benedita para comandar Ministério da Pessoa Idosa",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-escolhe-benedita-para-comandar-ministerio-da-pessoa-idosa.ghtm"
+}
+]
 },
 {
 "id": 1776,
@@ -21,13 +43,7 @@
 "sub": "O Palácio do Planalto anunciou nesta quarta-feira a manutenção de Guilherme Boulos, recém-filiado ao PT, como ministro da Secretaria-Geral da Presidência no quarto mandato de Luiz Inácio Lula da Silva. A pasta é responsável pela interlocução com movimentos sociais. Apesar de o anúncio só ter sido fe",
 "hora": "23/12 16:59",
 "p": 1798055993,
-"outros": [
-{
-"f": "O Globo",
-"t": "Gleisi Hoffmann é anunciada no comando de ministério responsável pelo Bolsa Família do novo governo de Lula",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-anuncia-gleisi-hoffmann-no-comando-de-ministerio-responsavel-pelo-bolsa-familia.ghtml"
-}
-]
+"outros": []
 },
 {
 "id": 1774,
@@ -91,6 +107,21 @@
 "f": "UOL",
 "t": "Lula anuncia Gleisi no comando do ministério do Bolsa Família",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-escolhe-gleisi-para-comandar-ministerio-do-bolsa-familia.ghtm"
+},
+{
+"f": "Metrópoles",
+"t": "Quem é Reginaldo Lopes, anunciado como ministro da Secom no Lula 4",
+"l": "https://www.metropoles.com/brasil/quem-e-reginaldo-lopes-anunciado-como-ministro-da-secom-no-lula-4"
+},
+{
+"f": "UOL",
+"t": "Lula escolhe deputado mineiro para substituir Sidônio na Comunicação",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-escolhe-deputado-para-substituir-sidonio-palmeira-na-comunicacao.ghtm"
+},
+{
+"f": "O Globo",
+"t": "Lula anuncia Gleisi Hoffmann no comando de ministério responsável pelo Bolsa Família",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-anuncia-gleisi-hoffmann-no-comando-de-ministerio-responsavel-pelo-bolsa-familia.ghtml"
 }
 ]
 },
@@ -150,6 +181,11 @@
 "f": "CNN Brasil",
 "t": "Lula confirma dez nomes para compor Esplanada dos Ministérios no próximo ano; lista inclui Gleisi, Boulos e Camilo",
 "l": "https://www.cnnbrasil.com.br/politica/lula-confirma-dez-nomes-para-compor-esplanada-dos-ministerios-no-proximo-ano-lista-inclui-gleisi-boulos-e-camilo/"
+},
+{
+"f": "UOL",
+"t": "Lula anuncia Camilo Santana para a Casa Civil no quarto mandato",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-escolhe-camilo-santana-para-a-casa-civil-do-quarto-mandato.ghtm"
 }
 ]
 },
