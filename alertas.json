@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 17:12",
+"atualizado": "23/12 17:30",
 "alertas": [
+{
+"id": 1778,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Lula mantém Boulos, Jorge Messias e Vinicius Carvalho no 4º mandato",
+"link": "https://www.poder360.com.br/poder-governo/lula-mantem-boulos-jorge-messias-e-vinicius-carvalho-no-4o-mandato/",
+"sub": "Titulares da Secretaria-Geral da Presidência, da AGU e da CGU estão entre os 10 nomes anunciados pelo Planalto",
+"hora": "23/12 17:28",
+"p": 1798057701,
+"outros": []
+},
 {
 "id": 1777,
 "nota": 7,
@@ -43,7 +54,13 @@
 "sub": "O Palácio do Planalto anunciou nesta quarta-feira a manutenção de Guilherme Boulos, recém-filiado ao PT, como ministro da Secretaria-Geral da Presidência no quarto mandato de Luiz Inácio Lula da Silva. A pasta é responsável pela interlocução com movimentos sociais. Apesar de o anúncio só ter sido fe",
 "hora": "23/12 16:59",
 "p": 1798055993,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Lula mantém Boulos como ministro após filiação ao PT",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-mantem-boulos-como-ministro-e-recebe-sua-filiacao-ao-pt.ghtm"
+}
+]
 },
 {
 "id": 1774,
@@ -59,6 +76,21 @@
 "f": "Estadão",
 "t": "Lula confirma Camilo na Casa Civil e mantém Messias e Boulos no quarto mandato; veja outros nomes",
 "l": "https://www.estadao.com.br/politica/lula-confirma-camilo-na-casa-civil-e-mantem-messias-e-boulos-no-quarto-mandato-veja-outros-nomes/"
+},
+{
+"f": "Valor",
+"t": "Lula escolhe Camilo Santana para Casa Civil e fortalece nome para sucessão em 2030",
+"l": "https://valor.globo.com/politica/noticia/2026/12/23/lula-escolhe-camilo-santana-para-casa-civil-e-fortalece-nome-para-sucessao-em-2030.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Miriam Belchior vai chefiar nova secretaria com status de ministério",
+"l": "https://www.poder360.com.br/poder-governo/miriam-belchior-vai-chefiar-nova-secretaria-com-status-de-ministerio/"
+},
+{
+"f": "Metrópoles",
+"t": "Conheça Camilo Santana, indicado para Casa Civil do Lula 4",
+"l": "https://www.metropoles.com/brasil/conheca-camilo-santana-indicado-para-casa-civil-do-lula-4"
 }
 ]
 },
@@ -119,8 +151,13 @@
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-escolhe-deputado-para-substituir-sidonio-palmeira-na-comunicacao.ghtm"
 },
 {
+"f": "Valor",
+"t": "Lula anuncia Reginaldo Lopes, aliado de Janones, para Secom em 2027",
+"l": "https://valor.globo.com/politica/noticia/2026/12/23/lula-anuncia-reginaldo-lopes-aliado-de-janones-para-secom-em-2027.ghtml"
+},
+{
 "f": "O Globo",
-"t": "Lula anuncia Gleisi Hoffmann no comando de ministério responsável pelo Bolsa Família",
+"t": "Gleisi Hoffmann é anunciada no comando de ministério responsável pelo Bolsa Família do novo governo de Lula",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-anuncia-gleisi-hoffmann-no-comando-de-ministerio-responsavel-pelo-bolsa-familia.ghtml"
 }
 ]
@@ -149,6 +186,21 @@
 "f": "G1",
 "t": "Saiba quem é a deputada federal Jack Rocha, nova ministra da Igualdade Racial de Lula",
 "l": "https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-deputada-federal-jack-rocha-como-ministra-da-igualdade-racial.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Quem é Jack Rocha, deputada que assumirá Ministério da Igualdade Racial",
+"l": "https://www.metropoles.com/brasil/quem-e-jack-rocha-deputada-que-assumira-ministerio-da-igualdade-racial"
+},
+{
+"f": "UOL",
+"t": "Lula leva deputada capixaba para Ministério da Igualdade Racial",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-escolhe-deputada-capixaba-para-igualdade-racial.ghtm"
+},
+{
+"f": "G1",
+"t": "Quem é Jack Rocha, deputada federal do ES que assumirá o Ministério da Igualdade Racial no governo Lula",
+"l": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/23/quem-e-jack-rocha-deputada-federal-do-es-que-assumira-o-ministerio-da-igualdade-racial-no-governo-lula.ghtml"
 }
 ]
 },
