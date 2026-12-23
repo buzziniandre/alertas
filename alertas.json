@@ -1,5 +1,5 @@
 {
-"atualizado": "22/12 22:55",
+"atualizado": "22/12 23:04",
 "alertas": [
 {
 "id": 1723,
@@ -2231,17 +2231,6 @@
 "l": "https://www.cnnbrasil.com.br/agro/abrafrigo-alerta-para-risco-de-falencias-no-setor-frigorifico-com-reforma-tributaria/"
 }
 ]
-},
-{
-"id": 1584,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Com férias adiadas, ministros do STF podem julgar adiamento da reforma tributária nesta semana",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/com-ferias-adiadas-ministros-do-stf-podem-julgar-adiamento-da-reforma-tributaria-nesta-semana.shtml",
-"sub": "A decisão dos ministros do STF (Supremo Tribunal Federal) de abrir mão de férias durante o recesso do Judiciário neste fim de ano pode viabilizar uma decisão sobre a postergação da reforma tributária nos próximos dias. Leia mais (12/20/2026 - 23h00)",
-"hora": "20/12 23:00",
-"p": 1797818400,
-"outros": []
 }
 ]
 }
