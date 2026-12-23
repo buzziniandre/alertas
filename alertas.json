@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 18:13",
+"atualizado": "23/12 18:18",
 "alertas": [
+{
+"id": 1782,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Lula escolhe Jorge Viana para o Ministério do Meio Ambiente, dizem aliados",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-escolhe-jorge-viana-para-o-ministerio-do-meio-ambiente-dizem-aliados.ghtml",
+"sub": "Após conversa com o presidente Luiz Inácio Lula da Silva na tarde desta quarta-feira no Palácio Alvorada, o ex-governador do Acre Jorge Viana passou a ser considerado no entorno do petista como nome certo para comandar o Ministério do Meio Ambiente em seu quarto mandato. A escolha de Viana é vista c",
+"hora": "23/12 18:07",
+"p": 1798060028,
+"outros": []
+},
 {
 "id": 1781,
 "nota": 7,
@@ -218,6 +229,11 @@
 "f": "UOL",
 "t": "Lula confirma Camilo, Gleisi e mais oito ministros para o quarto mandato",
 "l": "https://mais.uol.com.br/v/17435099"
+},
+{
+"f": "Folha",
+"t": "Lula confirma Camilo, Gleisi e mais 8 e deve ter recorde de ministérios no 4º mandato",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-camilo-santana-na-casa-civil-gleisi-no-desenvolvimento-social-e-mais-8-ministros.shtml"
 }
 ]
 },
@@ -339,11 +355,6 @@
 "f": "UOL",
 "t": "Lula confirma Camilo, Gleisi e mais oito ministros para o quarto mandato",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-confirma-camilo-gleisi-e-mais-oito-ministros-para-o-quarto-mandato.ghtm"
-},
-{
-"f": "Folha",
-"t": "Lula confirma Camilo Santana na Casa Civil, Gleisi no Desenvolvimento Social e mais 8 ministros",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-camilo-santana-na-casa-civil-gleisi-no-desenvolvimento-social-e-mais-8-ministros.shtml"
 }
 ]
 },
