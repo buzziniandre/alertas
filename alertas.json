@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 17:05",
+"atualizado": "23/12 17:08",
 "alertas": [
 {
 "id": 1775,
@@ -11,6 +11,23 @@
 "hora": "23/12 17:05",
 "p": 1798056348,
 "outros": []
+},
+{
+"id": 1776,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Boulos é anunciado como ministro da Secretaria-Geral da Presidência no quarto mandato de Lula",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/23/boulos-e-anunciado-como-ministro-da-secretaria-geral-da-presidencia-no-quarto-mandato-de-lula.ghtml",
+"sub": "O Palácio do Planalto anunciou nesta quarta-feira a manutenção de Guilherme Boulos, recém-filiado ao PT, como ministro da Secretaria-Geral da Presidência no quarto mandato de Luiz Inácio Lula da Silva. A pasta é responsável pela interlocução com movimentos sociais. Apesar de o anúncio só ter sido fe",
+"hora": "23/12 16:59",
+"p": 1798055993,
+"outros": [
+{
+"f": "O Globo",
+"t": "Gleisi Hoffmann é anunciada no comando de ministério responsável pelo Bolsa Família do novo governo de Lula",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-anuncia-gleisi-hoffmann-no-comando-de-ministerio-responsavel-pelo-bolsa-familia.ghtml"
+}
+]
 },
 {
 "id": 1774,
@@ -114,11 +131,6 @@
 "hora": "23/12 16:30",
 "p": 1798054214,
 "outros": [
-{
-"f": "O Globo",
-"t": "Lula anuncia Gleisi Hoffmann no comando de ministério responsável pelo Bolsa Família",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-anuncia-gleisi-hoffmann-no-comando-de-ministerio-responsavel-pelo-bolsa-familia.ghtml"
-},
 {
 "f": "O Globo",
 "t": "Benedita da Silva é anunciada como ministra de nova pasta voltada para políticas públicas para os idosos",
@@ -2137,17 +2149,6 @@
 "l": "https://valor.globo.com/financas/noticia/2026/12/22/gdf-envia-cmara-legislativa-projeto-para-implementar-acordo-de-socorro-ao-brb.ghtml"
 }
 ]
-},
-{
-"id": 1652,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Projeto de lei limita poder do governo sobre mistura do diesel",
-"link": "https://www.poder360.com.br/poder-congresso/projeto-de-lei-limita-poder-do-governo-sobre-mistura-do-diesel/",
-"sub": "Texto lançado nesta 2ª feira (21.dez) transforma cronograma de expansão do biodiesel em política permanente, engessando CNPE",
-"hora": "21/12 17:05",
-"p": 1797883528,
-"outros": []
 }
 ]
 }
