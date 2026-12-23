@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 14:40",
+"atualizado": "23/12 14:42",
 "alertas": [
+{
+"id": 1764,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "O nome cotado para ser o número 2 de Rui Costa em Minas e Energia",
+"link": "https://www.metropoles.com/colunas/milena-teixeira/o-nome-cotado-para-ser-o-numero-2-de-rui-costa-em-minas-e-energia",
+"sub": "Após disputa com Silveira pelo comando da pasta, Rui Costa começa a desenhar sua equipe e mira um aliado para a secretaria-executiva",
+"hora": "23/12 14:41",
+"p": 1798047706,
+"outros": []
+},
 {
 "id": 1763,
 "nota": 7,
@@ -2116,17 +2127,6 @@
 "l": "https://veja.abril.com.br/politica/lula-convida-jader-renan-filho-e-isnaldo-para-ministerios/"
 }
 ]
-},
-{
-"id": 1635,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "O cálculo de Marcos Pereira para manter a paz com Tarcísio na disputa por ministério de Lula",
-"link": "https://veja.abril.com.br/politica/o-calculo-de-marcos-pereira-para-manter-a-paz-com-tarcisio-na-disputa-por-ministerio-de-lula/",
-"sub": "Chefe do Porto de Santos ganha força em conversa com Lula, mas ala do partido ainda não descarta Silvio Costa Filho",
-"hora": "21/12 14:39",
-"p": 1797874780,
-"outros": []
 }
 ]
 }
