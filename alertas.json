@@ -1,15 +1,26 @@
 {
-"atualizado": "23/12 16:52",
+"atualizado": "23/12 16:56",
 "alertas": [
+{
+"id": 1774,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Camilo Santana é confirmado na Casa Civil em novo governo Lula",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-confirma-camilo-santana-na-casa-civil-mas-reduz-protagonismo-de-ex-governador-e-deixa-disputa-pela-sucessao-aberta.ghtml",
+"sub": "Manchete atualizada (antes: “Lula confirma Camilo Santana na Casa Civil”). O presidente Luiz Inácio Lula da Silva confirmou a escolha do senador Camilo Santana (PT-CE) para comandar a Casa Civil em seu quarto mandato. Ex-governador do Ceará e ex-ministro da Educação, o parlamentar assumirá a pasta r",
+"hora": "23/12 16:56",
+"p": 1798055809,
+"outros": []
+},
 {
 "id": 1773,
 "nota": 8,
 "fonte": "Metrópoles",
 "titulo": "Minas aciona STF para abater R$ 35,8 bilhões de sua dívida com a União",
 "link": "https://www.metropoles.com/minas-gerais/minas-aciona-stf-para-abater-r-358-bilhoes-de-sua-divida-com-a-uniao",
-"sub": "Minas Gerais aciona o STF para abater R$ 35,8 bilhões de sua dívida com a União, gerando impacto fiscal relevante.",
-"hora": "23/12 16:52",
-"p": 1798055535,
+"sub": "Governo de Minas solicita que o STF obrigue a União a fazer os abatimentos dos R$ 35, 86 bilhões para abater na dívida do estado",
+"hora": "23/12 16:51",
+"p": 1798055491,
 "outros": []
 },
 {
@@ -26,6 +37,16 @@
 "f": "G1",
 "t": "Lula nomeia Gleisi para ministério do Desenvolvimento e Assistência Social",
 "l": "https://g1.globo.com/politica/noticia/2026/12/23/lula-nomeia-gleisi-para-ministerio-do-desenvolvimento-e-assistencia-social.ghtml"
+},
+{
+"f": "CBN",
+"t": "Lula confirma mais dez ministros para o próximo mandato; confira",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/23/planalto-confirma-mais-dez-ministros-para-o-governo-lula-4.ghtml"
+},
+{
+"f": "O Globo",
+"t": "De Camilo Santana à Gleisi Hoffmann: saiba quem são os ministros anunciados por Lula nesta quarta-feira",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/de-camilo-santana-a-gleisi-hoffmann-saiba-quem-sao-os-ministros-anunciados-por-lula-nesta-quarta-feira.ghtml"
 }
 ]
 },
@@ -48,6 +69,11 @@
 "f": "O Globo",
 "t": "Lula confirma mais nove ministros do seu novo governo; veja quem são",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-confirma-mais-nove-ministros-do-seu-novo-governo-veja-quem-sao.ghtml"
+},
+{
+"f": "G1",
+"t": "Saiba quem é a deputada federal Jack Rocha, nova ministra da Igualdade Racial de Lula",
+"l": "https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-deputada-federal-jack-rocha-como-ministra-da-igualdade-racial.ghtml"
 }
 ]
 },
@@ -55,17 +81,12 @@
 "id": 1770,
 "nota": 8,
 "fonte": "O Globo",
-"titulo": "Lula confirma Camilo Santana na Casa Civil",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-confirma-camilo-santana-na-casa-civil-mas-reduz-protagonismo-de-ex-governador-e-deixa-disputa-pela-sucessao-aberta.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva confirmou a escolha do senador Camilo Santana (PT-CE) para comandar a Casa Civil em seu quarto mandato. Ex-governador do Ceará e ex-ministro da Educação, o parlamentar assumirá a pasta responsável por coordenar os demais ministérios da Esplanada e ditará o ritm",
-"hora": "23/12 16:27",
-"p": 1798054058,
+"titulo": "Planalto anuncia Reginaldo Lopes como ministro da Secom no quarto mandato de Lula",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/23/planalto-anuncia-reginaldo-lopes-como-ministro-da-secom-no-quarto-mandato-de-lula.ghtml",
+"sub": "O Palácio do Planalto anunciou nesta quarta-feira o deputado Reginaldo Lopes (PT-MG) como ministro da Secretria de Comunicação Social (Secom). Ele substituirá o marqueteiro Sidônio Palmeira. A troca acontece em meio a ampliação da influência do deputado federal André Janones (Rede-MG), aliado de Reg",
+"hora": "23/12 16:30",
+"p": 1798054214,
 "outros": [
-{
-"f": "O Globo",
-"t": "Planalto anuncia Reginaldo Lopes como ministro da Secom no quarto mandato de Lula",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/planalto-anuncia-reginaldo-lopes-como-ministro-da-secom-no-quarto-mandato-de-lula.ghtml"
-},
 {
 "f": "O Globo",
 "t": "Lula anuncia Gleisi Hoffmann no comando de ministério responsável pelo Bolsa Família",
@@ -112,11 +133,6 @@
 "f": "G1",
 "t": "Lula anuncia que Benedita da Silva vai chefiar o Ministério dos Direitos e Proteção à Pessoa Idosa",
 "l": "https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-que-benedita-da-silva-vai-chefiar-o-ministerio-dos-idosos.ghtml"
-},
-{
-"f": "G1",
-"t": "Lula anuncia deputada federal Jack Rocha como ministra da Igualdade Racial",
-"l": "https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-deputada-federal-jack-rocha-como-ministra-da-igualdade-racial.ghtml"
 },
 {
 "f": "G1",
