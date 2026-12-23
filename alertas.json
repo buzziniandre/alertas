@@ -1,6 +1,28 @@
 {
-"atualizado": "23/12 08:49",
+"atualizado": "23/12 09:03",
 "alertas": [
+{
+"id": 1735,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Prévia da inflação sobe 0,67% em dezembro e encerra 2026 acima do teto da meta",
+"link": "https://veja.abril.com.br/economia/previa-da-inflacao-sobe-067-em-dezembro-e-encerra-2026-acima-do-teto-da-meta/",
+"sub": "O número ficou acima do esperado pelo mercado, que estimava um IPCA-15 de 0,68% no período",
+"hora": "23/12 09:01",
+"p": 1798027293,
+"outros": [
+{
+"f": "Poder360",
+"t": "Prévia da inflação sobe 0,67% em dezembro; em 12 meses, vai a 5,08%",
+"l": "https://www.poder360.com.br/poder-economia/previa-da-inflacao-sobe-067-em-dezembro-em-12-meses-vai-a-508/"
+},
+{
+"f": "CNN Brasil",
+"t": "IPCA-15: \"Prévia da inflação\" tem alta de 0,67% em dezembro, aponta IBGE",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/ipca-15-previa-da-inflacao-dezembro-2026/"
+}
+]
+},
 {
 "id": 1734,
 "nota": 8,
