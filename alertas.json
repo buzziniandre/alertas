@@ -1,6 +1,23 @@
 {
-"atualizado": "23/12 16:40",
+"atualizado": "23/12 16:43",
 "alertas": [
+{
+"id": 1771,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Lula confirma Gleisi Hoffmann, Reginaldo Lopes e mais 8 nomes para governo",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/lula-confirma-gleisi-hoffmann-reginaldo-lopes-e-mais-oito-nomes-para-governo",
+"sub": "Definições incluem Gleisi no Desenvolvimento Social, Reginaldo Lopes na Secom e a permanência de Jorge Messias na AGU",
+"hora": "23/12 16:40",
+"p": 1798054822,
+"outros": [
+{
+"f": "G1",
+"t": "Lula nomeia Gleisi para ministério do Desenvolvimento e Assistência Social",
+"l": "https://g1.globo.com/politica/noticia/2026/12/23/lula-nomeia-gleisi-para-ministerio-do-desenvolvimento-e-assistencia-social.ghtml"
+}
+]
+},
 {
 "id": 1770,
 "nota": 8,
