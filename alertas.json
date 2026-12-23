@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 14:30",
+"atualizado": "23/12 14:33",
 "alertas": [
 {
 "id": 1762,
@@ -2178,33 +2178,6 @@
 "f": "CNN Brasil",
 "t": "Acordo por adiamento da reforma tributária segue válido até que novo julgamento seja marcado por Fachin",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/acordo-por-adiamento-da-reforma-tributaria-segue-valido-ate-que-novo-julgamento-seja-marcado-por-fachin/"
-}
-]
-},
-{
-"id": 1632,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Câmara aprova projeto que flexibiliza regras de distribuição de emendas parlamentares de bancada",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/21/camara-aprova-projeto-que-flexibiliza-regras-de-distribuicao-de-emendas-parlamentares-de-bancada.ghtml",
-"sub": "A Câmara dos Deputados aprovou nesta segunda-feira um projeto de lei complementar que flexibiliza as regras de distribuição das emendas parlamentares de bancada estadual. O texto permite que os congressistas destinem recursos de uma mesma emenda a diferentes municípios para financiar ações de assist",
-"hora": "21/12 14:24",
-"p": 1797873875,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Câmara aprova flexibilização na distribuição de emendas de bancada",
-"l": "https://www.metropoles.com/brasil/camara-aprova-flexibilizacao-na-distribuicao-de-emendas-de-bancada"
-},
-{
-"f": "CNN Brasil",
-"t": "Câmara aprova projeto que permite dividir emendas de bancada entre fundos municipais",
-"l": "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-que-permite-dividir-emendas-de-bancada-entre-fundos-municipais/"
-},
-{
-"f": "Valor",
-"t": "Câmara aprova flexibilizar distribuição de emendas de bancada",
-"l": "https://valor.globo.com/politica/noticia/2026/12/21/cmara-aprova-flexibilizar-distribuio-de-emendas-de-bancada.ghtml"
 }
 ]
 }
