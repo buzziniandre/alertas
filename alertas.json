@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 18:32",
+"atualizado": "23/12 18:38",
 "alertas": [
 {
 "id": 1784,
@@ -10,7 +10,18 @@
 "sub": "Projeto enviado com urgência pelo governadora Celina Leão institui empresa que assumirá ativos fraudulentos e depósitos judiciais mantidos com o Master",
 "hora": "23/12 18:27",
 "p": 1798061266,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "CLDF aprova, em 1º turno, criação de empresa prevista em acordo do BRB",
+"l": "https://www.metropoles.com/colunas/grande-angular/cldf-vota-projeto-empresa-publica-brb"
+},
+{
+"f": "CNN Brasil",
+"t": "Câmara Legislativa do DF aprova em 1° turno projeto que autoriza criação de estatal para socorrer o BRB",
+"l": "https://www.cnnbrasil.com.br/politica/camara-legislativa-do-df-aprova-projeto-que-autoriza-criacao-de-estatal-para-socorrer-o-brb/"
+}
+]
 },
 {
 "id": 1783,
@@ -2251,17 +2262,6 @@
 "l": "https://www.estadao.com.br/politica/coluna-do-estadao/lula-fortalece-mdb-no-quarto-mandato-e-aliados-historicos-ficam-fora-do-governo/"
 }
 ]
-},
-{
-"id": 1656,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "STF tem dois votos para adiar início da cobrança de novos tributos da Reforma Tributária",
-"link": "https://cbn.globo.com/politica/noticia/2026/12/21/stf-tem-dois-votos-para-adiar-inicio-da-cobranca-de-novos-tributos-da-reforma-tributaria.ghtml",
-"sub": "O Supremo Tribunal Federal (STF) já tem dois votos favoráveis à homologação do acordo que adia o início da cobrança dos novos tributos da Reforma Tributária. O ministro Luiz Fux acompanhou o voto do relator, Dias Toffoli, que homologou o acordo firmado entre o governo federal e entidades representat",
-"hora": "21/12 19:05",
-"p": 1797890727,
-"outros": []
 },
 {
 "id": 1658,
