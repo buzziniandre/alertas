@@ -1,5 +1,5 @@
 {
-"atualizado": "22/12 23:04",
+"atualizado": "22/12 23:49",
 "alertas": [
 {
 "id": 1723,
@@ -2202,33 +2202,6 @@
 "f": "Valor",
 "t": "Adiamento da reforma na contabilidade",
 "l": "https://valor.globo.com/legislacao/fio-da-meada/post/2026/12/adiamento-da-reforma-na-contabilidade.ghtml"
-}
-]
-},
-{
-"id": 1585,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Adiamento da reforma tributária pode custar até R$ 11,3 bi aos cofres do governo federal em 2027",
-"link": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-pode-custar-ate-r-113-bi-aos-cofres-do-governo-federal-em-2027/",
-"sub": "Estimativa oficial de impacto fiscal de até R$ 11,3 bilhões pelo adiamento da tributária mexe com a curva DI.",
-"hora": "20/12 23:30",
-"p": 1797820250,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Governo estima impacto de até R$ 11,3 bilhões ao adiar reforma tributária",
-"l": "https://www.metropoles.com/brasil/governo-estima-impacto-de-ate-r-113-bilhoes-ao-adiar-reforma-tributaria"
-},
-{
-"f": "CNN Brasil",
-"t": "Adiar reforma tributária pode ter impacto de até R$ 11,3 bi, segundo governo",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiar-reforma-tributaria-pode-ter-impacto-de-ate-r-113-bi-segundo-governo/"
-},
-{
-"f": "CNN Brasil",
-"t": "Abrafrigo alerta para risco de falências no setor frigorífico com reforma tributária",
-"l": "https://www.cnnbrasil.com.br/agro/abrafrigo-alerta-para-risco-de-falencias-no-setor-frigorifico-com-reforma-tributaria/"
 }
 ]
 }
