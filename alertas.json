@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 06:32",
+"atualizado": "24/12 06:34",
 "alertas": [
 {
 "id": 1808,
@@ -10,6 +10,17 @@
 "sub": "A definição dos últimos ministérios do novo governo Lula ainda esbarra em impasses nas pastas da Educação e do Meio Ambiente, além de entraves nas negociações para a acomodação de partidos do centrão.",
 "hora": "24/12 06:30",
 "p": 1798104600,
+"outros": []
+},
+{
+"id": 1809,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Lula deve anunciar equipe completa do governo nos próximos dias",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/24/lula-deve-anunciar-equipe-completa-do-governo-nos-proximos-dias.ghtml",
+"sub": "O presidente Lula deve anunciar nos próximos dias a equipe completa que vai fazer parte do governo. Nesta quarta-feira, Camilo Santana foi oficializado como ministro-chefe da Casa Civil. O nome dele vinha sendo especulado como o favorito desde o fim das eleições. O senador esteve à frente da coorden",
+"hora": "24/12 06:21",
+"p": 1798104083,
 "outros": []
 },
 {
