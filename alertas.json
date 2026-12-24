@@ -1,6 +1,17 @@
 {
-"atualizado": "24/12 07:32",
+"atualizado": "24/12 08:06",
 "alertas": [
+{
+"id": 1810,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Ministras devem assumir pastas da Igualdade Racial e da Pessoa Idosa com verba curta e emendas",
+"link": "https://www1.folha.uol.com.br/cotidiano/2026/12/ministras-devem-assumir-pastas-da-igualdade-racial-e-da-pessoa-idosa-com-verba-curta-e-emendas.shtml",
+"sub": "As futuras ministras Benedita da Silva (Direitos e Proteção à Pessoa Idosa) e Jack Rocha (Igualdade Racial) devem assumir pastas com orçamento apertado e dependente de emendas parlamentares. Leia mais (12/24/2026 - 08h00)",
+"hora": "24/12 08:00",
+"p": 1798110000,
+"outros": []
+},
 {
 "id": 1808,
 "nota": 7,
@@ -570,7 +581,13 @@
 "sub": "Governo de Minas solicita que o STF obrigue a União a fazer os abatimentos dos R$ 35, 86 bilhões para abater na dívida do estado",
 "hora": "23/12 16:51",
 "p": 1798055491,
-"outros": []
+"outros": [
+{
+"f": "CBN",
+"t": "Cleitinho anuncia liberação de quase R$ 19 bilhões do governo federal para Minas Gerais",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/24/cleitinho-anuncia-liberacao-de-quase-r-19-bilhoes-do-governo-federal-para-minas-gerais.ghtml"
+}
+]
 },
 {
 "id": 1771,
