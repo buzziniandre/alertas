@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 23:56",
+"atualizado": "24/12 02:09",
 "alertas": [
 {
 "id": 1802,
@@ -148,7 +148,13 @@
 "sub": "Alexandre Silveira recusa diretoria de Itaipu, mantendo indefinição sobre seu futuro na Esplanada do Lula 4.",
 "hora": "23/12 19:59",
 "p": 1798066783,
-"outros": []
+"outros": [
+{
+"f": "PlatôBR",
+"t": "Após dar Minas e Energia a Rui Costa, Lula não deve deixar Silveira na chuva",
+"l": "https://platobr.com.br/apos-dar-minas-e-energia-a-rui-costa-lula-nao-deve-deixar-silveira-na-chuva"
+}
+]
 },
 {
 "id": 1790,
@@ -296,6 +302,11 @@
 "f": "Valor",
 "t": "Câmara do DF aprova em 2º turno criação de estatal para assumir obrigações do BRB",
 "l": "https://valor.globo.com/financas/noticia/2026/12/23/cmara-do-df-aprova-em-2-turno-criao-de-estatal-para-assumir-obrigaes-do-brb.ghtml"
+},
+{
+"f": "PlatôBR",
+"t": "A carta na manga do PT para a Câmara do DF investigar o caso Master",
+"l": "https://platobr.com.br/a-carta-na-manga-do-pt-para-a-camara-do-df-investigar-o-caso-master"
 }
 ]
 },
@@ -2320,33 +2331,6 @@
 "hora": "22/12 05:00",
 "p": 1797926400,
 "outros": []
-},
-{
-"id": 1667,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Adiamento da Reforma Tributária pode custar quase um terço da folga do governo em relação ao centro da meta de 2027",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/22/adiamento-da-reforma-tributaria-pode-custar-quase-um-terco-da-folga-do-governo-em-relacao-ao-centro-da-meta-de-2027.ghtml",
-"sub": "O adiamento da reforma tributária para 1º de março pode consumir quase um terço da folga que o governo do presidente Luiz Inácio Lula da Silva tem em relação ao centro da meta fiscal de 2027. Apesar de estimar um impacto negativo de até R$ 11,3 bilhões nas contas públicas, a equipe econômica avalia",
-"hora": "22/12 02:00",
-"p": 1797915601,
-"outros": [
-{
-"f": "O Globo",
-"t": "Adiamento necessário",
-"l": "https://oglobo.globo.com/blogs/miriam-leitao/coluna/2026/12/adiamento-necessario.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Alívio, confusão e insegurança: como o adiamento da Reforma Tributária impacta as empresas",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/22/alivio-confusao-e-inseguranca-como-o-adiamento-da-reforma-tributaria-impacta-as-empresas.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Reforma tributária não é neutra e CBS vai arrecadar R$ 65 bilhões a mais, diz Bichara",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/reforma-tributaria-nao-e-neutra-e-cbs-vai-arrecadar-r-65-bilhoes-a-mais-diz-bichara/"
-}
-]
 }
 ]
 }
