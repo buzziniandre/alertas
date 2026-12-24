@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 08:57",
+"atualizado": "24/12 09:02",
 "alertas": [
 {
 "id": 1811,
@@ -13,7 +13,7 @@
 "outros": [
 {
 "f": "Folha",
-"t": "Veja o que muda com o novo salário mínimo de R$ 1.743 em 2027",
+"t": "Lula publica decreto com novo valor do salário mínimo, de R$ 1.743 em 2027; veja o que muda",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-com-o-novo-salario-minimo-de-r-1743-em-2027.shtml"
 }
 ]
@@ -2329,17 +2329,6 @@
 "sub": "Acordo prevê a criação de uma empresa, crédito de R$ 3 bilhões da CEF ao BRB e a transferência de ativos vinculados ao Banco Master",
 "hora": "22/12 09:31",
 "p": 1797942690,
-"outros": []
-},
-{
-"id": 1677,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Reforma: agro ganha tempo para tentar preservar créditos bilionários",
-"link": "https://veja.abril.com.br/economia/reforma-agro-ganha-tempo-para-tentar-preservar-creditos-bilionarios/",
-"sub": "Só as indústrias de soja e de laticínios têm um histórico de quase R$ 5 bilhões anuais em créditos tributários que deixarão de existir no formato atual",
-"hora": "22/12 09:00",
-"p": 1797940856,
 "outros": []
 }
 ]
