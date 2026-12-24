@@ -1,6 +1,17 @@
 {
-"atualizado": "24/12 08:06",
+"atualizado": "24/12 08:15",
 "alertas": [
+{
+"id": 1811,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Salário mínimo vai subir para R$ 1.743 a partir de 1º de janeiro de 2027",
+"link": "https://cbn.globo.com/economia/noticia/2026/12/24/salario-minimo-vai-subir-para-r-1743-a-partir-de-1o-de-janeiro-de-2027.ghtml",
+"sub": "O salário mínimo vai subir para R$ 1743 a partir de primeiro de janeiro de 2027. O decreto que fixa o novo valor foi assinado pelo presidente Lula no dia 23 de dezembro. O reajuste representa um aumento de R$ 122 em relação ao piso de 2026, que era de R$ 1.621, uma alta de 7,53 %. Com a mudança, o v",
+"hora": "24/12 08:06",
+"p": 1798110361,
+"outros": []
+},
 {
 "id": 1810,
 "nota": 7,
