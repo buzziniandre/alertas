@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 19:31",
+"atualizado": "24/12 19:55",
 "alertas": [
 {
 "id": 1826,
@@ -1933,28 +1933,6 @@
 "hora": "22/12 20:07",
 "p": 1797980862,
 "outros": []
-},
-{
-"id": 1719,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Petrobras descumpre política de preços e estende prazo de ajuste até junho de 2027",
-"link": "https://c-level.folha.uol.com.br/negocios/2026/12/petrobras-descumpre-politica-de-precos-e-estende-prazo-de-ajuste-ate-junho-de-2027.shtml",
-"sub": "A diretoria da Petrobras aprovou nesta terça-feira (22) uma extensão do prazo para cumprimento da política de preços dos combustíveis, prejudicada este ano pela escalada do preço do petróleo após o início da guerra no Irã . Leia mais (12/22/2026 - 19h49)",
-"hora": "22/12 19:49",
-"p": 1797979740,
-"outros": [
-{
-"f": "Poder360",
-"t": "Petrobras estende prazo de comparação de preços ao mercado internacional",
-"l": "https://www.poder360.com.br/poder-economia/petrobras-estende-prazo-de-comparacao-de-precos-ao-mercado-internacional/"
-},
-{
-"f": "Estadão",
-"t": "Petrobras estende prazo para avaliar defasagem de preços do diesel e da gasolina",
-"l": "https://www.estadao.com.br/economia/petrobras-estende-prazo-avaliar-defasagem-precos-diesel-gasolina/"
-}
-]
 },
 {
 "id": 1720,
