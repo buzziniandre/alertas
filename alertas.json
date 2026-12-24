@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 05:07",
+"atualizado": "24/12 05:09",
 "alertas": [
 {
 "id": 1806,
@@ -2340,17 +2340,6 @@
 "l": "https://www.cnnbrasil.com.br/politica/republicanos-insistira-em-pomini-para-ministerio-de-lula/"
 }
 ]
-},
-{
-"id": 1670,
-"nota": 7,
-"fonte": "Valor (impresso)",
-"titulo": "CBS e IBS no cálculo do ICMS podem gerar nova guerra fiscal",
-"link": "https://valor.globo.com/legislacao/noticia/2026/12/22/cbs-e-ibs-no-calculo-do-icms-podem-gerar-nova-guerra-fiscal.ghtml",
-"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "22/12 05:00",
-"p": 1797926400,
-"outros": []
 }
 ]
 }
