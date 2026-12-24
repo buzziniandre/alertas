@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 05:09",
+"atualizado": "24/12 05:34",
 "alertas": [
 {
 "id": 1806,
@@ -2323,23 +2323,6 @@
 "hora": "22/12 07:00",
 "p": 1797933600,
 "outros": []
-},
-{
-"id": 1671,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Insistência na indicação de Pomini para Portos escala crise no Republicanos",
-"link": "https://noticias.uol.com.br/colunas/marcela-mattos/2026/12/22/insistencia-na-indicacao-de-pomini-para-portos-escala-crise-no-republicanos.htm",
-"sub": "O presidente Lula e o presidente do Republicanos, deputado Marcos Pereira, se reuniram na manhã desta segunda-feira (21) em busca de tentar resolver o impasse em torno da indicação da legenda para comandar o Ministério de Portos e Aeroportos.",
-"hora": "22/12 05:30",
-"p": 1797928200,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Republicanos insistirá em Pomini para ministério de Lula",
-"l": "https://www.cnnbrasil.com.br/politica/republicanos-insistira-em-pomini-para-ministerio-de-lula/"
-}
-]
 }
 ]
 }
