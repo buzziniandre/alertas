@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 12:07",
+"atualizado": "24/12 12:19",
 "alertas": [
 {
 "id": 1817,
@@ -122,6 +122,16 @@
 "f": "UOL",
 "t": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
 "l": "https://tnonline.uol.com.br/noticias/cotidiano/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado-1184877"
+},
+{
+"f": "Poder360",
+"t": "Governo publica decreto que fixa o salário mínimo em R$ 1.743",
+"l": "https://www.poder360.com.br/poder-economia/governo-publica-decreto-que-fixa-o-salario-minimo-em-r-1-743/"
+},
+{
+"f": "SBT News",
+"t": "Governo publica decreto que fixa salário mínimo em R$ 1.743",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/governo-publica-decreto-que-fixa-salario-minimo-em-r-1-743"
 }
 ]
 },
@@ -2340,17 +2350,6 @@
 "l": "https://cbn.globo.com/politica/noticia/2026/12/22/rafael-fonteles-pt-lidera-lista-de-governadores-mais-bem-avaliados-do-brasil.ghtml"
 }
 ]
-},
-{
-"id": 1685,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Presidente do MDB confirma Isnaldo, Jader e Renan Filho como ministros no 4º mandato de Lula",
-"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/22/presidente-do-mdb-confirma-isnaldo-jader-e-renan-filho-como-ministros-no-4-mandato-de-lula.htm",
-"sub": "presidente do MDB, Baleia Rossi, confirmou que o partido terá três ministérios no quarto mandato do presidente Luiz Inácio Lula da Silva (PT). O deputado federal Isnaldo Bulhões (MDB-AL) assumirá a ...",
-"hora": "22/12 12:09",
-"p": 1797952140,
-"outros": []
 }
 ]
 }
