@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 13:55",
+"atualizado": "24/12 14:18",
 "alertas": [
 {
 "id": 1818,
@@ -214,6 +214,11 @@
 "f": "O Globo",
 "t": "Governo prorroga cobrança de imposto sobre exportação de petróleo por mais 60 dias",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/24/governo-prorroga-cobranca-de-imposto-sobre-exportacao-de-petroleo-por-mais-60-dias.ghtml"
+},
+{
+"f": "Valor",
+"t": "Governo formaliza prorrogação por 60 dias do imposto sobre exportação de petróleo",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/24/governo-formaliza-prorrogao-por-60-dias-do-imposto-sobre-exportao-de-petrleo.ghtml"
 }
 ]
 },
@@ -2249,28 +2254,6 @@
 "f": "UOL",
 "t": "Marcos Pereira nega convite de Lula com objetivo de apaziguar situação de Tarcísio | Mano Ferreira",
 "l": "https://mais.uol.com.br/v/17434844"
-}
-]
-},
-{
-"id": 1691,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Marcos Pereira, presidente do Republicanos, recusa convite para ser ministro de Lula",
-"link": "https://www.estadao.com.br/politica/marcos-pereira-presidente-do-republicanos-recusa-convite-para-ser-ministro-de-lula/",
-"sub": "Recusa de Marcos Pereira ao ministério consolida dificuldades na montagem da base política do governo.",
-"hora": "22/12 14:06",
-"p": 1797959195,
-"outros": [
-{
-"f": "UOL",
-"t": "Marcos Pereira nega convite de Lula com objetivo de apaziguar situação de Tarcísio | Mano Ferreira",
-"l": "https://mais.uol.com.br/v/17434781"
-},
-{
-"f": "Metrópoles",
-"t": "Líder do Republicanos nega convite de Lula para assumir ministério: \"Por respeito ao meu leitor\"",
-"l": "https://www.metropoles.com/brasil/lider-do-republicanos-marcos-pereira-diz-nao-a-ministerio-de-lula"
 }
 ]
 }
