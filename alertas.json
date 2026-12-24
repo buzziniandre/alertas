@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 17:15",
+"atualizado": "24/12 17:19",
 "alertas": [
 {
 "id": 1826,
@@ -2119,44 +2119,6 @@
 "sub": "futuro ministro da Fazenda, Luiz Carlos Trabuco, levará ao presidente Lula (PT) os nomes que deverão compor sua equipe a partir de janeiro. A expectativa é que os nomes dos principais auxiliares da ...",
 "hora": "22/12 17:26",
 "p": 1797971211,
-"outros": []
-},
-{
-"id": 1705,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Estado do Rio terminará ano com R$ 6 bilhões de superávit, diz Ricardo Couto",
-"link": "https://oglobo.globo.com/rio/noticia/2026/12/22/estado-do-rio-terminara-ano-com-r-6-bilhoes-de-superavit-diz-ricardo-couto.ghtml",
-"sub": "O governador em exercício Ricardo Couto anunciou que o Estado do Rio fechará o ano de 2026 com superávit de R$ 6 bilhões, ante uma previsão de R$ 19 bilhões de déficit. Além disso, o Palácio Guanabara firmou um acordo com a Petrobras para o pagamento de quase R$ 7 bilhões sobre valores de royalties",
-"hora": "22/12 17:13",
-"p": 1797970438,
-"outros": [
-{
-"f": "Valor",
-"t": "Acordo envolvendo Petrobras pode render R$ 7 bi ao Rio no início de 2027, diz Ricardo Couto",
-"l": "https://valor.globo.com/politica/noticia/2026/12/22/acordo-envolvendo-petrobras-pode-render-r-7-bi-ao-rio-no-incio-de-2027-diz-ricardo-couto.ghtml"
-},
-{
-"f": "Folha",
-"t": "Governador interino do RJ prevê superávit de R$ 6 bi neste ano e defende gestão sem 'amarras políticas'",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/governador-interino-do-rj-preve-superavit-de-r-6-bi-neste-ano-e-defende-gestao-sem-amarras-politicas.shtml"
-},
-{
-"f": "O Globo",
-"t": "Governo interino do Rio deixará R$ 7 bilhões em caixa",
-"l": "https://oglobo.globo.com/rio/noticia/2026/12/23/governo-interino-do-rio-deixara-r-7-bilhoes-em-caixa.ghtml"
-}
-]
-},
-{
-"id": 1704,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Trabuco levará nomes de George Santoro e Samuel Pessôa para Lula e pretende anunciar equipe nessa semana",
-"link": "https://oglobo.globo.com/economia/fabio-graner/noticia/2026/12/22/trabuco-vai-levar-nomes-de-george-santoro-e-samuel-pessoa-para-lula.ghtml",
-"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, finaliza a montagem de sua equipe econômica e pretende anunciar os principais nomes ainda nessa semana. Na lista a ser apresentada ao presidente Luiz Inácio Lula da Silva estão os nomes do atual ministro dos Transportes, George Santoro, para a funçã",
-"hora": "22/12 17:07",
-"p": 1797970052,
 "outros": []
 }
 ]
