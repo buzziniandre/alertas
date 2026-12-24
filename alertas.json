@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 23:07",
+"atualizado": "23/12 23:56",
 "alertas": [
 {
 "id": 1802,
@@ -59,6 +59,11 @@
 "f": "Valor",
 "t": "Aneel mantém bandeira verde e conta de luz segue sem cobrança adicional em janeiro",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/23/aneel-mantm-bandeira-verde-e-conta-de-luz-segue-sem-cobrana-adicional-em-janeiro.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Conta de luz: Aneel anuncia bandeira tarifária verde para janeiro",
+"l": "https://www.metropoles.com/brasil/conta-de-luz-aneel-anuncia-bandeira-tarifaria-verde-para-janeiro"
 }
 ]
 },
@@ -286,6 +291,11 @@
 "f": "PlatôBR",
 "t": "Após vitória na CLDF, Celina garante que o BRB permanecerá \"100% público\"",
 "l": "https://platobr.com.br/apos-vitoria-na-cldf-celina-garante-que-o-brb-permanecera-100-publico"
+},
+{
+"f": "Valor",
+"t": "Câmara do DF aprova em 2º turno criação de estatal para assumir obrigações do BRB",
+"l": "https://valor.globo.com/financas/noticia/2026/12/23/cmara-do-df-aprova-em-2-turno-criao-de-estatal-para-assumir-obrigaes-do-brb.ghtml"
 }
 ]
 },
@@ -2335,93 +2345,6 @@
 "f": "CNN Brasil",
 "t": "Reforma tributária não é neutra e CBS vai arrecadar R$ 65 bilhões a mais, diz Bichara",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/reforma-tributaria-nao-e-neutra-e-cbs-vai-arrecadar-r-65-bilhoes-a-mais-diz-bichara/"
-}
-]
-},
-{
-"id": 1666,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Mendonça suspende julgamento sobre ministros derrubarem decisões de colegas",
-"link": "https://www.metropoles.com/colunas/manoela-alcantara/mendonca-suspende-julgamento-sobre-ministros-derrubarem-decisoes-de-colegas",
-"sub": "Ministro pediu vista após Gilmar Mendes e Luiz Fux divergirem sobre proposta que restringe os poderes individuais dos integrantes do STF",
-"hora": "21/12 23:53",
-"p": 1797908006,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Mendonça suspende julgamento sobre \"guerra de liminares\" no STF após divergência de Fux",
-"l": "https://www.cnnbrasil.com.br/politica/fux-rebate-criticas-de-gilmar-e-vota-contra-proposta-que-impede-ministros-de-derrubar-decisoes-de-colegas/"
-},
-{
-"f": "SBT News",
-"t": "STF: Mendonça pede vista sobre proposta para limitar decisões individuais",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/stf-fux-rejeita-proposta-gilmar-limitar-decisoes-individuais"
-},
-{
-"f": "O Globo",
-"t": "Fux vota contra proposta de Gilmar sobre liminares, critica papel de decano e defende análise do plenário",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/22/fux-vota-contra-proposta-de-gilmar-sobre-liminares-critica-papel-de-decano-e-defende-analise-do-plenario.ghtml"
-},
-{
-"f": "UOL",
-"t": "Fux diverge de Gilmar no STF e critica proposta sobre decisões monocráticas",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/fux-diverge-de-gilmar-no-stf-e-critica-proposta-sobre-decisoes-monocraticas.ghtm"
-},
-{
-"f": "O Globo",
-"t": "Entenda o que propõe o voto de Gilmar Mandes para proibir ministros do STF de suspender decisões de colegas",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/22/entenda-o-que-propoe-o-voto-de-gilmar-mandes-para-proibir-ministros-do-stf-de-suspender-decisoes-de-colegas.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Os supremos se enfrentam",
-"l": "https://oglobo.globo.com/blogs/merval-pereira/coluna/2026/12/os-supremos-se-enfrentam.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Mendonça pede vista e suspende julgamento sobre “guerra de liminares”",
-"l": "https://www.poder360.com.br/poder-justica/mendonca-pede-vista-e-suspende-julgamento-sobre-guerra-de-liminares/"
-},
-{
-"f": "Valor",
-"t": "Gilmar e Fux divergem sobre poderes no Supremo",
-"l": "https://valor.globo.com/impresso/noticia/2026/12/22/gilmar-e-fux-divergem-sobre-poderes-no-supremo.ghtml"
-},
-{
-"f": "Estadão",
-"t": "Fux rejeita proposta de Gilmar para restringir decisões individuais no STF; Mendonça pede vista",
-"l": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/fux-rejeita-proposta-de-gilmar-para-restringir-decisoes-individuais-no-stf-mendonca-pede-vista/"
-},
-{
-"f": "Veja",
-"t": "André Mendonça pede vista e suspende julgamento sobre ‘guerra de decisões’ no STF",
-"l": "https://veja.abril.com.br/brasil/andre-mendonca-pede-vista-e-suspende-julgamento-sobre-guerra-de-decisoes-no-stf/"
-},
-{
-"f": "O Globo",
-"t": "STF suspende julgamento sobre restrições a decisões individuais após pedido de vista de Mendonça",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/22/stf-suspende-julgamento-sobre-restricoes-a-decisoes-individuais-apos-pedido-de-vista-de-mendonca.ghtml"
-},
-{
-"f": "CBN",
-"t": "Mendonça pede vista e suspende julgamento sobre decisões individuais no STF",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/22/mendonca-pede-vista-e-suspende-julgamento-sobre-decisoes-individuais-no-stf.ghtml"
-},
-{
-"f": "Veja",
-"t": "Fux diverge de Gilmar e empata julgamento da ‘guerra de decisões’",
-"l": "https://veja.abril.com.br/brasil/fux-vota-contra-proposta-de-gilmar-para-restringir-decisoes-individuais/"
-},
-{
-"f": "Valor",
-"t": "STF: Mendonça pede vista e suspende julgamento de proibir que ministros derrubem liminares de colegas",
-"l": "https://valor.globo.com/politica/noticia/2026/12/22/stf-mendona-pede-vista-e-suspende-julgamento-de-proibir-que-ministros-derrubem-liminares-de-colegas.ghtml"
-},
-{
-"f": "Veja",
-"t": "Fachin afirma que tomará ‘providências necessárias’ após vista em julgamento sobre decisões liminares",
-"l": "https://veja.abril.com.br/brasil/fachin-afirma-que-tomara-providencias-necessarias-apos-vista-em-julgamento-sobre-decisoes-liminares/"
 }
 ]
 }
