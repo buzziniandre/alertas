@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 13:21",
+"atualizado": "24/12 13:35",
 "alertas": [
 {
 "id": 1818,
@@ -2301,23 +2301,6 @@
 "hora": "22/12 13:42",
 "p": 1797957720,
 "outros": []
-},
-{
-"id": 1688,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Presidente do Republicanos diz 'não poder aceitar' convite de Lula para ministério",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/22/presidente-do-republicanos-diz-nao-poder-aceitar-convite-de-lula-para-ministerio.ghtml",
-"sub": "O presidente do Republicanos, Marcos Pereira, divulgou vídeo nesta terça-feira para dizer que recusou o convite do presidente Luiz Inácio Lula da Silva para ser ministro no novo governo.",
-"hora": "22/12 13:29",
-"p": 1797956975,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Sem mencionar Tarcísio, chefe do Republicanos nega pressão sobre ministério",
-"l": "https://www.metropoles.com/colunas/vinicius-passarelli/sem-mencionar-tarcisio-chefe-do-republicanos-nega-pressao-sobre-ministerio"
-}
-]
 }
 ]
 }
