@@ -1,6 +1,17 @@
 {
-"atualizado": "24/12 15:31",
+"atualizado": "24/12 15:38",
 "alertas": [
+{
+"id": 1821,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Quem é o chefe do Porto de Santos cotado para ser ministro de Lula",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/quem-e-o-chefe-do-porto-de-santos-cotado-para-ser-ministro-de-lula.ghtm",
+"sub": "O advogado Anderson Pomini, presidente do Porto de Santos, foi indicado pelo Republicanos para o Ministério de Portos e Aeroportos, e Lula deve convidá-lo para o cargo.",
+"hora": "24/12 15:34",
+"p": 1798137244,
+"outros": []
+},
 {
 "id": 1820,
 "nota": 7,
@@ -2202,28 +2213,6 @@
 "hora": "22/12 16:02",
 "p": 1797966120,
 "outros": []
-},
-{
-"id": 1695,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "PGR defende a liberação de bens de Anderson Pomini, cotado para o Ministério de Portos e Aeroportos",
-"link": "https://www.cnnbrasil.com.br/blogs/jenifer-ribeiro/politica/pgr-defende-a-liberacao-de-bens-de-anderson-pomini-cotado-para-o-ministerio-de-portos-e-aeroportos/",
-"sub": "PGR defende liberação de bens de Anderson Pomini, cotado para Portos e Aeroportos, destravando impasse ministerial.",
-"hora": "22/12 15:38",
-"p": 1797964687,
-"outros": [
-{
-"f": "Poder360",
-"t": "PGR diz que não há provas no caso INSS contra indicado a ministério",
-"l": "https://www.poder360.com.br/poder-justica/pgr-diz-que-nao-ha-provas-no-caso-inss-contra-indicado-a-ministerio/"
-},
-{
-"f": "Veja",
-"t": "Decisão da PGR abre caminho para nome do Republicanos cotado a ministro",
-"l": "https://veja.abril.com.br/brasil/decisao-da-pgr-abre-caminho-para-nome-do-republicanos-cotado-a-ministro/"
-}
-]
 }
 ]
 }
