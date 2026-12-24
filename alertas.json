@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 10:20",
+"atualizado": "24/12 10:24",
 "alertas": [
 {
 "id": 1813,
@@ -10,6 +10,17 @@
 "sub": "Fazenda detalha regras do Propag, avançando na renegociação de dívidas estaduais com impacto fiscal relevante.",
 "hora": "24/12 10:20",
 "p": 1798118413,
+"outros": []
+},
+{
+"id": 1814,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Lula pede retirada de 11 projetos de lei de tramitação ao Congresso Nacional",
+"link": "https://valor.globo.com/politica/noticia/2026/12/24/lula-pede-retirada-de-11-projetos-de-lei-de-tramitao-ao-congresso-nacional.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva solicitou ao Congresso Nacional a retirada de 11 projetos de lei de tramitação. A mensagem foi publicada em edição do Diário Oficial da União (DOU) publicada ontem à noite. Dentre os projetos estão o que estabelece medidas para o combate ao devedor contumaz e d",
+"hora": "24/12 10:19",
+"p": 1798118349,
 "outros": []
 },
 {
