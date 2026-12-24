@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 16:30",
+"atualizado": "24/12 16:46",
 "alertas": [
 {
 "id": 1825,
@@ -2152,23 +2152,6 @@
 "hora": "22/12 17:07",
 "p": 1797970052,
 "outros": []
-},
-{
-"id": 1701,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Trabuco deve anunciar equipe da Fazenda nesta semana, diz agência. Veja quem são os cotados",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/22/trabuco-deve-anunciar-equipe-da-fazenda-nesta-semana-diz-agencia-veja-quem-sao-os-cotados.ghtml",
-"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, deve anunciar nesta semana os integrantes de sua equipe econômica. Entre os nomes estão os economistas Samuel Pessôa e Felipe Salto, além do atual ministro dos Transportes, George Santoro. As indicações são aguardadas com expectativa pelo mercado fi",
-"hora": "22/12 16:34",
-"p": 1797968088,
-"outros": [
-{
-"f": "Folha",
-"t": "Podcast discute perfil da Esplanada de Lula 4 e demora para anunciar novos ministros",
-"l": "https://www1.folha.uol.com.br/podcasts/2026/12/podcast-discute-perfil-da-esplanada-de-lula-4-e-demora-para-anunciar-novos-ministros.shtml"
-}
-]
 },
 {
 "id": 1702,
