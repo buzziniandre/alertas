@@ -1,233 +1,201 @@
 {
  "periodo": [
-  "22/12 00:00",
-  "23/12 00:00"
+  "23/12 00:00",
+  "24/12 00:00"
  ],
  "ciclos": {
-  "total": 640,
+  "total": 635,
   "falhos": 0,
-  "maior_intervalo_sem_ciclo_bom_min": 4,
-  "duracao_media_s": 15
+  "maior_intervalo_sem_ciclo_bom_min": 6,
+  "duracao_media_s": 16
  },
  "eventos": [
   {
    "tipo": "fonte",
    "fonte": "Valor (impresso)",
-   "n": 141,
-   "de": "00:01",
-   "ate": "05:05",
-   "exemplo": "https://valor.globo.com/impresso/20261222/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261222/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+   "n": 137,
+   "de": "00:00",
+   "ate": "05:04",
+   "exemplo": "https://valor.globo.com/impresso/20261223/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261223/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   {
    "tipo": "fonte_vazia",
    "fonte": "Valor (impresso)",
-   "n": 141,
-   "de": "00:01",
-   "ate": "05:05",
+   "n": 137,
+   "de": "00:00",
+   "ate": "05:04",
    "exemplo": "https://valor.globo.com/impresso/{data}/"
   },
   {
    "tipo": "gemini",
    "fonte": "gemini-flash-lite-latest",
-   "n": 140,
-   "de": "00:01",
-   "ate": "23:58",
-   "exemplo": "The read operation timed out"
+   "n": 107,
+   "de": "00:02",
+   "ate": "23:53",
+   "exemplo": "HTTP 503"
   },
   {
    "tipo": "fonte",
    "fonte": "Veja",
-   "n": 129,
-   "de": "02:50",
-   "ate": "23:18",
+   "n": 101,
+   "de": "05:02",
+   "ate": "21:36",
    "exemplo": "https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   },
   {
    "tipo": "gemini",
    "fonte": "gemini-3.5-flash-lite",
-   "n": 106,
-   "de": "00:01",
-   "ate": "23:58",
-   "exemplo": "HTTP 429"
-  },
-  {
-   "tipo": "fonte_vazia",
-   "fonte": "UOL",
-   "n": 12,
-   "de": "00:23",
-   "ate": "20:27",
-   "exemplo": "https://rss.uol.com.br/feed/noticias.xml"
-  },
-  {
-   "tipo": "telegram",
-   "fonte": "getUpdates",
-   "n": 9,
-   "de": "22:14",
-   "ate": "22:14",
-   "exemplo": "Bad Gateway"
+   "n": 77,
+   "de": "00:02",
+   "ate": "23:53",
+   "exemplo": "HTTP 503"
   },
   {
    "tipo": "fonte",
    "fonte": "UOL",
-   "n": 8,
-   "de": "00:14",
-   "ate": "21:42",
+   "n": 11,
+   "de": "00:09",
+   "ate": "23:47",
    "exemplo": "https://rss.uol.com.br/feed/noticias.xml: The read operation timed out"
   },
   {
-   "tipo": "fonte",
-   "fonte": "Folha",
+   "tipo": "fonte_vazia",
+   "fonte": "UOL",
    "n": 4,
-   "de": "08:16",
-   "ate": "08:41",
-   "exemplo": "https://feeds.folha.uol.com.br/poder/rss091.xml: Server error '502 Bad Gateway' for url 'https://feeds.folha.uol.com.br/poder/rss091.xml'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+   "de": "08:36",
+   "ate": "17:35",
+   "exemplo": "https://rss.uol.com.br/feed/noticias.xml"
   },
   {
-   "tipo": "fonte",
-   "fonte": "CNN Brasil",
-   "n": 1,
-   "de": "11:07",
-   "ate": "11:07",
-   "exemplo": "https://www.cnnbrasil.com.br/ultimas-noticias/: Client error '403 Forbidden' for url 'https://www.cnnbrasil.com.br/ultimas-noticias/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+   "tipo": "gemini",
+   "fonte": "gemini-3.1-flash-lite",
+   "n": 2,
+   "de": "16:36",
+   "ate": "23:37",
+   "exemplo": "The read operation timed out"
   },
   {
-   "tipo": "fonte",
-   "fonte": "Metrópoles",
-   "n": 1,
-   "de": "18:54",
-   "ate": "18:54",
-   "exemplo": "https://www.metropoles.com/: Exceeded maximum allowed redirects."
+   "tipo": "gemini",
+   "fonte": "gemini-flash-latest",
+   "n": 2,
+   "de": "16:38",
+   "ate": "23:38",
+   "exemplo": "The read operation timed out"
   },
   {
-   "tipo": "fonte_vazia",
-   "fonte": "CNN Brasil",
-   "n": 1,
-   "de": "11:07",
-   "ate": "11:07",
-   "exemplo": "https://www.cnnbrasil.com.br/ultimas-noticias/"
-  },
-  {
-   "tipo": "fonte_vazia",
-   "fonte": "G1",
-   "n": 1,
-   "de": "00:21",
-   "ate": "00:21",
-   "exemplo": "https://g1.globo.com/rss/g1/politica/"
-  },
-  {
-   "tipo": "fonte_vazia",
-   "fonte": "Metrópoles",
-   "n": 1,
-   "de": "18:54",
-   "ate": "18:54",
-   "exemplo": "https://www.metropoles.com/"
+   "tipo": "gemini",
+   "fonte": "gemma-4-31b-it",
+   "n": 2,
+   "de": "16:38",
+   "ate": "23:38",
+   "exemplo": "HTTP 503"
   }
  ],
  "fontes_sem_noticia": [],
  "lidos_por_fonte": {
   "CBN": 38,
-  "CNN Brasil": 203,
-  "Estadão": 44,
-  "Folha": 187,
-  "G1": 32,
-  "Metrópoles": 295,
-  "O Globo": 263,
-  "PlatôBR": 7,
-  "Poder360": 109,
-  "SBT News": 55,
-  "UOL": 526,
-  "Valor": 244,
-  "Valor (impresso)": 16,
-  "Veja": 156
+  "CNN Brasil": 195,
+  "Estadão": 51,
+  "Folha": 202,
+  "G1": 44,
+  "Metrópoles": 310,
+  "O Globo": 260,
+  "PlatôBR": 8,
+  "Poder360": 73,
+  "SBT News": 65,
+  "UOL": 569,
+  "Valor": 153,
+  "Valor (impresso)": 39,
+  "Veja": 172
  },
  "gemini": {
-  "chamadas": 508,
-  "tokens_in": 3163482,
-  "tokens_out": 141057
+  "chamadas": 484,
+  "tokens_in": 3117317,
+  "tokens_out": 147467
  },
  "alertas": {
-  "total": 57,
-  "fatos_repetidos_sem_aviso": 17
+  "total": 81,
+  "fatos_repetidos_sem_aviso": 85
  },
  "atraso_alerta_min": {
-  "mediana": 4.152075457572937,
-  "p90": 9.959222880999247,
-  "max": 25.560304657618204,
+  "mediana": 2.4677831451098124,
+  "p90": 9.770305585861205,
+  "max": 20.15319632291794,
   "mais_lentos": [
    {
-    "min": 26,
+    "min": 20,
     "fonte": "Estadão",
-    "titulo": "Trabuco escolhe Samuel Pessôa para a Secretaria de Política Econômica da Fazenda"
+    "titulo": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz"
    },
    {
-    "min": 12,
-    "fonte": "UOL",
-    "titulo": "Café: adiamento de novos tributos dá fôlego temporário ao agronegócio, diz Cecafé"
+    "min": 15,
+    "fonte": "O Globo",
+    "titulo": "Carros importados devem ficar até 45% mais caros com nova regra que taxa montadoras que não produzem no país"
    },
    {
-    "min": 11,
-    "fonte": "CBN",
-    "titulo": "Dino pede destaque e leva julgamento sobre adiamento da Reforma Tributária ao plenário físico"
+    "min": 14,
+    "fonte": "O Globo",
+    "titulo": "Ativista e deputada federal Jack Rocha será ministra da Igualdade Racial"
    }
   ]
  },
  "atraso_coleta_min": {
   "CBN": {
-   "mediana": 6.8,
-   "p90": 13.0,
+   "mediana": 7.2,
+   "p90": 19.5,
    "n": 38
   },
   "Estadão": {
-   "mediana": 14.9,
-   "p90": 30.0,
-   "n": 44
+   "mediana": 10.2,
+   "p90": 22.6,
+   "n": 51
   },
   "Folha": {
-   "mediana": 4.6,
-   "p90": 7.0,
-   "n": 187
+   "mediana": 4.4,
+   "p90": 6.8,
+   "n": 201
   },
   "G1": {
    "mediana": 3.7,
-   "p90": 8.5,
-   "n": 32
+   "p90": 5.2,
+   "n": 43
   },
   "O Globo": {
-   "mediana": 9.0,
-   "p90": 12.6,
-   "n": 263
+   "mediana": 8.5,
+   "p90": 15.4,
+   "n": 260
   },
   "PlatôBR": {
-   "mediana": 1.1,
-   "p90": 1.4,
-   "n": 5
+   "mediana": 1.5,
+   "p90": 2.1,
+   "n": 7
   },
   "Poder360": {
-   "mediana": 1.6,
-   "p90": 2.9,
-   "n": 109
+   "mediana": 1.5,
+   "p90": 2.4,
+   "n": 73
   },
   "SBT News": {
-   "mediana": 2.3,
-   "p90": 4.3,
-   "n": 55
+   "mediana": 2.7,
+   "p90": 4.7,
+   "n": 65
   },
   "UOL": {
-   "mediana": 4.8,
-   "p90": 13.9,
-   "n": 526
+   "mediana": 4.2,
+   "p90": 10.9,
+   "n": 569
   },
   "Valor": {
-   "mediana": 5.9,
-   "p90": 9.1,
-   "n": 243
+   "mediana": 6.4,
+   "p90": 9.5,
+   "n": 153
   },
   "Veja": {
-   "mediana": 2.0,
-   "p90": 4.5,
-   "n": 156
+   "mediana": 2.3,
+   "p90": 4.7,
+   "n": 172
   }
  },
- "gerado": "2026-12-23 06:45",
- "texto": "Robô de notícias — saúde de 22/12 00:00 a 23/12 00:00\n\nCiclos: 640 (0 com problema); maior intervalo sem ciclo bom: 4 min; duração média 15 s.\nGemini: 508 chamadas, 3,163,482 tokens de entrada, 141,057 de saída.\nAlertas: 57; fatos repetidos por outros veículos (sem notificação): 17.\n\nERROS E FALHAS\n- fonte não respondeu — Valor (impresso): 141x (00:01–05:05). Ex.: https://valor.globo.com/impresso/20261222/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261222/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n- fonte respondeu sem notícias — Valor (impresso): 141x (00:01–05:05). Ex.: https://valor.globo.com/impresso/{data}/\n- Gemini recusou — gemini-flash-lite-latest: 140x (00:01–23:58). Ex.: The read operation timed out\n- fonte não respondeu — Veja: 129x (02:50–23:18). Ex.: https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- Gemini recusou — gemini-3.5-flash-lite: 106x (00:01–23:58). Ex.: HTTP 429\n- fonte respondeu sem notícias — UOL: 12x (00:23–20:27). Ex.: https://rss.uol.com.br/feed/noticias.xml\n- Telegram — getUpdates: 9x (22:14–22:14). Ex.: Bad Gateway\n- fonte não respondeu — UOL: 8x (00:14–21:42). Ex.: https://rss.uol.com.br/feed/noticias.xml: The read operation timed out\n- fonte não respondeu — Folha: 4x (08:16–08:41). Ex.: https://feeds.folha.uol.com.br/poder/rss091.xml: Server error '502 Bad Gateway' for url 'https://feeds.folha.uol.com.br/poder/rss091.xml'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502\n- fonte não respondeu — CNN Brasil: 1x (11:07–11:07). Ex.: https://www.cnnbrasil.com.br/ultimas-noticias/: Client error '403 Forbidden' for url 'https://www.cnnbrasil.com.br/ultimas-noticias/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- fonte não respondeu — Metrópoles: 1x (18:54–18:54). Ex.: https://www.metropoles.com/: Exceeded maximum allowed redirects.\n- fonte respondeu sem notícias — CNN Brasil: 1x (11:07–11:07). Ex.: https://www.cnnbrasil.com.br/ultimas-noticias/\n- fonte respondeu sem notícias — G1: 1x (00:21–00:21). Ex.: https://g1.globo.com/rss/g1/politica/\n- fonte respondeu sem notícias — Metrópoles: 1x (18:54–18:54). Ex.: https://www.metropoles.com/\n\nATRASO (minutos)\nDo horário de publicação ao alerta: mediana 4, 90% até 10, máximo 26.\n  · 26 min — Estadão: Trabuco escolhe Samuel Pessôa para a Secretaria de Política Econômica da Fazenda\n  · 12 min — UOL: Café: adiamento de novos tributos dá fôlego temporário ao agronegócio, diz Cecafé\n  · 11 min — CBN: Dino pede destaque e leva julgamento sobre adiamento da Reforma Tributária ao plenário físico\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 6.8 / 13.0 (n=38)\n  · Estadão: 14.9 / 30.0 (n=44)\n  · Folha: 4.6 / 7.0 (n=187)\n  · G1: 3.7 / 8.5 (n=32)\n  · O Globo: 9.0 / 12.6 (n=263)\n  · PlatôBR: 1.1 / 1.4 (n=5)\n  · Poder360: 1.6 / 2.9 (n=109)\n  · SBT News: 2.3 / 4.3 (n=55)\n  · UOL: 4.8 / 13.9 (n=526)\n  · Valor: 5.9 / 9.1 (n=243)\n  · Veja: 2.0 / 4.5 (n=156)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
+ "gerado": "2026-12-24 06:46",
+ "texto": "Robô de notícias — saúde de 23/12 00:00 a 24/12 00:00\n\nCiclos: 635 (0 com problema); maior intervalo sem ciclo bom: 6 min; duração média 16 s.\nGemini: 484 chamadas, 3,117,317 tokens de entrada, 147,467 de saída.\nAlertas: 81; fatos repetidos por outros veículos (sem notificação): 85.\n\nERROS E FALHAS\n- fonte não respondeu — Valor (impresso): 137x (00:00–05:04). Ex.: https://valor.globo.com/impresso/20261223/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261223/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n- fonte respondeu sem notícias — Valor (impresso): 137x (00:00–05:04). Ex.: https://valor.globo.com/impresso/{data}/\n- Gemini recusou — gemini-flash-lite-latest: 107x (00:02–23:53). Ex.: HTTP 503\n- fonte não respondeu — Veja: 101x (05:02–21:36). Ex.: https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- Gemini recusou — gemini-3.5-flash-lite: 77x (00:02–23:53). Ex.: HTTP 503\n- fonte não respondeu — UOL: 11x (00:09–23:47). Ex.: https://rss.uol.com.br/feed/noticias.xml: The read operation timed out\n- fonte respondeu sem notícias — UOL: 4x (08:36–17:35). Ex.: https://rss.uol.com.br/feed/noticias.xml\n- Gemini recusou — gemini-3.1-flash-lite: 2x (16:36–23:37). Ex.: The read operation timed out\n- Gemini recusou — gemini-flash-latest: 2x (16:38–23:38). Ex.: The read operation timed out\n- Gemini recusou — gemma-4-31b-it: 2x (16:38–23:38). Ex.: HTTP 503\n\nATRASO (minutos)\nDo horário de publicação ao alerta: mediana 2, 90% até 10, máximo 20.\n  · 20 min — Estadão: Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz\n  · 15 min — O Globo: Carros importados devem ficar até 45% mais caros com nova regra que taxa montadoras que não produzem no país\n  · 14 min — O Globo: Ativista e deputada federal Jack Rocha será ministra da Igualdade Racial\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 7.2 / 19.5 (n=38)\n  · Estadão: 10.2 / 22.6 (n=51)\n  · Folha: 4.4 / 6.8 (n=201)\n  · G1: 3.7 / 5.2 (n=43)\n  · O Globo: 8.5 / 15.4 (n=260)\n  · PlatôBR: 1.5 / 2.1 (n=7)\n  · Poder360: 1.5 / 2.4 (n=73)\n  · SBT News: 2.7 / 4.7 (n=65)\n  · UOL: 4.2 / 10.9 (n=569)\n  · Valor: 6.4 / 9.5 (n=153)\n  · Veja: 2.3 / 4.7 (n=172)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
 }
