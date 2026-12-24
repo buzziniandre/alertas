@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 12:19",
+"atualizado": "24/12 12:36",
 "alertas": [
 {
 "id": 1817,
@@ -193,6 +193,11 @@
 "f": "Folha",
 "t": "Governo oficializa cobrança de imposto sobre exportação de petróleo por mais 60 dias",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/governo-oficializa-cobranca-de-imposto-sobre-exportacao-de-petroleo-por-mais-60-dias.shtml"
+},
+{
+"f": "O Globo",
+"t": "Governo prorroga cobrança de imposto sobre exportação de petróleo por mais 60 dias",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/24/governo-prorroga-cobranca-de-imposto-sobre-exportacao-de-petroleo-por-mais-60-dias.ghtml"
 }
 ]
 },
@@ -561,6 +566,11 @@
 "f": "Poder360",
 "t": "Câmara do Distrito Federal aprova criação de estatal para socorrer BRB",
 "l": "https://www.poder360.com.br/poder-economia/camara-do-distrito-federal-aprova-criacao-de-estatal-para-socorrer-brb/"
+},
+{
+"f": "Folha",
+"t": "Celina diz que BRB vai encolher R$ 20 bi após operação para salvar banco de rombo do Master",
+"l": "https://c-level.folha.uol.com.br/financas/2026/12/celina-diz-que-brb-vai-encolher-r-20-bi-apos-operacao-para-salvar-banco-de-rombo-do-master.shtml"
 }
 ]
 },
@@ -2321,33 +2331,6 @@
 "f": "CBN",
 "t": "Presidente do Republicanos, Marcos Pereira recusa convite de Lula para assumir ministério",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/22/presidente-do-republicanos-marcos-pereira-recusa-convite-de-lula-para-assumir-ministerio.ghtml"
-}
-]
-},
-{
-"id": 1686,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Quaest: Fonteles (PI) tem melhor avaliação e Roberto Cidade (AM) a menor aprovação do País",
-"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/22/quaest-fonteles-pi-tem-melhor-avaliacao-e-roberto-cidade-am-a-menor-aprovacao-do-pais.htm",
-"sub": "O governador reeleito do Piauí Rafael Fonteles (PT), cotado para comandar o Ministério da Educação no governo Lula 4, é o primeiro colocado no ranking nacional de avaliação das administrações estaduais divulgado pela Quaest nesta terça-feira, 22. Fonteles aparece com 77% de aprovação e 9% de desapro",
-"hora": "22/12 12:29",
-"p": 1797953340,
-"outros": [
-{
-"f": "UOL",
-"t": "Quaest: Fonteles lidera aprovação entre governadores; Tarcísio fica em 6° lugar",
-"l": "https://mais.uol.com.br/v/17434488"
-},
-{
-"f": "UOL",
-"t": "Pesquisa Quaest mostra abismo de 46 pontos na aprovação de governadores",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/pesquisa-mostra-abismo-de-46-pontos-na-aprovacao-de-governadores.ghtm"
-},
-{
-"f": "CBN",
-"t": "Rafael Fonteles (PT) lidera lista de governadores mais bem avaliados do Brasil",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/22/rafael-fonteles-pt-lidera-lista-de-governadores-mais-bem-avaliados-do-brasil.ghtml"
 }
 ]
 }
