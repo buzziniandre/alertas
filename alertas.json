@@ -1,6 +1,17 @@
 {
-"atualizado": "24/12 09:37",
+"atualizado": "24/12 10:20",
 "alertas": [
+{
+"id": 1813,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Fazenda publica portaria que detalha regras de funcionamento do Propag",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fazenda-publica-portaria-que-detalha-regras-de-funcionamento-do-propag/",
+"sub": "Fazenda detalha regras do Propag, avançando na renegociação de dívidas estaduais com impacto fiscal relevante.",
+"hora": "24/12 10:20",
+"p": 1798118413,
+"outros": []
+},
 {
 "id": 1812,
 "nota": 7,
@@ -26,6 +37,16 @@
 "f": "Folha",
 "t": "Lula publica decreto com novo valor do salário mínimo, de R$ 1.743 em 2027; veja o que muda",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-com-o-novo-salario-minimo-de-r-1743-em-2027.shtml"
+},
+{
+"f": "Metrópoles",
+"t": "Governo Lula publica decreto com novo salário mínimo de R$ 1.743 em 2027",
+"l": "https://www.metropoles.com/brasil/governo-lula-publica-decreto-com-novo-salario-minimo-de-r-1-743-em-2027"
+},
+{
+"f": "Valor",
+"t": "Lula assina decreto que fixa novo salário mínimo; veja valor",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/24/lula-assina-decreto-que-fixa-novo-salario-minimo-veja-valor.ghtml"
 }
 ]
 },
@@ -110,7 +131,13 @@
 "sub": "A Receita Federal e o CGIBS (Comitê Gestor do IBS) confirmaram nesta quarta-feira (23) que a cobrança dos novos tributos da reforma tributária do consumo começará em 1º de março de 2027, e não mais em 1º de janeiro. Leia mais (12/23/2026 - 23h00)",
 "hora": "23/12 23:00",
 "p": 1798077600,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Reforma tributária tem 96 tópicos pendentes de regulamentação, diz levantamento",
+"l": "https://valor.globo.com/legislacao/noticia/2026/12/24/reforma-tributaria-tem-96-topicos-pendentes-de-regulamentacao-diz-levantamento.ghtml"
+}
+]
 },
 {
 "id": 1803,
@@ -143,7 +170,13 @@
 "sub": "Jack Rocha assume Igualdade Racial no Lula 4, confirmando nova etapa da montagem ministerial.",
 "hora": "23/12 22:22",
 "p": 1798075321,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Escolhida por Lula para comandar o Ministério da Igualdade Racial, Jack Rocha promete fortalecer ações afirmativas",
+"l": "https://oglobo.globo.com/blogs/sonar-a-escuta-das-redes/post/2026/12/escolhida-por-lula-para-comandar-o-ministerio-da-igualdade-racial-jack-rocha-promete-fortalecer-acoes-afirmativas.ghtml"
+}
+]
 },
 {
 "id": 1801,
@@ -427,6 +460,11 @@
 "f": "Metrópoles",
 "t": "Liquidação do BRB custaria R$ 60 bilhões ao FGC, diz deputado do PT",
 "l": "https://www.metropoles.com/colunas/grande-angular/liquidacao-do-brb-custaria-r-60-bilhoes-ao-fgc-diz-deputado-do-pt"
+},
+{
+"f": "Poder360",
+"t": "Câmara do Distrito Federal aprova criação de estatal para socorrer BRB",
+"l": "https://www.poder360.com.br/poder-economia/camara-do-distrito-federal-aprova-criacao-de-estatal-para-socorrer-brb/"
 }
 ]
 },
