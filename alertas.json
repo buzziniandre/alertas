@@ -1,6 +1,17 @@
 {
-"atualizado": "24/12 04:40",
+"atualizado": "24/12 04:47",
 "alertas": [
+{
+"id": 1806,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Governo oficializa prorrogação de imposto sobre exportação de petróleo",
+"link": "https://www.poder360.com.br/poder-governo/governo-oficializa-prorrogacao-de-imposto-sobre-exportacao-de-petroleo/",
+"sub": "Cobrança foi estendida por 2 meses; tributo foi criado para conter efeitos da alta do petróleo com a guerra no Irã",
+"hora": "24/12 04:46",
+"p": 1798098362,
+"outros": []
+},
 {
 "id": 1805,
 "nota": 7,
