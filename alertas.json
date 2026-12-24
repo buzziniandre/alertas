@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 11:11",
+"atualizado": "24/12 11:18",
 "alertas": [
 {
 "id": 1817,
@@ -112,6 +112,11 @@
 "f": "CNN Brasil",
 "t": "Governo publica decreto e novo salário mínimo passará a valer a partir de 1º de janeiro de 2027",
 "l": "https://www.cnnbrasil.com.br/economia/governo-publica-decreto-e-novo-salario-minimo-passara-a-valer-a-partir-de-1o-de-janeiro-de-2027/"
+},
+{
+"f": "UOL",
+"t": "Lula publica decreto do salário mínimo para 2027 com dois valores por hora; entenda",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/salario-minimo-tera-dois-valores-por-hora-em-2027-veja-quais.ghtm"
 }
 ]
 },
@@ -2356,48 +2361,6 @@
 "f": "O Globo",
 "t": "Reforma Tributária: adiamento autorizado pelo STF levanta debate sobre o papel dos Poderes. Entenda",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/22/reforma-tributaria-adiamento-autorizado-pelo-stf-levanta-debate-sobre-o-papel-dos-poderes-entenda.ghtml"
-}
-]
-},
-{
-"id": 1681,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "Ministro José Guimarães anuncia que deixará o governo Lula",
-"link": "https://cbn.globo.com/politica/noticia/2026/12/22/ministro-jose-guimaraes-anuncia-que-deixara-o-governo-lula.ghtml",
-"sub": "O ministro da Secretaria de Relações Institucionais, José Guimarães, anunciou que vai deixar o governo Lula. Responsável pela articulação política com o Congresso, ele aproveitou o anúncio para mandar um recado ao futuro titular da pasta e aos partidos que devem integrar a base governista. Segundo G",
-"hora": "22/12 11:14",
-"p": 1797948844,
-"outros": [
-{
-"f": "O Globo",
-"t": "Governo de frente ampla exige ‘lealdade e fidelidade’, diz ministro da articulação política",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/22/governo-de-frente-ampla-exige-lealdade-e-fidelidade-diz-ministro-da-articulacao-politica.ghtml"
-},
-{
-"f": "UOL",
-"t": "Guimarães diz que deixa ministério por motivo de saúde; pasta irá para MDB",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/guimaraes-diz-que-deixa-ministerio-por-motivo-de-saude-pasta-ira-para-mdb.htm"
-},
-{
-"f": "Folha",
-"t": "'Quem for para o governo é para ser 100% governo', diz ministro após Lula tirar articulação política do PT",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/quem-for-para-o-governo-e-para-ser-100-governo-diz-ministro-apos-lula-tirar-articulacao-politica-do-pt.shtml"
-},
-{
-"f": "Valor",
-"t": "Guimarães se despede da SRI e diz que Lula 4 deverá exigir lealdade dos partidos",
-"l": "https://valor.globo.com/politica/noticia/2026/12/22/guimaraes-deixa-relacoes-institucionais-e-diz-que-vai-servir-seu-estado-em-gestao-petista-no-ceara.ghtml"
-},
-{
-"f": "Veja",
-"t": "José Guimarães confirma saída do governo Lula e cita problema de saúde",
-"l": "https://veja.abril.com.br/politica/jose-guimaraes-confirma-saida-do-governo-lula-e-cita-problema-de-saude/"
-},
-{
-"f": "Estadão",
-"t": "Guimarães cobra ‘fidelidade e lealdade’ do Centrão após deixar articulação política no Lula 4",
-"l": "https://www.estadao.com.br/politica/guimaraes-cobra-fidelidade-e-lealdade-do-centrao-apos-deixar-articulacao-politica-no-lula-4/"
 }
 ]
 }
