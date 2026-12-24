@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 16:10",
+"atualizado": "24/12 16:12",
 "alertas": [
 {
 "id": 1823,
@@ -2194,23 +2194,6 @@
 "f": "Valor",
 "t": "Análise: Confirmação de Samuel Pessôa será teste da autonomia de Trabuco",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/23/analise-confirmacao-de-samuel-pessoa-sera-teste-da-autonomia-de-trabuco.ghtml"
-}
-]
-},
-{
-"id": 1698,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Ativos locais apresentam melhora com atenção à equipe de Trabuco",
-"link": "https://valor.globo.com/financas/noticia/2026/12/22/ativos-locais-apresentam-melhora-com-atencao-a-equipe-de-trabuco.ghtml",
-"sub": "Os ativos domésticos apresentaram melhora na tarde desta terça-feira, em meio a relatos que circulam nas mesas de negociação de que o futuro ministro da Fazenda, Luiz Carlos Trabuco, já teria escolhido sua equipe. Segundo esses rumores, Samuel Pessôa deve assumir a Secretaria de Política Econômica,",
-"hora": "22/12 16:07",
-"p": 1797966426,
-"outros": [
-{
-"f": "Valor",
-"t": "Ibovespa encerra longe das mínimas, com possível formação da equipe econômica de Lula",
-"l": "https://valor.globo.com/financas/noticia/2026/12/22/ibovespa-recua-mas-reduz-perdas-com-possivel-indicacao-de-samuel-pessoa-a-fazenda.ghtml"
 }
 ]
 }
