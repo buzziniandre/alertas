@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 21:02",
+"atualizado": "23/12 21:11",
 "alertas": [
+{
+"id": 1798,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "CMN regulamenta medida que beneficia BB, Bradesco e outros bancos com créditos tributários gerados por inadimplência",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/23/cmn-regulamenta-medida-que-beneficia-bb-bradesco-e-outros-bancos-com-creditos-tributarios-gerados-por-inadimplencia.ghtml",
+"sub": "O Conselho Monetário Nacional (CMN) aprovou, nesta quarta-feira, uma resolução que regulamenta autorização para que os bancos possam abater no imposto a pagar calote com empréstimos. A medida foi incluída no pacote de ajuste fiscal do governo, aprovado pelo Congresso em novembro. Embora beneficie os",
+"hora": "23/12 21:04",
+"p": 1798070643,
+"outros": []
+},
 {
 "id": 1797,
 "nota": 7,
@@ -177,6 +188,11 @@
 "f": "UOL",
 "t": "Câmara do DF aprova criação de estatal para assumir as obrigações do BRB",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/23/camara-do-df-aprova-estatal-para-assumir-obrigacoes-do-brb.ghtm"
+},
+{
+"f": "CBN",
+"t": "Câmara Legislativa do DF aprova criação de empresa pública para assumir dívidas do BRB",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/23/camara-legislativa-do-df-aprova-criacao-de-empresa-publica-para-assumir-dividas-do-brb.ghtml"
 }
 ]
 },
@@ -222,7 +238,13 @@
 "sub": "Ex-presidente do PT substituirá Wellington Dias no Desenvolvimento e Assistência Social, Família e Combate à Fome",
 "hora": "23/12 17:49",
 "p": 1798058992,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Lula anuncia a deputada Gleisi Hoffmann no ministério responsável pelo Bolsa Família",
+"l": "https://tnonline.uol.com.br/noticias/parana/lula-anuncia-a-deputada-gleisi-hoffmann-no-ministerio-responsavel-pelo-bolsa-familia-1184806"
+}
+]
 },
 {
 "id": 1780,
@@ -439,6 +461,11 @@
 "f": "Metrópoles",
 "t": "Com Camilo, Boulos e Gleisi, Lula tem 18 ministros anunciados para o quarto mandato",
 "l": "https://www.metropoles.com/brasil/com-boulos-camilo-e-gleisi-lula-anuncia-10-ministros-do-quarto-mandato"
+},
+{
+"f": "CNN Brasil",
+"t": "Lula já anunciou 18 nomes para Esplanada dos Ministérios no próximo ano; veja quem são",
+"l": "https://www.cnnbrasil.com.br/politica/lula-anuncia-nomes-para-esplanada-dos-ministerios-em-2027-veja-quem-sao/"
 }
 ]
 },
