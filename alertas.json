@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 10:35",
+"atualizado": "24/12 10:55",
 "alertas": [
 {
 "id": 1816,
@@ -21,7 +21,13 @@
 "sub": "Cleitinho anunciou novidades nas negociações com o Governo Federal referentes à utilização de créditos que o estado tem a receber da União",
 "hora": "24/12 10:31",
 "p": 1798119101,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Cleitinho e AGU anunciam acordo de R$ 19 bi para aliviar dívida de MG",
+"l": "https://www.poder360.com.br/poder-brasil/cleitinho-e-agu-anunciam-acordo-de-r-19-bi-para-aliviar-divida-de-mg/"
+}
+]
 },
 {
 "id": 1813,
@@ -80,6 +86,16 @@
 "f": "Valor",
 "t": "Lula assina decreto que fixa novo salário mínimo; veja valor",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/24/lula-assina-decreto-que-fixa-novo-salario-minimo-veja-valor.ghtml"
+},
+{
+"f": "Estadão",
+"t": "Salário mínimo vai subir para R$ 1.743 a partir de 1º de janeiro de 2027",
+"l": "https://www.estadao.com.br/economia/salario-minimo-vai-subir-para-r-1743-a-partir-de-1-de-janeiro-de-2027/"
+},
+{
+"f": "UOL",
+"t": "Salário mínimo de 2027 sobe para R$1.743; veja histórico de todos valores",
+"l": "https://brasilescola.uol.com.br/noticias/salario-minimo-de-2027-sera-de-r1743-relembre-os-valores-desde-a-criacao-do-real/3133637.html"
 }
 ]
 },
@@ -2379,33 +2395,6 @@
 "hora": "22/12 11:08",
 "p": 1797948495,
 "outros": []
-},
-{
-"id": 1679,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Celina Leão envia à CLDF projeto para executar acordo entre União e BRB",
-"link": "https://www.cnnbrasil.com.br/politica/celina-leao-envia-a-cldf-projeto-que-trata-do-acordo-entre-uniao-e-brb/",
-"sub": "Governo do DF envia projeto para viabilizar acordo de socorro do BRB, avançando nas tratativas de impacto fiscal indireto.",
-"hora": "22/12 10:53",
-"p": 1797947639,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "CLDF votará projeto de acordo sobre BRB em sessão híbrida nesta 4ª",
-"l": "https://www.metropoles.com/colunas/grande-angular/cldf-votara-projeto-de-acordo-sobre-brb-em-sessao-hibrida-nesta-4a"
-},
-{
-"f": "Metrópoles",
-"t": "Líder do PT estima custo anual de R$ 3 bilhões do GDF no acordo sobre BRB",
-"l": "https://www.metropoles.com/colunas/grande-angular/lider-do-pt-estima-custo-anual-de-r-3-bilhoes-do-gdf-no-acordo-sobre-brb"
-},
-{
-"f": "UOL",
-"t": "Governadora do DF envia à Câmara projeto de urgência para socorrer o BRB",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/22/governadora-do-df-envia-a-camara-projeto-de-urgencia-para-socorrer-o-brb.ghtm"
-}
-]
 }
 ]
 }
