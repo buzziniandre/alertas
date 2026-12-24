@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 04:47",
+"atualizado": "24/12 05:07",
 "alertas": [
 {
 "id": 1806,
@@ -2340,28 +2340,6 @@
 "l": "https://www.cnnbrasil.com.br/politica/republicanos-insistira-em-pomini-para-ministerio-de-lula/"
 }
 ]
-},
-{
-"id": 1669,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Adiamento da CBS vai a sessão presencial no plenário do STF",
-"link": "https://valor.globo.com/impresso/noticia/2026/12/22/adiamento-da-cbs-vai-a-sessao-presencial-no-plenario-do-stf.ghtml",
-"sub": "O ministro Flávio Dino, do STF, pediu destaque no julgamento virtual que decidiria sobre o acordo entre União e entidades empresariais para adiar a cobrança da Contribuição sobre Bens e Serviços (CBS) para 1º de março. Com isso, o caso será retomado do zero, em sessão presencial, em data a ser defin",
-"hora": "22/12 05:00",
-"p": 1797926401,
-"outros": []
-},
-{
-"id": 1668,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Liminares derrubam medida do pacote de ajuste fiscal",
-"link": "https://valor.globo.com/legislacao/noticia/2026/12/22/liminares-derrubam-medida-do-pacote-de-ajuste-fiscal.ghtml",
-"sub": "Um tema do novo ajuste fiscal do governo, que prevê corte linear de benefícios fiscais e limita compensações tributárias, já começa a ser judicializado pelas empresas. Ao menos 18 delas conseguiram derrubar itens da nova lei, como o aumento de 20% sobre o lucro presumido - regime de apuração do Impo",
-"hora": "22/12 05:00",
-"p": 1797926400,
-"outros": []
 },
 {
 "id": 1670,
