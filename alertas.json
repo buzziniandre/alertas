@@ -1,6 +1,17 @@
 {
-"atualizado": "24/12 20:09",
+"atualizado": "24/12 20:57",
 "alertas": [
+{
+"id": 1827,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "FGTS terá R$ 144,5 bilhões para moradia em 2027; veja regras",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/fgts-tera-r-1445-bilhoes-para-moradia-em-2027-veja-regras.ghtm",
+"sub": "O Ministério das Cidades oficializou em R$ 144,5 bilhões os recursos do FGTS (Fundo de Garantia do Tempo de Serviço) para programas habitacionais em 2027.",
+"hora": "24/12 20:55",
+"p": 1798156540,
+"outros": []
+},
 {
 "id": 1826,
 "nota": 7,
