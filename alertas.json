@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 13:49",
+"atualizado": "24/12 13:55",
 "alertas": [
 {
 "id": 1818,
@@ -643,6 +643,11 @@
 "f": "UOL",
 "t": "Lula anuncia a deputada Gleisi Hoffmann no ministério responsável pelo Bolsa Família",
 "l": "https://tnonline.uol.com.br/noticias/parana/lula-anuncia-a-deputada-gleisi-hoffmann-no-ministerio-responsavel-pelo-bolsa-familia-1184806"
+},
+{
+"f": "CNN Brasil",
+"t": "Escolhida para o MDS, Gleisi Hoffmann diz que vai buscar \"um país sem miséria\"",
+"l": "https://www.cnnbrasil.com.br/politica/escolhida-para-o-mds-gleisi-hoffmann-diz-que-vai-buscar-um-pais-sem-miseria/"
 }
 ]
 },
@@ -2268,17 +2273,6 @@
 "l": "https://www.metropoles.com/brasil/lider-do-republicanos-marcos-pereira-diz-nao-a-ministerio-de-lula"
 }
 ]
-},
-{
-"id": 1690,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Café: adiamento de novos tributos dá fôlego temporário ao agronegócio, diz Cecafé",
-"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/22/cafe-adiamento-de-novos-tributos-da-folego-temporario-ao-agronegocio-diz-cecafe.htm",
-"sub": "ão Paulo, 22 - O acordo homologado pelo Supremo Tribunal Federal (STF) que adia de 1º de janeiro para 1º de março de 2027 a cobrança da CBS, do IBS e do Imposto Seletivo traz um alívio importante e d...",
-"hora": "22/12 13:42",
-"p": 1797957720,
-"outros": []
 }
 ]
 }
