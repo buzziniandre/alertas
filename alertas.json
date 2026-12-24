@@ -1,5 +1,5 @@
 {
-"atualizado": "23/12 22:22",
+"atualizado": "23/12 22:40",
 "alertas": [
 {
 "id": 1800,
@@ -10,6 +10,17 @@
 "sub": "Jack Rocha assume Igualdade Racial no Lula 4, confirmando nova etapa da montagem ministerial.",
 "hora": "23/12 22:22",
 "p": 1798075321,
+"outros": []
+},
+{
+"id": 1801,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz",
+"link": "https://www.estadao.com.br/economia/aneel-janeiro-bandeira-tarifaria-verde-sem-custo-extra-conta-luz/",
+"sub": "Anúncio de bandeira verde em janeiro reduz pressões inflacionárias de curto prazo com impacto indireto em juros.",
+"hora": "23/12 22:20",
+"p": 1798075201,
 "outros": []
 },
 {
