@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 14:18",
+"atualizado": "24/12 14:33",
 "alertas": [
 {
 "id": 1818,
@@ -2224,38 +2224,6 @@
 "hora": "22/12 15:24",
 "p": 1797963868,
 "outros": []
-},
-{
-"id": 1692,
-"nota": 8,
-"fonte": "SBT News",
-"titulo": "Marcos Pereira recusa convite de Lula para comandar Portos e Aeroportos",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/marcos-pereira-recusa-convite-de-lula-para-comandar-portos-e-aeroportos",
-"sub": "Presidente do Republicanos afirma que decisão foi tomada em respeito aos eleitores de centro-direita do partido",
-"hora": "22/12 14:27",
-"p": 1797960468,
-"outros": [
-{
-"f": "Veja",
-"t": "Marcos Pereira rejeita ministério, mas nega pressão e diz desejar que ‘governo vá bem’",
-"l": "https://veja.abril.com.br/politica/marcos-pereira-rejeita-ministerio-mas-nega-pressao-e-diz-desejar-que-governo-va-bem/"
-},
-{
-"f": "UOL",
-"t": "Correção: Marcos Pereira divulga vídeo dizendo que rejeita ser ministro de Lula",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/22/correcao-marcos-pereira-divulga-video-dizendo-que-rejeita-ser-ministro-de-lula.htm"
-},
-{
-"f": "UOL",
-"t": "Mano Ferreira: Marcos Pereira mira Tarcísio ao negar convite de Lula",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/mano-ferreira-marcos-pereira-mira-tarcisio-ao-negar-convite-de-lula.ghtm"
-},
-{
-"f": "UOL",
-"t": "Marcos Pereira nega convite de Lula com objetivo de apaziguar situação de Tarcísio | Mano Ferreira",
-"l": "https://mais.uol.com.br/v/17434844"
-}
-]
 }
 ]
 }
