@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 11:20",
+"atualizado": "24/12 12:07",
 "alertas": [
 {
 "id": 1817,
@@ -117,6 +117,11 @@
 "f": "UOL",
 "t": "Lula publica decreto do salário mínimo para 2027 com dois valores por hora; entenda",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/salario-minimo-tera-dois-valores-por-hora-em-2027-veja-quais.ghtm"
+},
+{
+"f": "UOL",
+"t": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+"l": "https://tnonline.uol.com.br/noticias/cotidiano/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado-1184877"
 }
 ]
 },
@@ -151,7 +156,13 @@
 "sub": "O presidente Lula deve anunciar nos próximos dias a equipe completa que vai fazer parte do governo. Nesta quarta-feira, Camilo Santana foi oficializado como ministro-chefe da Casa Civil. O nome dele vinha sendo especulado como o favorito desde o fim das eleições. O senador esteve à frente da coorden",
 "hora": "24/12 06:21",
 "p": 1798104083,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Homens são dois terços dos nomes anunciados por Lula para o 1º escalão do novo mandato",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/homens-sao-dois-tercos-dos-nomes-anunciados-por-lula-para-o-1o-escalao-do-novo-mandato.shtml"
+}
+]
 },
 {
 "id": 1806,
@@ -167,6 +178,11 @@
 "f": "CNN Brasil",
 "t": "Governo prorroga imposto de exportação de petróleo por dois meses",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-prorroga-imposto-de-exportacao-de-petroleo-por-dois-meses/"
+},
+{
+"f": "Folha",
+"t": "Governo oficializa cobrança de imposto sobre exportação de petróleo por mais 60 dias",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/governo-oficializa-cobranca-de-imposto-sobre-exportacao-de-petroleo-por-mais-60-dias.shtml"
 }
 ]
 },
@@ -624,6 +640,11 @@
 "f": "UOL",
 "t": "Lula mantém Jorge Messias na AGU após rejeição ao STF",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-mantem-jorge-messias-na-agu-apos-rejeicao-ao-stf.ghtm"
+},
+{
+"f": "CNN Brasil",
+"t": "Messias agradece Lula por permanência na AGU e diz que vai \"prosseguir a serviço do país\"",
+"l": "https://www.cnnbrasil.com.br/politica/messias-agradece-lula-por-permanencia-na-agu-e-diz-que-vai-prosseguir-a-servico-do-pais/"
 }
 ]
 },
@@ -2329,17 +2350,6 @@
 "sub": "presidente do MDB, Baleia Rossi, confirmou que o partido terá três ministérios no quarto mandato do presidente Luiz Inácio Lula da Silva (PT). O deputado federal Isnaldo Bulhões (MDB-AL) assumirá a ...",
 "hora": "22/12 12:09",
 "p": 1797952140,
-"outros": []
-},
-{
-"id": 1684,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Lula se reúne com presidente do PCdoB, cotada para trocar o Ministério da Ciência e Tecnologia pelo do Meio Ambiente",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/22/lula-se-reune-com-presidente-do-pcdob-cotada-para-trocar-o-ministerio-da-ciencia-e-tecnologia-pelo-do-meio-ambiente.ghtml",
-"sub": "Cotado para assumir o Ministério do Meio Ambiente (MMA), a presidente licenciada do PCdoB, Luciana Santos, se reúne nesta terça-feira com o presidente Luiz Inácio Lula da Silva para discutir a participação de seu partido no quarto mandato do petista. Atualmente, Luciana é titular da pasta de Ciência",
-"hora": "22/12 11:59",
-"p": 1797951559,
 "outros": []
 }
 ]
