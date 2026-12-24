@@ -1,6 +1,17 @@
 {
-"atualizado": "23/12 21:11",
+"atualizado": "23/12 21:40",
 "alertas": [
+{
+"id": 1799,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Jorge Viana deve assumir Meio Ambiente de Lula 4 após reação de artistas pró-Marina",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/jorge-viana-deve-assumir-meio-ambiente-de-lula-4-apos-reacao-de-artistas-pro-marina.shtml",
+"sub": "O ex-governador do Acre Jorge Viana deve assumir o Ministério do Meio Ambiente , segundo aliados do presidente Lula . Ainda de acordo com esses colaboradores do presidente, o nome dele ganhou força depois que artistas gravaram um vídeo pela volta de Marina Silva para a pasta. Leia mais (12/23/2026 -",
+"hora": "23/12 21:38",
+"p": 1798072680,
+"outros": []
+},
 {
 "id": 1798,
 "nota": 8,
@@ -193,6 +204,16 @@
 "f": "CBN",
 "t": "Câmara Legislativa do DF aprova criação de empresa pública para assumir dívidas do BRB",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/23/camara-legislativa-do-df-aprova-criacao-de-empresa-publica-para-assumir-dividas-do-brb.ghtml"
+},
+{
+"f": "Estadão",
+"t": "Câmara do DF aprova projeto que cria empresa para socorrer BRB",
+"l": "https://www.estadao.com.br/economia/camara-df-aprova-projeto-empresa-socorrer-brb/"
+},
+{
+"f": "PlatôBR",
+"t": "Após vitória na CLDF, Celina garante que o BRB permanecerá \"100% público\"",
+"l": "https://platobr.com.br/apos-vitoria-na-cldf-celina-garante-que-o-brb-permanecera-100-publico"
 }
 ]
 },
@@ -625,6 +646,16 @@
 "f": "UOL",
 "t": "Wellington Dias deixa ministério para liderar governo no Senado",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/wellington-dias-deixa-ministerio-para-liderar-governo-no-senado.ghtm"
+},
+{
+"f": "Estadão",
+"t": "Wellington Dias vai deixar ministério e assumir liderança do governo no Senado em 2027",
+"l": "https://www.estadao.com.br/politica/wellington-dias-deixa-ministerio-assumir-lideranca-governo-senado-gleisi-hoffmann-nprp/"
+},
+{
+"f": "UOL",
+"t": "Wellington Dias vai deixar ministério e assumir liderança do governo no Senado em 2027",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/23/wellington-dias-vai-deixar-ministerio-e-assumir-lideranca-do-governo-no-senado-em-2027.htm"
 }
 ]
 },
