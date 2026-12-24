@@ -1,6 +1,17 @@
 {
-"atualizado": "24/12 10:33",
+"atualizado": "24/12 10:35",
 "alertas": [
+{
+"id": 1816,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Lula assina decreto que altera atribuições de Conselho de Riscos Fiscais Judiciais",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/24/lula-assina-decreto-que-altera-atribuies-de-conselho-de-riscos-fiscais-judiciais.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva assinou decreto na quarta-feira (23) que transforma o Conselho de Acompanhamento e Monitoramento de Riscos Fiscais Judiciais, vinculado à Advocacia-Geral da União (AGU), em um colegiado de caráter consultivo e deliberativo e amplia suas atribuições na análise d",
+"hora": "24/12 10:33",
+"p": 1798119214,
+"outros": []
+},
 {
 "id": 1815,
 "nota": 7,
