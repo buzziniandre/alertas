@@ -1,6 +1,17 @@
 {
-"atualizado": "24/12 09:35",
+"atualizado": "24/12 09:37",
 "alertas": [
+{
+"id": 1812,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula 4 pode ter 41 ministérios e superar recorde de Dilma Rousseff",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/lula-pode-ter-41-ministerios-e-superar-recorde-de-dilma.ghtm",
+"sub": "O quarto mandato do presidente Luiz Inácio Lula da Silva (PT) pode chegar a 41 ministérios, o maior número desde a redemocratização.",
+"hora": "24/12 09:34",
+"p": 1798115690,
+"outros": []
+},
 {
 "id": 1811,
 "nota": 7,
