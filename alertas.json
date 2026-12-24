@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 08:15",
+"atualizado": "24/12 08:44",
 "alertas": [
 {
 "id": 1811,
@@ -54,7 +54,13 @@
 "sub": "Cobrança foi estendida por 2 meses; tributo foi criado para conter efeitos da alta do petróleo com a guerra no Irã",
 "hora": "24/12 04:46",
 "p": 1798098362,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Governo prorroga imposto de exportação de petróleo por dois meses",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-prorroga-imposto-de-exportacao-de-petroleo-por-dois-meses/"
+}
+]
 },
 {
 "id": 1805,
@@ -2339,17 +2345,6 @@
 "sub": "Presidente licenciado do Corinthians , Osmar Stabile enviou uma carta ao presidente Luiz Inácio Lula da Silva defendendo a indicação do advogado Marco Aurélio de Carvalho como ministro da Justiça. Leia mais (12/22/2026 - 08h52)",
 "hora": "22/12 08:52",
 "p": 1797940320,
-"outros": []
-},
-{
-"id": 1675,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Empresas arriscam cobrar imposto em dobro se não ajustarem emissão de notas",
-"link": "https://economia.uol.com.br/noticias/redacao/2026/12/22/empresas-reforma-tributaria-emissao-notas-adiamento-stf.htm",
-"sub": "ncertezas sobre a entrada em vigor da reforma tributária pressionam empresas e profissionais de contabilidade e de finanças do mundo corporativo no Brasil. Ontem, o ministro Flávio Dino, do STF, pedi...",
-"hora": "22/12 08:41",
-"p": 1797939677,
 "outros": []
 }
 ]
