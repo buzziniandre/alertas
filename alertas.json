@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 09:02",
+"atualizado": "24/12 09:35",
 "alertas": [
 {
 "id": 1811,
@@ -158,6 +158,11 @@
 "f": "SBT News",
 "t": "Sem taxa extra: Aneel mantém bandeira verde para janeiro",
 "l": "https://sbtnews.sbt.com.br/noticia/economia/sem-taxa-extra-aneel-mantem-bandeira-verde-para-janeiro"
+},
+{
+"f": "O Globo",
+"t": "Mesmo com calorão, conta de luz não terá cobrança extra em janeiro",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/24/mesmo-com-calorao-conta-de-luz-nao-tera-cobranca-extra-em-janeiro.ghtml"
 }
 ]
 },
@@ -2319,17 +2324,6 @@
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/22/governadora-do-df-envia-a-camara-projeto-de-urgencia-para-socorrer-o-brb.ghtm"
 }
 ]
-},
-{
-"id": 1678,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "BRB confirma adesão de cinco tribunais ao acordo de socorro ao banco",
-"link": "https://www.metropoles.com/distrito-federal/brb-confirma-adesao-de-cinco-tribunais-ao-acordo-de-socorro-ao-brb",
-"sub": "Acordo prevê a criação de uma empresa, crédito de R$ 3 bilhões da CEF ao BRB e a transferência de ativos vinculados ao Banco Master",
-"hora": "22/12 09:31",
-"p": 1797942690,
-"outros": []
 }
 ]
 }
