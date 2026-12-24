@@ -1,6 +1,28 @@
 {
-"atualizado": "24/12 16:07",
+"atualizado": "24/12 16:10",
 "alertas": [
+{
+"id": 1823,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Lula deve anunciar Marco Aurelio como ministro da Justiça após o Natal",
+"link": "https://www.poder360.com.br/poder-governo/lula-deve-anunciar-marco-aurelio-como-ministro-da-justica-apos-o-natal/",
+"sub": "Advogado foi escolhido para comandar a pasta em 2027; mais de 90 pessoas e entidades manifestaram apoio à indicação",
+"hora": "24/12 16:08",
+"p": 1798139318,
+"outros": []
+},
+{
+"id": 1822,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Anunciada como ministra, Gleisi diz que vai trabalhar por país sem miséria",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/no-mds-gleisi-promete-trabalhar-por-pais-sem-miseria.ghtm",
+"sub": "Escolhida por Lula para comandar o MDS (Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome), a deputada federal Gleisi Hoffmann (PT-PR) afirmou que trabalhará para fazer do Brasil um país sem miséria.",
+"hora": "24/12 16:07",
+"p": 1798139253,
+"outros": []
+},
 {
 "id": 1821,
 "nota": 7,
