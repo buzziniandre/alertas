@@ -1,6 +1,17 @@
 {
-"atualizado": "24/12 16:48",
+"atualizado": "24/12 17:08",
 "alertas": [
+{
+"id": 1826,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula 4 pode ter 41 ministérios e superar recorde de Dilma Rousseff",
+"link": "https://mais.uol.com.br/v/17435220",
+"sub": "quarto mandato do presidente Luiz Inácio Lula da Silva (PT) pode chegar a 41 ministérios, o maior número desde a redemocratização.O UOL News vai ao ar de segunda a sexta-feira em duas edições: às 10...",
+"hora": "24/12 16:51",
+"p": 1798141877,
+"outros": []
+},
 {
 "id": 1825,
 "nota": 7,
@@ -485,7 +496,13 @@
 "sub": "O advogado Marco Aurélio de Carvalho, líder do Grupo Prerrogativas, assumirá o Ministério da Justiça (MJ) no quarto mandato do presidente Luiz Inácio Lula da Silva. O convite foi feito pelo petista nesta semana e o anúncio deve acontecer depois do Natal. Carvalho é advogado de Fábio Luís Lula da Sil",
 "hora": "23/12 20:14",
 "p": 1798067652,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "O que muda com a nova regra de ativos diferidos dos bancos",
+"l": "https://valor.globo.com/financas/noticia/2026/12/24/o-que-muda-com-a-nova-regra-de-ativos-diferidos-dos-bancos.ghtml"
+}
+]
 },
 {
 "id": 1791,
