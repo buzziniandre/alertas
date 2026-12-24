@@ -1,6 +1,17 @@
 {
-"atualizado": "24/12 12:52",
+"atualizado": "24/12 13:21",
 "alertas": [
+{
+"id": 1818,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Por que pasta de Rui Costa é estratégica para energia, minérios e petróleo",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/por-que-pasta-de-rui-costa-e-estrategica-para-energia-minerios-e-petroleo.ghtm",
+"sub": "O Ministério de Minas e Energia, que ficará sob o comando de Rui Costa, reúne decisões sobre energia elétrica, minerais estratégicos e petróleo.",
+"hora": "24/12 13:20",
+"p": 1798129200,
+"outros": []
+},
 {
 "id": 1817,
 "nota": 7,
@@ -265,7 +276,13 @@
 "sub": "Em reunião com Lula na terça-feira (22), a cúpula do MST (Movimento dos Trabalhadores Rurais Sem Terra) deixou claro que não gostaria de ver a manutenção da atual ministra do Desenvolvimento Agrário, Fernanda Machiaveli, no novo mandato. Ela, aliás, não participou do encontro. Leia mais (12/23/2026",
 "hora": "23/12 23:00",
 "p": 1798077600,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Contag defende ministra do Desenvolvimento Agrário e diz ser contra pasta ir para o MST",
+"l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/contag-defende-ministra-do-desenvolvimento-agrario-e-diz-ser-contra-pasta-ir-para-o-mst.shtml"
+}
+]
 },
 {
 "id": 1800,
