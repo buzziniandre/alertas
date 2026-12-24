@@ -1,6 +1,17 @@
 {
-"atualizado": "24/12 02:09",
+"atualizado": "24/12 04:40",
 "alertas": [
+{
+"id": 1805,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Rusga com Tarcísio, proximidade com França: quem é Anderson Pomini, que deve assumir ministério em meio a crise no Republicanos",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/24/rusga-com-tarcisio-proximidade-com-franca-quem-e-anderson-pomini-que-deve-assumir-ministerio-em-meio-a-crise-no-republicanos.ghtml",
+"sub": "O presidente Lula (PT) aceitou indicação do Republicanos e deve convidar o atual diretor-presidente do Porto de Santos, Anderson Pomini, para assumir o Ministério de Portos e Aeroportos. Como mostrou o GLOBO, o nome de Pomini encontrou resistências entre integrantes do PT paulista, que atribuíam ao",
+"hora": "24/12 04:30",
+"p": 1798097400,
+"outros": []
+},
 {
 "id": 1802,
 "nota": 8,
@@ -64,6 +75,11 @@
 "f": "Metrópoles",
 "t": "Conta de luz: Aneel anuncia bandeira tarifária verde para janeiro",
 "l": "https://www.metropoles.com/brasil/conta-de-luz-aneel-anuncia-bandeira-tarifaria-verde-para-janeiro"
+},
+{
+"f": "SBT News",
+"t": "Sem taxa extra: Aneel mantém bandeira verde para janeiro",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/sem-taxa-extra-aneel-mantem-bandeira-verde-para-janeiro"
 }
 ]
 },
@@ -307,6 +323,16 @@
 "f": "PlatôBR",
 "t": "A carta na manga do PT para a Câmara do DF investigar o caso Master",
 "l": "https://platobr.com.br/a-carta-na-manga-do-pt-para-a-camara-do-df-investigar-o-caso-master"
+},
+{
+"f": "O Globo",
+"t": "Cruzada para salvar Moraes enfraqueceu instituições e desmoralizou STF",
+"l": "https://oglobo.globo.com/blogs/malu-gaspar/coluna/2026/12/cruzada-para-salvar-moraes-enfraqueceu-instituicoes-e-desmoralizou-stf.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Liquidação do BRB custaria R$ 60 bilhões ao FGC, diz deputado do PT",
+"l": "https://www.metropoles.com/colunas/grande-angular/liquidacao-do-brb-custaria-r-60-bilhoes-ao-fgc-diz-deputado-do-pt"
 }
 ]
 },
@@ -628,6 +654,11 @@
 "f": "Poder360",
 "t": "Saiba quem é Jack Rocha, nova ministra da Igualdade Racial",
 "l": "https://www.poder360.com.br/poder-governo/saiba-quem-e-jack-rocha-nova-ministra-da-igualdade-racial/"
+},
+{
+"f": "Folha",
+"t": "Quem é Jack Rocha, anunciada por Lula como futura ministra da Igualdade Racial",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/quem-e-jack-rocha-anunciada-por-lula-como-futura-ministra-da-igualdade-racial.shtml"
 }
 ]
 },
