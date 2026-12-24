@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 12:36",
+"atualizado": "24/12 12:52",
 "alertas": [
 {
 "id": 1817,
@@ -132,6 +132,11 @@
 "f": "SBT News",
 "t": "Governo publica decreto que fixa salário mínimo em R$ 1.743",
 "l": "https://sbtnews.sbt.com.br/noticia/economia/governo-publica-decreto-que-fixa-salario-minimo-em-r-1-743"
+},
+{
+"f": "Veja",
+"t": "Governo confirma aumento do salário mínimo para R$ 1.743 em 2027",
+"l": "https://veja.abril.com.br/economia/governo-confirma-aumento-do-salario-minimo-para-r-1-743-em-2027/"
 }
 ]
 },
@@ -2294,43 +2299,6 @@
 "f": "Metrópoles",
 "t": "Sem mencionar Tarcísio, chefe do Republicanos nega pressão sobre ministério",
 "l": "https://www.metropoles.com/colunas/vinicius-passarelli/sem-mencionar-tarcisio-chefe-do-republicanos-nega-pressao-sobre-ministerio"
-}
-]
-},
-{
-"id": 1687,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Marcos Pereira diz ter recusado convite de Lula para assumir ministério: \"Em respeito ao eleitor de centro-direita\"",
-"link": "https://www.cnnbrasil.com.br/politica/marcos-pereira-diz-ter-recusado-convite-de-lula-para-assumir-ministerio-em-respeito-ao-eleitor-de-centro-direita/",
-"sub": "Marcos Pereira rejeita convite para ministério de Lula citando centro-direita, afetando articulação política.",
-"hora": "22/12 12:51",
-"p": 1797954663,
-"outros": [
-{
-"f": "G1",
-"t": "Marcos Pereira diz que recusou convite para ser ministro de Lula por respeito a eleitor de centro-direita",
-"l": "https://g1.globo.com/politica/noticia/2026/12/22/marcos-pereira-diz-que-recusou-convite-para-ministro-de-lula-fui-convidado-mas-nao-pude-aceitar.ghtml"
-},
-{
-"f": "UOL",
-"t": "Presidente do Republicanos se diz grato a Lula, mas rejeita ministério",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/presidente-do-republicanos-se-diz-grato-a-lula-mas-rejeita-ministerio.ghtm"
-},
-{
-"f": "Folha",
-"t": "Presidente do Republicanos diz recusar convite de Lula em respeito a eleitor de centro-direita",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/presidente-do-republicanos-diz-recusar-convite-de-lula-em-respeito-a-eleitor-de-centro-direita.shtml"
-},
-{
-"f": "UOL",
-"t": "Marcos Pereira divulga vídeo dizendo que rejeita ser ministro de Lula",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/22/marcos-pereira-divulga-video-dizendo-que-rejeita-ser-ministro-de-lula.htm"
-},
-{
-"f": "CBN",
-"t": "Presidente do Republicanos, Marcos Pereira recusa convite de Lula para assumir ministério",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/22/presidente-do-republicanos-marcos-pereira-recusa-convite-de-lula-para-assumir-ministerio.ghtml"
 }
 ]
 }
