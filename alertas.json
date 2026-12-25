@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 03:32",
+"atualizado": "25/12 03:41",
 "alertas": [
 {
 "id": 1830,
@@ -10,6 +10,28 @@
 "sub": "Confirmação oficial de 13 nomes na esplanada sinaliza continuidade e alinhamento político do governo",
 "hora": "25/12 03:32",
 "p": 1798180343,
+"outros": []
+},
+{
+"id": 1831,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Lula acolhe deputados em ministérios e aposta na Câmara para blindar governo da oposição no Congresso",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/25/lula-acolhe-deputados-em-ministerios-e-aposta-na-camara-para-blindar-governo-da-oposicao-no-congresso.ghtml",
+"sub": "Diante da perspectiva de um Senado mais hostil ao Palácio do Planalto no próximo mandato, o presidente Luiz Inácio Lula da Silva tem privilegiado a Câmara na montagem da Esplanada dos Ministérios, acolhendo indicações de aliados do presidente da Casa, Hugo Motta (Republicanos-PB), e partidos do Cent",
+"hora": "25/12 03:30",
+"p": 1798180200,
+"outros": []
+},
+{
+"id": 1832,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Lula deve iniciar novo governo com recorde de ministérios desde a redemocratização, mas menos mulheres que atual mandato",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/25/lula-deve-iniciar-novo-governo-com-recorde-de-ministerios-desde-a-redemocratizacao-mas-menos-mulheres-que-atual-mandato.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) chega ao quarto mandato com a previsão de alcançar o maior número de ministérios em início de governo desde a redemocratização. A expectativa é de 41 pastas no primeiro escalão da gestão, superando a marca de 39 registrada na segunda passagem de Dilma Rous",
+"hora": "25/12 03:30",
+"p": 1798180200,
 "outros": []
 },
 {
