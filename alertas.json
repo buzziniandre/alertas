@@ -1,6 +1,17 @@
 {
-"atualizado": "25/12 16:58",
+"atualizado": "25/12 17:07",
 "alertas": [
+{
+"id": 1847,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Governo fixa salário mínimo de R$ 1.743 para 2027 em decreto",
+"link": "https://tnonline.uol.com.br/noticias/cotidiano/governo-fixa-salario-minimo-de-r-1743-para-2027-em-decreto-1185173",
+"sub": "governo federal oficializou o novo salário mínimo de R$ 1.743, que passará a vigorar a partir de 1º de janeiro de 2027. A medida foi estabelecida por meio de decreto publicado no Diário Oficial da U...",
+"hora": "25/12 16:55",
+"p": 1798228553,
+"outros": []
+},
 {
 "id": 1845,
 "nota": 7,
@@ -1066,33 +1077,6 @@
 "hora": "23/12 17:07",
 "p": 1798056434,
 "outros": []
-},
-{
-"id": 1775,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Lula cria Ministério da Pessoa Idosa e anuncia Benedita da Silva no comando",
-"link": "https://www.metropoles.com/brasil/lula-cria-ministerio-da-pessoa-idosa-e-anuncia-benedita-da-silva-no-comando",
-"sub": "Nova pasta integrará a Esplanada a partir de janeiro de 2027 e será comandada pela deputada federal Benedita da Silva (PT-RJ)",
-"hora": "23/12 17:04",
-"p": 1798056293,
-"outros": [
-{
-"f": "Poder360",
-"t": "Lula confirma Benedita em ministério voltado para idosos",
-"l": "https://www.poder360.com.br/poder-governo/lula-confirma-benedita-em-ministerio-voltado-para-idosos/"
-},
-{
-"f": "UOL",
-"t": "Lula escolhe Benedita para comandar Ministério da Pessoa Idosa",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-escolhe-benedita-para-comandar-ministerio-da-pessoa-idosa.ghtm"
-},
-{
-"f": "Valor",
-"t": "Benedita da Silva comandará novo Ministério dos Direitos e Proteção à Pessoa Idosa",
-"l": "https://valor.globo.com/politica/noticia/2026/12/23/benedita-da-silva-comandar-novo-ministrio-dos-direitos-e-proteo-pessoa-idosa.ghtml"
-}
-]
 },
 {
 "id": 1776,
