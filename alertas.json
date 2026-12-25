@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 09:03",
+"atualizado": "25/12 09:17",
 "alertas": [
 {
 "id": 1835,
@@ -1752,28 +1752,6 @@
 "sub": "Presidente teria aceito indicação de Anderson Pomini para a pasta após sugestão de Marcos Pereira",
 "hora": "23/12 09:57",
 "p": 1798030671,
-"outros": []
-},
-{
-"id": 1736,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "Trabuco despacha em Brasília em meio à expectativa de anúncio da equipe econômica",
-"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-despacha-em-brasilia-em-meio-a-expectativa-de-anuncio-da-equipe-economica/",
-"sub": "Trabuco despacha em Brasília gerando expectativa iminente de anúncio da equipe econômica da Fazenda.",
-"hora": "23/12 09:15",
-"p": 1798028115,
-"outros": []
-},
-{
-"id": 1737,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Lula espera que novo chanceler inicie renovação na diplomacia brasileira",
-"link": "https://www.cnnbrasil.com.br/blogs/gustavo-uribe/politica/lula-espera-que-novo-chanceler-inicie-renovacao-na-diplomacia-brasileira/",
-"sub": "Expectativa sobre a definição do novo chanceler e a renovação na diplomacia do governo Lula.",
-"hora": "23/12 09:15",
-"p": 1798028115,
 "outros": []
 }
 ]
