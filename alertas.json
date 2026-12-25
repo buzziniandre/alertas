@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 11:32",
+"atualizado": "25/12 11:35",
 "alertas": [
 {
 "id": 1835,
@@ -108,6 +108,11 @@
 "f": "Metrópoles",
 "t": "\"Não temos tempo a perder\", diz Celina após sancionar lei para salvar o BRB",
 "l": "https://www.metropoles.com/colunas/grande-angular/nao-temos-tempo-a-perder-diz-celina-apos-sancionar-lei-para-salvar-o-brb"
+},
+{
+"f": "UOL",
+"t": "DF sanciona lei que cria empresa pública para reestruturação do BRB",
+"l": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/25/celina-leao-sanciona-lei-que-cria-empresa-publica-para-reestruturacao-do-brb.htm"
 }
 ]
 },
@@ -1625,17 +1630,6 @@
 "sub": "O presidente Lula aceitou a indicação do Republicanos para comandar o Ministério de Portos e Aeroportos. O escolhido é Anderson Pomini, atual presidente do Porto de Santos. Nesta semana, Lula se reuniu com o presidente nacional do partido, Marcos Pereira, que chegou a ser convidado para assumir a pa",
 "hora": "23/12 11:38",
 "p": 1798036715,
-"outros": []
-},
-{
-"id": 1749,
-"nota": 10,
-"fonte": "O Globo",
-"titulo": "Trabuco se reúne com Lula pra tratar sobre equipe econômica",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/23/trabuco-se-reune-com-lula-pra-tratar-sobre-equipe-economica.ghtml",
-"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, chegou na manhã desta quarta-feira ao Palácio da Alvorada, em Brasília, para se reunir com o presidente Luiz Inácio Lula da Silva (PT). O encontro deve selar a composição da equipe econômica do quarto mandato do petista. A expectativa é que os nomes",
-"hora": "23/12 11:24",
-"p": 1798035856,
 "outros": []
 }
 ]
