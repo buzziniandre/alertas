@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 16:42",
+"atualizado": "25/12 16:44",
 "alertas": [
 {
 "id": 1843,
@@ -1129,93 +1129,6 @@
 "f": "CBN",
 "t": "Cleitinho anuncia liberação de quase R$ 19 bilhões do governo federal para Minas Gerais",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/24/cleitinho-anuncia-liberacao-de-quase-r-19-bilhoes-do-governo-federal-para-minas-gerais.ghtml"
-}
-]
-},
-{
-"id": 1771,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Lula confirma Gleisi Hoffmann, Reginaldo Lopes e mais 8 nomes para governo",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/lula-confirma-gleisi-hoffmann-reginaldo-lopes-e-mais-oito-nomes-para-governo",
-"sub": "Definições incluem Gleisi no Desenvolvimento Social, Reginaldo Lopes na Secom e a permanência de Jorge Messias na AGU",
-"hora": "23/12 16:40",
-"p": 1798054822,
-"outros": [
-{
-"f": "G1",
-"t": "Lula nomeia Gleisi para ministério do Desenvolvimento e Assistência Social",
-"l": "https://g1.globo.com/politica/noticia/2026/12/23/lula-nomeia-gleisi-para-ministerio-do-desenvolvimento-e-assistencia-social.ghtml"
-},
-{
-"f": "CBN",
-"t": "Lula confirma mais dez ministros para o próximo mandato; confira",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/23/planalto-confirma-mais-dez-ministros-para-o-governo-lula-4.ghtml"
-},
-{
-"f": "O Globo",
-"t": "De Camilo Santana à Gleisi Hoffmann: saiba quem são os ministros anunciados por Lula nesta quarta-feira",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/de-camilo-santana-a-gleisi-hoffmann-saiba-quem-sao-os-ministros-anunciados-por-lula-nesta-quarta-feira.ghtml"
-},
-{
-"f": "UOL",
-"t": "Secom divulga novos ministros para Lula 4; Camilo comandará Casa Civil e Gleisi, MDS",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/23/secom-divulga-novos-ministros-para-lula-4-camilo-comandara-casa-civil-e-gleisi-mds.htm"
-},
-{
-"f": "UOL",
-"t": "Lula anuncia Gleisi no comando do ministério do Bolsa Família",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-escolhe-gleisi-para-comandar-ministerio-do-bolsa-familia.ghtm"
-},
-{
-"f": "Metrópoles",
-"t": "Quem é Reginaldo Lopes, anunciado como ministro da Secom no Lula 4",
-"l": "https://www.metropoles.com/brasil/quem-e-reginaldo-lopes-anunciado-como-ministro-da-secom-no-lula-4"
-},
-{
-"f": "UOL",
-"t": "Lula escolhe deputado mineiro para substituir Sidônio na Comunicação",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-escolhe-deputado-para-substituir-sidonio-palmeira-na-comunicacao.ghtm"
-},
-{
-"f": "Valor",
-"t": "Lula anuncia Reginaldo Lopes, aliado de Janones, para Secom em 2027",
-"l": "https://valor.globo.com/politica/noticia/2026/12/23/lula-anuncia-reginaldo-lopes-aliado-de-janones-para-secom-em-2027.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Gleisi Hoffmann é anunciada no comando de ministério responsável pelo Bolsa Família do novo governo de Lula",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-anuncia-gleisi-hoffmann-no-comando-de-ministerio-responsavel-pelo-bolsa-familia.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Lula confirma Camilo Santana, Gleisi Hoffmann e mais sete ministros do seu novo governo; veja quem são",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-confirma-mais-nove-ministros-do-seu-novo-governo-veja-quem-sao.ghtml"
-},
-{
-"f": "UOL",
-"t": "Lula confirma Camilo, Gleisi e mais oito ministros para o quarto mandato",
-"l": "https://mais.uol.com.br/v/17435099"
-},
-{
-"f": "Folha",
-"t": "Lula confirma Camilo, Gleisi e mais 8 e deve ter recorde de ministérios no 4º mandato",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-camilo-santana-na-casa-civil-gleisi-no-desenvolvimento-social-e-mais-8-ministros.shtml"
-},
-{
-"f": "O Globo",
-"t": "Lula anuncia 18 ministros para o quarto mandato; veja quais pastas ainda aguardam definição",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-anuncia-18-ministros-para-o-quarto-mandato-veja-quais-pastas-ainda-aguardam-definicao.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Com Camilo, Boulos e Gleisi, Lula tem 18 ministros anunciados para o quarto mandato",
-"l": "https://www.metropoles.com/brasil/com-boulos-camilo-e-gleisi-lula-anuncia-10-ministros-do-quarto-mandato"
-},
-{
-"f": "CNN Brasil",
-"t": "Lula já anunciou 18 nomes para Esplanada dos Ministérios no próximo ano; veja quem são",
-"l": "https://www.cnnbrasil.com.br/politica/lula-anuncia-nomes-para-esplanada-dos-ministerios-em-2027-veja-quem-sao/"
 }
 ]
 },
