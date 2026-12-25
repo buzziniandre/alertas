@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 19:14",
+"atualizado": "25/12 19:41",
 "alertas": [
 {
 "id": 1848,
@@ -109,7 +109,13 @@
 "sub": "jornalista Helena Chagas vai chefiar a Assessoria Especial de Comunicação Social do Ministério da Fazenda na gestão de Luiz Carlos Trabuco, a partir de janeiro. Com graduação em Jornalismo e mestrad...",
 "hora": "25/12 12:54",
 "p": 1798214040,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Ex-ministra de Dilma comandará comunicação de Trabuco na Fazenda",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/25/ex-ministra-de-dilma-comandara-comunicacao-de-trabuco-na-fazenda.ghtml"
+}
+]
 },
 {
 "id": 1838,
@@ -804,17 +810,6 @@
 "l": "https://platobr.com.br/apos-dar-minas-e-energia-a-rui-costa-lula-nao-deve-deixar-silveira-na-chuva"
 }
 ]
-},
-{
-"id": 1790,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Marco Aurélio de Carvalho será ministro da Justiça no governo Lula 4",
-"link": "https://www.estadao.com.br/politica/marco-aurelio-de-carvalho-sera-ministro-da-justica-no-governo-lula-4/",
-"sub": "Anúncio oficial de Marco Aurélio de Carvalho como ministro da Justiça.",
-"hora": "23/12 19:32",
-"p": 1798065169,
-"outros": []
 }
 ]
 }
