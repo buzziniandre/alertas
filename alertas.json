@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 17:52",
+"atualizado": "25/12 17:54",
 "alertas": [
 {
 "id": 1847,
@@ -1000,23 +1000,6 @@
 "hora": "23/12 18:01",
 "p": 1798059693,
 "outros": []
-},
-{
-"id": 1780,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Fazenda confirma permanência de Mathias Alencastro, Cristina Reis e Daniele Cardoso na gestão Trabuco",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/23/fazenda-confirma-permanencia-de-mathias-alencastro-cristina-reis-e-daniele-cardoso-na-gestao-trabuco.ghtml",
-"sub": "O Ministério da Fazenda informou que o futuro ministro, Luiz Carlos Trabuco, confirmou a permanência de Mathias Alencastro, atual secretário de Assuntos Internacionais, na equipe econômica. Também seguem nos cargos Cristina Reis, secretária extraordinária do Mercado de Carbono, e Daniele Cardoso, se",
-"hora": "23/12 17:46",
-"p": 1798058813,
-"outros": [
-{
-"f": "Folha",
-"t": "Fazenda ganha em qualidade, mas autonomia é dúvida",
-"l": "https://www1.folha.uol.com.br/opiniao/2026/12/fazenda-ganha-em-qualidade-mas-autonomia-e-duvida.shtml"
-}
-]
 }
 ]
 }
