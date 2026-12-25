@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 17:32",
+"atualizado": "25/12 17:52",
 "alertas": [
 {
 "id": 1847,
@@ -1000,28 +1000,6 @@
 "hora": "23/12 18:01",
 "p": 1798059693,
 "outros": []
-},
-{
-"id": 1779,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Lula anuncia Gleisi Hoffmann para comandar pasta do Bolsa Família",
-"link": "https://www.poder360.com.br/poder-governo/lula-anuncia-gleisi-hoffmann-para-comandar-pasta-do-bolsa-familia/",
-"sub": "Ex-presidente do PT substituirá Wellington Dias no Desenvolvimento e Assistência Social, Família e Combate à Fome",
-"hora": "23/12 17:49",
-"p": 1798058992,
-"outros": [
-{
-"f": "UOL",
-"t": "Lula anuncia a deputada Gleisi Hoffmann no ministério responsável pelo Bolsa Família",
-"l": "https://tnonline.uol.com.br/noticias/parana/lula-anuncia-a-deputada-gleisi-hoffmann-no-ministerio-responsavel-pelo-bolsa-familia-1184806"
-},
-{
-"f": "CNN Brasil",
-"t": "Escolhida para o MDS, Gleisi Hoffmann diz que vai buscar \"um país sem miséria\"",
-"l": "https://www.cnnbrasil.com.br/politica/escolhida-para-o-mds-gleisi-hoffmann-diz-que-vai-buscar-um-pais-sem-miseria/"
-}
-]
 },
 {
 "id": 1780,
