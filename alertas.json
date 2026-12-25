@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 19:41",
+"atualizado": "25/12 20:01",
 "alertas": [
 {
 "id": 1848,
@@ -791,23 +791,6 @@
 "f": "Valor",
 "t": "O que muda com a nova regra de ativos diferidos dos bancos",
 "l": "https://valor.globo.com/financas/noticia/2026/12/24/o-que-muda-com-a-nova-regra-de-ativos-diferidos-dos-bancos.ghtml"
-}
-]
-},
-{
-"id": 1791,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Alexandre Silveira recusa diretoria de Itaipu e segue com futuro indefinido no Lula 4",
-"link": "https://www.cnnbrasil.com.br/blogs/edilene-lopes/politica/alexandre-silveira-recusa-diretoria-de-itaipu-e-segue-com-futuro-indefinido-no-lula-4/",
-"sub": "Alexandre Silveira recusa diretoria de Itaipu, mantendo indefinição sobre seu futuro na Esplanada do Lula 4.",
-"hora": "23/12 19:59",
-"p": 1798066783,
-"outros": [
-{
-"f": "PlatôBR",
-"t": "Após dar Minas e Energia a Rui Costa, Lula não deve deixar Silveira na chuva",
-"l": "https://platobr.com.br/apos-dar-minas-e-energia-a-rui-costa-lula-nao-deve-deixar-silveira-na-chuva"
 }
 ]
 }
