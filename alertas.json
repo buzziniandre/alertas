@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 18:21",
+"atualizado": "25/12 18:32",
 "alertas": [
 {
 "id": 1847,
@@ -880,93 +880,6 @@
 "hora": "23/12 18:44",
 "p": 1798062246,
 "outros": []
-},
-{
-"id": 1784,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Câmara do DF aprova criação de estatal para aliviar contas do BRB",
-"link": "https://sbtnews.sbt.com.br/noticia/economia/camara-do-df-aprova-criacao-de-estatal-para-aliviar-contas-do-brb",
-"sub": "Projeto enviado com urgência pelo governadora Celina Leão institui empresa que assumirá ativos fraudulentos e depósitos judiciais mantidos com o Master",
-"hora": "23/12 18:27",
-"p": 1798061266,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Câmara Legislativa do DF aprova em 1° turno projeto que autoriza criação de estatal para socorrer o BRB",
-"l": "https://www.cnnbrasil.com.br/politica/camara-legislativa-do-df-aprova-projeto-que-autoriza-criacao-de-estatal-para-socorrer-o-brb/"
-},
-{
-"f": "Folha",
-"t": "Câmara do DF aprova projeto que viabiliza acordo para socorrer BRB em primeiro turno",
-"l": "https://c-level.folha.uol.com.br/financas/2026/12/camara-do-df-aprova-projeto-que-viabiliza-acordo-para-socorrer-brb-em-primeiro-turno.shtml"
-},
-{
-"f": "Metrópoles",
-"t": "CLDF aprova, em 1º turno, criação de empresa prevista em acordo do BRB",
-"l": "https://www.metropoles.com/colunas/grande-angular/cldf-vota-projeto-empresa-publica-brb"
-},
-{
-"f": "Valor",
-"t": "Câmara do DF aprova em 1º turno criação de estatal para assumir obrigações do BRB",
-"l": "https://valor.globo.com/financas/noticia/2026/12/23/cmara-do-df-aprova-em-1-turno-criao-de-estatal-para-assumir-obrigaes-do-brb.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Câmara do DF aprova em 1 turno proposta para salvar o BRB",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/23/camara-do-df-aprova-em-1-turno-proposta-para-salvar-o-brb.ghtml"
-},
-{
-"f": "UOL",
-"t": "Câmara do DF aprova criação de estatal para assumir as obrigações do BRB",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/23/camara-do-df-aprova-estatal-para-assumir-obrigacoes-do-brb.ghtm"
-},
-{
-"f": "CBN",
-"t": "Câmara Legislativa do DF aprova criação de empresa pública para assumir dívidas do BRB",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/23/camara-legislativa-do-df-aprova-criacao-de-empresa-publica-para-assumir-dividas-do-brb.ghtml"
-},
-{
-"f": "Estadão",
-"t": "Câmara do DF aprova projeto que cria empresa para socorrer BRB",
-"l": "https://www.estadao.com.br/economia/camara-df-aprova-projeto-empresa-socorrer-brb/"
-},
-{
-"f": "PlatôBR",
-"t": "Após vitória na CLDF, Celina garante que o BRB permanecerá \"100% público\"",
-"l": "https://platobr.com.br/apos-vitoria-na-cldf-celina-garante-que-o-brb-permanecera-100-publico"
-},
-{
-"f": "Valor",
-"t": "Câmara do DF aprova em 2º turno criação de estatal para assumir obrigações do BRB",
-"l": "https://valor.globo.com/financas/noticia/2026/12/23/cmara-do-df-aprova-em-2-turno-criao-de-estatal-para-assumir-obrigaes-do-brb.ghtml"
-},
-{
-"f": "PlatôBR",
-"t": "A carta na manga do PT para a Câmara do DF investigar o caso Master",
-"l": "https://platobr.com.br/a-carta-na-manga-do-pt-para-a-camara-do-df-investigar-o-caso-master"
-},
-{
-"f": "O Globo",
-"t": "Cruzada para salvar Moraes enfraqueceu instituições e desmoralizou STF",
-"l": "https://oglobo.globo.com/blogs/malu-gaspar/coluna/2026/12/cruzada-para-salvar-moraes-enfraqueceu-instituicoes-e-desmoralizou-stf.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Liquidação do BRB custaria R$ 60 bilhões ao FGC, diz deputado do PT",
-"l": "https://www.metropoles.com/colunas/grande-angular/liquidacao-do-brb-custaria-r-60-bilhoes-ao-fgc-diz-deputado-do-pt"
-},
-{
-"f": "Poder360",
-"t": "Câmara do Distrito Federal aprova criação de estatal para socorrer BRB",
-"l": "https://www.poder360.com.br/poder-economia/camara-do-distrito-federal-aprova-criacao-de-estatal-para-socorrer-brb/"
-},
-{
-"f": "Folha",
-"t": "Celina diz que BRB vai encolher R$ 20 bi após operação para salvar banco de rombo do Master",
-"l": "https://c-level.folha.uol.com.br/financas/2026/12/celina-diz-que-brb-vai-encolher-r-20-bi-apos-operacao-para-salvar-banco-de-rombo-do-master.shtml"
-}
-]
 }
 ]
 }
