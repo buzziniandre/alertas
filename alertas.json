@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 10:01",
+"atualizado": "25/12 10:19",
 "alertas": [
 {
 "id": 1835,
@@ -1735,17 +1735,6 @@
 "sub": "Lula atende pedido do Republicanos e convida Anderson Pomini para Portos e Aeroportos, avançando na montagem ministerial.",
 "hora": "23/12 10:20",
 "p": 1798032028,
-"outros": []
-},
-{
-"id": 1739,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Lula cede ao Republicanos e aceitará Pomini e Galdino como ministros",
-"link": "https://www.metropoles.com/brasil/lula-cede-ao-republicanos-e-aceitara-pomini-e-galdino-como-ministros",
-"sub": "Anderson Pomini deve assumir o Ministério de Portos e Aeroportos, enquanto o deputado federal Murilo Galdino irá para Pesca e Aquicultura",
-"hora": "23/12 10:17",
-"p": 1798031847,
 "outros": []
 }
 ]
