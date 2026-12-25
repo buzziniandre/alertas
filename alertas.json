@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 10:19",
+"atualizado": "25/12 10:21",
 "alertas": [
 {
 "id": 1835,
@@ -1724,17 +1724,6 @@
 "sub": "Prévia encerra 2026 em 5,08%, com piora na composição do índice e risco de novos repasses de custos em 2027",
 "hora": "23/12 10:26",
 "p": 1798032391,
-"outros": []
-},
-{
-"id": 1740,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "Lula atende pedido de presidente do Republicanos e convida Anderson Pomini para Portos e Aeroportos",
-"link": "https://www.cnnbrasil.com.br/blogs/gustavo-uribe/politica/lula-atende-pedido-de-presidente-do-republicanos-e-convida-anderson-pomini-para-portos-e-aeroportos/",
-"sub": "Lula atende pedido do Republicanos e convida Anderson Pomini para Portos e Aeroportos, avançando na montagem ministerial.",
-"hora": "23/12 10:20",
-"p": 1798032028,
 "outros": []
 }
 ]
