@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 14:20",
+"atualizado": "25/12 14:22",
 "alertas": [
 {
 "id": 1842,
@@ -1431,28 +1431,6 @@
 "hora": "23/12 14:31",
 "p": 1798047082,
 "outros": []
-},
-{
-"id": 1762,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Rui Costa é confirmado como ministro de Minas e Energia",
-"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/23/rui-costa-e-confirmado-como-ministro-de-minas-e-energia.htm",
-"sub": "BRASÍLIA, 23 Dez (Reuters) - O ?senador eleito ?Rui Costa (PT-BA) assumirá o cargo de ?ministro ?de ?Minas e ?Energia a ?partir de janeiro, anunciou o ?Palácio do Planalto ?em ?nota nesta quarta-feira.",
-"hora": "23/12 14:14",
-"p": 1798046083,
-"outros": [
-{
-"f": "SBT News",
-"t": "Lula oficializa Rui Costa no Ministério de Minas e Energia",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-oficializa-rui-costa-no-ministerio-de-minas-e-energia"
-},
-{
-"f": "Veja",
-"t": "Lula oficializa Rui Costa como novo ministro de Minas e Energia",
-"l": "https://veja.abril.com.br/politica/lula-oficializa-rui-costa-como-novo-ministro-de-minas-e-energia/"
-}
-]
 }
 ]
 }
