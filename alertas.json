@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 15:07",
+"atualizado": "25/12 15:11",
 "alertas": [
 {
 "id": 1842,
@@ -1344,43 +1344,6 @@
 "hora": "23/12 15:19",
 "p": 1798049968,
 "outros": []
-},
-{
-"id": 1767,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Wellington Dias deixará Ministério do Desenvolvimento Social e assumirá liderança do governo no Senado",
-"link": "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/wellington-dias-deixara-ministerio-do-desenvolvimento-social-e-assumira-lideranca-do-governo-no-senado.shtml",
-"sub": "O ministro do Desenvolvimento Social, Wellington Dias (PT), deixará a pasta para assumir a liderança do governo no Senado. A informação foi confirmada pelo ministério nesta quarta-feira (23). A principal cotada para assumir a pasta é Gleisi Hoffmann (PT-PR). Leia mais (12/23/2026 - 15h06)",
-"hora": "23/12 15:06",
-"p": 1798049160,
-"outros": [
-{
-"f": "SBT News",
-"t": "Wellington Dias será o novo líder do governo Lula no Senado",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/wellington-dias-sera-o-novo-lider-do-governo-lula-no-senado"
-},
-{
-"f": "CNN Brasil",
-"t": "Wellington Dias deixará Ministério do Desenvolvimento e será líder do governo no Senado",
-"l": "https://www.cnnbrasil.com.br/politica/wellington-dias-deixara-ministerio-do-desenvolvimento-e-sera-lider-do-governo-no-senado/"
-},
-{
-"f": "UOL",
-"t": "Wellington Dias deixa ministério para liderar governo no Senado",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/wellington-dias-deixa-ministerio-para-liderar-governo-no-senado.ghtm"
-},
-{
-"f": "Estadão",
-"t": "Wellington Dias vai deixar ministério e assumir liderança do governo no Senado em 2027",
-"l": "https://www.estadao.com.br/politica/wellington-dias-deixa-ministerio-assumir-lideranca-governo-senado-gleisi-hoffmann-nprp/"
-},
-{
-"f": "UOL",
-"t": "Wellington Dias vai deixar ministério e assumir liderança do governo no Senado em 2027",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/23/wellington-dias-vai-deixar-ministerio-e-assumir-lideranca-do-governo-no-senado-em-2027.htm"
-}
-]
 }
 ]
 }
