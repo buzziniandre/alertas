@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 09:17",
+"atualizado": "25/12 10:01",
 "alertas": [
 {
 "id": 1835,
@@ -257,6 +257,11 @@
 "f": "Poder360",
 "t": "Cleitinho e AGU anunciam acordo de R$ 19 bi para aliviar dívida de MG",
 "l": "https://www.poder360.com.br/poder-brasil/cleitinho-e-agu-anunciam-acordo-de-r-19-bi-para-aliviar-divida-de-mg/"
+},
+{
+"f": "SBT News",
+"t": "R$ 19 bi anunciados por Cleitinho não podem abater dívida diretamente",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/r-19-bi-anunciados-por-cleitinho-nao-podem-abater-divida-diretamente"
 }
 ]
 },
@@ -1741,17 +1746,6 @@
 "sub": "Anderson Pomini deve assumir o Ministério de Portos e Aeroportos, enquanto o deputado federal Murilo Galdino irá para Pesca e Aquicultura",
 "hora": "23/12 10:17",
 "p": 1798031847,
-"outros": []
-},
-{
-"id": 1738,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Lula encaminha Portos e Aeroportos com nome indicado por Republicanos",
-"link": "https://veja.abril.com.br/politica/lula-encaminha-portos-e-aeroportos-com-nome-indicado-por-republicanos/",
-"sub": "Presidente teria aceito indicação de Anderson Pomini para a pasta após sugestão de Marcos Pereira",
-"hora": "23/12 09:57",
-"p": 1798030671,
 "outros": []
 }
 ]
