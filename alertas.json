@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 10:21",
+"atualizado": "25/12 10:28",
 "alertas": [
 {
 "id": 1835,
@@ -1713,17 +1713,6 @@
 "sub": "Trabuco deve indicar subsecretário Toneto para chefia de gabinete da Fazenda, avançando na equipe econômica",
 "hora": "23/12 10:29",
 "p": 1798032571,
-"outros": []
-},
-{
-"id": 1741,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "IPCA-15 acende alerta com pressão dos alimentos sobre os serviços",
-"link": "https://veja.abril.com.br/economia/ipca-15-acende-alerta-com-pressao-dos-alimentos-sobre-os-servicos/",
-"sub": "Prévia encerra 2026 em 5,08%, com piora na composição do índice e risco de novos repasses de custos em 2027",
-"hora": "23/12 10:26",
-"p": 1798032391,
 "outros": []
 }
 ]
