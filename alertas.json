@@ -1,5 +1,5 @@
 {
-"atualizado": "24/12 21:09",
+"atualizado": "24/12 22:18",
 "alertas": [
 {
 "id": 1828,
@@ -10,7 +10,13 @@
 "sub": "Celina Leão saciona lei que cria estatal para assumirobrigações do BRB Cristiano Mariz/Agência O Globo A governadora do Distrito Federal, Celina Leão (PP), sancionou a lei que autoriza a criação de uma empresa pública para assumir parte das obrigações do Banco de Brasília (BRB) e receber ativos deco",
 "hora": "24/12 20:59",
 "p": 1798156751,
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "DF sanciona lei para criação de estatal voltada à recuperação do BRB",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/df-sanciona-lei-para-criacao-de-estatal-voltada-a-recuperacao-do-brb"
+}
+]
 },
 {
 "id": 1827,
@@ -1927,23 +1933,6 @@
 "hora": "22/12 22:49",
 "p": 1797990564,
 "outros": []
-},
-{
-"id": 1722,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Gás do Povo terá novos preços de referência em 2027; entenda o que muda",
-"link": "https://sbtnews.sbt.com.br/noticia/brasil/gas-do-povo-novos-precos-referencia-2027",
-"sub": "Valores serão reajustados em janeiro para sete estados e, em fevereiro e março, para todo o país; gratuidade do botijão permanece",
-"hora": "22/12 22:11",
-"p": 1797988301,
-"outros": [
-{
-"f": "UOL",
-"t": "Gás do Povo terá novos preços de referência em 2027; botijão segue gratuito",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/22/gas-do-povo-muda-precos-de-referencia-e-mantem-botijao-gratis.ghtm"
-}
-]
 }
 ]
 }
