@@ -1,201 +1,194 @@
 {
  "periodo": [
-  "23/12 00:00",
-  "24/12 00:00"
+  "24/12 00:00",
+  "25/12 00:00"
  ],
  "ciclos": {
-  "total": 635,
+  "total": 645,
   "falhos": 0,
-  "maior_intervalo_sem_ciclo_bom_min": 6,
-  "duracao_media_s": 16
+  "maior_intervalo_sem_ciclo_bom_min": 5,
+  "duracao_media_s": 14
  },
  "eventos": [
   {
    "tipo": "fonte",
    "fonte": "Valor (impresso)",
-   "n": 137,
+   "n": 645,
    "de": "00:00",
-   "ate": "05:04",
-   "exemplo": "https://valor.globo.com/impresso/20261223/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261223/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+   "ate": "23:59",
+   "exemplo": "https://valor.globo.com/impresso/20261224/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261224/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   {
    "tipo": "fonte_vazia",
    "fonte": "Valor (impresso)",
-   "n": 137,
+   "n": 645,
    "de": "00:00",
-   "ate": "05:04",
+   "ate": "23:59",
    "exemplo": "https://valor.globo.com/impresso/{data}/"
   },
   {
    "tipo": "gemini",
    "fonte": "gemini-flash-lite-latest",
-   "n": 107,
-   "de": "00:02",
-   "ate": "23:53",
+   "n": 61,
+   "de": "00:00",
+   "ate": "22:11",
    "exemplo": "HTTP 503"
-  },
-  {
-   "tipo": "fonte",
-   "fonte": "Veja",
-   "n": 101,
-   "de": "05:02",
-   "ate": "21:36",
-   "exemplo": "https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
   },
   {
    "tipo": "gemini",
    "fonte": "gemini-3.5-flash-lite",
-   "n": 77,
-   "de": "00:02",
-   "ate": "23:53",
-   "exemplo": "HTTP 503"
+   "n": 52,
+   "de": "00:00",
+   "ate": "04:51",
+   "exemplo": "HTTP 429"
   },
   {
    "tipo": "fonte",
-   "fonte": "UOL",
-   "n": 11,
-   "de": "00:09",
-   "ate": "23:47",
-   "exemplo": "https://rss.uol.com.br/feed/noticias.xml: The read operation timed out"
+   "fonte": "Veja",
+   "n": 37,
+   "de": "06:01",
+   "ate": "20:53",
+   "exemplo": "https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+  },
+  {
+   "tipo": "telegram",
+   "fonte": "getUpdates",
+   "n": 17,
+   "de": "22:14",
+   "ate": "22:14",
+   "exemplo": "Bad Gateway"
   },
   {
    "tipo": "fonte_vazia",
    "fonte": "UOL",
-   "n": 4,
-   "de": "08:36",
-   "ate": "17:35",
+   "n": 6,
+   "de": "00:34",
+   "ate": "21:02",
    "exemplo": "https://rss.uol.com.br/feed/noticias.xml"
   },
   {
-   "tipo": "gemini",
-   "fonte": "gemini-3.1-flash-lite",
-   "n": 2,
-   "de": "16:36",
-   "ate": "23:37",
-   "exemplo": "The read operation timed out"
+   "tipo": "fonte",
+   "fonte": "UOL",
+   "n": 5,
+   "de": "00:29",
+   "ate": "05:18",
+   "exemplo": "https://rss.uol.com.br/feed/noticias.xml: The read operation timed out"
   },
   {
-   "tipo": "gemini",
-   "fonte": "gemini-flash-latest",
-   "n": 2,
-   "de": "16:38",
-   "ate": "23:38",
-   "exemplo": "The read operation timed out"
-  },
-  {
-   "tipo": "gemini",
-   "fonte": "gemma-4-31b-it",
-   "n": 2,
-   "de": "16:38",
-   "ate": "23:38",
-   "exemplo": "HTTP 503"
+   "tipo": "fonte",
+   "fonte": "PlatôBR",
+   "n": 1,
+   "de": "07:08",
+   "ate": "07:08",
+   "exemplo": "https://platobr.com.br/feed: [Errno 111] Connection refused"
   }
  ],
- "fontes_sem_noticia": [],
+ "fontes_sem_noticia": [
+  "Valor (impresso)"
+ ],
  "lidos_por_fonte": {
-  "CBN": 38,
-  "CNN Brasil": 195,
-  "Estadão": 51,
-  "Folha": 202,
-  "G1": 44,
-  "Metrópoles": 310,
-  "O Globo": 260,
-  "PlatôBR": 8,
-  "Poder360": 73,
-  "SBT News": 65,
-  "UOL": 569,
-  "Valor": 153,
-  "Valor (impresso)": 39,
-  "Veja": 172
+  "CBN": 27,
+  "CNN Brasil": 165,
+  "Estadão": 34,
+  "Folha": 155,
+  "G1": 17,
+  "Metrópoles": 188,
+  "O Globo": 168,
+  "PlatôBR": 4,
+  "Poder360": 66,
+  "SBT News": 55,
+  "UOL": 365,
+  "Valor": 68,
+  "Veja": 48
  },
  "gemini": {
-  "chamadas": 484,
-  "tokens_in": 3117317,
-  "tokens_out": 147467
+  "chamadas": 443,
+  "tokens_in": 2790996,
+  "tokens_out": 89942
  },
  "alertas": {
-  "total": 81,
-  "fatos_repetidos_sem_aviso": 85
+  "total": 24,
+  "fatos_repetidos_sem_aviso": 13
  },
  "atraso_alerta_min": {
-  "mediana": 2.4677831451098124,
-  "p90": 9.770305585861205,
-  "max": 20.15319632291794,
+  "mediana": 2.7254308263460794,
+  "p90": 13.343183501561482,
+  "max": 167.72506233056387,
   "mais_lentos": [
    {
-    "min": 20,
-    "fonte": "Estadão",
-    "titulo": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz"
+    "min": 168,
+    "fonte": "Metrópoles",
+    "titulo": "Em 2022, Alckmin já defendia Ministério da Segurança e câmeras nas fardas"
    },
    {
-    "min": 15,
-    "fonte": "O Globo",
-    "titulo": "Carros importados devem ficar até 45% mais caros com nova regra que taxa montadoras que não produzem no país"
+    "min": 17,
+    "fonte": "UOL",
+    "titulo": "Lula 4 pode ter 41 ministérios e superar recorde de Dilma Rousseff"
    },
    {
-    "min": 14,
-    "fonte": "O Globo",
-    "titulo": "Ativista e deputada federal Jack Rocha será ministra da Igualdade Racial"
+    "min": 13,
+    "fonte": "CBN",
+    "titulo": "Lula deve anunciar equipe completa do governo nos próximos dias"
    }
   ]
  },
  "atraso_coleta_min": {
   "CBN": {
-   "mediana": 7.2,
-   "p90": 19.5,
-   "n": 38
+   "mediana": 13.3,
+   "p90": 27.6,
+   "n": 27
   },
   "Estadão": {
-   "mediana": 10.2,
-   "p90": 22.6,
-   "n": 51
+   "mediana": 11.7,
+   "p90": 26.8,
+   "n": 34
   },
   "Folha": {
-   "mediana": 4.4,
-   "p90": 6.8,
-   "n": 201
+   "mediana": 4.7,
+   "p90": 6.2,
+   "n": 155
   },
   "G1": {
-   "mediana": 3.7,
-   "p90": 5.2,
-   "n": 43
+   "mediana": 3.2,
+   "p90": 6.1,
+   "n": 17
   },
   "O Globo": {
-   "mediana": 8.5,
-   "p90": 15.4,
-   "n": 260
+   "mediana": 7.9,
+   "p90": 15.1,
+   "n": 168
   },
   "PlatôBR": {
    "mediana": 1.5,
-   "p90": 2.1,
-   "n": 7
+   "p90": 1.6,
+   "n": 4
   },
   "Poder360": {
-   "mediana": 1.5,
-   "p90": 2.4,
-   "n": 73
-  },
-  "SBT News": {
-   "mediana": 2.7,
-   "p90": 4.7,
+   "mediana": 1.7,
+   "p90": 2.6,
    "n": 65
   },
+  "SBT News": {
+   "mediana": 2.8,
+   "p90": 4.5,
+   "n": 55
+  },
   "UOL": {
-   "mediana": 4.2,
-   "p90": 10.9,
-   "n": 569
+   "mediana": 4.4,
+   "p90": 11.8,
+   "n": 364
   },
   "Valor": {
-   "mediana": 6.4,
-   "p90": 9.5,
-   "n": 153
+   "mediana": 5.6,
+   "p90": 9.2,
+   "n": 68
   },
   "Veja": {
-   "mediana": 2.3,
-   "p90": 4.7,
-   "n": 172
+   "mediana": 1.6,
+   "p90": 3.0,
+   "n": 48
   }
  },
- "gerado": "2026-12-24 06:46",
- "texto": "Robô de notícias — saúde de 23/12 00:00 a 24/12 00:00\n\nCiclos: 635 (0 com problema); maior intervalo sem ciclo bom: 6 min; duração média 16 s.\nGemini: 484 chamadas, 3,117,317 tokens de entrada, 147,467 de saída.\nAlertas: 81; fatos repetidos por outros veículos (sem notificação): 85.\n\nERROS E FALHAS\n- fonte não respondeu — Valor (impresso): 137x (00:00–05:04). Ex.: https://valor.globo.com/impresso/20261223/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261223/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n- fonte respondeu sem notícias — Valor (impresso): 137x (00:00–05:04). Ex.: https://valor.globo.com/impresso/{data}/\n- Gemini recusou — gemini-flash-lite-latest: 107x (00:02–23:53). Ex.: HTTP 503\n- fonte não respondeu — Veja: 101x (05:02–21:36). Ex.: https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- Gemini recusou — gemini-3.5-flash-lite: 77x (00:02–23:53). Ex.: HTTP 503\n- fonte não respondeu — UOL: 11x (00:09–23:47). Ex.: https://rss.uol.com.br/feed/noticias.xml: The read operation timed out\n- fonte respondeu sem notícias — UOL: 4x (08:36–17:35). Ex.: https://rss.uol.com.br/feed/noticias.xml\n- Gemini recusou — gemini-3.1-flash-lite: 2x (16:36–23:37). Ex.: The read operation timed out\n- Gemini recusou — gemini-flash-latest: 2x (16:38–23:38). Ex.: The read operation timed out\n- Gemini recusou — gemma-4-31b-it: 2x (16:38–23:38). Ex.: HTTP 503\n\nATRASO (minutos)\nDo horário de publicação ao alerta: mediana 2, 90% até 10, máximo 20.\n  · 20 min — Estadão: Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz\n  · 15 min — O Globo: Carros importados devem ficar até 45% mais caros com nova regra que taxa montadoras que não produzem no país\n  · 14 min — O Globo: Ativista e deputada federal Jack Rocha será ministra da Igualdade Racial\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 7.2 / 19.5 (n=38)\n  · Estadão: 10.2 / 22.6 (n=51)\n  · Folha: 4.4 / 6.8 (n=201)\n  · G1: 3.7 / 5.2 (n=43)\n  · O Globo: 8.5 / 15.4 (n=260)\n  · PlatôBR: 1.5 / 2.1 (n=7)\n  · Poder360: 1.5 / 2.4 (n=73)\n  · SBT News: 2.7 / 4.7 (n=65)\n  · UOL: 4.2 / 10.9 (n=569)\n  · Valor: 6.4 / 9.5 (n=153)\n  · Veja: 2.3 / 4.7 (n=172)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
+ "gerado": "2026-12-25 06:45",
+ "texto": "Robô de notícias — saúde de 24/12 00:00 a 25/12 00:00\n\nCiclos: 645 (0 com problema); maior intervalo sem ciclo bom: 5 min; duração média 14 s.\nGemini: 443 chamadas, 2,790,996 tokens de entrada, 89,942 de saída.\nAlertas: 24; fatos repetidos por outros veículos (sem notificação): 13.\n\nERROS E FALHAS\n- fonte não respondeu — Valor (impresso): 645x (00:00–23:59). Ex.: https://valor.globo.com/impresso/20261224/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261224/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n- fonte respondeu sem notícias — Valor (impresso): 645x (00:00–23:59). Ex.: https://valor.globo.com/impresso/{data}/\n- Gemini recusou — gemini-flash-lite-latest: 61x (00:00–22:11). Ex.: HTTP 503\n- Gemini recusou — gemini-3.5-flash-lite: 52x (00:00–04:51). Ex.: HTTP 429\n- fonte não respondeu — Veja: 37x (06:01–20:53). Ex.: https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- Telegram — getUpdates: 17x (22:14–22:14). Ex.: Bad Gateway\n- fonte respondeu sem notícias — UOL: 6x (00:34–21:02). Ex.: https://rss.uol.com.br/feed/noticias.xml\n- fonte não respondeu — UOL: 5x (00:29–05:18). Ex.: https://rss.uol.com.br/feed/noticias.xml: The read operation timed out\n- fonte não respondeu — PlatôBR: 1x (07:08–07:08). Ex.: https://platobr.com.br/feed: [Errno 111] Connection refused\n- Fontes sem nenhuma notícia no período: Valor (impresso)\n\nATRASO (minutos)\nDo horário de publicação ao alerta: mediana 3, 90% até 13, máximo 168.\n  · 168 min — Metrópoles: Em 2022, Alckmin já defendia Ministério da Segurança e câmeras nas fardas\n  · 17 min — UOL: Lula 4 pode ter 41 ministérios e superar recorde de Dilma Rousseff\n  · 13 min — CBN: Lula deve anunciar equipe completa do governo nos próximos dias\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 13.3 / 27.6 (n=27)\n  · Estadão: 11.7 / 26.8 (n=34)\n  · Folha: 4.7 / 6.2 (n=155)\n  · G1: 3.2 / 6.1 (n=17)\n  · O Globo: 7.9 / 15.1 (n=168)\n  · PlatôBR: 1.5 / 1.6 (n=4)\n  · Poder360: 1.7 / 2.6 (n=65)\n  · SBT News: 2.8 / 4.5 (n=55)\n  · UOL: 4.4 / 11.8 (n=364)\n  · Valor: 5.6 / 9.2 (n=68)\n  · Veja: 1.6 / 3.0 (n=48)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
 }
