@@ -1,6 +1,17 @@
 {
-"atualizado": "24/12 22:58",
+"atualizado": "25/12 00:19",
 "alertas": [
+{
+"id": 1829,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Governo renova auxílio a importadores de diesel por mais 30 dias",
+"link": "https://www.poder360.com.br/poder-economia/governo-renova-auxilio-a-importadores-de-diesel-por-mais-30-dias/",
+"sub": "Medida foi publicada em edição extra do Diário Oficial da União de 24 de dezembro e entra em vigor no dia 27",
+"hora": "25/12 00:17",
+"p": 1798168671,
+"outros": []
+},
 {
 "id": 1828,
 "nota": 7,
@@ -15,6 +26,11 @@
 "f": "SBT News",
 "t": "DF sanciona lei para criação de estatal voltada à recuperação do BRB",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/df-sanciona-lei-para-criacao-de-estatal-voltada-a-recuperacao-do-brb"
+},
+{
+"f": "PlatôBR",
+"t": "O novo desafio de Celina no Congresso após o acordo sobre o BRB",
+"l": "https://platobr.com.br/o-novo-desafio-de-celina-no-congresso-apos-o-acordo-sobre-o-brb"
 }
 ]
 },
