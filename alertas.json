@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 17:07",
+"atualizado": "25/12 17:09",
 "alertas": [
 {
 "id": 1847,
@@ -1077,23 +1077,6 @@
 "hora": "23/12 17:07",
 "p": 1798056434,
 "outros": []
-},
-{
-"id": 1776,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Boulos é anunciado como ministro da Secretaria-Geral da Presidência no quarto mandato de Lula",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/23/boulos-e-anunciado-como-ministro-da-secretaria-geral-da-presidencia-no-quarto-mandato-de-lula.ghtml",
-"sub": "O Palácio do Planalto anunciou nesta quarta-feira a manutenção de Guilherme Boulos, recém-filiado ao PT, como ministro da Secretaria-Geral da Presidência no quarto mandato de Luiz Inácio Lula da Silva. A pasta é responsável pela interlocução com movimentos sociais. Apesar de o anúncio só ter sido fe",
-"hora": "23/12 16:59",
-"p": 1798055993,
-"outros": [
-{
-"f": "UOL",
-"t": "Lula mantém Boulos como ministro após filiação ao PT",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-mantem-boulos-como-ministro-e-recebe-sua-filiacao-ao-pt.ghtm"
-}
-]
 }
 ]
 }
