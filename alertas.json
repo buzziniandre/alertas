@@ -1,6 +1,17 @@
 {
-"atualizado": "25/12 12:17",
+"atualizado": "25/12 12:19",
 "alertas": [
+{
+"id": 1838,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Cleitinho anuncia acordo de R$ 19 bilhões para a dívida de Minas Gerais com a União",
+"link": "https://www.cnnbrasil.com.br/politica/cleitinho-anuncia-acordo-de-r-19-bilhoes-para-a-divida-de-minas-gerais-com-a-uniao/",
+"sub": "Acordo de R$ 19 bilhões para a dívida de Minas Gerais traz impacto fiscal relevante para os ativos.",
+"hora": "25/12 12:19",
+"p": 1798211975,
+"outros": []
+},
 {
 "id": 1837,
 "nota": 7,
@@ -135,6 +146,11 @@
 "f": "UOL",
 "t": "DF sanciona lei que cria empresa pública para reestruturação do BRB",
 "l": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/25/celina-leao-sanciona-lei-que-cria-empresa-publica-para-reestruturacao-do-brb.htm"
+},
+{
+"f": "Veja",
+"t": "Governo do Distrito Federal cria estatal para administrar reestruturação do BRB",
+"l": "https://veja.abril.com.br/economia/governo-do-distrito-federal-cria-estatal-para-administrar-reestruturacao-do-brb/"
 }
 ]
 },
