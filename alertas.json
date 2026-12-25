@@ -1,6 +1,17 @@
 {
-"atualizado": "25/12 13:17",
+"atualizado": "25/12 13:49",
 "alertas": [
+{
+"id": 1841,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Sóstenes critica possível ida de advogado de Lulinha para ministério",
+"link": "https://www.metropoles.com/brasil/sostenes-critica-possivel-ida-de-advogado-de-lulinha-para-ministerio",
+"sub": "Repercussão política sobre possível nomeação na Justiça com impacto na articulação do governo",
+"hora": "25/12 13:49",
+"p": 1798217340,
+"outros": []
+},
 {
 "id": 1839,
 "nota": 7,
@@ -10,6 +21,17 @@
 "sub": "Nomeação de ex-ministra para chefiar a comunicação da Fazenda afeta equipe econômica e diretrizes fiscais.",
 "hora": "25/12 13:04",
 "p": 1798214662,
+"outros": []
+},
+{
+"id": 1840,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Ex-ministra de Dilma será chefe da comunicação de Trabuco na Fazenda",
+"link": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/25/ex-ministra-de-dilma-sera-chefe-da-comunicacao-de-trabuco-na-fazenda.htm",
+"sub": "jornalista Helena Chagas vai chefiar a Assessoria Especial de Comunicação Social do Ministério da Fazenda na gestão de Luiz Carlos Trabuco, a partir de janeiro. Com graduação em Jornalismo e mestrad...",
+"hora": "25/12 12:54",
+"p": 1798214040,
 "outros": []
 },
 {
