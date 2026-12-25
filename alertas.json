@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 19:10",
+"atualizado": "25/12 19:12",
 "alertas": [
 {
 "id": 1848,
@@ -826,38 +826,6 @@
 "hora": "23/12 19:04",
 "p": 1798063445,
 "outros": []
-},
-{
-"id": 1788,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Receita e Comitê Gestor ampliam prazo para empresas se adaptarem à reforma tributária",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/23/receita-e-comit-gestor-ampliam-prazo-para-empresas-se-adaptarem-reforma-tributria.ghtml",
-"sub": "A Receita Federal e o Comitê Gestor do IBS (CGIBS) prorrogaram até 28 de fevereiro de 2027 o programa de conformidade de 2026, que prevê a não responsabilização dos contribuintes por eventuais erros na emissão de documentos fiscais durante o período de transição da reforma tributária, desde que seja",
-"hora": "23/12 19:03",
-"p": 1798063381,
-"outros": [
-{
-"f": "Poder360",
-"t": "Adiamento da reforma vale mesmo com destaque de Dino, diz governo",
-"l": "https://www.poder360.com.br/poder-economia/adiamento-da-reforma-vale-mesmo-com-destaque-de-dino-diz-governo/"
-},
-{
-"f": "O Globo",
-"t": "Reforma Tributária: apesar do adiamento para março, notas fiscais terão alíquotas de novos tributos a partir de janeiro",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/23/em-comunicado-receita-e-comite-gestor-do-ibs-detalham-transicao-para-novos-impostos-da-reforma-tributaria-apos-adiamento.ghtml"
-},
-{
-"f": "UOL",
-"t": "Receita e Comitê Gestor adiam prazo de adaptação da reforma tributária",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/23/reforma-tributaria-receita-comite-gestor-prazo-adaptacao.ghtm"
-},
-{
-"f": "Estadão",
-"t": "O risco que justificou adiar a reforma tributária",
-"l": "https://www.estadao.com.br/economia/o-risco-que-justificou-adiar-a-reforma-tributaria/"
-}
-]
 }
 ]
 }
