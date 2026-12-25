@@ -1,6 +1,17 @@
 {
-"atualizado": "25/12 13:06",
+"atualizado": "25/12 13:17",
 "alertas": [
+{
+"id": 1839,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Ex-ministra de Dilma será chefe da comunicação de Trabuco na Fazenda",
+"link": "https://www.estadao.com.br/economia/ex-ministra-de-dilma-sera-chefe-da-comunicacao-de-trabuco-na-fazenda/",
+"sub": "Nomeação de ex-ministra para chefiar a comunicação da Fazenda afeta equipe econômica e diretrizes fiscais.",
+"hora": "25/12 13:04",
+"p": 1798214662,
+"outros": []
+},
 {
 "id": 1838,
 "nota": 8,
