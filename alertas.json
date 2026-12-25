@@ -1,6 +1,17 @@
 {
-"atualizado": "25/12 00:19",
+"atualizado": "25/12 03:32",
 "alertas": [
+{
+"id": 1830,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Em primeira leva de anúncios, Lula confirma permanência de 13 ministros no próximo mandato",
+"link": "https://www.cnnbrasil.com.br/politica/em-primeira-leva-de-anuncios-lula-confirma-permanencia-de-13-ministros-no-proximo-mandato/",
+"sub": "Confirmação oficial de 13 nomes na esplanada sinaliza continuidade e alinhamento político do governo",
+"hora": "25/12 03:32",
+"p": 1798180343,
+"outros": []
+},
 {
 "id": 1829,
 "nota": 7,
