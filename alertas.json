@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 13:04",
+"atualizado": "25/12 13:06",
 "alertas": [
 {
 "id": 1838,
@@ -1487,38 +1487,6 @@
 "f": "G1",
 "t": "Lula anuncia Rui Costa como ministro de Minas e Energia no próximo mandato",
 "l": "https://g1.globo.com/politica/noticia/2026/12/23/planalto-anuncia-rui-costa-como-futuro-ministro-de-minas-e-energia.ghtml"
-}
-]
-},
-{
-"id": 1758,
-"nota": 10,
-"fonte": "CNN Brasil",
-"titulo": "Trabuco confirma Samuel Pessôa, George Santoro e Laura Carvalho na Fazenda",
-"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-confirma-samuel-pessoa-george-santoro-e-laura-carvalho-na-fazenda/",
-"sub": "Trabuco confirma Samuel Pessôa, George Santoro e Laura Carvalho na Fazenda, definindo a equipe econômica.",
-"hora": "23/12 13:05",
-"p": 1798041950,
-"outros": [
-{
-"f": "G1",
-"t": "Quem é Samuel Pessôa, economista do BTG e pesquisador da FGV, anunciado para a equipe de Trabuco",
-"l": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-samuel-pessoa-economista-do-btg-e-pesquisador-da-fgv-anunciado-para-a-equipe-de-trabuco.ghtml"
-},
-{
-"f": "Estadão",
-"t": "Trabuco confirma Samuel Pessôa, George Santoro Felipe Salto e Laura Carvalho na Fazenda",
-"l": "https://www.estadao.com.br/economia/equipe-de-trabuco-tera-george-santoro-samuel-pessoa-e-laura-carvalho/"
-},
-{
-"f": "O Globo",
-"t": "Quem é Samuel Pessôa? Conheça o perfil do novo secretário de Política Econômica da Fazenda",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/23/quem-e-samuel-pessoa-conheca-o-perfil-do-novo-secretario-de-politica-economica-da-fazenda.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Trabuco terá na equipe economista ligada à Open Society",
-"l": "https://www.poder360.com.br/poder-economia/trabuco-tera-na-equipe-economista-ligada-a-open-society/"
 }
 ]
 }
