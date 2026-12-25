@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 14:04",
+"atualizado": "25/12 14:13",
 "alertas": [
 {
 "id": 1841,
@@ -1440,39 +1440,6 @@
 "f": "Veja",
 "t": "Lula oficializa Rui Costa como novo ministro de Minas e Energia",
 "l": "https://veja.abril.com.br/politica/lula-oficializa-rui-costa-como-novo-ministro-de-minas-e-energia/"
-}
-]
-},
-{
-"id": 1761,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Presidente licenciado do Corinthians pede a Lula Marco Aurélio na Justiça",
-"link": "https://www.poder360.com.br/poder-governo/presidente-licenciado-do-corinthians-pede-a-lula-marco-aurelio-na-justica/",
-"sub": "Em carta, Osmar Stabile defende a nomeação do advogado e coordenador do grupo Prerrogativas para o próximo governo",
-"hora": "23/12 14:10",
-"p": 1798045834,
-"outros": []
-},
-{
-"id": 1760,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Lula anuncia Rui Costa como novo ministro de Minas e Energia",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/lula-anuncia-rui-costa-como-novo-ministro-de-minas-e-energia.shtml",
-"sub": "O presidente Lula ( PT ) anunciou Rui Costa (PT) como novo ministro de Minas e Energia nesta quarta-feira (23). O ex-ministro da Casa Civil era o nome sugerido pelo PT da Bahia, um dos diretórios mais poderosos do partido. Leia mais (12/23/2026 - 14h08)",
-"hora": "23/12 14:08",
-"p": 1798045680,
-"outros": [
-{
-"f": "Valor",
-"t": "Lula anuncia Rui Costa para Ministério de Minas e Energia",
-"l": "https://valor.globo.com/politica/noticia/2026/12/23/lula-anuncia-rui-costa-para-ministerio-de-minas-e-energia.ghtml"
-},
-{
-"f": "Estadão",
-"t": "Governo oficializa Rui Costa como ministro de Minas e Energia no Lula 4",
-"l": "https://www.estadao.com.br/politica/governo-oficializa-rui-costa-como-ministro-de-minas-e-energia-no-lula-4/"
 }
 ]
 }
