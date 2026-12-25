@@ -1,6 +1,17 @@
 {
-"atualizado": "25/12 08:50",
+"atualizado": "25/12 08:59",
 "alertas": [
+{
+"id": 1835,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Governo reforça discurso contra as bets no país",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/governo-reforca-discurso-contra-as-bets-no-pais",
+"sub": "Planalto celebra fim das bets em pronunciamento de Natal e Fazenda sinaliza outorgas em troca da aprovação definitiva no Congresso das apostas online",
+"hora": "25/12 08:58",
+"p": 1798199914,
+"outros": []
+},
 {
 "id": 1834,
 "nota": 8,
