@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 04:34",
+"atualizado": "25/12 05:07",
 "alertas": [
 {
 "id": 1833,
@@ -1932,28 +1932,6 @@
 "sub": "A arrecadação com a tributação de lucros e dividendos não deve alcançar nem 30% da estimativa original do governo para 2026, segundo estudo elaborado pelo economista José Roberto Afonso e outros pesquisadores da Finance Consultoria com base em dados da Receita Federal . Leia mais (12/23/2026 - 06h00",
 "hora": "23/12 06:00",
 "p": 1798016400,
-"outros": []
-},
-{
-"id": 1728,
-"nota": 8,
-"fonte": "Valor (impresso)",
-"titulo": "Trabuco avança na escolha de equipe da Fazenda",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/23/trabuco-avanca-na-escolha-de-equipe-da-fazenda.ghtml",
-"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "23/12 05:00",
-"p": 1798012801,
-"outros": []
-},
-{
-"id": 1727,
-"nota": 8,
-"fonte": "Valor (impresso)",
-"titulo": "Trabuco avança na definição da equipe, que deverá ter Pessôa, Santoro, Laura Carvalho e Borges",
-"link": "https://valor.globo.com/impresso/noticia/2026/12/23/trabuco-avanca-na-definicao-da-equipe-que-devera-ter-pessoa-santoro-laura-carvalho-e-borges.ghtml",
-"sub": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, avançou na definição dos nomes que deverão compor a sua equipe. Para a Secretaria de Política Econômica (SPE), o indicado deve ser Samuel Pessôa, pesquisador de perfil mais liberal do Instituto Brasileiro de Economia da Fundação Getulio Vargas (FGV",
-"hora": "23/12 05:00",
-"p": 1798012800,
 "outros": []
 }
 ]
