@@ -1,6 +1,17 @@
 {
-"atualizado": "25/12 03:52",
+"atualizado": "25/12 04:12",
 "alertas": [
+{
+"id": 1833,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Trabuco herdará Orçamento de R$ 2,8 trilhões com apenas 10,6% dos gastos passíveis de remanejamento",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-herdara-orcamento-de-r-28-trilhoes-com-apenas-106-dos-gastos-passiveis-de-remanejamento/",
+"sub": "Levantamento mostra o tamanho do Orçamento sob a gestão de Trabuco na Fazenda e rigidez dos gastos.",
+"hora": "25/12 04:12",
+"p": 1798182734,
+"outros": []
+},
 {
 "id": 1830,
 "nota": 7,
@@ -32,7 +43,13 @@
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) chega ao quarto mandato com a previsão de alcançar o maior número de ministérios em início de governo desde a redemocratização. A expectativa é de 41 pastas no primeiro escalão da gestão, superando a marca de 39 registrada na segunda passagem de Dilma Rous",
 "hora": "25/12 03:30",
 "p": 1798180200,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Após recorde de ministras em 2023, Lula 4 terá menos mulheres na Esplanada",
+"l": "https://www.metropoles.com/brasil/apos-recorde-de-ministras-em-2023-lula-4-tera-menos-mulheres-na-esplanada"
+}
+]
 },
 {
 "id": 1829,
