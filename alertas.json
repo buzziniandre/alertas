@@ -1,6 +1,17 @@
 {
-"atualizado": "25/12 16:29",
+"atualizado": "25/12 16:42",
 "alertas": [
+{
+"id": 1843,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Ex-ministra será chefe da comunicação da Fazenda sob Trabuco",
+"link": "https://valor.globo.com/politica/noticia/2026/12/25/ex-ministra-sera-chefe-da-comunicacao-da-fazenda-sob-trabuco.ghtml",
+"sub": "O Ministério da Fazenda anunciou nesta quinta-feira (24) a jornalista Helena Chagas como chefe da assessoria de comunicação da pasta durante a gestão de Luiz Carlos Trabuco. Chagas foi ministra-chefe da Secretaria de Comunicação Social entre 2011 e 2014, no primeiro mandato de Dilma Rousseff (PT). N",
+"hora": "25/12 16:37",
+"p": 1798227449,
+"outros": []
+},
 {
 "id": 1842,
 "nota": 7,
@@ -1252,43 +1263,6 @@
 "f": "Folha",
 "t": "Quem é Jack Rocha, anunciada por Lula como futura ministra da Igualdade Racial",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/quem-e-jack-rocha-anunciada-por-lula-como-futura-ministra-da-igualdade-racial.shtml"
-}
-]
-},
-{
-"id": 1770,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Planalto anuncia Reginaldo Lopes como ministro da Secom no quarto mandato de Lula",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/23/planalto-anuncia-reginaldo-lopes-como-ministro-da-secom-no-quarto-mandato-de-lula.ghtml",
-"sub": "O Palácio do Planalto anunciou nesta quarta-feira o deputado Reginaldo Lopes (PT-MG) como ministro da Secretria de Comunicação Social (Secom). Ele substituirá o marqueteiro Sidônio Palmeira. A troca acontece em meio a ampliação da influência do deputado federal André Janones (Rede-MG), aliado de Reg",
-"hora": "23/12 16:30",
-"p": 1798054214,
-"outros": [
-{
-"f": "O Globo",
-"t": "Benedita da Silva é anunciada como ministra de nova pasta voltada para políticas públicas para os idosos",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/benedita-da-silva-e-anunciada-como-ministra-de-nova-pasta-voltada-para-politicas-publicas-para-os-idosos.ghtml"
-},
-{
-"f": "Veja",
-"t": "Lula anuncia mais dez novos ministros para compor seu governo em 2027",
-"l": "https://veja.abril.com.br/politica/lula-anuncia-mais-dez-novos-ministros-para-compor-seu-governo-em-2027/"
-},
-{
-"f": "Valor",
-"t": "Lula anuncia Camilo, Gleisi, Messias e mais cinco para novo ministério",
-"l": "https://valor.globo.com/politica/noticia/2026/12/23/lula-anuncia-camilo-gleisi-messias-e-mais-cinco-para-novo-ministerio.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Lula confirma dez nomes para compor Esplanada dos Ministérios no próximo ano; lista inclui Gleisi, Boulos e Camilo",
-"l": "https://www.cnnbrasil.com.br/politica/lula-confirma-dez-nomes-para-compor-esplanada-dos-ministerios-no-proximo-ano-lista-inclui-gleisi-boulos-e-camilo/"
-},
-{
-"f": "UOL",
-"t": "Lula anuncia Camilo Santana para a Casa Civil no quarto mandato",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-escolhe-camilo-santana-para-a-casa-civil-do-quarto-mandato.ghtm"
 }
 ]
 }
