@@ -1,6 +1,17 @@
 {
-"atualizado": "25/12 16:49",
+"atualizado": "25/12 16:51",
 "alertas": [
+{
+"id": 1845,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Ex-ministra de Dilma vai chefiar comunicação da Fazenda na gestão Trabuco",
+"link": "https://www.cnnbrasil.com.br/economia/ex-ministra-de-dilma-vai-chefiar-comunicacao-da-fazenda-na-gestao-trabuco/",
+"sub": "Anúncio de equipe de comunicação para o Ministério da Fazenda sob Trabuco.",
+"hora": "25/12 16:51",
+"p": 1798228291,
+"outros": []
+},
 {
 "id": 1844,
 "nota": 7,
@@ -1140,53 +1151,6 @@
 "f": "CBN",
 "t": "Cleitinho anuncia liberação de quase R$ 19 bilhões do governo federal para Minas Gerais",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/24/cleitinho-anuncia-liberacao-de-quase-r-19-bilhoes-do-governo-federal-para-minas-gerais.ghtml"
-}
-]
-},
-{
-"id": 1772,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Ativista e deputada federal Jack Rocha será ministra da Igualdade Racial",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/23/ativista-e-deputada-federal-jack-rocha-sera-ministra-da-igualdade-racial.ghtml",
-"sub": "Reeleita deputada federal em outubro, a ativista Jack Rocha (PT-ES) irá assumir o Ministério da Igualdade Racial após convite do presidente reeleito Luiz Inácio Lula da Silva (PT). A escolha foi confirmada pelo Palácio do Planalto nesta quarta-feira. Jack Rocha já foi presidente estadual do PT no Es",
-"hora": "23/12 16:35",
-"p": 1798054548,
-"outros": [
-{
-"f": "O Globo",
-"t": "Planalto anuncia Miriam Belchior como ministra de secretaria de 'projetos estratégicos' no Lula 4",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/planalto-anuncia-miriam-belchior-como-ministra-de-secretaria-de-projetos-estrategicos-no-lula-4.ghtml"
-},
-{
-"f": "G1",
-"t": "Saiba quem é a deputada federal Jack Rocha, nova ministra da Igualdade Racial de Lula",
-"l": "https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-deputada-federal-jack-rocha-como-ministra-da-igualdade-racial.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Quem é Jack Rocha, deputada que assumirá Ministério da Igualdade Racial",
-"l": "https://www.metropoles.com/brasil/quem-e-jack-rocha-deputada-que-assumira-ministerio-da-igualdade-racial"
-},
-{
-"f": "UOL",
-"t": "Lula leva deputada capixaba para Ministério da Igualdade Racial",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-escolhe-deputada-capixaba-para-igualdade-racial.ghtm"
-},
-{
-"f": "G1",
-"t": "'Senti que era uma convocação', diz Jack Rocha sobre convite para assumir o Ministério da Igualdade Racial",
-"l": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/23/quem-e-jack-rocha-deputada-federal-do-es-que-assumira-o-ministerio-da-igualdade-racial-no-governo-lula.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Saiba quem é Jack Rocha, nova ministra da Igualdade Racial",
-"l": "https://www.poder360.com.br/poder-governo/saiba-quem-e-jack-rocha-nova-ministra-da-igualdade-racial/"
-},
-{
-"f": "Folha",
-"t": "Quem é Jack Rocha, anunciada por Lula como futura ministra da Igualdade Racial",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/quem-e-jack-rocha-anunciada-por-lula-como-futura-ministra-da-igualdade-racial.shtml"
 }
 ]
 }
