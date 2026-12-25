@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 17:14",
+"atualizado": "25/12 17:32",
 "alertas": [
 {
 "id": 1847,
@@ -1037,33 +1037,6 @@
 "f": "Folha",
 "t": "Fazenda ganha em qualidade, mas autonomia é dúvida",
 "l": "https://www1.folha.uol.com.br/opiniao/2026/12/fazenda-ganha-em-qualidade-mas-autonomia-e-duvida.shtml"
-}
-]
-},
-{
-"id": 1778,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Lula mantém Boulos, Jorge Messias e Vinicius Carvalho no 4º mandato",
-"link": "https://www.poder360.com.br/poder-governo/lula-mantem-boulos-jorge-messias-e-vinicius-carvalho-no-4o-mandato/",
-"sub": "Titulares da Secretaria-Geral da Presidência, da AGU e da CGU estão entre os 10 nomes anunciados pelo Planalto",
-"hora": "23/12 17:28",
-"p": 1798057701,
-"outros": [
-{
-"f": "O Globo",
-"t": "Lula mantém Jorge Messias na AGU e Vinicius Carvalho na CGU para quarto mandato",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-mantem-jorge-messias-na-agu-e-vinicius-carvalho-na-cgu-para-quarto-mandato.ghtml"
-},
-{
-"f": "UOL",
-"t": "Lula mantém Jorge Messias na AGU após rejeição ao STF",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-mantem-jorge-messias-na-agu-apos-rejeicao-ao-stf.ghtm"
-},
-{
-"f": "CNN Brasil",
-"t": "Messias agradece Lula por permanência na AGU e diz que vai \"prosseguir a serviço do país\"",
-"l": "https://www.cnnbrasil.com.br/politica/messias-agradece-lula-por-permanencia-na-agu-e-diz-que-vai-prosseguir-a-servico-do-pais/"
 }
 ]
 }
