@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 08:59",
+"atualizado": "25/12 09:03",
 "alertas": [
 {
 "id": 1835,
@@ -1775,93 +1775,6 @@
 "hora": "23/12 09:15",
 "p": 1798028115,
 "outros": []
-},
-{
-"id": 1735,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Prévia da inflação sobe 0,67% em dezembro e encerra 2026 acima do teto da meta",
-"link": "https://veja.abril.com.br/economia/previa-da-inflacao-sobe-067-em-dezembro-e-encerra-2026-acima-do-teto-da-meta/",
-"sub": "O número ficou acima do esperado pelo mercado, que estimava um IPCA-15 de 0,68% no período",
-"hora": "23/12 09:01",
-"p": 1798027293,
-"outros": [
-{
-"f": "Poder360",
-"t": "Prévia da inflação sobe 0,67% em dezembro; em 12 meses, vai a 5,08%",
-"l": "https://www.poder360.com.br/poder-economia/previa-da-inflacao-sobe-067-em-dezembro-em-12-meses-vai-a-508/"
-},
-{
-"f": "CNN Brasil",
-"t": "IPCA-15: \"Prévia da inflação\" tem alta de 0,67% em dezembro, aponta IBGE",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/ipca-15-previa-da-inflacao-dezembro-2026/"
-},
-{
-"f": "UOL",
-"t": "IPCA-15 sobe 0,67% em dezembro, diz IBGE",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/23/ipca-15-sobe-067-em-dezembro-diz-ibge.htm"
-},
-{
-"f": "SBT News",
-"t": "Prévia da inflação fecha 2026 em 5,08%, maior alta desde 2022",
-"l": "https://sbtnews.sbt.com.br/noticia/economia/previa-da-inflacao-acelera-em-dezembro-e-fecha-2026-em-5-08"
-},
-{
-"f": "CBN",
-"t": "IPCA-15: prévia da inflação fecha 2026 em 5,08% e fica acima do teto da meta",
-"l": "https://cbn.globo.com/economia/noticia/2026/12/23/ipca-15-previa-da-inflacao-fecha-2026-em-508percent-e-fica-acima-do-teto-da-meta.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Prévia da inflação sobe 0,67% em dezembro e fecha ano acima do teto da meta",
-"l": "https://www.metropoles.com/brasil/ipca-15-previa-da-inflacao-sobe-067-em-dezembro-e-fecha-ano-acima-do-teto-da-meta"
-},
-{
-"f": "Valor",
-"t": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 com alta de 5,08%",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/23/ipca-15-sobe-067percent-em-dezembro-e-fecha-2026-com-alta-de-508percent.ghtml"
-},
-{
-"f": "Veja",
-"t": "Tomate, passagens aéreas e energia elétrica puxam alta da inflação em dezembro",
-"l": "https://veja.abril.com.br/economia/tomate-passagens-aereas-e-energia-eletrica-puxam-alta-da-inflacao-em-dezembro/"
-},
-{
-"f": "CNN Brasil",
-"t": "Alimentos sobem 1,34% no IPCA 15 de dezembro e pressionam a inflação",
-"l": "https://www.cnnbrasil.com.br/agro/alimentos-sobem-134-no-ipca-15-de-dezembro-e-pressionam-a-inflacao/"
-},
-{
-"f": "Estadão",
-"t": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 acima do teto da meta",
-"l": "https://www.estadao.com.br/economia/ipca-15-sobe-067-em-dezembro-e-fecha-2026-acima-do-teto-da-meta/"
-},
-{
-"f": "Veja",
-"t": "Inflação acima de 5% complica planos de redução da Selic",
-"l": "https://veja.abril.com.br/coluna/macro-intelligence/inflacao-acima-de-5-complica-planos-de-reducao-da-selic/"
-},
-{
-"f": "O Globo",
-"t": "IPCA-15 sobe em linha com as expectativas, mas composição surpreende negativamente",
-"l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/ipca-15-sobe-em-linha-com-as-expectativas-mas-composicao-surpreende-negativamente.ghtml"
-},
-{
-"f": "G1",
-"t": "Preço dos alimentos: o que ficou mais caro e o que barateou em 2026",
-"l": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/23/preco-dos-alimentos-o-que-ficou-mais-caro-e-o-que-barateou-em-2026.ghtml"
-},
-{
-"f": "Valor",
-"t": "Prévia da inflação reforça expectativa de preços pressionados no início de 2027, diz ASA",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/23/prvia-da-inflao-refora-expectativa-de-preos-pressionados-no-incio-de-2027-diz-asa.ghtml"
-},
-{
-"f": "O Globo",
-"t": "O que mais pesou no bolso e o que aliviou em 2026? Tomate subiu 188%; veja os destaques da inflação",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/23/o-que-mais-pesou-no-bolso-e-o-que-aliviou-em-2026-tomate-subiu-188percent-veja-os-destaques-da-inflacao.ghtml"
-}
-]
 }
 ]
 }
