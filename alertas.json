@@ -1,6 +1,17 @@
 {
-"atualizado": "25/12 20:23",
+"atualizado": "25/12 20:25",
 "alertas": [
+{
+"id": 1849,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Lula anuncia nova live com Janones no sábado",
+"link": "https://www.poder360.com.br/poder-governo/lula-anuncia-nova-live-com-janones-no-sabado/",
+"sub": "Presidente deve anunciar novos ministros; dentre os confirmados, estão nomes presentes também no Lula 3, como Alexandre Padilha e Guilherme Boulos",
+"hora": "25/12 20:23",
+"p": 1798241029,
+"outros": []
+},
 {
 "id": 1848,
 "nota": 7,
