@@ -1,6 +1,17 @@
 {
-"atualizado": "26/12 13:08",
+"atualizado": "26/12 13:10",
 "alertas": [
+{
+"id": 1878,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Alckmin: Coaf segue indefinido e estrutura da Segurança sai semana que vem",
+"link": "https://www.metropoles.com/brasil/alckmin-preve-definir-estrutura-da-seguranca-publica-na-proxima-semana",
+"sub": "Manchete atualizada (antes: “Alckmin prevê definir estrutura da Segurança Pública na próxima semana”). Vice-presidente afirma que decreto da nova pasta está em elaboração e diz que ainda avalia nomes para compor a equipe",
+"hora": "26/12 13:10",
+"p": 1798301450,
+"outros": []
+},
 {
 "id": 1876,
 "nota": 7,
@@ -10,17 +21,23 @@
 "sub": "Manchete atualizada (antes: “Lula confirma Kassab nas Cidades e cobra fidelidade de partidos da base”). presidente Lula (PT) confirmou que Gilberto Kassab, presidente nacional do PSD, assumirá o Ministério das Cidades, e a ex-governadora Fátima Bezerra (PR-RN), a pasta da Mulheres em seu novo govern",
 "hora": "26/12 13:08",
 "p": 1798301311,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Lula confirma Kassab e anuncia Fátima Bezerra no Ministério das Mulheres",
+"l": "https://valor.globo.com/politica/noticia/2026/12/26/lula-diz-que-ja-escolheu-quase-todos-os-ministros-mas-anuncio-ficara-para-o-ano-novo.ghtml"
+}
+]
 },
 {
-"id": 1875,
+"id": 1877,
 "nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Alckmin prevê definir estrutura da Segurança Pública na próxima semana",
-"link": "https://www.metropoles.com/brasil/alckmin-preve-definir-estrutura-da-seguranca-publica-na-proxima-semana",
-"sub": "Vice-presidente afirma que decreto da nova pasta está em elaboração e diz que ainda avalia nomes para compor a equipe",
-"hora": "26/12 12:53",
-"p": 1798300420,
+"fonte": "Poder360",
+"titulo": "Após negar novos anúncios, Lula cita Kassab e Domingos Neto no 4º mandato",
+"link": "https://www.poder360.com.br/poder-governo/apos-negar-novos-anuncios-lula-cita-kassab-e-domingos-neto-no-4o-mandato/",
+"sub": "Petista já havia convidado presidente do PSD e deputado cearense para comandar Cidades e Agricultura no próximo mandato",
+"hora": "26/12 13:08",
+"p": 1798301308,
 "outros": []
 },
 {
@@ -75,18 +92,13 @@
 {
 "id": 1869,
 "nota": 7,
-"fonte": "Valor",
-"titulo": "Lula diz que já escolheu 'quase todos' os ministros e novos anúncios serão feitos no 'Ano Novo'",
-"link": "https://valor.globo.com/politica/noticia/2026/12/26/lula-diz-que-ja-escolheu-quase-todos-os-ministros-mas-anuncio-ficara-para-o-ano-novo.ghtml",
-"sub": "Manchete atualizada (antes: “Lula diz que já escolheu 'quase todos' os ministros do quarto mandato, mas anúncio ficará para o Ano Novo”). O presidente Luiz Inácio Lula da Silva (PT) afirmou neste sábado (26) que só irá anunciar os novos ministros no \"Ano Novo\", entre os próximos dias 31 e 1°. Ele re",
-"hora": "26/12 12:34",
-"p": 1798299267,
+"fonte": "UOL",
+"titulo": "Lula adia anúncio de ministros para dia do ano novo: 'Se não começo ano com notícia velha'",
+"link": "https://mais.uol.com.br/v/17435363",
+"sub": "O presidente Lula (PT) comentou neste sábado (26) os ministérios de seu quarto mandato.Acompanhe a cobertura completa das principais notícias do dia em https://www.uol.com.br» Se inscreva no UOL no YouTube: http://www.youtube.com/uol » Se inscreva no UOL no Instagram: https://www.instagram.com/uolof",
+"hora": "26/12 12:40",
+"p": 1798299626,
 "outros": [
-{
-"f": "UOL",
-"t": "Lula adia anúncio de ministros para dia do ano novo: 'Se não começo ano com notícia velha'",
-"l": "https://mais.uol.com.br/v/17435363"
-},
 {
 "f": "Folha",
 "t": "Lula adia anúncio de equipe ministerial completa, mas confirma Kassab e Fátima Bezerra",
