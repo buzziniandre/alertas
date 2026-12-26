@@ -1,5 +1,5 @@
 {
-"atualizado": "26/12 04:40",
+"atualizado": "26/12 04:47",
 "alertas": [
 {
 "id": 1854,
@@ -643,38 +643,6 @@
 "f": "Folha",
 "t": "Homens são dois terços dos nomes anunciados por Lula para o 1º escalão do novo mandato",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/homens-sao-dois-tercos-dos-nomes-anunciados-por-lula-para-o-1o-escalao-do-novo-mandato.shtml"
-}
-]
-},
-{
-"id": 1806,
-"nota": 8,
-"fonte": "Poder360",
-"titulo": "Governo oficializa prorrogação de imposto sobre exportação de petróleo",
-"link": "https://www.poder360.com.br/poder-governo/governo-oficializa-prorrogacao-de-imposto-sobre-exportacao-de-petroleo/",
-"sub": "Cobrança foi estendida por 2 meses; tributo foi criado para conter efeitos da alta do petróleo com a guerra no Irã",
-"hora": "24/12 04:46",
-"p": 1798098362,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Governo prorroga imposto de exportação de petróleo por dois meses",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-prorroga-imposto-de-exportacao-de-petroleo-por-dois-meses/"
-},
-{
-"f": "Folha",
-"t": "Governo oficializa cobrança de imposto sobre exportação de petróleo por mais 60 dias",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/governo-oficializa-cobranca-de-imposto-sobre-exportacao-de-petroleo-por-mais-60-dias.shtml"
-},
-{
-"f": "O Globo",
-"t": "Governo prorroga cobrança de imposto sobre exportação de petróleo por mais 60 dias",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/24/governo-prorroga-cobranca-de-imposto-sobre-exportacao-de-petroleo-por-mais-60-dias.ghtml"
-},
-{
-"f": "Valor",
-"t": "Governo formaliza prorrogação por 60 dias do imposto sobre exportação de petróleo",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/24/governo-formaliza-prorrogao-por-60-dias-do-imposto-sobre-exportao-de-petrleo.ghtml"
 }
 ]
 },
