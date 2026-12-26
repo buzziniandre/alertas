@@ -1,5 +1,5 @@
 {
-"atualizado": "26/12 08:07",
+"atualizado": "26/12 08:16",
 "alertas": [
 {
 "id": 1858,
@@ -583,73 +583,6 @@
 "hora": "24/12 09:34",
 "p": 1798115690,
 "outros": []
-},
-{
-"id": 1811,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "Salário mínimo vai subir para R$ 1.743 a partir de 1º de janeiro de 2027",
-"link": "https://cbn.globo.com/economia/noticia/2026/12/24/salario-minimo-vai-subir-para-r-1743-a-partir-de-1o-de-janeiro-de-2027.ghtml",
-"sub": "O salário mínimo vai subir para R$ 1743 a partir de primeiro de janeiro de 2027. O decreto que fixa o novo valor foi assinado pelo presidente Lula no dia 23 de dezembro. O reajuste representa um aumento de R$ 122 em relação ao piso de 2026, que era de R$ 1.621, uma alta de 7,53 %. Com a mudança, o v",
-"hora": "24/12 08:06",
-"p": 1798110361,
-"outros": [
-{
-"f": "Folha",
-"t": "Lula publica decreto com novo valor do salário mínimo, de R$ 1.743 em 2027; veja o que muda",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-com-o-novo-salario-minimo-de-r-1743-em-2027.shtml"
-},
-{
-"f": "Metrópoles",
-"t": "Governo Lula publica decreto com novo salário mínimo de R$ 1.743 em 2027",
-"l": "https://www.metropoles.com/brasil/governo-lula-publica-decreto-com-novo-salario-minimo-de-r-1-743-em-2027"
-},
-{
-"f": "Valor",
-"t": "Lula assina decreto que fixa novo salário mínimo; veja valor",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/24/lula-assina-decreto-que-fixa-novo-salario-minimo-veja-valor.ghtml"
-},
-{
-"f": "Estadão",
-"t": "Salário mínimo vai subir para R$ 1.743 a partir de 1º de janeiro de 2027",
-"l": "https://www.estadao.com.br/economia/salario-minimo-vai-subir-para-r-1743-a-partir-de-1-de-janeiro-de-2027/"
-},
-{
-"f": "UOL",
-"t": "Salário mínimo de 2027 sobe para R$1.743; veja histórico de todos valores",
-"l": "https://brasilescola.uol.com.br/noticias/salario-minimo-de-2027-sera-de-r1743-relembre-os-valores-desde-a-criacao-do-real/3133637.html"
-},
-{
-"f": "CNN Brasil",
-"t": "Governo publica decreto e novo salário mínimo passará a valer a partir de 1º de janeiro de 2027",
-"l": "https://www.cnnbrasil.com.br/economia/governo-publica-decreto-e-novo-salario-minimo-passara-a-valer-a-partir-de-1o-de-janeiro-de-2027/"
-},
-{
-"f": "UOL",
-"t": "Lula publica decreto do salário mínimo para 2027 com dois valores por hora; entenda",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/salario-minimo-tera-dois-valores-por-hora-em-2027-veja-quais.ghtm"
-},
-{
-"f": "UOL",
-"t": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-"l": "https://tnonline.uol.com.br/noticias/cotidiano/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado-1184877"
-},
-{
-"f": "Poder360",
-"t": "Governo publica decreto que fixa o salário mínimo em R$ 1.743",
-"l": "https://www.poder360.com.br/poder-economia/governo-publica-decreto-que-fixa-o-salario-minimo-em-r-1-743/"
-},
-{
-"f": "SBT News",
-"t": "Governo publica decreto que fixa salário mínimo em R$ 1.743",
-"l": "https://sbtnews.sbt.com.br/noticia/economia/governo-publica-decreto-que-fixa-salario-minimo-em-r-1-743"
-},
-{
-"f": "Veja",
-"t": "Governo confirma aumento do salário mínimo para R$ 1.743 em 2027",
-"l": "https://veja.abril.com.br/economia/governo-confirma-aumento-do-salario-minimo-para-r-1-743-em-2027/"
-}
-]
 }
 ]
 }
