@@ -1,6 +1,17 @@
 {
-"atualizado": "26/12 12:09",
+"atualizado": "26/12 12:18",
 "alertas": [
+{
+"id": 1867,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Alckmin diz que não há decisão sobre tranferir Coaf para Segurança Pública: 'Normalmente fica na Fazenda ou no Banco Central'",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/26/alckmin-diz-que-nao-ha-decisao-sobre-tranferir-coaf-para-seguranca-publica-normalmente-fica-na-fazenda-ou-no-banco-central.ghtml",
+"sub": "O vice-presidente e próximo ministro da Segurança Pública, Geraldo Alckmin (PSB), afirmou neste sábado que na maior parte dos países as unidades de inteligência financeira \"normalmente\" ficam na estrutura do ministério da Fazenda ou do Banco Central. Integrantes do governo Lula têm discutido interna",
+"hora": "26/12 12:11",
+"p": 1798297877,
+"outros": []
+},
 {
 "id": 1866,
 "nota": 8,
@@ -10,7 +21,13 @@
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste sábado (26) que só irá anunciar os novos ministros no \"Ano Novo\", entre os próximos dias 31 e 1°. Ele ressaltou, contudo, que já está com \"quase todos\" os nomes definidos para o primeiro escalão do quarto mandato dele. \"Eu já estou com quase",
 "hora": "26/12 12:04",
 "p": 1798297460,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Lula diz ter todos ministros definidos, mas adia anúncios para o Ano-Novo",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/26/ministros-lula-4-anuncio.ghtm"
+}
+]
 },
 {
 "id": 1865,
