@@ -1,6 +1,17 @@
 {
-"atualizado": "25/12 23:07",
+"atualizado": "26/12 03:07",
 "alertas": [
+{
+"id": 1851,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Promessa de Lula, tarifa zero está travada no Congresso há cinco anos",
+"link": "https://www.cnnbrasil.com.br/politica/promessa-de-lula-tarifa-zero-esta-travada-no-congresso-ha-cinco-anos/",
+"sub": "Discussão e travamento da tarifa zero no Congresso envolve gasto público permanente de impacto fiscal relevante.",
+"hora": "26/12 03:07",
+"p": 1798265245,
+"outros": []
+},
 {
 "id": 1850,
 "nota": 7,
@@ -225,7 +236,13 @@
 "sub": "Diante da perspectiva de um Senado mais hostil ao Palácio do Planalto no próximo mandato, o presidente Luiz Inácio Lula da Silva tem privilegiado a Câmara na montagem da Esplanada dos Ministérios, acolhendo indicações de aliados do presidente da Casa, Hugo Motta (Republicanos-PB), e partidos do Cent",
 "hora": "25/12 03:30",
 "p": 1798180200,
-"outros": []
+"outros": [
+{
+"f": "PlatôBR",
+"t": "Nova Esplanada indica Lula 4 mais pragmático na busca pelo apoio do Centrão",
+"l": "https://platobr.com.br/nova-esplanada-indica-lula-4-mais-pragmatico-na-busca-pelo-apoio-do-centrao"
+}
+]
 },
 {
 "id": 1832,
@@ -328,7 +345,13 @@
 "sub": "Ruy Muniz deve assumir em fevereiro de 2027 a vaga de Reginaldo Lopes na Câmara após a indicação do deputado para a Secom (Secretaria de Comunicação Social) do governo Lula.",
 "hora": "24/12 16:28",
 "p": 1798140518,
-"outros": []
+"outros": [
+{
+"f": "PlatôBR",
+"t": "O 'entra e sai' de ex-governadores do DF no Congresso Nacional",
+"l": "https://platobr.com.br/o-entra-e-sai-de-ex-governadores-do-df-no-congresso-nacional"
+}
+]
 },
 {
 "id": 1824,
