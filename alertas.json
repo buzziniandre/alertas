@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 22:23",
+"atualizado": "25/12 22:41",
 "alertas": [
 {
 "id": 1850,
@@ -686,38 +686,6 @@
 "f": "Folha",
 "t": "Contag defende ministra do Desenvolvimento Agrário e diz ser contra pasta ir para o MST",
 "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/contag-defende-ministra-do-desenvolvimento-agrario-e-diz-ser-contra-pasta-ir-para-o-mst.shtml"
-}
-]
-},
-{
-"id": 1801,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz",
-"link": "https://www.estadao.com.br/economia/aneel-janeiro-bandeira-tarifaria-verde-sem-custo-extra-conta-luz/",
-"sub": "Anúncio de bandeira verde em janeiro reduz pressões inflacionárias de curto prazo com impacto indireto em juros.",
-"hora": "23/12 22:20",
-"p": 1798075201,
-"outros": [
-{
-"f": "Valor",
-"t": "Aneel mantém bandeira verde e conta de luz segue sem cobrança adicional em janeiro",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/23/aneel-mantm-bandeira-verde-e-conta-de-luz-segue-sem-cobrana-adicional-em-janeiro.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Conta de luz: Aneel anuncia bandeira tarifária verde para janeiro",
-"l": "https://www.metropoles.com/brasil/conta-de-luz-aneel-anuncia-bandeira-tarifaria-verde-para-janeiro"
-},
-{
-"f": "SBT News",
-"t": "Sem taxa extra: Aneel mantém bandeira verde para janeiro",
-"l": "https://sbtnews.sbt.com.br/noticia/economia/sem-taxa-extra-aneel-mantem-bandeira-verde-para-janeiro"
-},
-{
-"f": "O Globo",
-"t": "Mesmo com calorão, conta de luz não terá cobrança extra em janeiro",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/24/mesmo-com-calorao-conta-de-luz-nao-tera-cobranca-extra-em-janeiro.ghtml"
 }
 ]
 }
