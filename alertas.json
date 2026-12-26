@@ -1,6 +1,17 @@
 {
-"atualizado": "26/12 13:22",
+"atualizado": "26/12 14:18",
 "alertas": [
+{
+"id": 1880,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Alckmin espera definir estrutura do Ministério da Segurança antes da virado do ano",
+"link": "https://www.cnnbrasil.com.br/politica/alckmin-espera-concluir-nova-estrutura-da-seguranca-publica-na-proxima-semana/",
+"sub": "Manchete atualizada (antes: “Alckmin quer concluir formato do Ministério da Segurança Pública antes da virada do ano”).",
+"hora": "26/12 14:18",
+"p": 1798305489,
+"outros": []
+},
 {
 "id": 1878,
 "nota": 7,
@@ -23,11 +34,6 @@
 "p": 1798301311,
 "outros": [
 {
-"f": "Valor",
-"t": "Lula confirma Kassab e anuncia Fátima Bezerra no Ministério das Mulheres",
-"l": "https://valor.globo.com/politica/noticia/2026/12/26/lula-diz-que-ja-escolheu-quase-todos-os-ministros-mas-anuncio-ficara-para-o-ano-novo.ghtml"
-},
-{
 "f": "Metrópoles",
 "t": "Lula anuncia Fátima Bezerra como ministra das Mulheres",
 "l": "https://www.metropoles.com/brasil/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres"
@@ -38,14 +44,69 @@
 "l": "https://www.poder360.com.br/poder-governo/lula-confirma-fatima-bezerra-no-ministerio-das-mulheres/"
 },
 {
-"f": "CNN Brasil",
-"t": "Lula confirma Fátima Bezerra no Ministério da Mulheres",
-"l": "https://www.cnnbrasil.com.br/politica/lula-confirma-fatima-bezerra-no-ministerio-da-mulheres/"
-},
-{
 "f": "SBT News",
 "t": "Fátima Bezerra assumirá Ministério das Mulheres em 2027",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/fatima-bezerra-assumira-ministerio-das-mulheres-em-2027"
+},
+{
+"f": "UOL",
+"t": "Lula: Kassab será ministro das Cidades; Fátima Bezerra ficará com Pasta das Mulheres",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/26/lula-kassab-sera-ministro-das-cidades-fatima-bezerra-ficara-com-pasta-das-mulheres.htm"
+},
+{
+"f": "SBT News",
+"t": "Lula anuncia em live Kassab e Bezerra para ministérios",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-anuncia-mais-dois-ministros-em-live-no-you-tube-neste-sabado-26"
+},
+{
+"f": "Veja",
+"t": "Lula anuncia Fátima Bezerra, governadora do RN, como ministra das Mulheres",
+"l": "https://veja.abril.com.br/brasil/lula-anuncia-fatima-bezerra-governadora-do-rn-como-ministra-das-mulheres/"
+},
+{
+"f": "UOL",
+"t": "Lula confirma Kassab em Cidades, anuncia Fátima Bezerra para Mulheres e adia lista final",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/26/lula-confirma-kassab-em-cidades-anuncia-fatima-bezerra-para-mulheres-e-adia-lista-final.htm"
+},
+{
+"f": "O Globo",
+"t": "Lula diz que está com 'quase todos os ministros escolhidos', confirma Kassab e Fátima Bezerra, mas adia anúncio de restante da equipe",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/26/lula-diz-que-deixara-anuncio-de-novos-ministros-de-seu-governo-para-o-ano-novo.ghtml"
+},
+{
+"f": "UOL",
+"t": "Lula diz que partidos com ministérios devem votar com governo e confirma Kassab nas Cidades",
+"l": "https://mais.uol.com.br/v/17435368"
+},
+{
+"f": "Metrópoles",
+"t": "Saiba quem é Gilberto Kassab, que será ministro das Cidades de Lula",
+"l": "https://www.metropoles.com/brasil/saiba-quem-e-gilberto-kassab-que-sera-ministro-das-cidades-de-lula"
+},
+{
+"f": "Valor",
+"t": "Lula confirma Kassab e Fátima Bezerra, e diz que está com 'quase todos os ministros escolhidos'",
+"l": "https://valor.globo.com/politica/noticia/2026/12/26/lula-diz-que-ja-escolheu-quase-todos-os-ministros-mas-anuncio-ficara-para-o-ano-novo.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Conheça a trajetória de Fátima Bezerra, que será ministra das Mulheres",
+"l": "https://www.metropoles.com/brasil/conheca-a-trajetoria-de-fatima-bezerra-que-sera-ministra-das-mulheres"
+},
+{
+"f": "CNN Brasil",
+"t": "Lula confirma Kassab no comando das Cidades e diz que presidente do PSD tem direito de ser “ministro de qualquer coisa\"",
+"l": "https://www.cnnbrasil.com.br/politica/lula-confirma-convite-para-kassab-comandar-ministerio-das-cidades/"
+},
+{
+"f": "CNN Brasil",
+"t": "Lula anuncia Fátima Bezerra, governadora do RN, como ministra da Mulheres no próximo mandato",
+"l": "https://www.cnnbrasil.com.br/politica/lula-confirma-fatima-bezerra-no-ministerio-da-mulheres/"
+},
+{
+"f": "UOL",
+"t": "Lula confirma Fátima Bezerra no Ministério da Mulher: 'Grande companheira do PT'",
+"l": "https://mais.uol.com.br/v/17435370"
 }
 ]
 },
@@ -104,18 +165,18 @@
 "outros": [
 {
 "f": "O Globo",
-"t": "Com passagens pelas gestões Dilma, Temer e Tarcísio, Kassab é escolhido por Lula e será ministro das Cidades",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/26/com-passagens-pelas-gestoes-dilma-temer-e-tarcisio-kassab-e-escolhido-por-lula-e-sera-ministro-das-cidades.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Lula confirma convite para Kassab comandar Ministério das Cidades",
-"l": "https://www.cnnbrasil.com.br/politica/lula-confirma-convite-para-kassab-comandar-ministerio-das-cidades/"
+"t": "Lula anuncia Fátima Bezerra como ministra das Mulheres de seu quarto mandato",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres-de-seu-quarto-mandato.ghtml"
 },
 {
 "f": "O Globo",
-"t": "Lula anuncia Fátima Bezerra como ministra das Mulheres de seu quarto mandato",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres-de-seu-quarto-mandato.ghtml"
+"t": "Kassab é escolhido por Lula para comandar Ministério das Cidades e traça plano para expandir PSD",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/26/com-passagens-pelas-gestoes-dilma-temer-e-tarcisio-kassab-e-escolhido-por-lula-e-sera-ministro-das-cidades.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Lula anuncia Kassab e Fátima Bezerra no 4º mandato",
+"l": "https://www.poder360.com.br/poder-governo/lula-anuncia-kassab-e-fatima-bezerra-no-4o-mandato/"
 }
 ]
 },
@@ -128,17 +189,6 @@
 "sub": "Prestes a assumir o Ministério da Segurança Pública no quarto mandato do presidente Lula (PT), o vice-presidente, Geraldo Alckmin, afirmou que a pasta a ser criada em 2027 atuará em parceria com o Ministério da Defesa. A parceria tem o objetivo de combater o crime nas fronteiras do Brasil.",
 "hora": "26/12 12:46",
 "p": 1798300012,
-"outros": []
-},
-{
-"id": 1872,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Alckmin quer concluir formato do Ministério da Segurança Pública antes da virada do ano",
-"link": "https://www.cnnbrasil.com.br/politica/alckmin-espera-concluir-nova-estrutura-da-seguranca-publica-na-proxima-semana/",
-"sub": "Manchete atualizada (antes: “Alckmin espera concluir nova estrutura do Ministério da Segurança Pública na próxima semana”).",
-"hora": "26/12 12:43",
-"p": 1798299821,
 "outros": []
 },
 {
@@ -190,11 +240,6 @@
 "hora": "26/12 12:15",
 "p": 1798298115,
 "outros": [
-{
-"f": "O Globo",
-"t": "Lula diz que está com 'quase todos os ministros escolhidos', mas deixará anúncio de novos nomes para o Ano Novo",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/26/lula-diz-que-deixara-anuncio-de-novos-ministros-de-seu-governo-para-o-ano-novo.ghtml"
-},
 {
 "f": "UOL",
 "t": "Lula diz já ter quase todos os ministros escolhidos, mas que não pode anunciar agora",
