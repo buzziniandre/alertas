@@ -1,5 +1,5 @@
 {
-"atualizado": "26/12 04:31",
+"atualizado": "26/12 04:40",
 "alertas": [
 {
 "id": 1854,
@@ -7,9 +7,9 @@
 "fonte": "Metrópoles",
 "titulo": "Em busca de apoio, Lula deve ter um terço dos ministérios com congressistas",
 "link": "https://www.metropoles.com/brasil/em-busca-de-apoio-lula-deve-ter-um-terco-dos-ministerios-com-congressistas",
-"sub": "Acomodação de congressistas em um terço dos ministérios afeta a base aliada e a governabilidade fiscal.",
-"hora": "26/12 04:31",
-"p": 1798270311,
+"sub": "Presidente aposta em deputados e senadores para ampliar base governista e garantir maior sustentação política no Congresso a partir de 2027",
+"hora": "26/12 04:30",
+"p": 1798270217,
 "outros": []
 },
 {
@@ -677,17 +677,6 @@
 "l": "https://valor.globo.com/brasil/noticia/2026/12/24/governo-formaliza-prorrogao-por-60-dias-do-imposto-sobre-exportao-de-petrleo.ghtml"
 }
 ]
-},
-{
-"id": 1805,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Rusga com Tarcísio, proximidade com França: quem é Anderson Pomini, que deve assumir ministério em meio a crise no Republicanos",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/24/rusga-com-tarcisio-proximidade-com-franca-quem-e-anderson-pomini-que-deve-assumir-ministerio-em-meio-a-crise-no-republicanos.ghtml",
-"sub": "O presidente Lula (PT) aceitou indicação do Republicanos e deve convidar o atual diretor-presidente do Porto de Santos, Anderson Pomini, para assumir o Ministério de Portos e Aeroportos. Como mostrou o GLOBO, o nome de Pomini encontrou resistências entre integrantes do PT paulista, que atribuíam ao",
-"hora": "24/12 04:30",
-"p": 1798097400,
-"outros": []
 },
 {
 "id": 1807,
