@@ -1,6 +1,17 @@
 {
-"atualizado": "26/12 11:51",
+"atualizado": "26/12 11:58",
 "alertas": [
+{
+"id": 1864,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Lula guarda nomes de ministros para anunciar no Ano Novo",
+"link": "https://www.poder360.com.br/poder-governo/lula-guarda-nomes-de-ministros-para-anunciar-no-ano-novo/",
+"sub": "Presidente diz que já escolheu integrantes da equipe, mas quer reservar anúncios para o réveillon e começar 2027 com novidades",
+"hora": "26/12 11:56",
+"p": 1798297019,
+"outros": []
+},
 {
 "id": 1863,
 "nota": 7,
@@ -15,6 +26,11 @@
 "f": "SBT News",
 "t": "\"Vou deixar notícia para o Ano Novo\", diz Lula sobre escolha de ministros",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/vou-deixar-noticia-para-o-ano-novo-diz-lula-sobre-escolha-de-ministros"
+},
+{
+"f": "Metrópoles",
+"t": "Lula deixa anúncio de novos ministros para 2027: \"Notícia de ano-novo\"",
+"l": "https://www.metropoles.com/brasil/lula-deixa-anuncio-de-novos-ministros-para-2027-noticia-de-ano-novo"
 }
 ]
 },
