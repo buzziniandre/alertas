@@ -1,6 +1,17 @@
 {
-"atualizado": "26/12 17:10",
+"atualizado": "26/12 17:21",
 "alertas": [
+{
+"id": 1885,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
+"link": "https://tnonline.uol.com.br/apucarana-79-anos/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres-1185282",
+"sub": "residente Luiz Inácio Lula da Silva anunciou neste sábado (26), durante live nas redes sociais, mais dois nomes que vão compor sua equipe de ministros a partir de 2027.- LEIA MAIS: Identificadas as 1...",
+"hora": "26/12 17:11",
+"p": 1798315885,
+"outros": []
+},
 {
 "id": 1884,
 "nota": 8,
@@ -266,6 +277,11 @@
 "f": "CBN",
 "t": "Lula anuncia Kassab no Ministério das Cidades e Fátima Bezerra como ministra das Mulheres",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/26/lula-anuncia-kassab-no-ministerio-das-cidades-e-fatima-bezerra-como-ministra-das-mulheres.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Futuro ministro das Cidades, Kassab vai de Tarcísio a Lula em menos de um ano",
+"l": "https://www.cnnbrasil.com.br/politica/futuro-ministro-das-cidades-kassab-vai-de-tarcisio-a-lula-em-menos-de-um-ano/"
 }
 ]
 },
