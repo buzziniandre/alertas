@@ -1,6 +1,17 @@
 {
-"atualizado": "26/12 11:58",
+"atualizado": "26/12 12:00",
 "alertas": [
+{
+"id": 1865,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula elogia Benedita, 84, no Ministério da Pessoa Idosa: 'Está inteiraça'",
+"link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/26/lula-elogia-benedita-84-no-ministerio-da-pessoa-idosa-esta-inteiraca.ghtm",
+"sub": "O presidente Luiz Inácio Lula da Silva elogiou a deputada Benedita da Silva, de 84 anos, para liderar o novo Ministério da Pessoa Idosa e defendeu dar mais qualidade de vida e lazer para a terceira idade.",
+"hora": "26/12 11:58",
+"p": 1798297107,
+"outros": []
+},
 {
 "id": 1864,
 "nota": 8,
