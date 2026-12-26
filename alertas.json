@@ -1,6 +1,17 @@
 {
-"atualizado": "26/12 12:00",
+"atualizado": "26/12 12:09",
 "alertas": [
+{
+"id": 1866,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Lula diz que já escolheu 'quase todos' os ministros do quarto mandato, mas anúncio ficará para o Ano Novo",
+"link": "https://valor.globo.com/politica/noticia/2026/12/26/lula-diz-que-ja-escolheu-quase-todos-os-ministros-mas-anuncio-ficara-para-o-ano-novo.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste sábado (26) que só irá anunciar os novos ministros no \"Ano Novo\", entre os próximos dias 31 e 1°. Ele ressaltou, contudo, que já está com \"quase todos\" os nomes definidos para o primeiro escalão do quarto mandato dele. \"Eu já estou com quase",
+"hora": "26/12 12:04",
+"p": 1798297460,
+"outros": []
+},
 {
 "id": 1865,
 "nota": 7,
@@ -42,6 +53,11 @@
 "f": "Metrópoles",
 "t": "Lula deixa anúncio de novos ministros para 2027: \"Notícia de ano-novo\"",
 "l": "https://www.metropoles.com/brasil/lula-deixa-anuncio-de-novos-ministros-para-2027-noticia-de-ano-novo"
+},
+{
+"f": "CNN Brasil",
+"t": "Lula diz ter quase todos os ministros escolhidos, mas guardará parte dos anúncios para o Ano Novo",
+"l": "https://www.cnnbrasil.com.br/politica/lula-diz-ter-quase-todos-os-ministros-escolhidos-mas-guardara-parte-dos-anuncios-para-o-ano-novo/"
 }
 ]
 },
