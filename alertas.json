@@ -1,6 +1,17 @@
 {
-"atualizado": "26/12 12:43",
+"atualizado": "26/12 12:50",
 "alertas": [
+{
+"id": 1873,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Alckmin quer integração entre Segurança e Defesa contra crimes na fronteira",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/26/geraldo-alckmin-ministerio-da-seguranca-publica.ghtm",
+"sub": "Prestes a assumir o Ministério da Segurança Pública no quarto mandato do presidente Lula (PT), o vice-presidente, Geraldo Alckmin, afirmou que a pasta a ser criada em 2027 atuará em parceria com o Ministério da Defesa. A parceria tem o objetivo de combater o crime nas fronteiras do Brasil.",
+"hora": "26/12 12:46",
+"p": 1798300012,
+"outros": []
+},
 {
 "id": 1872,
 "nota": 7,
@@ -21,7 +32,13 @@
 "sub": "Manchete atualizada (antes: “Lula diz que já escolheu 'quase todos' os ministros do quarto mandato, mas anúncio ficará para o Ano Novo”). O presidente Luiz Inácio Lula da Silva (PT) afirmou neste sábado (26) que só irá anunciar os novos ministros no \"Ano Novo\", entre os próximos dias 31 e 1°. Ele re",
 "hora": "26/12 12:34",
 "p": 1798299267,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Lula adia anúncio de ministros para dia do ano novo: 'Se não começo ano com notícia velha'",
+"l": "https://mais.uol.com.br/v/17435363"
+}
+]
 },
 {
 "id": 1871,
