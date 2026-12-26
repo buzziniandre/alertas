@@ -1,5 +1,5 @@
 {
-"atualizado": "26/12 06:34",
+"atualizado": "26/12 06:36",
 "alertas": [
 {
 "id": 1857,
@@ -650,23 +650,6 @@
 "hora": "24/12 08:00",
 "p": 1798110000,
 "outros": []
-},
-{
-"id": 1809,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "Lula deve anunciar equipe completa do governo nos próximos dias",
-"link": "https://cbn.globo.com/politica/noticia/2026/12/24/lula-deve-anunciar-equipe-completa-do-governo-nos-proximos-dias.ghtml",
-"sub": "O presidente Lula deve anunciar nos próximos dias a equipe completa que vai fazer parte do governo. Nesta quarta-feira, Camilo Santana foi oficializado como ministro-chefe da Casa Civil. O nome dele vinha sendo especulado como o favorito desde o fim das eleições. O senador esteve à frente da coorden",
-"hora": "24/12 06:21",
-"p": 1798104083,
-"outros": [
-{
-"f": "Folha",
-"t": "Homens são dois terços dos nomes anunciados por Lula para o 1º escalão do novo mandato",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/homens-sao-dois-tercos-dos-nomes-anunciados-por-lula-para-o-1o-escalao-do-novo-mandato.shtml"
-}
-]
 }
 ]
 }
