@@ -1,5 +1,5 @@
 {
-"atualizado": "26/12 10:30",
+"atualizado": "26/12 10:35",
 "alertas": [
 {
 "id": 1861,
@@ -561,28 +561,6 @@
 "hora": "24/12 10:33",
 "p": 1798119214,
 "outros": []
-},
-{
-"id": 1815,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Cleitinho anuncia avanço para abater dívida de MG em R$ 19 bilhões",
-"link": "https://www.metropoles.com/minas-gerais/cleitinho-anuncia-avanco-para-abater-divida-de-mg-em-r-19-bilhoes",
-"sub": "Cleitinho anunciou novidades nas negociações com o Governo Federal referentes à utilização de créditos que o estado tem a receber da União",
-"hora": "24/12 10:31",
-"p": 1798119101,
-"outros": [
-{
-"f": "Poder360",
-"t": "Cleitinho e AGU anunciam acordo de R$ 19 bi para aliviar dívida de MG",
-"l": "https://www.poder360.com.br/poder-brasil/cleitinho-e-agu-anunciam-acordo-de-r-19-bi-para-aliviar-divida-de-mg/"
-},
-{
-"f": "SBT News",
-"t": "R$ 19 bi anunciados por Cleitinho não podem abater dívida diretamente",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/r-19-bi-anunciados-por-cleitinho-nao-podem-abater-divida-diretamente"
-}
-]
 }
 ]
 }
