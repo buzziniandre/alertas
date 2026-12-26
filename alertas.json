@@ -1,5 +1,5 @@
 {
-"atualizado": "26/12 13:10",
+"atualizado": "26/12 13:13",
 "alertas": [
 {
 "id": 1878,
@@ -39,6 +39,28 @@
 "hora": "26/12 13:08",
 "p": 1798301308,
 "outros": []
+},
+{
+"id": 1879,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula diz ter todos ministros definidos, mas adia anúncios para o Ano-Novo",
+"link": "https://mais.uol.com.br/v/17435365",
+"sub": "presidente Lula (PT) afirmou neste sábado (26) que já tem quase todos os ministros escolhidos para o novo governo, mas não revelou novos nomes. Em transmissão ao vivo, o petista disse que pretende d...",
+"hora": "26/12 13:08",
+"p": 1798301301,
+"outros": [
+{
+"f": "G1",
+"t": "Lula anuncia Fátima Bezerra como ministra das Mulheres",
+"l": "https://g1.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Lula anuncia Gilberto Kassab como futuro ministro das Cidades",
+"l": "https://www.metropoles.com/brasil/lula-anuncia-gilberto-kassab-como-futuro-ministro-das-cidades"
+}
+]
 },
 {
 "id": 1874,
