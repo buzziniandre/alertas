@@ -1,6 +1,17 @@
 {
-"atualizado": "26/12 16:32",
+"atualizado": "26/12 16:46",
 "alertas": [
+{
+"id": 1884,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Lula criará assessoria especial econômica no Planalto comandada por número 2 do Planejamento",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/26/lula-criara-assessoria-especial-economica-no-planalto-comandada-por-numero-2-do-planejamento.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva decidiu criar em seu quarto mandato uma assessoria especial econômica que funcionará dentro do Palácio do Planalto. A chefia da área ficará com o economista Guilherme Mello, que é ligado ao PT e atualmente ocupa o posto de secretário executivo do Ministério do",
+"hora": "26/12 16:37",
+"p": 1798313825,
+"outros": []
+},
 {
 "id": 1883,
 "nota": 7,
@@ -766,6 +777,16 @@
 "f": "CBN",
 "t": "Quarto mandato de Lula deve começar maior número de ministérios desde redemocratização",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/25/quarto-mandato-de-lula-deve-comecar-maior-numero-de-ministerios-desde-redemocratizacao.ghtml"
+},
+{
+"f": "Valor",
+"t": "Mulheres devem ocupar menos de 30% dos ministérios de Lula 4; veja os nomes",
+"l": "https://valor.globo.com/politica/noticia/2026/12/24/lula-4-pode-ter-73percent-de-homens-e-so-27percent-de-mulheres-nos-ministerios-veja-os-nomes.ghtml"
+},
+{
+"f": "Valor",
+"t": "Mulheres devem ocupar menos de 30% dos ministérios de Lula 4; veja os nomes",
+"l": "https://valor.globo.com/politica/noticia/2026/12/26/mulheres-devem-ocupar-menos-de-30percent-dos-ministerios-de-lula-4-veja-os-nomes.ghtml"
 }
 ]
 },
