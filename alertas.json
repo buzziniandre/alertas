@@ -1,15 +1,26 @@
 {
-"atualizado": "26/12 12:55",
+"atualizado": "26/12 13:08",
 "alertas": [
+{
+"id": 1876,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula confirma Kassab nas Cidades e Fátima Bezerra na pasta das Mulheres",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/26/lula-confirma-kassab-nas-cidades-e-cobra-fidelidade-de-partidos-da-base.ghtm",
+"sub": "Manchete atualizada (antes: “Lula confirma Kassab nas Cidades e cobra fidelidade de partidos da base”). presidente Lula (PT) confirmou que Gilberto Kassab, presidente nacional do PSD, assumirá o Ministério das Cidades, e a ex-governadora Fátima Bezerra (PR-RN), a pasta da Mulheres em seu novo govern",
+"hora": "26/12 13:08",
+"p": 1798301311,
+"outros": []
+},
 {
 "id": 1875,
 "nota": 7,
 "fonte": "Metrópoles",
 "titulo": "Alckmin prevê definir estrutura da Segurança Pública na próxima semana",
 "link": "https://www.metropoles.com/brasil/alckmin-preve-definir-estrutura-da-seguranca-publica-na-proxima-semana",
-"sub": "Alckmin reforça calendário para definir nova estrutura do Ministério da Segurança Pública na próxima semana.",
-"hora": "26/12 12:55",
-"p": 1798300501,
+"sub": "Vice-presidente afirma que decreto da nova pasta está em elaboração e diz que ainda avalia nomes para compor a equipe",
+"hora": "26/12 12:53",
+"p": 1798300420,
 "outros": []
 },
 {
@@ -21,7 +32,23 @@
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) confirmou, neste sábado (26), que Gilberto Kassab será o ministro das Cidades no próximo mandato, a partir de janeiro. No início de dezembro, a colunista do g1, Natuza Nery, publicou que o presidente do PSD tinha aceitado o convite. Mas, o governo ainda nã",
 "hora": "26/12 12:50",
 "p": 1798300231,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Com passagens pelas gestões Dilma, Temer e Tarcísio, Kassab é escolhido por Lula e será ministro das Cidades",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/26/com-passagens-pelas-gestoes-dilma-temer-e-tarcisio-kassab-e-escolhido-por-lula-e-sera-ministro-das-cidades.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Lula confirma convite para Kassab comandar Ministério das Cidades",
+"l": "https://www.cnnbrasil.com.br/politica/lula-confirma-convite-para-kassab-comandar-ministerio-das-cidades/"
+},
+{
+"f": "O Globo",
+"t": "Lula anuncia Fátima Bezerra como ministra das Mulheres de seu quarto mandato",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres-de-seu-quarto-mandato.ghtml"
+}
+]
 },
 {
 "id": 1873,
@@ -59,6 +86,11 @@
 "f": "UOL",
 "t": "Lula adia anúncio de ministros para dia do ano novo: 'Se não começo ano com notícia velha'",
 "l": "https://mais.uol.com.br/v/17435363"
+},
+{
+"f": "Folha",
+"t": "Lula adia anúncio de equipe ministerial completa, mas confirma Kassab e Fátima Bezerra",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-deixara-anuncio-de-novos-ministros-para-o-ano-novo.shtml"
 }
 ]
 },
@@ -95,14 +127,14 @@
 "p": 1798298115,
 "outros": [
 {
-"f": "Folha",
-"t": "Lula diz que deixará anúncio de novos ministros para o Ano-Novo",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-deixara-anuncio-de-novos-ministros-para-o-ano-novo.shtml"
-},
-{
 "f": "O Globo",
 "t": "Lula diz que está com 'quase todos os ministros escolhidos', mas deixará anúncio de novos nomes para o Ano Novo",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/26/lula-diz-que-deixara-anuncio-de-novos-ministros-de-seu-governo-para-o-ano-novo.ghtml"
+},
+{
+"f": "UOL",
+"t": "Lula diz já ter quase todos os ministros escolhidos, mas que não pode anunciar agora",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/26/lula-diz-ja-ter-quase-todos-os-ministros-escolhidos-mas-que-nao-pode-anunciar-agora.htm"
 }
 ]
 },
