@@ -1,6 +1,17 @@
 {
-"atualizado": "26/12 10:03",
+"atualizado": "26/12 10:05",
 "alertas": [
+{
+"id": 1860,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Morgan Stanley aposta no real em 2027, mas alerta para fragilidade fiscal",
+"link": "https://valor.globo.com/financas/noticia/2026/12/26/morgan-stanley-aposta-no-real-em-2027-mas-alerta-para-fragilidade-fiscal.ghtml",
+"sub": "A depreciação do câmbio brasileiro na segunda metade deste ano, devido à piora na percepção de risco fiscal, deixou o real mais barato frente ao dólar. Diante disso, a diretora de estratégia macro para a América Latina do Morgan Stanley, Ioana Zamfir, diz ver com bons olhos as apostas na moeda brasi",
+"hora": "26/12 10:03",
+"p": 1798290181,
+"outros": []
+},
 {
 "id": 1859,
 "nota": 7,
