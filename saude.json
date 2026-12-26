@@ -1,59 +1,51 @@
 {
  "periodo": [
-  "24/12 00:00",
-  "25/12 00:00"
+  "25/12 00:00",
+  "26/12 00:00"
  ],
  "ciclos": {
-  "total": 645,
+  "total": 648,
   "falhos": 0,
-  "maior_intervalo_sem_ciclo_bom_min": 5,
+  "maior_intervalo_sem_ciclo_bom_min": 3,
   "duracao_media_s": 14
  },
  "eventos": [
   {
    "tipo": "fonte",
    "fonte": "Valor (impresso)",
-   "n": 645,
-   "de": "00:00",
-   "ate": "23:59",
-   "exemplo": "https://valor.globo.com/impresso/20261224/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261224/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+   "n": 648,
+   "de": "00:01",
+   "ate": "23:58",
+   "exemplo": "https://valor.globo.com/impresso/20261225/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261225/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   {
    "tipo": "fonte_vazia",
    "fonte": "Valor (impresso)",
-   "n": 645,
-   "de": "00:00",
-   "ate": "23:59",
+   "n": 648,
+   "de": "00:01",
+   "ate": "23:58",
    "exemplo": "https://valor.globo.com/impresso/{data}/"
-  },
-  {
-   "tipo": "gemini",
-   "fonte": "gemini-flash-lite-latest",
-   "n": 61,
-   "de": "00:00",
-   "ate": "22:11",
-   "exemplo": "HTTP 503"
-  },
-  {
-   "tipo": "gemini",
-   "fonte": "gemini-3.5-flash-lite",
-   "n": 52,
-   "de": "00:00",
-   "ate": "04:51",
-   "exemplo": "HTTP 429"
   },
   {
    "tipo": "fonte",
    "fonte": "Veja",
-   "n": 37,
-   "de": "06:01",
-   "ate": "20:53",
+   "n": 29,
+   "de": "06:00",
+   "ate": "17:20",
    "exemplo": "https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+  },
+  {
+   "tipo": "gemini",
+   "fonte": "gemini-flash-lite-latest",
+   "n": 13,
+   "de": "00:10",
+   "ate": "20:50",
+   "exemplo": "HTTP 503"
   },
   {
    "tipo": "telegram",
    "fonte": "getUpdates",
-   "n": 17,
+   "n": 11,
    "de": "22:14",
    "ate": "22:14",
    "exemplo": "Bad Gateway"
@@ -61,134 +53,166 @@
   {
    "tipo": "fonte_vazia",
    "fonte": "UOL",
-   "n": 6,
-   "de": "00:34",
-   "ate": "21:02",
+   "n": 9,
+   "de": "01:48",
+   "ate": "22:23",
    "exemplo": "https://rss.uol.com.br/feed/noticias.xml"
   },
   {
    "tipo": "fonte",
    "fonte": "UOL",
-   "n": 5,
-   "de": "00:29",
-   "ate": "05:18",
+   "n": 8,
+   "de": "00:39",
+   "ate": "19:54",
    "exemplo": "https://rss.uol.com.br/feed/noticias.xml: The read operation timed out"
   },
   {
+   "tipo": "fonte_vazia",
+   "fonte": "G1",
+   "n": 4,
+   "de": "00:30",
+   "ate": "18:28",
+   "exemplo": "https://g1.globo.com/rss/g1/economia/"
+  },
+  {
    "tipo": "fonte",
-   "fonte": "PlatôBR",
+   "fonte": "Estadão",
+   "n": 3,
+   "de": "04:21",
+   "ate": "23:01",
+   "exemplo": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/: _ssl.c:993: The handshake operation timed out"
+  },
+  {
+   "tipo": "fonte",
+   "fonte": "Metrópoles",
+   "n": 2,
+   "de": "07:34",
+   "ate": "07:34",
+   "exemplo": "https://www.metropoles.com/feed: Server error '502 Bad Gateway' for url 'https://www.metropoles.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+  },
+  {
+   "tipo": "fonte_vazia",
+   "fonte": "Metrópoles",
    "n": 1,
-   "de": "07:08",
-   "ate": "07:08",
-   "exemplo": "https://platobr.com.br/feed: [Errno 111] Connection refused"
+   "de": "07:34",
+   "ate": "07:34",
+   "exemplo": "https://www.metropoles.com/"
+  },
+  {
+   "tipo": "gemini",
+   "fonte": "gemini-3.5-flash-lite",
+   "n": 1,
+   "de": "06:56",
+   "ate": "06:56",
+   "exemplo": "HTTP 503"
   }
  ],
  "fontes_sem_noticia": [
   "Valor (impresso)"
  ],
  "lidos_por_fonte": {
-  "CBN": 27,
-  "CNN Brasil": 165,
-  "Estadão": 34,
-  "Folha": 155,
-  "G1": 17,
-  "Metrópoles": 188,
-  "O Globo": 168,
-  "PlatôBR": 4,
-  "Poder360": 66,
-  "SBT News": 55,
-  "UOL": 365,
-  "Valor": 68,
-  "Veja": 48
+  "CBN": 18,
+  "CNN Brasil": 124,
+  "Estadão": 16,
+  "Folha": 128,
+  "G1": 6,
+  "Metrópoles": 198,
+  "O Globo": 134,
+  "PlatôBR": 3,
+  "Poder360": 67,
+  "SBT News": 51,
+  "UOL": 238,
+  "Valor": 30,
+  "Veja": 35
  },
  "gemini": {
-  "chamadas": 443,
-  "tokens_in": 2790996,
-  "tokens_out": 89942
+  "chamadas": 410,
+  "tokens_in": 2359109,
+  "tokens_out": 66919
  },
  "alertas": {
-  "total": 24,
-  "fatos_repetidos_sem_aviso": 13
+  "total": 22,
+  "fatos_repetidos_sem_aviso": 0
  },
  "atraso_alerta_min": {
-  "mediana": 2.7254308263460794,
-  "p90": 13.343183501561482,
-  "max": 167.72506233056387,
+  "mediana": 1.9136115113894145,
+  "p90": 13.519620180130005,
+  "max": 55.051795200506845,
   "mais_lentos": [
    {
-    "min": 168,
-    "fonte": "Metrópoles",
-    "titulo": "Em 2022, Alckmin já defendia Ministério da Segurança e câmeras nas fardas"
+    "min": 55,
+    "fonte": "UOL",
+    "titulo": "Ex-ministra de Dilma será chefe da comunicação de Trabuco na Fazenda"
    },
    {
     "min": 17,
     "fonte": "UOL",
-    "titulo": "Lula 4 pode ter 41 ministérios e superar recorde de Dilma Rousseff"
+    "titulo": "Paranaense Gleisi Hoffmann assume 2º maior orçamento do governo Lula"
    },
    {
-    "min": 13,
-    "fonte": "CBN",
-    "titulo": "Lula deve anunciar equipe completa do governo nos próximos dias"
+    "min": 14,
+    "fonte": "Estadão",
+    "titulo": "Ex-ministra de Dilma será chefe da comunicação de Trabuco na Fazenda"
    }
   ]
  },
  "atraso_coleta_min": {
   "CBN": {
-   "mediana": 13.3,
-   "p90": 27.6,
-   "n": 27
+   "mediana": 12.9,
+   "p90": 31.4,
+   "n": 18
   },
   "Estadão": {
-   "mediana": 11.7,
-   "p90": 26.8,
-   "n": 34
+   "mediana": 15.1,
+   "p90": 48.4,
+   "n": 16
   },
   "Folha": {
-   "mediana": 4.7,
+   "mediana": 4.6,
    "p90": 6.2,
-   "n": 155
+   "n": 128
   },
   "G1": {
-   "mediana": 3.2,
+   "mediana": 3.3,
    "p90": 6.1,
-   "n": 17
+   "n": 6
   },
   "O Globo": {
-   "mediana": 7.9,
-   "p90": 15.1,
-   "n": 168
+   "mediana": 9.2,
+   "p90": 12.3,
+   "n": 134
   },
   "PlatôBR": {
-   "mediana": 1.5,
-   "p90": 1.6,
-   "n": 4
+   "mediana": 1.2,
+   "p90": 1.8,
+   "n": 3
   },
   "Poder360": {
    "mediana": 1.7,
-   "p90": 2.6,
-   "n": 65
+   "p90": 2.5,
+   "n": 67
   },
   "SBT News": {
-   "mediana": 2.8,
-   "p90": 4.5,
-   "n": 55
+   "mediana": 2.6,
+   "p90": 4.6,
+   "n": 51
   },
   "UOL": {
-   "mediana": 4.4,
-   "p90": 11.8,
-   "n": 364
+   "mediana": 6.1,
+   "p90": 12.9,
+   "n": 238
   },
   "Valor": {
-   "mediana": 5.6,
-   "p90": 9.2,
-   "n": 68
+   "mediana": 6.3,
+   "p90": 8.2,
+   "n": 30
   },
   "Veja": {
    "mediana": 1.6,
-   "p90": 3.0,
-   "n": 48
+   "p90": 3.1,
+   "n": 35
   }
  },
- "gerado": "2026-12-25 06:45",
- "texto": "Robô de notícias — saúde de 24/12 00:00 a 25/12 00:00\n\nCiclos: 645 (0 com problema); maior intervalo sem ciclo bom: 5 min; duração média 14 s.\nGemini: 443 chamadas, 2,790,996 tokens de entrada, 89,942 de saída.\nAlertas: 24; fatos repetidos por outros veículos (sem notificação): 13.\n\nERROS E FALHAS\n- fonte não respondeu — Valor (impresso): 645x (00:00–23:59). Ex.: https://valor.globo.com/impresso/20261224/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261224/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n- fonte respondeu sem notícias — Valor (impresso): 645x (00:00–23:59). Ex.: https://valor.globo.com/impresso/{data}/\n- Gemini recusou — gemini-flash-lite-latest: 61x (00:00–22:11). Ex.: HTTP 503\n- Gemini recusou — gemini-3.5-flash-lite: 52x (00:00–04:51). Ex.: HTTP 429\n- fonte não respondeu — Veja: 37x (06:01–20:53). Ex.: https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- Telegram — getUpdates: 17x (22:14–22:14). Ex.: Bad Gateway\n- fonte respondeu sem notícias — UOL: 6x (00:34–21:02). Ex.: https://rss.uol.com.br/feed/noticias.xml\n- fonte não respondeu — UOL: 5x (00:29–05:18). Ex.: https://rss.uol.com.br/feed/noticias.xml: The read operation timed out\n- fonte não respondeu — PlatôBR: 1x (07:08–07:08). Ex.: https://platobr.com.br/feed: [Errno 111] Connection refused\n- Fontes sem nenhuma notícia no período: Valor (impresso)\n\nATRASO (minutos)\nDo horário de publicação ao alerta: mediana 3, 90% até 13, máximo 168.\n  · 168 min — Metrópoles: Em 2022, Alckmin já defendia Ministério da Segurança e câmeras nas fardas\n  · 17 min — UOL: Lula 4 pode ter 41 ministérios e superar recorde de Dilma Rousseff\n  · 13 min — CBN: Lula deve anunciar equipe completa do governo nos próximos dias\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 13.3 / 27.6 (n=27)\n  · Estadão: 11.7 / 26.8 (n=34)\n  · Folha: 4.7 / 6.2 (n=155)\n  · G1: 3.2 / 6.1 (n=17)\n  · O Globo: 7.9 / 15.1 (n=168)\n  · PlatôBR: 1.5 / 1.6 (n=4)\n  · Poder360: 1.7 / 2.6 (n=65)\n  · SBT News: 2.8 / 4.5 (n=55)\n  · UOL: 4.4 / 11.8 (n=364)\n  · Valor: 5.6 / 9.2 (n=68)\n  · Veja: 1.6 / 3.0 (n=48)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
+ "gerado": "2026-12-26 06:45",
+ "texto": "Robô de notícias — saúde de 25/12 00:00 a 26/12 00:00\n\nCiclos: 648 (0 com problema); maior intervalo sem ciclo bom: 3 min; duração média 14 s.\nGemini: 410 chamadas, 2,359,109 tokens de entrada, 66,919 de saída.\nAlertas: 22; fatos repetidos por outros veículos (sem notificação): 0.\n\nERROS E FALHAS\n- fonte não respondeu — Valor (impresso): 648x (00:01–23:58). Ex.: https://valor.globo.com/impresso/20261225/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261225/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n- fonte respondeu sem notícias — Valor (impresso): 648x (00:01–23:58). Ex.: https://valor.globo.com/impresso/{data}/\n- fonte não respondeu — Veja: 29x (06:00–17:20). Ex.: https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- Gemini recusou — gemini-flash-lite-latest: 13x (00:10–20:50). Ex.: HTTP 503\n- Telegram — getUpdates: 11x (22:14–22:14). Ex.: Bad Gateway\n- fonte respondeu sem notícias — UOL: 9x (01:48–22:23). Ex.: https://rss.uol.com.br/feed/noticias.xml\n- fonte não respondeu — UOL: 8x (00:39–19:54). Ex.: https://rss.uol.com.br/feed/noticias.xml: The read operation timed out\n- fonte respondeu sem notícias — G1: 4x (00:30–18:28). Ex.: https://g1.globo.com/rss/g1/economia/\n- fonte não respondeu — Estadão: 3x (04:21–23:01). Ex.: https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/economia/: _ssl.c:993: The handshake operation timed out\n- fonte não respondeu — Metrópoles: 2x (07:34–07:34). Ex.: https://www.metropoles.com/feed: Server error '502 Bad Gateway' for url 'https://www.metropoles.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502\n- fonte respondeu sem notícias — Metrópoles: 1x (07:34–07:34). Ex.: https://www.metropoles.com/\n- Gemini recusou — gemini-3.5-flash-lite: 1x (06:56–06:56). Ex.: HTTP 503\n- Fontes sem nenhuma notícia no período: Valor (impresso)\n\nATRASO (minutos)\nDo horário de publicação ao alerta: mediana 2, 90% até 14, máximo 55.\n  · 55 min — UOL: Ex-ministra de Dilma será chefe da comunicação de Trabuco na Fazenda\n  · 17 min — UOL: Paranaense Gleisi Hoffmann assume 2º maior orçamento do governo Lula\n  · 14 min — Estadão: Ex-ministra de Dilma será chefe da comunicação de Trabuco na Fazenda\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 12.9 / 31.4 (n=18)\n  · Estadão: 15.1 / 48.4 (n=16)\n  · Folha: 4.6 / 6.2 (n=128)\n  · G1: 3.3 / 6.1 (n=6)\n  · O Globo: 9.2 / 12.3 (n=134)\n  · PlatôBR: 1.2 / 1.8 (n=3)\n  · Poder360: 1.7 / 2.5 (n=67)\n  · SBT News: 2.6 / 4.6 (n=51)\n  · UOL: 6.1 / 12.9 (n=238)\n  · Valor: 6.3 / 8.2 (n=30)\n  · Veja: 1.6 / 3.1 (n=35)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
 }
