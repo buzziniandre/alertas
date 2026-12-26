@@ -1,5 +1,5 @@
 {
-"atualizado": "26/12 14:20",
+"atualizado": "26/12 14:47",
 "alertas": [
 {
 "id": 1880,
@@ -239,7 +239,13 @@
 "sub": "Governo prorroga prazo do Mover para indústria automotiva e deixa regras em aberto, gerando impacto fiscal e setorial.",
 "hora": "26/12 12:25",
 "p": 1798298730,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Governo flexibiliza prazos de metas ambientais para setor automotivo",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/26/governo-flexibiliza-prazos-metas-ambientais-setor-automotivo-programa-mover.ghtm"
+}
+]
 },
 {
 "id": 1866,
@@ -840,17 +846,6 @@
 "sub": "Declaração de Rui Costa sobre sua gestão no MME traz sinalização de diretrizes para energia e petróleo.",
 "hora": "24/12 14:58",
 "p": 1798135096,
-"outros": []
-},
-{
-"id": 1819,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "\"Agenda de democratização do Estado será grande desafio\", diz Boulos sobre permanência na Secretaria-Geral da Presidência",
-"link": "https://www.cnnbrasil.com.br/politica/agenda-de-democratizacao-do-estado-sera-grande-desafio-diz-boulos-sobre-permanencia-na-secretaria-geral-da-presidencia/",
-"sub": "Declaração de Guilherme Boulos sobre permanência na Secretaria-Geral da Presidência no governo Lula 4.",
-"hora": "24/12 14:47",
-"p": 1798134429,
 "outros": []
 }
 ]
