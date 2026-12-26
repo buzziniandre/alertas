@@ -1,6 +1,17 @@
 {
-"atualizado": "26/12 17:21",
+"atualizado": "26/12 17:41",
 "alertas": [
+{
+"id": 1886,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Alckmin diz que não há decisão sobre transferir Coaf e que órgão costuma ficar na Fazenda ou no BC",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/alckmin-diz-que-nao-ha-decisao-sobre-transferir-coaf-e-que-orgao-costuma-ficar-na-fazenda-ou-no-bc.shtml",
+"sub": "O vice-presidente da República, Geraldo Alckmin ( PSB ), disse neste sábado (26) que ainda não há decisão sobre transferir o Coaf (Conselho de Controle de Atividades Financeiras) para o Ministério da Segurança Pública, pasta que ele irá comandar a partir de 2027. Leia mais (12/26/2026 - 17h37)",
+"hora": "26/12 17:37",
+"p": 1798317420,
+"outros": []
+},
 {
 "id": 1885,
 "nota": 8,
@@ -422,6 +433,11 @@
 "f": "Metrópoles",
 "t": "Bolsa Família: calendário muda e concentra pagamento em quatro dias úteis",
 "l": "https://www.metropoles.com/brasil/bolsa-familia-calendario-muda-e-concentra-pagamento-em-quatro-dias-uteis"
+},
+{
+"f": "SBT News",
+"t": "Bolsa Família reduz pagamentos de 10 para 4 dias úteis em 2027",
+"l": "https://sbtnews.sbt.com.br/noticia/brasil/bolsa-familia-reduz-pagamentos-de-10-para-4-dias-uteis-em-2027"
 }
 ]
 },
