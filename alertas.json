@@ -1,6 +1,17 @@
 {
-"atualizado": "26/12 12:25",
+"atualizado": "26/12 12:34",
 "alertas": [
+{
+"id": 1869,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Lula diz que já escolheu 'quase todos' os ministros e novos anúncios serão feitos no 'Ano Novo'",
+"link": "https://valor.globo.com/politica/noticia/2026/12/26/lula-diz-que-ja-escolheu-quase-todos-os-ministros-mas-anuncio-ficara-para-o-ano-novo.ghtml",
+"sub": "Manchete atualizada (antes: “Lula diz que já escolheu 'quase todos' os ministros do quarto mandato, mas anúncio ficará para o Ano Novo”). O presidente Luiz Inácio Lula da Silva (PT) afirmou neste sábado (26) que só irá anunciar os novos ministros no \"Ano Novo\", entre os próximos dias 31 e 1°. Ele re",
+"hora": "26/12 12:34",
+"p": 1798299267,
+"outros": []
+},
 {
 "id": 1868,
 "nota": 7,
@@ -13,6 +24,23 @@
 "outros": []
 },
 {
+"id": 1866,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Lula diz ter todos ministros definidos, mas adia anúncios para o Ano-Novo",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/26/ministros-lula-4-anuncio.ghtm",
+"sub": "O presidente Lula (PT) afirmou neste sábado (26) que já tem quase todos os ministros escolhidos para o novo governo, mas não revelou novos nomes.",
+"hora": "26/12 12:15",
+"p": 1798298115,
+"outros": [
+{
+"f": "Folha",
+"t": "Lula diz que deixará anúncio de novos ministros para o Ano-Novo",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-deixara-anuncio-de-novos-ministros-para-o-ano-novo.shtml"
+}
+]
+},
+{
 "id": 1867,
 "nota": 7,
 "fonte": "O Globo",
@@ -22,23 +50,6 @@
 "hora": "26/12 12:11",
 "p": 1798297877,
 "outros": []
-},
-{
-"id": 1866,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Lula diz que já escolheu 'quase todos' os ministros do quarto mandato, mas anúncio ficará para o Ano Novo",
-"link": "https://valor.globo.com/politica/noticia/2026/12/26/lula-diz-que-ja-escolheu-quase-todos-os-ministros-mas-anuncio-ficara-para-o-ano-novo.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste sábado (26) que só irá anunciar os novos ministros no \"Ano Novo\", entre os próximos dias 31 e 1°. Ele ressaltou, contudo, que já está com \"quase todos\" os nomes definidos para o primeiro escalão do quarto mandato dele. \"Eu já estou com quase",
-"hora": "26/12 12:04",
-"p": 1798297460,
-"outros": [
-{
-"f": "UOL",
-"t": "Lula diz ter todos ministros definidos, mas adia anúncios para o Ano-Novo",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/26/ministros-lula-4-anuncio.ghtm"
-}
-]
 },
 {
 "id": 1865,
