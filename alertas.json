@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 22:41",
+"atualizado": "25/12 23:03",
 "alertas": [
 {
 "id": 1850,
@@ -642,34 +642,6 @@
 "sub": "Futuro ministro também defendia aulas sobre racismo estrutural para policiais, a redução da letalidade e a independência das ouvidorias",
 "hora": "24/12 02:53",
 "p": 1798091610,
-"outros": []
-},
-{
-"id": 1802,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Receita Federal e comitê gestor confirmam adiamento da reforma tributária para março de 2027",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-e-comite-gestor-confirmam-adiamento-da-reforma-tributaria-para-marco-de-2027.shtml",
-"sub": "A Receita Federal e o CGIBS (Comitê Gestor do IBS) confirmaram nesta quarta-feira (23) que a cobrança dos novos tributos da reforma tributária do consumo começará em 1º de março de 2027, e não mais em 1º de janeiro. Leia mais (12/23/2026 - 23h00)",
-"hora": "23/12 23:00",
-"p": 1798077600,
-"outros": [
-{
-"f": "Valor",
-"t": "Reforma tributária tem 96 tópicos pendentes de regulamentação, diz levantamento",
-"l": "https://valor.globo.com/legislacao/noticia/2026/12/24/reforma-tributaria-tem-96-topicos-pendentes-de-regulamentacao-diz-levantamento.ghtml"
-}
-]
-},
-{
-"id": 1803,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "PEC do ajuste fiscal uniformiza regras para reduzir judicialização indevida do BPC",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-fiscal-uniformiza-regras-para-reduzir-judicializacao-indevida-do-bpc.shtml",
-"sub": "A PEC (proposta de emenda à Constituição ) de ajuste das contas públicas do governo de Luiz Inácio Lula da Silva ( PT ) uniformiza procedimentos para a concessão do BPC (Benefício de Prestação Continuada) e de benefícios do INSS (Instituto Nacional de Seguro Social) visando reduzir processos judicia",
-"hora": "23/12 23:00",
-"p": 1798077600,
 "outros": []
 },
 {
