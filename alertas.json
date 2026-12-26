@@ -1,6 +1,17 @@
 {
-"atualizado": "26/12 12:50",
+"atualizado": "26/12 12:52",
 "alertas": [
+{
+"id": 1874,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Lula confirma Gilberto Kassab como ministro das Cidades no próximo mandato",
+"link": "https://g1.globo.com/politica/noticia/2026/12/26/lula-confirma-gilberto-kassab-como-ministro-das-cidades-no-proximo-mandato.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) confirmou, neste sábado (26), que Gilberto Kassab será o ministro das Cidades no próximo mandato, a partir de janeiro. No início de dezembro, a colunista do g1, Natuza Nery, publicou que o presidente do PSD tinha aceitado o convite. Mas, o governo ainda nã",
+"hora": "26/12 12:50",
+"p": 1798300231,
+"outros": []
+},
 {
 "id": 1873,
 "nota": 7,
@@ -76,6 +87,11 @@
 "f": "Folha",
 "t": "Lula diz que deixará anúncio de novos ministros para o Ano-Novo",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-deixara-anuncio-de-novos-ministros-para-o-ano-novo.shtml"
+},
+{
+"f": "O Globo",
+"t": "Lula diz que está com 'quase todos os ministros escolhidos', mas deixará anúncio de novos nomes para o Ano Novo",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/26/lula-diz-que-deixara-anuncio-de-novos-ministros-de-seu-governo-para-o-ano-novo.ghtml"
 }
 ]
 },
@@ -115,18 +131,13 @@
 {
 "id": 1863,
 "nota": 7,
-"fonte": "O Globo",
-"titulo": "Lula diz que deixará anúncio de novos ministros de seu governo para o Ano Novo",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/26/lula-diz-que-deixara-anuncio-de-novos-ministros-de-seu-governo-para-o-ano-novo.ghtml",
-"sub": "Com 18 nomes já confirmados, o presidente Luiz Inácio Lula da Silva afirmou neste sábado, durante live no Palácio da Alvorada, que deixará para o próximo ano para anunciar o restante da sua equipe. Segundo ele, — Eu já tô com quase todos os ministros escolhidos, eu não posso anunciar por duas razões",
-"hora": "26/12 11:44",
-"p": 1798296240,
+"fonte": "SBT News",
+"titulo": "\"Vou deixar notícia para o Ano Novo\", diz Lula sobre escolha de ministros",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/vou-deixar-noticia-para-o-ano-novo-diz-lula-sobre-escolha-de-ministros",
+"sub": "Presidente reeleito disse em live no YouTube neste sábado (26) que deverá anunciar o restante da equipe no dia 31 de dezembro ou no início de 2027",
+"hora": "26/12 11:49",
+"p": 1798296570,
 "outros": [
-{
-"f": "SBT News",
-"t": "\"Vou deixar notícia para o Ano Novo\", diz Lula sobre escolha de ministros",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/vou-deixar-noticia-para-o-ano-novo-diz-lula-sobre-escolha-de-ministros"
-},
 {
 "f": "Metrópoles",
 "t": "Lula deixa anúncio de novos ministros para 2027: \"Notícia de ano-novo\"",
