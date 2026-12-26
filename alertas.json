@@ -1,15 +1,26 @@
 {
-"atualizado": "26/12 15:48",
+"atualizado": "26/12 16:01",
 "alertas": [
+{
+"id": 1883,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Sem cobrador aos finais de semana, ônibus em SP iniciam mudanças hoje (26)",
+"link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/26/sem-cobrador-aos-finais-de-semana-onibus-em-sp-iniciam-mudancas-hoje-26.ghtm",
+"sub": "A Prefeitura de São Paulo autorizou a circulação de ônibus municipais sem cobradores aos fins de semana como parte da adaptação do transporte público à nova escala de trabalho 5x2.",
+"hora": "26/12 15:59",
+"p": 1798311589,
+"outros": []
+},
 {
 "id": 1882,
 "nota": 7,
 "fonte": "Metrópoles",
 "titulo": "Lula condiciona permanência de ministros a apoio de partidos no Congresso",
 "link": "https://www.metropoles.com/brasil/lula-condiciona-permanencia-de-ministros-a-apoio-de-partidos-no-congresso",
-"sub": "Lula condiciona permanência de ministros ao apoio partidário no Congresso, sinalizando negociação de base para reformas fiscais.",
-"hora": "26/12 15:48",
-"p": 1798310888,
+"sub": "Presidente explicou a entrada de partidos do Centrão na Esplanada para aumentar sua base de apoio no Congresso a partir de 2027",
+"hora": "26/12 15:46",
+"p": 1798310765,
 "outros": []
 },
 {
@@ -224,6 +235,11 @@
 "f": "Poder360",
 "t": "Kassab diz que priorizará habitação, mobilidade e saneamento",
 "l": "https://www.poder360.com.br/poder-governo/kassab-diz-que-priorizara-habitacao-mobilidade-e-saneamento/"
+},
+{
+"f": "Valor",
+"t": "Kassab atuou nas gestões Dilma, Temer e Tarcísio",
+"l": "https://valor.globo.com/politica/noticia/2026/12/26/kassab-atuou-nas-gestoes-dilma-temer-e-tarcisio.ghtml"
 }
 ]
 },
