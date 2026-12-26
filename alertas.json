@@ -1,5 +1,5 @@
 {
-"atualizado": "26/12 14:58",
+"atualizado": "26/12 15:39",
 "alertas": [
 {
 "id": 1880,
@@ -188,6 +188,31 @@
 "f": "Poder360",
 "t": "Lula anuncia Kassab e Fátima Bezerra no 4º mandato",
 "l": "https://www.poder360.com.br/poder-governo/lula-anuncia-kassab-e-fatima-bezerra-no-4o-mandato/"
+},
+{
+"f": "UOL",
+"t": "Lula anuncia Kassab para Ministério das Cidades e Fátima Bezerra para Mulheres",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/26/lula-anuncia-kassab-para-ministerio-das-cidades-e-fatima-bezerra-para-mulheres.htm"
+},
+{
+"f": "UOL",
+"t": "Kassab diz estar ciente da grande responsabilidade de comandar Ministério das Cidades",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/26/kassab-diz-estar-ciente-da-grande-responsabilidade-de-comandar-ministerio-das-cidades.htm"
+},
+{
+"f": "Metrópoles",
+"t": "Futuro ministro das Cidades, Kassab promete \"valorizar demandas sociais\"",
+"l": "https://www.metropoles.com/sao-paulo/futuro-ministro-das-cidades-kassab-promete-valorizar-demandas-sociais"
+},
+{
+"f": "Folha",
+"t": "Kassab vira ministro de Lula após alianças com Maluf, Serra, Dilma, Temer e Tarcísio",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/kassab-vira-ministro-de-lula-apos-aliancas-com-maluf-serra-dilma-temer-e-tarcisio.shtml"
+},
+{
+"f": "Poder360",
+"t": "Kassab diz que priorizará habitação, mobilidade e saneamento",
+"l": "https://www.poder360.com.br/poder-governo/kassab-diz-que-priorizara-habitacao-mobilidade-e-saneamento/"
 }
 ]
 },
@@ -395,7 +420,13 @@
 "sub": "Criação de assessoria econômica no Planalto e indicação de Guilherme Mello afetam a dinâmica da equipe econômica",
 "hora": "26/12 05:30",
 "p": 1798273800,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Lula decide criar secretaria de assuntos econômicos para acomodar Guilherme Mello",
+"l": "https://www.cnnbrasil.com.br/blogs/larissa-rodrigues/politica/lula-decide-criar-secretaria-de-assuntos-economicos-para-acomodar-guilherme-mello/"
+}
+]
 },
 {
 "id": 1855,
@@ -824,17 +855,6 @@
 "sub": "Escolhida por Lula para comandar o MDS (Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome), a deputada federal Gleisi Hoffmann (PT-PR) afirmou que trabalhará para fazer do Brasil um país sem miséria.",
 "hora": "24/12 16:07",
 "p": 1798139253,
-"outros": []
-},
-{
-"id": 1821,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Quem é o chefe do Porto de Santos cotado para ser ministro de Lula",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/quem-e-o-chefe-do-porto-de-santos-cotado-para-ser-ministro-de-lula.ghtm",
-"sub": "O advogado Anderson Pomini, presidente do Porto de Santos, foi indicado pelo Republicanos para o Ministério de Portos e Aeroportos, e Lula deve convidá-lo para o cargo.",
-"hora": "24/12 15:34",
-"p": 1798137244,
 "outros": []
 }
 ]
