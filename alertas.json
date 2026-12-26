@@ -1,6 +1,23 @@
 {
-"atualizado": "26/12 11:00",
+"atualizado": "26/12 11:51",
 "alertas": [
+{
+"id": 1863,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Lula diz que deixará anúncio de novos ministros de seu governo para o Ano Novo",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/26/lula-diz-que-deixara-anuncio-de-novos-ministros-de-seu-governo-para-o-ano-novo.ghtml",
+"sub": "Com 18 nomes já confirmados, o presidente Luiz Inácio Lula da Silva afirmou neste sábado, durante live no Palácio da Alvorada, que deixará para o próximo ano para anunciar o restante da sua equipe. Segundo ele, — Eu já tô com quase todos os ministros escolhidos, eu não posso anunciar por duas razões",
+"hora": "26/12 11:44",
+"p": 1798296240,
+"outros": [
+{
+"f": "SBT News",
+"t": "\"Vou deixar notícia para o Ano Novo\", diz Lula sobre escolha de ministros",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/vou-deixar-noticia-para-o-ano-novo-diz-lula-sobre-escolha-de-ministros"
+}
+]
+},
 {
 "id": 1862,
 "nota": 7,
@@ -10,7 +27,13 @@
 "sub": "O governo federal anunciou, na última quarta-feira, mudanças no calendário de pagamentos do Bolsa Família. A partir de 2027, os repasses mensais, que tradicionalmente eram distribuídos ao longo de dez dias úteis, passarão a ser concentrados em apenas quatro. O objetivo é agilizar o acesso das famíli",
 "hora": "26/12 10:32",
 "p": 1798291975,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Bolsa Família: calendário muda e concentra pagamento em quatro dias úteis",
+"l": "https://www.metropoles.com/brasil/bolsa-familia-calendario-muda-e-concentra-pagamento-em-quatro-dias-uteis"
+}
+]
 },
 {
 "id": 1861,
