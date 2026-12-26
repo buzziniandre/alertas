@@ -1,6 +1,17 @@
 {
-"atualizado": "26/12 06:00",
+"atualizado": "26/12 06:03",
 "alertas": [
+{
+"id": 1857,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Salário mínimo, ajuste e juros: o que defende Samuel Pessôa",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/salario-minimo-ajuste-e-juros-o-que-defende-samuel-pessoa",
+"sub": "Escolhido por Trabuco para comandar a Secretaria de Política Econômica, economista propõe mudanças nos pisos de saúde e educação e na tributação da renda",
+"hora": "26/12 06:00",
+"p": 1798275600,
+"outros": []
+},
 {
 "id": 1856,
 "nota": 8,
