@@ -1,5 +1,5 @@
 {
-"atualizado": "26/12 10:05",
+"atualizado": "26/12 10:21",
 "alertas": [
 {
 "id": 1860,
@@ -572,17 +572,6 @@
 "l": "https://sbtnews.sbt.com.br/noticia/politica/r-19-bi-anunciados-por-cleitinho-nao-podem-abater-divida-diretamente"
 }
 ]
-},
-{
-"id": 1813,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Fazenda publica portaria que detalha regras de funcionamento do Propag",
-"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fazenda-publica-portaria-que-detalha-regras-de-funcionamento-do-propag/",
-"sub": "Fazenda detalha regras do Propag, avançando na renegociação de dívidas estaduais com impacto fiscal relevante.",
-"hora": "24/12 10:20",
-"p": 1798118413,
-"outros": []
 },
 {
 "id": 1814,
