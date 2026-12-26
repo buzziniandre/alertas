@@ -1,6 +1,17 @@
 {
-"atualizado": "26/12 19:24",
+"atualizado": "26/12 20:02",
 "alertas": [
+{
+"id": 1890,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Agenda de política: Lula deve fechar equipe de ministros entre os dias 31 e 1º",
+"link": "https://valor.globo.com/politica/noticia/2026/12/26/agenda-de-politica-lula-deve-fechar-equipe-de-ministros-entre-os-dias-31-e-1o.ghtml",
+"sub": "Na última semana do ano, a expectativa gira em torno do anúncio, pelo presidente Luiz Inácio Lula da Silva, dos nomes dos últimos ministros que vão compor seu quarto mandato. Na live com o deputado André Janones (Rede-MG), realizada neste sábado (26), Lula disse que só iria anunciar os novos ministr",
+"hora": "26/12 19:56",
+"p": 1798325762,
+"outros": []
+},
 {
 "id": 1889,
 "nota": 7,
