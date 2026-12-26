@@ -1,5 +1,5 @@
 {
-"atualizado": "26/12 13:13",
+"atualizado": "26/12 13:22",
 "alertas": [
 {
 "id": 1878,
@@ -26,6 +26,26 @@
 "f": "Valor",
 "t": "Lula confirma Kassab e anuncia Fátima Bezerra no Ministério das Mulheres",
 "l": "https://valor.globo.com/politica/noticia/2026/12/26/lula-diz-que-ja-escolheu-quase-todos-os-ministros-mas-anuncio-ficara-para-o-ano-novo.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Lula anuncia Fátima Bezerra como ministra das Mulheres",
+"l": "https://www.metropoles.com/brasil/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres"
+},
+{
+"f": "Poder360",
+"t": "Lula confirma Fátima Bezerra no Ministério das Mulheres",
+"l": "https://www.poder360.com.br/poder-governo/lula-confirma-fatima-bezerra-no-ministerio-das-mulheres/"
+},
+{
+"f": "CNN Brasil",
+"t": "Lula confirma Fátima Bezerra no Ministério da Mulheres",
+"l": "https://www.cnnbrasil.com.br/politica/lula-confirma-fatima-bezerra-no-ministerio-da-mulheres/"
+},
+{
+"f": "SBT News",
+"t": "Fátima Bezerra assumirá Ministério das Mulheres em 2027",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/fatima-bezerra-assumira-ministerio-das-mulheres-em-2027"
 }
 ]
 },
@@ -56,9 +76,19 @@
 "l": "https://g1.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres.ghtml"
 },
 {
+"f": "Estadão",
+"t": "Lula cita Kassab em Cidades, anuncia Fátima Bezerra para Mulheres e adia lista final: ‘Quem sabe 31’",
+"l": "https://www.estadao.com.br/politica/lula-cita-kassab-em-cidades-anuncia-fatima-bezerra-para-mulheres-e-adia-lista-final-quem-sabe-31/"
+},
+{
 "f": "Metrópoles",
 "t": "Lula anuncia Gilberto Kassab como futuro ministro das Cidades",
 "l": "https://www.metropoles.com/brasil/lula-anuncia-gilberto-kassab-como-futuro-ministro-das-cidades"
+},
+{
+"f": "CNN Brasil",
+"t": "Lula reforça fidelidade no Congresso como condição para ser ministro e diz que guardará parte dos anúncios para véspera da posse",
+"l": "https://www.cnnbrasil.com.br/politica/lula-diz-ter-quase-todos-os-ministros-escolhidos-mas-guardara-parte-dos-anuncios-para-o-ano-novo/"
 }
 ]
 },
@@ -219,11 +249,6 @@
 "f": "Metrópoles",
 "t": "Lula deixa anúncio de novos ministros para 2027: \"Notícia de ano-novo\"",
 "l": "https://www.metropoles.com/brasil/lula-deixa-anuncio-de-novos-ministros-para-2027-noticia-de-ano-novo"
-},
-{
-"f": "CNN Brasil",
-"t": "Lula diz ter quase todos os ministros escolhidos, mas guardará parte dos anúncios para o Ano Novo",
-"l": "https://www.cnnbrasil.com.br/politica/lula-diz-ter-quase-todos-os-ministros-escolhidos-mas-guardara-parte-dos-anuncios-para-o-ano-novo/"
 }
 ]
 },
@@ -770,17 +795,6 @@
 "sub": "Declaração de Guilherme Boulos sobre permanência na Secretaria-Geral da Presidência no governo Lula 4.",
 "hora": "24/12 14:47",
 "p": 1798134429,
-"outros": []
-},
-{
-"id": 1818,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Por que pasta de Rui Costa é estratégica para energia, minérios e petróleo",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/por-que-pasta-de-rui-costa-e-estrategica-para-energia-minerios-e-petroleo.ghtm",
-"sub": "O Ministério de Minas e Energia, que ficará sob o comando de Rui Costa, reúne decisões sobre energia elétrica, minerais estratégicos e petróleo.",
-"hora": "24/12 13:20",
-"p": 1798129200,
 "outros": []
 }
 ]
