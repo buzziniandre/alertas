@@ -1,5 +1,5 @@
 {
-"atualizado": "25/12 23:03",
+"atualizado": "25/12 23:07",
 "alertas": [
 {
 "id": 1850,
@@ -643,23 +643,6 @@
 "hora": "24/12 02:53",
 "p": 1798091610,
 "outros": []
-},
-{
-"id": 1804,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "MST se reúne com Lula e pede saída de ministra do Desenvolvimento Agrário",
-"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/mst-se-reune-com-lula-e-pede-saida-de-ministra-do-desenvolvimento-agrario.shtml",
-"sub": "Em reunião com Lula na terça-feira (22), a cúpula do MST (Movimento dos Trabalhadores Rurais Sem Terra) deixou claro que não gostaria de ver a manutenção da atual ministra do Desenvolvimento Agrário, Fernanda Machiaveli, no novo mandato. Ela, aliás, não participou do encontro. Leia mais (12/23/2026",
-"hora": "23/12 23:00",
-"p": 1798077600,
-"outros": [
-{
-"f": "Folha",
-"t": "Contag defende ministra do Desenvolvimento Agrário e diz ser contra pasta ir para o MST",
-"l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/contag-defende-ministra-do-desenvolvimento-agrario-e-diz-ser-contra-pasta-ir-para-o-mst.shtml"
-}
-]
 }
 ]
 }
