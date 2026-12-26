@@ -1,5 +1,5 @@
 {
-"atualizado": "26/12 16:46",
+"atualizado": "26/12 17:10",
 "alertas": [
 {
 "id": 1884,
@@ -194,6 +194,16 @@
 "f": "CNN Brasil",
 "t": "Lula reforça fidelidade no Congresso como condição para ser ministro e diz que guardará parte dos anúncios para véspera da posse",
 "l": "https://www.cnnbrasil.com.br/politica/lula-diz-ter-quase-todos-os-ministros-escolhidos-mas-guardara-parte-dos-anuncios-para-o-ano-novo/"
+},
+{
+"f": "Poder360",
+"t": "Lula já confirmou 20 nomes para os 41 ministérios de 2027",
+"l": "https://www.poder360.com.br/brasil/lula-ja-confirmou-20-nomes-para-os-41-ministerios-de-2027/"
+},
+{
+"f": "Poder360",
+"t": "Lula já confirmou 20 nomes para os 41 ministérios de 2027",
+"l": "https://www.poder360.com.br/poder-governo/lula-ja-confirmou-20-nomes-para-os-41-ministerios-de-2027/"
 }
 ]
 },
@@ -847,17 +857,6 @@
 "sub": "O Ministério das Cidades oficializou em R$ 144,5 bilhões os recursos do FGTS (Fundo de Garantia do Tempo de Serviço) para programas habitacionais em 2027.",
 "hora": "24/12 20:55",
 "p": 1798156540,
-"outros": []
-},
-{
-"id": 1826,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Lula 4 pode ter 41 ministérios e superar recorde de Dilma Rousseff",
-"link": "https://mais.uol.com.br/v/17435220",
-"sub": "quarto mandato do presidente Luiz Inácio Lula da Silva (PT) pode chegar a 41 ministérios, o maior número desde a redemocratização.O UOL News vai ao ar de segunda a sexta-feira em duas edições: às 10...",
-"hora": "24/12 16:51",
-"p": 1798141877,
 "outros": []
 }
 ]
