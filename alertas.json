@@ -1,6 +1,28 @@
 {
-"atualizado": "26/12 03:07",
+"atualizado": "26/12 04:07",
 "alertas": [
+{
+"id": 1852,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Leitores do GLOBO já podem ouvir reportagens no app: veja como usar o novo recurso de áudio",
+"link": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/26/leitores-do-globo-ja-podem-ouvir-reportagens-no-app-veja-como-usar-o-novo-recurso-de-audio.ghtml",
+"sub": "Desde a última quarta-feira, os leitores do GLOBO que usam o aplicativo do jornal, tanto no sistema Android, do Google, quanto no iOS, da Apple, ganharam acesso ao recurso que permite acessar versões das reportagens em áudio. Trabuco confirma Pessôa, Salto e Santoro na equipe econômica; veja quem sã",
+"hora": "26/12 04:00",
+"p": 1798268401,
+"outros": []
+},
+{
+"id": 1853,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Ônibus de São Paulo passam a circular sem cobradores nos fins de semana a partir deste sábado (26)",
+"link": "https://oglobo.globo.com/brasil/sao-paulo/noticia/2026/12/26/onibus-de-sao-paulo-passam-a-circular-sem-cobradores-nos-fins-de-semana-a-partir-deste-sabado-26.ghtml",
+"sub": "A partir deste sábado (26), os passageiros do transporte coletivo da capital paulista vão se deparar com uma mudança. Com aval da Secretaria Municipal de Mobilidade Urbana e Transporte (SMT) e da SPTrans, as viações que operam o sistema passam a ter autorização para rodar sem cobradores em até 340 l",
+"hora": "26/12 04:00",
+"p": 1798268401,
+"outros": []
+},
 {
 "id": 1851,
 "nota": 7,
