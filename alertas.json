@@ -1,6 +1,17 @@
 {
-"atualizado": "26/12 12:34",
+"atualizado": "26/12 12:39",
 "alertas": [
+{
+"id": 1870,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Alckmin espera concluir nova estrutura do Ministério da Segurança Pública na próxima semana",
+"link": "https://www.cnnbrasil.com.br/politica/alckmin-espera-concluir-nova-estrutura-da-seguranca-publica-na-proxima-semana/",
+"sub": "Alckmin diz que nova estrutura do Ministério da Segurança será concluída na próxima semana",
+"hora": "26/12 12:39",
+"p": 1798299553,
+"outros": []
+},
 {
 "id": 1869,
 "nota": 7,
