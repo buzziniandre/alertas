@@ -1,6 +1,28 @@
 {
-"atualizado": "27/12 00:21",
+"atualizado": "27/12 03:31",
 "alertas": [
+{
+"id": 1892,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Lula reforça fidelidade como critério para centrão manter ministérios",
+"link": "https://www.cnnbrasil.com.br/politica/lula-reforca-fidelidade-como-criterio-para-centrao-manter-ministerios/",
+"sub": "Lula reforça exigência de fidelidade do Centrão para manter ministérios no próximo mandato.",
+"hora": "27/12 03:31",
+"p": 1798353072,
+"outros": []
+},
+{
+"id": 1893,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Tarifa zero, marco da IA e supersalários: as prioridades do governo no Congresso em 2027",
+"link": "https://www.cnnbrasil.com.br/politica/tarifa-zero-marco-da-ia-e-supersalarios-as-prioridades-do-governo-no-congresso-em-2027/",
+"sub": "Governo define tarifa zero e pautas fiscais como prioridades no Congresso em 2027.",
+"hora": "27/12 03:31",
+"p": 1798353072,
+"outros": []
+},
 {
 "id": 1891,
 "nota": 7,
