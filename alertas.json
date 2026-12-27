@@ -1,6 +1,17 @@
 {
-"atualizado": "27/12 05:37",
+"atualizado": "27/12 06:37",
 "alertas": [
+{
+"id": 1900,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Apoio no Congresso e possibilidade de isolar Tarcísio fez Lula ceder a nome do Republicanos rejeitado no PT",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/27/apoio-no-congresso-e-possibilidade-de-isolar-tarcisio-fez-lula-ceder-a-nome-do-republicanos-rejeitado-no-pt.ghtml",
+"sub": "A expectativa de contar com a adesão majoritária da bancada do Republicanos na Câmara fez o presidente Luiz Inácio Lula da Silva ceder e aceitar a indicação do advogado Anderson Pomini, feita pelo presidente do partido, Marcos Pereira, para o Ministério de Portos e Aeroportos. A decisão ocorreu após",
+"hora": "27/12 06:30",
+"p": 1798363801,
+"outros": []
+},
 {
 "id": 1899,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "Passado o feriado de Natal, presidente deve ajustar os últimos detalhes da composição da nova equipe ministerial",
 "hora": "27/12 04:30",
 "p": 1798356639,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "O desabafo de Lula ao convidar um ministro para seu quarto mandato",
+"l": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-desabafo-de-lula-ao-convidar-um-ministro-para-seu-quarto-mandato.ghtml"
+}
+]
 },
 {
 "id": 1898,
@@ -109,7 +126,13 @@
 "sub": "Na última semana do ano, a expectativa gira em torno do anúncio, pelo presidente Luiz Inácio Lula da Silva, dos nomes dos últimos ministros que vão compor seu quarto mandato. Na live com o deputado André Janones (Rede-MG), realizada neste sábado (26), Lula disse que só iria anunciar os novos ministr",
 "hora": "26/12 19:56",
 "p": 1798325762,
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Alto Escalão: veja quem mudou de endereço profissional nos últimos dias de 2026",
+"l": "https://www.estadao.com.br/economia/alto-escalao/alto-escalao-veja-quem-mudou-de-endereco-profissional-nos-ultimos-dias-de-2026/"
+}
+]
 },
 {
 "id": 1889,
