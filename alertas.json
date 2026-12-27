@@ -1,6 +1,17 @@
 {
-"atualizado": "27/12 13:51",
+"atualizado": "27/12 14:06",
 "alertas": [
+{
+"id": 1906,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Lula 4 deve chegar a 41 ministérios e caminha para bater recorde da gestão Dilma Rousseff",
+"link": "https://www.estadao.com.br/politica/lula-4-deve-chegar-a-41-ministerios-e-caminha-para-bater-recorde-da-gestao-dilma-rousseff/",
+"sub": "Expansão no número de ministérios sinaliza aumento de despesas estruturais e afeta a dinâmica fiscal de 2027.",
+"hora": "27/12 14:00",
+"p": 1798390840,
+"outros": []
+},
 {
 "id": 1905,
 "nota": 7,
