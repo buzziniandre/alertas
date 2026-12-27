@@ -1,6 +1,17 @@
 {
-"atualizado": "27/12 09:00",
+"atualizado": "27/12 09:03",
 "alertas": [
+{
+"id": 1903,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "PEC do ajuste fiscal é maior avanço no marco das PPPs nos últimos 20 anos, afirma Rogério Ceron",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/27/pec-do-ajuste-fiscal-maior-avano-no-marco-das-ppps-nos-ltimos-20-anos-afirma-rogrio-ceron.ghtml",
+"sub": "As medidas aprovadas na Proposta de Emenda à Constituição (PEC) do ajuste fiscal para reduzir o risco de inadimplência do poder público em contratos de concessões e Parcerias Público-Privadas (PPPs) representam o maior avanço no marco do setor nos últimos 20 anos, afirmou o secretário-executivo do M",
+"hora": "27/12 08:53",
+"p": 1798372430,
+"outros": []
+},
 {
 "id": 1902,
 "nota": 7,
