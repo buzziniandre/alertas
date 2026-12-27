@@ -1,6 +1,17 @@
 {
-"atualizado": "27/12 04:20",
+"atualizado": "27/12 04:38",
 "alertas": [
+{
+"id": 1899,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula enfrenta indefinições em ministérios a 9 dias para a posse",
+"link": "https://www.metropoles.com/brasil/lula-enfrenta-indefinicoes-em-ministerios-a-9-dias-para-a-posse",
+"sub": "Indefinições na reta final da montagem ministerial para o governo Lula geram cautela no mercado de juros e câmbio.",
+"hora": "27/12 04:38",
+"p": 1798357087,
+"outros": []
+},
 {
 "id": 1898,
 "nota": 7,
