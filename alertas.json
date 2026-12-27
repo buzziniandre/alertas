@@ -1,5 +1,5 @@
 {
-"atualizado": "27/12 04:38",
+"atualizado": "27/12 05:37",
 "alertas": [
 {
 "id": 1899,
@@ -7,9 +7,9 @@
 "fonte": "Metrópoles",
 "titulo": "Lula enfrenta indefinições em ministérios a 9 dias para a posse",
 "link": "https://www.metropoles.com/brasil/lula-enfrenta-indefinicoes-em-ministerios-a-9-dias-para-a-posse",
-"sub": "Indefinições na reta final da montagem ministerial para o governo Lula geram cautela no mercado de juros e câmbio.",
-"hora": "27/12 04:38",
-"p": 1798357087,
+"sub": "Passado o feriado de Natal, presidente deve ajustar os últimos detalhes da composição da nova equipe ministerial",
+"hora": "27/12 04:30",
+"p": 1798356639,
 "outros": []
 },
 {
@@ -903,17 +903,6 @@
 "sub": "Planalto celebra fim das bets em pronunciamento de Natal e Fazenda sinaliza outorgas em troca da aprovação definitiva no Congresso das apostas online",
 "hora": "25/12 08:58",
 "p": 1798199914,
-"outros": []
-},
-{
-"id": 1834,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Camilo quer mudar perfil da Casa Civil para turbinar comunicação do governo e evitar novas crises",
-"link": "https://www.estadao.com.br/politica/coluna-do-estadao/camilo-quer-mudar-perfil-da-casa-civil-para-turbinar-comunicacao-do-governo-e-evitar-novas-crises/",
-"sub": "Bastidor aponta que Camilo quer mudar perfil da Casa Civil para turbinar comunicação do governo, impactando articulação política.",
-"hora": "25/12 05:30",
-"p": 1798187400,
 "outros": []
 }
 ]
