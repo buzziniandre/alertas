@@ -1,5 +1,5 @@
 {
-"atualizado": "27/12 12:21",
+"atualizado": "27/12 13:19",
 "alertas": [
 {
 "id": 1905,
@@ -35,6 +35,11 @@
 "f": "CNN Brasil",
 "t": "Fachin nega \"acordão\" com Congresso e prevê decisão sobre investigar ministros até março",
 "l": "https://www.cnnbrasil.com.br/politica/fachin-nega-acordao-com-congresso-e-preve-decisao-sobre-investigar-ministros-ate-marco/"
+},
+{
+"f": "CBN",
+"t": "Fachin descarta acordão para livrar ministros do STF de investigações no caso Master",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/27/fachin-descarta-acordao-para-livrar-ministros-do-stf-de-investigacoes-no-caso-master.ghtml"
 }
 ]
 },
@@ -940,17 +945,6 @@
 "sub": "Líder do PL questiona possível conflito de interesses na provável indicação de Marco Aurélio de Carvalho para o quarto mandato de Lula",
 "hora": "25/12 13:47",
 "p": 1798217257,
-"outros": []
-},
-{
-"id": 1839,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Ex-ministra de Dilma será chefe da comunicação de Trabuco na Fazenda",
-"link": "https://www.estadao.com.br/economia/ex-ministra-de-dilma-sera-chefe-da-comunicacao-de-trabuco-na-fazenda/",
-"sub": "Nomeação de ex-ministra para chefiar a comunicação da Fazenda afeta equipe econômica e diretrizes fiscais.",
-"hora": "25/12 13:04",
-"p": 1798214662,
 "outros": []
 },
 {
