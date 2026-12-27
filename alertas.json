@@ -1,5 +1,5 @@
 {
-"atualizado": "27/12 14:22",
+"atualizado": "27/12 16:43",
 "alertas": [
 {
 "id": 1906,
@@ -51,6 +51,11 @@
 "f": "CBN",
 "t": "Fachin descarta acordão para livrar ministros do STF de investigações no caso Master",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/27/fachin-descarta-acordao-para-livrar-ministros-do-stf-de-investigacoes-no-caso-master.ghtml"
+},
+{
+"f": "UOL",
+"t": "Fachin nega acordão com Congresso e diz que investigação sobre ministros será apreciada até março",
+"l": "https://mais.uol.com.br/v/17435431"
 }
 ]
 },
@@ -501,6 +506,11 @@
 "f": "Poder360",
 "t": "Lula já confirmou 20 nomes para os 41 ministérios de 2027",
 "l": "https://www.poder360.com.br/poder-governo/lula-ja-confirmou-20-nomes-para-os-41-ministerios-de-2027/"
+},
+{
+"f": "SBT News",
+"t": "Lula já confirmou 20 nomes para Ministérios; PT tem 13 pastas até o momento",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-ja-confirmou-20-nomes-para-ministerios-pt-tem-13-pastas-ate-o-momento"
 }
 ]
 },
@@ -923,17 +933,6 @@
 "sub": "futura ministra Gleisi Hoffmann (PT) vai comandar um orçamento de R$ 338,7 bilhões em 2027 à frente do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome. Confirmada no car...",
 "hora": "25/12 16:39",
 "p": 1798227547,
-"outros": []
-},
-{
-"id": 1843,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Ex-ministra será chefe da comunicação da Fazenda sob Trabuco",
-"link": "https://valor.globo.com/politica/noticia/2026/12/25/ex-ministra-sera-chefe-da-comunicacao-da-fazenda-sob-trabuco.ghtml",
-"sub": "O Ministério da Fazenda anunciou nesta quinta-feira (24) a jornalista Helena Chagas como chefe da assessoria de comunicação da pasta durante a gestão de Luiz Carlos Trabuco. Chagas foi ministra-chefe da Secretaria de Comunicação Social entre 2011 e 2014, no primeiro mandato de Dilma Rousseff (PT). N",
-"hora": "25/12 16:37",
-"p": 1798227449,
 "outros": []
 }
 ]
