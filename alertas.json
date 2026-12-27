@@ -1,6 +1,17 @@
 {
-"atualizado": "27/12 03:42",
+"atualizado": "27/12 04:04",
 "alertas": [
+{
+"id": 1895,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Escolhido de Lula para Agricultura tem 3 assessores que acumulam empregos e jornadas incompatíveis",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/escolhido-de-lula-para-agricultura-tem-3-assessores-que-acumulam-empregos-e-jornadas-incompativeis.shtml",
+"sub": "O deputado federal Domingos Neto (PSD-CE), escolhido pelo presidente Lula (PT) para o Ministério da Agricultura , mantém em seu gabinete na Câmara três secretários parlamentares que exercem, em horário de expediente, atividades incompatíveis com a jornada de 40 horas semanais exigida pelo cargo. Lei",
+"hora": "27/12 04:00",
+"p": 1798354800,
+"outros": []
+},
 {
 "id": 1892,
 "nota": 8,
