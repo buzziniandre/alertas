@@ -1,5 +1,5 @@
 {
-"atualizado": "26/12 23:03",
+"atualizado": "27/12 00:21",
 "alertas": [
 {
 "id": 1891,
@@ -32,7 +32,13 @@
 "sub": "Parlamentares querem mudar desde o valor do Imposto de Renda cobrado dos ganhadores até as regras de comercialização das apostas",
 "hora": "26/12 19:23",
 "p": 1798323833,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Tem sorteio da Mega-Sena hoje? Entenda preparação para a Mega da Virada 2026",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/27/tem-sorteio-da-mega-sena-hoje-entenda-preparacao-para-a-mega-da-virada-2026.ghtml"
+}
+]
 },
 {
 "id": 1888,
@@ -892,17 +898,6 @@
 "l": "https://valor.globo.com/politica/noticia/2026/12/26/mulheres-devem-ocupar-menos-de-30percent-dos-ministerios-de-lula-4-veja-os-nomes.ghtml"
 }
 ]
-},
-{
-"id": 1829,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Governo renova auxílio a importadores de diesel por mais 30 dias",
-"link": "https://www.poder360.com.br/poder-economia/governo-renova-auxilio-a-importadores-de-diesel-por-mais-30-dias/",
-"sub": "Medida foi publicada em edição extra do Diário Oficial da União de 24 de dezembro e entra em vigor no dia 27",
-"hora": "25/12 00:17",
-"p": 1798168671,
-"outros": []
 }
 ]
 }
