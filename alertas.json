@@ -1,5 +1,5 @@
 {
-"atualizado": "27/12 03:35",
+"atualizado": "27/12 03:42",
 "alertas": [
 {
 "id": 1892,
@@ -871,55 +871,6 @@
 "hora": "25/12 04:12",
 "p": 1798182734,
 "outros": []
-},
-{
-"id": 1831,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Lula acolhe deputados em ministérios e aposta na Câmara para blindar governo da oposição no Congresso",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/25/lula-acolhe-deputados-em-ministerios-e-aposta-na-camara-para-blindar-governo-da-oposicao-no-congresso.ghtml",
-"sub": "Diante da perspectiva de um Senado mais hostil ao Palácio do Planalto no próximo mandato, o presidente Luiz Inácio Lula da Silva tem privilegiado a Câmara na montagem da Esplanada dos Ministérios, acolhendo indicações de aliados do presidente da Casa, Hugo Motta (Republicanos-PB), e partidos do Cent",
-"hora": "25/12 03:30",
-"p": 1798180200,
-"outros": [
-{
-"f": "PlatôBR",
-"t": "Nova Esplanada indica Lula 4 mais pragmático na busca pelo apoio do Centrão",
-"l": "https://platobr.com.br/nova-esplanada-indica-lula-4-mais-pragmatico-na-busca-pelo-apoio-do-centrao"
-}
-]
-},
-{
-"id": 1832,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Lula deve iniciar novo governo com recorde de ministérios desde a redemocratização, mas menos mulheres que atual mandato",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/25/lula-deve-iniciar-novo-governo-com-recorde-de-ministerios-desde-a-redemocratizacao-mas-menos-mulheres-que-atual-mandato.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) chega ao quarto mandato com a previsão de alcançar o maior número de ministérios em início de governo desde a redemocratização. A expectativa é de 41 pastas no primeiro escalão da gestão, superando a marca de 39 registrada na segunda passagem de Dilma Rous",
-"hora": "25/12 03:30",
-"p": 1798180200,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Após recorde de ministras em 2023, Lula 4 terá menos mulheres na Esplanada",
-"l": "https://www.metropoles.com/brasil/apos-recorde-de-ministras-em-2023-lula-4-tera-menos-mulheres-na-esplanada"
-},
-{
-"f": "CBN",
-"t": "Quarto mandato de Lula deve começar maior número de ministérios desde redemocratização",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/25/quarto-mandato-de-lula-deve-comecar-maior-numero-de-ministerios-desde-redemocratizacao.ghtml"
-},
-{
-"f": "Valor",
-"t": "Mulheres devem ocupar menos de 30% dos ministérios de Lula 4; veja os nomes",
-"l": "https://valor.globo.com/politica/noticia/2026/12/24/lula-4-pode-ter-73percent-de-homens-e-so-27percent-de-mulheres-nos-ministerios-veja-os-nomes.ghtml"
-},
-{
-"f": "Valor",
-"t": "Mulheres devem ocupar menos de 30% dos ministérios de Lula 4; veja os nomes",
-"l": "https://valor.globo.com/politica/noticia/2026/12/26/mulheres-devem-ocupar-menos-de-30percent-dos-ministerios-de-lula-4-veja-os-nomes.ghtml"
-}
-]
 }
 ]
 }
