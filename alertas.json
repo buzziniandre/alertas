@@ -1,6 +1,17 @@
 {
-"atualizado": "27/12 06:37",
+"atualizado": "27/12 07:44",
 "alertas": [
+{
+"id": 1901,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "O pedido de Lula ao futuro ministro da Defesa",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-pedido-de-lula-ao-futuro-ministro-da-defesa.ghtml",
+"sub": "Márcio Elias Rosa não só foi anunciado dias atrás como futuro ministro da Defesa, como já recebeu uma primeira \"missão\" de Lula: apresentar, junto com José Múcio, sugestões de nomes para as Forças Armadas e o Estado-Maior. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da",
+"hora": "27/12 07:40",
+"p": 1798368001,
+"outros": []
+},
 {
 "id": 1900,
 "nota": 7,
