@@ -1,6 +1,17 @@
 {
-"atualizado": "27/12 09:03",
+"atualizado": "27/12 09:45",
 "alertas": [
+{
+"id": 1904,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "O combinado entre Lula e o novo presidente do Banco do Brasil",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-combinado-entre-lula-e-o-novo-presidente-do-banco-do-brasil.ghtml",
+"sub": "Rossano Maranhão, o próximo presidente do Banco do Brasil, combinou com Lula que receberá o banco de porteira fechada. Ou seja, ali não terá qualquer tipo de indicação via PT ou Centrão. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "27/12 09:40",
+"p": 1798375200,
+"outros": []
+},
 {
 "id": 1903,
 "nota": 7,
