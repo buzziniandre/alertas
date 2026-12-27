@@ -1,5 +1,5 @@
 {
-"atualizado": "26/12 20:58",
+"atualizado": "26/12 21:09",
 "alertas": [
 {
 "id": 1890,
@@ -892,43 +892,6 @@
 "hora": "25/12 00:17",
 "p": 1798168671,
 "outros": []
-},
-{
-"id": 1828,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Governadora do DF sanciona lei que cria de estatal para assumir obrigações do BRB",
-"link": "https://valor.globo.com/financas/noticia/2026/12/24/governadora-do-df-sanciona-lei-que-cria-de-estatal-para-assumir-obrigaes-do-brb.ghtml",
-"sub": "Celina Leão saciona lei que cria estatal para assumirobrigações do BRB Cristiano Mariz/Agência O Globo A governadora do Distrito Federal, Celina Leão (PP), sancionou a lei que autoriza a criação de uma empresa pública para assumir parte das obrigações do Banco de Brasília (BRB) e receber ativos deco",
-"hora": "24/12 20:59",
-"p": 1798156751,
-"outros": [
-{
-"f": "SBT News",
-"t": "DF sanciona lei para criação de estatal voltada à recuperação do BRB",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/df-sanciona-lei-para-criacao-de-estatal-voltada-a-recuperacao-do-brb"
-},
-{
-"f": "PlatôBR",
-"t": "O novo desafio de Celina no Congresso após o acordo sobre o BRB",
-"l": "https://platobr.com.br/o-novo-desafio-de-celina-no-congresso-apos-o-acordo-sobre-o-brb"
-},
-{
-"f": "Metrópoles",
-"t": "\"Não temos tempo a perder\", diz Celina após sancionar lei para salvar o BRB",
-"l": "https://www.metropoles.com/colunas/grande-angular/nao-temos-tempo-a-perder-diz-celina-apos-sancionar-lei-para-salvar-o-brb"
-},
-{
-"f": "UOL",
-"t": "DF sanciona lei que cria empresa pública para reestruturação do BRB",
-"l": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/25/celina-leao-sanciona-lei-que-cria-empresa-publica-para-reestruturacao-do-brb.htm"
-},
-{
-"f": "Veja",
-"t": "Governo do Distrito Federal cria estatal para administrar reestruturação do BRB",
-"l": "https://veja.abril.com.br/economia/governo-do-distrito-federal-cria-estatal-para-administrar-reestruturacao-do-brb/"
-}
-]
 }
 ]
 }
