@@ -1,6 +1,17 @@
 {
-"atualizado": "27/12 07:44",
+"atualizado": "27/12 08:54",
 "alertas": [
+{
+"id": 1902,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Rui Costa assume MME com desafio de equilibrar petróleo, clima e minerais",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/rui-costa-assume-mme-com-desafio-de-equilibrar-petroleo-clima-e-minerais",
+"sub": "No quarto mandato de Lula, o ex-governador da Bahia terá de destravar a pauta de minerais críticos e conciliar metas climáticas com o avanço do petróleo",
+"hora": "27/12 08:52",
+"p": 1798372354,
+"outros": []
+},
 {
 "id": 1901,
 "nota": 7,
@@ -538,6 +549,11 @@
 "f": "UOL",
 "t": "Governo flexibiliza prazos de metas ambientais para setor automotivo",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/26/governo-flexibiliza-prazos-metas-ambientais-setor-automotivo-programa-mover.ghtm"
+},
+{
+"f": "Valor",
+"t": "Nova norma contábil passa a valer no dia 1°; veja principais mudanças",
+"l": "https://valor.globo.com/empresas/noticia/2026/12/27/nova-norma-contabil-passa-a-valer-no-dia-1-veja-principais-mudancas.ghtml"
 }
 ]
 },
