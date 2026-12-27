@@ -1,5 +1,5 @@
 {
-"atualizado": "27/12 04:06",
+"atualizado": "27/12 04:09",
 "alertas": [
 {
 "id": 1896,
@@ -7,9 +7,20 @@
 "fonte": "Metrópoles",
 "titulo": "Caixa e AGU divergem sobre alcance de MP que reduz prêmio da Mega da Virada",
 "link": "https://www.metropoles.com/colunas/manoela-alcantara/caixa-e-agu-divergem-sobre-alcance-de-mp-que-reduz-premio-da-mega-da-virada",
-"sub": "Divergência jurídica sobre MP que reduz prêmio afeta expectativa fiscal e arrecadação da loteria.",
-"hora": "27/12 04:06",
-"p": 1798355212,
+"sub": "MPF identificou divergência entre Caixa e União sobre o tratamento dado ao dinheiro das apostas feitas antes da publicação da MPF",
+"hora": "27/12 04:00",
+"p": 1798354851,
+"outros": []
+},
+{
+"id": 1897,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Indefinição entre Podemos e PCdoB é último entrave para conclusão da montagem de Ministério no Lula 4",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/27/indefinicao-entre-podemos-e-pcdob-e-ultimo-entrave-para-conclusao-da-montagem-de-ministerio-no-lula-4.ghtml",
+"sub": "Com 20 ministros anunciados e outros 20 já definidos, a conclusão da montagem do Ministério para o quarto mandato do presidente Luiz Inácio Lula da Silva depende, no cenário de hoje, apenas da decisão sobre qual partido comandará a pasta do Empreendedorismo. A dúvida do petista está entre entregar o",
+"hora": "27/12 04:00",
+"p": 1798354801,
 "outros": []
 },
 {
