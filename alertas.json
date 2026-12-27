@@ -1,5 +1,5 @@
 {
-"atualizado": "27/12 13:19",
+"atualizado": "27/12 13:51",
 "alertas": [
 {
 "id": 1905,
@@ -935,34 +935,6 @@
 "hora": "25/12 14:18",
 "p": 1798219114,
 "outros": []
-},
-{
-"id": 1841,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Sóstenes critica possível ida de advogado de Lulinha para ministério",
-"link": "https://www.metropoles.com/brasil/sostenes-critica-possivel-ida-de-advogado-de-lulinha-para-ministerio",
-"sub": "Líder do PL questiona possível conflito de interesses na provável indicação de Marco Aurélio de Carvalho para o quarto mandato de Lula",
-"hora": "25/12 13:47",
-"p": 1798217257,
-"outros": []
-},
-{
-"id": 1840,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Ex-ministra de Dilma será chefe da comunicação de Trabuco na Fazenda",
-"link": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/25/ex-ministra-de-dilma-sera-chefe-da-comunicacao-de-trabuco-na-fazenda.htm",
-"sub": "jornalista Helena Chagas vai chefiar a Assessoria Especial de Comunicação Social do Ministério da Fazenda na gestão de Luiz Carlos Trabuco, a partir de janeiro. Com graduação em Jornalismo e mestrad...",
-"hora": "25/12 12:54",
-"p": 1798214040,
-"outros": [
-{
-"f": "O Globo",
-"t": "Ex-ministra de Dilma comandará comunicação de Trabuco na Fazenda",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/25/ex-ministra-de-dilma-comandara-comunicacao-de-trabuco-na-fazenda.ghtml"
-}
-]
 }
 ]
 }
