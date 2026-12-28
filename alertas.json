@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 14:59",
+"atualizado": "28/12 15:01",
 "alertas": [
+{
+"id": 1971,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Trump ataca Cuba e alerta que os EUA estão prontos para ir \"até o fim\"",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/trump-ataca-cuba-e-alerta-que-os-eua-estao-prontos-para-ir-ate-o-fim.htm",
+"sub": "Nova declaração de Trump sobre Cuba reforça risco geopolítico externo com reflexos no câmbio",
+"hora": "28/12 14:58",
+"p": 1798480713,
+"outros": []
+},
 {
 "id": 1970,
 "nota": 7,
