@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 05:02",
+"atualizado": "28/12 05:06",
 "alertas": [
 {
 "id": 1910,
@@ -8,6 +8,67 @@
 "titulo": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
 "link": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
 "sub": "'Imposto do Pecado' passa a valer em fevereiro O governo federal sancionou, no dia 16 de dezembro, a Lei nº 15.588/2026, que define as regras de cobrança do Imposto Seletivo, conhecido como \"imposto do pecado\". Criado pela reforma tributária, o imposto busca encarecer produtos e serviços considerado",
+"hora": "28/12 05:00",
+"p": 1798444800,
+"outros": []
+},
+{
+"id": 1911,
+"nota": 8,
+"fonte": "Valor (impresso)",
+"titulo": "Mudança em DTA alivia capital de bancos",
+"link": "https://valor.globo.com/financas/noticia/2026/12/28/mudanca-em-dta-alivia-capital-de-bancos.ghtml",
+"sub": "Uma mudança nas regras de utilização de ativos fiscais diferidos (DTAs, na sigla em inglês) dos bancos, cujo estoque passa de R$ 160 bilhões, poderá aliviar a pressão sobre o capital das instituições financeiras e abrir espaço para a concessão de mais empréstimos. A medida chega em um momento de des",
+"hora": "28/12 05:00",
+"p": 1798444800,
+"outros": [
+{
+"f": "Valor",
+"t": "Quanto maior a gastança, menor o crédito do contribuinte",
+"l": "https://valor.globo.com/legislacao/coluna/quanto-maior-a-gastanca-menor-o-credito-do-contribuinte.ghtml"
+}
+]
+},
+{
+"id": 1912,
+"nota": 7,
+"fonte": "Valor (impresso)",
+"titulo": "PT pode ficar com 17 dos 41 ministérios de Lula em 2027",
+"link": "https://valor.globo.com/impresso/noticia/2026/12/28/pt-pode-ficar-com-17-dos-41-ministerios-de-lula-em-2027.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva iniciou a montagem da enorme cota petista do Ministério de seu quarto mandato. Na órbita do PT, estão pastas como Meio Ambiente, Educação, Desenvolvimento Agrário, Justiça e Direitos Humanos, todas ainda indefinidas. Caso o partido do presidente emplaque titula",
+"hora": "28/12 05:00",
+"p": 1798444800,
+"outros": []
+},
+{
+"id": 1913,
+"nota": 7,
+"fonte": "Valor (impresso)",
+"titulo": "PT pode ocupar 17 dos 41 ministérios em 2027",
+"link": "https://valor.globo.com/politica/noticia/2026/12/28/pt-pode-ocupar-17-dos-41-ministerios-em-2027.ghtml",
+"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "28/12 05:00",
+"p": 1798444800,
+"outros": []
+},
+{
+"id": 1914,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Galípolo e Trabuco em busca da harmonia",
+"link": "https://valor.globo.com/brasil/coluna/galipolo-e-trabuco-em-busca-da-harmonia.ghtml",
+"sub": "A partir da semana que vem, o presidente do Banco Central, Gabriel Galípolo, terá um novo interlocutor na busca de harmonia entre as políticas monetária e fiscal: o futuro ministro da Fazenda, Luiz Carlos Trabuco. Essa relação, historicamente, não tem sido muito tranquila. E terá seus próprios desaf",
+"hora": "28/12 05:00",
+"p": 1798444800,
+"outros": []
+},
+{
+"id": 1915,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Com equipe da Fazenda, Lula 4 emula Lula 1",
+"link": "https://valor.globo.com/politica/coluna/com-equipe-da-fazenda-lula-4-emula-lula-1.ghtml",
+"sub": "“Meu caro, preciso de você na equipe econômica”. “Mas eu nem sou do PT!”, reagiu ele, pego de surpresa. “Não há nenhum problema nisso. Nós vamos formar uma equipe de bons técnicos. Alguns são do PT e outros não”. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e",
 "hora": "28/12 05:00",
 "p": 1798444800,
 "outros": []
