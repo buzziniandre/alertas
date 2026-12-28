@@ -1,6 +1,28 @@
 {
-"atualizado": "28/12 12:53",
+"atualizado": "28/12 12:56",
 "alertas": [
+{
+"id": 1952,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Motta elabora carta conjunta com líderes sobre ataque do EUA a Cuba",
+"link": "https://www.metropoles.com/colunas/gustavo-zucchi/motta-elabora-carta-conjunta-com-lideres-sobre-ataque-do-eua-a-cuba",
+"sub": "Presidente a Câmara procura líderes e divulgará carta conjunta sobre ataque dos Estados Unidos contra instalações militares em Cuba",
+"hora": "28/12 12:54",
+"p": 1798473251,
+"outros": []
+},
+{
+"id": 1951,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Trump faz nova ameaça a Cuba: 'Se retaliarem, serão enfrentados com uma força que nunca viram'",
+"link": "https://mais.uol.com.br/v/17435550",
+"sub": "pesar de não prever novos ataques, Trump fez uma ameaça direta ao governo cubano. Presidente que seria um erro tentar retaliar a operação e afirmou que os Estados Unidos responderiam com uma força se...",
+"hora": "28/12 12:51",
+"p": 1798473095,
+"outros": []
+},
 {
 "id": 1950,
 "nota": 7,
@@ -215,6 +237,11 @@
 "f": "CNN Brasil",
 "t": "Programa de drones e alusão ao Irã: quais são as alegações de Trump para os bombardeios em Cuba",
 "l": "https://www.cnnbrasil.com.br/internacional/programa-de-drones-e-alusao-ao-ira-quais-sao-as-alegacoes-de-trump-para-os-bombardeios-em-cuba/"
+},
+{
+"f": "Valor",
+"t": "Entenda em quatro pontos o ataque dos EUA a Cuba",
+"l": "https://valor.globo.com/mundo/noticia/2026/12/28/entenda-em-quatro-pontos-o-ataque-dos-eua-a-cuba.ghtml"
 }
 ]
 },
