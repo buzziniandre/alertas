@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 18:27",
+"atualizado": "28/12 18:36",
 "alertas": [
+{
+"id": 2005,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Tesouro: Mesmo com pacote fiscal, será preciso esforço adicional para atingir metas a partir de 2028",
+"link": "https://www.estadao.com.br/economia/tesouro-mesmo-com-pacote-fiscal-sera-preciso-esforco-adicional-para-atingir-metas-a-partir-de-2028/",
+"sub": "Tesouro aponta necessidade de esforço fiscal adicional a partir de 2028 para cumprir metas, mantendo pressão sobre a curva de juros.",
+"hora": "28/12 18:32",
+"p": 1798493553,
+"outros": []
+},
 {
 "id": 2004,
 "nota": 7,
@@ -64,11 +75,6 @@
 "l": "https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml"
 },
 {
-"f": "UOL",
-"t": "Dólar sobe com cautela após ataques dos EUA a Cuba; Bolsa reduz queda",
-"l": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/28/dolar-bolsa-ibovespa-fechamento-mercado-28-dezembro-2026.ghtm"
-},
-{
 "f": "Valor",
 "t": "Juros futuros melhoram após estresse geopolítico e fecham perto dos ajustes",
 "l": "https://valor.globo.com/financas/noticia/2026/12/28/juros-futuros-melhoram-apos-estresse-geopolitico-e-fecham-perto-dos-ajustes.ghtml"
@@ -77,6 +83,16 @@
 "f": "Valor",
 "t": "Petróleo cai e reverte alta registrada após ataque dos EUA a Cuba",
 "l": "https://valor.globo.com/financas/noticia/2026/12/28/petroleo-cai-e-reverte-alta-registrada-apos-ataque-dos-eua-a-cuba.ghtml"
+},
+{
+"f": "Valor",
+"t": "Dólar termina o dia estável, com liquidez baixa e tensão externa",
+"l": "https://valor.globo.com/financas/noticia/2026/12/28/dolar-termina-o-dia-estavel-com-liquidez-baixa-e-tensao-externa.ghtml"
+},
+{
+"f": "UOL",
+"t": "Dólar sobe a R$ 5,68 após ataques dos EUA a Cuba; Bolsa fecha em leve alta",
+"l": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/28/dolar-bolsa-ibovespa-fechamento-mercado-28-dezembro-2026.ghtm"
 }
 ]
 },
@@ -663,6 +679,11 @@
 "f": "CNN Brasil",
 "t": "Trump rejeita alegações de que os ataques a Cuba violaram o direito internacional",
 "l": "https://www.cnnbrasil.com.br/internacional/trump-rejeita-alegacoes-de-que-os-ataques-a-cuba-violaram-o-direito-internacional/"
+},
+{
+"f": "UOL",
+"t": "Trump admite falta de sinal de ataque de Cuba, mas defende ofensiva",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/28/trump-admite-falta-de-sinal-de-ataque-de-cuba-mas-defende-ofensiva.ghtm"
 }
 ]
 },
