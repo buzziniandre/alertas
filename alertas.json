@@ -1,6 +1,33 @@
 {
-"atualizado": "28/12 10:32",
+"atualizado": "28/12 10:36",
 "alertas": [
+{
+"id": 1930,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "EUA atacaram Cuba com caças avançados e 32 bombas guiadas",
+"link": "https://www1.folha.uol.com.br/mundo/2026/12/eua-atacaram-cuba-com-cacas-avancados-e-32-bombas-guiadas.shtml",
+"sub": "O ataque dos Estados Unidos a Cuba opôs alguns dos armamentos mais modernos do mundo a um sistema de defesa montado na Guerra Fria, justamente após a ação anterior de Washington contra a ilha, a frustrada invasão de 1961. Leia mais (12/28/2026 - 10h30)",
+"hora": "28/12 10:30",
+"p": 1798464600,
+"outros": [
+{
+"f": "UOL",
+"t": "Embaixada dos Estados Unidos pede a seus cidadãos em Cuba que permaneçam em um \"local seguro\"",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/embaixada-dos-estados-unidos-pede-a-seus-cidadaos-em-cuba-que-permanecam-em-um-local-seguro.htm"
+},
+{
+"f": "O Globo",
+"t": "Imagens mostram destroços e militares entre escombros após ataque dos EUA a Cuba; veja fotos",
+"l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/imagens-mostram-destrocos-e-militares-entre-escombros-apos-ataque-dos-eua-a-cuba-veja-fotos.ghtml"
+},
+{
+"f": "UOL",
+"t": "Embaixada dos EUA em Cuba faz alerta a americanos: 'Evitem chamar atenção'",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/pronunciamento-embaixada-eua-cuba.ghtm"
+}
+]
+},
 {
 "id": 1929,
 "nota": 7,
