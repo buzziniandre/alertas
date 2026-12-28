@@ -1,6 +1,28 @@
 {
-"atualizado": "28/12 16:16",
+"atualizado": "28/12 16:25",
 "alertas": [
+{
+"id": 1985,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Trump alega ameaça iminente para justificar ataque a Cuba e não descarta novas ações militares",
+"link": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/28/trump-alega-ameaca-iminente-para-justificar-ataque-a-cuba-e-nao-descarta-novas-acoes-militares.htm",
+"sub": "O presidente dos Estados Unidos, Donald Trump, afirmou nesta segunda-feira (28) que os ataques contra o porto de Havana foram motivados por uma ameaça militar iminente. Ao mesmo tempo, defendeu uma mudança política na ilha comunista e deixou aberta a possibilidade de novas operações militares.",
+"hora": "28/12 16:17",
+"p": 1798485432,
+"outros": [
+{
+"f": "UOL",
+"t": "China e Rússia pedem reunião de emergência sobre Cuba no Conselho de Segurança da ONU (missão russa na ONU)",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/china-e-russia-pedem-reuniao-de-emergencia-sobre-cuba-no-conselho-de-seguranca-da-onu-missao-russa-na-onu.htm"
+},
+{
+"f": "CNN Brasil",
+"t": "Lula vê ataque dos EUA a Cuba como parte de plano maior de interferência na América Latina",
+"l": "https://www.cnnbrasil.com.br/blogs/debora-bergamasco/politica/lula-ve-ataque-dos-eua-a-cuba-como-parte-de-plano-maior-de-interferencia-na-america-latina/"
+}
+]
+},
 {
 "id": 1984,
 "nota": 7,
@@ -70,6 +92,11 @@
 "f": "Valor",
 "t": "Tesouro projeta Dívida Bruta do Governo Geral em 83,8% do PIB em 2026 e trajetória crescente até 2031",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/28/tesouro-projeta-divida-bruta-do-governo-geral-em-838percent-do-pib-em-2026-e-trajetoria-crescente-ate-2031.ghtml"
+},
+{
+"f": "UOL",
+"t": "Tesouro projeta PIB de 2,6% ao ano e inflação na meta a partir de 2029",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/28/relatorio-de-projecoes-fiscais-9a-edicao-dezembro-26.htm"
 }
 ]
 },
@@ -102,6 +129,11 @@
 "f": "Veja",
 "t": "Miguel Díaz-Canel acusa governo dos EUA de querer ‘exterminar’ Cuba",
 "l": "https://veja.abril.com.br/mundo/miguel-diaz-canel-acusa-governo-dos-eua-de-querer-exterminar-cuba/"
+},
+{
+"f": "CBN",
+"t": "Presidente de Cuba acusa EUA de tentar 'exterminar' povo cubano",
+"l": "https://cbn.globo.com/mundo/noticia/2026/12/28/presidente-de-cuba-acusa-eua-de-tentar-exterminar-povo-cubano.ghtml"
 }
 ]
 },
