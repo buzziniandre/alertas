@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 15:08",
+"atualizado": "28/12 15:11",
 "alertas": [
+{
+"id": 1975,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Trump não descarta novas operações contra Cuba: \"Ainda não terminamos\"",
+"link": "https://www.metropoles.com/mundo/trump-nao-descarta-novas-operacoes-contra-cuba-ainda-nao-terminamos",
+"sub": "Trump avisa que novas operações militares contra Cuba podem ocorrer, mantendo prêmio de risco no câmbio.",
+"hora": "28/12 15:10",
+"p": 1798481455,
+"outros": []
+},
 {
 "id": 1974,
 "nota": 7,
