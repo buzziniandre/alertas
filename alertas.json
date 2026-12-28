@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 17:51",
+"atualizado": "28/12 17:55",
 "alertas": [
+{
+"id": 2002,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Brasil dará apoio humanitário a Cuba caso seja solicitado, diz Padilha",
+"link": "https://www.cnnbrasil.com.br/politica/brasil-dara-apoio-humanitario-a-cuba-caso-seja-solicitado-diz-padilha/",
+"sub": "Governo brasileiro anuncia apoio humanitário a Cuba, elevando tensão diplomática com os EUA e gerando ruído cambial.",
+"hora": "28/12 17:55",
+"p": 1798491347,
+"outros": []
+},
 {
 "id": 2001,
 "nota": 7,
