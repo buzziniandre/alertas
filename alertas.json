@@ -1,6 +1,28 @@
 {
-"atualizado": "28/12 16:25",
+"atualizado": "28/12 16:32",
 "alertas": [
+{
+"id": 1987,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Kassab define quem comandará secretaria do Minha Casa, Minha Vida",
+"link": "https://www.metropoles.com/colunas/gustavo-zucchi/kassab-define-quem-comandara-secretaria-do-minha-casa-minha-vida",
+"sub": "Novo ministro das Cidades do governo Lula, Gilberto Kassab convidou Marcos Penido para ocupar a Secretaria de Habitação da pasta",
+"hora": "28/12 16:32",
+"p": 1798486347,
+"outros": []
+},
+{
+"id": 1986,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Trabuco é garantia contra medidas heterodoxas, diz Campos Neto",
+"link": "https://veja.abril.com.br/economia/trabuco-e-garantia-contra-medidas-heterodoxas-diz-campos-neto/",
+"sub": "Ex-presidente do Banco Central afirma que a credibilidade da nova equipe econômica de Lula pode ajudar a reduzir os juros de longo prazo",
+"hora": "28/12 16:30",
+"p": 1798486242,
+"outros": []
+},
 {
 "id": 1985,
 "nota": 7,
@@ -15,6 +37,11 @@
 "f": "UOL",
 "t": "China e Rússia pedem reunião de emergência sobre Cuba no Conselho de Segurança da ONU (missão russa na ONU)",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/china-e-russia-pedem-reuniao-de-emergencia-sobre-cuba-no-conselho-de-seguranca-da-onu-missao-russa-na-onu.htm"
+},
+{
+"f": "UOL",
+"t": "Drone atribuído a Cuba pelos EUA é vendido na AliExpress por R$ 2.240",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/drones-cuba.ghtm"
 },
 {
 "f": "CNN Brasil",
@@ -134,6 +161,11 @@
 "f": "CBN",
 "t": "Presidente de Cuba acusa EUA de tentar 'exterminar' povo cubano",
 "l": "https://cbn.globo.com/mundo/noticia/2026/12/28/presidente-de-cuba-acusa-eua-de-tentar-exterminar-povo-cubano.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Presidente de Cuba diz que ações dos EUA querem o \"extermínio\" da ilha",
+"l": "https://www.metropoles.com/mundo/presidente-de-cuba-diz-que-acoes-dos-eua-querem-o-exterminio-da-ilha"
 }
 ]
 },
@@ -953,7 +985,13 @@
 "sub": "Diplomatas brasileiros classificaram o ataque do presidente Donald Trump, dos Estados Unidos, a instalações cubanas como um \"ato de covardia\".",
 "hora": "28/12 11:45",
 "p": 1798469157,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Cuba deveria responder a ataque com abertura democrática, diz jornalista perseguida pelo regime",
+"l": "https://www1.folha.uol.com.br/mundo/2026/12/cuba-deveria-responder-a-ataque-com-abertura-democratica-diz-jornalista-perseguida-pelo-regime.shtml"
+}
+]
 },
 {
 "id": 1935,
