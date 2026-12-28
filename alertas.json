@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 14:06",
+"atualizado": "28/12 14:09",
 "alertas": [
 {
 "id": 1962,
@@ -10,6 +10,17 @@
 "sub": "O governo do presidente esquerdista do Uruguai, Yamandú Orsi, promoveu uma declaração de apoio a Cuba no âmbito da Comunidade de Estados Latino-Americanos e Caribenhos (Celac), mas foi derrotado por um grupo de governos de direita da região, liderados pela Colômbia.",
 "hora": "28/12 14:02",
 "p": 1798477371,
+"outros": []
+},
+{
+"id": 1963,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Senador brasileiro recorrerá a congressistas dos EUA após ataque militar a Cuba",
+"link": "https://valor.globo.com/politica/noticia/2026/12/28/senador-brasileiro-recorrer-a-congressistas-dos-eua-aps-ataque-militar-a-cuba.ghtml",
+"sub": "O presidente da Comissão de Relações Exteriores do Senado, Nelsinho Trad (PSD-MS), afirmou nesta segunda-feira (28) que deve recorrer a parlamentares americanos para discutir os efeitos geopolíticos na América Latina depois do ataque militar dos Estados Unidos a Cuba. Trad disse que é preciso saber",
+"hora": "28/12 14:02",
+"p": 1798477333,
 "outros": []
 },
 {
