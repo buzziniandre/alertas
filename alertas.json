@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 15:06",
+"atualizado": "28/12 15:08",
 "alertas": [
+{
+"id": 1974,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula teme que escalada do conflito entre Cuba e EUA contamine a América Latina",
+"link": "https://www.cnnbrasil.com.br/politica/lula-teme-que-escalada-do-conflito-entre-cuba-e-eua-contamine-a-america-latina/",
+"sub": "Avaliação de Lula sobre contaminação da América Latina pela crise com EUA e Cuba afeta prêmio de risco e câmbio.",
+"hora": "28/12 15:08",
+"p": 1798481319,
+"outros": []
+},
 {
 "id": 1973,
 "nota": 7,
