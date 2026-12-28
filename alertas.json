@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 00:04",
+"atualizado": "28/12 03:08",
 "alertas": [
 {
 "id": 1908,
@@ -190,7 +190,13 @@
 "sub": "Com 20 ministros anunciados e outros 20 já definidos, a conclusão da montagem do Ministério para o quarto mandato do presidente Luiz Inácio Lula da Silva depende, no cenário de hoje, apenas da decisão sobre qual partido comandará a pasta do Empreendedorismo. A dúvida do petista está entre entregar o",
 "hora": "27/12 04:00",
 "p": 1798354801,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Partidos de esquerda buscam PT e Planalto para cobrar espaço no Lula 4",
+"l": "https://www.metropoles.com/colunas/milena-teixeira/partidos-de-esquerda-buscam-pt-e-planalto-para-cobrar-espaco-no-lula-4"
+}
+]
 },
 {
 "id": 1895,
@@ -873,17 +879,6 @@
 "sub": "A partir deste sábado (26), os passageiros do transporte coletivo da capital paulista vão se deparar com uma mudança. Com aval da Secretaria Municipal de Mobilidade Urbana e Transporte (SMT) e da SPTrans, as viações que operam o sistema passam a ter autorização para rodar sem cobradores em até 340 l",
 "hora": "26/12 04:00",
 "p": 1798268401,
-"outros": []
-},
-{
-"id": 1851,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Promessa de Lula, tarifa zero está travada no Congresso há cinco anos",
-"link": "https://www.cnnbrasil.com.br/politica/promessa-de-lula-tarifa-zero-esta-travada-no-congresso-ha-cinco-anos/",
-"sub": "Discussão e travamento da tarifa zero no Congresso envolve gasto público permanente de impacto fiscal relevante.",
-"hora": "26/12 03:07",
-"p": 1798265245,
 "outros": []
 }
 ]
