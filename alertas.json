@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 15:35",
+"atualizado": "28/12 15:40",
 "alertas": [
+{
+"id": 1978,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Em pronunciamento na TV, líder de Cuba diz que governo dos EUA quer exterminar seu país",
+"link": "https://www1.folha.uol.com.br/mundo/2026/12/em-pronunciamento-na-tv-lider-de-cuba-diz-que-governo-dos-eua-quer-exterminar-seu-pais.shtml",
+"sub": "O líder de Cuba , Miguel Díaz-Canel, afirmou nesta segunda-feira (28) que o governo dos Estados Unidos busca exterminar o país e que a liderança cubana não deixará de defendê-lo. A declaração ocorreu horas após o bombardeio americano contra instalações militares em Havana , a capital da ilha. Leia m",
+"hora": "28/12 15:32",
+"p": 1798482720,
+"outros": []
+},
 {
 "id": 1977,
 "nota": 7,
