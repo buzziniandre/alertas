@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 12:24",
+"atualizado": "28/12 12:26",
 "alertas": [
+{
+"id": 1947,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Trump afirma que ataque a Cuba foi 'um sucesso completo' e acusa país de servir como 'base' para potências estrangeiras",
+"link": "https://oglobo.globo.com/mundo/noticia/2026/12/28/sob-criticas-internas-e-duvidas-sobre-seus-reais-objetivos-trump-defende-ataque-militar-contra-cuba.ghtml",
+"sub": "Manchete atualizada (antes: “Trump afirma que ataque a Cuba foi 'um sucesso completo' e acusa país de ser uma ameaça à segurança dos EUA”). O presidente dos EUA, Donald Trump, defendeu a jornalistas o bombardeio contra instalações associadas a um suposto programa de drones de Cuba, acusando o país d",
+"hora": "28/12 12:26",
+"p": 1798471573,
+"outros": []
+},
 {
 "id": 1946,
 "nota": 7,
@@ -15,18 +26,13 @@
 {
 "id": 1942,
 "nota": 7,
-"fonte": "O Globo",
-"titulo": "Trump afirma que ataque a Cuba foi 'um sucesso completo' e acusa país de ser uma ameaça à segurança dos EUA",
-"link": "https://oglobo.globo.com/mundo/noticia/2026/12/28/sob-criticas-internas-e-duvidas-sobre-seus-reais-objetivos-trump-defende-ataque-militar-contra-cuba.ghtml",
-"sub": "Manchete atualizada (antes: “Trump defende ataque contra Cuba e acusa país de servir como 'base para potências estrangeiras'”). O presidente dos EUA, Donald Trump, defendeu a jornalistas o bombardeio contra instalações associadas a um suposto programa de drones de Cuba, acusando o país de servir com",
-"hora": "28/12 12:14",
-"p": 1798470884,
+"fonte": "UOL",
+"titulo": "Ataques dos EUA a Cuba: o que sabemos até agora",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/ataques-dos-eua-a-cuba-o-que-sabemos-ate-agora.htm",
+"sub": "28 Dez (Reuters) - O presidente dos Estados Unidos, Donald Trump, afirmou nesta segunda-feira que o país atacou instalações militares em Cuba e destruíram drones ?de ataque.",
+"hora": "28/12 12:18",
+"p": 1798471118,
 "outros": [
-{
-"f": "UOL",
-"t": "Ataques dos EUA a Cuba: o que sabemos até agora",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/ataques-dos-eua-a-cuba-o-que-sabemos-ate-agora.htm"
-},
 {
 "f": "Metrópoles",
 "t": "Ataque dos EUA a Cuba: o que se sabe sobre a ofensiva norte-americana",
@@ -102,6 +108,16 @@
 "f": "Metrópoles",
 "t": "Trump: ataques a Cuba foram para impedir influência de inimigos na região",
 "l": "https://www.metropoles.com/mundo/trump-ataques-a-cuba-foram-para-impedir-influencia-de-inimigos-na-regiao"
+},
+{
+"f": "Veja",
+"t": "‘Ameaça era real e precisava ser eliminada’, diz Trump ao advertir Cuba sobre novos ataques",
+"l": "https://veja.abril.com.br/mundo/ameaca-era-real-e-precisava-ser-eliminada-diz-trump-ao-advertir-cuba-sobre-novos-ataques/"
+},
+{
+"f": "Poder360",
+"t": "Trump ameaça Cuba com ataque “devastador” se houver reação",
+"l": "https://www.poder360.com.br/poder-internacional/trump-ameaca-cuba-com-ataque-devastador-se-houver-reacao/"
 }
 ]
 },
@@ -250,6 +266,11 @@
 "f": "UOL",
 "t": "Canadá se declara \"profundamente preocupado\" com ataque dos EUA a Cuba",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/canada-se-declara-profundamente-preocupado-com-ataque-dos-eua-a-cuba.htm"
+},
+{
+"f": "Poder360",
+"t": "Cuba rompe relações com os EUA após ataques",
+"l": "https://www.poder360.com.br/poder-internacional/cuba-rompe-relacoes-com-os-eua-apos-ataques/"
 }
 ]
 },
@@ -1545,28 +1566,6 @@
 "hora": "26/12 12:26",
 "p": 1798298804,
 "outros": []
-},
-{
-"id": 1868,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Governo dá mais tempo à indústria automotiva para cumprir o Mover e deixa malus em aberto",
-"link": "https://www.cnnbrasil.com.br/blogs/jorge-moraes/auto/governo-da-mais-tempo-a-industria-automotiva-para-cumprir-o-mover-e-deixa-malus-em-aberto/",
-"sub": "Governo prorroga prazo do Mover para indústria automotiva e deixa regras em aberto, gerando impacto fiscal e setorial.",
-"hora": "26/12 12:25",
-"p": 1798298730,
-"outros": [
-{
-"f": "UOL",
-"t": "Governo flexibiliza prazos de metas ambientais para setor automotivo",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/26/governo-flexibiliza-prazos-metas-ambientais-setor-automotivo-programa-mover.ghtm"
-},
-{
-"f": "Valor",
-"t": "Nova norma contábil passa a valer no dia 1°; veja principais mudanças",
-"l": "https://valor.globo.com/empresas/noticia/2026/12/27/nova-norma-contabil-passa-a-valer-no-dia-1-veja-principais-mudancas.ghtml"
-}
-]
 }
 ]
 }
