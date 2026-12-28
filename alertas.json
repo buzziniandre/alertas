@@ -1,15 +1,15 @@
 {
-"atualizado": "28/12 19:34",
+"atualizado": "28/12 19:37",
 "alertas": [
 {
-"id": 2009,
+"id": 2010,
 "nota": 7,
 "fonte": "CBN",
-"titulo": "China e Rússia solicitam reunião de emergência em Conselho de Segurança da ONU após ataque dos EUA a Cuba",
+"titulo": "ONU convoca reunião de emergência após ataque dos EUA a Cuba",
 "link": "https://cbn.globo.com/mundo/noticia/2026/12/28/china-e-russia-solicitam-reuniao-de-emergencia-em-conselho-de-seguranca-da-onu-apos-ataque-dos-eua-a-cuba.ghtml",
-"sub": "Manchete atualizada (antes: “ONU convoca reunião de emergência após ataque dos EUA a Cuba”). Rússia e China solicitaram uma reunião de emergência do Conselho de Segurança da ONU para discutir a situação em Cuba após os ataques dos Estados Unidos à ilha nesta segunda-feira. Segundo o porta-voz da mis",
-"hora": "28/12 19:34",
-"p": 1798497292,
+"sub": "Manchete atualizada (antes: “China e Rússia solicitam reunião de emergência em Conselho de Segurança da ONU após ataque dos EUA a Cuba”). O Conselho de Segurança da ONU vai fazer uma reunião de emergência nesta terça-feira (29) para discutir o ataque militar dos Estados Unidos contra Cuba. O encontr",
+"hora": "28/12 19:37",
+"p": 1798497427,
 "outros": []
 },
 {
@@ -21,7 +21,13 @@
 "sub": "O Ministério das Relações Exteriores pediu para que o Brasil participe da reunião do Conselho de Segurança da ONU sobre os ataques dos Estados Unidos contra Cuba ordenados pelo presidente Donald Trump.",
 "hora": "28/12 19:32",
 "p": 1798497141,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Após ataques dos EUA, Brasil apoia pedido de Cuba por reunião de emergência do Conselho de Segurança da ONU",
+"l": "https://www.cnnbrasil.com.br/politica/apos-ataques-dos-eua-brasil-apoia-pedido-de-cuba-por-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu/"
+}
+]
 },
 {
 "id": 2007,
@@ -126,11 +132,6 @@
 "p": 1798492826,
 "outros": [
 {
-"f": "CBN",
-"t": "Dólar sobe e Bolsa recua com tensão entre EUA e Cuba",
-"l": "https://cbn.globo.com/economia/noticia/2026/12/28/dolar-sobe-e-bolsa-recua-com-tensao-entre-eua-e-cuba.ghtml"
-},
-{
 "f": "Metrópoles",
 "t": "Bolsa opera em queda e dólar fica instável após ataque dos EUA a Cuba",
 "l": "https://www.metropoles.com/brasil/dolar-nesta-segunda-6"
@@ -184,6 +185,11 @@
 "f": "Veja",
 "t": "Dólar sobe e bolsa zera as perdas em dia de ataque dos EUA a Cuba",
 "l": "https://veja.abril.com.br/economia/dolar-sobe-e-bolsa-zera-as-perdas-em-dia-de-ataque-dos-eua-a-cuba/"
+},
+{
+"f": "CBN",
+"t": "Dólar fecha estável e Ibovespa tem leve alta em dia de tensão entre EUA e Cuba",
+"l": "https://cbn.globo.com/economia/noticia/2026/12/28/dolar-sobe-e-bolsa-recua-com-tensao-entre-eua-e-cuba.ghtml"
 }
 ]
 },
