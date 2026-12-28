@@ -1,6 +1,28 @@
 {
-"atualizado": "28/12 15:01",
+"atualizado": "28/12 15:06",
 "alertas": [
+{
+"id": 1973,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Inadimplência para pessoas físicas no crédito rural sobe e bate recorde",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/28/bc-inadimplencia-para-pfs-no-credito-rural-sobe-a-novo-recorde-da-serie.htm",
+"sub": "Manchete atualizada (antes: “BC: inadimplência para PFs no crédito rural sobe a novo recorde da série”). A inadimplência do crédito rural para pessoas físicas com recursos direcionados subiu para 10,0% em novembro, ante 9,6% em outubro.",
+"hora": "28/12 15:06",
+"p": 1798481174,
+"outros": []
+},
+{
+"id": 1972,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Cuba pede reunião urgente na ONU depois de ataque dos EUA",
+"link": "https://www.poder360.com.br/poder-internacional/cuba-pede-reuniao-urgente-na-onu-depois-de-ataque-dos-eua/",
+"sub": "Chanceler quer reunir Conselho de Segurança e Assembleia Geral; Havana rompeu relações diplomáticas com Washington",
+"hora": "28/12 15:02",
+"p": 1798480920,
+"outros": []
+},
 {
 "id": 1971,
 "nota": 7,
