@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 14:57",
+"atualizado": "28/12 14:59",
 "alertas": [
+{
+"id": 1970,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "As armas de Trump para conter as críticas do Brasil ao ataque a Cuba",
+"link": "https://veja.abril.com.br/economia/as-armas-de-trump-para-conter-as-criticas-do-brasil-ao-ataque-a-cuba/",
+"sub": "Negociar a revogação das sobretaxas aos produtos brasileiros pode ficar mais difícil, após o governo Lula criticar a ação americana",
+"hora": "28/12 14:56",
+"p": 1798480587,
+"outros": []
+},
 {
 "id": 1969,
 "nota": 7,
