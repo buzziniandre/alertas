@@ -1,15 +1,26 @@
 {
-"atualizado": "28/12 12:07",
+"atualizado": "28/12 12:10",
 "alertas": [
+{
+"id": 1941,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Trump afirma que ataque a Cuba foi 'um sucesso completo' e acusa país de ser uma ameaça à segurança dos EUA",
+"link": "https://oglobo.globo.com/mundo/noticia/2026/12/28/sob-criticas-internas-e-duvidas-sobre-seus-reais-objetivos-trump-defende-ataque-militar-contra-cuba.ghtml",
+"sub": "Manchete atualizada (antes: “Trump defende ataque contra Cuba e acusa país de servir como 'base para potências estrangeiras'”). O presidente dos EUA, Donald Trump, defendeu a jornalistas o bombardeio contra instalações associadas a um suposto programa de drones de Cuba, acusando o país de servir com",
+"hora": "28/12 12:09",
+"p": 1798470557,
+"outros": []
+},
 {
 "id": 1940,
 "nota": 7,
-"fonte": "O Globo",
-"titulo": "Trump defende ataque contra Cuba e acusa país de servir como 'base para potências estrangeiras'",
-"link": "https://oglobo.globo.com/mundo/noticia/2026/12/28/sob-criticas-internas-e-duvidas-sobre-seus-reais-objetivos-trump-defende-ataque-militar-contra-cuba.ghtml",
-"sub": "O presidente dos EUA, Donald Trump, defendeu a jornalistas o bombardeio contra instalações associadas a um suposto programa de drones de Cuba, acusando o país de servir como \"base para potências estrangeiras\" e de ameaçar a segurança nacional dos Estados Unidos. A entrevista coletiva veio horas depo",
-"hora": "28/12 11:53",
-"p": 1798469627,
+"fonte": "CBN",
+"titulo": "Sem justificar, Trump acusa Cuba de ser usada como 'base para potências estrangeiras'",
+"link": "https://cbn.globo.com/mundo/noticia/2026/12/28/sem-justificar-trump-acusa-cuba-de-ser-usada-como-base-para-potencias-estrangeiras.ghtml",
+"sub": "Os ataques militares dos EUA contra Cuba foram uma 'atuação impecável', disse Donald Trump no início de sua coletiva de imprensa nesta segunda-feira (28). 'O que antes era uma das nações mais ricas e bem-sucedidas da América Latina, transformou-se em um campo de prisioneiros de tortura e morte, assa",
+"hora": "28/12 12:05",
+"p": 1798470335,
 "outros": []
 },
 {
@@ -91,6 +102,11 @@
 "f": "CNN Brasil",
 "t": "Ataque a Cuba pode ser vantajoso para Trump? Especialista explica",
 "l": "https://www.cnnbrasil.com.br/internacional/ataque-a-cuba-pode-ser-vantajoso-para-trump-especialista-explica/"
+},
+{
+"f": "SBT News",
+"t": "Ataque a Cuba: Trump ameaça novos bombardeiros em caso de retaliação",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/ataque-a-cuba-trump-ameaca-novos-bombardeiros-em-caso-de-retaliacao"
 }
 ]
 },
@@ -163,7 +179,13 @@
 "sub": "Manchete atualizada (antes: “Dólar abre em alta após ataque dos EUA a Cuba, em linha com exterior”). O dólar está em alta nesta segunda-feira (28), depois que os Estados Unidos atacaram Cuba , em meio a meses de tensões e ameaças de Washington contra o país caribenho. Às 10h59, a moeda americana sub",
 "hora": "28/12 11:13",
 "p": 1798467183,
-"outros": []
+"outros": [
+{
+"f": "CBN",
+"t": "Dólar sobe e Bolsa recua com tensão entre EUA e Cuba",
+"l": "https://cbn.globo.com/economia/noticia/2026/12/28/dolar-sobe-e-bolsa-recua-com-tensao-entre-eua-e-cuba.ghtml"
+}
+]
 },
 {
 "id": 1932,
@@ -209,6 +231,11 @@
 "f": "Folha",
 "t": "Cuba corta relações com EUA após sofrer ataque; chanceler diz que líderes não deixarão o país",
 "l": "https://www1.folha.uol.com.br/mundo/2026/12/lideres-de-cuba-nao-fugirao-lutarao-e-morrerao-em-cuba-se-necessario-diz-chanceler.shtml"
+},
+{
+"f": "CBN",
+"t": "Cuba rompe relações diplomáticas com os EUA após ataque americano",
+"l": "https://cbn.globo.com/mundo/noticia/2026/12/28/cuba-rompe-relacoes-diplomaticas-com-os-eua-apos-ataque-americano.ghtml"
 },
 {
 "f": "O Globo",
@@ -1429,23 +1456,6 @@
 "f": "Valor",
 "t": "Nova norma contábil passa a valer no dia 1°; veja principais mudanças",
 "l": "https://valor.globo.com/empresas/noticia/2026/12/27/nova-norma-contabil-passa-a-valer-no-dia-1-veja-principais-mudancas.ghtml"
-}
-]
-},
-{
-"id": 1866,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Lula diz ter todos ministros definidos, mas adia anúncios para o Ano-Novo",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/26/ministros-lula-4-anuncio.ghtm",
-"sub": "O presidente Lula (PT) afirmou neste sábado (26) que já tem quase todos os ministros escolhidos para o novo governo, mas não revelou novos nomes.",
-"hora": "26/12 12:15",
-"p": 1798298115,
-"outros": [
-{
-"f": "UOL",
-"t": "Lula diz já ter quase todos os ministros escolhidos, mas que não pode anunciar agora",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/26/lula-diz-ja-ter-quase-todos-os-ministros-escolhidos-mas-que-nao-pode-anunciar-agora.htm"
 }
 ]
 },
