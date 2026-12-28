@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 11:43",
+"atualizado": "28/12 11:48",
 "alertas": [
+{
+"id": 1938,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Ataque de Trump a Cuba foi 'ato covarde', dizem fontes do Itamaraty",
+"link": "https://noticias.uol.com.br/colunas/daniela-lima/2026/12/28/ataque-de-trump-a-cuba-foi-ato-covarde-dizem-fontes-do-itamaraty.htm",
+"sub": "Diplomatas brasileiros classificaram o ataque do presidente Donald Trump, dos Estados Unidos, a instalações cubanas como um \"ato de covardia\".",
+"hora": "28/12 11:45",
+"p": 1798469157,
+"outros": []
+},
 {
 "id": 1935,
 "nota": 7,
@@ -35,6 +46,17 @@
 "outros": []
 },
 {
+"id": 1937,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Dólar sobe após ataque dos EUA a Cuba e acompanha exterior; Bolsa recua",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-alta-apos-ataque-dos-eua-a-cuba-em-linha-com-exterior.shtml",
+"sub": "Manchete atualizada (antes: “Dólar abre em alta após ataque dos EUA a Cuba, em linha com exterior”). O dólar está em alta nesta segunda-feira (28), depois que os Estados Unidos atacaram Cuba , em meio a meses de tensões e ameaças de Washington contra o país caribenho. Às 10h59, a moeda americana sub",
+"hora": "28/12 11:13",
+"p": 1798467183,
+"outros": []
+},
+{
 "id": 1932,
 "nota": 7,
 "fonte": "UOL",
@@ -48,11 +70,6 @@
 "f": "UOL",
 "t": "Estados Unidos atacam Cuba; instalações militares foram bombardeadas",
 "l": "https://mais.uol.com.br/v/17435503"
-},
-{
-"f": "Folha",
-"t": "Dólar sobe após ataque dos EUA a Cuba e acompanha exterior; Bolsa recua",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-alta-apos-ataque-dos-eua-a-cuba-em-linha-com-exterior.shtml"
 },
 {
 "f": "CNN Brasil",
@@ -151,6 +168,11 @@
 "f": "Poder360",
 "t": "Líderes mundiais reagem ao ataque dos EUA contra Cuba",
 "l": "https://www.poder360.com.br/poder-internacional/lideres-mundiais-reagem-ao-ataque-dos-eua-contra-cuba/"
+},
+{
+"f": "CNN Brasil",
+"t": "As quatro formas de analisar a invasão dos Estados Unidos a Cuba",
+"l": "https://www.cnnbrasil.com.br/blogs/gilvan-bueno/economia/money/macroeconomia/as-quatro-formas-de-analisar-a-invasao-dos-estados-unidos-a-cuba/"
 }
 ]
 },
@@ -242,11 +264,6 @@
 "f": "Poder360",
 "t": "Vídeos mostram explosões em Havana durante ataque dos EUA",
 "l": "https://www.poder360.com.br/poder-internacional/videos-mostram-explosoes-em-havana-durante-ataque-dos-eua/"
-},
-{
-"f": "O Globo",
-"t": "Como o ataque a Cuba repercute nos mercados e nos preços do petróleo",
-"l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/como-o-ataque-a-cuba-repercute-nos-mercados-e-nos-precos-do-petroleo.ghtml"
 },
 {
 "f": "UOL",
@@ -462,7 +479,7 @@
 },
 {
 "f": "Metrópoles",
-"t": "“Não há justificativa para a agressão dos EUA a Cuba”, diz Amorim",
+"t": "Amorim sobre ataque dos EUA a Cuba: “Não há justificativa para a agressão”",
 "l": "https://www.metropoles.com/brasil/nao-ha-justificativa-para-a-agressao-dos-eua-a-cuba-diz-amorim"
 }
 ]
