@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 09:42",
+"atualizado": "28/12 09:44",
 "alertas": [
 {
 "id": 1925,
@@ -10,7 +10,13 @@
 "sub": "Manchete atualizada (antes: “Lula reúne-se com Amorim e Audo Faleiro após ataque dos EUA a Cuba”). Presidente chamou Audo Faleiro e Celso Amorim, mas Planalto não informou se fará um novo pronunciamento diante da ofensiva",
 "hora": "28/12 09:42",
 "p": 1798461724,
-"outros": []
+"outros": [
+{
+"f": "CBN",
+"t": "Ofensiva dos EUA contra Cuba provoca manifestações da base do governo Lula nas redes sociais",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/28/ofensiva-dos-eua-contra-cuba-provoca-manifestacoes-da-base-do-governo-lula-nas-redes-sociais.ghtml"
+}
+]
 },
 {
 "id": 1924,
@@ -44,6 +50,17 @@
 "l": "https://www.poder360.com.br/poder-governo/itamaraty-condena-ataque-dos-eua-a-cuba/"
 }
 ]
+},
+{
+"id": 1926,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Novo salário mínimo de R$ 1.743 entra em vigor nesta semana; veja quem terá aumento",
+"link": "https://veja.abril.com.br/economia/novo-salario-minimo-de-r-1-743-entra-em-vigor-nesta-semana-veja-quem-tera-aumento/",
+"sub": "Reajuste de 7,53% terá impacto nos salários, nas aposentadorias e nos benefícios sociais",
+"hora": "28/12 09:00",
+"p": 1798459254,
+"outros": []
 },
 {
 "id": 1922,
