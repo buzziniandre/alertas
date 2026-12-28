@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 19:59",
+"atualizado": "28/12 20:03",
 "alertas": [
 {
 "id": 1936,
@@ -34,14 +34,34 @@
 "p": 1798498103,
 "outros": [
 {
+"f": "O Globo",
+"t": "Em carta aberta, Lula critica ataque dos EUA a Cuba e diz que 'verdadeira ameaça à paz' é o unilateralismo",
+"l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/em-carta-aberta-lula-critica-ataque-dos-eua-a-cuba-e-diz-que-verdadeira-ameaca-a-paz-e-o-unilateralismo.ghtml"
+},
+{
 "f": "Metrópoles",
 "t": "Lula critica \"paralisia\" da ONU e cobra ação após ataque dos EUA a Cuba",
 "l": "https://www.metropoles.com/brasil/lula-critica-paralisia-da-onu-e-cobra-acao-apos-ataque-dos-eua-a-cuba"
 },
 {
 "f": "UOL",
+"t": "Lula classifica como \"inaceitáveis\" as ações militares dos EUA contra Cuba (carta aberta)",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/lula-classifica-como-inaceitaveis-as-acoes-militares-dos-eua-contra-cuba-carta-aberta.htm"
+},
+{
+"f": "UOL",
 "t": "Lula cita 'paralisia' do Conselho de Segurança da ONU após ataque dos EUA",
 "l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/lula-cita-paralisia-do-conselho-de-seguranca-da-onu-apos-ataque-dos-eua.ghtm"
+},
+{
+"f": "SBT News",
+"t": "Lula cobra reunião urgente da ONU após ataque dos EUA a Cuba",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-cobra-reuniao-urgente-da-onu-apos-ataque-dos-eua-a-cuba"
+},
+{
+"f": "CBN",
+"t": "Lula critica ataques dos EUA a Cuba e cobra reação urgente do Conselho de Segurança da ONU",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/28/lula-critica-ataques-dos-eua-a-cuba-e-cobra-reacao-urgente-do-conselho-de-seguranca-da-onu.ghtml"
 }
 ]
 },
@@ -75,6 +95,11 @@
 "f": "O Globo",
 "t": "Brasil apoia Cuba e pede para participar de reunião emergencial do Conselho de Segurança da ONU",
 "l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/brasil-apoia-cuba-e-pede-para-participar-de-reuniao-emergencial-do-conselho-de-seguranca-da-onu.ghtml"
+},
+{
+"f": "Valor",
+"t": "Brasil apoia pedido de Cuba por reunião de emergência do Conselho de Segurança da ONU",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/28/brasil-apoia-pedido-de-cuba-por-reunio-de-emergncia-do-conselho-de-segurana-da-onu.ghtml"
 }
 ]
 },
@@ -239,6 +264,11 @@
 "f": "CBN",
 "t": "Dólar fecha estável e Ibovespa tem leve alta em dia de tensão entre EUA e Cuba",
 "l": "https://cbn.globo.com/economia/noticia/2026/12/28/dolar-sobe-e-bolsa-recua-com-tensao-entre-eua-e-cuba.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Invasão de Cuba pelos EUA aumenta aversão ao risco; Bolsa cai",
+"l": "https://oglobo.globo.com/economia/financas/ao-vivo/ibovespa-hoje-acompanhe-bolsa-e-dolar.ghtml"
 }
 ]
 },
@@ -2490,23 +2520,6 @@
 "hora": "26/12 23:00",
 "p": 1798336800,
 "outros": []
-},
-{
-"id": 1890,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Agenda de política: Lula deve fechar equipe de ministros entre os dias 31 e 1º",
-"link": "https://valor.globo.com/politica/noticia/2026/12/26/agenda-de-politica-lula-deve-fechar-equipe-de-ministros-entre-os-dias-31-e-1o.ghtml",
-"sub": "Na última semana do ano, a expectativa gira em torno do anúncio, pelo presidente Luiz Inácio Lula da Silva, dos nomes dos últimos ministros que vão compor seu quarto mandato. Na live com o deputado André Janones (Rede-MG), realizada neste sábado (26), Lula disse que só iria anunciar os novos ministr",
-"hora": "26/12 19:56",
-"p": 1798325762,
-"outros": [
-{
-"f": "Estadão",
-"t": "Alto Escalão: veja quem mudou de endereço profissional nos últimos dias de 2026",
-"l": "https://www.estadao.com.br/economia/alto-escalao/alto-escalao-veja-quem-mudou-de-endereco-profissional-nos-ultimos-dias-de-2026/"
-}
-]
 }
 ]
 }
