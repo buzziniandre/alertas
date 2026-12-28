@@ -1,98 +1,15 @@
 {
-"atualizado": "28/12 17:55",
+"atualizado": "28/12 18:20",
 "alertas": [
-{
-"id": 2002,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Brasil dará apoio humanitário a Cuba caso seja solicitado, diz Padilha",
-"link": "https://www.cnnbrasil.com.br/politica/brasil-dara-apoio-humanitario-a-cuba-caso-seja-solicitado-diz-padilha/",
-"sub": "Governo brasileiro anuncia apoio humanitário a Cuba, elevando tensão diplomática com os EUA e gerando ruído cambial.",
-"hora": "28/12 17:55",
-"p": 1798491347,
-"outros": []
-},
-{
-"id": 2001,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "\"Tiro de advertência\": os bastidores do ataque dos EUA a Cuba e o que pode acontecer a seguir",
-"link": "https://www.cnnbrasil.com.br/internacional/tiro-de-advertencia-os-bastidores-do-ataque-dos-eua-a-cuba-e-o-que-pode-acontecer-a-seguir/",
-"sub": "Bastidores e desdobramentos de ataque militar dos EUA a Cuba afetam prêmio de risco no Brasil.",
-"hora": "28/12 17:51",
-"p": 1798491072,
-"outros": []
-},
-{
-"id": 2000,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Conselho de Segurança da ONU fará reunião de emergência sobre Cuba nesta terça-feira",
-"link": "https://oglobo.globo.com/mundo/noticia/2026/12/28/china-e-russia-pedem-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-sobre-cuba-apos-ataque-ilegal-dos-eua.ghtml",
-"sub": "Manchete atualizada (antes: “China e Rússia pedem reunião de emergência do Conselho de Segurança da ONU sobre Cuba após 'ataque ilegal' dos EUA”). O Conselho de Segurança da Organização das Nações Unidas (ONU) fará uma reunião de emergência, nesta terça-feira, para discutir o ataque dos Estados Unid",
-"hora": "28/12 17:46",
-"p": 1798490803,
-"outros": [
-{
-"f": "Veja",
-"t": "Conselho de Segurança da ONU marca reunião de emergência sobre Cuba",
-"l": "https://veja.abril.com.br/mundo/conselho-de-seguranca-da-onu-marca-reuniao-de-emergencia-sobre-cuba/"
-}
-]
-},
-{
-"id": 1997,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Trabuco precisará de mais ajuste fiscal para cumprir metas",
-"link": "https://www.poder360.com.br/poder-economia/trabuco-precisara-de-mais-ajuste-fiscal-para-cumprir-metas/",
-"sub": "Tesouro Nacional calcula esforço adicional médio de 1% do PIB ao ano até 2036; pacote já aprovado poderá reduzir a necessidade",
-"hora": "28/12 17:41",
-"p": 1798490460,
-"outros": []
-},
-{
-"id": 1996,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Conselho de Segurança da ONU fará reunião de emergência sobre Cuba na 3ª, diz missão russa",
-"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/conselho-de-seguranca-da-onu-fara-reuniao-de-emergencia-sobre-cuba-na-3-diz-missao-russa.htm",
-"sub": "O Conselho de Segurança da ONU realizará na terça-feira (29), às 15h GMT (12h de Brasília), uma sessão de emergência sobre os ataques dos Estados Unidos contra Cuba ordenados pelo presidente Donald Trump, informou a missão russa na ONU.",
-"hora": "28/12 17:33",
-"p": 1798490029,
-"outros": []
-},
-{
-"id": 1995,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Lula pretende mandar carta ao Conselho da ONU sobre ataques dos EUA a Cuba",
-"link": "https://www.cnnbrasil.com.br/politica/lula-pretende-mandar-carta-ao-conselho-da-onu-sobre-ataques-dos-eua-a-cuba/",
-"sub": "Lula pretende enviar carta à ONU sobre crise com Cuba, elevando tensão diplomática externa.",
-"hora": "28/12 17:26",
-"p": 1798489582,
-"outros": []
-},
-{
-"id": 1994,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Governo dará início à retirada gradual da desoneração da gasolina",
-"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/28/governo-dara-inicio-a-retirada-gradual-da-desoneracao-da-gasolina.htm",
-"sub": "O governo dará início à retirada gradual da desoneração dos impostos federais que incidem sobre a gasolina, segundo apurou a coluna com fontes do governo.",
-"hora": "28/12 17:20",
-"p": 1798489242,
-"outros": []
-},
 {
 "id": 1937,
 "nota": 7,
 "fonte": "Folha",
-"titulo": "Dólar sobe após ataque dos EUA a Cuba; Bolsa recua em dia de cautela nos mercados",
+"titulo": "Dólar sobe após ataque dos EUA a Cuba; Bolsa fecha estável em dia de tensão global",
 "link": "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-alta-apos-ataque-dos-eua-a-cuba-em-linha-com-exterior.shtml",
-"sub": "Manchete atualizada (antes: “Dólar sobe após ataque dos EUA a Cuba e acompanha exterior; Bolsa recua”). O dólar fechou esta segunda-feira (28) em alta de 0,54%, cotado a R$ 5,678, após os Estados Unidos atacaram Cuba , em meio a meses de tensões e ameaças de Washington contra o país caribenho. Leia ",
-"hora": "28/12 17:15",
-"p": 1798488911,
+"sub": "Manchete atualizada (antes: “Dólar sobe após ataque dos EUA a Cuba; Bolsa recua em dia de cautela nos mercados”). O dólar fechou esta segunda-feira (28) em alta de 0,54%, cotado a R$ 5,678, após os Estados Unidos atacarem Cuba , em meio a meses de tensões e ameaças de Washington contra o país caribe",
+"hora": "28/12 18:20",
+"p": 1798492826,
 "outros": [
 {
 "f": "CBN",
@@ -140,6 +57,105 @@
 "l": "https://valor.globo.com/financas/noticia/2026/12/28/petroleo-cai-e-reverte-alta-registrada-apos-ataque-dos-eua-a-cuba.ghtml"
 }
 ]
+},
+{
+"id": 2002,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Brasil dará apoio humanitário a Cuba caso seja solicitado, diz Padilha",
+"link": "https://www.cnnbrasil.com.br/politica/brasil-dara-apoio-humanitario-a-cuba-caso-seja-solicitado-diz-padilha/",
+"sub": "Governo brasileiro anuncia apoio humanitário a Cuba, elevando tensão diplomática com os EUA e gerando ruído cambial.",
+"hora": "28/12 17:55",
+"p": 1798491347,
+"outros": [
+{
+"f": "UOL",
+"t": "EUA estendem restrições de voos vindos de Cuba após ataque",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/eua-estendem-restricoes-de-voos-vindos-de-cuba-apos-ataque.ghtm"
+},
+{
+"f": "Metrópoles",
+"t": "Fundador do Eurasia vê cautela de Trump, mas risco de novos ataques a Cuba",
+"l": "https://www.metropoles.com/colunas/grande-angular/fundador-do-eurasia-ve-cautela-de-trump-mas-risco-de-novos-ataques-a-cuba"
+}
+]
+},
+{
+"id": 2001,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "\"Tiro de advertência\": os bastidores do ataque dos EUA a Cuba e o que pode acontecer a seguir",
+"link": "https://www.cnnbrasil.com.br/internacional/tiro-de-advertencia-os-bastidores-do-ataque-dos-eua-a-cuba-e-o-que-pode-acontecer-a-seguir/",
+"sub": "Bastidores e desdobramentos de ataque militar dos EUA a Cuba afetam prêmio de risco no Brasil.",
+"hora": "28/12 17:51",
+"p": 1798491072,
+"outros": []
+},
+{
+"id": 2000,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Conselho de Segurança da ONU fará reunião de emergência sobre Cuba nesta terça-feira",
+"link": "https://oglobo.globo.com/mundo/noticia/2026/12/28/china-e-russia-pedem-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-sobre-cuba-apos-ataque-ilegal-dos-eua.ghtml",
+"sub": "Manchete atualizada (antes: “China e Rússia pedem reunião de emergência do Conselho de Segurança da ONU sobre Cuba após 'ataque ilegal' dos EUA”). O Conselho de Segurança da Organização das Nações Unidas (ONU) fará uma reunião de emergência, nesta terça-feira, para discutir o ataque dos Estados Unid",
+"hora": "28/12 17:46",
+"p": 1798490803,
+"outros": [
+{
+"f": "Veja",
+"t": "Conselho de Segurança da ONU marca reunião de emergência sobre Cuba",
+"l": "https://veja.abril.com.br/mundo/conselho-de-seguranca-da-onu-marca-reuniao-de-emergencia-sobre-cuba/"
+},
+{
+"f": "SBT News",
+"t": "Rússia e China pedem reunião de emergência da ONU sobre Cuba",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/russia-e-china-pedem-reuniao-de-emergencia-da-onu-sobre-cuba"
+}
+]
+},
+{
+"id": 1997,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Trabuco precisará de mais ajuste fiscal para cumprir metas",
+"link": "https://www.poder360.com.br/poder-economia/trabuco-precisara-de-mais-ajuste-fiscal-para-cumprir-metas/",
+"sub": "Tesouro Nacional calcula esforço adicional médio de 1% do PIB ao ano até 2036; pacote já aprovado poderá reduzir a necessidade",
+"hora": "28/12 17:41",
+"p": 1798490460,
+"outros": []
+},
+{
+"id": 1996,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Conselho de Segurança da ONU fará reunião de emergência sobre Cuba na 3ª, diz missão russa",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/conselho-de-seguranca-da-onu-fara-reuniao-de-emergencia-sobre-cuba-na-3-diz-missao-russa.htm",
+"sub": "O Conselho de Segurança da ONU realizará na terça-feira (29), às 15h GMT (12h de Brasília), uma sessão de emergência sobre os ataques dos Estados Unidos contra Cuba ordenados pelo presidente Donald Trump, informou a missão russa na ONU.",
+"hora": "28/12 17:33",
+"p": 1798490029,
+"outros": []
+},
+{
+"id": 1995,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula pretende mandar carta ao Conselho da ONU sobre ataques dos EUA a Cuba",
+"link": "https://www.cnnbrasil.com.br/politica/lula-pretende-mandar-carta-ao-conselho-da-onu-sobre-ataques-dos-eua-a-cuba/",
+"sub": "Lula pretende enviar carta à ONU sobre crise com Cuba, elevando tensão diplomática externa.",
+"hora": "28/12 17:26",
+"p": 1798489582,
+"outros": []
+},
+{
+"id": 1994,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Governo dará início à retirada gradual da desoneração da gasolina",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/28/governo-dara-inicio-a-retirada-gradual-da-desoneracao-da-gasolina.htm",
+"sub": "O governo dará início à retirada gradual da desoneração dos impostos federais que incidem sobre a gasolina, segundo apurou a coluna com fontes do governo.",
+"hora": "28/12 17:20",
+"p": 1798489242,
+"outros": []
 },
 {
 "id": 1993,
@@ -768,6 +784,11 @@
 "f": "Poder360",
 "t": "Centrais sindicais do Brasil fazem carta de apoio a Cuba",
 "l": "https://www.poder360.com.br/poder-brasil/centrais-sindicais-do-brasil-fazem-carta-de-apoio-a-cuba/"
+},
+{
+"f": "Poder360",
+"t": "Flávio compara Brasil a Cuba e enaltece ação militar dos EUA",
+"l": "https://www.poder360.com.br/poder-congresso/flavio-compara-brasil-a-cuba-e-enaltece-acao-militar-dos-eua/"
 }
 ]
 },
@@ -878,6 +899,11 @@
 "f": "Veja",
 "t": "Trump anuncia diálogo com dirigentes cubanos e ameaça: ‘Não terminamos’; Havana nega",
 "l": "https://veja.abril.com.br/mundo/trump-anuncia-dialogo-com-dirigentes-cubanos-e-ameaca-nao-terminamos-havana-nega/"
+},
+{
+"f": "UOL",
+"t": "Das sanções às bombas: o que Trump busca com seu ataque a Cuba?",
+"l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/28/das-sancoes-as-bombas-o-que-trump-busca-com-seu-ataque-a-cuba.htm"
 }
 ]
 },
@@ -2041,7 +2067,13 @@
 "sub": "Rossano Maranhão, o próximo presidente do Banco do Brasil, combinou com Lula que receberá o banco de porteira fechada. Ou seja, ali não terá qualquer tipo de indicação via PT ou Centrão. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
 "hora": "27/12 09:40",
 "p": 1798375200,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Lula se reúne com Tarciana Medeiros em meio a rumores sobre troca na presidência do BB",
+"l": "https://valor.globo.com/financas/noticia/2026/12/28/lula-se-rene-com-tarciana-medeiros-em-meio-a-rumores-sobre-troca-na-presidncia-do-bb.ghtml"
+}
+]
 },
 {
 "id": 1903,
