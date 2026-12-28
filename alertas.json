@@ -1,6 +1,34 @@
 {
-"atualizado": "28/12 13:32",
+"atualizado": "28/12 13:39",
 "alertas": [
+{
+"id": 1956,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Antes da posse, Faleiro já age como chanceler de Lula na crise em Cuba",
+"link": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/28/antes-da-posse-ministro-faleiro-ja-age-como-chanceler-na-crise-em-cuba.htm",
+"sub": "Horas após o ataque militar dos Estados Unidos a Cuba, o embaixador Audo Faleiro, escolhido pelo presidente Lula para assumir o comando do Itamaraty a partir de 5 de janeiro, liderou uma reunião com os principais diplomatas envolvidos em temas relacionados a Cuba.",
+"hora": "28/12 13:36",
+"p": 1798475804,
+"outros": []
+},
+{
+"id": 1955,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "EUA atacam Cuba: morador de Havana mostra ruas desertas após bombardeio ordenado por Trump; vídeo",
+"link": "https://mais.uol.com.br/v/17435564",
+"sub": "onald Trump afirmou que os EUA fizeram um ataque militar contra Cuba e destruíram uma instalação militar e um estaleiro naval no porto de Havana nesta segunda-feira (28). O anúncio foi feito em sua r...",
+"hora": "28/12 13:33",
+"p": 1798475607,
+"outros": [
+{
+"f": "UOL",
+"t": "Trump defende ataques a Cuba e chama regime de 'ditadura totalitária hostil e agressiva'",
+"l": "https://mais.uol.com.br/v/17435566"
+}
+]
+},
 {
 "id": 1954,
 "nota": 7,
@@ -10,7 +38,13 @@
 "sub": "A Associação dos Profissionais dos Correios (ADCAP) acionou o STF para cobrar da União uma solução estrutural para o financiamento do serviço postal universal. A entidade sustenta que o modelo atual de custeio dos Correios se tornou insustentável e que a falta de uma compensação financeira adequada",
 "hora": "28/12 13:27",
 "p": 1798475220,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Trump não apresenta prova de plano cubano para atacar os EUA",
+"l": "https://www.poder360.com.br/poder-internacional/trump-nao-apresenta-prova-de-plano-cubano-para-atacar-os-eua/"
+}
+]
 },
 {
 "id": 1952,
@@ -152,6 +186,11 @@
 "f": "UOL",
 "t": "Rubio chama Cuba de 'Estado falido' e diz que mudança 'exigirá paciência'",
 "l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/rubio-chama-cuba-de-estado-falido-e-diz-que-mudanca-exigira-paciencia.ghtm"
+},
+{
+"f": "UOL",
+"t": "EUA não devem parar ações contra Cuba; objetivo de Rubio é a mudança do regime, diz Rubens Barbosa",
+"l": "https://mais.uol.com.br/v/17435563"
 }
 ]
 },
@@ -240,6 +279,11 @@
 "f": "Valor",
 "t": "Aliados de Bolsonaro apoiam ataques dos EUA a Cuba e defendem queda do governo Díaz-Canel",
 "l": "https://valor.globo.com/politica/noticia/2026/12/28/aliados-de-bolsonaro-apoiam-ataques-dos-eua-a-cuba-e-defendem-queda-do-governo-daz-canel.ghtml"
+},
+{
+"f": "UOL",
+"t": "Von der Leyen e Costa, da UE, pedem redução da tensão em Cuba",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/von-der-leyen-e-costa-da-ue-pedem-reducao-da-tensao-em-cuba.htm"
 }
 ]
 },
@@ -294,9 +338,14 @@
 "l": "https://www.cnnbrasil.com.br/internacional/programa-de-drones-e-alusao-ao-ira-quais-sao-as-alegacoes-de-trump-para-os-bombardeios-em-cuba/"
 },
 {
-"f": "Valor",
-"t": "Entenda em quatro pontos o ataque dos EUA a Cuba",
-"l": "https://valor.globo.com/mundo/noticia/2026/12/28/entenda-em-quatro-pontos-o-ataque-dos-eua-a-cuba.ghtml"
+"f": "Folha",
+"t": "Testemunhas descrevem explosões e relatam pânico após bombardeios dos EUA em Cuba",
+"l": "https://www1.folha.uol.com.br/mundo/2026/12/testemunha-dos-ataques-americanos-contra-cuba-descreve-cenas-de-panico.shtml"
+},
+{
+"f": "Poder360",
+"t": "Ato pró-Cuba tem bandeira dos EUA queimada em frente a embaixada",
+"l": "https://www.poder360.com.br/poder-internacional/ato-pro-cuba-tem-bandeira-dos-eua-queimada-em-frente-a-embaixada/"
 }
 ]
 },
