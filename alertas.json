@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 14:32",
+"atualizado": "28/12 14:34",
 "alertas": [
 {
 "id": 1967,
@@ -32,6 +32,17 @@
 "sub": "O assessor especial da Presidência para assuntos internacionais, Celso Amorim, disse que o presidente Luiz Inácio Lula da Silva (PT) planeja divulgar uma carta aberta aos membros do Conselho de Segurança das Nações Unidas (ONU) após o ataque militar dos Estados Unidos contra Cuba. A informação foi d",
 "hora": "28/12 14:24",
 "p": 1798478695,
+"outros": []
+},
+{
+"id": 1968,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Lula cobrará ações do Conselho de Segurança da ONU sobre ataque dos EUA a Cuba, diz Amorim",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/28/lula-cobrar-aes-do-conselho-de-segurana-da-onu-sobre-ataque-dos-eua-a-cuba-diz-amorim.ghtml",
+"sub": "O ex-chanceler Celso Amorim, assessor-chefe da Assessoria Especial da Presidência, afirmou, nesta segunda-feira (28), que o presidente Luiz Inácio Lula da Silva vai cobrar, por meio de uma carta aberta, ações do Conselho de Segurança da Organização das Nações Unidas (ONU) quanto ao ataque dos Estado",
+"hora": "28/12 14:24",
+"p": 1798478674,
 "outros": []
 },
 {
@@ -109,7 +120,13 @@
 "sub": "Cuba pede reunião urgente da ONU após ataque dos EUA, intensificando crise geopolítica global.",
 "hora": "28/12 13:53",
 "p": 1798476801,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Cuba pede reunião de emergência do Conselho de Segurança da ONU após ataques dos EUA",
+"l": "https://valor.globo.com/mundo/noticia/2026/12/28/cuba-pede-reunio-de-emergncia-do-conselho-de-segurana-da-onu-aps-ataques-dos-eua.ghtml"
+}
+]
 },
 {
 "id": 1959,
