@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 14:09",
+"atualizado": "28/12 14:13",
 "alertas": [
+{
+"id": 1964,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Trump rebate críticas de que ataques a Cuba violam direito internacional: \"Não ouvi\"",
+"link": "https://www.cnnbrasil.com.br/internacional/trump-rebate-criticas-de-que-ataques-a-cuba-violam-direito-internacional-nao-ouvi/",
+"sub": "Trump rebate críticas internacionais sobre ataque a Cuba, mantendo tensão geopolítica global e pressão sobre ativos de risco.",
+"hora": "28/12 14:13",
+"p": 1798478028,
+"outros": []
+},
 {
 "id": 1962,
 "nota": 7,
