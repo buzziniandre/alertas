@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 04:33",
+"atualizado": "28/12 05:02",
 "alertas": [
+{
+"id": 1910,
+"nota": 7,
+"fonte": "G1",
+"titulo": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
+"link": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
+"sub": "'Imposto do Pecado' passa a valer em fevereiro O governo federal sancionou, no dia 16 de dezembro, a Lei nº 15.588/2026, que define as regras de cobrança do Imposto Seletivo, conhecido como \"imposto do pecado\". Criado pela reforma tributária, o imposto busca encarecer produtos e serviços considerado",
+"hora": "28/12 05:00",
+"p": 1798444800,
+"outros": []
+},
 {
 "id": 1909,
 "nota": 7,
