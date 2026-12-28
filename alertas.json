@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 12:44",
+"atualizado": "28/12 12:49",
 "alertas": [
+{
+"id": 1950,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Trump afirma que pode ir 'até o fim' em relação a Cuba",
+"link": "https://cbn.globo.com/mundo/noticia/2026/12/28/trump-afirma-que-pode-ir-ate-o-fim-em-relacao-a-cuba.ghtml",
+"sub": "Durante a coletiva de imprensa nesta segunda-feira (28), um repórter perguntou ao secretário de Estado, Marco Rubio, por que Washington lançou apenas um ataque 'limitado' contra Cuba, em vez de ir 'até o fim'. Rubio afirma que a operação visava proteger os interesses de segurança nacional dos EUA. O",
+"hora": "28/12 12:35",
+"p": 1798472140,
+"outros": []
+},
 {
 "id": 1949,
 "nota": 7,
@@ -194,6 +205,11 @@
 "f": "Poder360",
 "t": "Trump ameaça Cuba com ataque “devastador” se houver reação",
 "l": "https://www.poder360.com.br/poder-internacional/trump-ameaca-cuba-com-ataque-devastador-se-houver-reacao/"
+},
+{
+"f": "CNN Brasil",
+"t": "Programa de drones e alusão ao Irã: quais são as alegações de Trump para os bombardeios em Cuba",
+"l": "https://www.cnnbrasil.com.br/internacional/programa-de-drones-e-alusao-ao-ira-quais-sao-as-alegacoes-de-trump-para-os-bombardeios-em-cuba/"
 }
 ]
 },
