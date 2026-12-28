@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 10:41",
+"atualizado": "28/12 11:01",
 "alertas": [
+{
+"id": 1931,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Trump dará coletiva de imprensa sobre ataque contra Cuba às 11h30 (horário de Brasília)",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/trump-dara-coletiva-de-imprensa-sobre-ataque-contra-cuba-as-11h30-horario-de-brasilia.htm",
+"sub": "O presidente dos Estados Unidos, Donald Trump, anunciou que fará uma declaração à imprensa sobre os ataques militares que ordenou contra Cuba na madrugada desta segunda-feira (28).",
+"hora": "28/12 10:54",
+"p": 1798466061,
+"outros": []
+},
 {
 "id": 1930,
 "nota": 7,
@@ -22,9 +33,9 @@
 "l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/imagens-mostram-destrocos-e-militares-entre-escombros-apos-ataque-dos-eua-a-cuba-veja-fotos.ghtml"
 },
 {
-"f": "UOL",
-"t": "Embaixada dos EUA em Cuba faz alerta a americanos: 'Evitem chamar atenção'",
-"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/pronunciamento-embaixada-eua-cuba.ghtm"
+"f": "Valor",
+"t": "Little Havana, em Miami, entra em festa após ataques dos EUA a Cuba",
+"l": "https://valor.globo.com/mundo/noticia/2026/12/28/little-havana-em-miami-entra-em-festa-aps-ataques-dos-eua-a-cuba.ghtml"
 }
 ]
 },
@@ -56,14 +67,14 @@
 "p": 1798462985,
 "outros": [
 {
-"f": "CNN Brasil",
-"t": "Dólar sobe com cenário de maior cautela após ataque dos EUA contra Cuba",
-"l": "https://www.cnnbrasil.com.br/economia/money/mercado/ibovespa-dolar-hoje-28-dezembr-2026/"
-},
-{
 "f": "CBN",
 "t": "Embaixada dos EUA em Cuba emite alerta de segurança e pede para cidadãos permanecerem 'fora de vista'",
 "l": "https://cbn.globo.com/mundo/noticia/2026/12/28/embaixada-dos-eua-em-cuba-emite-alerta-de-seguranca-e-pede-para-cidadaos-permanecerem-fora-de-vista.ghtml"
+},
+{
+"f": "UOL",
+"t": "Embaixada dos EUA em Cuba faz alerta a americanos: 'Ambiente imprevisível'",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/pronunciamento-embaixada-eua-cuba.ghtm"
 }
 ]
 },
@@ -146,6 +157,11 @@
 "f": "CNN Brasil",
 "t": "Presidente do PT critica ataques dos EUA a Cuba, e líder do PL na Câmara fala em \"libertação\"; veja repercussão",
 "l": "https://www.cnnbrasil.com.br/politica/autoridades-brasileiras-repercutem-ataque-dos-eua-a-cuba/"
+},
+{
+"f": "CNN Brasil",
+"t": "Por que Trump atacou Cuba?",
+"l": "https://www.cnnbrasil.com.br/internacional/por-que-trump-atacou-cuba/"
 }
 ]
 },
@@ -214,6 +230,31 @@
 "f": "CNN Brasil",
 "t": "Estados Unidos atacam Cuba: O que diz o direito internacional?",
 "l": "https://www.cnnbrasil.com.br/internacional/estados-unidos-atacam-cuba-o-que-diz-o-direito-internacional/"
+},
+{
+"f": "UOL",
+"t": "Reino Unido manifesta preocupação com ataques dos EUA a Cuba, pede respeito ao direito internacional",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/reino-unido-manifesta-preocupacao-com-ataques-dos-eua-a-cuba-pede-respeito-ao-direito-internacional.htm"
+},
+{
+"f": "O Globo",
+"t": "Agro na mira: o que está em jogo para o Brasil após o ataque dos EUA a Cuba",
+"l": "https://oglobo.globo.com/blogs/capital/post/2026/12/agro-na-mira-o-que-esta-em-jogo-para-o-brasil-apos-o-ataque-dos-eua-a-cuba.ghtml"
+},
+{
+"f": "Veja",
+"t": "Presidente do Grupo Parlamentar Brasil-Cuba vê ‘agressão covarde’ dos EUA",
+"l": "https://veja.abril.com.br/politica/presidente-do-grupo-parlamentar-brasil-cuba-ve-agressao-covarde-dos-eua/"
+},
+{
+"f": "Metrópoles",
+"t": "Governos da América do Sul divergem sobre ataque dos EUA contra Cuba",
+"l": "https://www.metropoles.com/mundo/governos-da-america-do-sul-divergem-sobre-ataque-dos-eua-contra-cuba"
+},
+{
+"f": "O Globo",
+"t": "Brasil, China, Rússia e outros países reagem ao ataque dos EUA contra Cuba; veja repercussão",
+"l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/russia-classifica-ataque-de-trump-a-cuba-como-agressao-flagrante.ghtml"
 }
 ]
 },
