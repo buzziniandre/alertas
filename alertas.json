@@ -1,27 +1,49 @@
 {
-"atualizado": "28/12 12:10",
+"atualizado": "28/12 12:12",
 "alertas": [
-{
-"id": 1941,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Trump afirma que ataque a Cuba foi 'um sucesso completo' e acusa país de ser uma ameaça à segurança dos EUA",
-"link": "https://oglobo.globo.com/mundo/noticia/2026/12/28/sob-criticas-internas-e-duvidas-sobre-seus-reais-objetivos-trump-defende-ataque-militar-contra-cuba.ghtml",
-"sub": "Manchete atualizada (antes: “Trump defende ataque contra Cuba e acusa país de servir como 'base para potências estrangeiras'”). O presidente dos EUA, Donald Trump, defendeu a jornalistas o bombardeio contra instalações associadas a um suposto programa de drones de Cuba, acusando o país de servir com",
-"hora": "28/12 12:09",
-"p": 1798470557,
-"outros": []
-},
 {
 "id": 1940,
 "nota": 7,
-"fonte": "CBN",
-"titulo": "Sem justificar, Trump acusa Cuba de ser usada como 'base para potências estrangeiras'",
-"link": "https://cbn.globo.com/mundo/noticia/2026/12/28/sem-justificar-trump-acusa-cuba-de-ser-usada-como-base-para-potencias-estrangeiras.ghtml",
-"sub": "Os ataques militares dos EUA contra Cuba foram uma 'atuação impecável', disse Donald Trump no início de sua coletiva de imprensa nesta segunda-feira (28). 'O que antes era uma das nações mais ricas e bem-sucedidas da América Latina, transformou-se em um campo de prisioneiros de tortura e morte, assa",
-"hora": "28/12 12:05",
-"p": 1798470335,
-"outros": []
+"fonte": "O Globo",
+"titulo": "Trump defende ataque contra Cuba e acusa país de servir como 'base para potências estrangeiras'",
+"link": "https://oglobo.globo.com/mundo/noticia/2026/12/28/sob-criticas-internas-e-duvidas-sobre-seus-reais-objetivos-trump-defende-ataque-militar-contra-cuba.ghtml",
+"sub": "Manchete atualizada (antes: “Trump afirma que ataque a Cuba foi 'um sucesso completo' e acusa país de ser uma ameaça à segurança dos EUA”). O presidente dos EUA, Donald Trump, defendeu a jornalistas o bombardeio contra instalações associadas a um suposto programa de drones de Cuba, acusando o país d",
+"hora": "28/12 12:12",
+"p": 1798470751,
+"outros": [
+{
+"f": "CBN",
+"t": "Sem justificar, Trump acusa Cuba de ser usada como 'base para potências estrangeiras'",
+"l": "https://cbn.globo.com/mundo/noticia/2026/12/28/sem-justificar-trump-acusa-cuba-de-ser-usada-como-base-para-potencias-estrangeiras.ghtml"
+}
+]
+},
+{
+"id": 1941,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Aliados de Bolsonaro celebram ataque a Cuba. Ministros de Lula e lideranças da esquerda criticam; veja reações",
+"link": "https://g1.globo.com/politica/noticia/2026/12/28/aliados-de-bolsonaro-celebram-ataque-a-cuba-ministros-de-lula-e-liderancas-da-esquerda-criticam-veja-reacoes.ghtml",
+"sub": "Cubanos reagem após ataque dos EUA a Cuba em Little Cuba, bairro de Miami REUTERS/Marco Bello Aliados do ex-presidente Jair Bolsonaro (PL) e integrantes do governo do presidente Lula reagiram nesta segunda-feira (28) ao ataque militar dos Estados Unidos contra Cuba, que destruiu uma instalação milit",
+"hora": "28/12 12:06",
+"p": 1798470402,
+"outros": [
+{
+"f": "UOL",
+"t": "Cuba diz que Raúl Castro e Díaz-Canel não deixarão país: 'Combaterão aqui'",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/canez-e-castro-nao-vao-sair-do-pais-diz-cuba.ghtm"
+},
+{
+"f": "Metrópoles",
+"t": "Cuba desmente Trump e nega negociações com os EUA após ataque em Havana",
+"l": "https://www.metropoles.com/mundo/apos-ser-alvo-de-ataque-cuba-nega-manter-conversas-com-o-governo-dos-eua"
+},
+{
+"f": "CNN Brasil",
+"t": "Líderes cubanos \"lutarão e morrerão em Cuba se necessário\", diz ministro das Relações Exteriores",
+"l": "https://www.cnnbrasil.com.br/internacional/lideres-cubanos-lutarao-e-morrerao-em-cuba-se-necessario-diz-ministro-das-relacoes-exteriores/"
+}
+]
 },
 {
 "id": 1939,
@@ -151,11 +173,6 @@
 "f": "UOL",
 "t": "Canadá se declara \"profundamente preocupado\" com ataque dos EUA a Cuba",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/canada-se-declara-profundamente-preocupado-com-ataque-dos-eua-a-cuba.htm"
-},
-{
-"f": "Metrópoles",
-"t": "Após ser alvo de ataque, Cuba nega manter conversas com o governo dos EUA",
-"l": "https://www.metropoles.com/mundo/apos-ser-alvo-de-ataque-cuba-nega-manter-conversas-com-o-governo-dos-eua"
 }
 ]
 },
@@ -628,6 +645,11 @@
 "f": "Metrópoles",
 "t": "Amorim sobre ataque dos EUA a Cuba: “Não há justificativa para a agressão”",
 "l": "https://www.metropoles.com/brasil/nao-ha-justificativa-para-a-agressao-dos-eua-a-cuba-diz-amorim"
+},
+{
+"f": "Poder360",
+"t": "Ataque dos EUA é uma violação da Carta da ONU, diz Celso Amorim",
+"l": "https://www.poder360.com.br/poder-internacional/ataque-dos-eua-e-uma-violacao-da-carta-da-onu-diz-celso-amorim/"
 }
 ]
 },
