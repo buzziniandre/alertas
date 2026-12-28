@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 14:25",
+"atualizado": "28/12 14:30",
 "alertas": [
 {
 "id": 1965,
@@ -10,6 +10,17 @@
 "sub": "Donald Trump afirma que conversas com o regime cubano são respeitosas, alimentando especulações sobre desdobramentos geopolíticos e impactos no câmbio",
 "hora": "28/12 14:25",
 "p": 1798478706,
+"outros": []
+},
+{
+"id": 1966,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Lula prepara carta a membros do Conselho de Segurança da ONU após ataque dos EUA a Cuba, diz Celso Amorim",
+"link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/28/lula-carta-conselho-seguranca-onu-ataque-eua-cuba-celso-amorim.ghtml",
+"sub": "O assessor especial da Presidência para assuntos internacionais, Celso Amorim, disse que o presidente Luiz Inácio Lula da Silva (PT) planeja divulgar uma carta aberta aos membros do Conselho de Segurança das Nações Unidas (ONU) após o ataque militar dos Estados Unidos contra Cuba. A informação foi d",
+"hora": "28/12 14:24",
+"p": 1798478695,
 "outros": []
 },
 {
