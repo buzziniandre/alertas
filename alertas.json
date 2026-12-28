@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 05:09",
+"atualizado": "28/12 06:02",
 "alertas": [
+{
+"id": 1917,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Lula pode tirar recursos de fundo de inovação para bancar Pé-de-Meia",
+"link": "https://www.poder360.com.br/poder-governo/lula-pode-tirar-recursos-de-fundo-de-inovacao-para-bancar-pe-de-meia/",
+"sub": "Ajuste fiscal permite pagar bolsas universitárias; dirigente da Fiesp diz que mudança busca atender promessa de campanha",
+"hora": "28/12 06:00",
+"p": 1798448450,
+"outros": []
+},
 {
 "id": 1910,
 "nota": 7,
@@ -923,23 +934,6 @@
 "hora": "26/12 06:00",
 "p": 1798275600,
 "outros": []
-},
-{
-"id": 1856,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Lula vai criar assessoria para assuntos econômicos no Planalto e quer Guilherme Mello no posto",
-"link": "https://www.estadao.com.br/politica/coluna-do-estadao/lula-vai-criar-assessoria-para-assuntos-economicos-no-planalto-e-chamar-guilherme-mello-para-o-posto/",
-"sub": "Criação de assessoria econômica no Planalto e indicação de Guilherme Mello afetam a dinâmica da equipe econômica",
-"hora": "26/12 05:30",
-"p": 1798273800,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Lula decide criar secretaria de assuntos econômicos para acomodar Guilherme Mello",
-"l": "https://www.cnnbrasil.com.br/blogs/larissa-rodrigues/politica/lula-decide-criar-secretaria-de-assuntos-economicos-para-acomodar-guilherme-mello/"
-}
-]
 }
 ]
 }
