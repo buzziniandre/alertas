@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 08:18",
+"atualizado": "28/12 09:05",
 "alertas": [
+{
+"id": 1922,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "A corrida de R$ 14 bilhões contra o novo imposto de Lula",
+"link": "https://veja.abril.com.br/economia/a-corrida-de-r-14-bilhoes-contra-o-novo-imposto-de-lula/",
+"sub": "Volume de ofertas de títulos imobiliários e do agronegócio mais que quadruplicou em dezembro, às vésperas do fim da isenção",
+"hora": "28/12 09:00",
+"p": 1798459245,
+"outros": []
+},
 {
 "id": 1921,
 "nota": 7,
@@ -21,7 +32,38 @@
 "sub": "O presidente Luiz Inácio Lula da Silva foi informado, antes das 7h, pelo embaixador Audo Faleiro, futuro ministro das Relações Exteriores do ataque dos Estados Unidos a Cuba. O ataque aconteceu às 3h no horário de Havana (4h em Brasília) segundo o próprio presidente americano, Donald Trump, informou",
 "hora": "28/12 08:10",
 "p": 1798456255,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Governo Lula condena ataque dos EUA a Cuba e diz que ação viola direito internacional e normas da ONU",
+"l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/governo-lula-condena-ataque-dos-eua-a-cuba-e-diz-que-acao-viola-direito-internacional-e-normas-da-onu.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Brasil condena ataque dos EUA a Cuba: \"Flagrante violação\"",
+"l": "https://www.metropoles.com/mundo/brasil-condena-ataque-dos-eua-a-cuba-flagrante-violacao"
+},
+{
+"f": "UOL",
+"t": "Brasil condena ataques dos EUA contra Cuba: 'Flagrante violação do direito'",
+"l": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/28/governo-brasileiro-prepara-nota-condenando-ataques-dos-eua-contra-cuba.htm"
+},
+{
+"f": "Veja",
+"t": "Itamaraty condena ataque dos EUA a Cuba, chamando-o de ‘flagrante violação do direito internacional’",
+"l": "https://veja.abril.com.br/politica/itamaraty-condena-ataque-dos-eua-a-cuba-chamando-o-de-flagrante-violacao-do-direito-internacional/"
+},
+{
+"f": "Folha",
+"t": "Governo Lula condena ataque dos EUA contra Cuba e fala em 'flagrante violação do direito internacional'",
+"l": "https://www1.folha.uol.com.br/mundo/2026/12/governo-lula-condena-ataque-dos-eua-contra-cuba-e-fala-em-flagrante-violacao-do-direito-internacional.shtml"
+},
+{
+"f": "Veja",
+"t": "A reação do governo Lula após ataque dos EUA a Cuba",
+"l": "https://veja.abril.com.br/mundo/a-reacao-do-governo-lula-apos-ataque-dos-eua-a-cuba/"
+}
+]
 },
 {
 "id": 1919,
