@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 17:24",
+"atualizado": "28/12 17:26",
 "alertas": [
+{
+"id": 1995,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula pretende mandar carta ao Conselho da ONU sobre ataques dos EUA a Cuba",
+"link": "https://www.cnnbrasil.com.br/politica/lula-pretende-mandar-carta-ao-conselho-da-onu-sobre-ataques-dos-eua-a-cuba/",
+"sub": "Lula pretende enviar carta à ONU sobre crise com Cuba, elevando tensão diplomática externa.",
+"hora": "28/12 17:26",
+"p": 1798489582,
+"outros": []
+},
 {
 "id": 1994,
 "nota": 8,
@@ -68,7 +79,13 @@
 "sub": "Rússia e China solicitaram uma reunião de emergência do Conselho de Segurança da ONU para discutir a situação em Cuba após os ataques dos Estados Unidos à ilha nesta segunda-feira. Segundo o porta-voz da missão russa nas Nações Unidas, Evgeny Uspenskiy, Moscou e Pequim fizeram o pedido, nas palavras",
 "hora": "28/12 17:12",
 "p": 1798488746,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Conselho de Segurança da ONU fará reunião de emergência sobre Cuba na 3ª feira (missão russa)",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/conselho-de-seguranca-da-onu-fara-reuniao-de-emergencia-sobre-cuba-na-3-feira-missao-russa.htm"
+}
+]
 },
 {
 "id": 1992,
