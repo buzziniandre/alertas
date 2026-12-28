@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 12:51",
+"atualizado": "28/12 12:53",
 "alertas": [
 {
 "id": 1950,
@@ -103,6 +103,11 @@
 "f": "Metrópoles",
 "t": "Ataque dos EUA a Cuba: o que se sabe sobre a ofensiva norte-americana",
 "l": "https://www.metropoles.com/mundo/ataque-dos-eua-a-cuba-o-que-se-sabe-sobre-a-ofensiva-norte-americana"
+},
+{
+"f": "CNN Brasil",
+"t": "Trump busca justificar ataques a Cuba: “Foi uma ameaça direta à nossa pátria”",
+"l": "https://www.cnnbrasil.com.br/internacional/trump-busca-justificar-ataques-a-cuba-foi-uma-ameaca-direta-a-nossa-patria/"
 }
 ]
 },
@@ -227,6 +232,11 @@
 "f": "UOL",
 "t": "Trump se diz disposto a dialogar com Cuba \"por um breve período\"",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/trump-se-diz-disposto-a-dialogar-com-cuba-por-um-breve-periodo.htm"
+},
+{
+"f": "CNN Brasil",
+"t": "Trump admite à CNN que não havia sinal de ataque iminente de Cuba aos EUA",
+"l": "https://www.cnnbrasil.com.br/internacional/trump-admite-a-cnn-que-nao-havia-sinal-de-ataque-iminente-de-cuba-aos-eua/"
 }
 ]
 },
@@ -1550,73 +1560,6 @@
 "f": "SBT News",
 "t": "Lula já confirmou 20 nomes para Ministérios; PT tem 13 pastas até o momento",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/lula-ja-confirmou-20-nomes-para-ministerios-pt-tem-13-pastas-ate-o-momento"
-}
-]
-},
-{
-"id": 1874,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Lula confirma Gilberto Kassab como ministro das Cidades no próximo mandato",
-"link": "https://g1.globo.com/politica/noticia/2026/12/26/lula-confirma-gilberto-kassab-como-ministro-das-cidades-no-proximo-mandato.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) confirmou, neste sábado (26), que Gilberto Kassab será o ministro das Cidades no próximo mandato, a partir de janeiro. No início de dezembro, a colunista do g1, Natuza Nery, publicou que o presidente do PSD tinha aceitado o convite. Mas, o governo ainda nã",
-"hora": "26/12 12:50",
-"p": 1798300231,
-"outros": [
-{
-"f": "O Globo",
-"t": "Lula anuncia Fátima Bezerra como ministra das Mulheres de seu quarto mandato",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres-de-seu-quarto-mandato.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Kassab é escolhido por Lula para comandar Ministério das Cidades e traça plano para expandir PSD",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/26/com-passagens-pelas-gestoes-dilma-temer-e-tarcisio-kassab-e-escolhido-por-lula-e-sera-ministro-das-cidades.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Lula anuncia Kassab e Fátima Bezerra no 4º mandato",
-"l": "https://www.poder360.com.br/poder-governo/lula-anuncia-kassab-e-fatima-bezerra-no-4o-mandato/"
-},
-{
-"f": "UOL",
-"t": "Lula anuncia Kassab para Ministério das Cidades e Fátima Bezerra para Mulheres",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/26/lula-anuncia-kassab-para-ministerio-das-cidades-e-fatima-bezerra-para-mulheres.htm"
-},
-{
-"f": "UOL",
-"t": "Kassab diz estar ciente da grande responsabilidade de comandar Ministério das Cidades",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/26/kassab-diz-estar-ciente-da-grande-responsabilidade-de-comandar-ministerio-das-cidades.htm"
-},
-{
-"f": "Metrópoles",
-"t": "Futuro ministro das Cidades, Kassab promete \"valorizar demandas sociais\"",
-"l": "https://www.metropoles.com/sao-paulo/futuro-ministro-das-cidades-kassab-promete-valorizar-demandas-sociais"
-},
-{
-"f": "Folha",
-"t": "Kassab vira ministro de Lula após alianças com Maluf, Serra, Dilma, Temer e Tarcísio",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/kassab-vira-ministro-de-lula-apos-aliancas-com-maluf-serra-dilma-temer-e-tarcisio.shtml"
-},
-{
-"f": "Poder360",
-"t": "Kassab diz que priorizará habitação, mobilidade e saneamento",
-"l": "https://www.poder360.com.br/poder-governo/kassab-diz-que-priorizara-habitacao-mobilidade-e-saneamento/"
-},
-{
-"f": "Valor",
-"t": "Kassab atuou nas gestões Dilma, Temer e Tarcísio",
-"l": "https://valor.globo.com/politica/noticia/2026/12/26/kassab-atuou-nas-gestoes-dilma-temer-e-tarcisio.ghtml"
-},
-{
-"f": "CBN",
-"t": "Lula anuncia Kassab no Ministério das Cidades e Fátima Bezerra como ministra das Mulheres",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/26/lula-anuncia-kassab-no-ministerio-das-cidades-e-fatima-bezerra-como-ministra-das-mulheres.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Futuro ministro das Cidades, Kassab vai de Tarcísio a Lula em menos de um ano",
-"l": "https://www.cnnbrasil.com.br/politica/futuro-ministro-das-cidades-kassab-vai-de-tarcisio-a-lula-em-menos-de-um-ano/"
 }
 ]
 }
