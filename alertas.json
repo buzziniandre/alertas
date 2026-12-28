@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 15:51",
+"atualizado": "28/12 16:03",
 "alertas": [
 {
 "id": 1980,
@@ -7,9 +7,9 @@
 "fonte": "Metrópoles",
 "titulo": "Lula tratou sobre brasileiros que vivem em Cuba em conversa com embaixador",
 "link": "https://www.metropoles.com/mundo/lula-tratou-sobre-brasileiros-que-vivem-em-cuba-em-conversa-com-embaixador",
-"sub": "Conversa do presidente sobre brasileiros em Cuba em meio à crise diplomática",
-"hora": "28/12 15:51",
-"p": 1798483910,
+"sub": "Em entrevista ao Metrópoles, o embaixador do Brasil em Cuba conversou com o presidente Lula sobre o ataque dos Estados Unidos ao país",
+"hora": "28/12 15:50",
+"p": 1798483841,
 "outros": []
 },
 {
@@ -21,7 +21,13 @@
 "sub": "O Tesouro Nacional piorou a projeção para a dívida pública e agora prevê que o endividamento do país vai crescer até 2031, quando chegará a 92,1% do Produto Interno Bruto (PIB). No relatório anterior, de junho, o pico viria dois anos antes, em 2029, e seria menor, de 87,9% do PIB. Os números estão n",
 "hora": "28/12 15:45",
 "p": 1798483510,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Tesouro projeta Dívida Bruta do Governo Geral em 83,8% do PIB em 2026 e trajetória crescente até 2031",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/28/tesouro-projeta-divida-bruta-do-governo-geral-em-838percent-do-pib-em-2026-e-trajetoria-crescente-ate-2031.ghtml"
+}
+]
 },
 {
 "id": 1978,
@@ -32,7 +38,28 @@
 "sub": "O líder de Cuba , Miguel Díaz-Canel, afirmou nesta segunda-feira (28) que o governo dos Estados Unidos busca exterminar o país e que a liderança cubana não deixará de defendê-lo. A declaração ocorreu horas após o bombardeio americano contra instalações militares em Havana , a capital da ilha. Leia m",
 "hora": "28/12 15:32",
 "p": 1798482720,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "\"Cuba nunca atacará os Estados Unidos\", diz presidente Díaz-Canel",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/cuba-nunca-atacara-os-estados-unidos-diz-presidente-diaz-canel.htm"
+},
+{
+"f": "UOL",
+"t": "Altos dirigentes cubanos \"lutarão\" e \"morrerão\" na ilha, se necessário, diz chanceler",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/altos-dirigentes-cubanos-lutarao-e-morrerao-na-ilha-se-necessario-diz-chanceler.htm"
+},
+{
+"f": "UOL",
+"t": "Presidente diz que Cuba 'nunca atacará os EUA', mas cita direito de defesa",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/presidente-diz-que-cuba-nunca-atacara-os-eua-mas-cita-direito-de-defesa.ghtm"
+},
+{
+"f": "Veja",
+"t": "Miguel Díaz-Canel acusa governo dos EUA de querer ‘exterminar’ Cuba",
+"l": "https://veja.abril.com.br/mundo/miguel-diaz-canel-acusa-governo-dos-eua-de-querer-exterminar-cuba/"
+}
+]
 },
 {
 "id": 1977,
@@ -295,6 +322,11 @@
 "f": "Valor",
 "t": "Cuba pede reunião de emergência do Conselho de Segurança da ONU após ataques dos EUA",
 "l": "https://valor.globo.com/mundo/noticia/2026/12/28/cuba-pede-reunio-de-emergncia-do-conselho-de-segurana-da-onu-aps-ataques-dos-eua.ghtml"
+},
+{
+"f": "UOL",
+"t": "Trump dá explicações divergentes para justificar o ataque a Cuba",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/trump-da-explicacoes-divergentes-para-justificar-o-ataque-a-cuba.htm"
 }
 ]
 },
@@ -1125,6 +1157,11 @@
 "f": "Metrópoles",
 "t": "Embaixada dos EUA em Cuba alerta cidadãos: \"Permaneçam em casa\"",
 "l": "https://www.metropoles.com/mundo/embaixada-dos-eua-em-cuba-alerta-cidadaos-permanecam-em-casa"
+},
+{
+"f": "Poder360",
+"t": "EUA pedem discrição a norte-americanos em Cuba após ataque",
+"l": "https://www.poder360.com.br/poder-internacional/eua-pedem-discricao-a-norte-americanos-em-cuba-apos-ataque/"
 }
 ]
 },
@@ -1895,17 +1932,6 @@
 "sub": "O presidente Luiz Inácio Lula da Silva decidiu criar em seu quarto mandato uma assessoria especial econômica que funcionará dentro do Palácio do Planalto. A chefia da área ficará com o economista Guilherme Mello, que é ligado ao PT e atualmente ocupa o posto de secretário executivo do Ministério do",
 "hora": "26/12 16:37",
 "p": 1798313825,
-"outros": []
-},
-{
-"id": 1883,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Sem cobrador aos finais de semana, ônibus em SP iniciam mudanças hoje (26)",
-"link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/26/sem-cobrador-aos-finais-de-semana-onibus-em-sp-iniciam-mudancas-hoje-26.ghtm",
-"sub": "A Prefeitura de São Paulo autorizou a circulação de ônibus municipais sem cobradores aos fins de semana como parte da adaptação do transporte público à nova escala de trabalho 5x2.",
-"hora": "26/12 15:59",
-"p": 1798311589,
 "outros": []
 }
 ]
