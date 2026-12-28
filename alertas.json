@@ -1,6 +1,17 @@
 {
-"atualizado": "27/12 20:35",
+"atualizado": "28/12 00:04",
 "alertas": [
+{
+"id": 1908,
+"nota": 7,
+"fonte": "PlatôBR",
+"titulo": "Camilo Santana será 'sombra' de Isnaldo Bulhões na articulação política",
+"link": "https://platobr.com.br/camilo-santana-sera-sombra-de-isnaldo-bulhoes-na-articulacao-politica",
+"sub": "O futuro ministro Camilo Santana (Casa Civil) terá um papel maior na articulação política a partir de 2027, afirmaram ao PlatôBR aliados do presidente Luiz Inácio Lula da Silva. Com a criação da Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania da Presidência da República, que s",
+"hora": "28/12 00:03",
+"p": 1798426980,
+"outros": []
+},
 {
 "id": 1907,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "Mudança beneficia autônomos de alta renda; nanoempreendedores, produtores rurais e caminhoneiros ficam para 2029",
 "hora": "27/12 19:43",
 "p": 1798411403,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Dificuldades para dar início à reforma tributária",
+"l": "https://www1.folha.uol.com.br/opiniao/2026/12/dificuldades-para-dar-inicio-a-reforma-tributaria.shtml"
+}
+]
 },
 {
 "id": 1906,
