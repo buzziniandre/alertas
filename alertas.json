@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 14:13",
+"atualizado": "28/12 14:18",
 "alertas": [
 {
 "id": 1964,
@@ -10,7 +10,13 @@
 "sub": "Trump rebate críticas internacionais sobre ataque a Cuba, mantendo tensão geopolítica global e pressão sobre ativos de risco.",
 "hora": "28/12 14:13",
 "p": 1798478028,
-"outros": []
+"outros": [
+{
+"f": "Veja",
+"t": "O que é a Doutrina Monroe, resgatada por Trump após ataque a Cuba",
+"l": "https://veja.abril.com.br/mundo/o-que-e-a-doutrina-monroe-resgatada-por-trump-apos-ataque-a-cuba/"
+}
+]
 },
 {
 "id": 1962,
@@ -104,7 +110,13 @@
 "sub": "O ataque militar dos Estados Unidos a Cuba, anunciado nesta segunda-feira pelo presidente Donald Trump, colocou em lados opostos aliados do presidente Luiz Inácio Lula da Silva (PT) e do ex-presidente Jair Bolsonaro. Enquanto governistas denunciaram uma violação do direito internacional e alertaram",
 "hora": "28/12 13:37",
 "p": 1798475832,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Apoiadores de Cuba queimam bandeira dos EUA em frente à embaixada americana em Brasília",
+"l": "https://www1.folha.uol.com.br/mundo/2026/12/apoiadores-de-cuba-queimam-bandeira-dos-eua-em-frente-a-embaixada-americana-em-brasilia.shtml"
+}
+]
 },
 {
 "id": 1956,
@@ -677,6 +689,11 @@
 "f": "Valor",
 "t": "Dólar tem leve queda ante o real com investidores monitorando ataque dos EUA a Cuba",
 "l": "https://valor.globo.com/financas/noticia/2026/12/28/dolar-a-vista-ronda-a-estabilidade-e-real-vai-na-contramao-em-dia-de-cautela-externa.ghtml"
+},
+{
+"f": "Valor",
+"t": "Petróleo recua mais de 1% com impacto limitado do ataque dos EUA a Cuba",
+"l": "https://valor.globo.com/financas/noticia/2026/12/28/petrleo-recua-mais-de-1-pontos-percentuais-com-impacto-limitado-do-ataque-dos-eua-a-cuba.ghtml"
 }
 ]
 },
@@ -1654,17 +1671,6 @@
 "sub": "Presidente explicou a entrada de partidos do Centrão na Esplanada para aumentar sua base de apoio no Congresso a partir de 2027",
 "hora": "26/12 15:46",
 "p": 1798310765,
-"outros": []
-},
-{
-"id": 1880,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Alckmin espera definir estrutura do Ministério da Segurança antes da virado do ano",
-"link": "https://www.cnnbrasil.com.br/politica/alckmin-espera-concluir-nova-estrutura-da-seguranca-publica-na-proxima-semana/",
-"sub": "Manchete atualizada (antes: “Alckmin quer concluir formato do Ministério da Segurança Pública antes da virada do ano”).",
-"hora": "26/12 14:18",
-"p": 1798305489,
 "outros": []
 },
 {
