@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 10:04",
+"atualizado": "28/12 10:07",
 "alertas": [
 {
 "id": 1927,
@@ -11,6 +11,23 @@
 "hora": "28/12 10:03",
 "p": 1798463036,
 "outros": []
+},
+{
+"id": 1928,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "EUA pedem que seus cidadãos em Cuba permaneçam onde estão e fora de vista",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/eua-pedem-que-seus-cidadaos-em-cuba-permanecam-onde-estao-e-fora-de-vista.htm",
+"sub": "28 Dez (Reuters) - O governo dos ?Estados Unidos ?instou todos os cidadãos norte-americanos em Cuba ?a ?permanecer ?onde estão ?e fora ?de vista, depois que o ?presidente norte-americano, Donald Trump, ?afirmou, ?nesta segunda-feira, que ?aviões de guerra dos EUA bombardearam instalações militares e",
+"hora": "28/12 10:03",
+"p": 1798462985,
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Dólar sobe com cenário de maior cautela após ataque dos EUA contra Cuba",
+"l": "https://www.cnnbrasil.com.br/economia/money/mercado/ibovespa-dolar-hoje-28-dezembr-2026/"
+}
+]
 },
 {
 "id": 1925,
@@ -1087,17 +1104,6 @@
 "sub": "Presidente deve anunciar seus 23 ministros restantes, do total de 41, durante transmissão ao vivo",
 "hora": "26/12 10:30",
 "p": 1798291815,
-"outros": []
-},
-{
-"id": 1860,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Morgan Stanley aposta no real em 2027, mas alerta para fragilidade fiscal",
-"link": "https://valor.globo.com/financas/noticia/2026/12/26/morgan-stanley-aposta-no-real-em-2027-mas-alerta-para-fragilidade-fiscal.ghtml",
-"sub": "A depreciação do câmbio brasileiro na segunda metade deste ano, devido à piora na percepção de risco fiscal, deixou o real mais barato frente ao dólar. Diante disso, a diretora de estratégia macro para a América Latina do Morgan Stanley, Ioana Zamfir, diz ver com bons olhos as apostas na moeda brasi",
-"hora": "26/12 10:03",
-"p": 1798290181,
 "outros": []
 }
 ]
