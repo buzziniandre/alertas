@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 17:26",
+"atualizado": "28/12 17:28",
 "alertas": [
 {
 "id": 1995,
@@ -10,6 +10,17 @@
 "sub": "Lula pretende enviar carta à ONU sobre crise com Cuba, elevando tensão diplomática externa.",
 "hora": "28/12 17:26",
 "p": 1798489582,
+"outros": []
+},
+{
+"id": 1996,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "China e Rússia pedem reunião de emergência do Conselho de Segurança da ONU sobre Cuba após 'ataque ilegal' dos EUA",
+"link": "https://oglobo.globo.com/mundo/noticia/2026/12/28/china-e-russia-pedem-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-sobre-cuba-apos-ataque-ilegal-dos-eua.ghtml",
+"sub": "China e Rússia solicitaram, nesta segunda-feira, uma reunião de emergência do Conselho de Segurança da Organização das Nações Unidas (ONU) para tratar do “ataque ilegal perpetrado pelos Estados Unidos contra Cuba”, informou o porta-voz da missão russa junto às Nações Unidas, Evgueni Ouspenski. Trump",
+"hora": "28/12 17:23",
+"p": 1798489400,
 "outros": []
 },
 {
