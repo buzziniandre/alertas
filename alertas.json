@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 09:05",
+"atualizado": "28/12 09:23",
 "alertas": [
+{
+"id": 1923,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Brasil condena ataque, vê violação à Carta da ONU e espera reação maior que ao ataque à Venezuela",
+"link": "https://valor.globo.com/mundo/noticia/2026/12/28/uma-grave-violao-da-carta-da-onu-diz-amorim-sobre-invaso-cubana.ghtml",
+"sub": "Manchete atualizada (antes: “É uma grave violação da Carta da ONU, diz Amorim sobre invasão cubana”). O presidente Luiz Inácio Lula da Silva foi informado, antes das 7h, pelo embaixador Audo Faleiro, futuro ministro das Relações Exteriores do ataque dos Estados Unidos a Cuba. A nota oficial saiu qua",
+"hora": "28/12 09:23",
+"p": 1798460630,
+"outros": []
+},
 {
 "id": 1922,
 "nota": 7,
@@ -13,31 +24,15 @@
 "outros": []
 },
 {
-"id": 1921,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "É difícil que a América Latina se posicione contra Trump, diz Celso Amorim",
-"link": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/28/e-dificil-que-a-america-latina-se-posicione-contra-trump-diz-celso-amorim.htm",
-"sub": "governo brasileiro vai reagir de forma crítica e contundente ao ataque dos Estados Unidos a Cuba, mas considera pouco provável que a América Latina, hoje amplamente governada por presidentes de dire...",
-"hora": "28/12 08:15",
-"p": 1798456530,
-"outros": []
-},
-{
 "id": 1920,
 "nota": 8,
-"fonte": "Valor",
-"titulo": "É uma grave violação da Carta da ONU, diz Amorim sobre invasão cubana",
-"link": "https://valor.globo.com/mundo/noticia/2026/12/28/uma-grave-violao-da-carta-da-onu-diz-amorim-sobre-invaso-cubana.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva foi informado, antes das 7h, pelo embaixador Audo Faleiro, futuro ministro das Relações Exteriores do ataque dos Estados Unidos a Cuba. O ataque aconteceu às 3h no horário de Havana (4h em Brasília) segundo o próprio presidente americano, Donald Trump, informou",
-"hora": "28/12 08:10",
-"p": 1798456255,
+"fonte": "O Globo",
+"titulo": "Governo Lula condena ataque dos EUA a Cuba e diz que ação viola direito internacional e normas da ONU",
+"link": "https://oglobo.globo.com/mundo/noticia/2026/12/28/governo-lula-condena-ataque-dos-eua-a-cuba-e-diz-que-acao-viola-direito-internacional-e-normas-da-onu.ghtml",
+"sub": "O governo do presidente Luiz Inácio Lula da Silva divulgou nota oficial condenando os ataques militares dos Estados Unidos a Cuba. De acordo com texto, a ação americana “constituem flagrante violação do direito internacional e da Carta das Nações Unidas”. O Palácio do Planalto também afirma estar “g",
+"hora": "28/12 08:21",
+"p": 1798456874,
 "outros": [
-{
-"f": "O Globo",
-"t": "Governo Lula condena ataque dos EUA a Cuba e diz que ação viola direito internacional e normas da ONU",
-"l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/governo-lula-condena-ataque-dos-eua-a-cuba-e-diz-que-acao-viola-direito-internacional-e-normas-da-onu.ghtml"
-},
 {
 "f": "Metrópoles",
 "t": "Brasil condena ataque dos EUA a Cuba: \"Flagrante violação\"",
@@ -62,8 +57,29 @@
 "f": "Veja",
 "t": "A reação do governo Lula após ataque dos EUA a Cuba",
 "l": "https://veja.abril.com.br/mundo/a-reacao-do-governo-lula-apos-ataque-dos-eua-a-cuba/"
+},
+{
+"f": "Poder360",
+"t": "Lula reúne-se com Amorim e Audo Faleiro após ataque dos EUA a Cuba",
+"l": "https://www.poder360.com.br/poder-governo/lula-reune-se-com-amorim-e-audo-faleiro-apos-ataque-dos-eua-a-cuba/"
+},
+{
+"f": "UOL",
+"t": "'Criminoso', 'libertação': ataque a Cuba divide políticos brasileiros",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/28/manifestacoes-cuba-politicos-brasileiros.ghtm"
 }
 ]
+},
+{
+"id": 1921,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "É difícil que a América Latina se posicione contra Trump, diz Celso Amorim",
+"link": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/28/e-dificil-que-a-america-latina-se-posicione-contra-trump-diz-celso-amorim.htm",
+"sub": "governo brasileiro vai reagir de forma crítica e contundente ao ataque dos Estados Unidos a Cuba, mas considera pouco provável que a América Latina, hoje amplamente governada por presidentes de dire...",
+"hora": "28/12 08:15",
+"p": 1798456530,
+"outros": []
 },
 {
 "id": 1919,
