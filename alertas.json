@@ -1,6 +1,49 @@
 {
-"atualizado": "28/12 11:01",
+"atualizado": "28/12 11:13",
 "alertas": [
+{
+"id": 1933,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Brasil avalia pedir reunião de emergência do Conselho de Segurança da ONU sobre ataques a Cuba",
+"link": "https://www.cnnbrasil.com.br/politica/brasil-avalia-pedir-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-sobre-ataques-a-cuba/",
+"sub": "Brasil avalia pedir reunião de emergência da ONU sobre ataques a Cuba.",
+"hora": "28/12 11:13",
+"p": 1798467183,
+"outros": []
+},
+{
+"id": 1932,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Cuba rompe relações diplomáticas com os Estados Unidos (chanceler)",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/cuba-rompe-relacoes-diplomaticas-com-os-estados-unidos-chanceler.htm",
+"sub": "Cuba rompe relações diplomáticas com os Estados Unidos (chanceler)",
+"hora": "28/12 11:06",
+"p": 1798466775,
+"outros": [
+{
+"f": "UOL",
+"t": "Estados Unidos atacam Cuba; instalações militares foram bombardeadas",
+"l": "https://mais.uol.com.br/v/17435503"
+},
+{
+"f": "UOL",
+"t": "Cuba rompe relações diplomáticas com os EUA após ataque militar",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/entrevista-coletiva-cuba.ghtm"
+},
+{
+"f": "Folha",
+"t": "Dólar sobe após ataque dos EUA a Cuba e acompanha exterior; Bolsa recua",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-alta-apos-ataque-dos-eua-a-cuba-em-linha-com-exterior.shtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Cuba está rompendo relações diplomáticas com os EUA, diz ministro das Relações Exteriores",
+"l": "https://www.cnnbrasil.com.br/internacional/cuba-esta-rompendo-relacoes-diplomaticas-com-os-eua-diz-ministro-das-relacoes-exteriores/"
+}
+]
+},
 {
 "id": 1931,
 "nota": 8,
