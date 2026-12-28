@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 12:00",
+"atualizado": "28/12 12:04",
 "alertas": [
 {
 "id": 1939,
@@ -28,13 +28,28 @@
 },
 {
 "f": "UOL",
+"t": "Trump diz que Cuba estava sendo usada como \"base para potências estrangeiras\"",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/trump-diz-que-cuba-estava-sendo-usada-como-base-para-potencias-estrangeiras.htm"
+},
+{
+"f": "UOL",
 "t": "Trump tenta dizer ao mundo que não está fraco, mas quem faz isso é porque tem problemas | Trevisan",
 "l": "https://mais.uol.com.br/v/17435520"
 },
 {
 "f": "UOL",
-"t": "Trump diz que ataque a Cuba foi sucesso e acusa ilha de desenvolver armas",
+"t": "Trump diz que os EUA investigarão a origem de supostas armas obtidas por Cuba",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/trump-diz-que-os-eua-investigarao-a-origem-de-supostas-armas-obtidas-por-cuba.htm"
+},
+{
+"f": "UOL",
+"t": "Trump diz que ataque foi um sucesso: 'Queremos Cuba aberta e livre'",
 "l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/donald-trump-pronunciamento-cuba-ataque.ghtm"
+},
+{
+"f": "CNN Brasil",
+"t": "Trump diz que \"pode haver mais\" ataques dos EUA contra Cuba",
+"l": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-pode-haver-mais-ataques-dos-eua-contra-cuba/"
 }
 ]
 },
@@ -160,7 +175,13 @@
 "sub": "O presidente dos Estados Unidos, Donald Trump, anunciou que fará uma declaração à imprensa sobre os ataques militares que ordenou contra Cuba na madrugada desta segunda-feira (28).",
 "hora": "28/12 10:54",
 "p": 1798466061,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Ao vivo: Trump fala sobre ataque a Cuba",
+"l": "https://www.poder360.com.br/poder-internacional/ao-vivo-trump-fala-sobre-ataque-a-cuba/"
+}
+]
 },
 {
 "id": 1930,
@@ -1386,17 +1407,6 @@
 "sub": "O vice-presidente e próximo ministro da Segurança Pública, Geraldo Alckmin (PSB), afirmou neste sábado que na maior parte dos países as unidades de inteligência financeira \"normalmente\" ficam na estrutura do ministério da Fazenda ou do Banco Central. Integrantes do governo Lula têm discutido interna",
 "hora": "26/12 12:11",
 "p": 1798297877,
-"outros": []
-},
-{
-"id": 1865,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Lula elogia Benedita, 84, no Ministério da Pessoa Idosa: 'Está inteiraça'",
-"link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/26/lula-elogia-benedita-84-no-ministerio-da-pessoa-idosa-esta-inteiraca.ghtm",
-"sub": "O presidente Luiz Inácio Lula da Silva elogiou a deputada Benedita da Silva, de 84 anos, para liderar o novo Ministério da Pessoa Idosa e defendeu dar mais qualidade de vida e lazer para a terceira idade.",
-"hora": "26/12 11:58",
-"p": 1798297107,
 "outros": []
 }
 ]
