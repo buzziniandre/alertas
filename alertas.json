@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 13:44",
+"atualizado": "28/12 13:48",
 "alertas": [
+{
+"id": 1959,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Ministro de Lula diz que ataque a Cuba ameaça a paz da América Latina",
+"link": "https://www.poder360.com.br/poder-governo/ministro-de-lula-diz-que-ataque-a-cuba-ameaca-a-paz-da-america-latina/",
+"sub": "José Guimarães classificou a intervenção militar como uma violação da soberania cubana",
+"hora": "28/12 13:47",
+"p": 1798476467,
+"outros": []
+},
 {
 "id": 1958,
 "nota": 7,
@@ -378,6 +389,16 @@
 "f": "Poder360",
 "t": "Ato pró-Cuba tem bandeira dos EUA queimada em frente a embaixada",
 "l": "https://www.poder360.com.br/poder-internacional/ato-pro-cuba-tem-bandeira-dos-eua-queimada-em-frente-a-embaixada/"
+},
+{
+"f": "Valor",
+"t": "Análise: Trump age rápido para evitar obstáculos do novo Congresso",
+"l": "https://valor.globo.com/mundo/noticia/2026/12/28/analise-trump-age-rapido-para-evitar-obstaculos-do-novo-congresso.ghtml"
+},
+{
+"f": "Veja",
+"t": "Detalhes da operação, novos ataques e futuro de Cuba: os principais pontos do discurso de Trump",
+"l": "https://veja.abril.com.br/mundo/detalhes-da-operacao-novos-ataques-e-futuro-de-cuba-os-principais-pontos-do-discurso-de-trump/"
 }
 ]
 },
