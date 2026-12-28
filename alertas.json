@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 12:33",
+"atualizado": "28/12 12:35",
 "alertas": [
+{
+"id": 1949,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "EUA usaram quatro caças furtivos F-35A em ataque a Cuba, diz general",
+"link": "https://www.cnnbrasil.com.br/internacional/eua-usaram-quatro-cacas-furtivos-f-35a-em-ataque-a-cuba-diz-general/",
+"sub": "Detalhes técnicos do ataque militar dos EUA a Cuba elevam o prêmio de risco global.",
+"hora": "28/12 12:35",
+"p": 1798472134,
+"outros": []
+},
 {
 "id": 1947,
 "nota": 7,
@@ -93,6 +104,11 @@
 "f": "Metrópoles",
 "t": "Planalto e Itamaraty acionam embaixador do Brasil em Cuba após ataques",
 "l": "https://www.metropoles.com/colunas/milena-teixeira/planalto-e-itamaraty-acionam-embaixador-do-brasil-em-cuba-apos-ataques"
+},
+{
+"f": "Veja",
+"t": "Cuba exige reunião ‘urgente’ do Conselho de Segurança da ONU após ataque dos EUA",
+"l": "https://veja.abril.com.br/mundo/cuba-exige-reuniao-urgente-do-conselho-de-seguranca-da-onu-apos-ataque-dos-eua/"
 }
 ]
 },
@@ -1560,23 +1576,6 @@
 "hora": "26/12 12:46",
 "p": 1798300012,
 "outros": []
-},
-{
-"id": 1869,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Lula adia anúncio de ministros para dia do ano novo: 'Se não começo ano com notícia velha'",
-"link": "https://mais.uol.com.br/v/17435363",
-"sub": "O presidente Lula (PT) comentou neste sábado (26) os ministérios de seu quarto mandato.Acompanhe a cobertura completa das principais notícias do dia em https://www.uol.com.br» Se inscreva no UOL no YouTube: http://www.youtube.com/uol » Se inscreva no UOL no Instagram: https://www.instagram.com/uolof",
-"hora": "26/12 12:40",
-"p": 1798299626,
-"outros": [
-{
-"f": "Folha",
-"t": "Lula adia anúncio de equipe ministerial completa, mas confirma Kassab e Fátima Bezerra",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-deixara-anuncio-de-novos-ministros-para-o-ano-novo.shtml"
-}
-]
 },
 {
 "id": 1871,
