@@ -1,6 +1,28 @@
 {
-"atualizado": "28/12 20:05",
+"atualizado": "28/12 20:12",
 "alertas": [
+{
+"id": 2013,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Em comunicado, Brasil, Canadá e México defendem a soberania e a integridade territorial de Cuba",
+"link": "https://g1.globo.com/politica/noticia/2026/12/28/em-comunicado-brasil-canada-e-mexico-defendem-a-soberania-e-a-integridade-territorial-de-cuba.ghtml",
+"sub": "Os governos do Brasil, Canadá e México divulgaram nesta segunda-feira (28) comunicado conjunto em que expressam \"profunda preocupação com a situação em Cuba\" após os ataques militares dos Estados Unidos e defendem o respeito à soberania e à integridade territorial da ilha. \"Reafirmamos a importância",
+"hora": "28/12 20:08",
+"p": 1798499322,
+"outros": [
+{
+"f": "Veja",
+"t": "Brasil, Canadá e México assinam declaração conjunta sobre ataque dos EUA a Cuba",
+"l": "https://veja.abril.com.br/brasil/brasil-canada-e-mexico-assinam-declaracao-conjunta-sobre-ataque-dos-eua-a-cuba/"
+},
+{
+"f": "Metrópoles",
+"t": "Em nota conjunta, Brasil, Canadá e México pedem o fim de ataques a Cuba",
+"l": "https://www.metropoles.com/mundo/em-nota-conjunta-brasil-canada-e-mexico-pedem-fim-de-ataques-a-cuba"
+}
+]
+},
 {
 "id": 2011,
 "nota": 7,
@@ -37,8 +59,13 @@
 "l": "https://sbtnews.sbt.com.br/noticia/politica/lula-cobra-reuniao-urgente-da-onu-apos-ataque-dos-eua-a-cuba"
 },
 {
+"f": "Metrópoles",
+"t": "Cuba: Trump pato manco usa black tie e bombas; Lula X turma do nariz marrom",
+"l": "https://www.metropoles.com/colunas/reinaldo-azevedo/cuba-trump-pato-manco-usa-black-tie-e-bombas-lula-x-turma-do-nariz-marrom"
+},
+{
 "f": "CBN",
-"t": "Lula critica ataques dos EUA a Cuba e cobra reação urgente do Conselho de Segurança da ONU",
+"t": "Em carta aberta, Lula critica ataques dos EUA a Cuba e cobra reação urgente da ONU",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/28/lula-critica-ataques-dos-eua-a-cuba-e-cobra-reacao-urgente-do-conselho-de-seguranca-da-onu.ghtml"
 }
 ]
@@ -63,7 +90,13 @@
 "sub": "China e Rússia solicitaram sessão de emergência, marcada para as 12h de Brasília (10h em Nova York)",
 "hora": "28/12 19:56",
 "p": 1798498561,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Brasil, México e Canadá se unem em apelo por moderação e uso da diplomacia após ataques dos EUA a Cuba",
+"l": "https://www.cnnbrasil.com.br/politica/brasil-mexico-e-canada-se-unem-em-apelo-por-moderacao-e-uso-da-diplomacia-apos-ataques-dos-eua-a-cuba/"
+}
+]
 },
 {
 "id": 2010,
@@ -197,6 +230,11 @@
 "f": "UOL",
 "t": "Quem será o próximo?, diz embaixador de Cuba no Brasil após ataque dos EUA",
 "l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/declaracao-embaixador-de-cuba-no-brasil.ghtm"
+},
+{
+"f": "Folha",
+"t": "Embaixador de Cuba no Brasil chama EUA de 'valentão do bairro' após ataque e promete resposta",
+"l": "https://www1.folha.uol.com.br/mundo/2026/12/embaixador-de-cuba-no-brasil-chama-eua-de-valentao-do-bairro-apos-ataque-e-promete-resposta.shtml"
 }
 ]
 },
