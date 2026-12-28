@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 18:49",
+"atualizado": "28/12 19:00",
 "alertas": [
+{
+"id": 2007,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Dois navios-tanque foram atingidos por projéteis perto de Omã enquanto atravessavam o Estreito de Ormuz, diz UKMTO",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/dois-navios-tanque-foram-atingidos-por-projeteis-perto-de-oma-enquanto-atravessavam-o-estreito-de-ormuz-diz-ukmto.htm",
+"sub": "28 Dez (Reuters) - Dois petroleiros foram atingidos nesta ?segunda-feira perto de ?Omã enquanto atravessavam o Estreito de Ormuz, informou a agência britânica ?de ?Operações ?de Comércio Marítimo (UKMTO).",
+"hora": "28/12 18:57",
+"p": 1798495061,
+"outros": []
+},
 {
 "id": 2006,
 "nota": 7,
@@ -20,6 +31,11 @@
 "f": "Metrópoles",
 "t": "Governo Lula apoia pedido de Cuba à ONU para discutir ataques dos EUA",
 "l": "https://www.metropoles.com/brasil/governo-lula-apoia-pedido-de-cuba-a-onu-para-discutir-ataques-dos-eua"
+},
+{
+"f": "CNN Brasil",
+"t": "Ex-chanceler não acredita em escalada militar entre EUA e Cuba: \"Alto custo político\"",
+"l": "https://www.cnnbrasil.com.br/internacional/ex-chanceler-nao-acredita-em-escalada-militar-entre-eua-e-cuba-alto-custo-politico/"
 }
 ]
 },
@@ -180,6 +196,16 @@
 "f": "SBT News",
 "t": "Rússia e China pedem reunião de emergência da ONU sobre Cuba",
 "l": "https://sbtnews.sbt.com.br/noticia/mundo/russia-e-china-pedem-reuniao-de-emergencia-da-onu-sobre-cuba"
+},
+{
+"f": "UOL",
+"t": "Conselho de Segurança da ONU fará reunião de emergência sobre Cuba na 3ª",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/conselho-de-seguranca-da-onu-fara-reuniao-de-emergencia-sobre-cuba-na-3.htm"
+},
+{
+"f": "CNN Brasil",
+"t": "Conselho de Segurança da ONU se reunirá na terça-feira (29) para discutir Cuba, diz porta-voz",
+"l": "https://www.cnnbrasil.com.br/internacional/conselho-de-seguranca-da-onu-se-reunira-na-terca-feira-29-para-discutir-cuba-diz-porta-voz/"
 }
 ]
 },
@@ -912,6 +938,11 @@
 "f": "Folha",
 "t": "Militares inspecionam área atingida por ataque dos EUA em Havana; veja vídeo",
 "l": "https://www1.folha.uol.com.br/mundo/2026/12/militares-inspecionam-area-atingida-por-ataque-dos-eua-em-havana-veja-video.shtml"
+},
+{
+"f": "UOL",
+"t": "EUA atacam Cuba: vídeo mostra momento em que Havana é bombardeada; veja",
+"l": "https://mais.uol.com.br/v/17435640"
 }
 ]
 },
