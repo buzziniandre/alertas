@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 13:12",
+"atualizado": "28/12 13:14",
 "alertas": [
 {
 "id": 1952,
@@ -43,7 +43,13 @@
 "sub": "pesar de não prever novos ataques, Trump fez uma ameaça direta ao governo cubano. Presidente que seria um erro tentar retaliar a operação e afirmou que os Estados Unidos responderiam com uma força se...",
 "hora": "28/12 12:51",
 "p": 1798473095,
-"outros": []
+"outros": [
+{
+"f": "Veja",
+"t": "Trump anuncia diálogo com dirigentes cubanos e ameaça: ‘Não terminamos’; Havana nega",
+"l": "https://veja.abril.com.br/mundo/trump-anuncia-dialogo-com-dirigentes-cubanos-e-ameaca-nao-terminamos-havana-nega/"
+}
+]
 },
 {
 "id": 1950,
@@ -463,7 +469,7 @@
 },
 {
 "f": "Valor",
-"t": "Ibovespa recua em dia de menor apetite a risco após ataque dos EUA a Cuba",
+"t": "Ibovespa cai com maior aversão a risco após ataques dos EUA a Cuba",
 "l": "https://valor.globo.com/financas/noticia/2026/12/28/ibovespa-cai-com-maior-aversao-a-risco-apos-ataques-dos-eua-a-cuba.ghtml"
 }
 ]
@@ -1465,53 +1471,6 @@
 "hora": "26/12 14:14",
 "p": 1798305270,
 "outros": []
-},
-{
-"id": 1879,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Lula diz ter todos ministros definidos, mas adia anúncios para o Ano-Novo",
-"link": "https://mais.uol.com.br/v/17435365",
-"sub": "presidente Lula (PT) afirmou neste sábado (26) que já tem quase todos os ministros escolhidos para o novo governo, mas não revelou novos nomes. Em transmissão ao vivo, o petista disse que pretende d...",
-"hora": "26/12 13:08",
-"p": 1798301301,
-"outros": [
-{
-"f": "G1",
-"t": "Lula anuncia Fátima Bezerra como ministra das Mulheres",
-"l": "https://g1.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres.ghtml"
-},
-{
-"f": "Estadão",
-"t": "Lula cita Kassab em Cidades, anuncia Fátima Bezerra para Mulheres e adia lista final: ‘Quem sabe 31’",
-"l": "https://www.estadao.com.br/politica/lula-cita-kassab-em-cidades-anuncia-fatima-bezerra-para-mulheres-e-adia-lista-final-quem-sabe-31/"
-},
-{
-"f": "Metrópoles",
-"t": "Lula anuncia Gilberto Kassab como futuro ministro das Cidades",
-"l": "https://www.metropoles.com/brasil/lula-anuncia-gilberto-kassab-como-futuro-ministro-das-cidades"
-},
-{
-"f": "CNN Brasil",
-"t": "Lula reforça fidelidade no Congresso como condição para ser ministro e diz que guardará parte dos anúncios para véspera da posse",
-"l": "https://www.cnnbrasil.com.br/politica/lula-diz-ter-quase-todos-os-ministros-escolhidos-mas-guardara-parte-dos-anuncios-para-o-ano-novo/"
-},
-{
-"f": "Poder360",
-"t": "Lula já confirmou 20 nomes para os 41 ministérios de 2027",
-"l": "https://www.poder360.com.br/brasil/lula-ja-confirmou-20-nomes-para-os-41-ministerios-de-2027/"
-},
-{
-"f": "Poder360",
-"t": "Lula já confirmou 20 nomes para os 41 ministérios de 2027",
-"l": "https://www.poder360.com.br/poder-governo/lula-ja-confirmou-20-nomes-para-os-41-ministerios-de-2027/"
-},
-{
-"f": "SBT News",
-"t": "Lula já confirmou 20 nomes para Ministérios; PT tem 13 pastas até o momento",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-ja-confirmou-20-nomes-para-ministerios-pt-tem-13-pastas-ate-o-momento"
-}
-]
 }
 ]
 }
