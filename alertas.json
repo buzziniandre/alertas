@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 09:30",
+"atualizado": "28/12 09:42",
 "alertas": [
+{
+"id": 1925,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Lula faz reunião de emergência depois de ataque dos EUA a Cuba",
+"link": "https://www.poder360.com.br/poder-governo/lula-reune-se-com-amorim-e-audo-faleiro-apos-ataque-dos-eua-a-cuba/",
+"sub": "Manchete atualizada (antes: “Lula reúne-se com Amorim e Audo Faleiro após ataque dos EUA a Cuba”). Presidente chamou Audo Faleiro e Celso Amorim, mas Planalto não informou se fará um novo pronunciamento diante da ofensiva",
+"hora": "28/12 09:42",
+"p": 1798461724,
+"outros": []
+},
 {
 "id": 1924,
 "nota": 7,
@@ -26,6 +37,11 @@
 "f": "O Globo",
 "t": "Lula chama futuro chanceler para reunião após ataques dos EUA a Cuba",
 "l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/lula-chama-futuro-chanceler-para-reuniao-apos-ataques-dos-eua-a-cuba.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Itamaraty condena ataque dos EUA a Cuba",
+"l": "https://www.poder360.com.br/poder-governo/itamaraty-condena-ataque-dos-eua-a-cuba/"
 }
 ]
 },
@@ -76,14 +92,19 @@
 "l": "https://veja.abril.com.br/mundo/a-reacao-do-governo-lula-apos-ataque-dos-eua-a-cuba/"
 },
 {
-"f": "Poder360",
-"t": "Lula reúne-se com Amorim e Audo Faleiro após ataque dos EUA a Cuba",
-"l": "https://www.poder360.com.br/poder-governo/lula-reune-se-com-amorim-e-audo-faleiro-apos-ataque-dos-eua-a-cuba/"
-},
-{
 "f": "UOL",
 "t": "'Criminoso', 'libertação': ataque a Cuba divide políticos brasileiros",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/28/manifestacoes-cuba-politicos-brasileiros.ghtm"
+},
+{
+"f": "CBN",
+"t": "Ataque dos EUA a Cuba é um ato de guerra sem justificativa, avalia especialista",
+"l": "https://cbn.globo.com/mundo/entrevista/2026/12/28/ataque-dos-eua-a-cuba-e-um-ato-de-guerra-sem-justificativa-avalia-especialista.ghtml"
+},
+{
+"f": "UOL",
+"t": "Macron diz que ataque dos EUA a Cuba viola direito internacional",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/macron-diz-que-acao-dos-eua-em-cuba-viola-direito-internacional.ghtm"
 }
 ]
 },
@@ -996,6 +1017,11 @@
 "f": "SBT News",
 "t": "Bolsa Família reduz pagamentos de 10 para 4 dias úteis em 2027",
 "l": "https://sbtnews.sbt.com.br/noticia/brasil/bolsa-familia-reduz-pagamentos-de-10-para-4-dias-uteis-em-2027"
+},
+{
+"f": "O Globo",
+"t": "Pagamento do Bolsa Família será feito em quatro dias por mês em 2027. Veja calendário",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/28/pagamento-do-bolsa-familia-sera-feito-em-quatro-dias-por-mes-em-2027-veja-calendario.ghtml"
 }
 ]
 },
