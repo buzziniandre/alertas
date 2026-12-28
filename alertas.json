@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 13:48",
+"atualizado": "28/12 13:53",
 "alertas": [
+{
+"id": 1960,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Cuba pede reunião de emergência da ONU após ataques dos EUA",
+"link": "https://www.cnnbrasil.com.br/internacional/cuba-pede-reuniao-de-emergencia-da-onu-apos-ataques-dos-eua/",
+"sub": "Cuba pede reunião urgente da ONU após ataque dos EUA, intensificando crise geopolítica global.",
+"hora": "28/12 13:53",
+"p": 1798476801,
+"outros": []
+},
 {
 "id": 1959,
 "nota": 7,
@@ -595,6 +606,16 @@
 "f": "Metrópoles",
 "t": "Bolsa opera em queda e dólar fica instável após ataque dos EUA a Cuba",
 "l": "https://www.metropoles.com/brasil/dolar-nesta-segunda-6"
+},
+{
+"f": "Valor",
+"t": "Juros futuros longos têm leve alta com aumento de risco geopolítico",
+"l": "https://valor.globo.com/financas/noticia/2026/12/28/juros-futuros-tem-leve-alta-com-cautela-externa-apos-ataque-dos-eua-a-cuba.ghtml"
+},
+{
+"f": "Valor",
+"t": "Dólar tem leve queda ante o real com investidores monitorando ataque dos EUA a Cuba",
+"l": "https://valor.globo.com/financas/noticia/2026/12/28/dolar-a-vista-ronda-a-estabilidade-e-real-vai-na-contramao-em-dia-de-cautela-externa.ghtml"
 }
 ]
 },
