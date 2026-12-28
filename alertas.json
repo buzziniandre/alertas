@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 16:03",
+"atualizado": "28/12 16:09",
 "alertas": [
+{
+"id": 1981,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Tesouro piora projeções para dívida pública e vê trajetória de alta até 2031",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/tesouro-piora-projecoes-para-divida-publica-e-ve-trajetoria-de-alta-ate-2031.htm",
+"sub": "Por Bernardo Caram",
+"hora": "28/12 16:06",
+"p": 1798484785,
+"outros": []
+},
 {
 "id": 1980,
 "nota": 7,
@@ -411,6 +422,11 @@
 "f": "Metrópoles",
 "t": "Moradores de Havana vivem clima de incerteza após os EUA atacarem Cuba",
 "l": "https://www.metropoles.com/mundo/moradores-de-havana-vivem-clima-de-incerteza-apos-os-eua-atacarem-cuba"
+},
+{
+"f": "O Globo",
+"t": "'Duas realidades em Havana': Ao GLOBO, repórter descreve cenário nas ruas de Cuba após ataque americano; veja vídeo",
+"l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/veja-video-reporter-em-havana-relata-ao-globo-rotina-tranquila-da-populacao-apos-ataque-dos-eua-enquanto-governo-eleva-tom.ghtml"
 }
 ]
 },
