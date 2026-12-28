@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 13:14",
+"atualizado": "28/12 13:32",
 "alertas": [
+{
+"id": 1954,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Ante prejuízo bilionário, associação pede que STF obrigue governo a financiar Correios",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/ante-prejuizo-bilionario-associacao-pede-que-stf-obrigue-governo-a-financiar-correios.ghtml",
+"sub": "A Associação dos Profissionais dos Correios (ADCAP) acionou o STF para cobrar da União uma solução estrutural para o financiamento do serviço postal universal. A entidade sustenta que o modelo atual de custeio dos Correios se tornou insustentável e que a falta de uma compensação financeira adequada",
+"hora": "28/12 13:27",
+"p": 1798475220,
+"outros": []
+},
 {
 "id": 1952,
 "nota": 7,
@@ -103,6 +114,11 @@
 "f": "Metrópoles",
 "t": "\"Queremos que Cuba seja aberta e livre\", diz Trump após ataques ao vizinho",
 "l": "https://www.metropoles.com/mundo/queremos-que-cuba-seja-aberta-e-livre-diz-trump-apos-ataques-ao-vizinho"
+},
+{
+"f": "Metrópoles",
+"t": "Cuba: Trump disse ter encontrado armas \"altamente sofisticadas\" após ataque",
+"l": "https://www.metropoles.com/mundo/cuba-trump-disse-ter-encontrado-armas-altamente-sofisticadas-apos-ataque"
 }
 ]
 },
@@ -192,7 +208,13 @@
 "sub": "governo brasileiro vai reagir de forma crítica e contundente ao ataque dos Estados Unidos a Cuba, mas considera pouco provável que a América Latina, hoje amplamente governada por presidentes de dire...",
 "hora": "28/12 12:10",
 "p": 1798470607,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Padilha diz que Brasil enviará ajuda humanitária a Cuba caso seja pedido",
+"l": "https://www.metropoles.com/brasil/padilha-diz-que-brasil-enviara-ajuda-humanitaria-a-cuba-caso-seja-pedido"
+}
+]
 },
 {
 "id": 1943,
@@ -213,6 +235,11 @@
 "f": "Veja",
 "t": "Cuba exige reunião ‘urgente’ do Conselho de Segurança da ONU após ataque dos EUA",
 "l": "https://veja.abril.com.br/mundo/cuba-exige-reuniao-urgente-do-conselho-de-seguranca-da-onu-apos-ataque-dos-eua/"
+},
+{
+"f": "Valor",
+"t": "Aliados de Bolsonaro apoiam ataques dos EUA a Cuba e defendem queda do governo Díaz-Canel",
+"l": "https://valor.globo.com/politica/noticia/2026/12/28/aliados-de-bolsonaro-apoiam-ataques-dos-eua-a-cuba-e-defendem-queda-do-governo-daz-canel.ghtml"
 }
 ]
 },
@@ -466,11 +493,6 @@
 "f": "Metrópoles",
 "t": "Bolsa opera em queda e dólar fica instável após ataque dos EUA a Cuba",
 "l": "https://www.metropoles.com/brasil/dolar-nesta-segunda-6"
-},
-{
-"f": "Valor",
-"t": "Ibovespa cai com maior aversão a risco após ataques dos EUA a Cuba",
-"l": "https://valor.globo.com/financas/noticia/2026/12/28/ibovespa-cai-com-maior-aversao-a-risco-apos-ataques-dos-eua-a-cuba.ghtml"
 }
 ]
 },
