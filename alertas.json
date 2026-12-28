@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 17:15",
+"atualizado": "28/12 17:17",
 "alertas": [
 {
 "id": 1937,
@@ -47,6 +47,17 @@
 "l": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/28/dolar-bolsa-ibovespa-fechamento-mercado-28-dezembro-2026.ghtm"
 }
 ]
+},
+{
+"id": 1993,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "China e Rússia solicitam reunião de emergência em Conselho de Segurança da ONU após ataque dos EUA a Cuba",
+"link": "https://cbn.globo.com/mundo/noticia/2026/12/28/china-e-russia-solicitam-reuniao-de-emergencia-em-conselho-de-seguranca-da-onu-apos-ataque-dos-eua-a-cuba.ghtml",
+"sub": "Rússia e China solicitaram uma reunião de emergência do Conselho de Segurança da ONU para discutir a situação em Cuba após os ataques dos Estados Unidos à ilha nesta segunda-feira. Segundo o porta-voz da missão russa nas Nações Unidas, Evgeny Uspenskiy, Moscou e Pequim fizeram o pedido, nas palavras",
+"hora": "28/12 17:12",
+"p": 1798488746,
+"outros": []
 },
 {
 "id": 1992,
