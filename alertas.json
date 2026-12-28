@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 12:17",
+"atualizado": "28/12 12:19",
 "alertas": [
 {
 "id": 1942,
@@ -10,6 +10,17 @@
 "sub": "Manchete atualizada (antes: “Trump defende ataque contra Cuba e acusa país de servir como 'base para potências estrangeiras'”). O presidente dos EUA, Donald Trump, defendeu a jornalistas o bombardeio contra instalações associadas a um suposto programa de drones de Cuba, acusando o país de servir com",
 "hora": "28/12 12:14",
 "p": 1798470884,
+"outros": []
+},
+{
+"id": 1944,
+"nota": 8,
+"fonte": "CBN",
+"titulo": "Trump diz que Rubio apresentou a líderes plano de mudança em Cuba; Chanceler diz que não teve contato dos EUA",
+"link": "https://cbn.globo.com/mundo/noticia/2026/12/28/trump-diz-que-rubio-apresentou-plano-para-o-futuro-de-cuba-a-lideres-chanceler-cubano-diz-que-nao-teve-contato-dos-eua.ghtml",
+"sub": "O presidente dos Estados Unidos, Donald Trump, declarou que Cuba tem ameaçado a segurança dos Estados Unidos por tempo demais. E que, nesse domingo (27), o secretário de Estado americano, Marco Rubio, apresentou 'aos líderes de Cuba o esboço da nossa visão de como alcançar um futuro novo e livre par",
+"hora": "28/12 12:12",
+"p": 1798470764,
 "outros": []
 },
 {
@@ -1513,17 +1524,6 @@
 "l": "https://valor.globo.com/empresas/noticia/2026/12/27/nova-norma-contabil-passa-a-valer-no-dia-1-veja-principais-mudancas.ghtml"
 }
 ]
-},
-{
-"id": 1867,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Alckmin diz que não há decisão sobre tranferir Coaf para Segurança Pública: 'Normalmente fica na Fazenda ou no Banco Central'",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/26/alckmin-diz-que-nao-ha-decisao-sobre-tranferir-coaf-para-seguranca-publica-normalmente-fica-na-fazenda-ou-no-banco-central.ghtml",
-"sub": "O vice-presidente e próximo ministro da Segurança Pública, Geraldo Alckmin (PSB), afirmou neste sábado que na maior parte dos países as unidades de inteligência financeira \"normalmente\" ficam na estrutura do ministério da Fazenda ou do Banco Central. Integrantes do governo Lula têm discutido interna",
-"hora": "26/12 12:11",
-"p": 1798297877,
-"outros": []
 }
 ]
 }
