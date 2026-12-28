@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 05:06",
+"atualizado": "28/12 05:09",
 "alertas": [
 {
 "id": 1910,
@@ -69,6 +69,17 @@
 "titulo": "Com equipe da Fazenda, Lula 4 emula Lula 1",
 "link": "https://valor.globo.com/politica/coluna/com-equipe-da-fazenda-lula-4-emula-lula-1.ghtml",
 "sub": "“Meu caro, preciso de você na equipe econômica”. “Mas eu nem sou do PT!”, reagiu ele, pego de surpresa. “Não há nenhum problema nisso. Nós vamos formar uma equipe de bons técnicos. Alguns são do PT e outros não”. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e",
+"hora": "28/12 05:00",
+"p": 1798444800,
+"outros": []
+},
+{
+"id": 1916,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Esther Dweck: projeto contra supersalários e revisão de decreto de 1967 para modernizar gestão pública virão no primeiro semestre",
+"link": "https://oglobo.globo.com/economia/fabio-graner/noticia/2026/12/28/esther-dweck-projeto-contra-supersalarios-e-revisao-de-decreto-de-1967-para-modernizar-gestao-publica-virao-no-primeiro-semestre.ghtml",
+"sub": "O governo Lula pretende enviar ao Congresso, no primeiro semestre de 2027, uma ampla revisão do Decreto-Lei 200, de 1967, que estabelece as regras gerais de organização e funcionamento da administração pública. Batizada de Lei Geral da Gestão Pública, a proposta é um dos capítulos da reforma adminis",
 "hora": "28/12 05:00",
 "p": 1798444800,
 "outros": []
@@ -929,17 +940,6 @@
 "l": "https://www.cnnbrasil.com.br/blogs/larissa-rodrigues/politica/lula-decide-criar-secretaria-de-assuntos-economicos-para-acomodar-guilherme-mello/"
 }
 ]
-},
-{
-"id": 1855,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Governo Lula e Fonteles contrataram pesquisas no Piauí para sondar reação a renúncia",
-"link": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/governo-lula-e-fonteles-contrataram-pesquisas-no-piaui-para-sondar-reacao-a-renuncia.ghtml",
-"sub": "O temor de que a provável renúncia do governador reeleito do Piauí, Rafael Fonteles (PT), para assumir o Ministério da Educação, pode provocar forte desgaste político no estado, levou a Secretaria de Comunicação Social (Secom) do governo Lula e o grupo político do futuro ministro a contratar pesquis",
-"hora": "26/12 05:00",
-"p": 1798272000,
-"outros": []
 }
 ]
 }
