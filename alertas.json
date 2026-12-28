@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 20:12",
+"atualizado": "28/12 20:48",
 "alertas": [
+{
+"id": 2014,
+"nota": 8,
+"fonte": "Veja",
+"titulo": "Lula sanciona imposto de 5% sobre renda fixa: entenda o que muda para CRIs e CRAs no mercado",
+"link": "https://veja.abril.com.br/economia/lula-sanciona-imposto-de-5-sobre-renda-fixa-entenda-o-que-muda-para-cris-e-cras-no-mercado/",
+"sub": "Legislação altera regras tributárias para papéis isentos e estimula antecipação de ofertas registradas na CVM até o fim do ano",
+"hora": "28/12 20:47",
+"p": 1798501669,
+"outros": []
+},
 {
 "id": 2013,
 "nota": 7,
@@ -20,6 +31,21 @@
 "f": "Metrópoles",
 "t": "Em nota conjunta, Brasil, Canadá e México pedem o fim de ataques a Cuba",
 "l": "https://www.metropoles.com/mundo/em-nota-conjunta-brasil-canada-e-mexico-pedem-fim-de-ataques-a-cuba"
+},
+{
+"f": "Valor",
+"t": "Brasil, Canadá e México expressam 'profunda preocupação' com situação em Cuba",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/28/brasil-canada-e-mexico-expressam-profunda-preocupacao-com-situacao-em-cuba.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Lula diz que Trump “afronta” paz na região com ataque a Cuba",
+"l": "https://www.poder360.com.br/poder-governo/lula-diz-que-trump-afronta-paz-na-regiao-com-ataque-a-cuba/"
+},
+{
+"f": "UOL",
+"t": "Brasil, México e Canadá pedem aos EUA que evitem \"novas ações militares\" em Cuba (declaração conjunta)",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/brasil-mexico-e-canada-pedem-aos-eua-que-evitem-novas-acoes-militares-em-cuba-declaracao-conjunta.htm"
 }
 ]
 },
@@ -54,11 +80,6 @@
 "l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/lula-cita-paralisia-do-conselho-de-seguranca-da-onu-apos-ataque-dos-eua.ghtm"
 },
 {
-"f": "SBT News",
-"t": "Lula cobra reunião urgente da ONU após ataque dos EUA a Cuba",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-cobra-reuniao-urgente-da-onu-apos-ataque-dos-eua-a-cuba"
-},
-{
 "f": "Metrópoles",
 "t": "Cuba: Trump pato manco usa black tie e bombas; Lula X turma do nariz marrom",
 "l": "https://www.metropoles.com/colunas/reinaldo-azevedo/cuba-trump-pato-manco-usa-black-tie-e-bombas-lula-x-turma-do-nariz-marrom"
@@ -67,6 +88,21 @@
 "f": "CBN",
 "t": "Em carta aberta, Lula critica ataques dos EUA a Cuba e cobra reação urgente da ONU",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/28/lula-critica-ataques-dos-eua-a-cuba-e-cobra-reacao-urgente-do-conselho-de-seguranca-da-onu.ghtml"
+},
+{
+"f": "Valor",
+"t": "Lula critica ataques dos EUA contra Cuba e cobra Conselho de Segurança da ONU",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/28/lula-critica-ataques-dos-eua-contra-cuba-e-cobra-conselho-de-seguranca-da-onu.ghtml"
+},
+{
+"f": "UOL",
+"t": "Lula diz que ações militares dos EUA contra Cuba são \"inaceitáveis\" e afrontam paz na América Latina",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/lula-diz-que-acoes-militares-dos-eua-contra-cuba-sao-inaceitaveis-e-afrontam-paz-na-america-latina.htm"
+},
+{
+"f": "SBT News",
+"t": "Lula critica ataque dos EUA a Cuba em carta e cobra atuação da ONU",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-cobra-reuniao-urgente-da-onu-apos-ataque-dos-eua-a-cuba"
 }
 ]
 },
@@ -235,6 +271,21 @@
 "f": "Folha",
 "t": "Embaixador de Cuba no Brasil chama EUA de 'valentão do bairro' após ataque e promete resposta",
 "l": "https://www1.folha.uol.com.br/mundo/2026/12/embaixador-de-cuba-no-brasil-chama-eua-de-valentao-do-bairro-apos-ataque-e-promete-resposta.shtml"
+},
+{
+"f": "UOL",
+"t": "?Hoje é Cuba; quem pode ser amanhã??, questiona embaixador no Brasil após ataque dos EUA",
+"l": "https://mais.uol.com.br/v/17435651"
+},
+{
+"f": "UOL",
+"t": "Quem será o próximo?, diz embaixador de Cuba no Brasil após ataque dos EUA",
+"l": "https://mais.uol.com.br/v/17435652"
+},
+{
+"f": "CNN Brasil",
+"t": "Embaixador de Cuba no Brasil diz que ataque dos EUA foi uma \"tentativa de assassinato de uma nação\"",
+"l": "https://www.cnnbrasil.com.br/politica/embaixador-de-cuba-no-brasil-diz-que-ataque-dos-eua-foi-uma-tentativa-de-assassinato-de-uma-nacao/"
 }
 ]
 },
@@ -918,6 +969,16 @@
 "f": "CBN",
 "t": "Lula prepara carta à ONU para condenar ataque dos EUA a Cuba, afirma Celso Amorim",
 "l": "https://cbn.globo.com/brasilia/noticia/2026/12/28/lula-prepara-carta-a-onu-para-condenar-ataque-dos-eua-a-cuba-afirma-celso-amorim.ghtml"
+},
+{
+"f": "Folha",
+"t": "Lula cobra ação da ONU após ataque do EUA a Cuba em carta aberta ao Conselho de Segurança",
+"l": "https://www1.folha.uol.com.br/mundo/2026/12/lula-cobra-acao-da-onu-apos-ataque-do-eua-a-cuba-em-carta-aberta-ao-conselho-de-seguranca.shtml"
+},
+{
+"f": "Veja",
+"t": "A reação de Lula ao ataque dos EUA a Cuba e a cobrança feita ao Conselho de Segurança da ONU",
+"l": "https://veja.abril.com.br/mundo/a-reacao-de-lula-ao-ataque-dos-eua-a-cuba-e-a-cobranca-feita-ao-conselho-de-seguranca-da-onu/"
 }
 ]
 },
