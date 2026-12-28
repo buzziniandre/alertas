@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 10:36",
+"atualizado": "28/12 10:41",
 "alertas": [
 {
 "id": 1930,
@@ -204,6 +204,16 @@
 "f": "O Globo",
 "t": "UNE repudia ataque dos EUA a Cuba e convoca atos de solidariedade",
 "l": "https://oglobo.globo.com/blogs/ancelmo-gois/post/2026/12/une-repudia-ataque-dos-eua-a-cuba-e-convoca-atos-de-solidariedade.ghtml"
+},
+{
+"f": "CBN",
+"t": "Presidente de Cuba afirma que vai tentar evitar escalada militar após ataques dos EUA",
+"l": "https://cbn.globo.com/mundo/noticia/2026/12/28/presidente-de-cuba-afirma-que-vai-tentar-evitar-escalada-militar-apos-ataques-dos-eua.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Estados Unidos atacam Cuba: O que diz o direito internacional?",
+"l": "https://www.cnnbrasil.com.br/internacional/estados-unidos-atacam-cuba-o-que-diz-o-direito-internacional/"
 }
 ]
 },
@@ -1173,33 +1183,6 @@
 "f": "Metrópoles",
 "t": "Lula deixa anúncio de novos ministros para 2027: \"Notícia de ano-novo\"",
 "l": "https://www.metropoles.com/brasil/lula-deixa-anuncio-de-novos-ministros-para-2027-noticia-de-ano-novo"
-}
-]
-},
-{
-"id": 1862,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Governo muda calendário do Bolsa Família e concentra pagamentos em quatro dias úteis em 2027",
-"link": "https://oglobo.globo.com/economia/noticia/2026/12/26/governo-muda-calendario-do-bolsa-familia-e-concentra-pagamentos-em-quatro-dias-uteis-em-2027.ghtml",
-"sub": "O governo federal anunciou, na última quarta-feira, mudanças no calendário de pagamentos do Bolsa Família. A partir de 2027, os repasses mensais, que tradicionalmente eram distribuídos ao longo de dez dias úteis, passarão a ser concentrados em apenas quatro. O objetivo é agilizar o acesso das famíli",
-"hora": "26/12 10:32",
-"p": 1798291975,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Bolsa Família: calendário muda e concentra pagamento em quatro dias úteis",
-"l": "https://www.metropoles.com/brasil/bolsa-familia-calendario-muda-e-concentra-pagamento-em-quatro-dias-uteis"
-},
-{
-"f": "SBT News",
-"t": "Bolsa Família reduz pagamentos de 10 para 4 dias úteis em 2027",
-"l": "https://sbtnews.sbt.com.br/noticia/brasil/bolsa-familia-reduz-pagamentos-de-10-para-4-dias-uteis-em-2027"
-},
-{
-"f": "O Globo",
-"t": "Pagamento do Bolsa Família será feito em quatro dias por mês em 2027. Veja calendário",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/28/pagamento-do-bolsa-familia-sera-feito-em-quatro-dias-por-mes-em-2027-veja-calendario.ghtml"
 }
 ]
 }
