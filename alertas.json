@@ -1,37 +1,15 @@
 {
-"atualizado": "28/12 20:03",
+"atualizado": "28/12 20:05",
 "alertas": [
-{
-"id": 1936,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Senador busca reação de Congressos da América Latina contra ataque a Cuba",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/senador-busca-reacao-de-congressos-da-america-latina-contra-ataque-a-cuba",
-"sub": "Nelsinho Trad disse que pediu contato direto com congressista dos EUA para discutir formas de conter a escalada do conflito",
-"hora": "28/12 19:56",
-"p": 1798498587,
-"outros": []
-},
-{
-"id": 2012,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Conselho de Segurança debate na 3ª feira ofensiva dos EUA em Cuba",
-"link": "https://www.poder360.com.br/poder-internacional/conselho-de-seguranca-debate-na-3a-feira-ofensiva-dos-eua-em-cuba/",
-"sub": "China e Rússia solicitaram sessão de emergência, marcada para as 12h de Brasília (10h em Nova York)",
-"hora": "28/12 19:56",
-"p": 1798498561,
-"outros": []
-},
 {
 "id": 2011,
 "nota": 7,
 "fonte": "G1",
-"titulo": "'Quem paga pelas ações e omissões dos mais poderosos são civis inocentes', diz Lula em carta ao Conselho de Segurança da ONU",
+"titulo": "Em carta ao Conselho de Segurança da ONU, Lula diz que ataques dos EUA contra Cuba são 'inaceitáveis'",
 "link": "https://g1.globo.com/politica/noticia/2026/12/28/lula-carta-onu-ataques-eua-cuba.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) divulgou nesta segunda-feira (28) uma carta aos membros do Conselho de Segurança nas Nações Unidas após o ataque dos Estados Unidos contra Cuba. Veja a íntegra da carta: Carta Aberta do Presidente Lula aos países membros permanentes do Conselho de Seguranç",
-"hora": "28/12 19:48",
-"p": 1798498103,
+"sub": "Manchete atualizada (antes: “'Quem paga pelas ações e omissões dos mais poderosos são civis inocentes', diz Lula em carta ao Conselho de Segurança da ONU”). O presidente Luiz Inácio Lula da Silva (PT) divulgou nesta segunda-feira (28) uma carta aos membros do Conselho de Segurança nas Nações Unidas ",
+"hora": "28/12 20:05",
+"p": 1798499152,
 "outros": [
 {
 "f": "O Globo",
@@ -64,6 +42,28 @@
 "l": "https://cbn.globo.com/politica/noticia/2026/12/28/lula-critica-ataques-dos-eua-a-cuba-e-cobra-reacao-urgente-do-conselho-de-seguranca-da-onu.ghtml"
 }
 ]
+},
+{
+"id": 1936,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Senador busca reação de Congressos da América Latina contra ataque a Cuba",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/senador-busca-reacao-de-congressos-da-america-latina-contra-ataque-a-cuba",
+"sub": "Nelsinho Trad disse que pediu contato direto com congressista dos EUA para discutir formas de conter a escalada do conflito",
+"hora": "28/12 19:56",
+"p": 1798498587,
+"outros": []
+},
+{
+"id": 2012,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Conselho de Segurança debate na 3ª feira ofensiva dos EUA em Cuba",
+"link": "https://www.poder360.com.br/poder-internacional/conselho-de-seguranca-debate-na-3a-feira-ofensiva-dos-eua-em-cuba/",
+"sub": "China e Rússia solicitaram sessão de emergência, marcada para as 12h de Brasília (10h em Nova York)",
+"hora": "28/12 19:56",
+"p": 1798498561,
+"outros": []
 },
 {
 "id": 2010,
@@ -138,6 +138,11 @@
 "f": "CNN Brasil",
 "t": "Ex-chanceler não acredita em escalada militar entre EUA e Cuba: \"Alto custo político\"",
 "l": "https://www.cnnbrasil.com.br/internacional/ex-chanceler-nao-acredita-em-escalada-militar-entre-eua-e-cuba-alto-custo-politico/"
+},
+{
+"f": "Poder360",
+"t": "Presidente cubano rejeita diálogo sob ameaça e convoca população",
+"l": "https://www.poder360.com.br/poder-internacional/presidente-cubano-rejeita-dialogo-sob-ameaca-e-convoca-populacao/"
 }
 ]
 },
@@ -264,11 +269,6 @@
 "f": "CBN",
 "t": "Dólar fecha estável e Ibovespa tem leve alta em dia de tensão entre EUA e Cuba",
 "l": "https://cbn.globo.com/economia/noticia/2026/12/28/dolar-sobe-e-bolsa-recua-com-tensao-entre-eua-e-cuba.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Invasão de Cuba pelos EUA aumenta aversão ao risco; Bolsa cai",
-"l": "https://oglobo.globo.com/economia/financas/ao-vivo/ibovespa-hoje-acompanhe-bolsa-e-dolar.ghtml"
 }
 ]
 },
