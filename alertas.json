@@ -1,22 +1,16 @@
 {
-"atualizado": "28/12 12:12",
+"atualizado": "28/12 12:14",
 "alertas": [
 {
-"id": 1940,
+"id": 1942,
 "nota": 7,
 "fonte": "O Globo",
-"titulo": "Trump defende ataque contra Cuba e acusa país de servir como 'base para potências estrangeiras'",
+"titulo": "Trump afirma que ataque a Cuba foi 'um sucesso completo' e acusa país de ser uma ameaça à segurança dos EUA",
 "link": "https://oglobo.globo.com/mundo/noticia/2026/12/28/sob-criticas-internas-e-duvidas-sobre-seus-reais-objetivos-trump-defende-ataque-militar-contra-cuba.ghtml",
-"sub": "Manchete atualizada (antes: “Trump afirma que ataque a Cuba foi 'um sucesso completo' e acusa país de ser uma ameaça à segurança dos EUA”). O presidente dos EUA, Donald Trump, defendeu a jornalistas o bombardeio contra instalações associadas a um suposto programa de drones de Cuba, acusando o país d",
-"hora": "28/12 12:12",
-"p": 1798470751,
-"outros": [
-{
-"f": "CBN",
-"t": "Sem justificar, Trump acusa Cuba de ser usada como 'base para potências estrangeiras'",
-"l": "https://cbn.globo.com/mundo/noticia/2026/12/28/sem-justificar-trump-acusa-cuba-de-ser-usada-como-base-para-potencias-estrangeiras.ghtml"
-}
-]
+"sub": "Manchete atualizada (antes: “Trump defende ataque contra Cuba e acusa país de servir como 'base para potências estrangeiras'”). O presidente dos EUA, Donald Trump, defendeu a jornalistas o bombardeio contra instalações associadas a um suposto programa de drones de Cuba, acusando o país de servir com",
+"hora": "28/12 12:14",
+"p": 1798470884,
+"outros": []
 },
 {
 "id": 1941,
@@ -42,8 +36,24 @@
 "f": "CNN Brasil",
 "t": "Líderes cubanos \"lutarão e morrerão em Cuba se necessário\", diz ministro das Relações Exteriores",
 "l": "https://www.cnnbrasil.com.br/internacional/lideres-cubanos-lutarao-e-morrerao-em-cuba-se-necessario-diz-ministro-das-relacoes-exteriores/"
+},
+{
+"f": "Metrópoles",
+"t": "Trump: ataques a Cuba foram para impedir influência de inimigos na região",
+"l": "https://www.metropoles.com/mundo/trump-ataques-a-cuba-foram-para-impedir-influencia-de-inimigos-na-regiao"
 }
 ]
+},
+{
+"id": 1940,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Sem justificar, Trump acusa Cuba de ser usada como 'base para potências estrangeiras'",
+"link": "https://cbn.globo.com/mundo/noticia/2026/12/28/sem-justificar-trump-acusa-cuba-de-ser-usada-como-base-para-potencias-estrangeiras.ghtml",
+"sub": "Os ataques militares dos EUA contra Cuba foram uma 'atuação impecável', disse Donald Trump no início de sua coletiva de imprensa nesta segunda-feira (28). 'O que antes era uma das nações mais ricas e bem-sucedidas da América Latina, transformou-se em um campo de prisioneiros de tortura e morte, assa",
+"hora": "28/12 12:05",
+"p": 1798470335,
+"outros": []
 },
 {
 "id": 1939,
