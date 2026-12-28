@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 12:04",
+"atualizado": "28/12 12:07",
 "alertas": [
+{
+"id": 1940,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Trump defende ataque contra Cuba e acusa país de servir como 'base para potências estrangeiras'",
+"link": "https://oglobo.globo.com/mundo/noticia/2026/12/28/sob-criticas-internas-e-duvidas-sobre-seus-reais-objetivos-trump-defende-ataque-militar-contra-cuba.ghtml",
+"sub": "O presidente dos EUA, Donald Trump, defendeu a jornalistas o bombardeio contra instalações associadas a um suposto programa de drones de Cuba, acusando o país de servir como \"base para potências estrangeiras\" e de ameaçar a segurança nacional dos Estados Unidos. A entrevista coletiva veio horas depo",
+"hora": "28/12 11:53",
+"p": 1798469627,
+"outros": []
+},
 {
 "id": 1939,
 "nota": 7,
@@ -32,6 +43,11 @@
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/trump-diz-que-cuba-estava-sendo-usada-como-base-para-potencias-estrangeiras.htm"
 },
 {
+"f": "O Globo",
+"t": "Estranha calma de cubanos e turistas contrasta com tensão de regime após ataque dos EUA, relata repórter em Havana",
+"l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/estranha-calma-de-cubanos-e-turistas-contrasta-com-tensao-de-regime-apos-ataque-dos-eua-relata-reporter-em-havana.ghtml"
+},
+{
 "f": "UOL",
 "t": "Trump tenta dizer ao mundo que não está fraco, mas quem faz isso é porque tem problemas | Trevisan",
 "l": "https://mais.uol.com.br/v/17435520"
@@ -42,6 +58,21 @@
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/trump-diz-que-os-eua-investigarao-a-origem-de-supostas-armas-obtidas-por-cuba.htm"
 },
 {
+"f": "Valor",
+"t": "Ataque a Cuba viola direito internacional e reduz capacidade americana de defender regras e normas, diz Stuenkel",
+"l": "https://valor.globo.com/mundo/noticia/2026/12/28/ataque-a-cuba-viola-direito-internacional-e-reduz-capacidade-americana-de-defender-regras-e-normas-diz-stuenkel.ghtml"
+},
+{
+"f": "UOL",
+"t": "Trump adverte Cuba sobre um ataque \"paralisante e devastador\" caso o país revide",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/trump-adverte-cuba-sobre-um-ataque-paralisante-e-devastador-caso-o-pais-revide.htm"
+},
+{
+"f": "UOL",
+"t": "Trump diz que Cuba tinha armas \"incrivelmente sofisticadas\"",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/trump-diz-que-cuba-tinha-armas-incrivelmente-sofisticadas.htm"
+},
+{
 "f": "UOL",
 "t": "Trump diz que ataque foi um sucesso: 'Queremos Cuba aberta e livre'",
 "l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/donald-trump-pronunciamento-cuba-ataque.ghtm"
@@ -50,6 +81,16 @@
 "f": "CNN Brasil",
 "t": "Trump diz que \"pode haver mais\" ataques dos EUA contra Cuba",
 "l": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-pode-haver-mais-ataques-dos-eua-contra-cuba/"
+},
+{
+"f": "CNN Brasil",
+"t": "Partidos comunistas ao redor do mundo condenam ataque dos EUA e pedem solidariedade a Cuba",
+"l": "https://www.cnnbrasil.com.br/internacional/partidos-comunistas-ao-redor-do-mundo-condenam-ataque-dos-eua-e-pedem-solidariedade-a-cuba/"
+},
+{
+"f": "CNN Brasil",
+"t": "Ataque a Cuba pode ser vantajoso para Trump? Especialista explica",
+"l": "https://www.cnnbrasil.com.br/internacional/ataque-a-cuba-pode-ser-vantajoso-para-trump-especialista-explica/"
 }
 ]
 },
@@ -94,6 +135,11 @@
 "f": "UOL",
 "t": "Canadá se declara \"profundamente preocupado\" com ataque dos EUA a Cuba",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/canada-se-declara-profundamente-preocupado-com-ataque-dos-eua-a-cuba.htm"
+},
+{
+"f": "Metrópoles",
+"t": "Após ser alvo de ataque, Cuba nega manter conversas com o governo dos EUA",
+"l": "https://www.metropoles.com/mundo/apos-ser-alvo-de-ataque-cuba-nega-manter-conversas-com-o-governo-dos-eua"
 }
 ]
 },
@@ -163,6 +209,11 @@
 "f": "Folha",
 "t": "Cuba corta relações com EUA após sofrer ataque; chanceler diz que líderes não deixarão o país",
 "l": "https://www1.folha.uol.com.br/mundo/2026/12/lideres-de-cuba-nao-fugirao-lutarao-e-morrerao-em-cuba-se-necessario-diz-chanceler.shtml"
+},
+{
+"f": "O Globo",
+"t": "Cuba rompe relações diplomáticas com os EUA após ataque a instalações militares em Havana",
+"l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/cuba-rompe-relacoes-diplomaticas-com-os-eua-apos-ataque-a-instalacoes-militares-em-havana.ghtml"
 }
 ]
 },
