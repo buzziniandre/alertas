@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 19:57",
+"atualizado": "28/12 19:59",
 "alertas": [
+{
+"id": 1936,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Senador busca reação de Congressos da América Latina contra ataque a Cuba",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/senador-busca-reacao-de-congressos-da-america-latina-contra-ataque-a-cuba",
+"sub": "Nelsinho Trad disse que pediu contato direto com congressista dos EUA para discutir formas de conter a escalada do conflito",
+"hora": "28/12 19:56",
+"p": 1798498587,
+"outros": []
+},
 {
 "id": 2012,
 "nota": 7,
@@ -26,6 +37,11 @@
 "f": "Metrópoles",
 "t": "Lula critica \"paralisia\" da ONU e cobra ação após ataque dos EUA a Cuba",
 "l": "https://www.metropoles.com/brasil/lula-critica-paralisia-da-onu-e-cobra-acao-apos-ataque-dos-eua-a-cuba"
+},
+{
+"f": "UOL",
+"t": "Lula cita 'paralisia' do Conselho de Segurança da ONU após ataque dos EUA",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/lula-cita-paralisia-do-conselho-de-seguranca-da-onu-apos-ataque-dos-eua.ghtm"
 }
 ]
 },
