@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 10:09",
+"atualizado": "28/12 10:32",
 "alertas": [
 {
 "id": 1929,
@@ -7,10 +7,16 @@
 "fonte": "Metrópoles",
 "titulo": "Cuba: Lula convoca Amorim e futuro chanceler para reunião de emergência",
 "link": "https://www.metropoles.com/colunas/milena-teixeira/cuba-lula-chama-amorim-e-futuro-chanceler-para-reuniao-no-alvorada",
-"sub": "Manchete atualizada (antes: “Cuba: Lula chama Amorim e futuro chanceler para reunião no Alvorada”). Lula convoca Celso Amorim e futuro chanceler para discutir crise em Cuba após ofensiva militar dos Estados Unidos",
-"hora": "28/12 10:09",
-"p": 1798463356,
-"outros": []
+"sub": "Manchete atualizada (antes: “Cuba: Lula chama Amorim e futuro chanceler para reunião no Alvorada”).",
+"hora": "28/12 10:11",
+"p": 1798463497,
+"outros": [
+{
+"f": "Valor",
+"t": "Lula reúne-se com Audo Faleiro e Amorim para discutir crise em Cuba após ataque dos EUA",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/28/lula-reune-se-com-audo-faleiro-e-amorim-para-discutir-crise-em-cuba-apos-ataque-dos-eua.ghtml"
+}
+]
 },
 {
 "id": 1928,
@@ -26,6 +32,11 @@
 "f": "CNN Brasil",
 "t": "Dólar sobe com cenário de maior cautela após ataque dos EUA contra Cuba",
 "l": "https://www.cnnbrasil.com.br/economia/money/mercado/ibovespa-dolar-hoje-28-dezembr-2026/"
+},
+{
+"f": "CBN",
+"t": "Embaixada dos EUA em Cuba emite alerta de segurança e pede para cidadãos permanecerem 'fora de vista'",
+"l": "https://cbn.globo.com/mundo/noticia/2026/12/28/embaixada-dos-eua-em-cuba-emite-alerta-de-seguranca-e-pede-para-cidadaos-permanecerem-fora-de-vista.ghtml"
 }
 ]
 },
@@ -68,6 +79,46 @@
 "f": "Poder360",
 "t": "Vídeos mostram explosões em Havana durante ataque dos EUA",
 "l": "https://www.poder360.com.br/poder-internacional/videos-mostram-explosoes-em-havana-durante-ataque-dos-eua/"
+},
+{
+"f": "O Globo",
+"t": "Como o ataque a Cuba repercute nos mercados e nos preços do petróleo",
+"l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/como-o-ataque-a-cuba-repercute-nos-mercados-e-nos-precos-do-petroleo.ghtml"
+},
+{
+"f": "UOL",
+"t": "Cuba adverte os EUA e diz que 'responderá com força' ao ataque a instalações militares em Havana",
+"l": "https://mais.uol.com.br/v/17435491"
+},
+{
+"f": "CBN",
+"t": "Ofensiva contra Cuba 'dá oxigênio político a Trump e impulsiona a candidatura de Rubio', diz especialista",
+"l": "https://cbn.globo.com/podcasts/jornal-da-cbn/entrevista/2026/12/28/ofensiva-contra-cuba-da-oxigenio-politico-a-trump-e-impulsiona-a-candidatura-de-rubio-diz-especialista.ghtml"
+},
+{
+"f": "Veja",
+"t": "‘TV estatal só passa novela brasileira’: cubanos relatam tensão e falta de notícias após ataque",
+"l": "https://veja.abril.com.br/mundo/tv-estatal-so-passa-novela-brasileira-cubanos-relatam-tensao-e-falta-de-noticias-apos-ataque/"
+},
+{
+"f": "O Globo",
+"t": "Ataque a Cuba: Assim como no Irã, EUA enfrentam dificuldade para encontrar líder submisso na ilha",
+"l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/ataque-a-cuba-assim-como-no-ira-eua-enfrentam-dificuldade-para-encontrar-lider-submisso-na-ilha.ghtml"
+},
+{
+"f": "UOL",
+"t": "Little Havana, em Miami, entra em festa após ataques dos EUA a Cuba",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/little-havana-em-miami-entra-em-festa-apos-ataques-dos-eua-a-cuba.htm"
+},
+{
+"f": "Poder360",
+"t": "Presidente do PT chama ataque a Cuba de “criminoso”",
+"l": "https://www.poder360.com.br/poder-partidos-politicos/presidente-do-pt-chama-ataque-a-cuba-de-criminoso/"
+},
+{
+"f": "CNN Brasil",
+"t": "Presidente do PT critica ataques dos EUA a Cuba, e líder do PL na Câmara fala em \"libertação\"; veja repercussão",
+"l": "https://www.cnnbrasil.com.br/politica/autoridades-brasileiras-repercutem-ataque-dos-eua-a-cuba/"
 }
 ]
 },
@@ -106,6 +157,26 @@
 "f": "G1",
 "t": "Brasil espera forte reação mundial a ataque dos EUA a Cuba para frear Trump",
 "l": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/28/brasil-espera-forte-reacao-mundial-a-ataque-dos-eua-a-cuba-para-frear-trump.ghtml"
+},
+{
+"f": "Valor",
+"t": "Veja as principais reações ao ataque dos EUA a Cuba",
+"l": "https://valor.globo.com/mundo/noticia/2026/12/28/veja-as-principais-reacoes-ao-ataque-dos-eua-a-cuba.ghtml"
+},
+{
+"f": "Valor",
+"t": "Ministros de Lula e dirigentes do PT condenam ataque dos EUA a Cuba e cobram resposta internacional",
+"l": "https://valor.globo.com/politica/noticia/2026/12/28/ao-dos-eua-em-cuba-ataque-soberania-da-amrica-latina-diz-jos-guimares.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Presidente do PT critica ataques dos EUA a Cuba, e líder do PL na Câmara fala em \"libertação\"; veja repercussão",
+"l": "https://www.cnnbrasil.com.br/politica/presidente-do-pt-critica-ataques-dos-eua-a-cuba-e-lider-do-pl-na-camara-fala-em-libertacao-veja-repercussao/"
+},
+{
+"f": "O Globo",
+"t": "UNE repudia ataque dos EUA a Cuba e convoca atos de solidariedade",
+"l": "https://oglobo.globo.com/blogs/ancelmo-gois/post/2026/12/une-repudia-ataque-dos-eua-a-cuba-e-convoca-atos-de-solidariedade.ghtml"
 }
 ]
 },
@@ -1104,17 +1175,6 @@
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/28/pagamento-do-bolsa-familia-sera-feito-em-quatro-dias-por-mes-em-2027-veja-calendario.ghtml"
 }
 ]
-},
-{
-"id": 1861,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Ao vivo: Lula faz live com Janones neste sábado",
-"link": "https://www.poder360.com.br/poder-governo/ao-vivo-lula-faz-live-com-janones-neste-sabado-3/",
-"sub": "Presidente deve anunciar seus 23 ministros restantes, do total de 41, durante transmissão ao vivo",
-"hora": "26/12 10:30",
-"p": 1798291815,
-"outros": []
 }
 ]
 }
