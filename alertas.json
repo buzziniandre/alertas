@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 04:08",
+"atualizado": "28/12 04:33",
 "alertas": [
 {
 "id": 1909,
@@ -167,6 +167,16 @@
 "f": "O Globo",
 "t": "O desabafo de Lula ao convidar um ministro para seu quarto mandato",
 "l": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-desabafo-de-lula-ao-convidar-um-ministro-para-seu-quarto-mandato.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Lula engole ‘sapos’ e mostra pragmatismo na montagem do governo em busca de relação mais tranquila no Congresso",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/28/lula-engole-sapos-e-mostra-pragmatismo-na-montagem-do-governo-em-busca-de-relacao-mais-tranquila-no-congresso.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Lula chega à última semana do ano com metade dos ministros ainda não anunciados",
+"l": "https://www.cnnbrasil.com.br/politica/lula-chega-a-ultima-semana-do-ano-com-metade-dos-ministros-ainda-nao-anunciados/"
 }
 ]
 },
@@ -857,17 +867,6 @@
 "sub": "O temor de que a provável renúncia do governador reeleito do Piauí, Rafael Fonteles (PT), para assumir o Ministério da Educação, pode provocar forte desgaste político no estado, levou a Secretaria de Comunicação Social (Secom) do governo Lula e o grupo político do futuro ministro a contratar pesquis",
 "hora": "26/12 05:00",
 "p": 1798272000,
-"outros": []
-},
-{
-"id": 1854,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Em busca de apoio, Lula deve ter um terço dos ministérios com congressistas",
-"link": "https://www.metropoles.com/brasil/em-busca-de-apoio-lula-deve-ter-um-terco-dos-ministerios-com-congressistas",
-"sub": "Presidente aposta em deputados e senadores para ampliar base governista e garantir maior sustentação política no Congresso a partir de 2027",
-"hora": "26/12 04:30",
-"p": 1798270217,
 "outros": []
 }
 ]
