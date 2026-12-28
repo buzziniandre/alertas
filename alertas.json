@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 14:34",
+"atualizado": "28/12 14:57",
 "alertas": [
+{
+"id": 1969,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Trump classifica Cuba como \"ameaça direta\" aos EUA após ordenar ataques durante a madrugada contra Havana",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/trump-classifica-cuba-como-ameaca-direta-aos-eua-apos-ordenar-ataques-durante-a-madrugada-contra-havana.htm",
+"sub": "PALM BEACH, Flórida/HAVANA, 28 Dez (Reuters) - Aeronaves de guerra dos Estados Unidos bombardearam instalações militares na capital cubana, Havana, na madrugada desta segunda-feira, com o objetivo de destruir drones e outras armas, afirmou o presidente Donald Trump, alegando que o país governado por",
+"hora": "28/12 14:50",
+"p": 1798480230,
+"outros": []
+},
 {
 "id": 1967,
 "nota": 7,
@@ -43,7 +54,18 @@
 "sub": "O ex-chanceler Celso Amorim, assessor-chefe da Assessoria Especial da Presidência, afirmou, nesta segunda-feira (28), que o presidente Luiz Inácio Lula da Silva vai cobrar, por meio de uma carta aberta, ações do Conselho de Segurança da Organização das Nações Unidas (ONU) quanto ao ataque dos Estado",
 "hora": "28/12 14:24",
 "p": 1798478674,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Celso Amorim diz que sanções dos EUA dificultam ajuda humanitária a Cuba e que esforços são 'contínuos'",
+"l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/celso-amorim-diz-que-sancoes-dos-eua-dificultam-ajuda-humanitaria-a-cuba-e-que-esforcos-sao-continuos.ghtml"
+},
+{
+"f": "CBN",
+"t": "Lula prepara carta à ONU para condenar ataque dos EUA a Cuba, afirma Celso Amorim",
+"l": "https://cbn.globo.com/brasilia/noticia/2026/12/28/lula-prepara-carta-a-onu-para-condenar-ataque-dos-eua-a-cuba-afirma-celso-amorim.ghtml"
+}
+]
 },
 {
 "id": 1964,
@@ -59,6 +81,11 @@
 "f": "Veja",
 "t": "O que é a Doutrina Monroe, resgatada por Trump após ataque a Cuba",
 "l": "https://veja.abril.com.br/mundo/o-que-e-a-doutrina-monroe-resgatada-por-trump-apos-ataque-a-cuba/"
+},
+{
+"f": "CNN Brasil",
+"t": "Trump rejeita alegações de que os ataques a Cuba violaram o direito internacional",
+"l": "https://www.cnnbrasil.com.br/internacional/trump-rejeita-alegacoes-de-que-os-ataques-a-cuba-violaram-o-direito-internacional/"
 }
 ]
 },
@@ -108,6 +135,11 @@
 "f": "Folha",
 "t": "Presidente da Câmara condena ataque dos EUA a Cuba",
 "l": "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/presidente-da-camara-condena-ataque-dos-eua-a-cuba.shtml"
+},
+{
+"f": "SBT News",
+"t": "Hugo Motta diz que ataque dos EUA a Cuba é injustificado",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/hugo-motta-diz-que-ataque-dos-eua-a-cuba-e-injustificado"
 }
 ]
 },
@@ -1681,6 +1713,11 @@
 "f": "Valor",
 "t": "Alckmin diz que não há decisão sobre transferir Coaf e que órgão costuma ficar na Fazenda ou no BC",
 "l": "https://valor.globo.com/politica/noticia/2026/12/26/alckmin-diz-que-no-h-deciso-sobre-transferir-coaf-e-que-rgo-costuma-ficar-na-fazenda-ou-no-bc.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Flávio ataca plano de Lula para o Coaf, órgão pivô das \"rachadinhas\"",
+"l": "https://www.metropoles.com/colunas/grande-angular/flavio-ataca-plano-de-lula-para-o-coaf-orgao-pivo-das-rachadinhas"
 }
 ]
 },
