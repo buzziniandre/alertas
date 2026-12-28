@@ -1,6 +1,28 @@
 {
-"atualizado": "28/12 07:51",
+"atualizado": "28/12 08:18",
 "alertas": [
+{
+"id": 1921,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "É difícil que a América Latina se posicione contra Trump, diz Celso Amorim",
+"link": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/28/e-dificil-que-a-america-latina-se-posicione-contra-trump-diz-celso-amorim.htm",
+"sub": "governo brasileiro vai reagir de forma crítica e contundente ao ataque dos Estados Unidos a Cuba, mas considera pouco provável que a América Latina, hoje amplamente governada por presidentes de dire...",
+"hora": "28/12 08:15",
+"p": 1798456530,
+"outros": []
+},
+{
+"id": 1920,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "É uma grave violação da Carta da ONU, diz Amorim sobre invasão cubana",
+"link": "https://valor.globo.com/mundo/noticia/2026/12/28/uma-grave-violao-da-carta-da-onu-diz-amorim-sobre-invaso-cubana.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva foi informado, antes das 7h, pelo embaixador Audo Faleiro, futuro ministro das Relações Exteriores do ataque dos Estados Unidos a Cuba. O ataque aconteceu às 3h no horário de Havana (4h em Brasília) segundo o próprio presidente americano, Donald Trump, informou",
+"hora": "28/12 08:10",
+"p": 1798456255,
+"outros": []
+},
 {
 "id": 1919,
 "nota": 7,
