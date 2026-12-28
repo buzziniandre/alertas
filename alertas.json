@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 03:08",
+"atualizado": "28/12 03:44",
 "alertas": [
+{
+"id": 1909,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Favorito de Lula para a Justiça enfrenta resistências de ministros do STF e terá desafio de conduzir reforma do Judiciário",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/28/favorito-de-lula-para-a-justica-enfrenta-resistencias-de-ministros-do-stf-e-tera-desafio-de-conduzir-reforma-do-judiciario.ghtml",
+"sub": "Provável escolhido pelo presidente Luiz Inácio Lula da Silva para comandar o Ministério da Justiça em seu quarto mandato, o advogado Marco Aurélio de Carvalho deverá assumir a pasta com o desafio de superar resistências dentro do Supremo Tribunal Federal (STF). Pelo menos três integrantes da Corte —",
+"hora": "28/12 03:30",
+"p": 1798439400,
+"outros": []
+},
 {
 "id": 1908,
 "nota": 7,
