@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 14:02",
+"atualizado": "28/12 14:06",
 "alertas": [
+{
+"id": 1962,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Governos de direita boicotam declaração de apoio a Cuba na Celac",
+"link": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/28/governos-de-direita-boicotam-declaracao-de-apoio-a-cuba-na-celac.htm",
+"sub": "O governo do presidente esquerdista do Uruguai, Yamandú Orsi, promoveu uma declaração de apoio a Cuba no âmbito da Comunidade de Estados Latino-Americanos e Caribenhos (Celac), mas foi derrotado por um grupo de governos de direita da região, liderados pela Colômbia.",
+"hora": "28/12 14:02",
+"p": 1798477371,
+"outros": []
+},
 {
 "id": 1961,
 "nota": 7,
@@ -10,7 +21,18 @@
 "sub": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), condenou nesta segunda-feira os ataques militares dos Estados Unidos a Cuba e defendeu que as divergências na América Latina e no Caribe sejam resolvidas pelo diálogo. Em nota, o presidente da Câmara afirmou que os ataques são “inju",
 "hora": "28/12 13:53",
 "p": 1798476833,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Hugo Motta diz que ataques dos EUA a Cuba são \"injustificados e condenáveis\"",
+"l": "https://www.cnnbrasil.com.br/politica/hugo-motta-diz-que-ataques-dos-eua-a-cuba-sao-injustificados-e-condenaveis/"
+},
+{
+"f": "Metrópoles",
+"t": "Motta critica ataques dos EUA contra Cuba: \"Condenáveis e injustificáveis\"",
+"l": "https://www.metropoles.com/brasil/motta-critica-ataques-dos-eua-contra-cuba-condenaveis-e-injustificaveis"
+}
+]
 },
 {
 "id": 1960,
@@ -43,7 +65,13 @@
 "sub": "Fontes do governo Trump descartam planos de capturar líderes cubanos, reduzindo risco de escalada imediata.",
 "hora": "28/12 13:44",
 "p": 1798476254,
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Trump tenta ganhar Cuba mesmo sem derrubar o regime",
+"l": "https://www.estadao.com.br/politica/silvio-cascione/trump-tenta-ganhar-cuba-mesmo-sem-derrubar-o-regime/"
+}
+]
 },
 {
 "id": 1957,
