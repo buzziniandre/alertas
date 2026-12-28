@@ -1,15 +1,15 @@
 {
-"atualizado": "28/12 10:07",
+"atualizado": "28/12 10:09",
 "alertas": [
 {
-"id": 1927,
-"nota": 8,
+"id": 1929,
+"nota": 7,
 "fonte": "Metrópoles",
-"titulo": "Cuba: Lula chama Amorim e futuro chanceler para reunião no Alvorada",
+"titulo": "Cuba: Lula convoca Amorim e futuro chanceler para reunião de emergência",
 "link": "https://www.metropoles.com/colunas/milena-teixeira/cuba-lula-chama-amorim-e-futuro-chanceler-para-reuniao-no-alvorada",
-"sub": "Lula convoca Celso Amorim e futuro chanceler para discutir crise em Cuba após ofensiva militar dos Estados Unidos",
-"hora": "28/12 10:03",
-"p": 1798463036,
+"sub": "Manchete atualizada (antes: “Cuba: Lula chama Amorim e futuro chanceler para reunião no Alvorada”). Lula convoca Celso Amorim e futuro chanceler para discutir crise em Cuba após ofensiva militar dos Estados Unidos",
+"hora": "28/12 10:09",
+"p": 1798463356,
 "outros": []
 },
 {
@@ -63,6 +63,11 @@
 "f": "O Globo",
 "t": "EUA e UE proíbem suas companhias aéreas de sobrevoar espaço aéreo de Cuba",
 "l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/espaco-aereo-de-cuba-aparece-vazio-apos-anuncio-de-ataque-militar-dos-estados-unidos.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Vídeos mostram explosões em Havana durante ataque dos EUA",
+"l": "https://www.poder360.com.br/poder-internacional/videos-mostram-explosoes-em-havana-durante-ataque-dos-eua/"
 }
 ]
 },
@@ -96,6 +101,11 @@
 "f": "Poder360",
 "t": "Itamaraty condena ataque dos EUA a Cuba",
 "l": "https://www.poder360.com.br/poder-governo/itamaraty-condena-ataque-dos-eua-a-cuba/"
+},
+{
+"f": "G1",
+"t": "Brasil espera forte reação mundial a ataque dos EUA a Cuba para frear Trump",
+"l": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/28/brasil-espera-forte-reacao-mundial-a-ataque-dos-eua-a-cuba-para-frear-trump.ghtml"
 }
 ]
 },
