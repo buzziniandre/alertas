@@ -1,10 +1,10 @@
 {
  "periodo": [
-  "26/12 00:00",
-  "27/12 00:00"
+  "27/12 00:00",
+  "28/12 00:00"
  ],
  "ciclos": {
-  "total": 645,
+  "total": 646,
   "falhos": 0,
   "maior_intervalo_sem_ciclo_bom_min": 3,
   "duracao_media_s": 14
@@ -13,198 +13,190 @@
   {
    "tipo": "fonte",
    "fonte": "Valor (impresso)",
-   "n": 645,
+   "n": 646,
    "de": "00:00",
-   "ate": "23:58",
-   "exemplo": "https://valor.globo.com/impresso/20261226/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261226/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+   "ate": "23:59",
+   "exemplo": "https://valor.globo.com/impresso/20261227/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261227/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   {
    "tipo": "fonte_vazia",
    "fonte": "Valor (impresso)",
-   "n": 645,
+   "n": 646,
    "de": "00:00",
-   "ate": "23:58",
+   "ate": "23:59",
    "exemplo": "https://valor.globo.com/impresso/{data}/"
   },
   {
    "tipo": "fonte",
    "fonte": "Veja",
-   "n": 25,
-   "de": "07:00",
-   "ate": "21:38",
+   "n": 15,
+   "de": "08:02",
+   "ate": "21:35",
    "exemplo": "https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+  },
+  {
+   "tipo": "telegram",
+   "fonte": "getUpdates",
+   "n": 11,
+   "de": "22:14",
+   "ate": "22:14",
+   "exemplo": "Bad Gateway"
   },
   {
    "tipo": "fonte",
    "fonte": "UOL",
-   "n": 11,
-   "de": "00:12",
-   "ate": "20:27",
+   "n": 7,
+   "de": "00:14",
+   "ate": "16:28",
    "exemplo": "https://rss.uol.com.br/feed/noticias.xml: The read operation timed out"
   },
   {
    "tipo": "gemini",
    "fonte": "gemini-flash-lite-latest",
-   "n": 11,
-   "de": "02:11",
-   "ate": "23:27",
+   "n": 5,
+   "de": "09:02",
+   "ate": "21:55",
    "exemplo": "HTTP 503"
-  },
-  {
-   "tipo": "telegram",
-   "fonte": "getUpdates",
-   "n": 6,
-   "de": "22:13",
-   "ate": "22:13",
-   "exemplo": "Bad Gateway"
   },
   {
    "tipo": "fonte_vazia",
    "fonte": "UOL",
    "n": 4,
-   "de": "03:56",
-   "ate": "21:49",
+   "de": "00:56",
+   "ate": "21:13",
    "exemplo": "https://rss.uol.com.br/feed/noticias.xml"
   },
   {
    "tipo": "fonte",
-   "fonte": "CBN",
-   "n": 2,
-   "de": "14:11",
-   "ate": "14:13",
-   "exemplo": "https://cbn.globo.com/rss/cbn: Server error '504 Gateway Timeout' for url 'https://cbn.globo.com/rss/cbn'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/504"
+   "fonte": "Metrópoles",
+   "n": 1,
+   "de": "23:15",
+   "ate": "23:15",
+   "exemplo": "https://www.metropoles.com/: Exceeded maximum allowed redirects."
   },
   {
    "tipo": "fonte",
-   "fonte": "Valor",
-   "n": 2,
-   "de": "14:13",
-   "ate": "21:04",
-   "exemplo": "https://valor.globo.com/rss/valor/opiniao/: Client error '400 Bad Request' for url 'https://valor.globo.com/rss/valor/opiniao/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+   "fonte": "Poder360",
+   "n": 1,
+   "de": "19:17",
+   "ate": "19:17",
+   "exemplo": "https://www.poder360.com.br/feed/: The read operation timed out"
   },
   {
-   "tipo": "gemini",
-   "fonte": "gemini-3.5-flash-lite",
+   "tipo": "fonte_vazia",
+   "fonte": "Metrópoles",
    "n": 1,
-   "de": "19:28",
-   "ate": "19:28",
-   "exemplo": "HTTP 503"
-  },
-  {
-   "tipo": "github",
-   "fonte": "dados.json",
-   "n": 1,
-   "de": "19:49",
-   "ate": "19:49",
-   "exemplo": "Client error '422 Unprocessable Entity' for url 'https://api.github.com/repos/buzziniandre/alertas/git/commits'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422"
+   "de": "23:15",
+   "ate": "23:15",
+   "exemplo": "https://www.metropoles.com/"
   }
  ],
  "fontes_sem_noticia": [
   "Valor (impresso)"
  ],
  "lidos_por_fonte": {
-  "CBN": 17,
-  "CNN Brasil": 114,
-  "Estadão": 18,
-  "Folha": 127,
-  "G1": 12,
-  "Metrópoles": 239,
-  "O Globo": 144,
+  "CBN": 14,
+  "CNN Brasil": 97,
+  "Estadão": 16,
+  "Folha": 116,
+  "G1": 11,
+  "Metrópoles": 242,
+  "O Globo": 153,
   "PlatôBR": 2,
-  "Poder360": 57,
-  "SBT News": 48,
-  "UOL": 317,
-  "Valor": 36,
-  "Veja": 37
+  "Poder360": 68,
+  "SBT News": 29,
+  "UOL": 221,
+  "Valor": 46,
+  "Veja": 29
  },
  "gemini": {
-  "chamadas": 399,
-  "tokens_in": 2906594,
-  "tokens_out": 85848
+  "chamadas": 417,
+  "tokens_in": 3266948,
+  "tokens_out": 76380
  },
  "alertas": {
-  "total": 41,
-  "fatos_repetidos_sem_aviso": 39
+  "total": 16,
+  "fatos_repetidos_sem_aviso": 1
  },
  "atraso_alerta_min": {
-  "mediana": 2.411152923107147,
-  "p90": 8.908837532997131,
-  "max": 41.43142726421356,
+  "mediana": 5.5825501481692,
+  "p90": 9.18700486421585,
+  "max": 9.202883541584015,
   "mais_lentos": [
    {
-    "min": 41,
+    "min": 9,
+    "fonte": "Valor",
+    "titulo": "PEC do ajuste fiscal é maior avanço no marco das PPPs nos últimos 20 anos, afirma Rogério Ceron"
+   },
+   {
+    "min": 9,
     "fonte": "O Globo",
-    "titulo": "O governo Lula e as subvenções aos combustíveis"
+    "titulo": "Indefinição entre Podemos e PCdoB é último entrave para conclusão da montagem de Ministério no Lula 4"
    },
    {
-    "min": 31,
-    "fonte": "Estadão",
-    "titulo": "Lula vai criar assessoria para assuntos econômicos no Planalto e quer Guilherme Mello no posto"
-   },
-   {
-    "min": 17,
-    "fonte": "Estadão",
-    "titulo": "Alckmin sinaliza que Coaf deve ficar na Fazenda ou no BC, e não na Segurança Pública"
+    "min": 8,
+    "fonte": "O Globo",
+    "titulo": "Apoio no Congresso e possibilidade de isolar Tarcísio fez Lula ceder a nome do Republicanos rejeitado no PT"
    }
   ]
  },
  "atraso_coleta_min": {
   "CBN": {
-   "mediana": 5.8,
-   "p90": 22.2,
-   "n": 17
+   "mediana": 12.4,
+   "p90": 22.3,
+   "n": 14
   },
   "Estadão": {
-   "mediana": 15.9,
-   "p90": 30.6,
-   "n": 18
+   "mediana": 16.8,
+   "p90": 22.1,
+   "n": 16
   },
   "Folha": {
-   "mediana": 4.5,
-   "p90": 6.2,
-   "n": 127
+   "mediana": 4.6,
+   "p90": 6.0,
+   "n": 116
   },
   "G1": {
-   "mediana": 4.0,
+   "mediana": 3.9,
    "p90": 5.4,
-   "n": 12
+   "n": 10
   },
   "O Globo": {
-   "mediana": 7.5,
-   "p90": 12.1,
-   "n": 144
+   "mediana": 9.0,
+   "p90": 13.2,
+   "n": 153
   },
   "PlatôBR": {
-   "mediana": 2.2,
-   "p90": 2.2,
+   "mediana": 1.2,
+   "p90": 1.2,
    "n": 2
   },
   "Poder360": {
-   "mediana": 1.7,
-   "p90": 2.5,
-   "n": 57
+   "mediana": 1.5,
+   "p90": 2.4,
+   "n": 68
   },
   "SBT News": {
    "mediana": 2.9,
-   "p90": 4.1,
-   "n": 48
+   "p90": 4.7,
+   "n": 29
   },
   "UOL": {
-   "mediana": 4.6,
-   "p90": 11.0,
-   "n": 317
+   "mediana": 5.5,
+   "p90": 11.8,
+   "n": 221
   },
   "Valor": {
-   "mediana": 5.7,
-   "p90": 7.7,
-   "n": 36
+   "mediana": 6.5,
+   "p90": 9.1,
+   "n": 46
   },
   "Veja": {
-   "mediana": 2.0,
-   "p90": 2.8,
-   "n": 37
+   "mediana": 1.9,
+   "p90": 3.0,
+   "n": 29
   }
  },
- "gerado": "2026-12-27 06:46",
- "texto": "Robô de notícias — saúde de 26/12 00:00 a 27/12 00:00\n\nCiclos: 645 (0 com problema); maior intervalo sem ciclo bom: 3 min; duração média 14 s.\nGemini: 399 chamadas, 2,906,594 tokens de entrada, 85,848 de saída.\nAlertas: 41; fatos repetidos por outros veículos (sem notificação): 39.\n\nERROS E FALHAS\n- fonte não respondeu — Valor (impresso): 645x (00:00–23:58). Ex.: https://valor.globo.com/impresso/20261226/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261226/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n- fonte respondeu sem notícias — Valor (impresso): 645x (00:00–23:58). Ex.: https://valor.globo.com/impresso/{data}/\n- fonte não respondeu — Veja: 25x (07:00–21:38). Ex.: https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- fonte não respondeu — UOL: 11x (00:12–20:27). Ex.: https://rss.uol.com.br/feed/noticias.xml: The read operation timed out\n- Gemini recusou — gemini-flash-lite-latest: 11x (02:11–23:27). Ex.: HTTP 503\n- Telegram — getUpdates: 6x (22:13–22:13). Ex.: Bad Gateway\n- fonte respondeu sem notícias — UOL: 4x (03:56–21:49). Ex.: https://rss.uol.com.br/feed/noticias.xml\n- fonte não respondeu — CBN: 2x (14:11–14:13). Ex.: https://cbn.globo.com/rss/cbn: Server error '504 Gateway Timeout' for url 'https://cbn.globo.com/rss/cbn'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/504\n- fonte não respondeu — Valor: 2x (14:13–21:04). Ex.: https://valor.globo.com/rss/valor/opiniao/: Client error '400 Bad Request' for url 'https://valor.globo.com/rss/valor/opiniao/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400\n- Gemini recusou — gemini-3.5-flash-lite: 1x (19:28–19:28). Ex.: HTTP 503\n- gravação no GitHub — dados.json: 1x (19:49–19:49). Ex.: Client error '422 Unprocessable Entity' for url 'https://api.github.com/repos/buzziniandre/alertas/git/commits'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422\n- Fontes sem nenhuma notícia no período: Valor (impresso)\n\nATRASO (minutos)\nDo horário de publicação ao alerta: mediana 2, 90% até 9, máximo 41.\n  · 41 min — O Globo: O governo Lula e as subvenções aos combustíveis\n  · 31 min — Estadão: Lula vai criar assessoria para assuntos econômicos no Planalto e quer Guilherme Mello no posto\n  · 17 min — Estadão: Alckmin sinaliza que Coaf deve ficar na Fazenda ou no BC, e não na Segurança Pública\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 5.8 / 22.2 (n=17)\n  · Estadão: 15.9 / 30.6 (n=18)\n  · Folha: 4.5 / 6.2 (n=127)\n  · G1: 4.0 / 5.4 (n=12)\n  · O Globo: 7.5 / 12.1 (n=144)\n  · PlatôBR: 2.2 / 2.2 (n=2)\n  · Poder360: 1.7 / 2.5 (n=57)\n  · SBT News: 2.9 / 4.1 (n=48)\n  · UOL: 4.6 / 11.0 (n=317)\n  · Valor: 5.7 / 7.7 (n=36)\n  · Veja: 2.0 / 2.8 (n=37)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
+ "gerado": "2026-12-28 06:47",
+ "texto": "Robô de notícias — saúde de 27/12 00:00 a 28/12 00:00\n\nCiclos: 646 (0 com problema); maior intervalo sem ciclo bom: 3 min; duração média 14 s.\nGemini: 417 chamadas, 3,266,948 tokens de entrada, 76,380 de saída.\nAlertas: 16; fatos repetidos por outros veículos (sem notificação): 1.\n\nERROS E FALHAS\n- fonte não respondeu — Valor (impresso): 646x (00:00–23:59). Ex.: https://valor.globo.com/impresso/20261227/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261227/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n- fonte respondeu sem notícias — Valor (impresso): 646x (00:00–23:59). Ex.: https://valor.globo.com/impresso/{data}/\n- fonte não respondeu — Veja: 15x (08:02–21:35). Ex.: https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- Telegram — getUpdates: 11x (22:14–22:14). Ex.: Bad Gateway\n- fonte não respondeu — UOL: 7x (00:14–16:28). Ex.: https://rss.uol.com.br/feed/noticias.xml: The read operation timed out\n- Gemini recusou — gemini-flash-lite-latest: 5x (09:02–21:55). Ex.: HTTP 503\n- fonte respondeu sem notícias — UOL: 4x (00:56–21:13). Ex.: https://rss.uol.com.br/feed/noticias.xml\n- fonte não respondeu — Metrópoles: 1x (23:15–23:15). Ex.: https://www.metropoles.com/: Exceeded maximum allowed redirects.\n- fonte não respondeu — Poder360: 1x (19:17–19:17). Ex.: https://www.poder360.com.br/feed/: The read operation timed out\n- fonte respondeu sem notícias — Metrópoles: 1x (23:15–23:15). Ex.: https://www.metropoles.com/\n- Fontes sem nenhuma notícia no período: Valor (impresso)\n\nATRASO (minutos)\nDo horário de publicação ao alerta: mediana 6, 90% até 9, máximo 9.\n  · 9 min — Valor: PEC do ajuste fiscal é maior avanço no marco das PPPs nos últimos 20 anos, afirma Rogério Ceron\n  · 9 min — O Globo: Indefinição entre Podemos e PCdoB é último entrave para conclusão da montagem de Ministério no Lula 4\n  · 8 min — O Globo: Apoio no Congresso e possibilidade de isolar Tarcísio fez Lula ceder a nome do Republicanos rejeitado no PT\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 12.4 / 22.3 (n=14)\n  · Estadão: 16.8 / 22.1 (n=16)\n  · Folha: 4.6 / 6.0 (n=116)\n  · G1: 3.9 / 5.4 (n=10)\n  · O Globo: 9.0 / 13.2 (n=153)\n  · PlatôBR: 1.2 / 1.2 (n=2)\n  · Poder360: 1.5 / 2.4 (n=68)\n  · SBT News: 2.9 / 4.7 (n=29)\n  · UOL: 5.5 / 11.8 (n=221)\n  · Valor: 6.5 / 9.1 (n=46)\n  · Veja: 1.9 / 3.0 (n=29)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
 }
