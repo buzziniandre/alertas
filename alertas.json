@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 17:21",
+"atualizado": "28/12 17:24",
 "alertas": [
+{
+"id": 1994,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Governo dará início à retirada gradual da desoneração da gasolina",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/28/governo-dara-inicio-a-retirada-gradual-da-desoneracao-da-gasolina.htm",
+"sub": "O governo dará início à retirada gradual da desoneração dos impostos federais que incidem sobre a gasolina, segundo apurou a coluna com fontes do governo.",
+"hora": "28/12 17:20",
+"p": 1798489242,
+"outros": []
+},
 {
 "id": 1937,
 "nota": 7,
@@ -707,6 +718,11 @@
 "f": "O Globo",
 "t": "'Duas realidades em Havana': Ao GLOBO, repórter descreve cenário nas ruas de Cuba após ataque americano; veja vídeo",
 "l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/veja-video-reporter-em-havana-relata-ao-globo-rotina-tranquila-da-populacao-apos-ataque-dos-eua-enquanto-governo-eleva-tom.ghtml"
+},
+{
+"f": "Folha",
+"t": "Militares inspecionam área atingida por ataque dos EUA em Havana; veja vídeo",
+"l": "https://www1.folha.uol.com.br/mundo/2026/12/militares-inspecionam-area-atingida-por-ataque-dos-eua-em-havana-veja-video.shtml"
 }
 ]
 },
