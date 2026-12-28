@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 14:20",
+"atualizado": "28/12 14:25",
 "alertas": [
+{
+"id": 1965,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Conversas com o regime cubano têm sido \"bastante respeitosas\", diz Trump",
+"link": "https://www.cnnbrasil.com.br/internacional/conversas-com-o-regime-cubano-tem-sido-bastante-respeitosas-diz-trump/",
+"sub": "Donald Trump afirma que conversas com o regime cubano são respeitosas, alimentando especulações sobre desdobramentos geopolíticos e impactos no câmbio",
+"hora": "28/12 14:25",
+"p": 1798478706,
+"outros": []
+},
 {
 "id": 1964,
 "nota": 7,
@@ -59,6 +70,11 @@
 "f": "Metrópoles",
 "t": "Motta critica ataques dos EUA contra Cuba: \"Condenáveis e injustificáveis\"",
 "l": "https://www.metropoles.com/brasil/motta-critica-ataques-dos-eua-contra-cuba-condenaveis-e-injustificaveis"
+},
+{
+"f": "Folha",
+"t": "Presidente da Câmara condena ataque dos EUA a Cuba",
+"l": "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/presidente-da-camara-condena-ataque-dos-eua-a-cuba.shtml"
 }
 ]
 },
