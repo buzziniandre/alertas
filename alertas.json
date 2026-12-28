@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 16:32",
+"atualizado": "28/12 16:37",
 "alertas": [
 {
 "id": 1987,
@@ -21,6 +21,39 @@
 "sub": "Ex-presidente do Banco Central afirma que a credibilidade da nova equipe econômica de Lula pode ajudar a reduzir os juros de longo prazo",
 "hora": "28/12 16:30",
 "p": 1798486242,
+"outros": []
+},
+{
+"id": 1990,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula prepara carta aberta sobre ataques dos EUA a Cuba ao Conselho de Segurança da ONU, diz Amorim",
+"link": "https://mais.uol.com.br/v/17435606",
+"sub": "presidente Lula (PT) prepara uma carta aberta para tratar sobre os ataques dos EUA contra Cuba com os membros do Conselho de Segurança da Organização das Nações Unidas, afirmou o assessor especial d...",
+"hora": "28/12 16:28",
+"p": 1798486132,
+"outros": []
+},
+{
+"id": 1989,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Número 2 do Planejamento é cotado para nova assessoria econômica do Planalto, diz fonte",
+"link": "https://valor.globo.com/politica/noticia/2026/12/28/nmero-2-do-planejamento-cotado-para-nova-assessoria-econmica-do-planalto-diz-fonte.ghtml",
+"sub": "Atual número dois do Ministério do Planejamento, Guilherme Mello pode ocupar a assessoria especial para temas econômicos que o presidente Luiz Inácio Lula da Silva avalia criar no Palácio do Planalto. A informação foi antecipada pelo jornal O Estado de S. Paulo e confirmada pelo Valor. O Valor també",
+"hora": "28/12 16:28",
+"p": 1798486121,
+"outros": []
+},
+{
+"id": 1988,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Ministérios propõem ‘ciclo’ a subsídios federais que inclui metas e análise de resultados",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/28/ministerios-propoem-ciclo-a-subsidios-federais-que-inclui-metas-e-analise-de-resultados.ghtml",
+"sub": "Um grupo de trabalho formado pelos ministérios da Fazenda e do Planejamento e Orçamento divulgou nesta segunda feira (28) o relatório final com regras para organizar benefícios tributários federais no Brasil. O relatório propõe submeter os subsídios federais a um ciclo de três etapas, sendo uma dela",
+"hora": "28/12 16:28",
+"p": 1798486091,
 "outros": []
 },
 {
@@ -486,6 +519,16 @@
 "f": "Folha",
 "t": "Apoiadores de Cuba queimam bandeira dos EUA em frente à embaixada americana em Brasília",
 "l": "https://www1.folha.uol.com.br/mundo/2026/12/apoiadores-de-cuba-queimam-bandeira-dos-eua-em-frente-a-embaixada-americana-em-brasilia.shtml"
+},
+{
+"f": "UOL",
+"t": "Ataque dos EUA contra Cuba provoca protestos no mundo e sentimentos divididos na diáspora",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/ataque-dos-eua-contra-cuba-provoca-protestos-no-mundo-e-sentimentos-divididos-na-diaspora.htm"
+},
+{
+"f": "Poder360",
+"t": "Centrais sindicais do Brasil fazem carta de apoio a Cuba",
+"l": "https://www.poder360.com.br/poder-brasil/centrais-sindicais-do-brasil-fazem-carta-de-apoio-a-cuba/"
 }
 ]
 },
