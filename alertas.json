@@ -1,6 +1,28 @@
 {
-"atualizado": "28/12 15:49",
+"atualizado": "28/12 15:51",
 "alertas": [
+{
+"id": 1980,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula tratou sobre brasileiros que vivem em Cuba em conversa com embaixador",
+"link": "https://www.metropoles.com/mundo/lula-tratou-sobre-brasileiros-que-vivem-em-cuba-em-conversa-com-embaixador",
+"sub": "Conversa do presidente sobre brasileiros em Cuba em meio à crise diplomática",
+"hora": "28/12 15:51",
+"p": 1798483910,
+"outros": []
+},
+{
+"id": 1979,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Tesouro piora projeção e vê dívida pública em alta até 2031, com pico de 92,1% do PIB",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/28/tesouro-piora-projecao-e-ve-divida-publica-em-alta-ate-2031-com-pico-de-921percent-do-pib.ghtml",
+"sub": "O Tesouro Nacional piorou a projeção para a dívida pública e agora prevê que o endividamento do país vai crescer até 2031, quando chegará a 92,1% do Produto Interno Bruto (PIB). No relatório anterior, de junho, o pico viria dois anos antes, em 2029, e seria menor, de 87,9% do PIB. Os números estão n",
+"hora": "28/12 15:45",
+"p": 1798483510,
+"outros": []
+},
 {
 "id": 1978,
 "nota": 7,
