@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 15:22",
+"atualizado": "28/12 15:35",
 "alertas": [
+{
+"id": 1977,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "EUA atacam Cuba enquanto avançam na tomada de controle da economia da ilha",
+"link": "https://oglobo.globo.com/mundo/noticia/2026/12/28/eua-atacam-cuba-enquanto-avancam-na-tomada-de-controle-da-economia-da-ilha.ghtml",
+"sub": "Antes do ataque americano a Cuba nesta segunda-feira, a campanha de pressão do governo do presidente americano, Donald Trump, para forçar o governo cubano a se submeter já vinha surtindo efeito. Ao mesmo tempo em que autoridades americanas defendiam publicamente uma mudança de regime e ameaçavam rec",
+"hora": "28/12 15:31",
+"p": 1798482701,
+"outros": []
+},
 {
 "id": 1976,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "secretário-geral da ONU, Antonio Guterres, condenou nesta segunda-feira (28) os ataques militares dos Estados Unidos contra Cuba, classificou-os como uma \"violação do direito internacional\" e pediu ...",
 "hora": "28/12 15:18",
 "p": 1798481910,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Díaz-Canel afirma que o governo dos Estados Unidos busca \"exterminar\" Cuba",
+"l": "https://www.cnnbrasil.com.br/internacional/diaz-canel-afirma-que-o-governo-dos-estados-unidos-busca-exterminar-cuba/"
+}
+]
 },
 {
 "id": 1975,
@@ -217,6 +234,11 @@
 "f": "SBT News",
 "t": "Hugo Motta diz que ataque dos EUA a Cuba é injustificado",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/hugo-motta-diz-que-ataque-dos-eua-a-cuba-e-injustificado"
+},
+{
+"f": "Valor",
+"t": "Ataque dos EUA a Cuba é injustificado e condenável, afirma Hugo Motta",
+"l": "https://valor.globo.com/politica/noticia/2026/12/28/ataque-dos-eua-a-cuba-injustificado-e-condenvel-afirma-hugo-motta.ghtml"
 }
 ]
 },
@@ -313,6 +335,11 @@
 "f": "UOL",
 "t": "Trump defende ataques a Cuba e chama regime de 'ditadura totalitária hostil e agressiva'",
 "l": "https://mais.uol.com.br/v/17435566"
+},
+{
+"f": "Metrópoles",
+"t": "Moradores de Havana vivem clima de incerteza após os EUA atacarem Cuba",
+"l": "https://www.metropoles.com/mundo/moradores-de-havana-vivem-clima-de-incerteza-apos-os-eua-atacarem-cuba"
 }
 ]
 },
@@ -816,6 +843,11 @@
 "f": "UOL",
 "t": "Cuba rompe relações com os EUA e ordena saída de diplomatas após ataque com mísseis em Havana",
 "l": "https://mais.uol.com.br/v/17435558"
+},
+{
+"f": "UOL",
+"t": "Cuba rompe relações diplomáticas com os EUA após ataques militares e pede ação da ONU",
+"l": "https://tnonline.uol.com.br/noticias/cotidiano/cuba-rompe-relacoes-diplomaticas-com-os-eua-apos-ataques-militares-e-pede-acao-da-onu-1185466"
 }
 ]
 },
