@@ -1,6 +1,28 @@
 {
-"atualizado": "28/12 16:37",
+"atualizado": "28/12 16:41",
 "alertas": [
+{
+"id": 1992,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "A trava fiscal que pode impedir a renovação de benefícios fiscais em 2027",
+"link": "https://veja.abril.com.br/economia/a-trava-fiscal-que-pode-impedir-a-renovacao-de-beneficios-fiscais-em-2027/",
+"sub": "Déficit nas contas públicas aciona dispositivo do arcabouço fiscal que restringe a concessão e a prorrogação de incentivos tributários federais",
+"hora": "28/12 16:40",
+"p": 1798486820,
+"outros": []
+},
+{
+"id": 1991,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Governo Lula deve apoiar pedido de Cuba para que Conselho da ONU discuta ataques dos EUA",
+"link": "https://www1.folha.uol.com.br/mundo/2026/12/governo-lula-deve-apoiar-pedido-de-cuba-para-que-conselho-da-onu-discuta-ataques-dos-eua.shtml",
+"sub": "O governo do presidente Luiz Inácio Lula da Silva (PT) pretende apoiar formalmente um pedido feito por Cuba para que os ataques contra a ilha realizados pelos Estados Unidos sejam discutidos numa reunião de emergência do Conselho de Segurança da ONU . Leia mais (12/28/2026 - 16h39)",
+"hora": "28/12 16:39",
+"p": 1798486740,
+"outros": []
+},
 {
 "id": 1987,
 "nota": 7,
@@ -199,6 +221,16 @@
 "f": "Metrópoles",
 "t": "Presidente de Cuba diz que ações dos EUA querem o \"extermínio\" da ilha",
 "l": "https://www.metropoles.com/mundo/presidente-de-cuba-diz-que-acoes-dos-eua-querem-o-exterminio-da-ilha"
+},
+{
+"f": "Metrópoles",
+"t": "Presidente de Cuba diz que ações dos EUA buscam o \"extermínio\" da ilha",
+"l": "https://www.metropoles.com/mundo/presidente-de-cuba-diz-que-acoes-dos-eua-buscam-o-exterminio-da-ilha"
+},
+{
+"f": "CNN Brasil",
+"t": "Líderes cubanos “vão lutar e morrer em Cuba se necessário”, diz chanceler",
+"l": "https://www.cnnbrasil.com.br/internacional/lideres-cubanos-vao-lutar-e-morrer-em-cuba-se-necessario-diz-chanceler/"
 }
 ]
 },
