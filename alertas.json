@@ -1,6 +1,28 @@
 {
-"atualizado": "28/12 19:32",
+"atualizado": "28/12 19:34",
 "alertas": [
+{
+"id": 2009,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "China e Rússia solicitam reunião de emergência em Conselho de Segurança da ONU após ataque dos EUA a Cuba",
+"link": "https://cbn.globo.com/mundo/noticia/2026/12/28/china-e-russia-solicitam-reuniao-de-emergencia-em-conselho-de-seguranca-da-onu-apos-ataque-dos-eua-a-cuba.ghtml",
+"sub": "Manchete atualizada (antes: “ONU convoca reunião de emergência após ataque dos EUA a Cuba”). Rússia e China solicitaram uma reunião de emergência do Conselho de Segurança da ONU para discutir a situação em Cuba após os ataques dos Estados Unidos à ilha nesta segunda-feira. Segundo o porta-voz da mis",
+"hora": "28/12 19:34",
+"p": 1798497292,
+"outros": []
+},
+{
+"id": 2008,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Brasil pede para participar de reunião de emergência na ONU sobre Cuba",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/brasil-pede-para-participar-de-reuniao-de-emergencia-na-onu-sobre-cuba.ghtm",
+"sub": "O Ministério das Relações Exteriores pediu para que o Brasil participe da reunião do Conselho de Segurança da ONU sobre os ataques dos Estados Unidos contra Cuba ordenados pelo presidente Donald Trump.",
+"hora": "28/12 19:32",
+"p": 1798497141,
+"outros": []
+},
 {
 "id": 2007,
 "nota": 8,
@@ -238,11 +260,6 @@
 "f": "Metrópoles",
 "t": "Conselho de Segurança da ONU fará reunião de emergência sobre Cuba",
 "l": "https://www.metropoles.com/mundo/conselho-de-seguranca-da-onu-fara-reuniao-de-emergencia-sobre-cuba"
-},
-{
-"f": "CBN",
-"t": "ONU convoca reunião de emergência após ataque dos EUA a Cuba",
-"l": "https://cbn.globo.com/mundo/noticia/2026/12/28/china-e-russia-solicitam-reuniao-de-emergencia-em-conselho-de-seguranca-da-onu-apos-ataque-dos-eua-a-cuba.ghtml"
 }
 ]
 },
