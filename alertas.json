@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 11:53",
+"atualizado": "28/12 12:00",
 "alertas": [
 {
 "id": 1939,
@@ -10,7 +10,33 @@
 "sub": "WASHINGTON, 28 ?Dez (Reuters) - ?O presidente ?dos ?Estados ?Unidos, ?Donald ?Trump, disse ?à NBC News ?nesta ?segunda-feira ?que ?pode haver ?mais? ataques dos EUA ?contra ?Cuba, afirmando: ?Vamos ?ver? ?em uma ?entrevista por ?telefone.",
 "hora": "28/12 11:47",
 "p": 1798469248,
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Trump ataca Cuba para mostrar que não está morto",
+"l": "https://www.estadao.com.br/politica/fabiano-lana/trump-ataca-cuba-para-mostrar-que-nao-esta-morto/"
+},
+{
+"f": "UOL",
+"t": "Itália trabalhará com parceiros do G7 para evitar novas ações militares após ataques dos EUA a Cuba",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/italia-trabalhara-com-parceiros-do-g7-para-evitar-novas-acoes-militares-apos-ataques-dos-eua-a-cuba.htm"
+},
+{
+"f": "UOL",
+"t": "Ataques de Trump a Cuba desafiam rejeição de eleitores",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/ataques-de-trump-a-cuba-desafiam-rejeicao-de-eleitores.htm"
+},
+{
+"f": "UOL",
+"t": "Trump tenta dizer ao mundo que não está fraco, mas quem faz isso é porque tem problemas | Trevisan",
+"l": "https://mais.uol.com.br/v/17435520"
+},
+{
+"f": "UOL",
+"t": "Trump diz que ataque a Cuba foi sucesso e acusa ilha de desenvolver armas",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/donald-trump-pronunciamento-cuba-ataque.ghtm"
+}
+]
 },
 {
 "id": 1938,
@@ -43,7 +69,18 @@
 "sub": "Chanceler Bruno Rodríguez promete 'prazo rigoroso' para missão americana deixar Havana na sequência de ação 'injustificada' contra instalação militar",
 "hora": "28/12 11:37",
 "p": 1798468678,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Ataques dos EUA a Cuba provocam condenações internacionais e apelos para evitar escalada militar",
+"l": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/28/ataques-dos-eua-a-cuba-provocam-condenacoes-internacionais-e-apelos-para-evitar-escalada-militar.htm"
+},
+{
+"f": "UOL",
+"t": "Canadá se declara \"profundamente preocupado\" com ataque dos EUA a Cuba",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/canada-se-declara-profundamente-preocupado-com-ataque-dos-eua-a-cuba.htm"
+}
+]
 },
 {
 "id": 1933,
@@ -1360,17 +1397,6 @@
 "sub": "O presidente Luiz Inácio Lula da Silva elogiou a deputada Benedita da Silva, de 84 anos, para liderar o novo Ministério da Pessoa Idosa e defendeu dar mais qualidade de vida e lazer para a terceira idade.",
 "hora": "26/12 11:58",
 "p": 1798297107,
-"outros": []
-},
-{
-"id": 1864,
-"nota": 8,
-"fonte": "Poder360",
-"titulo": "Lula guarda nomes de ministros para anunciar no Ano Novo",
-"link": "https://www.poder360.com.br/poder-governo/lula-guarda-nomes-de-ministros-para-anunciar-no-ano-novo/",
-"sub": "Presidente diz que já escolheu integrantes da equipe, mas quer reservar anúncios para o réveillon e começar 2027 com novidades",
-"hora": "26/12 11:56",
-"p": 1798297019,
 "outros": []
 }
 ]
