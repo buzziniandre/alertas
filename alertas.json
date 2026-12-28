@@ -1,6 +1,39 @@
 {
-"atualizado": "28/12 17:28",
+"atualizado": "28/12 17:42",
 "alertas": [
+{
+"id": 1998,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Conselho de Segurança da ONU fará reunião de emergência sobre Cuba nesta terça-feira",
+"link": "https://oglobo.globo.com/mundo/noticia/2026/12/28/china-e-russia-pedem-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-sobre-cuba-apos-ataque-ilegal-dos-eua.ghtml",
+"sub": "Manchete atualizada (antes: “China e Rússia pedem reunião de emergência do Conselho de Segurança da ONU sobre Cuba após 'ataque ilegal' dos EUA”). O Conselho de Segurança da Organização das Nações Unidas (ONU) fará uma reunião de emergência, nesta terça-feira, para discutir o ataque dos Estados Unid",
+"hora": "28/12 17:42",
+"p": 1798490522,
+"outros": []
+},
+{
+"id": 1997,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Trabuco precisará de mais ajuste fiscal para cumprir metas",
+"link": "https://www.poder360.com.br/poder-economia/trabuco-precisara-de-mais-ajuste-fiscal-para-cumprir-metas/",
+"sub": "Tesouro Nacional calcula esforço adicional médio de 1% do PIB ao ano até 2036; pacote já aprovado poderá reduzir a necessidade",
+"hora": "28/12 17:41",
+"p": 1798490460,
+"outros": []
+},
+{
+"id": 1996,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Conselho de Segurança da ONU fará reunião de emergência sobre Cuba na 3ª, diz missão russa",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/conselho-de-seguranca-da-onu-fara-reuniao-de-emergencia-sobre-cuba-na-3-diz-missao-russa.htm",
+"sub": "O Conselho de Segurança da ONU realizará na terça-feira (29), às 15h GMT (12h de Brasília), uma sessão de emergência sobre os ataques dos Estados Unidos contra Cuba ordenados pelo presidente Donald Trump, informou a missão russa na ONU.",
+"hora": "28/12 17:33",
+"p": 1798490029,
+"outros": []
+},
 {
 "id": 1995,
 "nota": 7,
@@ -10,17 +43,6 @@
 "sub": "Lula pretende enviar carta à ONU sobre crise com Cuba, elevando tensão diplomática externa.",
 "hora": "28/12 17:26",
 "p": 1798489582,
-"outros": []
-},
-{
-"id": 1996,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "China e Rússia pedem reunião de emergência do Conselho de Segurança da ONU sobre Cuba após 'ataque ilegal' dos EUA",
-"link": "https://oglobo.globo.com/mundo/noticia/2026/12/28/china-e-russia-pedem-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-sobre-cuba-apos-ataque-ilegal-dos-eua.ghtml",
-"sub": "China e Rússia solicitaram, nesta segunda-feira, uma reunião de emergência do Conselho de Segurança da Organização das Nações Unidas (ONU) para tratar do “ataque ilegal perpetrado pelos Estados Unidos contra Cuba”, informou o porta-voz da missão russa junto às Nações Unidas, Evgueni Ouspenski. Trump",
-"hora": "28/12 17:23",
-"p": 1798489400,
 "outros": []
 },
 {
@@ -78,6 +100,11 @@
 "f": "UOL",
 "t": "Dólar sobe com cautela após ataques dos EUA a Cuba; Bolsa reduz queda",
 "l": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/28/dolar-bolsa-ibovespa-fechamento-mercado-28-dezembro-2026.ghtm"
+},
+{
+"f": "Valor",
+"t": "Juros futuros melhoram após estresse geopolítico e fecham perto dos ajustes",
+"l": "https://valor.globo.com/financas/noticia/2026/12/28/juros-futuros-melhoram-apos-estresse-geopolitico-e-fecham-perto-dos-ajustes.ghtml"
 }
 ]
 },
@@ -2203,28 +2230,6 @@
 "hora": "26/12 18:48",
 "p": 1798321691,
 "outros": []
-},
-{
-"id": 1886,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Alckmin diz que não há decisão sobre transferir Coaf e que órgão costuma ficar na Fazenda ou no BC",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/alckmin-diz-que-nao-ha-decisao-sobre-transferir-coaf-e-que-orgao-costuma-ficar-na-fazenda-ou-no-bc.shtml",
-"sub": "O vice-presidente da República, Geraldo Alckmin ( PSB ), disse neste sábado (26) que ainda não há decisão sobre transferir o Coaf (Conselho de Controle de Atividades Financeiras) para o Ministério da Segurança Pública, pasta que ele irá comandar a partir de 2027. Leia mais (12/26/2026 - 17h37)",
-"hora": "26/12 17:37",
-"p": 1798317420,
-"outros": [
-{
-"f": "Valor",
-"t": "Alckmin diz que não há decisão sobre transferir Coaf e que órgão costuma ficar na Fazenda ou no BC",
-"l": "https://valor.globo.com/politica/noticia/2026/12/26/alckmin-diz-que-no-h-deciso-sobre-transferir-coaf-e-que-rgo-costuma-ficar-na-fazenda-ou-no-bc.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Flávio ataca plano de Lula para o Coaf, órgão pivô das \"rachadinhas\"",
-"l": "https://www.metropoles.com/colunas/grande-angular/flavio-ataca-plano-de-lula-para-o-coaf-orgao-pivo-das-rachadinhas"
-}
-]
 }
 ]
 }
