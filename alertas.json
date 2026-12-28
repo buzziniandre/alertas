@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 13:39",
+"atualizado": "28/12 13:42",
 "alertas": [
+{
+"id": 1957,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Ataque dos EUA a Cuba: governistas veem afronta ao direito internacional, e bolsonaristas defendem ação e criticam política externa de Lula",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/28/ataque-dos-eua-a-cuba-governistas-veem-afronta-ao-direito-internacional-e-bolsonaristas-defendem-acao-e-criticam-politica-externa-de-lula.ghtml",
+"sub": "O ataque militar dos Estados Unidos a Cuba, anunciado nesta segunda-feira pelo presidente Donald Trump, colocou em lados opostos aliados do presidente Luiz Inácio Lula da Silva (PT) e do ex-presidente Jair Bolsonaro. Enquanto governistas denunciaram uma violação do direito internacional e alertaram",
+"hora": "28/12 13:37",
+"p": 1798475832,
+"outros": []
+},
 {
 "id": 1956,
 "nota": 7,
@@ -284,6 +295,16 @@
 "f": "UOL",
 "t": "Von der Leyen e Costa, da UE, pedem redução da tensão em Cuba",
 "l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/von-der-leyen-e-costa-da-ue-pedem-reducao-da-tensao-em-cuba.htm"
+},
+{
+"f": "UOL",
+"t": "Cuba pede reunião de emergência do Conselho de Segurança após ataques dos EUA",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/cuba-pede-reuniao-de-emergencia-do-conselho-de-seguranca-apos-ataques-dos-eua.htm"
+},
+{
+"f": "UOL",
+"t": "Sheinbaum cita ataque dos EUA a Cuba e diz que ONU perdeu autoridade sobre a paz",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/sheinbaum-diz-que-onu-perdeu-autoridade-e-descarta-nome-para-chefia.ghtm"
 }
 ]
 },
