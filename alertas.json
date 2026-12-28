@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 11:48",
+"atualizado": "28/12 11:51",
 "alertas": [
+{
+"id": 1939,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Trump diz que \"pode haver mais\" ataques dos EUA contra Cuba, afirma NBC News",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/trump-diz-que-pode-haver-mais-ataques-dos-eua-contra-cuba-afirma-nbc-news.htm",
+"sub": "WASHINGTON, 28 ?Dez (Reuters) - ?O presidente ?dos ?Estados ?Unidos, ?Donald ?Trump, disse ?à NBC News ?nesta ?segunda-feira ?que ?pode haver ?mais? ataques dos EUA ?contra ?Cuba, afirmando: ?Vamos ?ver? ?em uma ?entrevista por ?telefone.",
+"hora": "28/12 11:47",
+"p": 1798469248,
+"outros": []
+},
 {
 "id": 1938,
 "nota": 7,
