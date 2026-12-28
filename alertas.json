@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 19:54",
+"atualizado": "28/12 19:57",
 "alertas": [
+{
+"id": 2012,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Conselho de Segurança debate na 3ª feira ofensiva dos EUA em Cuba",
+"link": "https://www.poder360.com.br/poder-internacional/conselho-de-seguranca-debate-na-3a-feira-ofensiva-dos-eua-em-cuba/",
+"sub": "China e Rússia solicitaram sessão de emergência, marcada para as 12h de Brasília (10h em Nova York)",
+"hora": "28/12 19:56",
+"p": 1798498561,
+"outros": []
+},
 {
 "id": 2011,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) divulgou nesta segunda-feira (28) uma carta aos membros do Conselho de Segurança nas Nações Unidas após o ataque dos Estados Unidos contra Cuba. Veja a íntegra da carta: Carta Aberta do Presidente Lula aos países membros permanentes do Conselho de Seguranç",
 "hora": "28/12 19:48",
 "p": 1798498103,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Lula critica \"paralisia\" da ONU e cobra ação após ataque dos EUA a Cuba",
+"l": "https://www.metropoles.com/brasil/lula-critica-paralisia-da-onu-e-cobra-acao-apos-ataque-dos-eua-a-cuba"
+}
+]
 },
 {
 "id": 2010,
