@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 18:40",
+"atualizado": "28/12 18:49",
 "alertas": [
 {
 "id": 2006,
@@ -11,6 +11,11 @@
 "hora": "28/12 18:37",
 "p": 1798493827,
 "outros": [
+{
+"f": "CBN",
+"t": "'Tem uma lógica interna': colunista analisa impacto político nos EUA, sucessão de Trump após ataque contra Cuba",
+"l": "https://cbn.globo.com/mundo/entrevista/2026/12/28/tem-uma-logica-interna-colunista-analisa-impacto-politico-nos-eua-sucessao-de-trump-apos-ataque-contra-cuba.ghtml"
+},
 {
 "f": "Metrópoles",
 "t": "Governo Lula apoia pedido de Cuba à ONU para discutir ataques dos EUA",
@@ -115,6 +120,11 @@
 "f": "Metrópoles",
 "t": "Ibovespa e dólar fecham estáveis após ataque dos EUA a Cuba",
 "l": "https://www.metropoles.com/brasil/bolsa-e-dolar-se-recuperam-e-fecham-estaveis-em-dia-de-ataque-a-cuba"
+},
+{
+"f": "Veja",
+"t": "Dólar sobe e bolsa zera as perdas em dia de ataque dos EUA a Cuba",
+"l": "https://veja.abril.com.br/economia/dolar-sobe-e-bolsa-zera-as-perdas-em-dia-de-ataque-dos-eua-a-cuba/"
 }
 ]
 },
@@ -2353,17 +2363,6 @@
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) disse neste sábado (26) que os ministros indicados pelo centrão deixarão os cargos se seus partidos não votarem com o governo no Congresso.",
 "hora": "26/12 19:21",
 "p": 1798323690,
-"outros": []
-},
-{
-"id": 1887,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "As mudanças que vão redesenhar a segurança pública no Brasil a partir de 2027",
-"link": "https://veja.abril.com.br/politica/as-mudancas-que-vao-redesenhar-a-seguranca-publica-no-brasil-a-partir-de-2027/",
-"sub": "Com Alckmin à frente de novo ministério e Márcio Elias Rosa na Defesa, governo terá o desafio de integrar polícias, estados e União",
-"hora": "26/12 18:48",
-"p": 1798321691,
 "outros": []
 }
 ]
