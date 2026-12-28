@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 19:37",
+"atualizado": "28/12 19:54",
 "alertas": [
+{
+"id": 2011,
+"nota": 7,
+"fonte": "G1",
+"titulo": "'Quem paga pelas ações e omissões dos mais poderosos são civis inocentes', diz Lula em carta ao Conselho de Segurança da ONU",
+"link": "https://g1.globo.com/politica/noticia/2026/12/28/lula-carta-onu-ataques-eua-cuba.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) divulgou nesta segunda-feira (28) uma carta aos membros do Conselho de Segurança nas Nações Unidas após o ataque dos Estados Unidos contra Cuba. Veja a íntegra da carta: Carta Aberta do Presidente Lula aos países membros permanentes do Conselho de Seguranç",
+"hora": "28/12 19:48",
+"p": 1798498103,
+"outros": []
+},
 {
 "id": 2010,
 "nota": 7,
@@ -26,6 +37,11 @@
 "f": "CNN Brasil",
 "t": "Após ataques dos EUA, Brasil apoia pedido de Cuba por reunião de emergência do Conselho de Segurança da ONU",
 "l": "https://www.cnnbrasil.com.br/politica/apos-ataques-dos-eua-brasil-apoia-pedido-de-cuba-por-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu/"
+},
+{
+"f": "O Globo",
+"t": "Brasil apoia Cuba e pede para participar de reunião emergencial do Conselho de Segurança da ONU",
+"l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/brasil-apoia-cuba-e-pede-para-participar-de-reuniao-emergencial-do-conselho-de-seguranca-da-onu.ghtml"
 }
 ]
 },
@@ -266,6 +282,11 @@
 "f": "Metrópoles",
 "t": "Conselho de Segurança da ONU fará reunião de emergência sobre Cuba",
 "l": "https://www.metropoles.com/mundo/conselho-de-seguranca-da-onu-fara-reuniao-de-emergencia-sobre-cuba"
+},
+{
+"f": "Folha",
+"t": "Conselho de Segurança da ONU fará reunião de emergência nesta 3ª após ataque dos EUA a Cuba",
+"l": "https://www1.folha.uol.com.br/mundo/2026/12/conselho-de-seguranca-da-onu-fara-reuniao-de-emergencia-nesta-3a-apos-ataque-dos-eua-a-cuba.shtml"
 }
 ]
 },
@@ -534,6 +555,11 @@
 "f": "CNN Brasil",
 "t": "Tesouro piora projeções: Dívida pública brasileira pico de 92,1% do PIB e passará a cair apenas em 2031",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/tesouro-piora-projecoes-divida-publica-brasileira-pico-de-92-1-do-pib-e-passara-a-cair-apenas-em-2031/"
+},
+{
+"f": "CNN Brasil",
+"t": "Tesouro piora projeções: Dívida pública deve atingir pico de 92,1% do PIB e passará a cair após 2031",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/tesouro-piora-projecoes-divida-publica-deve-atingir-pico-de-921-do-pib-e-passara-a-cair-apos-2031/"
 }
 ]
 },
