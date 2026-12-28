@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 19:25",
+"atualizado": "28/12 19:32",
 "alertas": [
 {
 "id": 2007,
@@ -72,6 +72,11 @@
 "p": 1798492882,
 "outros": [
 {
+"f": "CBN",
+"t": "Embaixador de Cuba no Brasil critica ataque dos EUA e fala em 'tentativa de assassinato de uma nação'",
+"l": "https://cbn.globo.com/mundo/noticia/2026/12/28/embaixador-de-cuba-no-brasil-critica-ataque-dos-eua-e-diz-que-forcas-armadas-estao-em-prontidao.ghtml"
+},
+{
 "f": "Valor",
 "t": "Embaixador cubano chama pretexto dos EUA de 'calunioso' e nega que país tenha armas para atacar",
 "l": "https://valor.globo.com/mundo/noticia/2026/12/28/embaixador-cubano-chama-pretexto-dos-eua-de-calunioso-e-nega-que-pais-tenha-armas-para-atacar.ghtml"
@@ -80,6 +85,11 @@
 "f": "SBT News",
 "t": "Embaixador de Cuba chama ação dos EUA de violação injustificada",
 "l": "https://sbtnews.sbt.com.br/noticia/brasil/embaixador-de-cuba-chama-acao-dos-eua-de-violacao-injustificada"
+},
+{
+"f": "UOL",
+"t": "Quem será o próximo?, diz embaixador de Cuba no Brasil após ataque dos EUA",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/declaracao-embaixador-de-cuba-no-brasil.ghtm"
 }
 ]
 },
@@ -228,6 +238,11 @@
 "f": "Metrópoles",
 "t": "Conselho de Segurança da ONU fará reunião de emergência sobre Cuba",
 "l": "https://www.metropoles.com/mundo/conselho-de-seguranca-da-onu-fara-reuniao-de-emergencia-sobre-cuba"
+},
+{
+"f": "CBN",
+"t": "ONU convoca reunião de emergência após ataque dos EUA a Cuba",
+"l": "https://cbn.globo.com/mundo/noticia/2026/12/28/china-e-russia-solicitam-reuniao-de-emergencia-em-conselho-de-seguranca-da-onu-apos-ataque-dos-eua-a-cuba.ghtml"
 }
 ]
 },
@@ -265,6 +280,17 @@
 "outros": []
 },
 {
+"id": 1993,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Conselho de Segurança da ONU fará reunião de emergência sobre Cuba na 3ª feira (missão russa)",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/conselho-de-seguranca-da-onu-fara-reuniao-de-emergencia-sobre-cuba-na-3-feira-missao-russa.htm",
+"sub": "Conselho de Segurança da ONU fará reunião de emergência sobre Cuba na 3ª feira (missão russa)",
+"hora": "28/12 17:20",
+"p": 1798489243,
+"outros": []
+},
+{
 "id": 1994,
 "nota": 8,
 "fonte": "UOL",
@@ -274,23 +300,6 @@
 "hora": "28/12 17:20",
 "p": 1798489242,
 "outros": []
-},
-{
-"id": 1993,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "China e Rússia solicitam reunião de emergência em Conselho de Segurança da ONU após ataque dos EUA a Cuba",
-"link": "https://cbn.globo.com/mundo/noticia/2026/12/28/china-e-russia-solicitam-reuniao-de-emergencia-em-conselho-de-seguranca-da-onu-apos-ataque-dos-eua-a-cuba.ghtml",
-"sub": "Rússia e China solicitaram uma reunião de emergência do Conselho de Segurança da ONU para discutir a situação em Cuba após os ataques dos Estados Unidos à ilha nesta segunda-feira. Segundo o porta-voz da missão russa nas Nações Unidas, Evgeny Uspenskiy, Moscou e Pequim fizeram o pedido, nas palavras",
-"hora": "28/12 17:12",
-"p": 1798488746,
-"outros": [
-{
-"f": "UOL",
-"t": "Conselho de Segurança da ONU fará reunião de emergência sobre Cuba na 3ª feira (missão russa)",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/conselho-de-seguranca-da-onu-fara-reuniao-de-emergencia-sobre-cuba-na-3-feira-missao-russa.htm"
-}
-]
 },
 {
 "id": 1992,
@@ -643,7 +652,13 @@
 "sub": "Manchete atualizada (antes: “BC: inadimplência para PFs no crédito rural sobe a novo recorde da série”). A inadimplência do crédito rural para pessoas físicas com recursos direcionados subiu para 10,0% em novembro, ante 9,6% em outubro.",
 "hora": "28/12 15:06",
 "p": 1798481174,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Inadimplência rural dispara ao maior nível da história e chega a 10% em novembro",
+"l": "https://www.cnnbrasil.com.br/agro/inadimplencia-rural-dispara-ao-maior-nivel-da-historia-e-chega-a-10-em-novembro/"
+}
+]
 },
 {
 "id": 1972,
@@ -797,6 +812,11 @@
 "f": "UOL",
 "t": "Governos de direita boicotam declaração do Uruguai de apoio a Cuba na Celac, após ataque dos EUA",
 "l": "https://mais.uol.com.br/v/17435610"
+},
+{
+"f": "Folha",
+"t": "Milei e Espriella destoam de líderes da América Latina e apoiam ataque dos EUA a Cuba",
+"l": "https://www1.folha.uol.com.br/mundo/2026/12/milei-e-espriella-destoam-de-lideres-da-america-latina-e-apoiam-ataque-dos-eua-a-cuba.shtml"
 }
 ]
 },
