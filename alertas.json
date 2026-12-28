@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 15:40",
+"atualizado": "28/12 15:49",
 "alertas": [
 {
 "id": 1978,
@@ -21,7 +21,13 @@
 "sub": "Antes do ataque americano a Cuba nesta segunda-feira, a campanha de pressão do governo do presidente americano, Donald Trump, para forçar o governo cubano a se submeter já vinha surtindo efeito. Ao mesmo tempo em que autoridades americanas defendiam publicamente uma mudança de regime e ameaçavam rec",
 "hora": "28/12 15:31",
 "p": 1798482701,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Relação de Cuba com EUA é marcada por dependência e tentativas de aproximação",
+"l": "https://www1.folha.uol.com.br/mundo/2026/12/relacao-de-cuba-com-eua-e-marcada-por-dependencia-e-tentativas-de-aproximacao.shtml"
+}
+]
 },
 {
 "id": 1976,
@@ -1878,17 +1884,6 @@
 "sub": "A Prefeitura de São Paulo autorizou a circulação de ônibus municipais sem cobradores aos fins de semana como parte da adaptação do transporte público à nova escala de trabalho 5x2.",
 "hora": "26/12 15:59",
 "p": 1798311589,
-"outros": []
-},
-{
-"id": 1882,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Lula condiciona permanência de ministros a apoio de partidos no Congresso",
-"link": "https://www.metropoles.com/brasil/lula-condiciona-permanencia-de-ministros-a-apoio-de-partidos-no-congresso",
-"sub": "Presidente explicou a entrada de partidos do Centrão na Esplanada para aumentar sua base de apoio no Congresso a partir de 2027",
-"hora": "26/12 15:46",
-"p": 1798310765,
 "outros": []
 }
 ]
