@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 12:35",
+"atualizado": "28/12 12:44",
 "alertas": [
 {
 "id": 1949,
@@ -10,7 +10,18 @@
 "sub": "Detalhes técnicos do ataque militar dos EUA a Cuba elevam o prêmio de risco global.",
 "hora": "28/12 12:35",
 "p": 1798472134,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "General dos EUA diz que não houve disparos contra aeronaves e navios norte-americanos durante operação em Cuba",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/general-dos-eua-diz-que-nao-houve-disparos-contra-aeronaves-e-navios-norte-americanos-durante-operacao-em-cuba.htm"
+},
+{
+"f": "CNN Brasil",
+"t": "Trump ameaça Cuba com \"ataque avassalador\" em caso de retaliação",
+"l": "https://www.cnnbrasil.com.br/internacional/trump-ameaca-cuba-com-ataque-avassalador-em-caso-de-retaliacao/"
+}
+]
 },
 {
 "id": 1947,
@@ -21,7 +32,18 @@
 "sub": "Manchete atualizada (antes: “Trump afirma que ataque a Cuba foi 'um sucesso completo' e acusa país de ser uma ameaça à segurança dos EUA”). O presidente dos EUA, Donald Trump, defendeu a jornalistas o bombardeio contra instalações associadas a um suposto programa de drones de Cuba, acusando o país d",
 "hora": "28/12 12:26",
 "p": 1798471573,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Trump: 'Se Cuba retaliar vai enfrentar uma força que jamais viu'",
+"l": "https://valor.globo.com/mundo/noticia/2026/12/28/trump-se-cuba-retaliar-vai-enfrentar-uma-forca-que-jamais-viu.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "\"Queremos que Cuba seja aberta e livre\", diz Trump após ataques ao vizinho",
+"l": "https://www.metropoles.com/mundo/queremos-que-cuba-seja-aberta-e-livre-diz-trump-apos-ataques-ao-vizinho"
+}
+]
 },
 {
 "id": 1946,
@@ -48,6 +70,11 @@
 "f": "Folha",
 "t": "Trump diz que ação militar contra Cuba cumpriu objetivos dos EUA e mantém ameaças à ilha",
 "l": "https://www1.folha.uol.com.br/mundo/2026/12/trump-diz-que-acao-militar-contra-cuba-cumpriu-objetivos-dos-eua-e-mantem-ameacas-a-ilha.shtml"
+},
+{
+"f": "UOL",
+"t": "Rubio chama Cuba de 'Estado falido' e diz que mudança 'exigirá paciência'",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/rubio-chama-cuba-de-estado-falido-e-diz-que-mudanca-exigira-paciencia.ghtm"
 }
 ]
 },
@@ -77,7 +104,18 @@
 "sub": "O presidente dos Estados Unidos, Donald Trump, declarou que Cuba tem ameaçado a segurança dos Estados Unidos por tempo demais. E que, nesse domingo (27), o secretário de Estado americano, Marco Rubio, apresentou 'aos líderes de Cuba o esboço da nossa visão de como alcançar um futuro novo e livre par",
 "hora": "28/12 12:12",
 "p": 1798470764,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Trump diz que Rubio manterá conversas com líderes de Cuba \"hoje e amanhã\"",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/trump-diz-que-rubio-mantera-conversas-com-lideres-de-cuba-hoje-e-amanha.htm"
+},
+{
+"f": "CNN Brasil",
+"t": "Trump diz que Rubio falou com líderes de Cuba na véspera de ataque; chanceler nega",
+"l": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-rubio-falou-com-lideres-de-cuba-na-vespera-de-ataque-chanceler-nega/"
+}
+]
 },
 {
 "id": 1945,
@@ -1575,17 +1613,6 @@
 "sub": "Prestes a assumir o Ministério da Segurança Pública no quarto mandato do presidente Lula (PT), o vice-presidente, Geraldo Alckmin, afirmou que a pasta a ser criada em 2027 atuará em parceria com o Ministério da Defesa. A parceria tem o objetivo de combater o crime nas fronteiras do Brasil.",
 "hora": "26/12 12:46",
 "p": 1798300012,
-"outros": []
-},
-{
-"id": 1871,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Alckmin sinaliza que Coaf deve ficar na Fazenda ou no BC, e não na Segurança Pública",
-"link": "https://www.estadao.com.br/economia/alckmin-sinaliza-que-coaf-deve-ficar-na-fazenda-ou-no-bc-e-nao-na-seguranca-publica/",
-"sub": "Alckmin sinaliza que Coaf deve ficar na Fazenda ou no BC e não na Segurança Pública",
-"hora": "26/12 12:26",
-"p": 1798298804,
 "outros": []
 }
 ]
