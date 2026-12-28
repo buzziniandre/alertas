@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 09:44",
+"atualizado": "28/12 10:04",
 "alertas": [
+{
+"id": 1927,
+"nota": 8,
+"fonte": "Metrópoles",
+"titulo": "Cuba: Lula chama Amorim e futuro chanceler para reunião no Alvorada",
+"link": "https://www.metropoles.com/colunas/milena-teixeira/cuba-lula-chama-amorim-e-futuro-chanceler-para-reuniao-no-alvorada",
+"sub": "Lula convoca Celso Amorim e futuro chanceler para discutir crise em Cuba após ofensiva militar dos Estados Unidos",
+"hora": "28/12 10:03",
+"p": 1798463036,
+"outros": []
+},
 {
 "id": 1925,
 "nota": 7,
@@ -12,9 +23,29 @@
 "p": 1798461724,
 "outros": [
 {
+"f": "Poder360",
+"t": "Lula faz reunião de emergência depois de ataque dos EUA a Cuba",
+"l": "https://www.poder360.com.br/poder-governo/lula-faz-reuniao-de-emergencia-depois-de-ataque-dos-eua-a-cuba/"
+},
+{
 "f": "CBN",
 "t": "Ofensiva dos EUA contra Cuba provoca manifestações da base do governo Lula nas redes sociais",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/28/ofensiva-dos-eua-contra-cuba-provoca-manifestacoes-da-base-do-governo-lula-nas-redes-sociais.ghtml"
+},
+{
+"f": "CBN",
+"t": "Especialistas avaliam que ofensiva dos EUA contra Cuba pode estar ligada ao enfraquecimento político de Trump",
+"l": "https://cbn.globo.com/mundo/noticia/2026/12/28/especialistas-avaliam-que-ofensiva-dos-eua-contra-cuba-pode-estar-ligada-ao-enfraquecimento-politico-de-trump.ghtml"
+},
+{
+"f": "Valor",
+"t": "Díaz-Canel rejeita declarações de Trump e diz que Cuba não tem armas ofensivas",
+"l": "https://valor.globo.com/mundo/noticia/2026/12/28/diaz-canel-rejeita-declaracoes-de-trump-e-diz-que-cuba-nao-tem-armas-ofensivas.ghtml"
+},
+{
+"f": "O Globo",
+"t": "EUA e UE proíbem suas companhias aéreas de sobrevoar espaço aéreo de Cuba",
+"l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/espaco-aereo-de-cuba-aparece-vazio-apos-anuncio-de-ataque-militar-dos-estados-unidos.ghtml"
 }
 ]
 },
@@ -288,6 +319,11 @@
 "f": "Folha",
 "t": "Dificuldades para dar início à reforma tributária",
 "l": "https://www1.folha.uol.com.br/opiniao/2026/12/dificuldades-para-dar-inicio-a-reforma-tributaria.shtml"
+},
+{
+"f": "Estadão",
+"t": "Reforma tributária: o que muda com o adiamento? Veja 10 perguntas e respostas",
+"l": "https://www.estadao.com.br/economia/duquesa-de-tax/reforma-tributaria-o-que-muda-com-adiamento/"
 }
 ]
 },
@@ -1062,17 +1098,6 @@
 "sub": "A depreciação do câmbio brasileiro na segunda metade deste ano, devido à piora na percepção de risco fiscal, deixou o real mais barato frente ao dólar. Diante disso, a diretora de estratégia macro para a América Latina do Morgan Stanley, Ioana Zamfir, diz ver com bons olhos as apostas na moeda brasi",
 "hora": "26/12 10:03",
 "p": 1798290181,
-"outros": []
-},
-{
-"id": 1859,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "O governo Lula e as subvenções aos combustíveis",
-"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-governo-lula-e-as-subvencoes-aos-combustiveis.ghtml",
-"sub": "Às vésperas do vencimento das subvenções aos combustíveis, o governo federal mantém o mistério sobre qual postura será adotada. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "26/12 09:22",
-"p": 1798287720,
 "outros": []
 }
 ]
