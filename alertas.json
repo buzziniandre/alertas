@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 19:45",
+"atualizado": "29/12 20:12",
 "alertas": [
+{
+"id": 2115,
+"nota": 8,
+"fonte": "Veja",
+"titulo": "Trabuco sofre a primeira baixa na Fazenda: Bráulio Borges desiste de ser secretário",
+"link": "https://veja.abril.com.br/economia/trabuco-sofre-a-primeira-baixa-na-fazenda-braulio-borges-desiste-de-ser-secretario/",
+"sub": "Pesquisador da Fundação Getúlio Vargas alegou motivos pessoais e acadêmicos para renunciar ao cargo de secretário-adjunto de Política Econômica",
+"hora": "29/12 20:10",
+"p": 1798585813,
+"outros": []
+},
 {
 "id": 2114,
 "nota": 7,
@@ -352,6 +363,11 @@
 "f": "UOL",
 "t": "Alcolumbre promulga reajustes salariais para servidores do TCU, MPU, Judiciário e Senado",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/29/alcolumbre-promulga-reajustes-salariais-para-servidores-do-tcu-mpu-judiciario-e-senado.htm"
+},
+{
+"f": "Valor",
+"t": "Alcolumbre autoriza aumento do auxílio-moradia e da cota parlamentar dos senadores",
+"l": "https://valor.globo.com/politica/noticia/2026/12/29/alcolumbre-autoriza-aumento-do-auxilio-moradia-e-da-cota-parlamentar-dos-senadores.ghtml"
 }
 ]
 },
@@ -520,7 +536,13 @@
 "sub": "Escolha deixa PC do B sem o ministério e foi feita sem articulação com o partido",
 "hora": "29/12 15:44",
 "p": 1798569856,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Lula define petista Jorge Viana no Meio Ambiente, e PC do B ficará com Empreendedorismo",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-define-petista-jorge-viana-no-meio-ambiente-e-pc-do-b-ficara-com-empreendedorismo.shtml"
+}
+]
 },
 {
 "id": 2088,
@@ -1166,6 +1188,11 @@
 "f": "G1",
 "t": "Kassab define nomes para o Ministério das Cidades com ex-prefeitos do interior de SP",
 "l": "https://g1.globo.com/politica/noticia/2026/12/29/kassab-define-nomes-para-o-ministerio-das-cidades-com-ex-prefeitos-do-interior-de-sp.ghtml"
+},
+{
+"f": "Valor",
+"t": "Kassab define ex-prefeitos de SP e ex-tucanos para compor equipe do Ministério das Cidades",
+"l": "https://valor.globo.com/politica/noticia/2026/12/29/kassab-define-ex-prefeitos-de-sp-e-ex-tucanos-para-compor-equipe-do-ministrio-das-cidades.ghtml"
 }
 ]
 },
