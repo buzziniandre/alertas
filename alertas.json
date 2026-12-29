@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 12:34",
+"atualizado": "29/12 12:36",
 "alertas": [
+{
+"id": 2050,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Marcus Cavalcanti deve ser número 2 de Rui Costa em Minas e Energia; Kassab forma equipe no Ministério das Cidades",
+"link": "https://www.cnnbrasil.com.br/infra/marcus-cavalcanti-deve-ser-numero-2-de-rui-costa-em-minas-e-energia-kassab-forma-equipe-no-ministerio-das-cidades/",
+"sub": "Novos nomes definidos para o segundo escalao de ministerios.",
+"hora": "29/12 12:36",
+"p": 1798558576,
+"outros": []
+},
 {
 "id": 2049,
 "nota": 8,
@@ -71,7 +82,13 @@
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) comunicou à presidente do Banco do Brasil , Tarciana Medeiros, que bateu o martelo para a troca de comando na instituição estatal. Lula sinalizou que quer uma reorganização dos bancos públicos com uma maior atuação conjunta entre eles, de acordo com auxili",
 "hora": "29/12 11:34",
 "p": 1798554840,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Ações do BB avançam mais de 1% com notícia sobre mudança no comando do banco",
+"l": "https://valor.globo.com/financas/noticia/2026/12/29/aes-do-bb-avanam-mais-de-1-pontos-percentuais-com-notcia-sobre-mudana-no-comando-do-banco.ghtml"
+}
+]
 },
 {
 "id": 2043,
@@ -396,6 +413,16 @@
 "f": "UOL",
 "t": "Conselho de Segurança discute ataque a Cuba; Guterres pede fim da violência",
 "l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/29/conselho-de-seguranca-da-onu.ghtm"
+},
+{
+"f": "UOL",
+"t": "Secretário-geral da ONU pede moderação em reunião do Conselho de Segurança sobre Cuba",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/secretario-geral-da-onu-pede-moderacao-em-reuniao-do-conselho-de-seguranca-sobre-cuba.htm"
+},
+{
+"f": "CNN Brasil",
+"t": "Conselho de Segurança da ONU se réune sobre ataque dos EUA a Cuba",
+"l": "https://www.cnnbrasil.com.br/internacional/conselho-de-seguranca-da-onu-se-reune-sobre-ataque-dos-eua-a-cuba/"
 }
 ]
 },
