@@ -1,6 +1,44 @@
 {
-"atualizado": "29/12 13:50",
+"atualizado": "29/12 13:55",
 "alertas": [
+{
+"id": 2064,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Putin telefona para o presidente de Cuba e expressa solidariedade ante ataque ‘ilegal’ dos EUA",
+"link": "https://valor.globo.com/mundo/noticia/2026/12/29/putin-telefona-para-o-presidente-de-cuba-e-expressa-solidariedade-ante-ataque-ilegal-dos-eua.ghtml",
+"sub": "O presidente russo, Vladimir Putin, telefonou na terça-feira para Miguel Díaz-Canel, seu homólogo cubano, para expressar sua solidariedade ao povo cubano em relação ao que o Kremlin classificou como um ataque ilegal dos EUA a Havana. Cuba tem sido um ponto de tensão nas relações entre Moscou e Washi",
+"hora": "29/12 13:52",
+"p": 1798563125,
+"outros": [
+{
+"f": "SBT News",
+"t": "Embaixador dos EUA na ONU defende ataque a Cuba: “defesa do povo americano”",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/embaixador-dos-eua-na-onu-defende-ataque-a-cuba-defesa-ao-povo-americano"
+},
+{
+"f": "Metrópoles",
+"t": "ONU: representante dos EUA diz que Trump cumpriu seu dever ao invadir Cuba",
+"l": "https://www.metropoles.com/mundo/onu-representante-dos-eua-diz-que-trump-cumpriu-seu-dever-ao-invadir-cuba"
+},
+{
+"f": "CNN Brasil",
+"t": "Em gesto a Cuba, embaixador do Brasil fará discurso em espanhol na ONU",
+"l": "https://www.cnnbrasil.com.br/blogs/priscila-yazbek/internacional/em-gesto-a-cuba-embaixador-do-brasil-fara-discurso-em-espanhol-na-onu/"
+}
+]
+},
+{
+"id": 2063,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Lula define novo presidente do BB e sinaliza reorganização dos bancos públicos",
+"link": "https://valor.globo.com/financas/noticia/2026/12/29/lula-define-novo-presidente-do-bb-e-sinaliza-reorganizao-dos-bancos-pblicos.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) comunicou à presidente do Banco do Brasil, Tarciana Medeiros, que bateu o martelo para a troca de comando na instituição estatal. Lula sinalizou que quer uma reorganização dos bancos públicos com uma maior atuação conjunta entre eles, de acordo com auxilia",
+"hora": "29/12 13:50",
+"p": 1798563020,
+"outros": []
+},
 {
 "id": 2062,
 "nota": 8,
