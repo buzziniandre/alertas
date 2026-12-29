@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 13:55",
+"atualizado": "29/12 13:57",
 "alertas": [
+{
+"id": 2065,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Governo Lula oferece Sebrae ao Podemos e avalia mais espaços para fechar aliança",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/governo-lula-oferece-sebrae-ao-podemos-e-avalia-mais-espacos-para-fechar-alianca.shtml",
+"sub": "Emissários do presidente Luiz Inácio Lula da Silva (PT) confirmaram à cúpula do Podemos que o partido terá o comando do Sebrae (Serviço Brasileiro de Apoio às Micro e Pequenas Empresas). Dessa forma, a bancada da legenda no Congresso vai aliar-se ao Planalto, mesmo sem fazer parte do primeiro escalã",
+"hora": "29/12 13:53",
+"p": 1798563180,
+"outros": []
+},
 {
 "id": 2064,
 "nota": 7,
