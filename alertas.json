@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 11:38",
+"atualizado": "29/12 11:57",
 "alertas": [
+{
+"id": 2045,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "'Imposto do Pecado' entrará em vigor em março; veja produtos e alíquotas",
+"link": "https://economia.uol.com.br/noticias/redacao/2026/12/29/imposto-do-pecado-datas-produtos.ghtm",
+"sub": "O Imposto Seletivo, conhecido como \"Imposto do Pecado\", começará a ser cobrado em 1º de março de 2027, mesma data em que terá início a cobrança efetiva da CBS (Contribuição sobre Bens e Serviços), tributo federal que substituirá o PIS e a Cofins.",
+"hora": "29/12 11:54",
+"p": 1798556066,
+"outros": []
+},
 {
 "id": 2044,
 "nota": 8,
@@ -164,6 +175,11 @@
 "f": "Valor",
 "t": "Reino Unido soma-se a países que condenam ataques dos EUA contra Cuba",
 "l": "https://valor.globo.com/mundo/noticia/2026/12/29/reino-unido-soma-se-a-paises-que-condenam-ataques-dos-eua-contra-cuba.ghtml"
+},
+{
+"f": "Folha",
+"t": "Premiê do Reino Unido cita falta de evidências e diz que não apoia ataque dos EUA a Cuba",
+"l": "https://www1.folha.uol.com.br/mundo/2026/12/premie-do-reino-unido-cita-falta-de-evidencias-e-diz-que-nao-apoia-ataque-dos-eua-a-cuba.shtml"
 }
 ]
 },
@@ -289,6 +305,11 @@
 "f": "UOL",
 "t": "EUA estende proibição às suas companhias aéreas de sobrevoar Cuba até as 16h00 de Brasília",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/eua-estende-proibicao-as-suas-companhias-aereas-de-sobrevoar-cuba-ate-as-16h00-de-brasilia.htm"
+},
+{
+"f": "O Globo",
+"t": "EUA estende proibição às suas companhias aéreas de sobrevoar Cuba",
+"l": "https://oglobo.globo.com/mundo/noticia/2026/12/29/eua-estende-proibicao-as-suas-companhias-aereas-de-sobrevoar-cuba.ghtml"
 }
 ]
 },
