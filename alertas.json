@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 15:00",
+"atualizado": "29/12 15:16",
 "alertas": [
+{
+"id": 2080,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Lula escolhe Luciana Santos (PCdoB) para o Ministério do Empreendedorismo, dizem fontes",
+"link": "https://valor.globo.com/politica/noticia/2026/12/29/lula-escolhe-luciana-santos-pcdob-para-o-ministrio-do-empreendedorismo-dizem-fontes.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) convidou a ministra Luciana Santos (PCdoB), de Ciência e Tecnologia, para assumir o Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte, no quarto mandato. A informação foi revelada pelo jornal O Globo. Luciana é presidente licenc",
+"hora": "29/12 15:13",
+"p": 1798567980,
+"outros": []
+},
 {
 "id": 2079,
 "nota": 7,
@@ -65,7 +76,28 @@
 "sub": "O embaixador brasileiro Sérgio Danese, representante permanente do Brasil na ONU, afirmou, em reunião do Conselho de Segurança, que a justificativa dos Estados Unidos para o ataque a Cuba é, no mínimo, uma ficção. Ele lembrou que o Conselho já ouviu falsas acusações sobre a existência de ameaças, in",
 "hora": "29/12 14:41",
 "p": 1798566104,
-"outros": []
+"outros": [
+{
+"f": "Veja",
+"t": "Brasil chama de ‘ficção’ argumento dos EUA para atacar Cuba e critica paralisia da ONU",
+"l": "https://veja.abril.com.br/mundo/brasil-chama-de-ficcao-argumento-dos-eua-para-atacar-cuba-e-critica-paralisia-da-onu/"
+},
+{
+"f": "Folha",
+"t": "Justificativa dos EUA para ataque a Cuba é ficção, diz Brasil na ONU",
+"l": "https://www1.folha.uol.com.br/mundo/2026/12/justificativa-dos-eua-para-ataque-a-cuba-e-ficcao-diz-brasil-na-onu.shtml"
+},
+{
+"f": "SBT News",
+"t": "Ameaça cubana é uma \"ficção\" dos EUA, diz embaixador do Brasil na ONU",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/ameaca-cubana-e-uma-ficcao-dos-eua-diz-embaixador-do-brasil-na-onu"
+},
+{
+"f": "SBT News",
+"t": "Embaixador diz que Cuba não vai renunciar ao direito de se defender",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/embaixador-diz-que-cuba-nao-vai-renunciar-ao-direito-de-se-defender"
+}
+]
 },
 {
 "id": 2072,
@@ -971,6 +1003,11 @@
 "f": "Folha",
 "t": "Alcolumbre aumenta auxílio-moradia do Senado em 90%, reajusta cota e permite gasto com IA",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/alcolumbre-aumenta-auxilio-moradia-do-senado-em-90-reajusta-cota-e-permite-gasto-com-ia.shtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Alcolumbre eleva valor do auxílio-moradia e da cota parlamentar de senadores; mudanças valem a partir de 2027",
+"l": "https://www.cnnbrasil.com.br/politica/alcolumbre-eleva-valor-do-auxilio-moradia-e-da-cota-parlamentar-de-senadores-mudancas-valem-a-partir-de-2027/"
 }
 ]
 },
