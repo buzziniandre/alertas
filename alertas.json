@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 18:52",
+"atualizado": "29/12 19:04",
 "alertas": [
+{
+"id": 2112,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Bráulio Borges não integrará mais equipe de Trabuco e Vilma Pinto é cotada, diz fonte",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/29/brulio-borges-no-integrar-mais-equipe-de-trabuco-e-vilma-pinto-cotada-diz-fonte.ghtml",
+"sub": "O economista Bráulio Borges não vai mais integrar a futura equipe do Ministério da Fazenda, informou fonte a par do assunto. Ele havia sido anunciado como ocupante de uma das subsecretarias da Secretaria de Política Econômica (SPE). O Valor apurou que Borges alegou questões pessoais para não ocupar",
+"hora": "29/12 18:59",
+"p": 1798581543,
+"outros": []
+},
 {
 "id": 2057,
 "nota": 7,
@@ -26,6 +37,11 @@
 "f": "O Globo",
 "t": "Bráulio Borges desiste de compor equipe de Trabuco na Fazenda",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/29/braulio-borges-desiste-de-compor-equipe-de-trabuco-na-fazenda.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Bráulio Borges desiste de cargo na equipe de Trabuco",
+"l": "https://www.poder360.com.br/poder-governo/braulio-borges-desiste-de-cargo-na-equipe-de-trabuco/"
 }
 ]
 },
