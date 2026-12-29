@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 15:50",
+"atualizado": "29/12 15:59",
 "alertas": [
+{
+"id": 2092,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Tesouro prevê déficit de até 0,5% do PIB em 2026, mas garante cumprimento da meta",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/tesouro-preve-deficit-de-ate-05-do-pib-em-2026-mas-garante-cumprimento-da-meta/",
+"sub": "Tesouro prevê déficit de até 0,5% do PIB em 2026, sinalizando cumprimento da meta fiscal.",
+"hora": "29/12 15:59",
+"p": 1798570752,
+"outros": []
+},
 {
 "id": 2091,
 "nota": 7,
@@ -187,7 +198,13 @@
 "sub": "O governo central registrou déficit primário de R$ 9,061 bilhões em novembro, conforme divulgado pelo Tesouro Nacional. Com isso, no acumulado de 12 meses, o governo central teve déficit de R$ 23,783 bilhões, o equivalente a 0,18% do Produto Interno Bruto (PIB). Os dados levam em conta Tesouro Nacio",
 "hora": "29/12 14:53",
 "p": 1798566834,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Contas do governo registram déficit de R$ 9,06 bilhões em novembro",
+"l": "https://www.metropoles.com/brasil/contas-do-governo-registram-deficit-de-r-906-bilhoes-em-novembro"
+}
+]
 },
 {
 "id": 2073,
@@ -587,7 +604,13 @@
 "sub": "Novos nomes definidos para o segundo escalao de ministerios.",
 "hora": "29/12 12:36",
 "p": 1798558576,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Kassab confirma Duarte Nogueira como secretário-executivo do Ministério das Cidades",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/29/kassab-confirma-duarte-nogueira-como-secretario-executivo-do-ministerio-das-cidades.htm"
+}
+]
 },
 {
 "id": 2049,
@@ -1167,6 +1190,11 @@
 "f": "UOL",
 "t": "Senado e Câmara reajustam auxílio-moradia, que pode subir mais de 90%",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/alcolumbre-e-motta-reajustam-auxilio-moradia-que-pode-subir-mais-de-90.htm"
+},
+{
+"f": "UOL",
+"t": "Cleitinho diz que entrará na Justiça contra reajuste de auxílio: 'Escárnio'",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/cleitinho-diz-que-entrara-na-justica-contra-reajuste-de-auxilio-escarnio.ghtm"
 }
 ]
 },
@@ -1599,6 +1627,11 @@
 "f": "CNN Brasil",
 "t": "Embaixador de Cuba no Brasil diz que ataque dos EUA foi uma \"tentativa de assassinato de uma nação\"",
 "l": "https://www.cnnbrasil.com.br/politica/embaixador-de-cuba-no-brasil-diz-que-ataque-dos-eua-foi-uma-tentativa-de-assassinato-de-uma-nacao/"
+},
+{
+"f": "UOL",
+"t": "\"Agressão ilegal, injustificada e inaceitável\", diz representante de Cuba sobre ataque dos EUA",
+"l": "https://mais.uol.com.br/v/17435801"
 }
 ]
 },
