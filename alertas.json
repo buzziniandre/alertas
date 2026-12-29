@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 14:57",
+"atualizado": "29/12 15:00",
 "alertas": [
+{
+"id": 2079,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "À CNN, Kassab explica decisão de assumir ministério no Lula 4: \"Governo de união nacional\"",
+"link": "https://www.cnnbrasil.com.br/politica/a-cnn-kassab-explica-decisao-de-assumir-ministerio-no-lula-4-governo-de-uniao-nacional/",
+"sub": "Gilberto Kassab explica em entrevista à CNN motivos para assumir ministério no governo Lula 4.",
+"hora": "29/12 15:00",
+"p": 1798567201,
+"outros": []
+},
 {
 "id": 2077,
 "nota": 7,
@@ -21,6 +32,17 @@
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) convidou a atual ministra de Ciência e Tecnologia, Luciana Santos, para ocupar o Ministério do Empreendedorismo. Ela representa o PCdoB na base de apoio do governo no Congresso Nacional. A pasta do Empreendedorismo, que era do PSB, estava sendo reservada p",
 "hora": "29/12 14:55",
 "p": 1798566921,
+"outros": []
+},
+{
+"id": 2078,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Governo central tem déficit primário de R$ 9 bilhões em novembro",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/29/governo-central-tem-deficit-primario-de-r-9-bilhoes-em-novembro.ghtml",
+"sub": "O governo central registrou déficit primário de R$ 9,061 bilhões em novembro, conforme divulgado pelo Tesouro Nacional. Com isso, no acumulado de 12 meses, o governo central teve déficit de R$ 23,783 bilhões, o equivalente a 0,18% do Produto Interno Bruto (PIB). Os dados levam em conta Tesouro Nacio",
+"hora": "29/12 14:53",
+"p": 1798566834,
 "outros": []
 },
 {
