@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 15:26",
+"atualizado": "29/12 15:31",
 "alertas": [
+{
+"id": 2085,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Ex-diretor da Arsesp assumirá Secretaria Nacional de Saneamento Básico",
+"link": "https://www.cnnbrasil.com.br/infra/ex-diretor-da-arsesp-assumira-secretaria-nacional-de-saneamento-basico/",
+"sub": "Nomeação para Secretaria Nacional de Saneamento Básico movimenta o segundo escalão da infraestrutura.",
+"hora": "29/12 15:31",
+"p": 1798569071,
+"outros": []
+},
 {
 "id": 2083,
 "nota": 7,
@@ -344,6 +355,11 @@
 "f": "CNN Brasil",
 "t": "Putin e Sheinbaum conversam com presidente de Cuba por telefone após ataque dos EUA",
 "l": "https://www.cnnbrasil.com.br/internacional/putin-e-sheinbaum-conversam-com-presidente-de-cuba-por-telefone-apos-ataque-dos-eua/"
+},
+{
+"f": "Metrópoles",
+"t": "Díaz-Canel conversa com Vladimir Putin após ataque dos EUA a Cuba",
+"l": "https://www.metropoles.com/mundo/diaz-canel-conversa-com-vladimir-putin-apos-ataque-dos-eua-a-cuba"
 }
 ]
 },
@@ -470,6 +486,11 @@
 "f": "Metrópoles",
 "t": "EUA x Cuba: Guterres defende saída pacífica, mas vê risco de escalada real",
 "l": "https://www.metropoles.com/mundo/eua-x-cuba-guterres-defende-saida-pacifica-mas-ve-risco-de-escalada-real"
+},
+{
+"f": "UOL",
+"t": "Ataque dos EUA contra Cuba é alvo de fortes críticas na ONU",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/ataque-dos-eua-contra-cuba-e-alvo-de-fortes-criticas-na-onu.htm"
 }
 ]
 },
