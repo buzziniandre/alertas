@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 09:54",
+"atualizado": "29/12 10:05",
 "alertas": [
+{
+"id": 2038,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Ataque com drone mata marinheiro indiano no Estreito de Ormuz",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/ataque-com-drone-mata-marinheiro-indiano-no-estreito-de-ormuz.htm",
+"sub": "MUMBAI, 29 Dez (Reuters) - Um ataque com drone a um navio ?comercial com bandeira de ?Antígua e Barbuda no Estreito de Ormuz matou um marinheiro indiano, informou a ?Índia nesta ?terça-feira, ?enquanto as tensões continuam aumentando ?no Oriente Médio.",
+"hora": "29/12 09:59",
+"p": 1798549141,
+"outros": []
+},
 {
 "id": 2037,
 "nota": 7,
