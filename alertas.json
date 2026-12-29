@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 13:21",
+"atualizado": "29/12 13:36",
 "alertas": [
+{
+"id": 2060,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Trabuco deu aval à indicação de Rossano Maranhão para o comando do BB",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/29/trabuco-deu-aval-a-indicacao-de-rossano-maranhao-para-o-comando-do-bb.htm",
+"sub": "Escolhido pelo presidente Luiz Inácio Lula da Silva para comandar o Banco do Brasil, o economista Rossano Maranhão teve o seu nome endossado também pelo futuro ministro da Fazenda, Luiz Carlos Trabuco, segundo apurou o coluna.",
+"hora": "29/12 13:35",
+"p": 1798562118,
+"outros": []
+},
 {
 "id": 2059,
 "nota": 7,
@@ -70,6 +81,11 @@
 "f": "Poder360",
 "t": "ONU diz que ataque dos EUA contra Cuba viola direito internacional",
 "l": "https://www.poder360.com.br/poder-videos/onu-diz-que-ataque-dos-eua-contra-cuba-viola-direito-internacional/"
+},
+{
+"f": "Veja",
+"t": "Na ONU, China e Rússia dizem que ataque a Cuba é ‘lei da selva’ e ‘neocolonialismo’ dos EUA",
+"l": "https://veja.abril.com.br/mundo/na-onu-china-e-russia-dizem-que-ataque-a-cuba-e-lei-da-selva-e-neocolonialismo-dos-eua/"
 }
 ]
 },
@@ -182,6 +198,11 @@
 "f": "Valor",
 "t": "Ações do BB avançam mais de 1% com notícia sobre mudança no comando do banco",
 "l": "https://valor.globo.com/financas/noticia/2026/12/29/aes-do-bb-avanam-mais-de-1-pontos-percentuais-com-notcia-sobre-mudana-no-comando-do-banco.ghtml"
+},
+{
+"f": "G1",
+"t": "Ações do Banco do Brasil sobem com expectativa de mudança no comando",
+"l": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml"
 }
 ]
 },
@@ -222,7 +243,13 @@
 "sub": "Lula já comunicou a Eloy Terena que ele não seguirá à frente do Ministério dos Povos Indígenas em 2027. O petista bateu o martelo e escolheu a ex-presidente da Funai e ex-deputada federal Joenia Wapichana (PT-RR) para seu lugar. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o l",
 "hora": "29/12 10:23",
 "p": 1798550614,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Lula escolhe Joenia Wapichana para Ministério dos Povos Indígenas",
+"l": "https://www.cnnbrasil.com.br/politica/lula-escolhe-joenia-wapichana-para-ministerio-dos-povos-indigenas/"
+}
+]
 },
 {
 "id": 2040,
@@ -233,7 +260,13 @@
 "sub": "Uma das razões alegadas pelo governo de Donald Trump para atacar Cuba foi uma suposta ameaça às exportações americanas de petróleo e gás natural, uma afirmação que especialistas consideram duvidosa.",
 "hora": "29/12 10:14",
 "p": 1798550052,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Trump joga golfe um dia após ataque dos EUA a Cuba",
+"l": "https://www.cnnbrasil.com.br/internacional/trump-joga-golfe-um-dia-apos-ataque-dos-eua-a-cuba/"
+}
+]
 },
 {
 "id": 2039,
@@ -501,11 +534,6 @@
 },
 {
 "f": "O Globo",
-"t": "Conselho de Segurança da ONU se reúne para discutir ataque a Cuba em meio a pressão sobre Washington",
-"l": "https://oglobo.globo.com/mundo/noticia/2026/12/29/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-a-cuba-em-meio-a-pressao-sobre-washington.ghtml"
-},
-{
-"f": "O Globo",
 "t": "Guterres condena ataque a Cuba e alerta para risco de escalada do conflito",
 "l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/guterres-condena-ataque-a-cuba-e-alerta-para-risco-de-escalada-do-conflito.ghtml"
 },
@@ -523,6 +551,11 @@
 "f": "CNN Brasil",
 "t": "Conselho de Segurança da ONU se réune sobre ataque dos EUA a Cuba",
 "l": "https://www.cnnbrasil.com.br/internacional/conselho-de-seguranca-da-onu-se-reune-sobre-ataque-dos-eua-a-cuba/"
+},
+{
+"f": "UOL",
+"t": "Rússia e China condenam ataque dos EUA a Cuba em reunião do Conselho da ONU",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/29/conselho-de-seguranca-da-onu.ghtm"
 }
 ]
 },
@@ -606,6 +639,11 @@
 "f": "CBN",
 "t": "Davi Alcolumbre autoriza aumento de quase 90% no auxílio-moradia e reajusta cota parlamentar dos senadores",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/29/davi-alcolumbre-autoriza-aumento-de-quase-90percent-no-auxilio-moradia-e-reajusta-cota-parlamentar-dos-senadores.ghtml"
+},
+{
+"f": "Veja",
+"t": "Alcolumbre autoriza reajuste de quase 90% no auxílio-moradia dos senadores",
+"l": "https://veja.abril.com.br/brasil/alcolumbre-autoriza-reajuste-de-quase-90-no-auxilio-moradia-dos-senadores/"
 }
 ]
 },
