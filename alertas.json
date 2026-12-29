@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 13:38",
+"atualizado": "29/12 13:50",
 "alertas": [
+{
+"id": 2062,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Lula avisa presidente do Banco do Brasil de troca do comando na instituição",
+"link": "https://oglobo.globo.com/economia/noticia/2026/12/29/lula-avisa-presidente-do-banco-do-brasil-de-troca-do-comando-na-instituicao.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva comunicou à atual presidente do Banco do Brasil, Tarciana Medeiros, que decidiu trocar o comando da instituição em seu próximo mandato, que começa dia 5 de janeiro. Os dois se reuniram nesta segunda-feira. No lugar de Tarciana, vai assumir Rossano Maranhão, que",
+"hora": "29/12 13:42",
+"p": 1798562558,
+"outros": []
+},
 {
 "id": 2061,
 "nota": 7,
@@ -565,14 +576,14 @@
 "l": "https://veja.abril.com.br/mundo/no-conselho-de-seguranca-chefe-da-onu-condena-ataque-a-cuba-e-fala-em-erros-dos-eua/"
 },
 {
-"f": "CNN Brasil",
-"t": "Conselho de Segurança da ONU se réune sobre ataque dos EUA a Cuba",
-"l": "https://www.cnnbrasil.com.br/internacional/conselho-de-seguranca-da-onu-se-reune-sobre-ataque-dos-eua-a-cuba/"
-},
-{
 "f": "UOL",
 "t": "Rússia e China condenam ataque dos EUA a Cuba em reunião do Conselho da ONU",
 "l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/29/conselho-de-seguranca-da-onu.ghtm"
+},
+{
+"f": "CBN",
+"t": "Guterres alerta para risco de agravamento do conflito entre EUA e Cuba e pede diálogo direto",
+"l": "https://cbn.globo.com/mundo/noticia/2026/12/29/guterres-alerta-para-risco-de-agravamento-do-conflito-entre-eua-e-cuba-e-pede-dialogo-direto.ghtml"
 }
 ]
 },
@@ -607,7 +618,13 @@
 "sub": "pós ofensiva da madrugada de segunda-feira (28) e rompimento diplomático anunciado por Havana, Washington pressiona por mudanças na ilha sob protagonismo do secretário de Estado dos Estados Unidos, M...",
 "hora": "29/12 05:13",
 "p": 1798532024,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Casa Branca enfrenta pressão sobre ataques a Cuba e EUA avaliam próximos passos",
+"l": "https://www.cnnbrasil.com.br/internacional/casa-branca-enfrenta-pressao-sobre-ataques-a-cuba-e-eua-avaliam-proximos-passos/"
+}
+]
 },
 {
 "id": 2021,
