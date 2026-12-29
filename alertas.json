@@ -1,5 +1,5 @@
 {
-"atualizado": "29/12 00:08",
+"atualizado": "29/12 03:32",
 "alertas": [
 {
 "id": 2017,
@@ -1303,6 +1303,11 @@
 "f": "Folha",
 "t": "Cubanos confundem ataque com trovão e relatam normalidade após bombardeio dos EUA",
 "l": "https://www1.folha.uol.com.br/mundo/2026/12/cubanos-confundem-ataque-com-trovao-e-relatam-normalidade-apos-bombardeio-dos-eua.shtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Vídeo: Câmeras de segurança registram momento dos ataques dos EUA a Cuba; veja",
+"l": "https://www.cnnbrasil.com.br/internacional/video-cameras-de-seguranca-registram-momento-dos-ataques-dos-eua-a-cuba-veja/"
 }
 ]
 },
@@ -2670,28 +2675,6 @@
 "sub": "O deputado federal Domingos Neto (PSD-CE), escolhido pelo presidente Lula (PT) para o Ministério da Agricultura , mantém em seu gabinete na Câmara três secretários parlamentares que exercem, em horário de expediente, atividades incompatíveis com a jornada de 40 horas semanais exigida pelo cargo. Lei",
 "hora": "27/12 04:00",
 "p": 1798354800,
-"outros": []
-},
-{
-"id": 1892,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "Lula reforça fidelidade como critério para centrão manter ministérios",
-"link": "https://www.cnnbrasil.com.br/politica/lula-reforca-fidelidade-como-criterio-para-centrao-manter-ministerios/",
-"sub": "Lula reforça exigência de fidelidade do Centrão para manter ministérios no próximo mandato.",
-"hora": "27/12 03:31",
-"p": 1798353072,
-"outros": []
-},
-{
-"id": 1893,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Tarifa zero, marco da IA e supersalários: as prioridades do governo no Congresso em 2027",
-"link": "https://www.cnnbrasil.com.br/politica/tarifa-zero-marco-da-ia-e-supersalarios-as-prioridades-do-governo-no-congresso-em-2027/",
-"sub": "Governo define tarifa zero e pautas fiscais como prioridades no Congresso em 2027.",
-"hora": "27/12 03:31",
-"p": 1798353072,
 "outros": []
 },
 {
