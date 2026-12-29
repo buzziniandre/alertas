@@ -1,6 +1,23 @@
 {
-"atualizado": "29/12 13:05",
+"atualizado": "29/12 13:09",
 "alertas": [
+{
+"id": 2056,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Lula acerta troca no comando do Banco do Brasil e convida Rossano Maranhão para presidência",
+"link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/lula-acerta-troca-no-comando-do-banco-do-brasil-e-convida-rossano-maranhao-para-presidencia.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) acertou a troca no comando do Banco do Brasil (BB). A atual presidente, Tarciana Medeiros, deixará o cargo, e Rossano Maranhão foi convidado para assumir a instituição financeira. Ele já presidiu o banco durante o primeiro mandato de Lula. A troca acontece",
+"hora": "29/12 13:06",
+"p": 1798560361,
+"outros": [
+{
+"f": "O Globo",
+"t": "Lula escolhe Luciana Santos para o Empreendedorismo, ajusta espaço do PCdoB e inicia nova fase de definições para a Esplanada",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/29/luciana-santos-do-pcdob-sera-ministra-do-empreendedorismo-no-quarto-mandato-de-lula.ghtml"
+}
+]
+},
 {
 "id": 2055,
 "nota": 7,
@@ -39,17 +56,6 @@
 "l": "https://www.poder360.com.br/poder-videos/onu-diz-que-ataque-dos-eua-contra-cuba-viola-direito-internacional/"
 }
 ]
-},
-{
-"id": 2053,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Luciana Santos, do PCdoB, será ministra do Empreendedorismo no quarto mandato de Lula",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/29/luciana-santos-do-pcdob-sera-ministra-do-empreendedorismo-no-quarto-mandato-de-lula.ghtml",
-"sub": "A presidente licenciada do PCdoB, Luciana Santos, será a ministra do Empreendedorismo no quarto mandato do presidente Luiz Inácio Lula da Silva. A legenda pleiteava o comando do Ministério do Meio Ambiente, mas não conseguiu emplacar um nome para a pasta, que ficará com Jorge Viana, do PT. Luciana c",
-"hora": "29/12 12:49",
-"p": 1798559351,
-"outros": []
 },
 {
 "id": 2051,
@@ -568,6 +574,11 @@
 "f": "O Globo",
 "t": "Alcolumbre autoriza aumento de 90% no auxílio-moradia dos senadores e uso de cota parlamentar para pagar serviços de IA",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/29/alcolumbre-autoriza-aumento-de-90percent-no-auxilio-moradia-dos-senadores-e-uso-de-cota-parlamentar-para-pagar-servicos-de-ia.ghtml"
+},
+{
+"f": "CBN",
+"t": "Davi Alcolumbre autoriza aumento de quase 90% no auxílio-moradia e reajusta cota parlamentar dos senadores",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/29/davi-alcolumbre-autoriza-aumento-de-quase-90percent-no-auxilio-moradia-e-reajusta-cota-parlamentar-dos-senadores.ghtml"
 }
 ]
 },
