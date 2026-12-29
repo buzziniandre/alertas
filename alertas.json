@@ -1,5 +1,5 @@
 {
-"atualizado": "29/12 03:37",
+"atualizado": "29/12 04:05",
 "alertas": [
 {
 "id": 2017,
@@ -233,6 +233,11 @@
 "f": "Poder360",
 "t": "Brasil pede participação em reunião sobre ofensiva dos EUA em Cuba",
 "l": "https://www.poder360.com.br/poder-governo/brasil-pede-participacao-em-reuniao-sobre-ofensiva-dos-eua-em-cuba/"
+},
+{
+"f": "CNN Brasil",
+"t": "Em apoio a Cuba, Brasil deve participar de reunião de emergência do Conselho de Segurança da ONU nesta terça (29)",
+"l": "https://www.cnnbrasil.com.br/politica/em-apoio-a-cuba-brasil-deve-participar-de-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-nesta-terca-29/"
 }
 ]
 },
@@ -2665,17 +2670,6 @@
 "l": "https://www.metropoles.com/colunas/milena-teixeira/partidos-de-esquerda-buscam-pt-e-planalto-para-cobrar-espaco-no-lula-4"
 }
 ]
-},
-{
-"id": 1895,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Escolhido de Lula para Agricultura tem 3 assessores que acumulam empregos e jornadas incompatíveis",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/escolhido-de-lula-para-agricultura-tem-3-assessores-que-acumulam-empregos-e-jornadas-incompativeis.shtml",
-"sub": "O deputado federal Domingos Neto (PSD-CE), escolhido pelo presidente Lula (PT) para o Ministério da Agricultura , mantém em seu gabinete na Câmara três secretários parlamentares que exercem, em horário de expediente, atividades incompatíveis com a jornada de 40 horas semanais exigida pelo cargo. Lei",
-"hora": "27/12 04:00",
-"p": 1798354800,
-"outros": []
 }
 ]
 }
