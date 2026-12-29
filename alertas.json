@@ -1,5 +1,5 @@
 {
-"atualizado": "29/12 09:52",
+"atualizado": "29/12 09:54",
 "alertas": [
 {
 "id": 2037,
@@ -2861,53 +2861,6 @@
 "hora": "27/12 14:00",
 "p": 1798390840,
 "outros": []
-},
-{
-"id": 1905,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Fachin nega acordão com Congresso e diz que investigação sobre ministros será apreciada até março",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/fachin-nega-acordao-com-congresso-e-diz-que-investigacao-sobre-ministros-sera-apreciada-ate-marco.shtml",
-"sub": "O presidente do STF (Supremo Tribunal Federal), Edson Fachin , negou, em entrevista ao jornal O Globo divulgada neste domingo (27), a possibilidade de fazer um acordão com o Congresso para preservar os ministros investigados por suspeita de ligação com Daniel Vorcaro , do Banco Master . Leia mais (1",
-"hora": "27/12 09:47",
-"p": 1798375620,
-"outros": [
-{
-"f": "Estadão",
-"t": "Fachin diz não defender ‘indefensável’ e admite ferimentos pessoais e institucionais no caso Master",
-"l": "https://www.estadao.com.br/politica/fachin-diz-nao-defender-indefensavel-e-admite-ferimentos-pessoais-e-institucionais-no-caso-master/"
-},
-{
-"f": "UOL",
-"t": "Caso Master: Fachin diz não defender 'indefensável' e admite ferimentos pessoais",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/27/caso-master-fachin-diz-nao-defender-indefensavel-e-admite-ferimentos-pessoais.htm"
-},
-{
-"f": "Poder360",
-"t": "Fachin descarta “acordão” entre Supremo e Congresso",
-"l": "https://www.poder360.com.br/poder-justica/fachin-descarta-acordao-entre-supremo-e-congresso/"
-},
-{
-"f": "Poder360",
-"t": "Fachin nega “acordão” entre Supremo e Congresso",
-"l": "https://www.poder360.com.br/poder-justica/fachin-nega-acordao-entre-supremo-e-congresso/"
-},
-{
-"f": "CNN Brasil",
-"t": "Fachin nega \"acordão\" com Congresso e prevê decisão sobre investigar ministros até março",
-"l": "https://www.cnnbrasil.com.br/politica/fachin-nega-acordao-com-congresso-e-preve-decisao-sobre-investigar-ministros-ate-marco/"
-},
-{
-"f": "CBN",
-"t": "Fachin descarta acordão para livrar ministros do STF de investigações no caso Master",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/27/fachin-descarta-acordao-para-livrar-ministros-do-stf-de-investigacoes-no-caso-master.ghtml"
-},
-{
-"f": "UOL",
-"t": "Fachin nega acordão com Congresso e diz que investigação sobre ministros será apreciada até março",
-"l": "https://mais.uol.com.br/v/17435431"
-}
-]
 }
 ]
 }
