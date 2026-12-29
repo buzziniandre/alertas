@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 09:13",
+"atualizado": "29/12 09:29",
 "alertas": [
+{
+"id": 2036,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Desemprego cai para 5% em novembro e atinge menor taxa da série histórica",
+"link": "https://cbn.globo.com/brasil/noticia/2026/12/29/desemprego-cai-para-5percent-em-novembro-e-atinge-menor-taxa-da-serie-historica.ghtml",
+"sub": "A taxa de desemprego no Brasil caiu para 5% no trimestre encerrado em novembro de 2026, o menor patamar desde o início da série histórica, em 2012. O resultado representa uma redução de 0,3 ponto percentual em relação ao trimestre encerrado em agosto (5,3%). Na comparação com o mesmo período de 2025",
+"hora": "29/12 09:28",
+"p": 1798547335,
+"outros": []
+},
 {
 "id": 2035,
 "nota": 7,
@@ -70,6 +81,11 @@
 "f": "Veja",
 "t": "China alerta que ataque contra Cuba pode ‘minar’ paz em toda a América Latina",
 "l": "https://veja.abril.com.br/mundo/china-alerta-que-ataque-contra-cuba-pode-minar-paz-em-toda-a-america-latina/"
+},
+{
+"f": "Folha",
+"t": "Ataque dos EUA a Cuba testa disposição da China de manter apoio econômico à ilha",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/ataque-dos-eua-a-cuba-testam-disposicao-da-china-de-manter-apoio-economico-a-ilha.shtml"
 }
 ]
 },
