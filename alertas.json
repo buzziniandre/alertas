@@ -1,6 +1,28 @@
 {
-"atualizado": "29/12 13:00",
+"atualizado": "29/12 13:05",
 "alertas": [
+{
+"id": 2055,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula escolhe general Tomás Paiva para comandar GSI, dizem aliados",
+"link": "https://www.metropoles.com/colunas/milena-teixeira/lula-escolhe-general-tomas-paiva-para-comandar-gsi-dizem-aliados",
+"sub": "Presidente se reuniu com Tomás Paiva e Marcos Amaro na Granja do Torto nesta terça-feira e definiu o novo comando do GSI",
+"hora": "29/12 13:03",
+"p": 1798560235,
+"outros": []
+},
+{
+"id": 2054,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Lula escolhe comandante do Exército para a chefia do GSI no quarto mandato, dizem aliados",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/29/lula-escolhe-comandante-do-exercito-para-a-chefia-do-gsi-no-quarto-mandato-dizem-aliados.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva escolheu o comandante do Exército, general Tomás Paiva, para ser o ministro do Gabinete de Segurança Institucional (GSI). Ele se reuniu com Lula na manhã desta terça-feira na Granja do Torto, em Brasília, para uma conversa que formalizou o convite. A reunião co",
+"hora": "29/12 12:56",
+"p": 1798559765,
+"outros": []
+},
 {
 "id": 2052,
 "nota": 7,
