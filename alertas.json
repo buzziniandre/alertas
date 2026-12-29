@@ -1,5 +1,5 @@
 {
-"atualizado": "29/12 14:29",
+"atualizado": "29/12 14:34",
 "alertas": [
 {
 "id": 2071,
@@ -10,7 +10,13 @@
 "sub": "Lula define a troca e Rossano Maranhão deve assumir a presidência do Banco do Brasil.",
 "hora": "29/12 14:29",
 "p": 1798565375,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Lula bate o martelo e Tarciana Medeiros será substituída por Rossano Maranhão no comando do BB",
+"l": "https://valor.globo.com/financas/noticia/2026/12/29/lula-define-novo-presidente-do-bb-e-sinaliza-reorganizao-dos-bancos-pblicos.ghtml"
+}
+]
 },
 {
 "id": 2070,
@@ -120,17 +126,6 @@
 "l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/putin-liga-para-presidente-cubano-para-expressar-solidariedade-sobre-ataque-ilegal-dos-eua.htm"
 }
 ]
-},
-{
-"id": 2063,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Lula define novo presidente do BB e sinaliza reorganização dos bancos públicos",
-"link": "https://valor.globo.com/financas/noticia/2026/12/29/lula-define-novo-presidente-do-bb-e-sinaliza-reorganizao-dos-bancos-pblicos.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) comunicou à presidente do Banco do Brasil, Tarciana Medeiros, que bateu o martelo para a troca de comando na instituição estatal. Lula sinalizou que quer uma reorganização dos bancos públicos com uma maior atuação conjunta entre eles, de acordo com auxilia",
-"hora": "29/12 13:50",
-"p": 1798563020,
-"outros": []
 },
 {
 "id": 2062,
@@ -329,6 +324,11 @@
 "f": "UOL",
 "t": "EUA atacam Cuba: imagens de satélite mostram estragos do bombardeio em Havana, ordenado por Trump",
 "l": "https://mais.uol.com.br/v/17435743"
+},
+{
+"f": "Metrópoles",
+"t": "Cuba: líder opositor do atual regime é detido horas após ataque dos EUA.",
+"l": "https://www.metropoles.com/mundo/cuba-lider-opositor-do-atual-regime-e-detido-horas-apos-ataque-dos-eua"
 }
 ]
 },
