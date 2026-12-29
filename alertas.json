@@ -1,6 +1,23 @@
 {
-"atualizado": "29/12 14:14",
+"atualizado": "29/12 14:24",
 "alertas": [
+{
+"id": 2069,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Cuba acusa EUA de agressão e promete resistir a novos ataques",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/29/cuba-conselho-de-seguranca-na-onu.ghtm",
+"sub": "representante de Cuba na Organização das Nações Unidas, o embaixador Ernesto Soberón Guzmán, acusou os Estados Unidos de promover uma agressão militar contra a ilha e afirmou que o país está prepara...",
+"hora": "29/12 14:20",
+"p": 1798564838,
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "EUA defendem ataques a Cuba e dizem que país recebeu ajuda do Irã para estocar tecnologia",
+"l": "https://www.cnnbrasil.com.br/internacional/eua-defendem-ataques-a-cuba-e-dizem-que-pais-recebeu-ajuda-do-ira-para-estocar-tecnologia/"
+}
+]
+},
 {
 "id": 2068,
 "nota": 7,
@@ -69,6 +86,11 @@
 "f": "CNN Brasil",
 "t": "Em gesto a Cuba, embaixador do Brasil fará discurso em espanhol na ONU",
 "l": "https://www.cnnbrasil.com.br/blogs/priscila-yazbek/internacional/em-gesto-a-cuba-embaixador-do-brasil-fara-discurso-em-espanhol-na-onu/"
+},
+{
+"f": "UOL",
+"t": "Putin liga para presidente cubano para expressar solidariedade sobre ataque \"ilegal\" dos EUA",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/putin-liga-para-presidente-cubano-para-expressar-solidariedade-sobre-ataque-ilegal-dos-eua.htm"
 }
 ]
 },
@@ -153,7 +175,13 @@
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) acertou a troca no comando do Banco do Brasil (BB). A atual presidente, Tarciana Medeiros, deixará o cargo, e Rossano Maranhão foi convidado para assumir a instituição financeira. Ele já presidiu o banco durante o primeiro mandato de Lula. A troca acontece",
 "hora": "29/12 13:06",
 "p": 1798560361,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Lula trocará o comando do Banco do Brasil e escolhe Rossano Maranhão",
+"l": "https://www.poder360.com.br/poder-governo/lula-trocara-o-comando-do-banco-do-brasil-e-escolhe-rossano-maranhao/"
+}
+]
 },
 {
 "id": 2055,
@@ -196,6 +224,11 @@
 "f": "Veja",
 "t": "Na ONU, China e Rússia dizem que ataque a Cuba é ‘lei da selva’ e ‘neocolonialismo’ dos EUA",
 "l": "https://veja.abril.com.br/mundo/na-onu-china-e-russia-dizem-que-ataque-a-cuba-e-lei-da-selva-e-neocolonialismo-dos-eua/"
+},
+{
+"f": "UOL",
+"t": "Cuba acusa na ONU os EUA de colocar \"em grave perigo a segurança regional e internacional\" (embaixador)",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/cuba-acusa-na-onu-os-eua-de-colocar-em-grave-perigo-a-seguranca-regional-e-internacional-embaixador.htm"
 }
 ]
 },
