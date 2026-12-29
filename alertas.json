@@ -1,15 +1,37 @@
 {
-"atualizado": "29/12 04:38",
+"atualizado": "29/12 05:05",
 "alertas": [
+{
+"id": 2021,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Guilherme Mello pode ir para assessoria especial",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/29/guilherme-mello-pode-ir-para-assessoria-especial.ghtml",
+"sub": "Atual número dois do Ministério do Planejamento, Guilherme Mello pode ocupar a assessoria especial para temas econômicos que o presidente Luiz Inácio Lula da Silva avalia criar no Palácio do Planalto em seu quarto mandato. A informação foi antecipada pelo jornal O Estado de S. Paulo e confirmada pel",
+"hora": "29/12 05:00",
+"p": 1798531200,
+"outros": []
+},
+{
+"id": 2022,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "China e Rússia convocam reunião do CS da ONU",
+"link": "https://valor.globo.com/mundo/noticia/2026/12/29/china-e-russia-convocam-reuniao-do-cs-da-onu.ghtml",
+"sub": "Rússia e China convocaram para hoje uma reunião de emergência do Conselho de Segurança da ONU sobre os ataques dos EUA a Cuba, informou a missão russa junto às Nações Unidas. A reunião da principal instância decisória da entidade, na qual tanto os dois países solicitantes quanto os EUA têm poder de",
+"hora": "29/12 05:00",
+"p": 1798531200,
+"outros": []
+},
 {
 "id": 2020,
 "nota": 7,
 "fonte": "Metrópoles",
 "titulo": "Alcolumbre reajusta \"cotão\" e eleva auxílio-moradia em cerca de 90%",
 "link": "https://www.metropoles.com/brasil/alcolumbre-reajusta-cotao-e-eleva-auxilio-moradia-em-cerca-de-90",
-"sub": "Aumento de gastos parlamentares impacta percepção de disciplina fiscal e pressão sobre o orçamento público.",
-"hora": "29/12 04:36",
-"p": 1798529792,
+"sub": "Cota parlamentar deve subir cerca de 7% em fevereiro, e auxílio deve passar de R$ 5,5 mil para mais de R$ 10 mil mensais",
+"hora": "29/12 04:31",
+"p": 1798529475,
 "outros": []
 },
 {
@@ -337,7 +359,13 @@
 "sub": "O ataque dos Estados Unidos a Cuba, a cerca de uma semana do início do novo governo, desponta como primeiro teste do futuro chanceler, embaixador Audo Faleiro, que alinhou com o presidente Luiz Inácio Lula da Silva a reação à ofensiva bélica contra o vizinho latino-americano. A oito dias da posse de",
 "hora": "28/12 18:22",
 "p": 1798492961,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Ataque dos EUA a Cuba vira 1º teste de futuro chanceler",
+"l": "https://valor.globo.com/politica/noticia/2026/12/29/ataque-dos-eua-a-cuba-vira-1o-teste-de-futuro-chanceler.ghtml"
+}
+]
 },
 {
 "id": 2003,
@@ -761,6 +789,11 @@
 "f": "Poder360",
 "t": "Dívida pública deve subir 5,6 pontos percentuais do PIB em 2026",
 "l": "https://www.poder360.com.br/poder-economia/divida-publica-deve-subir-56-pontos-percentuais-do-pib-em-2026/"
+},
+{
+"f": "Valor",
+"t": "Tesouro revê para cima projeção de alta da dívida pública",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/29/tesouro-reve-para-cima-projecao-de-alta-da-divida-publica.ghtml"
 }
 ]
 },
@@ -1021,6 +1054,11 @@
 "f": "O Globo",
 "t": "Trump tenta evitar ser o pato manco",
 "l": "https://oglobo.globo.com/blogs/miriam-leitao/coluna/2026/12/trump-tenta-evitar-ser-o-pato-manco.ghtml"
+},
+{
+"f": "Valor",
+"t": "EUA atacam e ameaçam Cuba com ofensiva ‘devastadora’, se houver reação",
+"l": "https://valor.globo.com/mundo/noticia/2026/12/29/eua-atacam-e-ameacam-cuba-com-ofensiva-devastadora-se-houver-reacao.ghtml"
 }
 ]
 },
@@ -1114,6 +1152,11 @@
 "f": "Veja",
 "t": "A reação de Lula ao ataque dos EUA a Cuba e a cobrança feita ao Conselho de Segurança da ONU",
 "l": "https://veja.abril.com.br/mundo/a-reacao-de-lula-ao-ataque-dos-eua-a-cuba-e-a-cobranca-feita-ao-conselho-de-seguranca-da-onu/"
+},
+{
+"f": "Valor",
+"t": "Brasil condena ataque e cobra ação da ONU em carta",
+"l": "https://valor.globo.com/mundo/noticia/2026/12/29/brasil-condena-ataque-e-cobra-acao-da-onu-em-carta.ghtml"
 }
 ]
 },
