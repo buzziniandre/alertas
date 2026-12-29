@@ -1,6 +1,23 @@
 {
-"atualizado": "29/12 12:45",
+"atualizado": "29/12 12:57",
 "alertas": [
+{
+"id": 2052,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Na ONU, Rússia acusa EUA de neocolonialismo após ataque contra Cuba",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/na-onu-russia-acusa-eua-de-neocolonialismo-apos-ataque-contra-cuba.htm",
+"sub": "Na ONU, Rússia acusa EUA de neocolonialismo após ataque contra Cuba",
+"hora": "29/12 12:53",
+"p": 1798559630,
+"outros": [
+{
+"f": "Poder360",
+"t": "ONU diz que ataque dos EUA contra Cuba viola direito internacional",
+"l": "https://www.poder360.com.br/poder-videos/onu-diz-que-ataque-dos-eua-contra-cuba-viola-direito-internacional/"
+}
+]
+},
 {
 "id": 2051,
 "nota": 7,
@@ -10,7 +27,13 @@
 "sub": "O secretário-geral da ONU, António Guterres, instou, nesta terça-feira (29), a que se evite qualquer nova ação militar em Cuba, após os ataques perpetrados pelos Estados Unidos na ilha, durante uma reunião de emergência do Conselho de Segurança.",
 "hora": "29/12 12:38",
 "p": 1798558737,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Conselho de Segurança: chefe da ONU condena ação de EUA e apela por diálogo",
+"l": "https://www.metropoles.com/mundo/chefe-da-onu-abre-reuniao-do-conselho-de-seguranca-com-apelo-por-dialogo"
+}
+]
 },
 {
 "id": 2050,
@@ -422,11 +445,6 @@
 },
 {
 "f": "UOL",
-"t": "Conselho de Segurança discute ataque a Cuba; Guterres pede fim da violência",
-"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/29/conselho-de-seguranca-da-onu.ghtm"
-},
-{
-"f": "UOL",
 "t": "Secretário-geral da ONU pede moderação em reunião do Conselho de Segurança sobre Cuba",
 "l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/secretario-geral-da-onu-pede-moderacao-em-reuniao-do-conselho-de-seguranca-sobre-cuba.htm"
 },
@@ -434,6 +452,11 @@
 "f": "Veja",
 "t": "No Conselho de Segurança, chefe da ONU condena ataque a Cuba e fala em ‘erros’ dos EUA",
 "l": "https://veja.abril.com.br/mundo/no-conselho-de-seguranca-chefe-da-onu-condena-ataque-a-cuba-e-fala-em-erros-dos-eua/"
+},
+{
+"f": "CNN Brasil",
+"t": "Conselho de Segurança da ONU se réune sobre ataque dos EUA a Cuba",
+"l": "https://www.cnnbrasil.com.br/internacional/conselho-de-seguranca-da-onu-se-reune-sobre-ataque-dos-eua-a-cuba/"
 }
 ]
 },
