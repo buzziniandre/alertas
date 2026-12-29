@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 12:18",
+"atualizado": "29/12 12:29",
 "alertas": [
+{
+"id": 2048,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Brasil tenta enviar ajuda humanitária a Cuba, mas teme sofrer retaliação dos EUA | Figueiredo",
+"link": "https://mais.uol.com.br/v/17435744",
+"sub": "governo brasileiro tenta há bastante tempo enviar ajuda humanitária a Cuba, mas os obstáculos são enormes, confirmou uma fonte diplomática à coluna. Por não ter uma empresa estatal de navegação, o g...",
+"hora": "29/12 12:18",
+"p": 1798557534,
+"outros": []
+},
 {
 "id": 2047,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "O opositor cubano Manuel Cuesta Morúa, de 63 anos, conhecido por sua forte liderança na dissidência da ilha, foi detido na segunda-feira em Havana, pouco depois do ataque dos Estados Unidos contra instalações militares, denunciou nesta terça-feira a organização que ele preside. A prisão ocorreu em m",
 "hora": "29/12 12:13",
 "p": 1798557231,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "EUA atacam Cuba: imagens de satélite mostram estragos do bombardeio em Havana, ordenado por Trump",
+"l": "https://mais.uol.com.br/v/17435743"
+}
+]
 },
 {
 "id": 2046,
@@ -358,6 +375,16 @@
 "f": "O Globo",
 "t": "Conselho de Segurança da ONU se reúne para discutir ataque a Cuba em meio a pressão sobre Washington",
 "l": "https://oglobo.globo.com/mundo/noticia/2026/12/29/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-a-cuba-em-meio-a-pressao-sobre-washington.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Guterres condena ataque a Cuba e alerta para risco de escalada do conflito",
+"l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/guterres-condena-ataque-a-cuba-e-alerta-para-risco-de-escalada-do-conflito.ghtml"
+},
+{
+"f": "UOL",
+"t": "Conselho de Segurança discute ataque a Cuba; Guterres pede fim da violência",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/29/conselho-de-seguranca-da-onu.ghtm"
 }
 ]
 },
