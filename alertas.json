@@ -1,5 +1,5 @@
 {
-"atualizado": "29/12 16:04",
+"atualizado": "29/12 16:06",
 "alertas": [
 {
 "id": 2092,
@@ -10,6 +10,17 @@
 "sub": "Tesouro prevê déficit de até 0,5% do PIB em 2026, sinalizando cumprimento da meta fiscal.",
 "hora": "29/12 15:59",
 "p": 1798570752,
+"outros": []
+},
+{
+"id": 2094,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Na ONU, Brasil chama de 'ficção' justificativa dos EUA contra Cuba e critica interferência ampla na região",
+"link": "https://valor.globo.com/mundo/noticia/2026/12/29/na-onu-brasil-chama-de-fico-justificativa-dos-eua-contra-cuba-e-critica-interferncia-ampla-na-regio.ghtml",
+"sub": "Em reunião de emergência do Conselho de Segurança da ONU nesta terça-feira (29), Sérgio Danese, representante permanente do Brasil junto à organização, chamou de \"ficção\" a justificativa dos Estados Unidos para a ação militar recente do país em Cuba e rechaçou as intenções americanas, notadamente no",
+"hora": "29/12 15:57",
+"p": 1798570679,
 "outros": []
 },
 {
@@ -628,6 +639,11 @@
 "hora": "29/12 12:36",
 "p": 1798558576,
 "outros": [
+{
+"f": "Estadão",
+"t": "Kassab anuncia equipe de ministério das Cidades com ex-prefeitos de Sorocaba e Ribeirão Preto",
+"l": "https://www.estadao.com.br/politica/kassab-anuncia-equipe-de-ministerio-das-cidades-com-ex-prefeitos-de-sorocaba-e-ribeirao-preto/"
+},
 {
 "f": "UOL",
 "t": "Kassab confirma Duarte Nogueira como secretário-executivo do Ministério das Cidades",
