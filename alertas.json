@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 10:08",
+"atualizado": "29/12 10:23",
 "alertas": [
+{
+"id": 2040,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "EUA invoca ameaça a exportações de petróleo para justificar ataque em Cuba, mas setor questiona",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/eua-invoca-ameaca-a-exportacoes-de-petroleo-para-justificar-ataque-em-cuba-mas-setor-questiona.htm",
+"sub": "Uma das razões alegadas pelo governo de Donald Trump para atacar Cuba foi uma suposta ameaça às exportações americanas de petróleo e gás natural, uma afirmação que especialistas consideram duvidosa.",
+"hora": "29/12 10:14",
+"p": 1798550052,
+"outros": []
+},
 {
 "id": 2039,
 "nota": 7,
@@ -53,6 +64,11 @@
 "f": "UOL",
 "t": "Desemprego no Brasil cai a 5,0% em novembro, menor nível da série",
 "l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/brasil-tem-desemprego-de-50-no-tri-ate-novembro-diz-ibge.htm"
+},
+{
+"f": "O Globo",
+"t": "Desemprego atinge mínima histórica de 5%; o que esperar do mercado de trabalho em 2027?",
+"l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/desemprego-atinge-minima-historica-de-5percent-o-que-esperar-do-mercado-de-trabalho-em-2027.ghtml"
 }
 ]
 },
@@ -191,6 +207,11 @@
 "f": "Metrópoles",
 "t": "Conselho da ONU se reúne nesta terça para discutir ataque dos EUA em Cuba",
 "l": "https://www.metropoles.com/mundo/conselho-da-onu-se-reune-nesta-terca-para-discutir-ataque-dos-eua-em-cuba"
+},
+{
+"f": "O Globo",
+"t": "O que vai acontecer na reunião da ONU desta terça, e o que não se deve esperar",
+"l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/o-que-vai-acontecer-na-reuniao-da-onu-desta-terca-e-o-que-nao-se-deve-esperar.ghtml"
 }
 ]
 },
@@ -346,6 +367,11 @@
 "f": "UOL",
 "t": "Putin admite que míssil russo entrou no espaço aéreo finlandês",
 "l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/29/putin-admite-que-missil-russo-entrou-no-espaco-aereo-finlandes.htm"
+},
+{
+"f": "CNN Brasil",
+"t": "Putin afirma que míssil russo que entrou no espaço aéreo da Finlândia sofreu desvio de rota",
+"l": "https://www.cnnbrasil.com.br/internacional/putin-afirma-que-missil-russo-que-entrou-no-espaco-aereo-da-finlandia-sofreu-desvio-de-rota/"
 }
 ]
 },
@@ -767,6 +793,11 @@
 "f": "Folha",
 "t": "Dólar abre perto da estabilidade com investidores atentos ao cenário internacional",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-perto-da-estabilidade-com-investidores-atentos-ao-cenario-internacional.shtml"
+},
+{
+"f": "Metrópoles",
+"t": "Bolsa abre em alta de 0,34% um dia após EUA atacar Cuba",
+"l": "https://www.metropoles.com/brasil/bolsa-nesta-terca-29-12"
 }
 ]
 },
@@ -1631,6 +1662,11 @@
 "f": "Poder360",
 "t": "Flávio compara Brasil a Cuba e enaltece ação militar dos EUA",
 "l": "https://www.poder360.com.br/poder-congresso/flavio-compara-brasil-a-cuba-e-enaltece-acao-militar-dos-eua/"
+},
+{
+"f": "Metrópoles",
+"t": "Nikolas ironiza esquerdistas e sugere passagem \"só de ida\" para Cuba",
+"l": "https://www.metropoles.com/minas-gerais/nikolas-ironiza-esquerdistas-e-sugere-passagem-so-de-ida-para-cuba"
 }
 ]
 },
@@ -1694,6 +1730,11 @@
 "f": "Poder360",
 "t": "Câmera de segurança registra momento de ataque dos EUA a Cuba",
 "l": "https://www.poder360.com.br/poder-internacional/camera-de-seguranca-registra-momento-de-ataque-dos-eua-a-cuba/"
+},
+{
+"f": "Metrópoles",
+"t": "As ruas de Havana (por Marcos Magalhães)",
+"l": "https://www.metropoles.com/blog-do-noblat/artigos/as-ruas-de-havana-por-marcos-magalhaes"
 }
 ]
 },
