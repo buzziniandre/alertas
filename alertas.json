@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 11:17",
+"atualizado": "29/12 11:38",
 "alertas": [
+{
+"id": 2044,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Lula comunica troca no comando do Banco do Brasil e diz querer reorganizar bancos públicos",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/lula-comunica-troca-no-banco-do-brasil-e-diz-querer-reorganizar-bancos-publicos.shtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) comunicou à presidente do Banco do Brasil , Tarciana Medeiros, que bateu o martelo para a troca de comando na instituição estatal. Lula sinalizou que quer uma reorganização dos bancos públicos com uma maior atuação conjunta entre eles, de acordo com auxili",
+"hora": "29/12 11:34",
+"p": 1798554840,
+"outros": []
+},
 {
 "id": 2043,
 "nota": 7,
@@ -273,6 +284,11 @@
 "f": "UOL",
 "t": "O que esperar da ONU contra os EUA após ataque a Cuba?",
 "l": "https://noticias.uol.com.br/colunas/walter-maierovitch/2026/12/29/conselho-de-seguranca-da-onu-eua-ataque-a-cuba.htm"
+},
+{
+"f": "UOL",
+"t": "EUA estende proibição às suas companhias aéreas de sobrevoar Cuba até as 16h00 de Brasília",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/eua-estende-proibicao-as-suas-companhias-aereas-de-sobrevoar-cuba-ate-as-16h00-de-brasilia.htm"
 }
 ]
 },
@@ -346,7 +362,13 @@
 "sub": "Cota parlamentar deve subir cerca de 7% em fevereiro, e auxílio deve passar de R$ 5,5 mil para mais de R$ 10 mil mensais",
 "hora": "29/12 04:31",
 "p": 1798529475,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Alcolumbre autoriza aumento de 90% no auxílio-moradia dos senadores e uso de cota parlamentar para pagar serviços de IA",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/29/alcolumbre-autoriza-aumento-de-90percent-no-auxilio-moradia-dos-senadores-e-uso-de-cota-parlamentar-para-pagar-servicos-de-ia.ghtml"
+}
+]
 },
 {
 "id": 2019,
