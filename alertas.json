@@ -1,5 +1,5 @@
 {
-"atualizado": "29/12 04:07",
+"atualizado": "29/12 04:10",
 "alertas": [
 {
 "id": 2017,
@@ -2642,23 +2642,6 @@
 "hora": "27/12 04:20",
 "p": 1798356019,
 "outros": []
-},
-{
-"id": 1897,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Indefinição entre Podemos e PCdoB é último entrave para conclusão da montagem de Ministério no Lula 4",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/27/indefinicao-entre-podemos-e-pcdob-e-ultimo-entrave-para-conclusao-da-montagem-de-ministerio-no-lula-4.ghtml",
-"sub": "Com 20 ministros anunciados e outros 20 já definidos, a conclusão da montagem do Ministério para o quarto mandato do presidente Luiz Inácio Lula da Silva depende, no cenário de hoje, apenas da decisão sobre qual partido comandará a pasta do Empreendedorismo. A dúvida do petista está entre entregar o",
-"hora": "27/12 04:00",
-"p": 1798354801,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Partidos de esquerda buscam PT e Planalto para cobrar espaço no Lula 4",
-"l": "https://www.metropoles.com/colunas/milena-teixeira/partidos-de-esquerda-buscam-pt-e-planalto-para-cobrar-espaco-no-lula-4"
-}
-]
 }
 ]
 }
