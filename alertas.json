@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 18:13",
+"atualizado": "29/12 18:52",
 "alertas": [
+{
+"id": 2057,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "‘Comunista’, ex-prefeita e ex-líder estudantil: quem é Luciana Santos, futura ministra do Empreendedorismo",
+"link": "https://valor.globo.com/politica/noticia/2026/12/29/comunista-ex-prefeita-e-ex-lder-estudantil-quem-luciana-santos-futura-ministra-do-empreendedorismo.ghtml",
+"sub": "Presidente nacional licenciada do PCdoB, a ministra Luciana Santos deixará o comando do Ministério de Ciência, Tecnologia e Inovação e assumirá o Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte no próximo mandato do presidente Luiz Inácio Lula da Silva (PT). Em seu luga",
+"hora": "29/12 18:43",
+"p": 1798580619,
+"outros": []
+},
 {
 "id": 2111,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "Desistência de Bráulio Borges da SPE na Fazenda gera incerteza sobre a equipe econômica de Trabuco.",
 "hora": "29/12 18:04",
 "p": 1798578282,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Bráulio Borges desiste de compor equipe de Trabuco na Fazenda",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/29/braulio-borges-desiste-de-compor-equipe-de-trabuco-na-fazenda.ghtml"
+}
+]
 },
 {
 "id": 2110,
@@ -63,6 +80,11 @@
 "f": "Folha",
 "t": "Governo aciona Lei de Reciprocidade contra União Europeia por restrições ao agro brasileiro",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/governo-aciona-lei-de-reciprocidade-contra-uniao-europeia-por-restricoes-ao-agro-brasileiro.shtml"
+},
+{
+"f": "CNN Brasil",
+"t": "\"Restrições injustificadas e discriminatórias\": setor produtivo apoia reciprocidade contra UE",
+"l": "https://www.cnnbrasil.com.br/agro/setores-de-mel-e-proteina-animal-apoiam-medida-de-reciprocidade-contra-ue/"
 }
 ]
 },
@@ -118,6 +140,11 @@
 "f": "Metrópoles",
 "t": "Cuba: líder opositor do atual regime é detido horas após ataque dos EUA.",
 "l": "https://www.metropoles.com/mundo/cuba-lider-opositor-do-atual-regime-e-detido-horas-apos-ataque-dos-eua"
+},
+{
+"f": "CNN Brasil",
+"t": "Dissidentes cubanos são detidos após ataques dos EUA, dizem grupos de direitos humanos",
+"l": "https://www.cnnbrasil.com.br/internacional/dissidentes-cubanos-sao-detidos-apos-ataques-dos-eua-dizem-grupos-de-direitos-humanos/"
 }
 ]
 },
@@ -161,6 +188,11 @@
 "f": "Metrópoles",
 "t": "Brasil inicia processo de reciprocidade contra União Europeia",
 "l": "https://www.metropoles.com/brasil/brasil-reciprocidade-uniao-europeia-frango-mel"
+},
+{
+"f": "Poder360",
+"t": "Governo Lula pede aplicação da Lei da Reciprocidade contra a Europa",
+"l": "https://www.poder360.com.br/poder-governo/governo-lula-pede-aplicacao-da-lei-da-reciprocidade-contra-a-europa/"
 }
 ]
 },
@@ -233,6 +265,16 @@
 "f": "UOL",
 "t": "'Intimidade com Lula é ponto forte e fraco do novo ministro da Justiça', diz Charleaux",
 "l": "https://mais.uol.com.br/v/17435830"
+},
+{
+"f": "Valor",
+"t": "Marco Aurélio vence queda de braço no PT, mas deve enfrentar resistência de outros Poderes à frente do MJ",
+"l": "https://valor.globo.com/politica/noticia/2026/12/29/marco-aurlio-vence-queda-de-brao-no-pt-mas-deve-enfrentar-resistncia-de-outros-poderes-frente-do-mj.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "O comentário de Gilmar após convite de Lula para Marco Aurélio na Justiça",
+"l": "https://www.metropoles.com/colunas/andreza-matais/o-comentario-de-gilmar-apos-convite-de-lula-para-marco-aurelio-na-justica"
 }
 ]
 },
@@ -308,6 +350,11 @@
 "f": "Valor",
 "t": "Rossano Maranhão será novo presidente do BB no lugar de Tarciana Medeiros",
 "l": "https://valor.globo.com/financas/noticia/2026/12/29/bb-confirma-substituicao-de-tarciana-medeiros-por-rossano-maranhao-na-presidencia.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Banco do Brasil fecha em alta de mais de 2% após indicação de Rossano Maranhão à presidência",
+"l": "https://www.cnnbrasil.com.br/economia/money/mercado/banco-do-brasil-fecha-em-alta-de-mais-de-2-apos-indicacao-de-rossano-maranhao-a-presidencia/"
 }
 ]
 },
@@ -375,7 +422,13 @@
 "sub": "O governo registrou em novembro um déficit nas contas públicas de R$ 9,1 bilhões. Esse resultado é melhor do que o registrado no mesmo período do ano passado, quando foi contabilizado um déficit de R$ 21,1 bilhões. O governo atribui esse resultado principalmente com aumento das receitas. Os gastos a",
 "hora": "29/12 15:56",
 "p": 1798570561,
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "Governo Central tem déficit de R$ 9,1 bilhões em novembro",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/governo-central-tem-deficit-de-r-9-1-bilhoes-em-novembro"
+}
+]
 },
 {
 "id": 2091,
@@ -804,7 +857,13 @@
 "sub": "O economista Rossano Maranhão Pinto deve voltar ao comando do Banco do Brasil, que já havia liderado entre o fim de 2004 e o término de 2006, no primeiro governo Lula. Conforme o jornal Folha de S.Paulo, o presidente Luiz Inácio Lula da Silva já bateu o martelo pelo nome de Rossano. Funcionário de c",
 "hora": "29/12 13:54",
 "p": 1798563274,
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Quem é Rossano Maranhão, executivo que volta ao comando do Banco do Brasil",
+"l": "https://www.estadao.com.br/economia/quem-e-rossano-maranhao-executivo-que-volta-ao-comando-do-banco-do-brasil/"
+}
+]
 },
 {
 "id": 2065,
