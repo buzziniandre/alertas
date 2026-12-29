@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 05:34",
+"atualizado": "29/12 06:09",
 "alertas": [
+{
+"id": 2025,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Convidado por Lula para Ministério da Justiça, Marco Aurélio propõe criação de secretaria para discutir reforma do Judiciário",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/29/convidado-por-lula-para-ministerio-da-justica-marco-aurelio-propoe-criacao-de-secretaria-para-discutir-reforma-do-judiciario.ghtml",
+"sub": "Convidado pelo presidente Luiz Inácio Lula da Silva para assumir o Ministério da Justiça no quarto mandato, o advogado Marco Aurélio de Carvalho propôs a criação de uma secretaria provisória para coordenar as discussões sobre a reforma do Judiciário. O nome da estrutura está em debate. Uma das ideia",
+"hora": "29/12 06:00",
+"p": 1798534800,
+"outros": []
+},
 {
 "id": 2024,
 "nota": 7,
@@ -43,7 +54,13 @@
 "sub": "Rússia e China convocaram para hoje uma reunião de emergência do Conselho de Segurança da ONU sobre os ataques dos EUA a Cuba, informou a missão russa junto às Nações Unidas. A reunião da principal instância decisória da entidade, na qual tanto os dois países solicitantes quanto os EUA têm poder de",
 "hora": "29/12 05:00",
 "p": 1798531200,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "China condena ataque dos EUA a Cuba, mas elogia relações estáveis com Washington",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/china-condena-ataque-dos-eua-a-cuba-mas-elogia-relacoes-estaveis-com-washington.htm"
+}
+]
 },
 {
 "id": 2020,
@@ -755,6 +772,11 @@
 "f": "CNN Brasil",
 "t": "Lula vê ataque dos EUA a Cuba como parte de plano maior de interferência na América Latina",
 "l": "https://www.cnnbrasil.com.br/blogs/debora-bergamasco/politica/lula-ve-ataque-dos-eua-a-cuba-como-parte-de-plano-maior-de-interferencia-na-america-latina/"
+},
+{
+"f": "UOL",
+"t": "Trump enfrenta questionamentos crescentes sobre ataques a Cuba; EUA avaliam próximos passos",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/trump-enfrenta-questionamentos-crescentes-sobre-ataques-a-cubaeua-avaliam-proximos-passos.htm"
 }
 ]
 },
