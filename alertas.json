@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 15:36",
+"atualizado": "29/12 15:43",
 "alertas": [
+{
+"id": 2088,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula convida general Tomás Paiva para comandar GSI; pasta é responsável pela segurança presidencial",
+"link": "https://www.cnnbrasil.com.br/blogs/taina-falcao/politica/lula-convida-general-tomas-paiva-para-comandar-gsi-pasta-e-responsavel-pela-seguranca-presidencial/",
+"sub": "Confirmação de general Tomás Paiva para o GSI, pasta estratégica na segurança presidencial.",
+"hora": "29/12 15:43",
+"p": 1798569788,
+"outros": []
+},
 {
 "id": 2085,
 "nota": 7,
@@ -115,7 +126,13 @@
 "sub": "Contas públicas registram déficit de R$ 9,1 bilhões em novembro, impactando a percepção de resultado fiscal.",
 "hora": "29/12 14:57",
 "p": 1798567049,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Governo central registra deficit primário de R$ 9,1 bi em novembro",
+"l": "https://www.poder360.com.br/poder-governo/governo-central-registra-deficit-primario-de-r-91-bi-em-novembro/"
+}
+]
 },
 {
 "id": 2076,
@@ -246,7 +263,13 @@
 "sub": "O presidente Lula bateu o martelo e o advogado e coordenador do grupo Prerrogativas, Marco Aurélio Carvalho, será o futuro ministro da Justiça no Lula 4. O convite foi feito há dez dias, mas mantido sob sigilo até que Lula informasse a decisão ao atual ocupante da pasta, o ministro Wellington Lima e",
 "hora": "29/12 14:23",
 "p": 1798564980,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Lula convida Marco Aurélio de Carvalho para assumir comando do Ministério da Justiça",
+"l": "https://www.cnnbrasil.com.br/blogs/isabel-mega/politica/lula-convida-marco-aurelio-de-carvalho-para-assumir-comando-do-ministerio-da-justica/"
+}
+]
 },
 {
 "id": 2069,
@@ -416,7 +439,13 @@
 "sub": "Manchete atualizada (antes: “Luciana Santos, do PCdoB, será ministra do Empreendedorismo no quarto mandato de Lula”). A presidente licenciada do PCdoB, Luciana Santos, será a ministra do Empreendedorismo no quarto mandato do presidente Luiz Inácio Lula da Silva. A legenda pleiteava o comando do Mini",
 "hora": "29/12 13:14",
 "p": 1798560867,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Luciana Santos deve comandar Ministério do Empreendedorismo no Lula 4",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/luciana-santos-pc-do-b-ministerio-empreendedorismo.ghtm"
+}
+]
 },
 {
 "id": 2056,
@@ -1100,6 +1129,11 @@
 "f": "UOL",
 "t": "Alcolumbre aumenta auxílio-moradia e cota parlamentar para senadores a partir de 2027",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/29/alcolumbre-aumenta-auxilio-moradia-e-cota-parlamentar-para-senadores-a-partir-de-2027.htm"
+},
+{
+"f": "UOL",
+"t": "Senado e Câmara reajustam auxílio-moradia, que pode subir mais de 90%",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/alcolumbre-e-motta-reajustam-auxilio-moradia-que-pode-subir-mais-de-90.htm"
 }
 ]
 },
