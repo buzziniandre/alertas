@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 05:05",
+"atualizado": "29/12 05:20",
 "alertas": [
+{
+"id": 2023,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Casa Branca mantém novos ataques a Cuba em aberto antes de reunião no Conselho de Segurança da ONU",
+"link": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/29/casa-branca-mantem-novos-ataques-a-cuba-em-aberto-antes-de-reuniao-no-conselho-de-seguranca-da-onu.htm",
+"sub": "pós ofensiva da madrugada de segunda-feira (28) e rompimento diplomático anunciado por Havana, Washington pressiona por mudanças na ilha sob protagonismo do secretário de Estado dos Estados Unidos, M...",
+"hora": "29/12 05:13",
+"p": 1798532024,
+"outros": []
+},
 {
 "id": 2021,
 "nota": 8,
@@ -1059,6 +1070,11 @@
 "f": "Valor",
 "t": "EUA atacam e ameaçam Cuba com ofensiva ‘devastadora’, se houver reação",
 "l": "https://valor.globo.com/mundo/noticia/2026/12/29/eua-atacam-e-ameacam-cuba-com-ofensiva-devastadora-se-houver-reacao.ghtml"
+},
+{
+"f": "Valor (impresso)",
+"t": "EUA atacam Cuba e podem lançar nova ofensiva caso Havana opte por retaliação",
+"l": "https://valor.globo.com/impresso/noticia/2026/12/29/eua-atacam-cuba-e-podem-lancar-nova-ofensiva-caso-havana-opte-por-retaliacao.ghtml"
 }
 ]
 },
@@ -1936,7 +1952,13 @@
 "sub": "Brasil avalia pedir reunião de emergência da ONU sobre ataques a Cuba.",
 "hora": "28/12 11:13",
 "p": 1798467183,
-"outros": []
+"outros": [
+{
+"f": "Valor (impresso)",
+"t": "Investidores monitoram tensão no Caribe",
+"l": "https://valor.globo.com/financas/noticia/2026/12/29/investidores-monitoram-tensao-no-caribe.ghtml"
+}
+]
 },
 {
 "id": 1932,
