@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 00:06",
+"atualizado": "29/12 00:08",
 "alertas": [
+{
+"id": 2017,
+"nota": 7,
+"fonte": "PlatôBR",
+"titulo": "Sistema S terá R$ 589 milhões a menos nos caixas em 2027",
+"link": "https://platobr.com.br/sistema-s-tera-r-589-milhoes-a-menos-nos-caixas-em-2027",
+"sub": "O Senac e o Sesc terão R$ 589 milhões a menos em recursos em 2027, segundo estimativa das próprias instituições. A redução decorre do Imposto Seletivo —apelidado de \"Imposto do Pecado\" —, que dobra de 3,5% para 7% a remuneração da Receita Federal pela arrecadação das contribuições do Sistema S. A mu",
+"hora": "29/12 00:08",
+"p": 1798513680,
+"outros": []
+},
 {
 "id": 2016,
 "nota": 7,
