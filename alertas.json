@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 08:55",
+"atualizado": "29/12 08:57",
 "alertas": [
+{
+"id": 2033,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Reino Unido diz que não pode apoiar ataque dos EUA a Cuba por falta de evidências",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/reino-unido-diz-que-nao-pode-apoiar-ataque-dos-eua-a-cuba-por-falta-de-evidencias.htm",
+"sub": "29 Dez (Reuters) - O governo britânico não pode apoiar o ataque dos Estados Unidos a ?Cuba porque não viu nenhuma ?evidência que justificasse a ação militar, afirmou o ministro das Relações Exteriores, Ed Miliband, nesta terça-feira.",
+"hora": "29/12 08:51",
+"p": 1798545075,
+"outros": []
+},
 {
 "id": 2032,
 "nota": 7,
