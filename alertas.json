@@ -1,5 +1,5 @@
 {
-"atualizado": "29/12 16:06",
+"atualizado": "29/12 16:08",
 "alertas": [
 {
 "id": 2092,
@@ -10,6 +10,17 @@
 "sub": "Tesouro prevê déficit de até 0,5% do PIB em 2026, sinalizando cumprimento da meta fiscal.",
 "hora": "29/12 15:59",
 "p": 1798570752,
+"outros": []
+},
+{
+"id": 2095,
+"nota": 8,
+"fonte": "Estadão",
+"titulo": "Lula escolhe Rossano Maranhão como presidente do BB e comunica decisão a Tarciana Medeiros",
+"link": "https://www.estadao.com.br/economia/lula-escolhe-rossano-maranhao-como-presidente-do-bb-e-comunica-decisao-a-tarciana-medeiros/",
+"sub": "Lula escolhe oficialmente Rossano Maranhão como presidente do Banco do Brasil e comunica Tarciana Medeiros.",
+"hora": "29/12 15:59",
+"p": 1798570742,
 "outros": []
 },
 {
@@ -274,6 +285,16 @@
 "f": "SBT News",
 "t": "Embaixador diz que Cuba não vai renunciar ao direito de se defender",
 "l": "https://sbtnews.sbt.com.br/noticia/mundo/embaixador-diz-que-cuba-nao-vai-renunciar-ao-direito-de-se-defender"
+},
+{
+"f": "UOL",
+"t": "Na ONU, Cuba cita ataques e sanções e critica países latinos que apoiam EUA",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/29/conselho-seguranca-onu-cuba-paises-latinos.ghtm"
+},
+{
+"f": "Poder360",
+"t": "Embaixador dos EUA mostra possíveis armamentos de Cuba em reunião da ONU",
+"l": "https://www.poder360.com.br/poder-internacional/embaixador-dos-eua-mostra-possiveis-armamentos-de-cuba-em-reuniao-da-onu/"
 }
 ]
 },
@@ -676,6 +697,11 @@
 "f": "UOL",
 "t": "Medo de retaliação dos EUA impede Brasil de enviar ajuda humanitária a Cuba | Janaína Figueiredo",
 "l": "https://mais.uol.com.br/v/17435753"
+},
+{
+"f": "Folha",
+"t": "Movimentos sociais de esquerda organizam envio de ajuda humanitária a Cuba",
+"l": "https://www1.folha.uol.com.br/mundo/2026/12/movimentos-sociais-de-esquerda-organizam-envio-de-ajuda-humanitaria-a-cuba.shtml"
 }
 ]
 },
