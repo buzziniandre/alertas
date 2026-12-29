@@ -1,5 +1,5 @@
 {
-"atualizado": "29/12 07:20",
+"atualizado": "29/12 07:46",
 "alertas": [
 {
 "id": 2027,
@@ -131,6 +131,17 @@
 "sub": "A transição no comando do Ministério da Defesa começou com uma rodada de conversas de Márcio Elias Rosa com atual ministro José Múcio Monteiro e os chefes das Forças Armadas. Escolhido pelo presidente Luiz Inácio Lula da Silva para substituir José Múcio, o futuro ministro já se reuniu com os comanda",
 "hora": "29/12 04:05",
 "p": 1798527940,
+"outros": []
+},
+{
+"id": 2028,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Bloqueio, crise humanitária e ameaça militar: Entenda a estratégia de Trump para derrubar regime cubano",
+"link": "https://oglobo.globo.com/mundo/noticia/2026/12/29/bloqueio-crise-humanitaria-e-ameaca-militar-entenda-a-estrategia-de-trump-para-derrubar-regime-cubano.ghtml",
+"sub": "Antes da invasão americana a Havana nesta segunda-feira, os Estados Unidos já bloqueavam, desde janeiro, quase todas as importações de petróleo para Cuba . Também pressionavam os líderes cubanos a se exilarem na Turquia e sinalizavam que poderiam usar a força militar. O bloqueio levou a apagões gene",
+"hora": "29/12 03:33",
+"p": 1798526031,
 "outros": []
 },
 {
@@ -327,6 +338,11 @@
 "f": "O Globo",
 "t": "'Vai e vem da Esplanada': Veja os 20 ministros anunciados por Lula e quais são as últimas dúvidas do presidente",
 "l": "https://oglobo.globo.com/politica/especial/vai-e-vem-da-esplanada-veja-os-20-ministros-anunciados-por-lula-e-quais-sao-as-ultimas-duvidas-do-presidente.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Membro permanente do Conselho de Segurança, Reino Unido diz não ver provas que justifiquem ataque dos EUA a Cuba",
+"l": "https://www.cnnbrasil.com.br/internacional/membro-permanente-do-conselho-de-seguranca-reino-unido-diz-nao-ver-provas-que-justifiquem-ataque-dos-eua-a-cuba/"
 }
 ]
 },
@@ -2766,17 +2782,6 @@
 "sub": "No quarto mandato de Lula, o ex-governador da Bahia terá de destravar a pauta de minerais críticos e conciliar metas climáticas com o avanço do petróleo",
 "hora": "27/12 08:52",
 "p": 1798372354,
-"outros": []
-},
-{
-"id": 1901,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "O pedido de Lula ao futuro ministro da Defesa",
-"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-pedido-de-lula-ao-futuro-ministro-da-defesa.ghtml",
-"sub": "Márcio Elias Rosa não só foi anunciado dias atrás como futuro ministro da Defesa, como já recebeu uma primeira \"missão\" de Lula: apresentar, junto com José Múcio, sugestões de nomes para as Forças Armadas e o Estado-Maior. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da",
-"hora": "27/12 07:40",
-"p": 1798368001,
 "outros": []
 }
 ]
