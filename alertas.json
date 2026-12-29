@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 16:36",
+"atualizado": "29/12 16:45",
 "alertas": [
+{
+"id": 2099,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Bráulio Borges desiste de integrar equipe de Trabuco na Fazenda",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/29/braulio-borges-desiste-de-integrar-equipe-de-trabuco-na-fazenda.htm",
+"sub": "O economista Bráulio Borges desistiu de integrar a equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco. Segundo apurou a coluna, ele informou ao futuro ministro a desistência ainda na semana passada. É a primeira baixa na equipe anunciada pelo futuro ministro.",
+"hora": "29/12 16:42",
+"p": 1798573338,
+"outros": []
+},
 {
 "id": 2098,
 "nota": 7,
@@ -47,6 +58,11 @@
 "f": "UOL",
 "t": "BB confirma indicação de Rossano Maranhão para substituir Tarciana Medeiros",
 "l": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/29/bb-confirma-indicacao-de-rossano-maranhao-para-substituir-tarciana-medeiros.ghtm"
+},
+{
+"f": "UOL",
+"t": "BB confirma indicação de Rossano Maranhão para substituir Tarciana Medeiros",
+"l": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/29/bb-confirma-indicacao-de-rossano-maranhao-para-substituir-tarciana-medeiros.htm"
 },
 {
 "f": "O Globo",
@@ -1363,6 +1379,11 @@
 "f": "Metrópoles",
 "t": "Cleitinho diz que vai acionar a Justiça contra reajuste no auxílio-moradia",
 "l": "https://www.metropoles.com/minas-gerais/cleitinho-diz-que-vai-acionar-a-justica-contra-reajuste-no-auxilio-moradia"
+},
+{
+"f": "Poder360",
+"t": "Alcolumbre aumenta valor do auxílio-moradia em 89%, para R$ 10.400",
+"l": "https://www.poder360.com.br/poder-congresso/alcolumbre-aumenta-valor-do-auxilio-moradia-em-89-para-r-10-400/"
 }
 ]
 },
