@@ -1,5 +1,5 @@
 {
-"atualizado": "29/12 17:09",
+"atualizado": "29/12 17:16",
 "alertas": [
 {
 "id": 2106,
@@ -10,6 +10,17 @@
 "sub": "Lula exclui federação PSOL-Rede da Esplanada dos Ministérios, definindo composição da base.",
 "hora": "29/12 17:08",
 "p": 1798574939,
+"outros": []
+},
+{
+"id": 2107,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "É factível esforço fiscal para entregar superávit primário acima de R$ 80 bilhões em 2027, diz Leal",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/29/factvel-esforo-fiscal-para-entregar-supervit-primrio-acima-de-r-80-bilhes-em-2027-diz-leal.ghtml",
+"sub": "O secretário do Tesouro Nacional, Daniel Cardoso Leal, disse nesta terça-feira (29) que é factível o governo central \"entregar\" um esforço fiscal para fechar 2027 com superávit primário acima de R$ 80 bilhões. O Projeto de Lei Orçamentária Anual (Ploa) de 2027, aprovado, prevê um superávit primário",
+"hora": "29/12 17:08",
+"p": 1798574887,
 "outros": []
 },
 {
