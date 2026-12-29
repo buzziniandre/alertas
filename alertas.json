@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 13:09",
+"atualizado": "29/12 13:12",
 "alertas": [
+{
+"id": 2057,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Luciana Santos, do PCdoB, será ministra do Empreendedorismo no quarto mandato de Lula",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/29/luciana-santos-do-pcdob-sera-ministra-do-empreendedorismo-no-quarto-mandato-de-lula.ghtml",
+"sub": "Manchete atualizada (antes: “Lula escolhe Luciana Santos para o Empreendedorismo, ajusta espaço do PCdoB e inicia nova fase de definições para a Esplanada”). A presidente licenciada do PCdoB, Luciana Santos, será a ministra do Empreendedorismo no quarto mandato do presidente Luiz Inácio Lula da Silv",
+"hora": "29/12 13:12",
+"p": 1798560727,
+"outros": []
+},
 {
 "id": 2056,
 "nota": 8,
@@ -10,13 +21,7 @@
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) acertou a troca no comando do Banco do Brasil (BB). A atual presidente, Tarciana Medeiros, deixará o cargo, e Rossano Maranhão foi convidado para assumir a instituição financeira. Ele já presidiu o banco durante o primeiro mandato de Lula. A troca acontece",
 "hora": "29/12 13:06",
 "p": 1798560361,
-"outros": [
-{
-"f": "O Globo",
-"t": "Lula escolhe Luciana Santos para o Empreendedorismo, ajusta espaço do PCdoB e inicia nova fase de definições para a Esplanada",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/29/luciana-santos-do-pcdob-sera-ministra-do-empreendedorismo-no-quarto-mandato-de-lula.ghtml"
-}
-]
+"outros": []
 },
 {
 "id": 2055,
@@ -105,7 +110,13 @@
 "sub": "governo brasileiro tenta há bastante tempo enviar ajuda humanitária a Cuba, mas os obstáculos são enormes, confirmou uma fonte diplomática à coluna. Por não ter uma empresa estatal de navegação, o g...",
 "hora": "29/12 12:18",
 "p": 1798557534,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Medo de retaliação dos EUA impede Brasil de enviar ajuda humanitária a Cuba | Janaína Figueiredo",
+"l": "https://mais.uol.com.br/v/17435753"
+}
+]
 },
 {
 "id": 2047,
