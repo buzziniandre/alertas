@@ -1,6 +1,23 @@
 {
-"atualizado": "29/12 15:16",
+"atualizado": "29/12 15:19",
 "alertas": [
+{
+"id": 2081,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Na ONU, Brasil condena ataque dos EUA a Cuba: \"afronta à soberania\"",
+"link": "https://www.metropoles.com/mundo/na-onu-brasil-condena-ataque-dos-eua-a-cuba-afronta-a-soberania",
+"sub": "Em discurso, embaixador Sérgio Danese reforçou a posição brasileira de condenação ao ataque realizado pelos Estados Unidos",
+"hora": "29/12 15:17",
+"p": 1798568237,
+"outros": [
+{
+"f": "Poder360",
+"t": "Na ONU, Brasil questiona Trump e diz que Cuba não é uma ameaça",
+"l": "https://www.poder360.com.br/poder-governo/na-onu-brasil-questiona-trump-e-diz-que-cuba-nao-e-uma-ameaca/"
+}
+]
+},
 {
 "id": 2080,
 "nota": 7,
@@ -1008,6 +1025,11 @@
 "f": "CNN Brasil",
 "t": "Alcolumbre eleva valor do auxílio-moradia e da cota parlamentar de senadores; mudanças valem a partir de 2027",
 "l": "https://www.cnnbrasil.com.br/politica/alcolumbre-eleva-valor-do-auxilio-moradia-e-da-cota-parlamentar-de-senadores-mudancas-valem-a-partir-de-2027/"
+},
+{
+"f": "UOL",
+"t": "Alcolumbre aumenta auxílio-moradia e cota parlamentar para senadores a partir de 2027",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/29/alcolumbre-aumenta-auxilio-moradia-e-cota-parlamentar-para-senadores-a-partir-de-2027.htm"
 }
 ]
 },
