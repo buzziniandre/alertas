@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 16:45",
+"atualizado": "29/12 16:48",
 "alertas": [
+{
+"id": 2101,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "EUA atacam Cuba: Conselho de Segurança da ONU faz reunião de emergência após ameaça de novos ataques",
+"link": "https://mais.uol.com.br/v/17435811",
+"sub": "s potências mundiais se reúnem em caráter de urgência no Conselho de Segurança da ONU, nesta terça-feira (29), para discutir a situação em Cuba, sob ameaça de novos ataques do presidente americano, D...",
+"hora": "29/12 16:44",
+"p": 1798573499,
+"outros": []
+},
 {
 "id": 2099,
 "nota": 8,
@@ -10,6 +21,17 @@
 "sub": "O economista Bráulio Borges desistiu de integrar a equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco. Segundo apurou a coluna, ele informou ao futuro ministro a desistência ainda na semana passada. É a primeira baixa na equipe anunciada pelo futuro ministro.",
 "hora": "29/12 16:42",
 "p": 1798573338,
+"outros": []
+},
+{
+"id": 2100,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula bate o martelo, escolhe Marco Aurélio para Justiça e comunica decisão a atual ministro",
+"link": "https://mais.uol.com.br/v/17435807",
+"sub": "presidente Lula bateu o martelo e o advogado e coordenador do grupo Prerrogativas, Marco Aurélio Carvalho, será o futuro ministro da Justiça no Lula 4. O convite foi feito há dez dias, mas mantido s...",
+"hora": "29/12 16:38",
+"p": 1798573080,
 "outros": []
 },
 {
