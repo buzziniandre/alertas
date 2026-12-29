@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 16:55",
+"atualizado": "29/12 17:06",
 "alertas": [
+{
+"id": 2105,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Governo Lula oferece Sebrae ao Podemos e avalia mais espaços para o partido para fechar aliança",
+"link": "https://mais.uol.com.br/v/17435815",
+"sub": "missários do presidente Luiz Inácio Lula da Silva (PT) confirmaram à cúpula do Podemos que o partido terá o comando do Sebrae (Serviço Brasileiro de Apoio às Micro e Pequenas Empresas). Dessa forma, ...",
+"hora": "29/12 16:57",
+"p": 1798574276,
+"outros": []
+},
 {
 "id": 2047,
 "nota": 7,
@@ -24,6 +35,17 @@
 ]
 },
 {
+"id": 2104,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Lula define Tomás Paiva para o GSI e Luciana Santos para o Empreendedorismo",
+"link": "https://www.estadao.com.br/politica/lula-define-tomas-paiva-para-o-gsi-e-luciana-santos-para-o-empreendedorismo/",
+"sub": "Lula define Tomás Paiva para o GSI e Luciana Santos para o Empreendedorismo.",
+"hora": "29/12 16:54",
+"p": 1798574081,
+"outros": []
+},
+{
 "id": 2103,
 "nota": 7,
 "fonte": "G1",
@@ -32,7 +54,23 @@
 "sub": "O governo brasileiro pediu, na segunda-feira (28), ao Comitê Interministerial de Negociação e Contramedidas Econômicas e Comerciais o início do processo para aplicar a Lei da Reciprocidade Econômica contra a União Europeia (UE). A solicitação foi apresentada em conjunto pelos ministérios das Relaçõe",
 "hora": "29/12 16:50",
 "p": 1798573828,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Governo inicia processo para acionar lei de reciprocidade contra UE",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-inicia-processo-para-acionar-lei-de-reciprocidade-contra-ue/"
+},
+{
+"f": "UOL",
+"t": "Brasil inicia procedimentos para usar Lei de Reciprocidade contra União Europeia",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/brasil-inicia-procedimentos-para-usar-lei-de-reciprocidade-contra-uniao-europeia.htm"
+},
+{
+"f": "Veja",
+"t": "Governo pede aplicação da Lei de Reciprocidade contra União Europeia",
+"l": "https://veja.abril.com.br/brasil/governo-pede-aplicacao-da-lei-de-reciprocidade-contra-uniao-europeia/"
+}
+]
 },
 {
 "id": 2101,
@@ -98,7 +136,13 @@
 "sub": "Presidente do Senado promulga reajustes salariais para servidores do Judiciário, TCU, MPU e Senado, gerando impacto fiscal adicional.",
 "hora": "29/12 16:28",
 "p": 1798572530,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Alcolumbre promulga reajustes salariais para servidores do TCU, MPU, Judiciário e Senado",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/29/alcolumbre-promulga-reajustes-salariais-para-servidores-do-tcu-mpu-judiciario-e-senado.htm"
+}
+]
 },
 {
 "id": 2096,
@@ -110,11 +154,6 @@
 "hora": "29/12 16:12",
 "p": 1798571540,
 "outros": [
-{
-"f": "Valor",
-"t": "BB confirma substituição de Tarciana Medeiros por Rossano Maranhão na presidência",
-"l": "https://valor.globo.com/financas/noticia/2026/12/29/bb-confirma-substituicao-de-tarciana-medeiros-por-rossano-maranhao-na-presidencia.ghtml"
-},
 {
 "f": "CBN",
 "t": "Lula escolhe Rossano Maranhão para o comando do Banco do Brasil",
@@ -144,6 +183,11 @@
 "f": "Metrópoles",
 "t": "Banco do Brasil: Lula oficializa troca no comando e indica Rossano Maranhão",
 "l": "https://www.metropoles.com/brasil/banco-do-brasil-lula-oficializa-troca-no-comando-e-indica-rossano-maranhao"
+},
+{
+"f": "Valor",
+"t": "Rossano Maranhão será novo presidente do BB no lugar de Tarciana Medeiros",
+"l": "https://valor.globo.com/financas/noticia/2026/12/29/bb-confirma-substituicao-de-tarciana-medeiros-por-rossano-maranhao-na-presidencia.ghtml"
 }
 ]
 },
@@ -289,6 +333,11 @@
 "f": "O Globo",
 "t": "Custo com subsídios a combustíveis soma R$ 76,3 bi no ano, levemente abaixo de arrecadação extra com petróleo",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/29/custo-com-subsidios-a-combustiveis-soma-r-763-bi-no-ano-abaixo-de-arrecadacao-extra-com-petroleo.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Subvenção a combustíveis já custou R$ 52,1 bilhões ao governo",
+"l": "https://www.metropoles.com/brasil/subvencao-a-combustiveis-ja-custou-r-521-bilhoes-ao-governo"
 }
 ]
 },
@@ -519,6 +568,11 @@
 "f": "UOL",
 "t": "Potências mundiais instam EUA a não voltar a atacar Cuba",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/potencias-mundiais-instam-eua-a-nao-voltar-a-atacar-cuba.htm"
+},
+{
+"f": "Metrópoles",
+"t": "Membros permanentes da ONU isolam EUA e condenam ataques a Cuba",
+"l": "https://www.metropoles.com/mundo/membros-permanentes-da-onu-isolam-eua-e-condenam-ataques-a-cuba"
 }
 ]
 },
