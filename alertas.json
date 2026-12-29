@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 14:34",
+"atualizado": "29/12 14:39",
 "alertas": [
+{
+"id": 2072,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Contas do governo têm déficit de R$ 9 bilhões em novembro, melhor saldo para o mês em dois anos",
+"link": "https://g1.globo.com/economia/noticia/2026/12/29/contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembro-melhor-saldo-para-o-mes-em-dois-anos.ghtml",
+"sub": "As contas do governo registraram um déficit primário de R$ 9,06 bilhões em novembro, informou Tesouro Nacional nesta terça-feira (29). 🔎 O déficit primário ocorre quando as receitas com tributos e impostos ficam abaixo das despesas do governo. Se as receitas ficam acima as despesas, o resultado é um",
+"hora": "29/12 14:36",
+"p": 1798565777,
+"outros": []
+},
 {
 "id": 2071,
 "nota": 8,
@@ -825,6 +836,11 @@
 "f": "Veja",
 "t": "Alcolumbre autoriza reajuste de quase 90% no auxílio-moradia dos senadores",
 "l": "https://veja.abril.com.br/brasil/alcolumbre-autoriza-reajuste-de-quase-90-no-auxilio-moradia-dos-senadores/"
+},
+{
+"f": "Folha",
+"t": "Alcolumbre aumenta auxílio-moradia do Senado em 90%, reajusta cota e permite gasto com IA",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/alcolumbre-aumenta-auxilio-moradia-do-senado-em-90-reajusta-cota-e-permite-gasto-com-ia.shtml"
 }
 ]
 },
