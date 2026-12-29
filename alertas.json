@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 19:04",
+"atualizado": "29/12 19:08",
 "alertas": [
+{
+"id": 2113,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula deve anunciar novos ministros em live com Janones nesta quarta (30)",
+"link": "https://www.metropoles.com/colunas/matheus-leitao/lula-deve-anunciar-novos-ministros-em-live-com-janones-nesta-quarta-30",
+"sub": "Presidente fará nova transmissão ao lado de André Janones e poderá anunciar os demais integrantes da Esplanada de seu quarto mandato",
+"hora": "29/12 19:07",
+"p": 1798582071,
+"outros": []
+},
 {
 "id": 2112,
 "nota": 8,
@@ -878,6 +889,11 @@
 "f": "Estadão",
 "t": "Quem é Rossano Maranhão, executivo que volta ao comando do Banco do Brasil",
 "l": "https://www.estadao.com.br/economia/quem-e-rossano-maranhao-executivo-que-volta-ao-comando-do-banco-do-brasil/"
+},
+{
+"f": "Veja",
+"t": "Quem é Rossano Maranhão, que assumirá o Banco do Brasil no governo Lula 4",
+"l": "https://veja.abril.com.br/economia/quem-e-rossano-maranhao-que-assumira-o-banco-do-brasil-no-governo-lula-4/"
 }
 ]
 },
