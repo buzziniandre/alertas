@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 06:38",
+"atualizado": "29/12 07:20",
 "alertas": [
+{
+"id": 2027,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Brasil calcula riscos de sanções dos EUA enquanto tenta mobilizar ajuda humanitária a Cuba",
+"link": "https://www.cnnbrasil.com.br/politica/brasil-calcula-riscos-de-sancoes-dos-eua-enquanto-tenta-mobilizar-ajuda-humanitaria-a-cuba/",
+"sub": "Brasil avalia riscos de sanções dos EUA e ajuda a Cuba, gerando prêmio de risco no câmbio",
+"hora": "29/12 07:20",
+"p": 1798539604,
+"outros": []
+},
 {
 "id": 2026,
 "nota": 8,
@@ -20,6 +31,11 @@
 "f": "UOL",
 "t": "Cuba adota tom de resistência diante de ameaças de novos ataques de Trump",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/cuba-adota-tom-de-resistencia-diante-de-ameacas-de-novos-ataques-de-trump.htm"
+},
+{
+"f": "Metrópoles",
+"t": "Conselho da ONU se reúne nesta terça para discutir ataque dos EUA em Cuba",
+"l": "https://www.metropoles.com/mundo/conselho-da-onu-se-reune-nesta-terca-para-discutir-ataque-dos-eua-em-cuba"
 }
 ]
 },
@@ -306,6 +322,11 @@
 "f": "CNN Brasil",
 "t": "Brasil, México e Canadá se unem em apelo por moderação e uso da diplomacia após ataques dos EUA a Cuba",
 "l": "https://www.cnnbrasil.com.br/politica/brasil-mexico-e-canada-se-unem-em-apelo-por-moderacao-e-uso-da-diplomacia-apos-ataques-dos-eua-a-cuba/"
+},
+{
+"f": "O Globo",
+"t": "'Vai e vem da Esplanada': Veja os 20 ministros anunciados por Lula e quais são as últimas dúvidas do presidente",
+"l": "https://oglobo.globo.com/politica/especial/vai-e-vem-da-esplanada-veja-os-20-ministros-anunciados-por-lula-e-quais-sao-as-ultimas-duvidas-do-presidente.ghtml"
 }
 ]
 },
