@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 14:07",
+"atualizado": "29/12 14:14",
 "alertas": [
+{
+"id": 2068,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "China e Rússia criticam EUA no Conselho de Segurança da ONU após ataque a Cuba",
+"link": "https://www1.folha.uol.com.br/mundo/2026/12/china-e-russia-criticam-eua-no-conselho-de-seguranca-da-onu-apos-ataque-a-cuba.shtml",
+"sub": "O governo de Donald Trump foi alvo de críticas de nesta terça-feira (29), durante uma reunião de emergência do Conselho de Segurança da ONU convocada para discutir o ataque militar dos Estados Unidos contra Cuba na madrugada de segunda (28). Leia mais (12/29/2026 - 14h10)",
+"hora": "29/12 14:10",
+"p": 1798564200,
+"outros": []
+},
 {
 "id": 2067,
 "nota": 8,
