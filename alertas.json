@@ -1,6 +1,28 @@
 {
-"atualizado": "29/12 04:21",
+"atualizado": "29/12 04:23",
 "alertas": [
+{
+"id": 2019,
+"nota": 8,
+"fonte": "O Globo",
+"titulo": "Gasto com BPC vai crescer 75% acima da inflação em dez anos e superar o do Bolsa Família, prevê Tesouro",
+"link": "https://oglobo.globo.com/economia/manoel-ventura/post/2026/12/gasto-com-bpc-vai-crescer-75percent-acima-da-inflacao-em-dez-anos-e-superar-o-do-bolsa-familia-preve-tesouro.ghtml",
+"sub": "O gasto do governo federal com o Benefício de Prestação Continuada (BPC) vai crescer 75% acima da inflação em dez anos, segundo projeção do Tesouro Nacional. A despesa passará de R$ 141,8 bilhões, neste ano, para R$ 248,8 bilhões, em 2036 — valor que já considera a previsão inflacionária nos próximo",
+"hora": "29/12 04:06",
+"p": 1798527970,
+"outros": []
+},
+{
+"id": 2018,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Futuro ministro da Defesa abre transição em reuniões com Múcio e comandantes das Forças Armadas",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/29/futuro-ministro-da-defesa-abre-transicao-em-reunioes-com-mucio-e-comandantes-das-forcas-armadas.ghtml",
+"sub": "A transição no comando do Ministério da Defesa começou com uma rodada de conversas de Márcio Elias Rosa com atual ministro José Múcio Monteiro e os chefes das Forças Armadas. Escolhido pelo presidente Luiz Inácio Lula da Silva para substituir José Múcio, o futuro ministro já se reuniu com os comanda",
+"hora": "29/12 04:05",
+"p": 1798527940,
+"outros": []
+},
 {
 "id": 2017,
 "nota": 7,
@@ -949,6 +971,11 @@
 "f": "CNN Brasil",
 "t": "Inadimplência rural dispara ao maior nível da história e chega a 10% em novembro",
 "l": "https://www.cnnbrasil.com.br/agro/inadimplencia-rural-dispara-ao-maior-nivel-da-historia-e-chega-a-10-em-novembro/"
+},
+{
+"f": "O Globo",
+"t": "Consumidores lutam para equilibrar orçamento em meio à inadimplência recorde",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/29/consumidores-lutam-para-equilibrar-orcamento-em-meio-a-inadimplencia-recorde.ghtml"
 }
 ]
 },
