@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 17:06",
+"atualizado": "29/12 17:09",
 "alertas": [
+{
+"id": 2106,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula deixa federação PSOL-Rede de fora da Esplanada dos Ministérios",
+"link": "https://www.cnnbrasil.com.br/blogs/isabel-mega/politica/lula-deixa-federacao-psol-rede-de-fora-da-esplanada-dos-ministerios/",
+"sub": "Lula exclui federação PSOL-Rede da Esplanada dos Ministérios, definindo composição da base.",
+"hora": "29/12 17:08",
+"p": 1798574939,
+"outros": []
+},
 {
 "id": 2105,
 "nota": 7,
