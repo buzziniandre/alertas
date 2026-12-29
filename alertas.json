@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 17:22",
+"atualizado": "29/12 17:55",
 "alertas": [
+{
+"id": 2109,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "À CNN, embaixador dos EUA na ONU diz que armas de Cuba \"espelham\" as do Irã",
+"link": "https://www.cnnbrasil.com.br/internacional/a-cnn-embaixador-dos-eua-na-onu-diz-que-armas-de-cuba-espelham-as-do-ira/",
+"sub": "Embaixador dos EUA na ONU justifica armas de Cuba e eleva tensão geopolítica global.",
+"hora": "29/12 17:55",
+"p": 1798577709,
+"outros": []
+},
 {
 "id": 2108,
 "nota": 7,
@@ -10,7 +21,23 @@
 "sub": "Governo contesta restrições europeias à importação de carne de aves e mel e solicita adoção de contramedidas provisórias",
 "hora": "29/12 17:20",
 "p": 1798575608,
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Agricultura e Itamaraty confirmam pedido de acionamento da lei da reciprocidade contra UE",
+"l": "https://www.estadao.com.br/economia/agronegocios/agricultura-e-itamaraty-confirmam-pedido-de-acionamento-da-lei-da-reciprocidade-contra-ue/"
+},
+{
+"f": "O Globo",
+"t": "Governo Lula aciona mecanismo para aplicar reciprocidade de forma rápida contra União Europeia",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/29/governo-lula-aciona-mecanismo-para-aplicar-reciprocidade-de-forma-rapida-contra-uniao-europeia.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Brasil endurece resposta à União Europeia após pressão do agro contra protecionismo",
+"l": "https://www.cnnbrasil.com.br/blogs/isadora-camargo/agro/brasil-endurece-resposta-a-uniao-europeia-apos-pressao-do-agro-contra-protecionismo/"
+}
+]
 },
 {
 "id": 2106,
@@ -119,7 +146,13 @@
 "sub": "s potências mundiais se reúnem em caráter de urgência no Conselho de Segurança da ONU, nesta terça-feira (29), para discutir a situação em Cuba, sob ameaça de novos ataques do presidente americano, D...",
 "hora": "29/12 16:44",
 "p": 1798573499,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "ONU condena ataque a Cuba e EUA alegam defesa; Brasil: motivo é 'ficção'; Lula tem nome da Justiça +",
+"l": "https://mais.uol.com.br/v/17435821"
+}
+]
 },
 {
 "id": 2102,
@@ -152,7 +185,18 @@
 "sub": "presidente Lula bateu o martelo e o advogado e coordenador do grupo Prerrogativas, Marco Aurélio Carvalho, será o futuro ministro da Justiça no Lula 4. O convite foi feito há dez dias, mas mantido s...",
 "hora": "29/12 16:38",
 "p": 1798573080,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Ministro da Justiça: 'Ala do STF vê com restrições indicado por Lula', diz Dani Lima",
+"l": "https://mais.uol.com.br/v/17435822"
+},
+{
+"f": "Poder360",
+"t": "Lula escolhe Marco Aurélio para assumir o Ministério da Justiça",
+"l": "https://www.poder360.com.br/poder-governo/lula-escolhe-marco-aurelio-para-assumir-o-ministerio-da-justica/"
+}
+]
 },
 {
 "id": 2098,
@@ -616,6 +660,11 @@
 "f": "Metrópoles",
 "t": "Membros permanentes da ONU isolam EUA e condenam ataques a Cuba",
 "l": "https://www.metropoles.com/mundo/membros-permanentes-da-onu-isolam-eua-e-condenam-ataques-a-cuba"
+},
+{
+"f": "UOL",
+"t": "Em rara divergência com aliado da Otan, França e Reino Unido se distanciam dos EUA na ONU sobre ataques a Cuba",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/em-rara-divergencia-com-aliado-da-otan-franca-e-reino-unido-se-distanciam-dos-eua-na-onu-sobre-ataques-a-cuba.htm"
 }
 ]
 },
@@ -946,6 +995,11 @@
 "f": "UOL",
 "t": "Kassab confirma Duarte Nogueira como secretário-executivo do Ministério das Cidades",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/29/kassab-confirma-duarte-nogueira-como-secretario-executivo-do-ministerio-das-cidades.htm"
+},
+{
+"f": "G1",
+"t": "Kassab define nomes para o Ministério das Cidades com ex-prefeitos do interior de SP",
+"l": "https://g1.globo.com/politica/noticia/2026/12/29/kassab-define-nomes-para-o-ministerio-das-cidades-com-ex-prefeitos-do-interior-de-sp.ghtml"
 }
 ]
 },
@@ -1618,6 +1672,11 @@
 "f": "CNN Brasil",
 "t": "Putin afirma que míssil russo que entrou no espaço aéreo da Finlândia sofreu desvio de rota",
 "l": "https://www.cnnbrasil.com.br/internacional/putin-afirma-que-missil-russo-que-entrou-no-espaco-aereo-da-finlandia-sofreu-desvio-de-rota/"
+},
+{
+"f": "Poder360",
+"t": "Putin admite que míssil russo invadiu espaço aéreo da Finlândia",
+"l": "https://www.poder360.com.br/poder-internacional/putin-admite-que-missil-russo-invadiu-espaco-aereo-da-finlandia/"
 }
 ]
 },
