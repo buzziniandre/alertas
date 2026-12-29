@@ -1,5 +1,5 @@
 {
-"atualizado": "29/12 15:33",
+"atualizado": "29/12 15:36",
 "alertas": [
 {
 "id": 2085,
@@ -10,6 +10,17 @@
 "sub": "Nomeação para Secretaria Nacional de Saneamento Básico movimenta o segundo escalão da infraestrutura.",
 "hora": "29/12 15:31",
 "p": 1798569071,
+"outros": []
+},
+{
+"id": 2087,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Governo central deve fechar 2026 com déficit primário de até 0,5% do PIB, diz secretário do Tesouro",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/governo-central-deve-fechar-2026-com-deficit-primario-de-ate-05-do-pib-diz-secretario-do-tesouro.htm",
+"sub": "BRASÍLIA, 29 Dez (Reuters) - O governo ?central deverá ?fechar 2026 com um déficit primário ?efetivo ?entre ?0,4% e ?0,5% do ?Produto Interno Bruto (PIB), disse nesta ?terça-feira o secretário ?do ?Tesouro Nacional, Daniel ?Leal.",
+"hora": "29/12 15:30",
+"p": 1798569025,
 "outros": []
 },
 {
