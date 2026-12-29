@@ -1,5 +1,5 @@
 {
-"atualizado": "29/12 15:19",
+"atualizado": "29/12 15:21",
 "alertas": [
 {
 "id": 2081,
@@ -17,6 +17,17 @@
 "l": "https://www.poder360.com.br/poder-governo/na-onu-brasil-questiona-trump-e-diz-que-cuba-nao-e-uma-ameaca/"
 }
 ]
+},
+{
+"id": 2082,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Rossano Maranhão substituirá Tarciana Medeiros no comando do BB, dizem fontes",
+"link": "https://valor.globo.com/financas/noticia/2026/12/29/rossano-maranhao-substituira-tarciana-medeiros-no-comando-do-bb-dizem-fontes.ghtml",
+"sub": "No seu quarto mandato, o presidente Luiz Inácio Lula da Silva (PT) irá trocar Tarciana Medeiros por Rossano Maranhão no comando do Banco do Brasil, segundo fontes ouvidas pelo Valor. Lula avisou sobre a troca a Medeiros em reunião na Granja do Torto nesta segunda-feira (28). Matéria exclusiva para a",
+"hora": "29/12 15:14",
+"p": 1798568091,
+"outros": []
 },
 {
 "id": 2080,
