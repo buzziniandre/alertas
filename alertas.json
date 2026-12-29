@@ -1,6 +1,28 @@
 {
-"atualizado": "29/12 10:23",
+"atualizado": "29/12 10:34",
 "alertas": [
+{
+"id": 2042,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Novo Congresso americano impõe corrida contra o tempo entre Cuba e EUA",
+"link": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/29/novo-congresso-americano-impoe-corrida-contra-o-tempo-entre-cuba-e-eua.htm",
+"sub": "oucas horas após o ataque militar dos Estados Unidos a Cuba, o presidente Lula tentou se comunicar com o chefe de Estado da ilha, Miguel Díaz-Canel. Foi impossível, confirmaram fontes oficiais à colu...",
+"hora": "29/12 10:31",
+"p": 1798551064,
+"outros": []
+},
+{
+"id": 2041,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Pressionado, Lula decide trocar ministro dos Povos Indígenas e escolhe Joenia Wapichana",
+"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/pressionado-lula-decide-trocar-ministro-dos-povos-indigenas-e-escolhe-joenia-wapichana.ghtml",
+"sub": "Lula já comunicou a Eloy Terena que ele não seguirá à frente do Ministério dos Povos Indígenas em 2027. O petista bateu o martelo e escolheu a ex-presidente da Funai e ex-deputada federal Joenia Wapichana (PT-RR) para seu lugar. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o l",
+"hora": "29/12 10:23",
+"p": 1798550614,
+"outros": []
+},
 {
 "id": 2040,
 "nota": 7,
@@ -103,7 +125,13 @@
 "sub": "29 Dez (Reuters) - O governo britânico não pode apoiar o ataque dos Estados Unidos a ?Cuba porque não viu nenhuma ?evidência que justificasse a ação militar, afirmou o ministro das Relações Exteriores, Ed Miliband, nesta terça-feira.",
 "hora": "29/12 08:51",
 "p": 1798545075,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Reino Unido soma-se a países que condenam ataques dos EUA contra Cuba",
+"l": "https://valor.globo.com/mundo/noticia/2026/12/29/reino-unido-soma-se-a-paises-que-condenam-ataques-dos-eua-contra-cuba.ghtml"
+}
+]
 },
 {
 "id": 2032,
