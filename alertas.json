@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 08:39",
+"atualizado": "29/12 08:55",
 "alertas": [
+{
+"id": 2032,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Petróleo sobe com ataques em Ormuz e rejeição do Irã à proposta de negociação dos EUA",
+"link": "https://valor.globo.com/financas/noticia/2026/12/29/petrleo-sobe-com-ataques-em-ormuz-e-rejeio-do-ir-proposta-de-negociao-dos-eua.ghtml",
+"sub": "Os preços do petróleo operam em alta, diante de novos ataques a embarcações no Estreito de Ormuz e da renovação das tensões geopolíticas no Golfo Pérsico, que alimentam as preocupações com possíveis interrupções na oferta da commodity. O Irã rejeitou uma proposta dos Estados Unidos para negociações",
+"hora": "29/12 08:46",
+"p": 1798544765,
+"outros": []
+},
 {
 "id": 2031,
 "nota": 7,
@@ -21,7 +32,13 @@
 "sub": "O chanceler da China , Wang Yi, tornou-se nesta terça-feira (29) a mais alta autoridade do país a condenar os ataques americanos contra Cuba , realizados na madrugada de segunda (28). Ao mesmo tempo, o diplomata reafirmou a estabilidade das relações entre seu país e os Estados Unidos , indicando que",
 "hora": "29/12 08:30",
 "p": 1798543800,
-"outros": []
+"outros": [
+{
+"f": "Veja",
+"t": "China alerta que ataque contra Cuba pode ‘minar’ paz em toda a América Latina",
+"l": "https://veja.abril.com.br/mundo/china-alerta-que-ataque-contra-cuba-pode-minar-paz-em-toda-a-america-latina/"
+}
+]
 },
 {
 "id": 2030,
@@ -32,7 +49,13 @@
 "sub": "O ex-presidente de Cuba Raúl Castro teria instruído familiares a matá-lo caso tropas dos Estados Unidos invadam a ilha e tentem capturá-lo. Aos 95 anos, o irmão de Fidel Castro teria dito a pessoas próximas que prefere morrer a ser levado vivo pelas forças americanas, segundo uma fonte ligada ao Min",
 "hora": "29/12 08:27",
 "p": 1798543658,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Líder opositor detido em Cuba após ataques dos Estados Unidos",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/lider-opositor-detido-em-cuba-apos-ataques-dos-estados-unidos.htm"
+}
+]
 },
 {
 "id": 2027,
@@ -219,6 +242,11 @@
 "f": "Folha",
 "t": "Putin admite que míssil da Rússia invadiu espaço aéreo da Finlândia",
 "l": "https://www1.folha.uol.com.br/mundo/2026/12/putin-admite-que-missil-da-russia-invadiu-espaco-aereo-da-finlandia.shtml"
+},
+{
+"f": "UOL",
+"t": "Putin admite que míssil russo entrou no espaço aéreo finlandês",
+"l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/29/putin-admite-que-missil-russo-entrou-no-espaco-aereo-finlandes.htm"
 }
 ]
 },
@@ -2815,17 +2843,6 @@
 "sub": "As medidas aprovadas na Proposta de Emenda à Constituição (PEC) do ajuste fiscal para reduzir o risco de inadimplência do poder público em contratos de concessões e Parcerias Público-Privadas (PPPs) representam o maior avanço no marco do setor nos últimos 20 anos, afirmou o secretário-executivo do M",
 "hora": "27/12 08:53",
 "p": 1798372430,
-"outros": []
-},
-{
-"id": 1902,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Rui Costa assume MME com desafio de equilibrar petróleo, clima e minerais",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/rui-costa-assume-mme-com-desafio-de-equilibrar-petroleo-clima-e-minerais",
-"sub": "No quarto mandato de Lula, o ex-governador da Bahia terá de destravar a pauta de minerais críticos e conciliar metas climáticas com o avanço do petróleo",
-"hora": "27/12 08:52",
-"p": 1798372354,
 "outros": []
 }
 ]
