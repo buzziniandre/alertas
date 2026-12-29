@@ -1,202 +1,223 @@
 {
  "periodo": [
-  "27/12 00:00",
-  "28/12 00:00"
+  "28/12 00:00",
+  "29/12 00:00"
  ],
  "ciclos": {
-  "total": 646,
+  "total": 640,
   "falhos": 0,
   "maior_intervalo_sem_ciclo_bom_min": 3,
-  "duracao_media_s": 14
+  "duracao_media_s": 15
  },
  "eventos": [
   {
    "tipo": "fonte",
    "fonte": "Valor (impresso)",
-   "n": 646,
-   "de": "00:00",
-   "ate": "23:59",
-   "exemplo": "https://valor.globo.com/impresso/20261227/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261227/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+   "n": 137,
+   "de": "00:01",
+   "ate": "05:04",
+   "exemplo": "https://valor.globo.com/impresso/20261228/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261228/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   {
    "tipo": "fonte_vazia",
    "fonte": "Valor (impresso)",
-   "n": 646,
-   "de": "00:00",
-   "ate": "23:59",
+   "n": 137,
+   "de": "00:01",
+   "ate": "05:04",
    "exemplo": "https://valor.globo.com/impresso/{data}/"
   },
   {
    "tipo": "fonte",
    "fonte": "Veja",
-   "n": 15,
-   "de": "08:02",
-   "ate": "21:35",
+   "n": 119,
+   "de": "05:17",
+   "ate": "21:59",
    "exemplo": "https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-  },
-  {
-   "tipo": "telegram",
-   "fonte": "getUpdates",
-   "n": 11,
-   "de": "22:14",
-   "ate": "22:14",
-   "exemplo": "Bad Gateway"
-  },
-  {
-   "tipo": "fonte",
-   "fonte": "UOL",
-   "n": 7,
-   "de": "00:14",
-   "ate": "16:28",
-   "exemplo": "https://rss.uol.com.br/feed/noticias.xml: The read operation timed out"
   },
   {
    "tipo": "gemini",
    "fonte": "gemini-flash-lite-latest",
-   "n": 5,
-   "de": "09:02",
-   "ate": "21:55",
+   "n": 91,
+   "de": "04:06",
+   "ate": "23:59",
    "exemplo": "HTTP 503"
+  },
+  {
+   "tipo": "gemini",
+   "fonte": "gemini-3.5-flash-lite",
+   "n": 64,
+   "de": "12:09",
+   "ate": "23:59",
+   "exemplo": "HTTP 503"
+  },
+  {
+   "tipo": "fonte",
+   "fonte": "UOL",
+   "n": 10,
+   "de": "00:19",
+   "ate": "23:52",
+   "exemplo": "https://rss.uol.com.br/feed/noticias.xml: The read operation timed out"
   },
   {
    "tipo": "fonte_vazia",
    "fonte": "UOL",
    "n": 4,
-   "de": "00:56",
-   "ate": "21:13",
+   "de": "08:51",
+   "ate": "22:05",
    "exemplo": "https://rss.uol.com.br/feed/noticias.xml"
   },
   {
    "tipo": "fonte",
-   "fonte": "Metrópoles",
+   "fonte": "Globo Rural",
    "n": 1,
-   "de": "23:15",
-   "ate": "23:15",
-   "exemplo": "https://www.metropoles.com/: Exceeded maximum allowed redirects."
+   "de": "20:39",
+   "ate": "20:39",
+   "exemplo": "https://globorural.globo.com/rss/globorural: The read operation timed out"
   },
   {
-   "tipo": "fonte",
-   "fonte": "Poder360",
+   "tipo": "gemini",
+   "fonte": "gemini-3.1-flash-lite",
    "n": 1,
-   "de": "19:17",
-   "ate": "19:17",
-   "exemplo": "https://www.poder360.com.br/feed/: The read operation timed out"
+   "de": "12:09",
+   "ate": "12:09",
+   "exemplo": "HTTP 503"
   },
   {
-   "tipo": "fonte_vazia",
-   "fonte": "Metrópoles",
+   "tipo": "gemini",
+   "fonte": "gemini-flash-latest",
    "n": 1,
-   "de": "23:15",
-   "ate": "23:15",
-   "exemplo": "https://www.metropoles.com/"
+   "de": "12:09",
+   "ate": "12:09",
+   "exemplo": "HTTP 503"
+  },
+  {
+   "tipo": "gemini",
+   "fonte": "gemma-4-31b-it",
+   "n": 1,
+   "de": "12:10",
+   "ate": "12:10",
+   "exemplo": "HTTP 503"
   }
  ],
- "fontes_sem_noticia": [
-  "Valor (impresso)"
- ],
+ "fontes_sem_noticia": [],
  "lidos_por_fonte": {
-  "CBN": 14,
-  "CNN Brasil": 97,
-  "Estadão": 16,
-  "Folha": 116,
-  "G1": 11,
-  "Metrópoles": 242,
-  "O Globo": 153,
-  "PlatôBR": 2,
-  "Poder360": 68,
-  "SBT News": 29,
-  "UOL": 221,
-  "Valor": 46,
-  "Veja": 29
+  "Agência iNFRA": 1,
+  "CBN": 45,
+  "CNN Brasil": 216,
+  "Estadão": 39,
+  "Folha": 181,
+  "G1": 22,
+  "Globo Rural": 13,
+  "MegaWhat": 16,
+  "Metrópoles": 339,
+  "Notícias Agrícolas": 52,
+  "O Globo": 268,
+  "PlatôBR": 11,
+  "Poder360": 81,
+  "SBT News": 49,
+  "UOL": 518,
+  "Valor": 162,
+  "Valor (impresso)": 38,
+  "Veja": 169
  },
  "gemini": {
-  "chamadas": 417,
-  "tokens_in": 3266948,
-  "tokens_out": 76380
+  "chamadas": 501,
+  "tokens_in": 4796875,
+  "tokens_out": 186405
  },
  "alertas": {
-  "total": 16,
-  "fatos_repetidos_sem_aviso": 1
+  "total": 108,
+  "fatos_repetidos_sem_aviso": 117
  },
  "atraso_alerta_min": {
-  "mediana": 5.5825501481692,
-  "p90": 9.18700486421585,
-  "max": 9.202883541584015,
+  "mediana": 2.9211105704307556,
+  "p90": 8.646948742866517,
+  "max": 43.464786767959595,
   "mais_lentos": [
    {
-    "min": 9,
-    "fonte": "Valor",
-    "titulo": "PEC do ajuste fiscal é maior avanço no marco das PPPs nos últimos 20 anos, afirma Rogério Ceron"
+    "min": 43,
+    "fonte": "Veja",
+    "titulo": "Novo salário mínimo de R$ 1.743 entra em vigor nesta semana; veja quem terá aumento"
    },
    {
-    "min": 9,
+    "min": 14,
     "fonte": "O Globo",
-    "titulo": "Indefinição entre Podemos e PCdoB é último entrave para conclusão da montagem de Ministério no Lula 4"
+    "titulo": "Favorito de Lula para a Justiça enfrenta resistências de ministros do STF e terá desafio de conduzir reforma do Judiciár"
    },
    {
-    "min": 8,
-    "fonte": "O Globo",
-    "titulo": "Apoio no Congresso e possibilidade de isolar Tarcísio fez Lula ceder a nome do Republicanos rejeitado no PT"
+    "min": 14,
+    "fonte": "CBN",
+    "titulo": "Trump afirma que pode ir 'até o fim' em relação a Cuba"
    }
   ]
  },
  "atraso_coleta_min": {
   "CBN": {
-   "mediana": 12.4,
-   "p90": 22.3,
-   "n": 14
+   "mediana": 7.8,
+   "p90": 14.9,
+   "n": 45
   },
   "Estadão": {
-   "mediana": 16.8,
-   "p90": 22.1,
-   "n": 16
+   "mediana": 10.1,
+   "p90": 21.6,
+   "n": 39
   },
   "Folha": {
    "mediana": 4.6,
-   "p90": 6.0,
-   "n": 116
+   "p90": 6.5,
+   "n": 181
   },
   "G1": {
-   "mediana": 3.9,
-   "p90": 5.4,
-   "n": 10
+   "mediana": 5.0,
+   "p90": 6.2,
+   "n": 22
+  },
+  "Globo Rural": {
+   "mediana": 13.0,
+   "p90": 23.7,
+   "n": 11
+  },
+  "MegaWhat": {
+   "mediana": 2.4,
+   "p90": 5.5,
+   "n": 9
   },
   "O Globo": {
-   "mediana": 9.0,
-   "p90": 13.2,
-   "n": 153
+   "mediana": 8.4,
+   "p90": 13.0,
+   "n": 268
   },
   "PlatôBR": {
-   "mediana": 1.2,
-   "p90": 1.2,
-   "n": 2
+   "mediana": 1.0,
+   "p90": 1.7,
+   "n": 10
   },
   "Poder360": {
    "mediana": 1.5,
-   "p90": 2.4,
-   "n": 68
+   "p90": 2.5,
+   "n": 81
   },
   "SBT News": {
-   "mediana": 2.9,
-   "p90": 4.7,
-   "n": 29
+   "mediana": 2.8,
+   "p90": 4.8,
+   "n": 49
   },
   "UOL": {
-   "mediana": 5.5,
-   "p90": 11.8,
-   "n": 221
+   "mediana": 5.4,
+   "p90": 12.4,
+   "n": 518
   },
   "Valor": {
-   "mediana": 6.5,
-   "p90": 9.1,
-   "n": 46
+   "mediana": 6.4,
+   "p90": 9.3,
+   "n": 162
   },
   "Veja": {
-   "mediana": 1.9,
-   "p90": 3.0,
-   "n": 29
+   "mediana": 2.0,
+   "p90": 5.0,
+   "n": 169
   }
  },
- "gerado": "2026-12-28 06:47",
- "texto": "Robô de notícias — saúde de 27/12 00:00 a 28/12 00:00\n\nCiclos: 646 (0 com problema); maior intervalo sem ciclo bom: 3 min; duração média 14 s.\nGemini: 417 chamadas, 3,266,948 tokens de entrada, 76,380 de saída.\nAlertas: 16; fatos repetidos por outros veículos (sem notificação): 1.\n\nERROS E FALHAS\n- fonte não respondeu — Valor (impresso): 646x (00:00–23:59). Ex.: https://valor.globo.com/impresso/20261227/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261227/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n- fonte respondeu sem notícias — Valor (impresso): 646x (00:00–23:59). Ex.: https://valor.globo.com/impresso/{data}/\n- fonte não respondeu — Veja: 15x (08:02–21:35). Ex.: https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- Telegram — getUpdates: 11x (22:14–22:14). Ex.: Bad Gateway\n- fonte não respondeu — UOL: 7x (00:14–16:28). Ex.: https://rss.uol.com.br/feed/noticias.xml: The read operation timed out\n- Gemini recusou — gemini-flash-lite-latest: 5x (09:02–21:55). Ex.: HTTP 503\n- fonte respondeu sem notícias — UOL: 4x (00:56–21:13). Ex.: https://rss.uol.com.br/feed/noticias.xml\n- fonte não respondeu — Metrópoles: 1x (23:15–23:15). Ex.: https://www.metropoles.com/: Exceeded maximum allowed redirects.\n- fonte não respondeu — Poder360: 1x (19:17–19:17). Ex.: https://www.poder360.com.br/feed/: The read operation timed out\n- fonte respondeu sem notícias — Metrópoles: 1x (23:15–23:15). Ex.: https://www.metropoles.com/\n- Fontes sem nenhuma notícia no período: Valor (impresso)\n\nATRASO (minutos)\nDo horário de publicação ao alerta: mediana 6, 90% até 9, máximo 9.\n  · 9 min — Valor: PEC do ajuste fiscal é maior avanço no marco das PPPs nos últimos 20 anos, afirma Rogério Ceron\n  · 9 min — O Globo: Indefinição entre Podemos e PCdoB é último entrave para conclusão da montagem de Ministério no Lula 4\n  · 8 min — O Globo: Apoio no Congresso e possibilidade de isolar Tarcísio fez Lula ceder a nome do Republicanos rejeitado no PT\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 12.4 / 22.3 (n=14)\n  · Estadão: 16.8 / 22.1 (n=16)\n  · Folha: 4.6 / 6.0 (n=116)\n  · G1: 3.9 / 5.4 (n=10)\n  · O Globo: 9.0 / 13.2 (n=153)\n  · PlatôBR: 1.2 / 1.2 (n=2)\n  · Poder360: 1.5 / 2.4 (n=68)\n  · SBT News: 2.9 / 4.7 (n=29)\n  · UOL: 5.5 / 11.8 (n=221)\n  · Valor: 6.5 / 9.1 (n=46)\n  · Veja: 1.9 / 3.0 (n=29)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
+ "gerado": "2026-12-29 06:47",
+ "texto": "Robô de notícias — saúde de 28/12 00:00 a 29/12 00:00\n\nCiclos: 640 (0 com problema); maior intervalo sem ciclo bom: 3 min; duração média 15 s.\nGemini: 501 chamadas, 4,796,875 tokens de entrada, 186,405 de saída.\nAlertas: 108; fatos repetidos por outros veículos (sem notificação): 117.\n\nERROS E FALHAS\n- fonte não respondeu — Valor (impresso): 137x (00:01–05:04). Ex.: https://valor.globo.com/impresso/20261228/: Client error '404 Not Found' for url 'https://valor.globo.com/impresso/20261228/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n- fonte respondeu sem notícias — Valor (impresso): 137x (00:01–05:04). Ex.: https://valor.globo.com/impresso/{data}/\n- fonte não respondeu — Veja: 119x (05:17–21:59). Ex.: https://veja.abril.com.br/politica/feed/: Client error '403 Forbidden' for url 'https://veja.abril.com.br/politica/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n- Gemini recusou — gemini-flash-lite-latest: 91x (04:06–23:59). Ex.: HTTP 503\n- Gemini recusou — gemini-3.5-flash-lite: 64x (12:09–23:59). Ex.: HTTP 503\n- fonte não respondeu — UOL: 10x (00:19–23:52). Ex.: https://rss.uol.com.br/feed/noticias.xml: The read operation timed out\n- fonte respondeu sem notícias — UOL: 4x (08:51–22:05). Ex.: https://rss.uol.com.br/feed/noticias.xml\n- fonte não respondeu — Globo Rural: 1x (20:39–20:39). Ex.: https://globorural.globo.com/rss/globorural: The read operation timed out\n- Gemini recusou — gemini-3.1-flash-lite: 1x (12:09–12:09). Ex.: HTTP 503\n- Gemini recusou — gemini-flash-latest: 1x (12:09–12:09). Ex.: HTTP 503\n- Gemini recusou — gemma-4-31b-it: 1x (12:10–12:10). Ex.: HTTP 503\n\nATRASO (minutos)\nDo horário de publicação ao alerta: mediana 3, 90% até 9, máximo 43.\n  · 43 min — Veja: Novo salário mínimo de R$ 1.743 entra em vigor nesta semana; veja quem terá aumento\n  · 14 min — O Globo: Favorito de Lula para a Justiça enfrenta resistências de ministros do STF e terá desafio de conduzir reforma do Judiciár\n  · 14 min — CBN: Trump afirma que pode ir 'até o fim' em relação a Cuba\nDo horário de publicação até o robô ver a matéria (RSS), por jornal — mediana / 90%:\n  · CBN: 7.8 / 14.9 (n=45)\n  · Estadão: 10.1 / 21.6 (n=39)\n  · Folha: 4.6 / 6.5 (n=181)\n  · G1: 5.0 / 6.2 (n=22)\n  · Globo Rural: 13.0 / 23.7 (n=11)\n  · MegaWhat: 2.4 / 5.5 (n=9)\n  · O Globo: 8.4 / 13.0 (n=268)\n  · PlatôBR: 1.0 / 1.7 (n=10)\n  · Poder360: 1.5 / 2.5 (n=81)\n  · SBT News: 2.8 / 4.8 (n=49)\n  · UOL: 5.4 / 12.4 (n=518)\n  · Valor: 6.4 / 9.3 (n=162)\n  · Veja: 2.0 / 5.0 (n=169)\n\nObs.: o horário de publicação é o que o jornal informa no RSS; páginas (CNN, Valor impresso) não têm horário e ficam fora do atraso de coleta."
 }
