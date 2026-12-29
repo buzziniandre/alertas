@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 12:29",
+"atualizado": "29/12 12:34",
 "alertas": [
+{
+"id": 2049,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Governo planeja retirar gradualmente subsídio à gasolina a partir de janeiro",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-planeja-retirar-gradualmente-subsidio-a-gasolina-a-partir-de-janeiro.shtml",
+"sub": "O governo Luiz Inácio Lula da Silva (PT) planeja iniciar um processo de retirada do subsídio à gasolina , reduzindo a desoneração tributária de R$ 0,89 para R$ 0,79 por litro do combustível a partir de janeiro, disse uma pessoa da área econômica. Leia mais (12/29/2026 - 12h32)",
+"hora": "29/12 12:32",
+"p": 1798558320,
+"outros": []
+},
 {
 "id": 2048,
 "nota": 7,
