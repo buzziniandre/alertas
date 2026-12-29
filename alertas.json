@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 08:32",
+"atualizado": "29/12 08:39",
 "alertas": [
+{
+"id": 2031,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Podemos e PCdoB protagonizam última disputa por Esplanada do Lula 4",
+"link": "https://www.cnnbrasil.com.br/politica/podemos-e-pcdob-protagonizam-ultima-disputa-por-esplanada-do-lula-4/",
+"sub": "Disputa final por ministérios entre Podemos e PCdoB na Esplanada do Lula 4.",
+"hora": "29/12 08:39",
+"p": 1798544372,
+"outros": []
+},
 {
 "id": 2029,
 "nota": 7,
@@ -10,6 +21,17 @@
 "sub": "O chanceler da China , Wang Yi, tornou-se nesta terça-feira (29) a mais alta autoridade do país a condenar os ataques americanos contra Cuba , realizados na madrugada de segunda (28). Ao mesmo tempo, o diplomata reafirmou a estabilidade das relações entre seu país e os Estados Unidos , indicando que",
 "hora": "29/12 08:30",
 "p": 1798543800,
+"outros": []
+},
+{
+"id": 2030,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Raúl Castro pediu à família que seja morto caso tropas dos EUA tentem capturá-lo, diz jornal",
+"link": "https://oglobo.globo.com/mundo/noticia/2026/12/29/raul-castro-pediu-a-familia-que-seja-morto-caso-tropas-dos-eua-tentem-captura-lo-diz-jornal.ghtml",
+"sub": "O ex-presidente de Cuba Raúl Castro teria instruído familiares a matá-lo caso tropas dos Estados Unidos invadam a ilha e tentem capturá-lo. Aos 95 anos, o irmão de Fidel Castro teria dito a pessoas próximas que prefere morrer a ser levado vivo pelas forças americanas, segundo uma fonte ligada ao Min",
+"hora": "29/12 08:27",
+"p": 1798543658,
 "outros": []
 },
 {
@@ -153,7 +175,13 @@
 "sub": "Antes da invasão americana a Havana nesta segunda-feira, os Estados Unidos já bloqueavam, desde janeiro, quase todas as importações de petróleo para Cuba . Também pressionavam os líderes cubanos a se exilarem na Turquia e sinalizavam que poderiam usar a força militar. O bloqueio levou a apagões gene",
 "hora": "29/12 03:33",
 "p": 1798526031,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Escritor cubano exilado na França vê ataques dos EUA como aviso ao regime de Havana: 'Senti alívio'",
+"l": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/29/escritor-cubano-exilado-na-franca-ve-ataques-dos-eua-como-aviso-ao-regime-de-havana-senti-alivio.htm"
+}
+]
 },
 {
 "id": 2017,
