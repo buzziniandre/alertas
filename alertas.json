@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 12:36",
+"atualizado": "29/12 12:45",
 "alertas": [
+{
+"id": 2051,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Chefe da ONU pede que se evitem novas ações militares em Cuba após ataques dos EUA",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/chefe-da-onu-pede-que-se-evitem-novas-acoes-militares-em-cuba-apos-ataques-dos-eua.htm",
+"sub": "O secretário-geral da ONU, António Guterres, instou, nesta terça-feira (29), a que se evite qualquer nova ação militar em Cuba, após os ataques perpetrados pelos Estados Unidos na ilha, durante uma reunião de emergência do Conselho de Segurança.",
+"hora": "29/12 12:38",
+"p": 1798558737,
+"outros": []
+},
 {
 "id": 2050,
 "nota": 7,
@@ -420,9 +431,9 @@
 "l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/secretario-geral-da-onu-pede-moderacao-em-reuniao-do-conselho-de-seguranca-sobre-cuba.htm"
 },
 {
-"f": "CNN Brasil",
-"t": "Conselho de Segurança da ONU se réune sobre ataque dos EUA a Cuba",
-"l": "https://www.cnnbrasil.com.br/internacional/conselho-de-seguranca-da-onu-se-reune-sobre-ataque-dos-eua-a-cuba/"
+"f": "Veja",
+"t": "No Conselho de Segurança, chefe da ONU condena ataque a Cuba e fala em ‘erros’ dos EUA",
+"l": "https://veja.abril.com.br/mundo/no-conselho-de-seguranca-chefe-da-onu-condena-ataque-a-cuba-e-fala-em-erros-dos-eua/"
 }
 ]
 },
