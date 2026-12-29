@@ -1,5 +1,5 @@
 {
-"atualizado": "29/12 15:59",
+"atualizado": "29/12 16:04",
 "alertas": [
 {
 "id": 2092,
@@ -10,6 +10,17 @@
 "sub": "Tesouro prevê déficit de até 0,5% do PIB em 2026, sinalizando cumprimento da meta fiscal.",
 "hora": "29/12 15:59",
 "p": 1798570752,
+"outros": []
+},
+{
+"id": 2093,
+"nota": 8,
+"fonte": "CBN",
+"titulo": "Contas públicas registram déficit de R$ 9,1 bilhões em novembro",
+"link": "https://cbn.globo.com/economia/noticia/2026/12/29/contas-publicas-registram-deficit-de-r-91-bilhoes-em-novembro.ghtml",
+"sub": "O governo registrou em novembro um déficit nas contas públicas de R$ 9,1 bilhões. Esse resultado é melhor do que o registrado no mesmo período do ano passado, quando foi contabilizado um déficit de R$ 21,1 bilhões. O governo atribui esse resultado principalmente com aumento das receitas. Os gastos a",
+"hora": "29/12 15:56",
+"p": 1798570561,
 "outros": []
 },
 {
@@ -87,7 +98,13 @@
 "sub": "O Tesouro Nacional informou que as subvenções aos combustíveis totalizaram um gasto de R$ 52,1 bilhões em 2026, na parcial até 27 de dezembro deste ano. A dotação atualizada destinada para a política é de R$ 58,4 bilhões, sendo, portanto, que 89% foi executado no período. Para o óleo diesel, o gover",
 "hora": "29/12 15:25",
 "p": 1798568756,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Custo com subsídios a combustíveis soma R$ 76,3 bi no ano, levemente abaixo de arrecadação extra com petróleo",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/29/custo-com-subsidios-a-combustiveis-soma-r-763-bi-no-ano-abaixo-de-arrecadacao-extra-com-petroleo.ghtml"
+}
+]
 },
 {
 "id": 2083,
@@ -352,7 +369,13 @@
 "sub": "O governo de Donald Trump foi alvo de críticas de nesta terça-feira (29), durante uma reunião de emergência do Conselho de Segurança da ONU convocada para discutir o ataque militar dos Estados Unidos contra Cuba na madrugada de segunda (28). Leia mais (12/29/2026 - 14h10)",
 "hora": "29/12 14:10",
 "p": 1798564200,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "América Latina 'não é o quintal' dos EUA: Rússia condena ataques norte-americanos a Cuba na ONU",
+"l": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/29/america-latina-nao-e-o-quintal-dos-eua-russia-condena-ataques-norte-americanos-a-cuba-na-onu.htm"
+}
+]
 },
 {
 "id": 2067,
