@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 16:08",
+"atualizado": "29/12 16:15",
 "alertas": [
+{
+"id": 2096,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do banco",
+"link": "https://g1.globo.com/politica/noticia/2026/12/29/banco-do-brasil-confirma-que-recebeu-indicacao-de-rossano-maranhao-para-presidencia-do-banco.ghtml",
+"sub": "O Banco do Brasil confirmou na tarde desta terça-feira (29) que recebeu a indicação, pelo presidente Luiz Inácio Lula da Silva (PT), de Rossano Maranhão para assumir a presidência do banco. Ele já presidiu o banco durante o primeiro mandato de Lula. O banco afirmou ainda que a indicação será submeti",
+"hora": "29/12 16:12",
+"p": 1798571540,
+"outros": []
+},
 {
 "id": 2092,
 "nota": 7,
@@ -21,7 +32,18 @@
 "sub": "Lula escolhe oficialmente Rossano Maranhão como presidente do Banco do Brasil e comunica Tarciana Medeiros.",
 "hora": "29/12 15:59",
 "p": 1798570742,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Banco do Brasil confirma troca na presidência",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/29/banco-do-brasil-confirma-troca-na-presidencia.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Rossano Maranhão será o novo presidente do Banco do Brasil: saiba quem é o executivo",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/29/rossano-maranhao-sera-o-novo-presidente-do-banco-do-brasil-saiba-quem-e-o-executivo.ghtml"
+}
+]
 },
 {
 "id": 2094,
@@ -109,7 +131,13 @@
 "sub": "BRASÍLIA, 29 Dez (Reuters) - O governo ?central deverá ?fechar 2026 com um déficit primário ?efetivo ?entre ?0,4% e ?0,5% do ?Produto Interno Bruto (PIB), disse nesta ?terça-feira o secretário ?do ?Tesouro Nacional, Daniel ?Leal.",
 "hora": "29/12 15:30",
 "p": 1798569025,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Déficit primário será em torno de 0,4% e 0,5% do PIB em 2026, diz secretário do Tesouro",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/29/deficit-primario-sera-em-torno-de-04percent-e-05percent-do-pib-em-2026-diz-secretario-do-tesouro.ghtml"
+}
+]
 },
 {
 "id": 2086,
@@ -226,7 +254,13 @@
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) convidou a atual ministra de Ciência e Tecnologia, Luciana Santos, para ocupar o Ministério do Empreendedorismo. Ela representa o PCdoB na base de apoio do governo no Congresso Nacional. A pasta do Empreendedorismo, que era do PSB, estava sendo reservada p",
 "hora": "29/12 14:55",
 "p": 1798566921,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Lula escolhe Luciana Santos para assumir Ministério do Empreendedorismo",
+"l": "https://www.metropoles.com/brasil/lula-escolhe-luciana-santos-para-assumir-ministerio-do-empreendedorismo"
+}
+]
 },
 {
 "id": 2078,
@@ -339,6 +373,11 @@
 "f": "Poder360",
 "t": "Em reunião da ONU, Cuba pede reação do Conselho de Segurança",
 "l": "https://www.poder360.com.br/poder-internacional/em-reuniao-da-onu-cuba-pede-reacao-do-conselho-de-seguranca/"
+},
+{
+"f": "UOL",
+"t": "Potências mundiais instam EUA a não voltar a atacar Cuba",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/potencias-mundiais-instam-eua-a-nao-voltar-a-atacar-cuba.htm"
 }
 ]
 },
