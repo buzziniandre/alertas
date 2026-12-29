@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 17:16",
+"atualizado": "29/12 17:22",
 "alertas": [
+{
+"id": 2108,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Brasil inicia processo para acionar Lei de Reciprocidade contra UE",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/brasil-inicia-processo-para-acionar-lei-de-reciprocidade-contra-ue",
+"sub": "Governo contesta restrições europeias à importação de carne de aves e mel e solicita adoção de contramedidas provisórias",
+"hora": "29/12 17:20",
+"p": 1798575608,
+"outros": []
+},
 {
 "id": 2106,
 "nota": 7,
@@ -91,6 +102,11 @@
 "f": "Veja",
 "t": "Governo pede aplicação da Lei de Reciprocidade contra União Europeia",
 "l": "https://veja.abril.com.br/brasil/governo-pede-aplicacao-da-lei-de-reciprocidade-contra-uniao-europeia/"
+},
+{
+"f": "Metrópoles",
+"t": "Brasil inicia processo de reciprocidade contra União Europeia",
+"l": "https://www.metropoles.com/brasil/brasil-reciprocidade-uniao-europeia-frango-mel"
 }
 ]
 },
@@ -255,6 +271,11 @@
 "f": "UOL",
 "t": "Brasil diz no Conselho da ONU que justificativa de Trump para ataque dos EUA a Cuba é 'ficção'",
 "l": "https://mais.uol.com.br/v/17435804"
+},
+{
+"f": "Metrópoles",
+"t": "Na ONU, Brasil diz que justificativa dos EUA para atacar Cuba é “ficção”",
+"l": "https://www.metropoles.com/mundo/na-onu-brasil-diz-que-justificativa-dos-eua-para-atacar-cuba-e-ficcao"
 }
 ]
 },
