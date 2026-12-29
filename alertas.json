@@ -1,6 +1,17 @@
 {
-"atualizado": "28/12 20:48",
+"atualizado": "28/12 22:10",
 "alertas": [
+{
+"id": 2015,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Putin admite que míssil da Rússia invadiu o espaço aéreo da Finlândia",
+"link": "https://www.metropoles.com/mundo/putin-admite-que-missil-da-russia-invadiu-o-espaco-aereo-da-finlandia",
+"sub": "Vladimir Putin admitiu o incidente em conversa telefônica com o presidente finlandês, Alexander Stubb, nesta segunda-feira (28/12)",
+"hora": "28/12 22:09",
+"p": 1798506568,
+"outros": []
+},
 {
 "id": 2014,
 "nota": 8,
@@ -46,6 +57,11 @@
 "f": "UOL",
 "t": "Brasil, México e Canadá pedem aos EUA que evitem \"novas ações militares\" em Cuba (declaração conjunta)",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/brasil-mexico-e-canada-pedem-aos-eua-que-evitem-novas-acoes-militares-em-cuba-declaracao-conjunta.htm"
+},
+{
+"f": "SBT News",
+"t": "Brasil, Canadá e México pedem que EUA evitem novos ataques a Cuba",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/brasil-canada-e-mexico-pedem-que-eua-evitem-novos-ataques-a-cuba"
 }
 ]
 },
@@ -169,6 +185,11 @@
 "f": "Valor",
 "t": "Brasil apoia pedido de Cuba por reunião de emergência do Conselho de Segurança da ONU",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/28/brasil-apoia-pedido-de-cuba-por-reunio-de-emergncia-do-conselho-de-segurana-da-onu.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Brasil pede participação em reunião sobre ofensiva dos EUA em Cuba",
+"l": "https://www.poder360.com.br/poder-governo/brasil-pede-participacao-em-reuniao-sobre-ofensiva-dos-eua-em-cuba/"
 }
 ]
 },
@@ -439,6 +460,11 @@
 "f": "Folha",
 "t": "Conselho de Segurança da ONU fará reunião de emergência nesta 3ª após ataque dos EUA a Cuba",
 "l": "https://www1.folha.uol.com.br/mundo/2026/12/conselho-de-seguranca-da-onu-fara-reuniao-de-emergencia-nesta-3a-apos-ataque-dos-eua-a-cuba.shtml"
+},
+{
+"f": "SBT News",
+"t": "Conselho de Segurança da ONU fará reunião de emergência após ataque a Cuba",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/conselho-de-seguranca-da-onu-fara-reuniao-de-emergencia-apos-ataque-a-cuba"
 }
 ]
 },
@@ -610,7 +636,13 @@
 "sub": "Relatório do Tesouro aponta que a dívida bruta só recuará a partir de 2032, desde que o governo alcance um superávit igual a 1,4% do PIB e os juros caiam",
 "hora": "28/12 16:13",
 "p": 1798485208,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Sem previsão de controle da dívida sob Lula",
+"l": "https://www1.folha.uol.com.br/opiniao/2026/12/sem-previsao-de-controle-da-divida-sob-lula.shtml"
+}
+]
 },
 {
 "id": 1983,
@@ -1212,6 +1244,11 @@
 "f": "UOL",
 "t": "EUA atacam Cuba: vídeo mostra momento em que Havana é bombardeada; veja",
 "l": "https://mais.uol.com.br/v/17435640"
+},
+{
+"f": "Folha",
+"t": "Cubanos confundem ataque com trovão e relatam normalidade após bombardeio dos EUA",
+"l": "https://www1.folha.uol.com.br/mundo/2026/12/cubanos-confundem-ataque-com-trovao-e-relatam-normalidade-apos-bombardeio-dos-eua.shtml"
 }
 ]
 },
