@@ -1,5 +1,5 @@
 {
-"atualizado": "29/12 09:29",
+"atualizado": "29/12 09:47",
 "alertas": [
 {
 "id": 2036,
@@ -10,7 +10,18 @@
 "sub": "A taxa de desemprego no Brasil caiu para 5% no trimestre encerrado em novembro de 2026, o menor patamar desde o início da série histórica, em 2012. O resultado representa uma redução de 0,3 ponto percentual em relação ao trimestre encerrado em agosto (5,3%). Na comparação com o mesmo período de 2025",
 "hora": "29/12 09:28",
 "p": 1798547335,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Desemprego fica em 5% no trimestre encerrado em novembro, menor da série iniciada em 2012, diz IBGE",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/29/desemprego-fica-em-5percent-no-trimestre-encerrado-em-novembro-menor-da-serie-iniciada-em-2012-diz-ibge.ghtml"
+},
+{
+"f": "UOL",
+"t": "Desemprego no Brasil cai a 5,0% em novembro, menor nível da série",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/brasil-tem-desemprego-de-50-no-tri-ate-novembro-diz-ibge.htm"
+}
+]
 },
 {
 "id": 2035,
@@ -115,7 +126,13 @@
 "sub": "Brasil avalia riscos de sanções dos EUA e ajuda a Cuba, gerando prêmio de risco no câmbio",
 "hora": "29/12 07:20",
 "p": 1798539604,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Medo de retaliação dos EUA impede Brasil de enviar ajuda humanitária a Cuba",
+"l": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/29/medo-de-retaliacao-dos-eua-impede-brasil-de-enviar-ajuda-humanitaria-a-cuba.htm"
+}
+]
 },
 {
 "id": 2026,
@@ -707,6 +724,16 @@
 "f": "CBN",
 "t": "Dólar fecha estável e Ibovespa tem leve alta em dia de tensão entre EUA e Cuba",
 "l": "https://cbn.globo.com/economia/noticia/2026/12/28/dolar-sobe-e-bolsa-recua-com-tensao-entre-eua-e-cuba.ghtml"
+},
+{
+"f": "UOL",
+"t": "Dólar tem leve alta em meio à crise entre EUA e Cuba",
+"l": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/29/dolar-sobe-a-r-568-em-meio-a-crise-entre-eua-e-cuba.ghtm"
+},
+{
+"f": "Folha",
+"t": "Dólar abre perto da estabilidade com investidores atentos ao cenário internacional",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-perto-da-estabilidade-com-investidores-atentos-ao-cenario-internacional.shtml"
 }
 ]
 },
@@ -1629,6 +1656,11 @@
 "f": "CNN Brasil",
 "t": "Vídeo: Câmeras de segurança registram momento dos ataques dos EUA a Cuba; veja",
 "l": "https://www.cnnbrasil.com.br/internacional/video-cameras-de-seguranca-registram-momento-dos-ataques-dos-eua-a-cuba-veja/"
+},
+{
+"f": "Poder360",
+"t": "Câmera de segurança registra momento de ataque dos EUA a Cuba",
+"l": "https://www.poder360.com.br/poder-internacional/camera-de-seguranca-registra-momento-de-ataque-dos-eua-a-cuba/"
 }
 ]
 },
@@ -2863,23 +2895,6 @@
 "f": "UOL",
 "t": "Fachin nega acordão com Congresso e diz que investigação sobre ministros será apreciada até março",
 "l": "https://mais.uol.com.br/v/17435431"
-}
-]
-},
-{
-"id": 1904,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "O combinado entre Lula e o novo presidente do Banco do Brasil",
-"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-combinado-entre-lula-e-o-novo-presidente-do-banco-do-brasil.ghtml",
-"sub": "Rossano Maranhão, o próximo presidente do Banco do Brasil, combinou com Lula que receberá o banco de porteira fechada. Ou seja, ali não terá qualquer tipo de indicação via PT ou Centrão. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "27/12 09:40",
-"p": 1798375200,
-"outros": [
-{
-"f": "Valor",
-"t": "Lula se reúne com Tarciana Medeiros em meio a rumores sobre troca na presidência do BB",
-"l": "https://valor.globo.com/financas/noticia/2026/12/28/lula-se-rene-com-tarciana-medeiros-em-meio-a-rumores-sobre-troca-na-presidncia-do-bb.ghtml"
 }
 ]
 }
