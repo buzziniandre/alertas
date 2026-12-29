@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 04:23",
+"atualizado": "29/12 04:36",
 "alertas": [
+{
+"id": 2020,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Alcolumbre reajusta \"cotão\" e eleva auxílio-moradia em cerca de 90%",
+"link": "https://www.metropoles.com/brasil/alcolumbre-reajusta-cotao-e-eleva-auxilio-moradia-em-cerca-de-90",
+"sub": "Aumento de gastos parlamentares impacta percepção de disciplina fiscal e pressão sobre o orçamento público.",
+"hora": "29/12 04:36",
+"p": 1798529792,
+"outros": []
+},
 {
 "id": 2019,
 "nota": 8,
