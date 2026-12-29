@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 19:08",
+"atualizado": "29/12 19:29",
 "alertas": [
+{
+"id": 2114,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Vilma Pinto será subsecretária de Política Fiscal da Fazenda",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/29/vilma-pinto-sera-subsecretaria-de-politica-fiscal-da-fazenda.htm",
+"sub": "A economista Vilma Pinto será a subsecretaria de Política Fiscal do Ministério da Fazenda no governo Lula 4, segundo apurou a coluna. Ela vai fazer parte da Secretaria de Política Econômica (SPE), que será comandada por Samuel Pessôa.",
+"hora": "29/12 19:26",
+"p": 1798583163,
+"outros": []
+},
 {
 "id": 2113,
 "nota": 7,
@@ -112,6 +123,11 @@
 "f": "CNN Brasil",
 "t": "\"Restrições injustificadas e discriminatórias\": setor produtivo apoia reciprocidade contra UE",
 "l": "https://www.cnnbrasil.com.br/agro/setores-de-mel-e-proteina-animal-apoiam-medida-de-reciprocidade-contra-ue/"
+},
+{
+"f": "UOL",
+"t": "Brasil busca adotar medidas recíprocas contra UE por veto às suas carnes",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/brasil-busca-adotar-medidas-reciprocas-contra-ue-por-veto-as-suas-carnes.htm"
 }
 ]
 },
@@ -184,7 +200,13 @@
 "sub": "Lula define Tomás Paiva para o GSI e Luciana Santos para o Empreendedorismo.",
 "hora": "29/12 16:54",
 "p": 1798574081,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Lula escolhe comandante do Exército para Gabinete de Segurança Institucional",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-escolhe-comandante-do-exercito-para-gabinete-de-seguranca-institucional.shtml"
+}
+]
 },
 {
 "id": 2103,
@@ -382,6 +404,11 @@
 "f": "CNN Brasil",
 "t": "Banco do Brasil fecha em alta de mais de 2% após indicação de Rossano Maranhão à presidência",
 "l": "https://www.cnnbrasil.com.br/economia/money/mercado/banco-do-brasil-fecha-em-alta-de-mais-de-2-apos-indicacao-de-rossano-maranhao-a-presidencia/"
+},
+{
+"f": "G1",
+"t": "Ações do Banco do Brasil sobem 2,54% com confirmação de troca no comando",
+"l": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml"
 }
 ]
 },
@@ -1202,11 +1229,6 @@
 "hora": "29/12 11:34",
 "p": 1798554840,
 "outros": [
-{
-"f": "G1",
-"t": "Ações do Banco do Brasil sobem com expectativa de mudança no comando",
-"l": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml"
-},
 {
 "f": "UOL",
 "t": "Lula: 'Decisão sobre reorganização de bancos públicos é acertadíssima', diz Ronilso",
