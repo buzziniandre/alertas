@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 14:24",
+"atualizado": "29/12 14:27",
 "alertas": [
+{
+"id": 2070,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Lula bate o martelo, escolhe Marco Aurélio para Justiça e comunica decisão a atual ministro",
+"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-bate-o-martelo-escolhe-marco-aurelio-para-justica-e-comunica-decisao-a-atual-ministro.shtml",
+"sub": "O presidente Lula bateu o martelo e o advogado e coordenador do grupo Prerrogativas, Marco Aurélio Carvalho, será o futuro ministro da Justiça no Lula 4. O convite foi feito há dez dias, mas mantido sob sigilo até que Lula informasse a decisão ao atual ocupante da pasta, o ministro Wellington Lima e",
+"hora": "29/12 14:23",
+"p": 1798564980,
+"outros": []
+},
 {
 "id": 2069,
 "nota": 7,
@@ -11,6 +22,11 @@
 "hora": "29/12 14:20",
 "p": 1798564838,
 "outros": [
+{
+"f": "UOL",
+"t": "Cuba insta ONU a \"impedir uma nova agressão\" dos EUA (embaixador)",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/cuba-insta-onu-a-impedir-uma-nova-agressao-dos-eua-embaixador.htm"
+},
 {
 "f": "CNN Brasil",
 "t": "EUA defendem ataques a Cuba e dizem que país recebeu ajuda do Irã para estocar tecnologia",
