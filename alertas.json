@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 15:21",
+"atualizado": "29/12 15:24",
 "alertas": [
+{
+"id": 2083,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Rossano Maranhão substituirá Tarciana Medeiros no comando do BB, dizem fontes",
+"link": "https://valor.globo.com/financas/noticia/2026/12/29/lula-define-novo-presidente-do-bb-e-sinaliza-reorganizao-dos-bancos-pblicos.ghtml",
+"sub": "Manchete atualizada (antes: “Lula bate o martelo e Tarciana Medeiros será substituída por Rossano Maranhão no comando do BB”). No seu quarto mandato, o presidente Luiz Inácio Lula da Silva (PT) irá trocar Tarciana Medeiros por Rossano Maranhão no comando do Banco do Brasil, segundo fontes ouvidas pe",
+"hora": "29/12 15:24",
+"p": 1798568642,
+"outros": []
+},
 {
 "id": 2081,
 "nota": 7,
@@ -180,13 +191,7 @@
 "sub": "Lula define a troca e Rossano Maranhão deve assumir a presidência do Banco do Brasil.",
 "hora": "29/12 14:29",
 "p": 1798565375,
-"outros": [
-{
-"f": "Valor",
-"t": "Lula bate o martelo e Tarciana Medeiros será substituída por Rossano Maranhão no comando do BB",
-"l": "https://valor.globo.com/financas/noticia/2026/12/29/lula-define-novo-presidente-do-bb-e-sinaliza-reorganizao-dos-bancos-pblicos.ghtml"
-}
-]
+"outros": []
 },
 {
 "id": 2070,
