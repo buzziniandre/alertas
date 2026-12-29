@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 14:39",
+"atualizado": "29/12 14:50",
 "alertas": [
+{
+"id": 2073,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula convida Luciana Santos para assumir Ministério do Empreendedorismo",
+"link": "https://www.cnnbrasil.com.br/politica/lula-convida-luciana-santos-para-assumir-ministerio-do-empreendedorismo/",
+"sub": "Lula convida oficialmente Luciana Santos para o Ministério do Empreendedorismo, avançando na composição da Esplanada.",
+"hora": "29/12 14:50",
+"p": 1798566629,
+"outros": []
+},
 {
 "id": 2072,
 "nota": 7,
@@ -10,7 +21,18 @@
 "sub": "As contas do governo registraram um déficit primário de R$ 9,06 bilhões em novembro, informou Tesouro Nacional nesta terça-feira (29). 🔎 O déficit primário ocorre quando as receitas com tributos e impostos ficam abaixo das despesas do governo. Se as receitas ficam acima as despesas, o resultado é um",
 "hora": "29/12 14:36",
 "p": 1798565777,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Contas públicas têm déficit de R$ 47 bilhões no ano até novembro, melhor resultado de Lula 3",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/contas-publicas-tem-deficit-de-r-47-bilhoes-no-ano-ate-novembro-melhor-resultado-de-lula-3.shtml"
+},
+{
+"f": "UOL",
+"t": "Governo central tem déficit primário de R$9,061 bi em novembro",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/governo-central-tem-deficit-primario-de-r9061-bi-em-novembro.htm"
+}
+]
 },
 {
 "id": 2071,
@@ -82,7 +104,13 @@
 "sub": "O presidente Lula (PT) bateu o martelo sobre a troca de comando do Banco do Brasil e convidou Rossano Maranhão para retornar à presidência da estatal , em substituição a Tarciana Medeiros. Leia mais (12/29/2026 - 13h57)",
 "hora": "29/12 13:57",
 "p": 1798563420,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Workaholic, Rossano Maranhão quer limitar pressão política em volta ao BB",
+"l": "https://economia.uol.com.br/colunas/patrick-cruz/2026/12/29/workaholic-rossano-maranhao-quer-limitar-pressao-politica-em-volta-ao-bb.htm"
+}
+]
 },
 {
 "id": 2066,
@@ -262,6 +290,11 @@
 "f": "UOL",
 "t": "Cuba acusa na ONU os EUA de colocar \"em grave perigo a segurança regional e internacional\" (embaixador)",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/cuba-acusa-na-onu-os-eua-de-colocar-em-grave-perigo-a-seguranca-regional-e-internacional-embaixador.htm"
+},
+{
+"f": "Metrópoles",
+"t": "ONU: Rússia diz que ataque a Cuba é sinal alarmante para a América Latina",
+"l": "https://www.metropoles.com/mundo/onu-russia-diz-que-ataque-a-cuba-e-sinal-alarmante-para-a-america-latina"
 }
 ]
 },
@@ -279,6 +312,11 @@
 "f": "Metrópoles",
 "t": "Conselho de Segurança: chefe da ONU condena ação de EUA e apela por diálogo",
 "l": "https://www.metropoles.com/mundo/chefe-da-onu-abre-reuniao-do-conselho-de-seguranca-com-apelo-por-dialogo"
+},
+{
+"f": "Metrópoles",
+"t": "EUA x Cuba: Guterres defende saída pacífica, mas vê risco de escalada real",
+"l": "https://www.metropoles.com/mundo/eua-x-cuba-guterres-defende-saida-pacifica-mas-ve-risco-de-escalada-real"
 }
 ]
 },
@@ -495,6 +533,21 @@
 "f": "Poder360",
 "t": "Brasil participa de reunião da ONU sobre ataque dos EUA a Cuba",
 "l": "https://www.poder360.com.br/poder-governo/brasil-participa-de-reuniao-da-onu-sobre-ataque-dos-eua-a-cuba/"
+},
+{
+"f": "G1",
+"t": "Brasil diz na ONU que justificativa dos EUA para ataque a Cuba é 'ficção'",
+"l": "https://g1.globo.com/politica/noticia/2026/12/29/brasil-diz-na-onu-que-justificativa-dos-eua-para-ataque-a-cuba-e-ficcao.ghtml"
+},
+{
+"f": "UOL",
+"t": "Justificativa dos EUA para ataque a Cuba é ficção, diz Brasil na ONU",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/brasil-governo-lula-conselho-seguranca-onu-ataque-eua-cuba.ghtm"
+},
+{
+"f": "CNN Brasil",
+"t": "Na ONU, Brasil diz que justificativa dos EUA para atacar Cuba \"parece ficção\"",
+"l": "https://www.cnnbrasil.com.br/internacional/na-onu-brasil-diz-que-ataque-dos-eua-a-cuba-e-uma-afronta-a-soberania-cubana/"
 }
 ]
 },
