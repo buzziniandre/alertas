@@ -1,6 +1,28 @@
 {
-"atualizado": "29/12 06:09",
+"atualizado": "29/12 06:29",
 "alertas": [
+{
+"id": 2026,
+"nota": 8,
+"fonte": "CBN",
+"titulo": "Conselho de Segurança da ONU se reúne nesta terça (29) para discutir ataque dos EUA contra Cuba",
+"link": "https://cbn.globo.com/mundo/noticia/2026/12/29/conselho-de-seguranca-da-onu-se-reune-nesta-terca-29-para-discutir-ataque-dos-eua-contra-cuba.ghtml",
+"sub": "O Conselho de Segurança da ONU vai se reunir nesta terça-feira (29) para discutir o ataque militar dos Estados Unidos a Cuba. A sessão foi solicitada por Rússia e China e está marcada para o meio-dia, no horário de Brasília. Os principais pontos da agenda diplomática incluem a discussão sobre a lega",
+"hora": "29/12 06:07",
+"p": 1798535238,
+"outros": [
+{
+"f": "CBN",
+"t": "Um dia após ataque a Cuba, Trump se reúne com grupo de governos conservadores da América Latina",
+"l": "https://cbn.globo.com/mundo/noticia/2026/12/29/um-dia-apos-ataque-a-cuba-trump-se-reune-com-grupo-de-governos-conservadores-da-america-latina.ghtml"
+},
+{
+"f": "UOL",
+"t": "Cuba adota tom de resistência diante de ameaças de novos ataques de Trump",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/cuba-adota-tom-de-resistencia-diante-de-ameacas-de-novos-ataques-de-trump.htm"
+}
+]
+},
 {
 "id": 2025,
 "nota": 7,
