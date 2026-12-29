@@ -1,5 +1,5 @@
 {
-"atualizado": "29/12 04:36",
+"atualizado": "29/12 04:38",
 "alertas": [
 {
 "id": 2020,
@@ -1016,7 +1016,13 @@
 "sub": "Nova declaração de Trump sobre Cuba reforça risco geopolítico externo com reflexos no câmbio",
 "hora": "28/12 14:58",
 "p": 1798480713,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Trump tenta evitar ser o pato manco",
+"l": "https://oglobo.globo.com/blogs/miriam-leitao/coluna/2026/12/trump-tenta-evitar-ser-o-pato-manco.ghtml"
+}
+]
 },
 {
 "id": 1970,
@@ -2642,33 +2648,6 @@
 "hora": "27/12 06:30",
 "p": 1798363801,
 "outros": []
-},
-{
-"id": 1899,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Lula enfrenta indefinições em ministérios a 9 dias para a posse",
-"link": "https://www.metropoles.com/brasil/lula-enfrenta-indefinicoes-em-ministerios-a-9-dias-para-a-posse",
-"sub": "Passado o feriado de Natal, presidente deve ajustar os últimos detalhes da composição da nova equipe ministerial",
-"hora": "27/12 04:30",
-"p": 1798356639,
-"outros": [
-{
-"f": "O Globo",
-"t": "O desabafo de Lula ao convidar um ministro para seu quarto mandato",
-"l": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-desabafo-de-lula-ao-convidar-um-ministro-para-seu-quarto-mandato.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Lula engole ‘sapos’ e mostra pragmatismo na montagem do governo em busca de relação mais tranquila no Congresso",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/28/lula-engole-sapos-e-mostra-pragmatismo-na-montagem-do-governo-em-busca-de-relacao-mais-tranquila-no-congresso.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Lula chega à última semana do ano com metade dos ministros ainda não anunciados",
-"l": "https://www.cnnbrasil.com.br/politica/lula-chega-a-ultima-semana-do-ano-com-metade-dos-ministros-ainda-nao-anunciados/"
-}
-]
 }
 ]
 }
