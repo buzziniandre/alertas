@@ -1,6 +1,28 @@
 {
-"atualizado": "29/12 16:15",
+"atualizado": "29/12 16:36",
 "alertas": [
+{
+"id": 2098,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Nunes autoriza R$ 1,4 bilhão a consórcio que vai implantar bonde no centro de SP sem licitação",
+"link": "https://www1.folha.uol.com.br/cotidiano/2026/12/nunes-autoriza-r-14-bilhao-a-consorcio-que-vai-implantar-bonde-no-centro-de-sp-sem-licitacao.shtml",
+"sub": "A gestão do prefeito Ricardo Nunes ( MDB ) autorizou o empenho de R$ 1,4 bilhão em favor do Consórcio Transvida, responsável pela operação de linhas de ônibus e trólebus na região central da capital paulista, para a implantação do bonde de São Paulo , sistema de transporte elétrico que circulará pel",
+"hora": "29/12 16:31",
+"p": 1798572660,
+"outros": []
+},
+{
+"id": 2097,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Alcolumbre promulga reajustes salariais para servidores do TCU, MPU, Judiciário e Senado",
+"link": "https://www.estadao.com.br/politica/alcolumbre-promulga-reajustes-salariais-para-servidores-do-tcu-mpu-judiciario-e-cnmp-nprp/",
+"sub": "Presidente do Senado promulga reajustes salariais para servidores do Judiciário, TCU, MPU e Senado, gerando impacto fiscal adicional.",
+"hora": "29/12 16:28",
+"p": 1798572530,
+"outros": []
+},
 {
 "id": 2096,
 "nota": 7,
@@ -10,7 +32,38 @@
 "sub": "O Banco do Brasil confirmou na tarde desta terça-feira (29) que recebeu a indicação, pelo presidente Luiz Inácio Lula da Silva (PT), de Rossano Maranhão para assumir a presidência do banco. Ele já presidiu o banco durante o primeiro mandato de Lula. O banco afirmou ainda que a indicação será submeti",
 "hora": "29/12 16:12",
 "p": 1798571540,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "BB confirma substituição de Tarciana Medeiros por Rossano Maranhão na presidência",
+"l": "https://valor.globo.com/financas/noticia/2026/12/29/bb-confirma-substituicao-de-tarciana-medeiros-por-rossano-maranhao-na-presidencia.ghtml"
+},
+{
+"f": "CBN",
+"t": "Lula escolhe Rossano Maranhão para o comando do Banco do Brasil",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/29/lula-escolhe-rossano-maranhao-para-o-comando-do-banco-do-brasil.ghtml"
+},
+{
+"f": "UOL",
+"t": "BB confirma indicação de Rossano Maranhão para substituir Tarciana Medeiros",
+"l": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/29/bb-confirma-indicacao-de-rossano-maranhao-para-substituir-tarciana-medeiros.ghtm"
+},
+{
+"f": "O Globo",
+"t": "Governo Lula indica Rossano Maranhão para presidência do Banco do Brasil e confirma saída de Tarciana Medeiros",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/29/banco-do-brasil-confirma-troca-na-presidencia.ghtml"
+},
+{
+"f": "Veja",
+"t": "Rossano Maranhão é confirmado como novo presidente do Banco do Brasil",
+"l": "https://veja.abril.com.br/economia/rossano-maranhao-e-confirmado-como-novo-presidente-do-banco-do-brasil/"
+},
+{
+"f": "Metrópoles",
+"t": "Banco do Brasil: Lula oficializa troca no comando e indica Rossano Maranhão",
+"l": "https://www.metropoles.com/brasil/banco-do-brasil-lula-oficializa-troca-no-comando-e-indica-rossano-maranhao"
+}
+]
 },
 {
 "id": 2092,
@@ -35,11 +88,6 @@
 "outros": [
 {
 "f": "O Globo",
-"t": "Banco do Brasil confirma troca na presidência",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/29/banco-do-brasil-confirma-troca-na-presidencia.ghtml"
-},
-{
-"f": "O Globo",
 "t": "Rossano Maranhão será o novo presidente do Banco do Brasil: saiba quem é o executivo",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/29/rossano-maranhao-sera-o-novo-presidente-do-banco-do-brasil-saiba-quem-e-o-executivo.ghtml"
 }
@@ -54,7 +102,13 @@
 "sub": "Em reunião de emergência do Conselho de Segurança da ONU nesta terça-feira (29), Sérgio Danese, representante permanente do Brasil junto à organização, chamou de \"ficção\" a justificativa dos Estados Unidos para a ação militar recente do país em Cuba e rechaçou as intenções americanas, notadamente no",
 "hora": "29/12 15:57",
 "p": 1798570679,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Brasil diz no Conselho da ONU que justificativa de Trump para ataque dos EUA a Cuba é 'ficção'",
+"l": "https://mais.uol.com.br/v/17435804"
+}
+]
 },
 {
 "id": 2093,
@@ -329,6 +383,11 @@
 "f": "Poder360",
 "t": "Embaixador dos EUA mostra possíveis armamentos de Cuba em reunião da ONU",
 "l": "https://www.poder360.com.br/poder-internacional/embaixador-dos-eua-mostra-possiveis-armamentos-de-cuba-em-reuniao-da-onu/"
+},
+{
+"f": "CBN",
+"t": "Embaixador do Brasil na ONU chama de 'ficção' justificativa dos EUA para ataque a Cuba",
+"l": "https://cbn.globo.com/mundo/noticia/2026/12/29/embaixador-do-brasil-na-onu-chama-de-ficcao-justificativa-dos-eua-para-ataque-a-cuba.ghtml"
 }
 ]
 },
@@ -1299,6 +1358,11 @@
 "f": "UOL",
 "t": "Cleitinho diz que entrará na Justiça contra reajuste de auxílio: 'Escárnio'",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/cleitinho-diz-que-entrara-na-justica-contra-reajuste-de-auxilio-escarnio.ghtm"
+},
+{
+"f": "Metrópoles",
+"t": "Cleitinho diz que vai acionar a Justiça contra reajuste no auxílio-moradia",
+"l": "https://www.metropoles.com/minas-gerais/cleitinho-diz-que-vai-acionar-a-justica-contra-reajuste-no-auxilio-moradia"
 }
 ]
 },
