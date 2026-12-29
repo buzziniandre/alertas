@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 10:34",
+"atualizado": "29/12 11:17",
 "alertas": [
+{
+"id": 2043,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Líder da oposição cubana é detido em Havana após ataque militar dos Estados Unidos",
+"link": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/29/lider-da-oposicao-cubana-e-detido-em-havana-apos-ataque-militar-dos-estados-unidos.htm",
+"sub": "O dissidente cubano Manuel Cuesta, de 63 anos, foi detido na segunda-feira (28), em Havana, poucas horas depois de os Estados Unidos lançarem um ataque contra instalações militares na ilha. A prisão foi denunciada nesta terça-feira (29) pelo Conselho para a Transição Democrática em Cuba (CTDC), orga",
+"hora": "29/12 11:05",
+"p": 1798553126,
+"outros": []
+},
 {
 "id": 2042,
 "nota": 7,
@@ -65,7 +76,13 @@
 "sub": "O Brasil participa nesta terça-feira (29) de uma reunião de emergência do Conselho de Segurança da ONU para discutir a crise entre Estados Unidos e Cuba. O encontro está marcado para o meio-dia, no horário de Brasília, e foi convocado após os ataques militares norte-americanos contra a ilha, ordenad",
 "hora": "29/12 09:48",
 "p": 1798548520,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Brasil participará de reunião do Conselho de Segurança da ONU sobre Cuba",
+"l": "https://www.metropoles.com/brasil/brasil-participara-de-reuniao-do-conselho-de-seguranca-da-onu-sobre-cuba"
+}
+]
 },
 {
 "id": 2036,
@@ -103,7 +120,13 @@
 "sub": "A crise entre Estados Unidos e Cuba tem servido para o presidente Lula reforçar seu papel de antagonista de Donald Trump na América Latina. E isso deve ficar ainda mais explícito com a participação do Brasil na reunião desta terça-feira (29) no Conselho de Segurança da Organização das Nações Unidas",
 "hora": "29/12 09:10",
 "p": 1798546235,
-"outros": []
+"outros": [
+{
+"f": "Veja",
+"t": "Brasil vai a reunião do Conselho de Segurança da ONU sobre Cuba em novo desafio de Lula a Trump",
+"l": "https://veja.abril.com.br/mundo/brasil-vai-a-reuniao-do-conselho-de-seguranca-da-onu-sobre-cuba-em-novo-desafio-de-lula-a-trump/"
+}
+]
 },
 {
 "id": 2034,
@@ -240,6 +263,16 @@
 "f": "O Globo",
 "t": "O que vai acontecer na reunião da ONU desta terça, e o que não se deve esperar",
 "l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/o-que-vai-acontecer-na-reuniao-da-onu-desta-terca-e-o-que-nao-se-deve-esperar.ghtml"
+},
+{
+"f": "PlatôBR",
+"t": "Lula, Cuba e o sonho do Nobel da Paz",
+"l": "https://platobr.com.br/lula-cuba-e-o-sonho-do-nobel-da-paz"
+},
+{
+"f": "UOL",
+"t": "O que esperar da ONU contra os EUA após ataque a Cuba?",
+"l": "https://noticias.uol.com.br/colunas/walter-maierovitch/2026/12/29/conselho-de-seguranca-da-onu-eua-ataque-a-cuba.htm"
 }
 ]
 },
@@ -811,16 +844,6 @@
 "f": "CBN",
 "t": "Dólar fecha estável e Ibovespa tem leve alta em dia de tensão entre EUA e Cuba",
 "l": "https://cbn.globo.com/economia/noticia/2026/12/28/dolar-sobe-e-bolsa-recua-com-tensao-entre-eua-e-cuba.ghtml"
-},
-{
-"f": "UOL",
-"t": "Dólar tem leve alta em meio à crise entre EUA e Cuba",
-"l": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/29/dolar-sobe-a-r-568-em-meio-a-crise-entre-eua-e-cuba.ghtm"
-},
-{
-"f": "Folha",
-"t": "Dólar abre perto da estabilidade com investidores atentos ao cenário internacional",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-perto-da-estabilidade-com-investidores-atentos-ao-cenario-internacional.shtml"
 },
 {
 "f": "Metrópoles",
