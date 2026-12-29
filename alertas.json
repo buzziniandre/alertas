@@ -1,5 +1,5 @@
 {
-"atualizado": "28/12 22:10",
+"atualizado": "28/12 23:04",
 "alertas": [
 {
 "id": 2015,
@@ -62,6 +62,11 @@
 "f": "SBT News",
 "t": "Brasil, Canadá e México pedem que EUA evitem novos ataques a Cuba",
 "l": "https://sbtnews.sbt.com.br/noticia/mundo/brasil-canada-e-mexico-pedem-que-eua-evitem-novos-ataques-a-cuba"
+},
+{
+"f": "Poder360",
+"t": "Brasil, Canadá e México pedem que EUA evitem novas ofensivas em Cuba",
+"l": "https://www.poder360.com.br/poder-internacional/brasil-canada-e-mexico-pedem-que-eua-evitem-novas-ofensivas-em-cuba/"
 }
 ]
 },
@@ -119,6 +124,11 @@
 "f": "SBT News",
 "t": "Lula critica ataque dos EUA a Cuba em carta e cobra atuação da ONU",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/lula-cobra-reuniao-urgente-da-onu-apos-ataque-dos-eua-a-cuba"
+},
+{
+"f": "Poder360",
+"t": "Leia a íntegra da carta de Lula sobre o ataque dos EUA a Cuba",
+"l": "https://www.poder360.com.br/poder-governo/leia-a-integra-da-carta-de-lula-sobre-o-ataque-dos-eua-a-cuba/"
 }
 ]
 },
@@ -2644,17 +2654,6 @@
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) anunciou, na quinta-feira, que Alexandre Padilha (PT) continuará à frente do Ministério da Saúde no quarto mandato. A decisão não só premia o deputado federal licenciado, que abriu mão de concorrer a um novo mandato para permanecer no cargo, como dá ao méd",
 "hora": "27/12 03:30",
 "p": 1798353000,
-"outros": []
-},
-{
-"id": 1891,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Escolhido por Lula para Justiça começa a montar ministério, e cotado para Portos enfrenta escrutínio",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/escolhido-por-lula-para-justica-comeca-a-montar-ministerio-e-cotado-para-portos-enfrenta-escrutinio.shtml",
-"sub": "Escolhido para o Ministério da Justiça , o advogado Marco Aurélio Carvalho está consultando especialistas para a montagem da equipe para o Lula 4. O coordenador do grupo Prerrogativas tem ouvido, inclusive, ex-ministros da pasta sobre possíveis nomes para a futura estrutura, que será diferente a par",
-"hora": "26/12 23:00",
-"p": 1798336800,
 "outros": []
 }
 ]
