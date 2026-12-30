@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 08:18",
+"atualizado": "30/12 08:23",
 "alertas": [
+{
+"id": 2129,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Cleitinho aciona TCU contra aumento de 90% no auxílio-moradia do Senado",
+"link": "https://www.metropoles.com/minas-gerais/cleitinho-aciona-tcu-contra-aumento-de-90-no-auxilio-moradia-do-senado",
+"sub": "Senador Cleitinho aciona o TCU contra o aumento de auxílio-moradia no Senado, trazendo risco fiscal e impacto político.",
+"hora": "30/12 08:23",
+"p": 1798629790,
+"outros": []
+},
 {
 "id": 2128,
 "nota": 7,
