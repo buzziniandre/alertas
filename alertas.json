@@ -1,6 +1,39 @@
 {
-"atualizado": "30/12 05:03",
+"atualizado": "30/12 05:05",
 "alertas": [
+{
+"id": 2124,
+"nota": 8,
+"fonte": "Valor (impresso)",
+"titulo": "Bráulio Borges desiste de subsecretária na SPE",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/30/braulio-borges-desiste-de-subsecretaria-na-spe.ghtml",
+"sub": "Bráulio Borges desiste de assumir cargo na Secretaria de Política Econômica da Fazenda.",
+"hora": "30/12 05:05",
+"p": 1798617930,
+"outros": [
+{
+"f": "Valor (impresso)",
+"t": "Rossano Maranhão voltará a assumir a presidência do BB",
+"l": "https://valor.globo.com/impresso/noticia/2026/12/30/rossano-maranhao-voltara-a-assumir-a-presidencia-do-bb.ghtml"
+},
+{
+"f": "Valor (impresso)",
+"t": "Lula define nomes para pastas da Justiça, GSI e Empreendedorismo",
+"l": "https://valor.globo.com/politica/noticia/2026/12/30/lula-define-nomes-para-pastas-da-justica-gsi-e-empreendedorismo.ghtml"
+}
+]
+},
+{
+"id": 2125,
+"nota": 7,
+"fonte": "Valor (impresso)",
+"titulo": "Déficit primário deve encerrar 2026 próximo de 0,5% do PIB projeta Tesouro",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/30/deficit-primario-deve-encerrar-2026-proximo-de-05-do-pib-projeta-tesouro.ghtml",
+"sub": "Tesouro projeta déficit primário próximo de 0,5% do PIB ao final de 2026.",
+"hora": "30/12 05:05",
+"p": 1798617930,
+"outros": []
+},
 {
 "id": 2123,
 "nota": 7,
