@@ -1,6 +1,23 @@
 {
-"atualizado": "30/12 10:56",
+"atualizado": "30/12 11:04",
 "alertas": [
+{
+"id": 2143,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Brasil fecha novembro com saldo negativo de 12,7 mil empregos formais, aponta Caged",
+"link": "https://veja.abril.com.br/economia/brasil-fecha-novembro-com-saldo-negativo-de-127-mil-empregos-formais-aponta-caged/",
+"sub": "Comércio e serviços foram os únicos grandes setores com saldo positivo; no acumulado do ano, país soma 1,25 milhão de novos postos",
+"hora": "30/12 11:02",
+"p": 1798639330,
+"outros": [
+{
+"f": "Folha",
+"t": "Brasil elimina 12,7 mil vagas com carteira assinada em novembro, aponta Caged",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/brasil-elimina-127-mil-vagas-com-carteira-assinada-em-novembro-aponta-caged.shtml"
+}
+]
+},
 {
 "id": 2142,
 "nota": 7,
@@ -215,6 +232,11 @@
 "f": "CNN Brasil",
 "t": "Cleitinho aciona TCU contra aumento de 90% no auxílio-moradia de senadores a partir de 2027",
 "l": "https://www.cnnbrasil.com.br/politica/cleitinho-aciona-tcu-contra-aumento-de-90-no-auxilio-moradia-de-senadores-a-partir-de-2027/"
+},
+{
+"f": "UOL",
+"t": "Cleitinho pede ao TCU suspensão de aumento de 90% em auxílio no Senado",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/cleitinho-pede-ao-tcu-suspensao-de-aumento-de-90-em-auxilio-no-senado.ghtm"
 }
 ]
 },
@@ -4424,23 +4446,6 @@
 "f": "CNN Brasil",
 "t": "Quem está do lado de Cuba e quem apoia os EUA? Veja posições dos países após ataques",
 "l": "https://www.cnnbrasil.com.br/internacional/quem-esta-do-lado-de-cuba-e-quem-apoia-os-eua-veja-posicoes-dos-paises-apos-ataques/"
-}
-]
-},
-{
-"id": 1931,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Trump dará coletiva de imprensa sobre ataque contra Cuba às 11h30 (horário de Brasília)",
-"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/trump-dara-coletiva-de-imprensa-sobre-ataque-contra-cuba-as-11h30-horario-de-brasilia.htm",
-"sub": "O presidente dos Estados Unidos, Donald Trump, anunciou que fará uma declaração à imprensa sobre os ataques militares que ordenou contra Cuba na madrugada desta segunda-feira (28).",
-"hora": "28/12 10:54",
-"p": 1798466061,
-"outros": [
-{
-"f": "Poder360",
-"t": "Ao vivo: Trump fala sobre ataque a Cuba",
-"l": "https://www.poder360.com.br/poder-internacional/ao-vivo-trump-fala-sobre-ataque-a-cuba/"
 }
 ]
 }
