@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 14:33",
+"atualizado": "30/12 14:36",
 "alertas": [
+{
+"id": 2160,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Live de Lula e Janones não deve trazer anúncio de todos os ministros",
+"link": "https://www.metropoles.com/colunas/matheus-leitao/live-de-lula-e-janones-nao-deve-trazer-anuncio-de-todos-os-ministros",
+"sub": "Nomes da base atual devem sair hoje; consulta da Casa Civil atrasa coalizão, e nova live pode ocorrer no dia 2 ou 4",
+"hora": "30/12 14:35",
+"p": 1798652109,
+"outros": []
+},
 {
 "id": 2159,
 "nota": 8,
@@ -3704,43 +3715,6 @@
 "f": "UOL",
 "t": "Ataque a Cuba retoma política histórica de intervenção dos EUA nas Américas",
 "l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/doutrina-monroe-eua-cuba-americas.ghtm"
-}
-]
-},
-{
-"id": 1968,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Lula cobrará ações do Conselho de Segurança da ONU sobre ataque dos EUA a Cuba, diz Amorim",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/28/lula-cobrar-aes-do-conselho-de-segurana-da-onu-sobre-ataque-dos-eua-a-cuba-diz-amorim.ghtml",
-"sub": "O ex-chanceler Celso Amorim, assessor-chefe da Assessoria Especial da Presidência, afirmou, nesta segunda-feira (28), que o presidente Luiz Inácio Lula da Silva vai cobrar, por meio de uma carta aberta, ações do Conselho de Segurança da Organização das Nações Unidas (ONU) quanto ao ataque dos Estado",
-"hora": "28/12 14:24",
-"p": 1798478674,
-"outros": [
-{
-"f": "O Globo",
-"t": "Celso Amorim diz que sanções dos EUA dificultam ajuda humanitária a Cuba e que esforços são 'contínuos'",
-"l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/celso-amorim-diz-que-sancoes-dos-eua-dificultam-ajuda-humanitaria-a-cuba-e-que-esforcos-sao-continuos.ghtml"
-},
-{
-"f": "CBN",
-"t": "Lula prepara carta à ONU para condenar ataque dos EUA a Cuba, afirma Celso Amorim",
-"l": "https://cbn.globo.com/brasilia/noticia/2026/12/28/lula-prepara-carta-a-onu-para-condenar-ataque-dos-eua-a-cuba-afirma-celso-amorim.ghtml"
-},
-{
-"f": "Folha",
-"t": "Lula cobra ação da ONU após ataque do EUA a Cuba em carta aberta ao Conselho de Segurança",
-"l": "https://www1.folha.uol.com.br/mundo/2026/12/lula-cobra-acao-da-onu-apos-ataque-do-eua-a-cuba-em-carta-aberta-ao-conselho-de-seguranca.shtml"
-},
-{
-"f": "Veja",
-"t": "A reação de Lula ao ataque dos EUA a Cuba e a cobrança feita ao Conselho de Segurança da ONU",
-"l": "https://veja.abril.com.br/mundo/a-reacao-de-lula-ao-ataque-dos-eua-a-cuba-e-a-cobranca-feita-ao-conselho-de-seguranca-da-onu/"
-},
-{
-"f": "Valor",
-"t": "Brasil condena ataque e cobra ação da ONU em carta",
-"l": "https://valor.globo.com/mundo/noticia/2026/12/29/brasil-condena-ataque-e-cobra-acao-da-onu-em-carta.ghtml"
 }
 ]
 }
