@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 19:10",
+"atualizado": "30/12 19:13",
 "alertas": [
 {
 "id": 2186,
@@ -10,6 +10,17 @@
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) anunciou o deputado federal Paulo Pimenta (PT-RS) como o futuro ministro da Previdência Social. O parlamentar vai substituir na função o atual titular da pasta, Wolney Queiroz (PDT). A troca ocorre no momento em que o presidente reorganiza a Esplanada dos",
 "hora": "30/12 19:03",
 "p": 1798668238,
+"outros": []
+},
+{
+"id": 2187,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "CMN reduz juros do Fundo Social para parte das famílias da Faixa 3 do Minha Casa, Minha Vida",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/30/cmn-reduz-juros-do-fundo-social-para-parte-das-famlias-da-faixa-3-do-minha-casa-minha-vida.ghtml",
+"sub": "O Conselho Monetário Nacional (CMN) reduziu os juros dos financiamentos do Programa Minha Casa, Minha Vida com recursos do Fundo Social para famílias da Faixa 3 com renda bruta mensal de R$ 5.000,01 a R$ 7.600,00. A decisão foi tomada em reunião extraordinária nesta quarta-feira (30). Segundo o Mini",
+"hora": "30/12 19:03",
+"p": 1798668212,
 "outros": []
 },
 {
