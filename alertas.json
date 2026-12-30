@@ -1,5 +1,5 @@
 {
-"atualizado": "29/12 23:04",
+"atualizado": "30/12 00:05",
 "alertas": [
 {
 "id": 2119,
@@ -10,7 +10,13 @@
 "sub": "Presidente dos EUA afirmou que secretário de Estado foi encarregado de apresentar exigências a Havana e disse esperar uma Cuba livre em breve",
 "hora": "29/12 23:00",
 "p": 1798596039,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "“Paciência dos EUA com a ditadura cubana não é ilimitada”, diz Trump",
+"l": "https://www.poder360.com.br/poder-internacional/paciencia-dos-eua-com-a-ditadura-cubana-nao-e-ilimitada-diz-trump/"
+}
+]
 },
 {
 "id": 2118,
@@ -21,7 +27,13 @@
 "sub": "Após dois anos de sucessivos adiamentos, a União Europeia começa a aplicar nesta quarta-feira (30) sua legislação de combate ao desmatamento. As novas regras entram em vigor no momento em que ainda há impasses sobre os mecanismos de rastreamento da produção agropecuária brasileira, além de custos ad",
 "hora": "29/12 23:00",
 "p": 1798596000,
-"outros": []
+"outros": [
+{
+"f": "G1",
+"t": "Lei antidesmatamento da UE começa a valer nesta quarta; veja o que muda para o agro brasileiro",
+"l": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/30/lei-antidesmatamento-da-ue-comeca-a-valer-nesta-quarta-veja-o-que-muda-para-o-agro-brasileiro.ghtml"
+}
+]
 },
 {
 "id": 2117,
@@ -4517,17 +4529,6 @@
 "sub": "Provável escolhido pelo presidente Luiz Inácio Lula da Silva para comandar o Ministério da Justiça em seu quarto mandato, o advogado Marco Aurélio de Carvalho deverá assumir a pasta com o desafio de superar resistências dentro do Supremo Tribunal Federal (STF). Pelo menos três integrantes da Corte —",
 "hora": "28/12 03:30",
 "p": 1798439400,
-"outros": []
-},
-{
-"id": 1908,
-"nota": 7,
-"fonte": "PlatôBR",
-"titulo": "Camilo Santana será 'sombra' de Isnaldo Bulhões na articulação política",
-"link": "https://platobr.com.br/camilo-santana-sera-sombra-de-isnaldo-bulhoes-na-articulacao-politica",
-"sub": "O futuro ministro Camilo Santana (Casa Civil) terá um papel maior na articulação política a partir de 2027, afirmaram ao PlatôBR aliados do presidente Luiz Inácio Lula da Silva. Com a criação da Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania da Presidência da República, que s",
-"hora": "28/12 00:03",
-"p": 1798426980,
 "outros": []
 }
 ]
