@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 20:55",
+"atualizado": "30/12 20:57",
 "alertas": [
+{
+"id": 2206,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Lula diz que EUA inventaram mentira para justificar ofensiva a Cuba",
+"link": "https://www.poder360.com.br/poder-governo/lula-diz-que-eua-inventaram-mentira-para-justificar-ofensiva-a-cuba/",
+"sub": "Presidente compara justificativa do governo Trump à usada para invadir o Iraque em 2003 e defende a soberania cubana",
+"hora": "30/12 20:55",
+"p": 1798674958,
+"outros": []
+},
 {
 "id": 2205,
 "nota": 8,
