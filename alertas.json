@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 18:31",
+"atualizado": "30/12 18:37",
 "alertas": [
 {
 "id": 2178,
@@ -10,7 +10,13 @@
 "sub": "O cessar-fogo de Ano-Novo entre Rússia e Ucrânia entrou hoje em vigor, com previsão de durar 48 horas. A pausa foi negociada com mediação dos Estados Unidos e começou depois de novos ataques dos dois lados, poucas horas antes da suspensão temporária das hostilidades.",
 "hora": "30/12 18:28",
 "p": 1798666120,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Entra em vigor cessar-fogo de fim de ano entre Ucrânia e Rússia",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/entra-em-vigor-cessar-fogo-de-fim-de-ano-entre-ucrania-e-russia.htm"
+}
+]
 },
 {
 "id": 2177,
@@ -3398,17 +3404,6 @@
 "l": "https://www.poder360.com.br/poder-internacional/presidente-cubano-rejeita-dialogo-sob-ameaca-e-convoca-populacao/"
 }
 ]
-},
-{
-"id": 2005,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Tesouro: Mesmo com pacote fiscal, será preciso esforço adicional para atingir metas a partir de 2028",
-"link": "https://www.estadao.com.br/economia/tesouro-mesmo-com-pacote-fiscal-sera-preciso-esforco-adicional-para-atingir-metas-a-partir-de-2028/",
-"sub": "Tesouro aponta necessidade de esforço fiscal adicional a partir de 2028 para cumprir metas, mantendo pressão sobre a curva de juros.",
-"hora": "28/12 18:32",
-"p": 1798493553,
-"outros": []
 }
 ]
 }
