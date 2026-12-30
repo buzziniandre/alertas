@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 17:02",
+"atualizado": "30/12 17:18",
 "alertas": [
 {
 "id": 2170,
@@ -22,6 +22,11 @@
 "hora": "30/12 16:35",
 "p": 1798659320,
 "outros": [
+{
+"f": "UOL",
+"t": "Maioria dos membros do Fed considerou necessária a continuidade da alta de juros em 2027",
+"l": "https://economia.uol.com.br/noticias/reuters/2026/12/30/maioria-dos-membros-do-fed-considerou-necessaria-a-continuidade-da-alta-de-juros-em-2027.htm"
+},
 {
 "f": "Valor",
 "t": "Ata do Fed sinaliza necessidade de novas altas de juros diante de inflação persistente",
@@ -49,7 +54,13 @@
 "sub": "O governo do presidente Luiz Inácio Lula da Silva (PT) afirmou, em resposta à proposta do governo Trump de impor uma sobretaxa de 10% sobre aeronaves brasileiras , que a medida prejudicaria a própria indústria americana e elevaria o custo das passagens aéreas nos Estados Unidos . Leia mais (12/30/20",
 "hora": "30/12 15:45",
 "p": 1798656300,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Governo Lula pede que Trump rejeite nova tarifa sobre aviões e açúcar e retome negociação por acordo",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/30/governo-lula-pede-que-trump-rejeite-nova-tarifa-sobre-avioes-e-acucar-e-retome-negociacao-por-acordo.ghtml"
+}
+]
 },
 {
 "id": 2166,
@@ -117,6 +128,11 @@
 "f": "UOL",
 "t": "Dívida pública federal cresce 1,82% em novembro com emissão líquida de títulos e gasto com juros",
 "l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/30/divida-publica-federal-cresce-182-em-novembro-diz-tesouro.htm"
+},
+{
+"f": "UOL",
+"t": "Dívida pública federal sobe 1,82% em novembro e vai a R$ 9,67 tri",
+"l": "https://tnonline.uol.com.br/noticias/cotidiano/divida-publica-federal-sobe-182-em-novembro-e-vai-a-r-967-tri-1186170"
 }
 ]
 },
@@ -184,7 +200,13 @@
 "sub": "O ONS (Operador Nacional do Sistema Elétrico) elevou a previsão para a carga de energia no Brasil em janeiro, passando a esperar uma alta de 8,5% no comparativo anual, para 92.191 megawatts (MW) médios, contra crescimento de 8,1% estimado na semana passada. Leia mais (12/30/2026 - 14h16)",
 "hora": "30/12 14:16",
 "p": 1798650960,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "ONS eleva previsão de crescimento da carga de energia no Brasil em janeiro para 8,5%",
+"l": "https://economia.uol.com.br/noticias/reuters/2026/12/30/ons-eleva-previsao-de-crescimento-da-carga-de-energia-no-brasil-em-janeiro-para-85.htm"
+}
+]
 },
 {
 "id": 2158,
@@ -425,7 +447,13 @@
 "sub": "O presidente do STF (Supremo Tribunal Federal), Luiz Edson Fachin, autorizou a antecipação de R$ 3,03 bilhões de precatórios para sete estados. O valor é referente a acordos homologados entre os governos estaduais e a União sobre repasses do antigo Fundef (Fundo de Manutenção e Desenvolvimento do En",
 "hora": "30/12 10:53",
 "p": 1798638826,
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Fachin autoriza antecipação do pagamento de R$3 bi em precatórios para sete estados",
+"l": "https://www.estadao.com.br/politica/fachin-autoriza-antecipacao-do-pagamento-de-r3-bi-em-precatorios-para-sete-estados-nprp/"
+}
+]
 },
 {
 "id": 2141,
@@ -600,6 +628,11 @@
 "f": "Folha",
 "t": "Estatais federais têm rombo recorde de R$ 11,8 bi no ano até novembro, aponta BC",
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/estatais-federais-tem-rombo-recorde-de-r-118-bi-no-ano-ate-novembro-aponta-bc.shtml"
+},
+{
+"f": "Metrópoles",
+"t": "Recorde: estatais federais têm déficit de R$ 11,8 bilhões até novembro",
+"l": "https://www.metropoles.com/brasil/recorde-estatais-federais-tem-deficit-de-r-118-bilhoes-ate-novembro"
 }
 ]
 },
@@ -3438,17 +3471,6 @@
 "sub": "Lula pretende enviar carta à ONU sobre crise com Cuba, elevando tensão diplomática externa.",
 "hora": "28/12 17:26",
 "p": 1798489582,
-"outros": []
-},
-{
-"id": 1993,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Conselho de Segurança da ONU fará reunião de emergência sobre Cuba na 3ª feira (missão russa)",
-"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/conselho-de-seguranca-da-onu-fara-reuniao-de-emergencia-sobre-cuba-na-3-feira-missao-russa.htm",
-"sub": "Conselho de Segurança da ONU fará reunião de emergência sobre Cuba na 3ª feira (missão russa)",
-"hora": "28/12 17:20",
-"p": 1798489243,
 "outros": []
 },
 {
