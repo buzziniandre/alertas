@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 12:07",
+"atualizado": "30/12 12:12",
 "alertas": [
 {
 "id": 2144,
@@ -47,6 +47,11 @@
 "f": "SBT News",
 "t": "Brasil tem saldo negativo de 12.751 postos de trabalho formais em novembro",
 "l": "https://sbtnews.sbt.com.br/noticia/economia/brasil-tem-saldo-negativo-de-12-751-postos-de-trabalho-formais-em-novembro"
+},
+{
+"f": "Valor",
+"t": "Fim da escala 6x1 tem 'zero' relação com fechamento de vagas de trabalho em novembro, diz Marinho",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/30/fim-da-escala-6x1-tem-zero-relao-com-fechamento-de-vagas-de-trabalho-em-novembro-diz-marinho.ghtml"
 }
 ]
 },
@@ -4091,78 +4096,6 @@
 "f": "UOL",
 "t": "Sheinbaum cita ataque dos EUA a Cuba e diz que ONU perdeu autoridade sobre a paz",
 "l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/sheinbaum-diz-que-onu-perdeu-autoridade-e-descarta-nome-para-chefia.ghtm"
-}
-]
-},
-{
-"id": 1941,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Aliados de Bolsonaro celebram ataque a Cuba. Ministros de Lula e lideranças da esquerda criticam; veja reações",
-"link": "https://g1.globo.com/politica/noticia/2026/12/28/aliados-de-bolsonaro-celebram-ataque-a-cuba-ministros-de-lula-e-liderancas-da-esquerda-criticam-veja-reacoes.ghtml",
-"sub": "Cubanos reagem após ataque dos EUA a Cuba em Little Cuba, bairro de Miami REUTERS/Marco Bello Aliados do ex-presidente Jair Bolsonaro (PL) e integrantes do governo do presidente Lula reagiram nesta segunda-feira (28) ao ataque militar dos Estados Unidos contra Cuba, que destruiu uma instalação milit",
-"hora": "28/12 12:06",
-"p": 1798470402,
-"outros": [
-{
-"f": "UOL",
-"t": "Cuba diz que Raúl Castro e Díaz-Canel não deixarão país: 'Combaterão aqui'",
-"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/canez-e-castro-nao-vao-sair-do-pais-diz-cuba.ghtm"
-},
-{
-"f": "Metrópoles",
-"t": "Cuba desmente Trump e nega negociações com os EUA após ataque em Havana",
-"l": "https://www.metropoles.com/mundo/apos-ser-alvo-de-ataque-cuba-nega-manter-conversas-com-o-governo-dos-eua"
-},
-{
-"f": "CNN Brasil",
-"t": "Líderes cubanos \"lutarão e morrerão em Cuba se necessário\", diz ministro das Relações Exteriores",
-"l": "https://www.cnnbrasil.com.br/internacional/lideres-cubanos-lutarao-e-morrerao-em-cuba-se-necessario-diz-ministro-das-relacoes-exteriores/"
-},
-{
-"f": "Metrópoles",
-"t": "Trump: ataques a Cuba foram para impedir influência de inimigos na região",
-"l": "https://www.metropoles.com/mundo/trump-ataques-a-cuba-foram-para-impedir-influencia-de-inimigos-na-regiao"
-},
-{
-"f": "UOL",
-"t": "Trump diz que ataque foi um 'sucesso completo': 'Queremos Cuba aberta e livre'",
-"l": "https://mais.uol.com.br/v/17435529"
-},
-{
-"f": "Veja",
-"t": "‘Ameaça era real e precisava ser eliminada’, diz Trump ao advertir Cuba sobre novos ataques",
-"l": "https://veja.abril.com.br/mundo/ameaca-era-real-e-precisava-ser-eliminada-diz-trump-ao-advertir-cuba-sobre-novos-ataques/"
-},
-{
-"f": "Poder360",
-"t": "Trump ameaça Cuba com ataque “devastador” se houver reação",
-"l": "https://www.poder360.com.br/poder-internacional/trump-ameaca-cuba-com-ataque-devastador-se-houver-reacao/"
-},
-{
-"f": "CNN Brasil",
-"t": "Programa de drones e alusão ao Irã: quais são as alegações de Trump para os bombardeios em Cuba",
-"l": "https://www.cnnbrasil.com.br/internacional/programa-de-drones-e-alusao-ao-ira-quais-sao-as-alegacoes-de-trump-para-os-bombardeios-em-cuba/"
-},
-{
-"f": "Folha",
-"t": "Testemunhas descrevem explosões e relatam pânico após bombardeios dos EUA em Cuba",
-"l": "https://www1.folha.uol.com.br/mundo/2026/12/testemunha-dos-ataques-americanos-contra-cuba-descreve-cenas-de-panico.shtml"
-},
-{
-"f": "Poder360",
-"t": "Ato pró-Cuba tem bandeira dos EUA queimada em frente a embaixada",
-"l": "https://www.poder360.com.br/poder-internacional/ato-pro-cuba-tem-bandeira-dos-eua-queimada-em-frente-a-embaixada/"
-},
-{
-"f": "Valor",
-"t": "Análise: Trump age rápido para evitar obstáculos do novo Congresso",
-"l": "https://valor.globo.com/mundo/noticia/2026/12/28/analise-trump-age-rapido-para-evitar-obstaculos-do-novo-congresso.ghtml"
-},
-{
-"f": "Veja",
-"t": "Detalhes da operação, novos ataques e futuro de Cuba: os principais pontos do discurso de Trump",
-"l": "https://veja.abril.com.br/mundo/detalhes-da-operacao-novos-ataques-e-futuro-de-cuba-os-principais-pontos-do-discurso-de-trump/"
 }
 ]
 }
