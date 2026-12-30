@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 07:03",
+"atualizado": "30/12 07:41",
 "alertas": [
+{
+"id": 2128,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Navio atingido por projétil na Arábia Saudita",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/navio-atingido-por-projetil-na-arabia-saudita.htm",
+"sub": "Um navio-petroleiro atracado na refinaria de Jazan, na Arábia Saudita, foi atingido nesta quarta-feira por um \"projétil não identificado\", anunciou a agência britânica de segurança marítima UKMTO.",
+"hora": "30/12 07:37",
+"p": 1798627064,
+"outros": []
+},
 {
 "id": 2127,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "O presidente Luiz Inácio Lula da Silva avançou nos últimos dias na montagem de seu novo governo. Entre as definições mais recentes, está o nome do advogado Marco Aurélio de Carvalho, que assumirá o Ministério da Justiça, e do comandante do Exército Tomás Paiva, que comandará o Gabinete de Segurança",
 "hora": "30/12 06:00",
 "p": 1798621200,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Saiba quais são todos os ministros já confirmados para o Lula 4",
+"l": "https://www.poder360.com.br/poder-governo/saiba-quais-sao-todos-os-ministros-ja-confirmados-para-o-lula-4-2/"
+}
+]
 },
 {
 "id": 2126,
@@ -131,6 +148,11 @@
 "f": "CNN Brasil",
 "t": "Trump diz que Rubio mantém \"conversas muito boas\" com autoridades de Cuba",
 "l": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-rubio-mantem-conversas-muito-boas-com-autoridades-de-cuba/"
+},
+{
+"f": "UOL",
+"t": "Trump diz que EUA estão negociando com lideranças cubanas",
+"l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/30/trump-diz-que-eua-estao-negociando-com-liderancas-cubanas.htm"
 }
 ]
 },
@@ -165,7 +187,13 @@
 "sub": "Nomeação de novo comandante do Exército é sinal relevante para a estabilidade institucional e política do governo.",
 "hora": "29/12 21:28",
 "p": 1798590529,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Lula escolhe os 3 comandantes das Forças Armadas; saiba quem são",
+"l": "https://www.poder360.com.br/poder-governo/lula-escolhe-os-3-comandantes-das-forcas-armadas-saiba-quem-sao/"
+}
+]
 },
 {
 "id": 2116,
@@ -471,6 +499,11 @@
 "f": "Folha",
 "t": "Lula escolhe comandante do Exército para Gabinete de Segurança Institucional",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/lula-escolhe-comandante-do-exercito-para-gabinete-de-seguranca-institucional.shtml"
+},
+{
+"f": "UOL",
+"t": "Lula decide indicar Tomás Paiva, comandante do Exército, ao GSI",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/lula-decide-indicar-tomas-paiva-comandante-do-exercito-ao-gsi.htm"
 }
 ]
 },
