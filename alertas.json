@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 19:05",
+"atualizado": "30/12 19:08",
 "alertas": [
 {
 "id": 2183,
@@ -15,6 +15,33 @@
 "f": "UOL",
 "t": "Lula confirma Rafael Fonteles na Educação e outros 20 ministros; veja lista",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/lula-anuncia-novos-ministros-live-exercito-janones.ghtm"
+}
+]
+},
+{
+"id": 2184,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Veja quem são os 41 ministros anunciados por Lula",
+"link": "https://g1.globo.com/politica/noticia/2026/12/30/veja-quem-sao-os-41-ministros-anunciados-por-lula.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) concluiu nesta quarta-feira (30) o anúncio dos nomes que vão compor os ministérios no próximo mandato, a partir de 5 de janeiro. Ao todo, Lula contará com 41 ministérios. O anúncio foi feito durante uma transmissão ao vivo com o deputado federal André Jano",
+"hora": "30/12 19:02",
+"p": 1798668166,
+"outros": [
+{
+"f": "Estadão",
+"t": "Lula anuncia novos nomes para 4º mandato e completa Esplanada com 41 ministros; veja quem são",
+"l": "https://www.estadao.com.br/politica/lula-anuncia-novos-nomes-para-4-mandato-e-completa-esplanada-com-41-ministros-veja-quem-sao/"
+},
+{
+"f": "Metrópoles",
+"t": "Lula anuncia mais 21 ministros e completa equipe do 4º governo. Veja lista",
+"l": "https://www.metropoles.com/brasil/lula-anuncia-mais-21-ministros-e-completa-equipe-do-4o-governo-veja-lista"
+},
+{
+"f": "CNN Brasil",
+"t": "Lula confirma Fonteles na Educação, Freixo nos Direitos Humanos e João Campos na Ciência; veja todos os nomes",
+"l": "https://www.cnnbrasil.com.br/politica/lula-confirma-fonteles-na-educacao-freixo-nos-direitos-humanos-e-joao-campos-na-ciencia-veja-todos-os-nomes/"
 }
 ]
 },
