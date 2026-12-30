@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 15:51",
+"atualizado": "30/12 16:10",
 "alertas": [
 {
 "id": 2167,
@@ -535,6 +535,11 @@
 "f": "Valor",
 "t": "Estatais federais têm déficit de R$ 11,823 bi de janeiro a novembro, diz BC",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/30/estatais-federais-tem-deficit-de-r-11823-bi-de-janeiro-a-novembro-diz-bc.ghtml"
+},
+{
+"f": "Folha",
+"t": "Estatais federais têm rombo recorde de R$ 11,8 bi no ano até novembro, aponta BC",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/estatais-federais-tem-rombo-recorde-de-r-118-bi-no-ano-ate-novembro-aponta-bc.shtml"
 }
 ]
 },
@@ -3531,28 +3536,6 @@
 "f": "O Globo",
 "t": "Infográfico: Veja como foi o ataque americano que atingiu instalações militares na capital cubana",
 "l": "https://oglobo.globo.com/mundo/noticia/2026/12/29/infografico-veja-como-foi-o-ataque-americano-que-atingiu-instalacoes-militares-na-capital-cubana.ghtml"
-}
-]
-},
-{
-"id": 1981,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Tesouro piora projeções para dívida pública e vê trajetória de alta até 2031",
-"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/tesouro-piora-projecoes-para-divida-publica-e-ve-trajetoria-de-alta-ate-2031.htm",
-"sub": "Por Bernardo Caram",
-"hora": "28/12 16:06",
-"p": 1798484785,
-"outros": [
-{
-"f": "Poder360",
-"t": "Dívida pública deve subir 5,6 pontos percentuais do PIB em 2026",
-"l": "https://www.poder360.com.br/poder-economia/divida-publica-deve-subir-56-pontos-percentuais-do-pib-em-2026/"
-},
-{
-"f": "Valor",
-"t": "Tesouro revê para cima projeção de alta da dívida pública",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/29/tesouro-reve-para-cima-projecao-de-alta-da-divida-publica.ghtml"
 }
 ]
 },
