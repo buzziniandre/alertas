@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 14:14",
+"atualizado": "30/12 14:19",
 "alertas": [
+{
+"id": 2159,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "ONS eleva previsão de crescimento da carga de energia no Brasil em janeiro para 8,5%",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/ons-eleva-previsao-de-crescimento-da-carga-de-energia-no-brasil-em-janeiro-para-85.shtml",
+"sub": "O ONS (Operador Nacional do Sistema Elétrico) elevou a previsão para a carga de energia no Brasil em janeiro, passando a esperar uma alta de 8,5% no comparativo anual, para 92.191 megawatts (MW) médios, contra crescimento de 8,1% estimado na semana passada. Leia mais (12/30/2026 - 14h16)",
+"hora": "30/12 14:16",
+"p": 1798650960,
+"outros": []
+},
 {
 "id": 2158,
 "nota": 7,
