@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 14:59",
+"atualizado": "30/12 15:02",
 "alertas": [
 {
 "id": 2164,
@@ -42,7 +42,13 @@
 "sub": "Grupo Pão de Açúcar fecha acordo fiscal bilionário com a União gerando impacto na arrecadação",
 "hora": "30/12 14:40",
 "p": 1798652457,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "BASTIDORES: GPA dá em garantia recebíveis de 40 lojas em acordo; rede antecipou divulgação da transação",
+"l": "https://valor.globo.com/empresas/noticia/2026/12/30/bastidores-gpa-d-em-garantia-recebveis-de-40-lojas-em-acordo-rede-antecipou-divulgao-da-transao.ghtml"
+}
+]
 },
 {
 "id": 2161,
@@ -360,6 +366,11 @@
 "f": "CBN",
 "t": "Dívida bruta do Brasil chega a 83,6% do PIB, maior patamar em quase seis anos",
 "l": "https://cbn.globo.com/economia/noticia/2026/12/30/divida-publica-brasileira-chega-a-836percent-do-pib-maior-patamar-em-quase-seis-anos.ghtml"
+},
+{
+"f": "Estadão",
+"t": "Dívida pública sobe para 83,6% do PIB em novembro, maior patamar desde março de 2021",
+"l": "https://www.estadao.com.br/economia/divida-publica-sobe-para-836-do-pib-em-novembro-maior-patamar-desde-marco-de-2021/"
 }
 ]
 },
@@ -3725,33 +3736,6 @@
 "f": "UOL",
 "t": "China e Rússia pedem reunião de emergência sobre Cuba no Conselho de Segurança da ONU",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/china-e-russia-pedem-reuniao-de-emergencia-sobre-cuba-no-conselho-de-seguranca-da-onu.htm"
-}
-]
-},
-{
-"id": 1971,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Trump ataca Cuba e alerta que os EUA estão prontos para ir \"até o fim\"",
-"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/trump-ataca-cuba-e-alerta-que-os-eua-estao-prontos-para-ir-ate-o-fim.htm",
-"sub": "Nova declaração de Trump sobre Cuba reforça risco geopolítico externo com reflexos no câmbio",
-"hora": "28/12 14:58",
-"p": 1798480713,
-"outros": [
-{
-"f": "O Globo",
-"t": "Trump tenta evitar ser o pato manco",
-"l": "https://oglobo.globo.com/blogs/miriam-leitao/coluna/2026/12/trump-tenta-evitar-ser-o-pato-manco.ghtml"
-},
-{
-"f": "Valor",
-"t": "EUA atacam e ameaçam Cuba com ofensiva ‘devastadora’, se houver reação",
-"l": "https://valor.globo.com/mundo/noticia/2026/12/29/eua-atacam-e-ameacam-cuba-com-ofensiva-devastadora-se-houver-reacao.ghtml"
-},
-{
-"f": "Valor (impresso)",
-"t": "EUA atacam Cuba e podem lançar nova ofensiva caso Havana opte por retaliação",
-"l": "https://valor.globo.com/impresso/noticia/2026/12/29/eua-atacam-cuba-e-podem-lancar-nova-ofensiva-caso-havana-opte-por-retaliacao.ghtml"
 }
 ]
 }
