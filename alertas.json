@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 12:14",
+"atualizado": "30/12 12:16",
 "alertas": [
 {
 "id": 2145,
@@ -10,6 +10,17 @@
 "sub": "Manchete atualizada (antes: “Juros futuros têm movimentos contidos à espera de ata do Fed e Caged”). Os juros futuros passaram a operar em queda firme com a divulgação dos resultados de novembro do Caged, que mostrou fechamento líquido de 12.751 vagas no mercado formal, contrariando a expectativa de",
 "hora": "30/12 12:14",
 "p": 1798643668,
+"outros": []
+},
+{
+"id": 2146,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Governo Lula inicia processo de reciprocidade contra a União Europeia por embargos à carne e às aves",
+"link": "https://mais.uol.com.br/v/17435914",
+"sub": "governo brasileiro decidiu iniciar um processo de investigação para avançar na implementação da Lei de Reciprocidade contra a União Europeia (UE) pelas barreiras sanitárias aplicadas às exportações ...",
+"hora": "30/12 12:12",
+"p": 1798643540,
 "outros": []
 },
 {
@@ -4009,28 +4020,6 @@
 "f": "UOL",
 "t": "EUA não devem parar ações contra Cuba; objetivo de Rubio é a mudança do regime, diz Rubens Barbosa",
 "l": "https://mais.uol.com.br/v/17435563"
-}
-]
-},
-{
-"id": 1942,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Ataques dos EUA a Cuba: o que sabemos até agora",
-"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/ataques-dos-eua-a-cuba-o-que-sabemos-ate-agora.htm",
-"sub": "28 Dez (Reuters) - O presidente dos Estados Unidos, Donald Trump, afirmou nesta segunda-feira que o país atacou instalações militares em Cuba e destruíram drones ?de ataque.",
-"hora": "28/12 12:18",
-"p": 1798471118,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Ataque dos EUA a Cuba: o que se sabe sobre a ofensiva norte-americana",
-"l": "https://www.metropoles.com/mundo/ataque-dos-eua-a-cuba-o-que-se-sabe-sobre-a-ofensiva-norte-americana"
-},
-{
-"f": "CNN Brasil",
-"t": "Trump busca justificar ataques a Cuba: “Foi uma ameaça direta à nossa pátria”",
-"l": "https://www.cnnbrasil.com.br/internacional/trump-busca-justificar-ataques-a-cuba-foi-uma-ameaca-direta-a-nossa-patria/"
 }
 ]
 },
