@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 12:24",
+"atualizado": "30/12 12:27",
 "alertas": [
 {
 "id": 2147,
@@ -3966,33 +3966,6 @@
 "f": "CNN Brasil",
 "t": "Trump ameaça Cuba com \"ataque avassalador\" em caso de retaliação",
 "l": "https://www.cnnbrasil.com.br/internacional/trump-ameaca-cuba-com-ataque-avassalador-em-caso-de-retaliacao/"
-}
-]
-},
-{
-"id": 1947,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Trump afirma que ataque a Cuba foi 'um sucesso completo' e acusa país de servir como 'base' para potências estrangeiras",
-"link": "https://oglobo.globo.com/mundo/noticia/2026/12/28/sob-criticas-internas-e-duvidas-sobre-seus-reais-objetivos-trump-defende-ataque-militar-contra-cuba.ghtml",
-"sub": "Manchete atualizada (antes: “Trump afirma que ataque a Cuba foi 'um sucesso completo' e acusa país de ser uma ameaça à segurança dos EUA”). O presidente dos EUA, Donald Trump, defendeu a jornalistas o bombardeio contra instalações associadas a um suposto programa de drones de Cuba, acusando o país d",
-"hora": "28/12 12:26",
-"p": 1798471573,
-"outros": [
-{
-"f": "Valor",
-"t": "Trump: 'Se Cuba retaliar vai enfrentar uma força que jamais viu'",
-"l": "https://valor.globo.com/mundo/noticia/2026/12/28/trump-se-cuba-retaliar-vai-enfrentar-uma-forca-que-jamais-viu.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "\"Queremos que Cuba seja aberta e livre\", diz Trump após ataques ao vizinho",
-"l": "https://www.metropoles.com/mundo/queremos-que-cuba-seja-aberta-e-livre-diz-trump-apos-ataques-ao-vizinho"
-},
-{
-"f": "Metrópoles",
-"t": "Cuba: Trump disse ter encontrado armas \"altamente sofisticadas\" após ataque",
-"l": "https://www.metropoles.com/mundo/cuba-trump-disse-ter-encontrado-armas-altamente-sofisticadas-apos-ataque"
 }
 ]
 },
