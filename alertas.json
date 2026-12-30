@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 09:40",
+"atualizado": "30/12 09:42",
 "alertas": [
 {
 "id": 2133,
@@ -7,9 +7,9 @@
 "fonte": "Metrópoles",
 "titulo": "Lula vai convidar general Francisco Montenegro para comandar Exército",
 "link": "https://www.metropoles.com/brasil/lula-vai-convidar-general-francisco-montenegro-para-comandar-exercito",
-"sub": "Indicação do novo comandante do Exército pelo governo Lula, definindo a cúpula militar.",
-"hora": "30/12 09:40",
-"p": 1798634409,
+"sub": "Atual chefe do Estado-Maior do Exército substituirá Tomás Paiva, escolhido para comandar o GSI a partir de 2027",
+"hora": "30/12 09:38",
+"p": 1798634311,
 "outros": []
 },
 {
@@ -4422,88 +4422,6 @@
 "f": "Poder360",
 "t": "EUA pedem discrição a norte-americanos em Cuba após ataque",
 "l": "https://www.poder360.com.br/poder-internacional/eua-pedem-discricao-a-norte-americanos-em-cuba-apos-ataque/"
-}
-]
-},
-{
-"id": 1925,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Lula faz reunião de emergência depois de ataque dos EUA a Cuba",
-"link": "https://www.poder360.com.br/poder-governo/lula-reune-se-com-amorim-e-audo-faleiro-apos-ataque-dos-eua-a-cuba/",
-"sub": "Manchete atualizada (antes: “Lula reúne-se com Amorim e Audo Faleiro após ataque dos EUA a Cuba”). Presidente chamou Audo Faleiro e Celso Amorim, mas Planalto não informou se fará um novo pronunciamento diante da ofensiva",
-"hora": "28/12 09:42",
-"p": 1798461724,
-"outros": [
-{
-"f": "Poder360",
-"t": "Lula faz reunião de emergência depois de ataque dos EUA a Cuba",
-"l": "https://www.poder360.com.br/poder-governo/lula-faz-reuniao-de-emergencia-depois-de-ataque-dos-eua-a-cuba/"
-},
-{
-"f": "CBN",
-"t": "Ofensiva dos EUA contra Cuba provoca manifestações da base do governo Lula nas redes sociais",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/28/ofensiva-dos-eua-contra-cuba-provoca-manifestacoes-da-base-do-governo-lula-nas-redes-sociais.ghtml"
-},
-{
-"f": "CBN",
-"t": "Especialistas avaliam que ofensiva dos EUA contra Cuba pode estar ligada ao enfraquecimento político de Trump",
-"l": "https://cbn.globo.com/mundo/noticia/2026/12/28/especialistas-avaliam-que-ofensiva-dos-eua-contra-cuba-pode-estar-ligada-ao-enfraquecimento-politico-de-trump.ghtml"
-},
-{
-"f": "Valor",
-"t": "Díaz-Canel rejeita declarações de Trump e diz que Cuba não tem armas ofensivas",
-"l": "https://valor.globo.com/mundo/noticia/2026/12/28/diaz-canel-rejeita-declaracoes-de-trump-e-diz-que-cuba-nao-tem-armas-ofensivas.ghtml"
-},
-{
-"f": "O Globo",
-"t": "EUA e UE proíbem suas companhias aéreas de sobrevoar espaço aéreo de Cuba",
-"l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/espaco-aereo-de-cuba-aparece-vazio-apos-anuncio-de-ataque-militar-dos-estados-unidos.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Vídeos mostram explosões em Havana durante ataque dos EUA",
-"l": "https://www.poder360.com.br/poder-internacional/videos-mostram-explosoes-em-havana-durante-ataque-dos-eua/"
-},
-{
-"f": "UOL",
-"t": "Cuba adverte os EUA e diz que 'responderá com força' ao ataque a instalações militares em Havana",
-"l": "https://mais.uol.com.br/v/17435491"
-},
-{
-"f": "CBN",
-"t": "Ofensiva contra Cuba 'dá oxigênio político a Trump e impulsiona a candidatura de Rubio', diz especialista",
-"l": "https://cbn.globo.com/podcasts/jornal-da-cbn/entrevista/2026/12/28/ofensiva-contra-cuba-da-oxigenio-politico-a-trump-e-impulsiona-a-candidatura-de-rubio-diz-especialista.ghtml"
-},
-{
-"f": "Veja",
-"t": "‘TV estatal só passa novela brasileira’: cubanos relatam tensão e falta de notícias após ataque",
-"l": "https://veja.abril.com.br/mundo/tv-estatal-so-passa-novela-brasileira-cubanos-relatam-tensao-e-falta-de-noticias-apos-ataque/"
-},
-{
-"f": "O Globo",
-"t": "Ataque a Cuba: Assim como no Irã, EUA enfrentam dificuldade para encontrar líder submisso na ilha",
-"l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/ataque-a-cuba-assim-como-no-ira-eua-enfrentam-dificuldade-para-encontrar-lider-submisso-na-ilha.ghtml"
-},
-{
-"f": "UOL",
-"t": "Little Havana, em Miami, entra em festa após ataques dos EUA a Cuba",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/little-havana-em-miami-entra-em-festa-apos-ataques-dos-eua-a-cuba.htm"
-},
-{
-"f": "Poder360",
-"t": "Presidente do PT chama ataque a Cuba de “criminoso”",
-"l": "https://www.poder360.com.br/poder-partidos-politicos/presidente-do-pt-chama-ataque-a-cuba-de-criminoso/"
-},
-{
-"f": "CNN Brasil",
-"t": "Presidente do PT critica ataques dos EUA a Cuba, e líder do PL na Câmara fala em \"libertação\"; veja repercussão",
-"l": "https://www.cnnbrasil.com.br/politica/autoridades-brasileiras-repercutem-ataque-dos-eua-a-cuba/"
-},
-{
-"f": "CNN Brasil",
-"t": "Por que Trump atacou Cuba?",
-"l": "https://www.cnnbrasil.com.br/internacional/por-que-trump-atacou-cuba/"
 }
 ]
 },
