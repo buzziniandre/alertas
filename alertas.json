@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 08:27",
+"atualizado": "30/12 08:41",
 "alertas": [
+{
+"id": 2131,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Contas públicas têm déficit de R$ 12,4 bilhões em novembro; dívida sobe para 83,6% do PIB, maior nível em quase seis anos",
+"link": "https://g1.globo.com/economia/noticia/2026/12/30/contas-publicas-tem-deficit-de-r-124-bilhoes-em-novembro-divida-sobe-para-836percent-do-pib-maior-nivel-em-quase-seis-anos.ghtml",
+"sub": "As contas do setor público consolidado apresentaram um déficit primário de R$ 12,4 bilhões em novembro, informou o Banco Central (BC) nesta quarta-feira (30). 🔎 O déficit primário ocorre quando as receitas com tributos e impostos ficam abaixo das despesas do governo. Se o contrário acontece, o resul",
+"hora": "30/12 08:37",
+"p": 1798630676,
+"outros": []
+},
 {
 "id": 2130,
 "nota": 7,
@@ -175,6 +186,11 @@
 "f": "UOL",
 "t": "Trump diz que EUA estão negociando com lideranças cubanas",
 "l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/30/trump-diz-que-eua-estao-negociando-com-liderancas-cubanas.htm"
+},
+{
+"f": "UOL",
+"t": "Trump diz que EUA mantém \"conversas extremamente boas\" com Cuba",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/trump-diz-que-eua-mantem-conversas-extremamente-boas-com-cuba.htm"
 }
 ]
 },
@@ -449,6 +465,11 @@
 "f": "UOL",
 "t": "Brasil busca adotar medidas recíprocas contra UE por veto às suas carnes",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/brasil-busca-adotar-medidas-reciprocas-contra-ue-por-veto-as-suas-carnes.htm"
+},
+{
+"f": "O Globo",
+"t": "Governo Lula dá primeiro passo para acionar reciprocidade contra União Europeia por restrições a produtos brasileiros",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/30/governo-lula-da-primeiro-passo-para-acionar-reciprocidade-contra-uniao-europeia-por-restricoes-a-produtos-brasileiros.ghtml"
 }
 ]
 },
