@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 18:17",
+"atualizado": "30/12 18:26",
 "alertas": [
+{
+"id": 2177,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Receita e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027",
+"link": "https://valor.globo.com/legislacao/noticia/2026/12/30/receita-e-comit-gestor-do-ibs-anunciam-implementao-gradual-do-split-payment-a-partir-de-2027.ghtml",
+"sub": "A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) informaram, em nota, que a primeira etapa de implementação do split payment ocorrerá gradualmente, a partir de 2027, com conclusão prevista para 2028. Não foi detalhado em qual mês começam os testes. Matéria exclusiva para",
+"hora": "30/12 18:23",
+"p": 1798665808,
+"outros": []
+},
 {
 "id": 2176,
 "nota": 7,
