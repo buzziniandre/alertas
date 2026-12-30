@@ -1,6 +1,64 @@
 {
-"atualizado": "30/12 19:13",
+"atualizado": "30/12 19:15",
 "alertas": [
+{
+"id": 2189,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "CMN define regras de linha de crédito de até R$ 3 bilhões para empresas aéreas em 2027",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/30/cmn-define-regras-de-linha-de-crdito-de-at-r-3-bilhes-para-empresas-areas-em-2027.ghtml",
+"sub": "O Conselho Monetário Nacional (CMN) aprovou nesta quarta-feira (30) resolução que regulamenta a linha de crédito de até R$ 3 bilhões para empresas aéreas em 2027. Segundo o Ministério da Fazenda, os recursos serão destinados a capital de giro. \"O objetivo é ajudá-las a manter suas operações diante d",
+"hora": "30/12 19:09",
+"p": 1798668586,
+"outros": []
+},
+{
+"id": 2188,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Com Marina Silva fora, Lula anuncia Jorge Viana no Ministério do Meio Ambiente; veja perfil",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/30/com-marina-silva-fora-lula-anuncia-jorge-viana-no-ministerio-do-meio-ambiente-veja-perfil.ghtml",
+"sub": "O ex-governador do Acre Jorge Viana foi anunciado pelo presidente Luiz Inácio Lula da Silva como ministro do Meio Ambiente em seu quarto mandato. A escolha frustou parte de aliados do petista, que esperava a volta da ex-ministra Marina Silva ao cargo. A lista completa de ministros foi divulgada nest",
+"hora": "30/12 19:07",
+"p": 1798668466,
+"outros": [
+{
+"f": "O Globo",
+"t": "Lula anuncia Bruno Moretti no Planejamento, após aprovação de pacote fiscal e êxito em negociação com o Congresso",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/30/lula-anuncia-bruno-moretti-no-planejamento-apos-aprovacao-de-pacote-fiscal-e-exito-em-negociacao-com-o-congresso.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Lula anuncia Paulo Pimenta como próximo ministro da Previdência Social",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/30/lula-anuncia-paulo-pimenta-como-proximo-ministro-da-previdencia-social.ghtml"
+},
+{
+"f": "Folha",
+"t": "Lula confirma escolha de Rafael Fonteles como novo ministro da Educação",
+"l": "https://www1.folha.uol.com.br/educacao/2026/12/lula-confirma-escolha-de-rafael-fonteles-como-novo-ministro-da-educacao.shtml"
+},
+{
+"f": "O Globo",
+"t": "Renan Filho volta ao Ministério dos Transportes e preserva espaço dos Calheiros no governo Lula",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/renan-filho-volta-ao-ministerio-dos-transportes-e-preserva-espaco-dos-calheiros-no-governo-lula.ghtml"
+},
+{
+"f": "G1",
+"t": "Governo anuncia que Bruno Moretti permanece ministro do Planejamento no próximo mandato",
+"l": "https://g1.globo.com/politica/noticia/2026/12/30/governo-anuncia-que-bruno-moretti-permanece-ministro-do-planejamento-no-proximo-mandato.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Ex-ministro das Cidades e de família de caciques do MDB, Jader Filho vai comandar Ministério das Comunicações",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/ex-ministro-das-cidades-e-de-familia-de-caciques-do-mdb-jader-filho-vai-comandar-ministerio-das-comunicacoes.ghtml"
+},
+{
+"f": "Folha",
+"t": "Lula anuncia mais 21 ministros e conclui formação de governo sem Haddad, Marina e outros aliados",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-anuncia-mais-21-ministros-e-conclui-formacao-de-governo-sem-haddad-marina-e-outros-aliados.shtml"
+}
+]
+},
 {
 "id": 2186,
 "nota": 7,
