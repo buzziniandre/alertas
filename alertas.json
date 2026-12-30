@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 17:56",
+"atualizado": "30/12 18:07",
 "alertas": [
+{
+"id": 2175,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Os bastidores da escolha do novo comandante do Exército",
+"link": "https://www.cnnbrasil.com.br/blogs/caio-junqueira/politica/os-bastidores-da-escolha-do-novo-comandante-do-exercito/",
+"sub": "Bastidores sobre a escolha do novo comandante do Exército na montagem da Esplanada",
+"hora": "30/12 18:07",
+"p": 1798664864,
+"outros": []
+},
 {
 "id": 2174,
 "nota": 7,
@@ -114,6 +125,11 @@
 "f": "O Globo",
 "t": "Governo Lula pede que Trump rejeite nova tarifa sobre aviões e açúcar e retome negociação por acordo",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/30/governo-lula-pede-que-trump-rejeite-nova-tarifa-sobre-avioes-e-acucar-e-retome-negociacao-por-acordo.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Brasil diz que taxa sobre aeronaves prejudica EUA e pede fim das tarifas",
+"l": "https://www.metropoles.com/brasil/brasil-diz-que-taxa-sobre-aeronaves-prejudica-eua-e-pede-fim-das-tarifas"
 }
 ]
 },
@@ -222,7 +238,13 @@
 "sub": "Brasil fecha quase 13 mil vagas formais em novembro, reforçando desaceleração econômica e abrindo espaço para queda de juros.",
 "hora": "30/12 14:38",
 "p": 1798652314,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Luiz Marinho: fim da 6x1 não tem relação com perda de empregos em novembro",
+"l": "https://www.metropoles.com/brasil/marinho-fim-da-6x1-nao-tem-relacao-com-perda-de-empregos-em-novembro"
+}
+]
 },
 {
 "id": 2162,
@@ -1015,6 +1037,11 @@
 "f": "SBT News",
 "t": "Lei antidesmatamento da União Europeia entra em vigor nesta quarta-feira",
 "l": "https://sbtnews.sbt.com.br/noticia/mundo/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-nesta-quarta-feira"
+},
+{
+"f": "UOL",
+"t": "Lei antidesmatamento da UE entra em vigor e pressiona agro do Brasil",
+"l": "https://tnonline.uol.com.br/noticias/cotidiano/lei-antidesmatamento-da-ue-entra-em-vigor-e-pressiona-agro-do-brasil-1186183"
 }
 ]
 },
