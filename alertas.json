@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 15:33",
+"atualizado": "30/12 15:37",
 "alertas": [
 {
 "id": 2166,
@@ -7,9 +7,9 @@
 "fonte": "Metrópoles",
 "titulo": "Putin conversa com Trump sobre possível acordo entre Estados Unidos e Cuba",
 "link": "https://www.metropoles.com/mundo/putin-conversa-com-trump-sobre-possivel-acordo-entre-estados-unidos-e-cuba",
-"sub": "Putin conversa com Trump sobre possível acordo em Cuba, afetando o prêmio de risco geopolítico.",
-"hora": "30/12 15:32",
-"p": 1798655579,
+"sub": "Segundo o Kremlin, Putin transmitiu \"ideias\" do presidente de Cuba, Miguel Díaz-Canel, durante ligação telefônica com Trump",
+"hora": "30/12 15:31",
+"p": 1798655478,
 "outros": []
 },
 {
@@ -3684,23 +3684,6 @@
 "f": "UOL",
 "t": "Presidente cubano discursa depois de ataque dos EUA: ?Aqui ninguém se rende?",
 "l": "https://mais.uol.com.br/v/17435647"
-}
-]
-},
-{
-"id": 1977,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "EUA atacam Cuba enquanto avançam na tomada de controle da economia da ilha",
-"link": "https://oglobo.globo.com/mundo/noticia/2026/12/28/eua-atacam-cuba-enquanto-avancam-na-tomada-de-controle-da-economia-da-ilha.ghtml",
-"sub": "Antes do ataque americano a Cuba nesta segunda-feira, a campanha de pressão do governo do presidente americano, Donald Trump, para forçar o governo cubano a se submeter já vinha surtindo efeito. Ao mesmo tempo em que autoridades americanas defendiam publicamente uma mudança de regime e ameaçavam rec",
-"hora": "28/12 15:31",
-"p": 1798482701,
-"outros": [
-{
-"f": "Folha",
-"t": "Relação de Cuba com EUA é marcada por dependência e tentativas de aproximação",
-"l": "https://www1.folha.uol.com.br/mundo/2026/12/relacao-de-cuba-com-eua-e-marcada-por-dependencia-e-tentativas-de-aproximacao.shtml"
 }
 ]
 }
