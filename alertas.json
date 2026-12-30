@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 12:43",
+"atualizado": "30/12 12:50",
 "alertas": [
+{
+"id": 2149,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Putin liberta 1.000 prisioneiros e fará nova troca com Ucrânia, diz Trump",
+"link": "https://www.metropoles.com/mundo/putin-liberta-1-000-prisioneiros-e-fara-nova-troca-com-ucrania-diz-trump",
+"sub": "Presidente dos EUA afirmou que operação envolvendo outros 1.404 combatentes ocorrerá nesta quinta-feira (31/12), antes do Ano-Novo",
+"hora": "30/12 12:48",
+"p": 1798645724,
+"outros": []
+},
 {
 "id": 2148,
 "nota": 7,
@@ -3957,17 +3968,6 @@
 "l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/28/das-sancoes-as-bombas-o-que-trump-busca-com-seu-ataque-a-cuba.htm"
 }
 ]
-},
-{
-"id": 1950,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "Trump afirma que pode ir 'até o fim' em relação a Cuba",
-"link": "https://cbn.globo.com/mundo/noticia/2026/12/28/trump-afirma-que-pode-ir-ate-o-fim-em-relacao-a-cuba.ghtml",
-"sub": "Durante a coletiva de imprensa nesta segunda-feira (28), um repórter perguntou ao secretário de Estado, Marco Rubio, por que Washington lançou apenas um ataque 'limitado' contra Cuba, em vez de ir 'até o fim'. Rubio afirma que a operação visava proteger os interesses de segurança nacional dos EUA. O",
-"hora": "28/12 12:35",
-"p": 1798472140,
-"outros": []
 }
 ]
 }
