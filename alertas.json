@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 10:49",
+"atualizado": "30/12 10:56",
 "alertas": [
+{
+"id": 2142,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Fachin autoriza R$ 3 bilhões em precatórios a sete estados",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/fachin-autoriza-r-3-bilhoes-em-precatorios-a-sete-estados.ghtm",
+"sub": "O presidente do STF (Supremo Tribunal Federal), Luiz Edson Fachin, autorizou a antecipação de R$ 3,03 bilhões de precatórios para sete estados. O valor é referente a acordos homologados entre os governos estaduais e a União sobre repasses do antigo Fundef (Fundo de Manutenção e Desenvolvimento do En",
+"hora": "30/12 10:53",
+"p": 1798638826,
+"outros": []
+},
 {
 "id": 2141,
 "nota": 7,
@@ -166,6 +177,11 @@
 "f": "CNN Brasil",
 "t": "Dívida bruta brasileira atinge 83,6% do PIB em novembro, segundo BC",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/divida-bruta-brasileira-atinge-836-do-pib-em-novembro-segundo-bc/"
+},
+{
+"f": "Metrópoles",
+"t": "Contas públicas têm déficit de R$ 12,4 bilhões em novembro",
+"l": "https://www.metropoles.com/brasil/contas-publicas-tem-deficit-de-r-124-bilhoes-em-novembro"
 }
 ]
 },
