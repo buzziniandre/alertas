@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 03:45",
+"atualizado": "30/12 04:06",
 "alertas": [
+{
+"id": 2123,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula define ministros palacianos e prepara nova rodada de anúncios da Esplanada",
+"link": "https://www.cnnbrasil.com.br/politica/lula-define-ministros-palacianos-e-prepara-nova-rodada-de-anuncios-da-esplanada/",
+"sub": "",
+"hora": "30/12 04:06",
+"p": 1798614383,
+"outros": []
+},
 {
 "id": 2122,
 "nota": 7,
