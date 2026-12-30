@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 16:43",
+"atualizado": "30/12 17:02",
 "alertas": [
+{
+"id": 2170,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Pão de Açúcar faz acordo com a União e reduz débitos de R$ 10,2 bi para R$ 2,5 bi",
+"link": "https://c-level.folha.uol.com.br/negocios/2026/12/pao-de-acucar-faz-acordo-com-a-uniao-e-reduz-debitos-de-r-102-bi-para-r-25-bi.shtml",
+"sub": "O Grupo Pão de Açúcar (GPA) firmou um acordo para encerrar uma cobrança de R$ 10,2 bilhões em tributos junto à PGFN (Procuradoria-Geral da Fazenda Nacional) e à Receita Federal. A transação tributária estabelece condições para a regularização do débito, com desembolso total de R$ 2,47 bilhões, um de",
+"hora": "30/12 16:58",
+"p": 1798660680,
+"outros": []
+},
 {
 "id": 2169,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "Na última reunião do colegiado, neste mês, membros do FED chegaram a cogitar um aumento dos juros nos EUA de 0,5 ponto percentual",
 "hora": "30/12 16:35",
 "p": 1798659320,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Ata do Fed sinaliza necessidade de novas altas de juros diante de inflação persistente",
+"l": "https://valor.globo.com/financas/noticia/2026/12/30/ata-do-fed-sinaliza-necessidade-de-novas-altas-de-juros-diante-de-inflacao-persistente.ghtml"
+}
+]
 },
 {
 "id": 2168,
@@ -113,6 +130,11 @@
 "hora": "30/12 14:40",
 "p": 1798652457,
 "outros": [
+{
+"f": "UOL",
+"t": "Dono do Pão de Açúcar obtém desconto de R$ 7,8 bi em dívidas com a União",
+"l": "https://economia.uol.com.br/noticias/reuters/2026/12/30/gpa-faz-acordo-que-garante-desconto-de-76-em-dividas-federais-de-r103-bi.htm"
+},
 {
 "f": "Valor",
 "t": "BASTIDORES: GPA dá em garantia recebíveis de 40 lojas em acordo; rede antecipou divulgação da transação",
@@ -386,6 +408,11 @@
 "f": "UOL",
 "t": "Brasil fecha 12,7 mil vagas formais em novembro; ano soma 1,25 milhão",
 "l": "https://tnonline.uol.com.br/noticias/cotidiano/brasil-fecha-127-mil-vagas-formais-em-novembro-ano-soma-125-milhao-1186131"
+},
+{
+"f": "Poder360",
+"t": "Brasil fecha 12,8 mil vagas no pior novembro em 10 anos",
+"l": "https://www.poder360.com.br/poder-economia/brasil-fecha-128-mil-vagas-no-pior-novembro-em-10-anos/"
 }
 ]
 },
