@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 17:37",
+"atualizado": "30/12 17:44",
 "alertas": [
 {
 "id": 2172,
@@ -43,7 +43,13 @@
 "sub": "O Grupo Pão de Açúcar (GPA) firmou um acordo para encerrar uma cobrança de R$ 10,2 bilhões em tributos junto à PGFN (Procuradoria-Geral da Fazenda Nacional) e à Receita Federal. A transação tributária estabelece condições para a regularização do débito, com desembolso total de R$ 2,47 bilhões, um de",
 "hora": "30/12 16:58",
 "p": 1798660680,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Assaí diz que aceitou ser fiador do GPA para evitar anos de incerteza jurídica",
+"l": "https://valor.globo.com/empresas/noticia/2026/12/30/assa-diz-que-aceitou-ser-fiador-do-gpa-para-evitar-anos-de-incerteza-jurdica.ghtml"
+}
+]
 },
 {
 "id": 2169,
@@ -629,6 +635,11 @@
 "f": "Folha",
 "t": "Lula escolhe número 2 do Exército para comandar a Força",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/lula-escolhe-numero-2-do-exercito-para-comandar-a-forca.shtml"
+},
+{
+"f": "Valor",
+"t": "Lula escolhe chefe do Estado-Maior, Francisco Montenegro Jr, para assumir comando do Exército",
+"l": "https://valor.globo.com/politica/noticia/2026/12/30/lula-escolhe-chefe-do-estado-maior-francisco-montenegro-jr-para-assumir-comando-do-exrcito.ghtml"
 }
 ]
 },
@@ -3472,17 +3483,6 @@
 "l": "https://sbtnews.sbt.com.br/noticia/mundo/conselho-de-seguranca-da-onu-fara-reuniao-de-emergencia-apos-ataque-a-cuba"
 }
 ]
-},
-{
-"id": 1997,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Trabuco precisará de mais ajuste fiscal para cumprir metas",
-"link": "https://www.poder360.com.br/poder-economia/trabuco-precisara-de-mais-ajuste-fiscal-para-cumprir-metas/",
-"sub": "Tesouro Nacional calcula esforço adicional médio de 1% do PIB ao ano até 2036; pacote já aprovado poderá reduzir a necessidade",
-"hora": "28/12 17:41",
-"p": 1798490460,
-"outros": []
 }
 ]
 }
