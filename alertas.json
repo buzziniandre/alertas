@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 12:16",
+"atualizado": "30/12 12:19",
 "alertas": [
 {
 "id": 2145,
@@ -4024,28 +4024,6 @@
 ]
 },
 {
-"id": 1944,
-"nota": 8,
-"fonte": "CBN",
-"titulo": "Trump diz que Rubio apresentou a líderes plano de mudança em Cuba; Chanceler diz que não teve contato dos EUA",
-"link": "https://cbn.globo.com/mundo/noticia/2026/12/28/trump-diz-que-rubio-apresentou-plano-para-o-futuro-de-cuba-a-lideres-chanceler-cubano-diz-que-nao-teve-contato-dos-eua.ghtml",
-"sub": "O presidente dos Estados Unidos, Donald Trump, declarou que Cuba tem ameaçado a segurança dos Estados Unidos por tempo demais. E que, nesse domingo (27), o secretário de Estado americano, Marco Rubio, apresentou 'aos líderes de Cuba o esboço da nossa visão de como alcançar um futuro novo e livre par",
-"hora": "28/12 12:12",
-"p": 1798470764,
-"outros": [
-{
-"f": "UOL",
-"t": "Trump diz que Rubio manterá conversas com líderes de Cuba \"hoje e amanhã\"",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/trump-diz-que-rubio-mantera-conversas-com-lideres-de-cuba-hoje-e-amanha.htm"
-},
-{
-"f": "CNN Brasil",
-"t": "Trump diz que Rubio falou com líderes de Cuba na véspera de ataque; chanceler nega",
-"l": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-rubio-falou-com-lideres-de-cuba-na-vespera-de-ataque-chanceler-nega/"
-}
-]
-},
-{
 "id": 1945,
 "nota": 7,
 "fonte": "UOL",
@@ -4059,48 +4037,6 @@
 "f": "Metrópoles",
 "t": "Padilha diz que Brasil enviará ajuda humanitária a Cuba caso seja pedido",
 "l": "https://www.metropoles.com/brasil/padilha-diz-que-brasil-enviara-ajuda-humanitaria-a-cuba-caso-seja-pedido"
-}
-]
-},
-{
-"id": 1943,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Cuba exige reunião \"urgente\" da Assembleia Geral e do Conselho de Segurança da ONU após ataque dos EUA (chanceler)",
-"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/cuba-exige-reuniao-urgente-da-assembleia-geral-e-do-conselho-de-seguranca-da-onu-apos-ataque-dos-eua-chanceler.htm",
-"sub": "Cuba exige reunião \"urgente\" da Assembleia Geral e do Conselho de Segurança da ONU após ataque dos EUA (chanceler)",
-"hora": "28/12 12:10",
-"p": 1798470604,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Planalto e Itamaraty acionam embaixador do Brasil em Cuba após ataques",
-"l": "https://www.metropoles.com/colunas/milena-teixeira/planalto-e-itamaraty-acionam-embaixador-do-brasil-em-cuba-apos-ataques"
-},
-{
-"f": "Veja",
-"t": "Cuba exige reunião ‘urgente’ do Conselho de Segurança da ONU após ataque dos EUA",
-"l": "https://veja.abril.com.br/mundo/cuba-exige-reuniao-urgente-do-conselho-de-seguranca-da-onu-apos-ataque-dos-eua/"
-},
-{
-"f": "Valor",
-"t": "Aliados de Bolsonaro apoiam ataques dos EUA a Cuba e defendem queda do governo Díaz-Canel",
-"l": "https://valor.globo.com/politica/noticia/2026/12/28/aliados-de-bolsonaro-apoiam-ataques-dos-eua-a-cuba-e-defendem-queda-do-governo-daz-canel.ghtml"
-},
-{
-"f": "UOL",
-"t": "Von der Leyen e Costa, da UE, pedem redução da tensão em Cuba",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/von-der-leyen-e-costa-da-ue-pedem-reducao-da-tensao-em-cuba.htm"
-},
-{
-"f": "UOL",
-"t": "Cuba pede reunião de emergência do Conselho de Segurança após ataques dos EUA",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/cuba-pede-reuniao-de-emergencia-do-conselho-de-seguranca-apos-ataques-dos-eua.htm"
-},
-{
-"f": "UOL",
-"t": "Sheinbaum cita ataque dos EUA a Cuba e diz que ONU perdeu autoridade sobre a paz",
-"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/sheinbaum-diz-que-onu-perdeu-autoridade-e-descarta-nome-para-chefia.ghtm"
 }
 ]
 }
