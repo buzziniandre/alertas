@@ -1,6 +1,23 @@
 {
-"atualizado": "30/12 13:53",
+"atualizado": "30/12 14:00",
 "alertas": [
+{
+"id": 2157,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Lula define desenho final da nova Esplanada dos Ministérios; veja nomes",
+"link": "https://www.cnnbrasil.com.br/politica/lula-define-desenho-final-da-nova-esplanada-dos-ministerios-veja-nomes/",
+"sub": "Definição do desenho final da nova Esplanada dos Ministérios e nomes consolida equipe econômica e política.",
+"hora": "30/12 14:00",
+"p": 1798650025,
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Lula decide manter Fernanda Machiaveli à frente do Ministério do Desenvolvimento Agrário",
+"l": "https://www.cnnbrasil.com.br/agro/lula-decide-manter-fernanda-machiaveli-a-frente-do-ministerio-do-desenvolvimento-agrario/"
+}
+]
+},
 {
 "id": 2156,
 "nota": 7,
