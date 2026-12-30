@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 10:10",
+"atualizado": "30/12 10:14",
 "alertas": [
+{
+"id": 2136,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Rubio conversou com neto de Raúl Castro para propor acordo sobre Cuba, diz fonte",
+"link": "https://www.cnnbrasil.com.br/internacional/rubio-conversou-com-neto-de-raul-castro-para-propor-acordo-sobre-cuba-diz-fonte/",
+"sub": "Negociação entre EUA e Cuba traz desenvolvimento concreto para crise geopolítica com reflexos em prêmio de risco.",
+"hora": "30/12 10:14",
+"p": 1798636482,
+"outros": []
+},
 {
 "id": 2135,
 "nota": 7,
