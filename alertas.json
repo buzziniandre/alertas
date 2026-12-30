@@ -1,15 +1,26 @@
 {
-"atualizado": "30/12 08:23",
+"atualizado": "30/12 08:27",
 "alertas": [
+{
+"id": 2130,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula convida Jorge Viana para Ministério do Meio Ambiente e futuro de Marina ainda é incerto",
+"link": "https://www.cnnbrasil.com.br/politica/lula-convida-jorge-viana-para-ministerio-do-meio-ambiente-e-futuro-de-marina-ainda-e-incerto/",
+"sub": "Lula convida Jorge Viana para o Meio Ambiente, mantendo indefinição sobre Marina Silva na Esplanada.",
+"hora": "30/12 08:27",
+"p": 1798630065,
+"outros": []
+},
 {
 "id": 2129,
 "nota": 7,
 "fonte": "Metrópoles",
 "titulo": "Cleitinho aciona TCU contra aumento de 90% no auxílio-moradia do Senado",
 "link": "https://www.metropoles.com/minas-gerais/cleitinho-aciona-tcu-contra-aumento-de-90-no-auxilio-moradia-do-senado",
-"sub": "Senador Cleitinho aciona o TCU contra o aumento de auxílio-moradia no Senado, trazendo risco fiscal e impacto político.",
-"hora": "30/12 08:23",
-"p": 1798629790,
+"sub": "Cleitinho também questiona pagamento de auxílio-mudança a parlamentares reeleitos e pretende acionar a PGR",
+"hora": "30/12 08:22",
+"p": 1798629733,
 "outros": []
 },
 {
