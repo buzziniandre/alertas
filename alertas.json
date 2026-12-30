@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 19:31",
+"atualizado": "30/12 19:33",
 "alertas": [
+{
+"id": 2193,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Marina Silva fica de fora do Meio Ambiente; Jorge Viana assume",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/marina-silva-fica-de-fora-do-meio-ambiente-jorge-viana-assume.ghtm",
+"sub": "O presidente Lula (PT) oficializou Jorge Viana como ministro do Meio Ambiente, deixando Marina Silva de fora do cargo ?ocupado por ela no último mandato.",
+"hora": "30/12 19:31",
+"p": 1798669910,
+"outros": []
+},
 {
 "id": 2192,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "Presidente terá 41 ministros a partir de 5 de janeiro; últimos nomes foram anunciados em transmissão ao vivo com Janones",
 "hora": "30/12 19:26",
 "p": 1798669605,
-"outros": []
+"outros": [
+{
+"f": "CBN",
+"t": "Lula oficializa os 41 nomes que vão comandar ministérios no próximo mandato; veja lista",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/30/lula-oficializa-os-41-nomes-que-vao-comandar-ministerios-no-proximo-mandato-veja-lista.ghtml"
+}
+]
 },
 {
 "id": 2191,
