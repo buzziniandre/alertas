@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 17:27",
+"atualizado": "30/12 17:30",
 "alertas": [
+{
+"id": 2171,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Kassab diz que tarifa zero será prioridade no Ministério das Cidades",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/kassab-diz-que-tarifa-zero-sera-prioridade-no-ministerio-das-cidades",
+"sub": "Futuro ministro também defendeu a manutenção do atual ritmo do Minha Casa, Minha Vida e afirmou que montará uma equipe de perfil técnico",
+"hora": "30/12 17:25",
+"p": 1798662318,
+"outros": []
+},
 {
 "id": 2170,
 "nota": 7,
@@ -3449,17 +3460,6 @@
 "sub": "Tesouro Nacional calcula esforço adicional médio de 1% do PIB ao ano até 2036; pacote já aprovado poderá reduzir a necessidade",
 "hora": "28/12 17:41",
 "p": 1798490460,
-"outros": []
-},
-{
-"id": 1996,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Conselho de Segurança da ONU fará reunião de emergência sobre Cuba na 3ª, diz missão russa",
-"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/conselho-de-seguranca-da-onu-fara-reuniao-de-emergencia-sobre-cuba-na-3-diz-missao-russa.htm",
-"sub": "O Conselho de Segurança da ONU realizará na terça-feira (29), às 15h GMT (12h de Brasília), uma sessão de emergência sobre os ataques dos Estados Unidos contra Cuba ordenados pelo presidente Donald Trump, informou a missão russa na ONU.",
-"hora": "28/12 17:33",
-"p": 1798490029,
 "outros": []
 }
 ]
