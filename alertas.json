@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 12:34",
+"atualizado": "30/12 12:36",
 "alertas": [
 {
 "id": 2147,
@@ -3946,28 +3946,6 @@
 "hora": "28/12 12:35",
 "p": 1798472140,
 "outros": []
-},
-{
-"id": 1949,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "EUA usaram quatro caças furtivos F-35A em ataque a Cuba, diz general",
-"link": "https://www.cnnbrasil.com.br/internacional/eua-usaram-quatro-cacas-furtivos-f-35a-em-ataque-a-cuba-diz-general/",
-"sub": "Detalhes técnicos do ataque militar dos EUA a Cuba elevam o prêmio de risco global.",
-"hora": "28/12 12:35",
-"p": 1798472134,
-"outros": [
-{
-"f": "UOL",
-"t": "General dos EUA diz que não houve disparos contra aeronaves e navios norte-americanos durante operação em Cuba",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/general-dos-eua-diz-que-nao-houve-disparos-contra-aeronaves-e-navios-norte-americanos-durante-operacao-em-cuba.htm"
-},
-{
-"f": "CNN Brasil",
-"t": "Trump ameaça Cuba com \"ataque avassalador\" em caso de retaliação",
-"l": "https://www.cnnbrasil.com.br/internacional/trump-ameaca-cuba-com-ataque-avassalador-em-caso-de-retaliacao/"
-}
-]
 }
 ]
 }
