@@ -1,6 +1,28 @@
 {
-"atualizado": "30/12 10:14",
+"atualizado": "30/12 10:25",
 "alertas": [
+{
+"id": 2138,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Dívida bruta do Brasil chega a 83,6% do PIB, maior nível desde 2021",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/divida-bruta-do-brasil-chega-a-836-do-pib-maior-nivel-desde-2021.shtml",
+"sub": "A dívida bruta do Brasil avançou para 83,6% do PIB (Produto Interno Bruto) em novembro, uma alta de 0,3 ponto percentual em relação ao mês anterior sob pressão dos gastos do governo com juros, conforme dados do Banco Central divulgados nesta quarta-feira. Leia mais (12/30/2026 - 10h21)",
+"hora": "30/12 10:21",
+"p": 1798636860,
+"outros": []
+},
+{
+"id": 2137,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Ucrânia e Rússia trocam ataques duros na véspera de trégua, com mortes e danos amplos",
+"link": "https://veja.abril.com.br/mundo/ucrania-e-russia-trocam-ataques-duros-na-vespera-de-tregua-com-mortes-e-danos-amplos/",
+"sub": "Com 400 mísseis e drones, Moscou atinge usinas elétricas e deixa centenas de mineiros ucranianos presos; disparos cruzados matam ao menos 18 pessoas",
+"hora": "30/12 10:20",
+"p": 1798636815,
+"outros": []
+},
 {
 "id": 2136,
 "nota": 7,
@@ -90,6 +112,16 @@
 "f": "UOL",
 "t": "Dívida bruta brasileira sobe a 83,6% do PIB em novembro, maior nível desde março de 2021",
 "l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/30/divida-bruta-brasileira-sobe-a-836-do-pib-em-novembro-maior-nivel-desde-marco-de-2021.htm"
+},
+{
+"f": "Veja",
+"t": "Dívida bruta do governo sobe para 83,6% do PIB, mesmo com recuo do déficit primário",
+"l": "https://veja.abril.com.br/economia/divida-bruta-do-governo-sobe-para-836-do-pib-mesmo-com-recuo-do-deficit-primario/"
+},
+{
+"f": "CNN Brasil",
+"t": "Dívida bruta brasileira atinge 83,6% do PIB em novembro, segundo BC",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/divida-bruta-brasileira-atinge-836-do-pib-em-novembro-segundo-bc/"
 }
 ]
 },
