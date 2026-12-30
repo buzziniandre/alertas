@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 06:03",
+"atualizado": "30/12 06:08",
 "alertas": [
+{
+"id": 2127,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Lula anuncia novos ministros; veja quem são os nomes confirmados até agora",
+"link": "https://valor.globo.com/politica/noticia/2026/12/30/lula-anuncia-novos-ministros-veja-quem-sao-os-nomes-confirmados-ate-agora.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva avançou nos últimos dias na montagem de seu novo governo. Entre as definições mais recentes, está o nome do advogado Marco Aurélio de Carvalho, que assumirá o Ministério da Justiça, e do comandante do Exército Tomás Paiva, que comandará o Gabinete de Segurança",
+"hora": "30/12 06:00",
+"p": 1798621200,
+"outros": []
+},
 {
 "id": 2126,
 "nota": 7,
