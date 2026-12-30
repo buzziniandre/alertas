@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 17:35",
+"atualizado": "30/12 17:37",
 "alertas": [
 {
 "id": 2172,
@@ -21,6 +21,17 @@
 "sub": "Futuro ministro também defendeu a manutenção do atual ritmo do Minha Casa, Minha Vida e afirmou que montará uma equipe de perfil técnico",
 "hora": "30/12 17:25",
 "p": 1798662318,
+"outros": []
+},
+{
+"id": 2173,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Gastos de Itaipu saltam 151% em seis meses e turbinam despesas fora do orçamento da União",
+"link": "https://www.estadao.com.br/economia/gastos-de-itaipu-saltam-151-em-seis-meses-e-turbinam-despesas-fora-do-orcamento-da-uniao/",
+"sub": "Gastos de Itaipu saltam 151% e pressionam contas fora do orçamento da União.",
+"hora": "30/12 17:18",
+"p": 1798661917,
 "outros": []
 },
 {
