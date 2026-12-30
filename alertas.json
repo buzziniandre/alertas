@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 14:57",
+"atualizado": "30/12 14:59",
 "alertas": [
 {
 "id": 2164,
@@ -17,9 +17,19 @@
 "l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/30/divida-publica-federal-cresce-182-em-novembro-diz-tesouro.htm"
 },
 {
+"f": "UOL",
+"t": "Dívida federal sobe R$ 1,04 tri no ano e juros respondem por 95% da alta",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/30/divida-federal-sobe-r-104-tri-no-ano-e-juros-respondem-por-95-da-alta.ghtm"
+},
+{
 "f": "CNN Brasil",
 "t": "Dívida pública federal cresce 1,82% em novembro e atinge R$ 9,67 trilhões, diz Tesouro",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/divida-publica-federal-cresce-182-em-novembro-e-atinge-r-967-trilhoes-diz-tesouro/"
+},
+{
+"f": "Metrópoles",
+"t": "Dívida pública federal sobe 1,82% e atinge R$ 9,67 trilhões em novembro",
+"l": "https://www.metropoles.com/brasil/divida-publica-federal-atingiu-r-967-trilhoes-em-novembro-de-2026"
 }
 ]
 },
@@ -3744,17 +3754,6 @@
 "l": "https://valor.globo.com/impresso/noticia/2026/12/29/eua-atacam-cuba-e-podem-lancar-nova-ofensiva-caso-havana-opte-por-retaliacao.ghtml"
 }
 ]
-},
-{
-"id": 1970,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "As armas de Trump para conter as críticas do Brasil ao ataque a Cuba",
-"link": "https://veja.abril.com.br/economia/as-armas-de-trump-para-conter-as-criticas-do-brasil-ao-ataque-a-cuba/",
-"sub": "Negociar a revogação das sobretaxas aos produtos brasileiros pode ficar mais difícil, após o governo Lula criticar a ação americana",
-"hora": "28/12 14:56",
-"p": 1798480587,
-"outros": []
 }
 ]
 }
