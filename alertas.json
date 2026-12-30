@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 12:22",
+"atualizado": "30/12 12:24",
 "alertas": [
+{
+"id": 2147,
+"nota": 8,
+"fonte": "G1",
+"titulo": "Anunciado para a equipe da Fazenda, Bráulio Borges desiste do cargo; Samuel Pessôa critica gestão de Dilma na economia em artigo",
+"link": "https://g1.globo.com/economia/noticia/2026/12/30/anunciado-para-a-equipe-da-fazenda-braulio-borges-desiste-do-cargo-samuel-pessoa-critica-gestao-de-dilma-na-economia-em-artigo.ghtml",
+"sub": "O economista Bráulio Borges, do FGV Ibre, que chegou a ser anunciado na semana passada como subsecretário de Política Econômica (SPE) no quarto mandato do presidente Luiz Inácio Lula da Silva, informou que não mais assumirá o cargo. De acordo com a assessoria de imprensa, a desistência ocorre por co",
+"hora": "30/12 12:20",
+"p": 1798644055,
+"outros": []
+},
 {
 "id": 2145,
 "nota": 7,
@@ -3984,17 +3995,6 @@
 "l": "https://www.metropoles.com/mundo/cuba-trump-disse-ter-encontrado-armas-altamente-sofisticadas-apos-ataque"
 }
 ]
-},
-{
-"id": 1946,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "\"Não estamos em guerra com o Irã agora\", diz Trump após ataque a Cuba",
-"link": "https://www.cnnbrasil.com.br/internacional/nao-estamos-em-guerra-com-o-ira-agora-diz-trump-apos-ataque-a-cuba/",
-"sub": "Trump descarta conflito com o Irã após ataque a Cuba, impactando prêmio de risco global e câmbio.",
-"hora": "28/12 12:23",
-"p": 1798471437,
-"outros": []
 },
 {
 "id": 1948,
