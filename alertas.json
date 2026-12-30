@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 13:48",
+"atualizado": "30/12 13:53",
 "alertas": [
 {
 "id": 2156,
@@ -201,7 +201,13 @@
 "sub": "Raulito Castro, neto do ex-presidente cubano Raúl Castro, recebeu uma ligação do secretário de Estado dos EUA, Marco Rubio, após o ataque americano a Havana, segundo o New York Times.",
 "hora": "30/12 10:40",
 "p": 1798638019,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Marco Rubio ligou para neto de Raúl Castro após ataque dos EUA a Cuba, diz New York Times",
+"l": "https://mais.uol.com.br/v/17435948"
+}
+]
 },
 {
 "id": 2139,
@@ -3805,28 +3811,6 @@
 "f": "Valor",
 "t": "Ataque dos EUA a Cuba é injustificado e condenável, afirma Hugo Motta",
 "l": "https://valor.globo.com/politica/noticia/2026/12/28/ataque-dos-eua-a-cuba-injustificado-e-condenvel-afirma-hugo-motta.ghtml"
-}
-]
-},
-{
-"id": 1960,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Cuba pede reunião de emergência da ONU após ataques dos EUA",
-"link": "https://www.cnnbrasil.com.br/internacional/cuba-pede-reuniao-de-emergencia-da-onu-apos-ataques-dos-eua/",
-"sub": "Cuba pede reunião urgente da ONU após ataque dos EUA, intensificando crise geopolítica global.",
-"hora": "28/12 13:53",
-"p": 1798476801,
-"outros": [
-{
-"f": "Valor",
-"t": "Cuba pede reunião de emergência do Conselho de Segurança da ONU após ataques dos EUA",
-"l": "https://valor.globo.com/mundo/noticia/2026/12/28/cuba-pede-reunio-de-emergncia-do-conselho-de-segurana-da-onu-aps-ataques-dos-eua.ghtml"
-},
-{
-"f": "UOL",
-"t": "Trump dá explicações divergentes para justificar o ataque a Cuba",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/trump-da-explicacoes-divergentes-para-justificar-o-ataque-a-cuba.htm"
 }
 ]
 }
