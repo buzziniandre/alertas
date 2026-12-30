@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 08:41",
+"atualizado": "30/12 09:07",
 "alertas": [
 {
 "id": 2131,
@@ -10,7 +10,28 @@
 "sub": "As contas do setor público consolidado apresentaram um déficit primário de R$ 12,4 bilhões em novembro, informou o Banco Central (BC) nesta quarta-feira (30). 🔎 O déficit primário ocorre quando as receitas com tributos e impostos ficam abaixo das despesas do governo. Se o contrário acontece, o resul",
 "hora": "30/12 08:37",
 "p": 1798630676,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Dívida bruta do Brasil vai a 83,6% do PIB em novembro, diz BC",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/30/divida-bruta-do-brasil-vai-a-836-do-pib-em-novembro-diz-bc.ghtm"
+},
+{
+"f": "O Globo",
+"t": "Dívida bruta do país sobe para 83,6% em novembro, maior patamar desde março de 2021",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/30/divida-bruta-do-pais-sobe-para-836percent-em-novembro-maior-patamar-desde-marco-de-2021.ghtml"
+},
+{
+"f": "UOL",
+"t": "Setor público tem déficit primário de R$ 12,4 bilhões em novembro, diz BC",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/30/setor-publico-temdeficit-primario-de-r-124-bilhoes-em-novembro-diz-bc.ghtm"
+},
+{
+"f": "Valor",
+"t": "Setor público consolidado registra déficit primário de R$ 12,407 bi em novembro",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/30/setor-publico-consolidado-registra-deficit-primario-de-r-12407-bi-em-novembro.ghtml"
+}
+]
 },
 {
 "id": 2130,
@@ -59,6 +80,11 @@
 "f": "Poder360",
 "t": "Saiba quais são todos os ministros já confirmados para o Lula 4",
 "l": "https://www.poder360.com.br/poder-governo/saiba-quais-sao-todos-os-ministros-ja-confirmados-para-o-lula-4-2/"
+},
+{
+"f": "Metrópoles",
+"t": "Alcolumbre, Motta e a campanha mais cara do mundo",
+"l": "https://www.metropoles.com/blog-do-noblat/alcolumbre-motta-e-a-campanha-mais-cara-do-mundo"
 }
 ]
 },
@@ -191,6 +217,11 @@
 "f": "UOL",
 "t": "Trump diz que EUA mantém \"conversas extremamente boas\" com Cuba",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/trump-diz-que-eua-mantem-conversas-extremamente-boas-com-cuba.htm"
+},
+{
+"f": "Veja",
+"t": "Trump fala em ‘conversas extremamente boas’ com Cuba, que mantém silêncio sobre diálogo",
+"l": "https://veja.abril.com.br/mundo/trump-fala-em-conversas-extremamente-boas-com-cuba-que-mantem-silencio-sobre-dialogo/"
 }
 ]
 },
@@ -589,6 +620,11 @@
 "f": "Poder360",
 "t": "Governo Lula pede aplicação da Lei da Reciprocidade contra a Europa",
 "l": "https://www.poder360.com.br/poder-governo/governo-lula-pede-aplicacao-da-lei-da-reciprocidade-contra-a-europa/"
+},
+{
+"f": "UOL",
+"t": "Brasil confirmam pedido de acionamento da lei da reciprocidade contra UE",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/brasil-confirmam-pedido-de-acionamento-da-lei-da-reciprocidade-contra-ue.htm"
 }
 ]
 },
@@ -4540,17 +4576,6 @@
 "sub": "Reajuste de 7,53% terá impacto nos salários, nas aposentadorias e nos benefícios sociais",
 "hora": "28/12 09:00",
 "p": 1798459254,
-"outros": []
-},
-{
-"id": 1922,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "A corrida de R$ 14 bilhões contra o novo imposto de Lula",
-"link": "https://veja.abril.com.br/economia/a-corrida-de-r-14-bilhoes-contra-o-novo-imposto-de-lula/",
-"sub": "Volume de ofertas de títulos imobiliários e do agronegócio mais que quadruplicou em dezembro, às vésperas do fim da isenção",
-"hora": "28/12 09:00",
-"p": 1798459245,
 "outros": []
 }
 ]
