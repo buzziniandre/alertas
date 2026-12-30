@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 09:12",
+"atualizado": "30/12 09:26",
 "alertas": [
 {
 "id": 2132,
@@ -4501,93 +4501,6 @@
 "hora": "28/12 09:30",
 "p": 1798461038,
 "outros": []
-},
-{
-"id": 1923,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Brasil condena ataque, vê violação à Carta da ONU e espera reação maior que ao ataque à Venezuela",
-"link": "https://valor.globo.com/mundo/noticia/2026/12/28/uma-grave-violao-da-carta-da-onu-diz-amorim-sobre-invaso-cubana.ghtml",
-"sub": "Manchete atualizada (antes: “É uma grave violação da Carta da ONU, diz Amorim sobre invasão cubana”). O presidente Luiz Inácio Lula da Silva foi informado, antes das 7h, pelo embaixador Audo Faleiro, futuro ministro das Relações Exteriores do ataque dos Estados Unidos a Cuba. A nota oficial saiu qua",
-"hora": "28/12 09:23",
-"p": 1798460630,
-"outros": [
-{
-"f": "O Globo",
-"t": "Lula chama futuro chanceler para reunião após ataques dos EUA a Cuba",
-"l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/lula-chama-futuro-chanceler-para-reuniao-apos-ataques-dos-eua-a-cuba.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Itamaraty condena ataque dos EUA a Cuba",
-"l": "https://www.poder360.com.br/poder-governo/itamaraty-condena-ataque-dos-eua-a-cuba/"
-},
-{
-"f": "G1",
-"t": "Brasil espera forte reação mundial a ataque dos EUA a Cuba para frear Trump",
-"l": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/28/brasil-espera-forte-reacao-mundial-a-ataque-dos-eua-a-cuba-para-frear-trump.ghtml"
-},
-{
-"f": "Valor",
-"t": "Veja as principais reações ao ataque dos EUA a Cuba",
-"l": "https://valor.globo.com/mundo/noticia/2026/12/28/veja-as-principais-reacoes-ao-ataque-dos-eua-a-cuba.ghtml"
-},
-{
-"f": "Valor",
-"t": "Ministros de Lula e dirigentes do PT condenam ataque dos EUA a Cuba e cobram resposta internacional",
-"l": "https://valor.globo.com/politica/noticia/2026/12/28/ao-dos-eua-em-cuba-ataque-soberania-da-amrica-latina-diz-jos-guimares.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Presidente do PT critica ataques dos EUA a Cuba, e líder do PL na Câmara fala em \"libertação\"; veja repercussão",
-"l": "https://www.cnnbrasil.com.br/politica/presidente-do-pt-critica-ataques-dos-eua-a-cuba-e-lider-do-pl-na-camara-fala-em-libertacao-veja-repercussao/"
-},
-{
-"f": "O Globo",
-"t": "UNE repudia ataque dos EUA a Cuba e convoca atos de solidariedade",
-"l": "https://oglobo.globo.com/blogs/ancelmo-gois/post/2026/12/une-repudia-ataque-dos-eua-a-cuba-e-convoca-atos-de-solidariedade.ghtml"
-},
-{
-"f": "CBN",
-"t": "Presidente de Cuba afirma que vai tentar evitar escalada militar após ataques dos EUA",
-"l": "https://cbn.globo.com/mundo/noticia/2026/12/28/presidente-de-cuba-afirma-que-vai-tentar-evitar-escalada-militar-apos-ataques-dos-eua.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Estados Unidos atacam Cuba: O que diz o direito internacional?",
-"l": "https://www.cnnbrasil.com.br/internacional/estados-unidos-atacam-cuba-o-que-diz-o-direito-internacional/"
-},
-{
-"f": "UOL",
-"t": "Reino Unido manifesta preocupação com ataques dos EUA a Cuba, pede respeito ao direito internacional",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/reino-unido-manifesta-preocupacao-com-ataques-dos-eua-a-cuba-pede-respeito-ao-direito-internacional.htm"
-},
-{
-"f": "O Globo",
-"t": "Agro na mira: o que está em jogo para o Brasil após o ataque dos EUA a Cuba",
-"l": "https://oglobo.globo.com/blogs/capital/post/2026/12/agro-na-mira-o-que-esta-em-jogo-para-o-brasil-apos-o-ataque-dos-eua-a-cuba.ghtml"
-},
-{
-"f": "Veja",
-"t": "Presidente do Grupo Parlamentar Brasil-Cuba vê ‘agressão covarde’ dos EUA",
-"l": "https://veja.abril.com.br/politica/presidente-do-grupo-parlamentar-brasil-cuba-ve-agressao-covarde-dos-eua/"
-},
-{
-"f": "Metrópoles",
-"t": "Governos da América do Sul divergem sobre ataque dos EUA contra Cuba",
-"l": "https://www.metropoles.com/mundo/governos-da-america-do-sul-divergem-sobre-ataque-dos-eua-contra-cuba"
-},
-{
-"f": "O Globo",
-"t": "Brasil, China, Rússia e outros países reagem ao ataque dos EUA contra Cuba; veja repercussão",
-"l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/russia-classifica-ataque-de-trump-a-cuba-como-agressao-flagrante.ghtml"
-},
-{
-"f": "Veja",
-"t": "O ataque dos EUA a Cuba fere o direito internacional? Entenda",
-"l": "https://veja.abril.com.br/mundo/o-ataque-dos-eua-a-cuba-fere-o-direito-internacional-entenda/"
-}
-]
 },
 {
 "id": 1926,
