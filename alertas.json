@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 20:29",
+"atualizado": "30/12 20:41",
 "alertas": [
+{
+"id": 2204,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Após deixar Marina sem pasta, Lula diz querer função internacional para ela",
+"link": "https://www.metropoles.com/brasil/apos-deixar-marina-sem-pasta-lula-diz-querer-funcao-internacional-para-ela",
+"sub": "Lula sinaliza função internacional para Marina Silva após saída do Meio Ambiente, indicando arranjo político na Esplanada.",
+"hora": "30/12 20:41",
+"p": 1798674084,
+"outros": []
+},
 {
 "id": 2202,
 "nota": 7,
@@ -21,6 +32,17 @@
 "sub": "O presidente do CNJ (Conselho Nacional de Justiça), Edson Fachin , aceitou pedido da União para suspender o pagamento de R$ 1,2 bilhão em precatórios da Funai (Fundação Nacional dos Povos Indígenas) com base em mecanismo criado pela emenda constitucional de ajuste fiscal aprovada pelo Congresso no i",
 "hora": "30/12 20:21",
 "p": 1798672860,
+"outros": []
+},
+{
+"id": 2203,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Produtor rural e deputado, veja quem é Domingos Neto, futuro ministro da Agricultura",
+"link": "https://www.estadao.com.br/economia/agronegocios/produtor-rural-e-deputado-veja-quem-e-domingos-neto-futuro-ministro-da-agricultura/",
+"sub": "Perfil e confirmação de Domingos Neto como futuro ministro da Agricultura no novo mandato de Lula.",
+"hora": "30/12 20:17",
+"p": 1798672677,
 "outros": []
 },
 {
