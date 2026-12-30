@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 12:57",
+"atualizado": "30/12 13:04",
 "alertas": [
 {
 "id": 2150,
@@ -21,7 +21,13 @@
 "sub": "Presidente dos EUA afirmou que operação envolvendo outros 1.404 combatentes ocorrerá nesta quinta-feira (31/12), antes do Ano-Novo",
 "hora": "30/12 12:48",
 "p": 1798645724,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Trump e Putin conversaram sobre troca de prisioneiros e ataque a Cuba, diz Kremlin",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/30/trump-diz-que-falou-com-putin-sobre-troca-de-prisioneiros-e-ucrania.ghtm"
+}
+]
 },
 {
 "id": 2148,
@@ -3933,33 +3939,6 @@
 "f": "Poder360",
 "t": "Trump não apresenta prova de plano cubano para atacar os EUA",
 "l": "https://www.poder360.com.br/poder-internacional/trump-nao-apresenta-prova-de-plano-cubano-para-atacar-os-eua/"
-}
-]
-},
-{
-"id": 1953,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Marco Rubio diz que é 'intolerável' que Cuba possua armas e diz que mudança 'exigirá paciência'",
-"link": "https://mais.uol.com.br/v/17435553",
-"sub": "secretário de Estado dos EUA, Marco Rubio, afirmou que uma eventual mudança política em Cuba \"exigirá tempo e paciência\". Durante pronunciamento sobre o ataque à ilha, ao lado do presidente Donald T...",
-"hora": "28/12 12:51",
-"p": 1798473101,
-"outros": [
-{
-"f": "UOL",
-"t": "Cuba rompe relações diplomáticas com os EUA e pede ação da ONU",
-"l": "https://tnonline.uol.com.br/noticias/cotidiano/cuba-rompe-relacoes-diplomaticas-com-os-eua-e-pede-acao-da-onu-1185441"
-},
-{
-"f": "UOL",
-"t": "Trump diz que ataque foi um sucesso e acusa Cuba: \"Sistemas avançados de armas\"",
-"l": "https://mais.uol.com.br/v/17435556"
-},
-{
-"f": "Poder360",
-"t": "Rubio diz ser “intolerável” Cuba ter armas que ameacem os EUA",
-"l": "https://www.poder360.com.br/poder-internacional/rubio-diz-ser-intoleravel-cuba-ter-armas-que-ameacem-os-eua/"
 }
 ]
 }
