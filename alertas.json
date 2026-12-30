@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 14:55",
+"atualizado": "30/12 14:57",
 "alertas": [
 {
 "id": 2164,
@@ -10,7 +10,18 @@
 "sub": "Estoque chega a R$ 9,674 trilhões em novembro, alta de 12,03% no ano; juros respondem por 95% do aumento",
 "hora": "30/12 14:53",
 "p": 1798653231,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Dívida pública federal cresce 1,82% em novembro, diz Tesouro",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/30/divida-publica-federal-cresce-182-em-novembro-diz-tesouro.htm"
+},
+{
+"f": "CNN Brasil",
+"t": "Dívida pública federal cresce 1,82% em novembro e atinge R$ 9,67 trilhões, diz Tesouro",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/divida-publica-federal-cresce-182-em-novembro-e-atinge-r-967-trilhoes-diz-tesouro/"
+}
+]
 },
 {
 "id": 2163,
@@ -3744,23 +3755,6 @@
 "hora": "28/12 14:56",
 "p": 1798480587,
 "outros": []
-},
-{
-"id": 1969,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Trump classifica Cuba como \"ameaça direta\" aos EUA após ordenar ataques durante a madrugada contra Havana",
-"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/trump-classifica-cuba-como-ameaca-direta-aos-eua-apos-ordenar-ataques-durante-a-madrugada-contra-havana.htm",
-"sub": "PALM BEACH, Flórida/HAVANA, 28 Dez (Reuters) - Aeronaves de guerra dos Estados Unidos bombardearam instalações militares na capital cubana, Havana, na madrugada desta segunda-feira, com o objetivo de destruir drones e outras armas, afirmou o presidente Donald Trump, alegando que o país governado por",
-"hora": "28/12 14:50",
-"p": 1798480230,
-"outros": [
-{
-"f": "UOL",
-"t": "Ataque a Cuba retoma política histórica de intervenção dos EUA nas Américas",
-"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/doutrina-monroe-eua-cuba-americas.ghtm"
-}
-]
 }
 ]
 }
