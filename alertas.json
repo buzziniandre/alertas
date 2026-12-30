@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 14:19",
+"atualizado": "30/12 14:26",
 "alertas": [
 {
 "id": 2159,
@@ -212,6 +212,11 @@
 "f": "Metrópoles",
 "t": "Brasil fecha 12,7 mil vagas em novembro, pior resultado do mês desde 2020",
 "l": "https://www.metropoles.com/brasil/brasil-fecha-127-mil-vagas-em-novembro-pior-resultado-do-mes-desde-2020"
+},
+{
+"f": "UOL",
+"t": "Brasil fecha 12,7 mil vagas formais em novembro; ano soma 1,25 milhão",
+"l": "https://tnonline.uol.com.br/noticias/cotidiano/brasil-fecha-127-mil-vagas-formais-em-novembro-ano-soma-125-milhao-1186131"
 }
 ]
 },
@@ -3711,17 +3716,6 @@
 "sub": "O presidente Lula prepara uma carta aberta para tratar sobre os ataques dos EUA contra Cuba com os membros do Conselho de Segurança da Organização das Nações Unidas, afirmou o assessor especial da Presidência, Celso Amorim.",
 "hora": "28/12 14:28",
 "p": 1798478885,
-"outros": []
-},
-{
-"id": 1965,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Conversas com o regime cubano têm sido \"bastante respeitosas\", diz Trump",
-"link": "https://www.cnnbrasil.com.br/internacional/conversas-com-o-regime-cubano-tem-sido-bastante-respeitosas-diz-trump/",
-"sub": "Donald Trump afirma que conversas com o regime cubano são respeitosas, alimentando especulações sobre desdobramentos geopolíticos e impactos no câmbio",
-"hora": "28/12 14:25",
-"p": 1798478706,
 "outros": []
 },
 {
