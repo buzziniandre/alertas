@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 19:59",
+"atualizado": "30/12 20:13",
 "alertas": [
 {
 "id": 2199,
@@ -158,7 +158,13 @@
 "sub": "O Conselho Monetário Nacional (CMN) aprovou nesta quarta-feira (30) resolução que regulamenta a linha de crédito de até R$ 3 bilhões para empresas aéreas em 2027. Segundo o Ministério da Fazenda, os recursos serão destinados a capital de giro. \"O objetivo é ajudá-las a manter suas operações diante d",
 "hora": "30/12 19:09",
 "p": 1798668586,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Governo define regras para acesso a crédito de até R$ 3 bilhões por aéreas",
+"l": "https://www.metropoles.com/brasil/governo-define-regras-para-acesso-a-credito-de-ate-r-3-bilhoes-por-aereas"
+}
+]
 },
 {
 "id": 2188,
@@ -1645,6 +1651,11 @@
 "f": "UOL",
 "t": "Lula liga para líder de Cuba e presta solidariedade após ataques dos EUA ordenados por Trump",
 "l": "https://mais.uol.com.br/v/17435908"
+},
+{
+"f": "Valor",
+"t": "Lula afirma que EUA mentiram sobre motivo de ataque a Cuba e diz que ficou 'muito nervoso'",
+"l": "https://valor.globo.com/politica/noticia/2026/12/30/lula-afirma-que-eua-mentiram-sobre-motivo-de-ataque-a-cuba-e-diz-que-ficou-muito-nervoso.ghtml"
 }
 ]
 },
@@ -2217,6 +2228,16 @@
 "f": "Folha",
 "t": "Lula diz que Trump mente ao justificar ataque dos EUA a Cuba",
 "l": "https://www1.folha.uol.com.br/mundo/2026/12/lula-diz-que-trump-mente-ao-justificar-ataque-dos-eua-a-cuba.shtml"
+},
+{
+"f": "CBN",
+"t": "'É mentira', diz Lula sobre argumento de Trump de que Cuba ameaçaria Nova York e Miami com drones",
+"l": "https://cbn.globo.com/politica/noticia/2026/12/30/e-mentira-diz-lula-sobre-argumento-de-trump-de-que-cuba-ameacaria-nova-york-e-miami-com-drones.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Lula acusa EUA de \"inventar história\" para justificar ataque a Cuba",
+"l": "https://www.metropoles.com/brasil/lula-acusa-eua-de-inventar-historia-para-justificar-ataque-a-cuba"
 }
 ]
 },
@@ -2346,6 +2367,11 @@
 "f": "Metrópoles",
 "t": "Subvenção a combustíveis já custou R$ 52,1 bilhões ao governo",
 "l": "https://www.metropoles.com/brasil/subvencao-a-combustiveis-ja-custou-r-521-bilhoes-ao-governo"
+},
+{
+"f": "UOL",
+"t": "Petrobras recebe R$ 14,8 bi de nova parcela de programa de subvenção ao diesel",
+"l": "https://economia.uol.com.br/noticias/reuters/2026/12/30/petrobras-recebe-r1486-bi-de-programa-de-suvbvencao-ao-diesel.htm"
 }
 ]
 },
@@ -3643,63 +3669,6 @@
 "hora": "28/12 20:47",
 "p": 1798501669,
 "outros": []
-},
-{
-"id": 2013,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Em comunicado, Brasil, Canadá e México defendem a soberania e a integridade territorial de Cuba",
-"link": "https://g1.globo.com/politica/noticia/2026/12/28/em-comunicado-brasil-canada-e-mexico-defendem-a-soberania-e-a-integridade-territorial-de-cuba.ghtml",
-"sub": "Os governos do Brasil, Canadá e México divulgaram nesta segunda-feira (28) comunicado conjunto em que expressam \"profunda preocupação com a situação em Cuba\" após os ataques militares dos Estados Unidos e defendem o respeito à soberania e à integridade territorial da ilha. \"Reafirmamos a importância",
-"hora": "28/12 20:08",
-"p": 1798499322,
-"outros": [
-{
-"f": "Veja",
-"t": "Brasil, Canadá e México assinam declaração conjunta sobre ataque dos EUA a Cuba",
-"l": "https://veja.abril.com.br/brasil/brasil-canada-e-mexico-assinam-declaracao-conjunta-sobre-ataque-dos-eua-a-cuba/"
-},
-{
-"f": "Metrópoles",
-"t": "Em nota conjunta, Brasil, Canadá e México pedem o fim de ataques a Cuba",
-"l": "https://www.metropoles.com/mundo/em-nota-conjunta-brasil-canada-e-mexico-pedem-fim-de-ataques-a-cuba"
-},
-{
-"f": "Valor",
-"t": "Brasil, Canadá e México expressam 'profunda preocupação' com situação em Cuba",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/28/brasil-canada-e-mexico-expressam-profunda-preocupacao-com-situacao-em-cuba.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Lula diz que Trump “afronta” paz na região com ataque a Cuba",
-"l": "https://www.poder360.com.br/poder-governo/lula-diz-que-trump-afronta-paz-na-regiao-com-ataque-a-cuba/"
-},
-{
-"f": "UOL",
-"t": "Brasil, México e Canadá pedem aos EUA que evitem \"novas ações militares\" em Cuba (declaração conjunta)",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/brasil-mexico-e-canada-pedem-aos-eua-que-evitem-novas-acoes-militares-em-cuba-declaracao-conjunta.htm"
-},
-{
-"f": "SBT News",
-"t": "Brasil, Canadá e México pedem que EUA evitem novos ataques a Cuba",
-"l": "https://sbtnews.sbt.com.br/noticia/mundo/brasil-canada-e-mexico-pedem-que-eua-evitem-novos-ataques-a-cuba"
-},
-{
-"f": "Poder360",
-"t": "Brasil, Canadá e México pedem que EUA evitem novas ofensivas em Cuba",
-"l": "https://www.poder360.com.br/poder-internacional/brasil-canada-e-mexico-pedem-que-eua-evitem-novas-ofensivas-em-cuba/"
-},
-{
-"f": "UOL",
-"t": "China condena ataque dos EUA contra Cuba: \"uso arbitrário da força\"",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/china-condena-ataque-dos-eua-contra-cuba-uso-arbitrario-da-forca.htm"
-},
-{
-"f": "UOL",
-"t": "Brasil, México e Canadá pedem moderação após ataque dos EUA a Cuba",
-"l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/29/brasil-mexico-e-canada-pedem-moderacao-apos-ataque-dos-eua-a-cuba.htm"
-}
-]
 }
 ]
 }
