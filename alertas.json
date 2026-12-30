@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 20:25",
+"atualizado": "30/12 20:29",
 "alertas": [
+{
+"id": 2202,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "BRB sofre ataque hacker e suspende transações via Pix",
+"link": "https://www.poder360.com.br/poder-economia/brb-sofre-ataque-hacker-e-suspende-transacoes-via-pix/",
+"sub": "Criminosos tentaram roubar dinheiro do banco; clientes não perderam recursos e podem fazer saques em caixas eletrônicos",
+"hora": "30/12 20:28",
+"p": 1798673280,
+"outros": []
+},
 {
 "id": 2201,
 "nota": 8,
