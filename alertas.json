@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 14:02",
+"atualizado": "30/12 14:07",
 "alertas": [
 {
 "id": 2157,
@@ -350,6 +350,11 @@
 "f": "O Globo",
 "t": "Estatais federais têm déficit primário de R$ 11,823 bi no ano até novembro, pior resultado para período da história",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/30/estatais-federais-tem-deficit-primario-de-r-11823-bi-no-ano-ate-novembro-pior-resultado-para-periodo-da-historia.ghtml"
+},
+{
+"f": "Valor",
+"t": "Estatais federais têm déficit de R$ 11,823 bi de janeiro a novembro, diz BC",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/30/estatais-federais-tem-deficit-de-r-11823-bi-de-janeiro-a-novembro-diz-bc.ghtml"
 }
 ]
 },
@@ -3758,28 +3763,6 @@
 "f": "UOL",
 "t": "Trump admite falta de sinal de ataque de Cuba, mas defende ofensiva",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/28/trump-admite-falta-de-sinal-de-ataque-de-cuba-mas-defende-ofensiva.ghtm"
-}
-]
-},
-{
-"id": 1962,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Governos de direita boicotam declaração de apoio a Cuba na Celac",
-"link": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/28/governos-de-direita-boicotam-declaracao-de-apoio-a-cuba-na-celac.htm",
-"sub": "O governo do presidente esquerdista do Uruguai, Yamandú Orsi, promoveu uma declaração de apoio a Cuba no âmbito da Comunidade de Estados Latino-Americanos e Caribenhos (Celac), mas foi derrotado por um grupo de governos de direita da região, liderados pela Colômbia.",
-"hora": "28/12 14:02",
-"p": 1798477371,
-"outros": [
-{
-"f": "UOL",
-"t": "Governos de direita boicotam declaração do Uruguai de apoio a Cuba na Celac, após ataque dos EUA",
-"l": "https://mais.uol.com.br/v/17435610"
-},
-{
-"f": "Folha",
-"t": "Milei e Espriella destoam de líderes da América Latina e apoiam ataque dos EUA a Cuba",
-"l": "https://www1.folha.uol.com.br/mundo/2026/12/milei-e-espriella-destoam-de-lideres-da-america-latina-e-apoiam-ataque-dos-eua-a-cuba.shtml"
 }
 ]
 },
