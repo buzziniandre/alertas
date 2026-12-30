@@ -1,6 +1,23 @@
 {
-"atualizado": "30/12 20:13",
+"atualizado": "30/12 20:15",
 "alertas": [
+{
+"id": 2200,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Governo Lula confirma permanência de Bruno Moretti no Ministério do Planejamento",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-confirma-permanencia-de-bruno-moretti-no-ministerio-do-planejamento.shtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) anunciou que Bruno Moretti continuará no comando do Ministério do Planejamento em seu próximo mandato. A informação foi confirmada pelo petista em live ao lado do deputado André Janones (Rede-MG) e por nota do Palácio do Planalto. Leia mais (12/30/2026 - 2",
+"hora": "30/12 20:12",
+"p": 1798672320,
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "PT ficará com quase metade da equipe ministerial de Lula; MDB terá três postos e demais partidos, no máximo dois",
+"l": "https://www.cnnbrasil.com.br/politica/pt-ficara-com-quase-metade-da-equipe-ministerial-de-lula-mdb-tera-tres-postos-e-demais-partidos-no-maximo-dois/"
+}
+]
+},
 {
 "id": 2199,
 "nota": 7,
@@ -60,7 +77,13 @@
 "sub": "Jorge Viana foi escolhido para o Meio Ambiente, o que deixa Marina Silva fora do primeiro escalão de Lula 4",
 "hora": "30/12 19:41",
 "p": 1798670469,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Após primeira derrota eleitoral, João Campos recomeça em ministério que já foi do pai; leia perfil",
+"l": "https://valor.globo.com/politica/noticia/2026/12/30/apos-primeira-derrota-eleitoral-joao-campos-recomeca-em-ministerio-que-ja-foi-do-pai-leia-perfil.ghtml"
+}
+]
 },
 {
 "id": 2194,
@@ -922,6 +945,11 @@
 "f": "G1",
 "t": "Janja diz que 170 delegações estrangeiras confirmaram presença na posse de Lula",
 "l": "https://g1.globo.com/politica/noticia/2026/12/30/janja-diz-que-170-delegacoes-estrangeiras-confirmaram-presenca-na-posse-de-lula.ghtml"
+},
+{
+"f": "Valor",
+"t": "Janja afirma que EUA mandarão representante para posse de Lula em Brasília",
+"l": "https://valor.globo.com/politica/noticia/2026/12/30/janja-afirma-que-eua-mandaro-representante-para-posse-de-lula-em-braslia.ghtml"
 }
 ]
 },
