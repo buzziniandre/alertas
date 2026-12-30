@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 19:33",
+"atualizado": "30/12 19:35",
 "alertas": [
+{
+"id": 2194,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Reeleito, Fonteles será ministro da Educação e deixará governo do Piauí",
+"link": "https://www.metropoles.com/brasil/reeleito-fonteles-sera-ministro-da-educacao-e-deixara-governo-do-piaui",
+"sub": "Fonteles conquistou 2º mandato com cerca de 71% dos votos válidos. Washington Bandeira governará o Piauí pelos próximos quatro anos",
+"hora": "30/12 19:34",
+"p": 1798670048,
+"outros": []
+},
 {
 "id": 2193,
 "nota": 7,
@@ -3671,43 +3682,6 @@
 "hora": "28/12 19:37",
 "p": 1798497427,
 "outros": []
-},
-{
-"id": 2008,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Brasil pede para participar de reunião de emergência na ONU sobre Cuba",
-"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/brasil-pede-para-participar-de-reuniao-de-emergencia-na-onu-sobre-cuba.ghtm",
-"sub": "O Ministério das Relações Exteriores pediu para que o Brasil participe da reunião do Conselho de Segurança da ONU sobre os ataques dos Estados Unidos contra Cuba ordenados pelo presidente Donald Trump.",
-"hora": "28/12 19:32",
-"p": 1798497141,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Após ataques dos EUA, Brasil apoia pedido de Cuba por reunião de emergência do Conselho de Segurança da ONU",
-"l": "https://www.cnnbrasil.com.br/politica/apos-ataques-dos-eua-brasil-apoia-pedido-de-cuba-por-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu/"
-},
-{
-"f": "O Globo",
-"t": "Brasil apoia Cuba e pede para participar de reunião emergencial do Conselho de Segurança da ONU",
-"l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/brasil-apoia-cuba-e-pede-para-participar-de-reuniao-emergencial-do-conselho-de-seguranca-da-onu.ghtml"
-},
-{
-"f": "Valor",
-"t": "Brasil apoia pedido de Cuba por reunião de emergência do Conselho de Segurança da ONU",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/28/brasil-apoia-pedido-de-cuba-por-reunio-de-emergncia-do-conselho-de-segurana-da-onu.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Brasil pede participação em reunião sobre ofensiva dos EUA em Cuba",
-"l": "https://www.poder360.com.br/poder-governo/brasil-pede-participacao-em-reuniao-sobre-ofensiva-dos-eua-em-cuba/"
-},
-{
-"f": "CNN Brasil",
-"t": "Em apoio a Cuba, Brasil deve participar de reunião de emergência do Conselho de Segurança da ONU nesta terça (29)",
-"l": "https://www.cnnbrasil.com.br/politica/em-apoio-a-cuba-brasil-deve-participar-de-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-nesta-terca-29/"
-}
-]
 }
 ]
 }
