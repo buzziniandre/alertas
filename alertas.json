@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 18:40",
+"atualizado": "30/12 18:42",
 "alertas": [
 {
 "id": 2179,
@@ -3383,38 +3383,6 @@
 "hora": "28/12 18:57",
 "p": 1798495061,
 "outros": []
-},
-{
-"id": 2006,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Sob pressão após bombardeio, Cuba descarta diálogo com os EUA",
-"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/sob-pressao-apos-bombardeio-cuba-descarta-dialogo-com-os-eua.ghtm",
-"sub": "O presidente de Cuba, Miguel Díaz-Canel, disse nesta segunda (28) que não negocia sob coação e negou ter retomado conversas com Washington. Ele falou a milhares de pessoas diante da embaixada americana em Havana, horas depois de os Estados Unidos bombardearem um estaleiro militar na cidade. Cuba rel",
-"hora": "28/12 18:37",
-"p": 1798493827,
-"outros": [
-{
-"f": "CBN",
-"t": "'Tem uma lógica interna': colunista analisa impacto político nos EUA, sucessão de Trump após ataque contra Cuba",
-"l": "https://cbn.globo.com/mundo/entrevista/2026/12/28/tem-uma-logica-interna-colunista-analisa-impacto-politico-nos-eua-sucessao-de-trump-apos-ataque-contra-cuba.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Governo Lula apoia pedido de Cuba à ONU para discutir ataques dos EUA",
-"l": "https://www.metropoles.com/brasil/governo-lula-apoia-pedido-de-cuba-a-onu-para-discutir-ataques-dos-eua"
-},
-{
-"f": "CNN Brasil",
-"t": "Ex-chanceler não acredita em escalada militar entre EUA e Cuba: \"Alto custo político\"",
-"l": "https://www.cnnbrasil.com.br/internacional/ex-chanceler-nao-acredita-em-escalada-militar-entre-eua-e-cuba-alto-custo-politico/"
-},
-{
-"f": "Poder360",
-"t": "Presidente cubano rejeita diálogo sob ameaça e convoca população",
-"l": "https://www.poder360.com.br/poder-internacional/presidente-cubano-rejeita-dialogo-sob-ameaca-e-convoca-populacao/"
-}
-]
 }
 ]
 }
