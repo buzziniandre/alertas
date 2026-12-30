@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 18:28",
+"atualizado": "30/12 18:31",
 "alertas": [
+{
+"id": 2178,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Entra em vigor cessar-fogo de dois dias entre Ucrânia e Rússia",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/30/entra-em-vigor-cessar-fogo-de-dois-dias-entre-ucrania-e-russia.ghtm",
+"sub": "O cessar-fogo de Ano-Novo entre Rússia e Ucrânia entrou hoje em vigor, com previsão de durar 48 horas. A pausa foi negociada com mediação dos Estados Unidos e começou depois de novos ataques dos dois lados, poucas horas antes da suspensão temporária das hostilidades.",
+"hora": "30/12 18:28",
+"p": 1798666120,
+"outros": []
+},
 {
 "id": 2177,
 "nota": 7,
