@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 15:42",
+"atualizado": "30/12 15:49",
 "alertas": [
+{
+"id": 2167,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Brasil diz a Trump que tarifa sobre aviões da Embraer prejudicará indústria americana",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/brasil-diz-a-trump-que-tarifa-sobre-avioes-da-embraer-prejudicara-industria-americana.shtml",
+"sub": "O governo do presidente Luiz Inácio Lula da Silva (PT) afirmou, em resposta à proposta do governo Trump de impor uma sobretaxa de 10% sobre aeronaves brasileiras , que a medida prejudicaria a própria indústria americana e elevaria o custo das passagens aéreas nos Estados Unidos . Leia mais (12/30/20",
+"hora": "30/12 15:45",
+"p": 1798656300,
+"outros": []
+},
 {
 "id": 2166,
 "nota": 7,
