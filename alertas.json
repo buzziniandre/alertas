@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 00:05",
+"atualizado": "30/12 00:12",
 "alertas": [
+{
+"id": 2120,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Lula faz nova live e deve anunciar mais ministros de seu governo",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/30/lula-faz-nova-live-e-deve-anunciar-mais-ministros-de-seu-governo.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) realiza live na noite desta quarta-feira e deve anunciar mais nomes de ministros que integrarão a Esplanada em seu quarto mandato. A expectativa de aliados do petista é que ele oficialize parte dos 21 ministérios cujos nomes já estão definidos, mas ainda n",
+"hora": "30/12 00:00",
+"p": 1798599600,
+"outros": []
+},
 {
 "id": 2119,
 "nota": 7,
