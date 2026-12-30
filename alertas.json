@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 10:30",
+"atualizado": "30/12 10:37",
 "alertas": [
 {
 "id": 2139,
@@ -32,7 +32,13 @@
 "sub": "Com 400 mísseis e drones, Moscou atinge usinas elétricas e deixa centenas de mineiros ucranianos presos; disparos cruzados matam ao menos 18 pessoas",
 "hora": "30/12 10:20",
 "p": 1798636815,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Rússia ataca Ucrânia na véspera da trégua de Ano Novo apoiada pelos EUA",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/30/russia-ataca-ucrania-na-vespera-da-tregua-de-ano-novo-apoiada-pelos-eua.htm"
+}
+]
 },
 {
 "id": 2136,
@@ -4392,73 +4398,6 @@
 "f": "Poder360",
 "t": "Ao vivo: Trump fala sobre ataque a Cuba",
 "l": "https://www.poder360.com.br/poder-internacional/ao-vivo-trump-fala-sobre-ataque-a-cuba/"
-}
-]
-},
-{
-"id": 1930,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "EUA atacaram Cuba com caças avançados e 32 bombas guiadas",
-"link": "https://www1.folha.uol.com.br/mundo/2026/12/eua-atacaram-cuba-com-cacas-avancados-e-32-bombas-guiadas.shtml",
-"sub": "O ataque dos Estados Unidos a Cuba opôs alguns dos armamentos mais modernos do mundo a um sistema de defesa montado na Guerra Fria, justamente após a ação anterior de Washington contra a ilha, a frustrada invasão de 1961. Leia mais (12/28/2026 - 10h30)",
-"hora": "28/12 10:30",
-"p": 1798464600,
-"outros": [
-{
-"f": "UOL",
-"t": "Embaixada dos Estados Unidos pede a seus cidadãos em Cuba que permaneçam em um \"local seguro\"",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/embaixada-dos-estados-unidos-pede-a-seus-cidadaos-em-cuba-que-permanecam-em-um-local-seguro.htm"
-},
-{
-"f": "O Globo",
-"t": "Imagens mostram destroços e militares entre escombros após ataque dos EUA a Cuba; veja fotos",
-"l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/imagens-mostram-destrocos-e-militares-entre-escombros-apos-ataque-dos-eua-a-cuba-veja-fotos.ghtml"
-},
-{
-"f": "Valor",
-"t": "Little Havana, em Miami, entra em festa após ataques dos EUA a Cuba",
-"l": "https://valor.globo.com/mundo/noticia/2026/12/28/little-havana-em-miami-entra-em-festa-aps-ataques-dos-eua-a-cuba.ghtml"
-},
-{
-"f": "O Globo",
-"t": "EUA atacam Cuba: veja panorama das relações entre países desde a revolução de 1959",
-"l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/eua-atacam-cuba-veja-panorama-das-relacoes-entre-paises-desde-a-revolucao-de-1959.ghtml"
-},
-{
-"f": "Veja",
-"t": "A ‘calma tensa’ em Havana",
-"l": "https://veja.abril.com.br/mundo/a-calma-tensa-em-havana/"
-},
-{
-"f": "Veja",
-"t": "Fotos mostram danos causados por ataques a instalações militares em Cuba; veja",
-"l": "https://veja.abril.com.br/mundo/fotos-mostram-danos-causados-por-ataques-a-instalacoes-militares-em-cuba/"
-},
-{
-"f": "UOL",
-"t": "Trump fez em Cuba o que disse que faria na Venezuela: um ataque cirúrgico | Janaina",
-"l": "https://mais.uol.com.br/v/17435509"
-},
-{
-"f": "CNN Brasil",
-"t": "Líder democrata condena ataque a Cuba e diz que Trump empurra o mundo para a ‘anarquia’",
-"l": "https://www.cnnbrasil.com.br/internacional/lider-democrata-condena-ataque-a-cuba-e-diz-que-trump-empurra-o-mundo-para-a-anarquia/"
-},
-{
-"f": "Poder360",
-"t": "Líderes mundiais reagem ao ataque dos EUA contra Cuba",
-"l": "https://www.poder360.com.br/poder-internacional/lideres-mundiais-reagem-ao-ataque-dos-eua-contra-cuba/"
-},
-{
-"f": "CNN Brasil",
-"t": "As quatro formas de analisar a invasão dos Estados Unidos a Cuba",
-"l": "https://www.cnnbrasil.com.br/blogs/gilvan-bueno/economia/money/macroeconomia/as-quatro-formas-de-analisar-a-invasao-dos-estados-unidos-a-cuba/"
-},
-{
-"f": "UOL",
-"t": "Caças dos EUA bombardeiam porto de Havana e Brasil condena ataque",
-"l": "https://tnonline.uol.com.br/noticias/cotidiano/cacas-dos-eua-bombardeiam-porto-de-havana-e-brasil-condena-ataque-1185427"
 }
 ]
 }
