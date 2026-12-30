@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 00:16",
+"atualizado": "30/12 00:53",
 "alertas": [
+{
+"id": 2122,
+"nota": 7,
+"fonte": "PlatôBR",
+"titulo": "Lula define espaço de PSD, PSB e PCdoB na Esplanada",
+"link": "https://platobr.com.br/lula-define-espaco-de-psd-psb-e-pcdob-na-esplanada",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) definiu os espaços de PSD, PSB e PCdoB no primeiro escalão do quarto mandato. O petista deve anunciar parte dos nomes restantes nesta quarta-feira, 30. O PSD terá duas pastas. Gilberto Kassab, presidente da sigla, foi confirmado em Cidades, e o deputado Do",
+"hora": "30/12 00:53",
+"p": 1798602780,
+"outros": []
+},
 {
 "id": 2121,
 "nota": 7,
@@ -597,6 +608,11 @@
 "f": "Veja",
 "t": "Ações do Banco do Brasil sobem 2,5% com Rossano Maranhão confirmado como presidente",
 "l": "https://veja.abril.com.br/economia/acoes-do-banco-do-brasil-sobem-25-com-rossano-maranhao-confirmado-como-presidente/"
+},
+{
+"f": "PlatôBR",
+"t": "Agro, capital e lucro em queda: os desafios do novo presidente do BB",
+"l": "https://platobr.com.br/agro-capital-e-lucro-em-queda-os-desafios-do-novo-presidente-do-bb"
 }
 ]
 },
