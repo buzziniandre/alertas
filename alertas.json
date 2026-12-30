@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 16:17",
+"atualizado": "30/12 16:26",
 "alertas": [
 {
 "id": 2168,
@@ -1164,7 +1164,13 @@
 "sub": "missários do presidente Luiz Inácio Lula da Silva (PT) confirmaram à cúpula do Podemos que o partido terá o comando do Sebrae (Serviço Brasileiro de Apoio às Micro e Pequenas Empresas). Dessa forma, ...",
 "hora": "29/12 16:57",
 "p": 1798574276,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Insatisfeito, Podemos ameaça permanecer independente em votações no Congresso",
+"l": "https://www.cnnbrasil.com.br/blogs/isabel-mega/politica/insatisfeito-podemos-ameaca-permanecer-independente-em-votacoes-no-congresso/"
+}
+]
 },
 {
 "id": 2047,
@@ -3483,38 +3489,6 @@
 "hora": "28/12 16:28",
 "p": 1798486091,
 "outros": []
-},
-{
-"id": 1985,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Trump alega ameaça iminente para justificar ataque a Cuba e não descarta novas ações militares",
-"link": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/28/trump-alega-ameaca-iminente-para-justificar-ataque-a-cuba-e-nao-descarta-novas-acoes-militares.htm",
-"sub": "O presidente dos Estados Unidos, Donald Trump, afirmou nesta segunda-feira (28) que os ataques contra o porto de Havana foram motivados por uma ameaça militar iminente. Ao mesmo tempo, defendeu uma mudança política na ilha comunista e deixou aberta a possibilidade de novas operações militares.",
-"hora": "28/12 16:17",
-"p": 1798485432,
-"outros": [
-{
-"f": "UOL",
-"t": "China e Rússia pedem reunião de emergência sobre Cuba no Conselho de Segurança da ONU (missão russa na ONU)",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/china-e-russia-pedem-reuniao-de-emergencia-sobre-cuba-no-conselho-de-seguranca-da-onu-missao-russa-na-onu.htm"
-},
-{
-"f": "UOL",
-"t": "Drone atribuído a Cuba pelos EUA é vendido na AliExpress por R$ 2.240",
-"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/drones-cuba.ghtm"
-},
-{
-"f": "CNN Brasil",
-"t": "Lula vê ataque dos EUA a Cuba como parte de plano maior de interferência na América Latina",
-"l": "https://www.cnnbrasil.com.br/blogs/debora-bergamasco/politica/lula-ve-ataque-dos-eua-a-cuba-como-parte-de-plano-maior-de-interferencia-na-america-latina/"
-},
-{
-"f": "UOL",
-"t": "Trump enfrenta questionamentos crescentes sobre ataques a Cuba; EUA avaliam próximos passos",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/trump-enfrenta-questionamentos-crescentes-sobre-ataques-a-cubaeua-avaliam-proximos-passos.htm"
-}
-]
 }
 ]
 }
