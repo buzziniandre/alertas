@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 10:07",
+"atualizado": "30/12 10:10",
 "alertas": [
 {
 "id": 2135,
@@ -4400,28 +4400,6 @@
 "f": "UOL",
 "t": "Caças dos EUA bombardeiam porto de Havana e Brasil condena ataque",
 "l": "https://tnonline.uol.com.br/noticias/cotidiano/cacas-dos-eua-bombardeiam-porto-de-havana-e-brasil-condena-ataque-1185427"
-}
-]
-},
-{
-"id": 1929,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Cuba: Lula convoca Amorim e futuro chanceler para reunião de emergência",
-"link": "https://www.metropoles.com/colunas/milena-teixeira/cuba-lula-chama-amorim-e-futuro-chanceler-para-reuniao-no-alvorada",
-"sub": "Manchete atualizada (antes: “Cuba: Lula chama Amorim e futuro chanceler para reunião no Alvorada”).",
-"hora": "28/12 10:11",
-"p": 1798463497,
-"outros": [
-{
-"f": "Valor",
-"t": "Lula reúne-se com Audo Faleiro e Amorim para discutir crise em Cuba após ataque dos EUA",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/28/lula-reune-se-com-audo-faleiro-e-amorim-para-discutir-crise-em-cuba-apos-ataque-dos-eua.ghtml"
-},
-{
-"f": "UOL",
-"t": "Lula se reúne com futuro chanceler e Amorim após ataque dos EUA em Cuba",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/28/lula-ataque-cuba.ghtm"
 }
 ]
 }
