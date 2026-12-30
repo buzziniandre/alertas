@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 23:01",
+"atualizado": "29/12 23:04",
 "alertas": [
+{
+"id": 2119,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Trump diz que Rubio está tendo “conversas excelentes” com Cuba",
+"link": "https://sbtnews.sbt.com.br/noticia/mundo/trump-diz-que-rubio-esta-tendo-conversas-excelentes-com-cuba",
+"sub": "Presidente dos EUA afirmou que secretário de Estado foi encarregado de apresentar exigências a Havana e disse esperar uma Cuba livre em breve",
+"hora": "29/12 23:00",
+"p": 1798596039,
+"outros": []
+},
 {
 "id": 2118,
 "nota": 7,
