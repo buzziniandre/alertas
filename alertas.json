@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 09:30",
+"atualizado": "30/12 09:40",
 "alertas": [
+{
+"id": 2133,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula vai convidar general Francisco Montenegro para comandar Exército",
+"link": "https://www.metropoles.com/brasil/lula-vai-convidar-general-francisco-montenegro-para-comandar-exercito",
+"sub": "Indicação do novo comandante do Exército pelo governo Lula, definindo a cúpula militar.",
+"hora": "30/12 09:40",
+"p": 1798634409,
+"outros": []
+},
 {
 "id": 2132,
 "nota": 7,
@@ -191,6 +202,11 @@
 "f": "UOL",
 "t": "Trump promete \"Cuba livre\" em cúpula de aliados latino-americanos e caribenhos",
 "l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/30/trump-promete-cuba-livre-emcupula-de-aliados-latino-americanos-e-caribenhos.htm"
+},
+{
+"f": "Valor",
+"t": "Trump promete ‘Cuba livre’ e ‘expulsão do comunismo’",
+"l": "https://valor.globo.com/mundo/noticia/2026/12/30/trump-promete-cuba-livre-e-expulsao-do-comunismo.ghtml"
 }
 ]
 },
