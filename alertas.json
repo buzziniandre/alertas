@@ -1,6 +1,23 @@
 {
-"atualizado": "30/12 19:01",
+"atualizado": "30/12 19:05",
 "alertas": [
+{
+"id": 2183,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Lula anuncia novos ministros em live com André Janones",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/lula-anuncia-novos-ministros-em-live-com-andre-janones",
+"sub": "Presidente fechou a composição do primeiro escalão de seu quarto mandato; ministros serão empossados no dia 5 de janeiro, no Palácio do Planalto",
+"hora": "30/12 19:03",
+"p": 1798668210,
+"outros": [
+{
+"f": "UOL",
+"t": "Lula confirma Rafael Fonteles na Educação e outros 20 ministros; veja lista",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/lula-anuncia-novos-ministros-live-exercito-janones.ghtm"
+}
+]
+},
 {
 "id": 2181,
 "nota": 7,
@@ -721,6 +738,11 @@
 "f": "UOL",
 "t": "Entra em vigor cessar-fogo de Ano-Novo entre Ucrânia e Rússia",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/entra-em-vigor-cessar-fogo-de-ano-novo-entre-ucrania-e-russia.htm"
+},
+{
+"f": "Folha",
+"t": "Rússia e Ucrânia se acusam de bombardeios mortais antes de trégua de Ano Novo",
+"l": "https://www1.folha.uol.com.br/mundo/2026/12/russia-e-ucrania-se-acusam-de-bombardeios-mortais-antes-de-tregua-de-ano-novo.shtml"
 }
 ]
 },
