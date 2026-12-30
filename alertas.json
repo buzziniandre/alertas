@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 11:36",
+"atualizado": "30/12 11:40",
 "alertas": [
 {
 "id": 2144,
@@ -2646,17 +2646,6 @@
 ]
 },
 {
-"id": 1936,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Senador busca reação de Congressos da América Latina contra ataque a Cuba",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/senador-busca-reacao-de-congressos-da-america-latina-contra-ataque-a-cuba",
-"sub": "Nelsinho Trad disse que pediu contato direto com congressista dos EUA para discutir formas de conter a escalada do conflito",
-"hora": "28/12 19:56",
-"p": 1798498587,
-"outros": []
-},
-{
 "id": 2012,
 "nota": 7,
 "fonte": "Poder360",
@@ -4269,54 +4258,6 @@
 "f": "Folha",
 "t": "Cuba deveria responder a ataque com abertura democrática, diz jornalista perseguida pelo regime",
 "l": "https://www1.folha.uol.com.br/mundo/2026/12/cuba-deveria-responder-a-ataque-com-abertura-democratica-diz-jornalista-perseguida-pelo-regime.shtml"
-}
-]
-},
-{
-"id": 1935,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Após ataque a Cuba, Brasil busca meios de constranger politicamente os EUA",
-"link": "https://g1.globo.com/politica/blog/julia-duailibi/post/2026/12/28/cuba-brasil-eua-reacao.ghtml",
-"sub": "Os presidentes Lula e Donald Trump Reuters O governo brasileiro busca meios de constranger politicamente os Estados Unidos após o ataque militar a Cuba anunciado nesta segunda-feira (28) pelo presidente americano, Donald Trump, apurou o blog. Em conversas internas, o presidente Lula (PT) disse consi",
-"hora": "28/12 11:38",
-"p": 1798468684,
-"outros": []
-},
-{
-"id": 1934,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Regime cubano rompe laços com EUA, expulsa diplomatas do país e convoca protesto",
-"link": "https://veja.abril.com.br/mundo/regime-cubano-rompe-lacos-com-eua-expulsa-diplomatas-do-pais-e-convoca-protesto/",
-"sub": "Chanceler Bruno Rodríguez promete 'prazo rigoroso' para missão americana deixar Havana na sequência de ação 'injustificada' contra instalação militar",
-"hora": "28/12 11:37",
-"p": 1798468678,
-"outros": [
-{
-"f": "UOL",
-"t": "Ataques dos EUA a Cuba provocam condenações internacionais e apelos para evitar escalada militar",
-"l": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/28/ataques-dos-eua-a-cuba-provocam-condenacoes-internacionais-e-apelos-para-evitar-escalada-militar.htm"
-},
-{
-"f": "UOL",
-"t": "Canadá se declara \"profundamente preocupado\" com ataque dos EUA a Cuba",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/canada-se-declara-profundamente-preocupado-com-ataque-dos-eua-a-cuba.htm"
-},
-{
-"f": "Poder360",
-"t": "Cuba rompe relações com os EUA após ataques",
-"l": "https://www.poder360.com.br/poder-internacional/cuba-rompe-relacoes-com-os-eua-apos-ataques/"
-},
-{
-"f": "UOL",
-"t": "Cuba rompe relações com os EUA e ordena saída de diplomatas após ataque com mísseis em Havana",
-"l": "https://mais.uol.com.br/v/17435558"
-},
-{
-"f": "UOL",
-"t": "Cuba rompe relações diplomáticas com os EUA após ataques militares e pede ação da ONU",
-"l": "https://tnonline.uol.com.br/noticias/cotidiano/cuba-rompe-relacoes-diplomaticas-com-os-eua-apos-ataques-militares-e-pede-acao-da-onu-1185466"
 }
 ]
 }
