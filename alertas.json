@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 09:45",
+"atualizado": "30/12 09:50",
 "alertas": [
+{
+"id": 2134,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Lula oficializa nesta quarta convite para novos comandantes das Forças Armadas",
+"link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/30/lula-oficializa-nesta-quarta-convite-para-novos-comandantes-das-forcas-armadas.ghtml",
+"sub": "Depois de formalizar a escolha do general Tomás Paiva para o Gabinete de Segurança Institucional (GSI), o presidente Luiz Inácio Lula da Silva (PT) recebe nesta quarta-feira (30) os militares que serão convidados para assumir os comandos das Forças Armadas em seu quarto mandato. No lugar de Tomás Pa",
+"hora": "30/12 09:43",
+"p": 1798634624,
+"outros": []
+},
 {
 "id": 2133,
 "nota": 7,
@@ -34,11 +45,6 @@
 "p": 1798630676,
 "outros": [
 {
-"f": "UOL",
-"t": "Dívida bruta do Brasil vai a 83,6% do PIB em novembro, diz BC",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/30/divida-bruta-do-brasil-vai-a-836-do-pib-em-novembro-diz-bc.ghtm"
-},
-{
 "f": "O Globo",
 "t": "Dívida bruta do país sobe para 83,6% em novembro, maior patamar desde março de 2021",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/30/divida-bruta-do-pais-sobe-para-836percent-em-novembro-maior-patamar-desde-marco-de-2021.ghtml"
@@ -52,6 +58,11 @@
 "f": "Valor",
 "t": "Setor público consolidado registra déficit primário de R$ 12,407 bi em novembro",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/30/setor-publico-consolidado-registra-deficit-primario-de-r-12407-bi-em-novembro.ghtml"
+},
+{
+"f": "UOL",
+"t": "Dívida bruta do Brasil chega a 83,6% do PIB, maior nível desde a pandemia",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/30/divida-bruta-do-brasil-vai-a-836-do-pib-em-novembro-diz-bc.ghtm"
 }
 ]
 },
