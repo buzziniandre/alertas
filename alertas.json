@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 12:50",
+"atualizado": "30/12 12:54",
 "alertas": [
+{
+"id": 2150,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Trump decide enviar representante para posse de Lula",
+"link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/30/trump-decide-enviar-representante-para-posse-de-lula.ghtml",
+"sub": "O presidente dos Estados Unidos, Donald Trump, decidiu enviar um representante para a posse do presidente Luiz Inácio Lula da Silva (PT), em 5 de janeiro. Trata-se de Juan Pablo Segura, secretário de Estado adjunto para Assuntos do Hemisfério Ocidental. A informação foi revelada pela \"Folha de S.Pau",
+"hora": "30/12 12:51",
+"p": 1798645877,
+"outros": []
+},
 {
 "id": 2149,
 "nota": 7,
@@ -1745,6 +1756,11 @@
 "f": "UOL",
 "t": "Putin liga para presidente cubano para expressar solidariedade sobre ataque \"ilegal\" dos EUA",
 "l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/putin-liga-para-presidente-cubano-para-expressar-solidariedade-sobre-ataque-ilegal-dos-eua.htm"
+},
+{
+"f": "UOL",
+"t": "Putin abordou bombardeio dos EUA contra Cuba em ligação com Trump, diz Kremlin",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/putin-abordou-bombardeio-dos-eua-contra-cuba-em-ligacao-com-trump-diz-kremlin.htm"
 }
 ]
 },
