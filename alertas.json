@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 15:09",
+"atualizado": "30/12 15:12",
 "alertas": [
 {
 "id": 2164,
@@ -219,7 +219,13 @@
 "sub": "Ministro do Trabalho discorda da derrubada o fim do imposto de compras internacionais US$ 50 e disse que medida contribuiu para o corte de postos no mercado",
 "hora": "30/12 12:41",
 "p": 1798645314,
-"outros": []
+"outros": [
+{
+"f": "CBN",
+"t": "Marinho atribui perda de empregos ao fim do imposto sobre compras internacionais",
+"l": "https://cbn.globo.com/economia/noticia/2026/12/30/marinho-atribui-perda-de-empregos-ao-fim-do-imposto-sobre-compras-internacionais.ghtml"
+}
+]
 },
 {
 "id": 2151,
@@ -3687,17 +3693,6 @@
 "l": "https://www.cnnbrasil.com.br/internacional/diaz-canel-afirma-que-o-governo-dos-estados-unidos-busca-exterminar-cuba/"
 }
 ]
-},
-{
-"id": 1975,
-"nota": 8,
-"fonte": "Metrópoles",
-"titulo": "Trump não descarta novas operações contra Cuba: \"Ainda não terminamos\"",
-"link": "https://www.metropoles.com/mundo/trump-nao-descarta-novas-operacoes-contra-cuba-ainda-nao-terminamos",
-"sub": "Presidente dos EUA, Donald Trump, voltou a ameaçar Havana após ofensiva militar e comparou ação a operações realizadas na Venezuela e no Irã",
-"hora": "28/12 15:09",
-"p": 1798481393,
-"outros": []
 }
 ]
 }
