@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 18:26",
+"atualizado": "30/12 18:28",
 "alertas": [
 {
 "id": 2177,
@@ -3398,80 +3398,6 @@
 "hora": "28/12 18:32",
 "p": 1798493553,
 "outros": []
-},
-{
-"id": 2004,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Ataque dos EUA a Cuba vira o primeiro teste do futuro chanceler Audo Faleiro",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/28/ataque-dos-eua-a-cuba-vira-o-primeiro-teste-do-futuro-chanceler-audo-faleiro.ghtml",
-"sub": "O ataque dos Estados Unidos a Cuba, a cerca de uma semana do início do novo governo, desponta como primeiro teste do futuro chanceler, embaixador Audo Faleiro, que alinhou com o presidente Luiz Inácio Lula da Silva a reação à ofensiva bélica contra o vizinho latino-americano. A oito dias da posse de",
-"hora": "28/12 18:22",
-"p": 1798492961,
-"outros": [
-{
-"f": "Valor",
-"t": "Ataque dos EUA a Cuba vira 1º teste de futuro chanceler",
-"l": "https://valor.globo.com/politica/noticia/2026/12/29/ataque-dos-eua-a-cuba-vira-1o-teste-de-futuro-chanceler.ghtml"
-}
-]
-},
-{
-"id": 2003,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Embaixador de Cuba no Brasil diz que ataque dos EUA foi 'violação injustificada' e fala em 'tentativa de assassinato de uma nação'",
-"link": "https://g1.globo.com/politica/noticia/2026/12/28/embaixador-de-cuba-no-brasil-diz-que-ataque-dos-eua-foi-violacao-injustificada-e-fala-em-tentativa-de-assassinato-de-uma-nacao.ghtml",
-"sub": "EUA fazem ataque militar contra Cuba O embaixador de Cuba no Brasil, Víctor Manuel Cairo Palomo, afirmou nesta segunda-feira (28) que a invasão dos Estados Unidos ao país foi uma \"violação injustificada''. \"O pretexto usado pelo governo dos EUA é totalmente calunioso e falso. Cuba não desenvolveu ar",
-"hora": "28/12 18:21",
-"p": 1798492882,
-"outros": [
-{
-"f": "CBN",
-"t": "Embaixador de Cuba no Brasil critica ataque dos EUA e fala em 'tentativa de assassinato de uma nação'",
-"l": "https://cbn.globo.com/mundo/noticia/2026/12/28/embaixador-de-cuba-no-brasil-critica-ataque-dos-eua-e-diz-que-forcas-armadas-estao-em-prontidao.ghtml"
-},
-{
-"f": "Valor",
-"t": "Embaixador cubano chama pretexto dos EUA de 'calunioso' e nega que país tenha armas para atacar",
-"l": "https://valor.globo.com/mundo/noticia/2026/12/28/embaixador-cubano-chama-pretexto-dos-eua-de-calunioso-e-nega-que-pais-tenha-armas-para-atacar.ghtml"
-},
-{
-"f": "SBT News",
-"t": "Embaixador de Cuba chama ação dos EUA de violação injustificada",
-"l": "https://sbtnews.sbt.com.br/noticia/brasil/embaixador-de-cuba-chama-acao-dos-eua-de-violacao-injustificada"
-},
-{
-"f": "UOL",
-"t": "Quem será o próximo?, diz embaixador de Cuba no Brasil após ataque dos EUA",
-"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/declaracao-embaixador-de-cuba-no-brasil.ghtm"
-},
-{
-"f": "Folha",
-"t": "Embaixador de Cuba no Brasil chama EUA de 'valentão do bairro' após ataque e promete resposta",
-"l": "https://www1.folha.uol.com.br/mundo/2026/12/embaixador-de-cuba-no-brasil-chama-eua-de-valentao-do-bairro-apos-ataque-e-promete-resposta.shtml"
-},
-{
-"f": "UOL",
-"t": "?Hoje é Cuba; quem pode ser amanhã??, questiona embaixador no Brasil após ataque dos EUA",
-"l": "https://mais.uol.com.br/v/17435651"
-},
-{
-"f": "UOL",
-"t": "Quem será o próximo?, diz embaixador de Cuba no Brasil após ataque dos EUA",
-"l": "https://mais.uol.com.br/v/17435652"
-},
-{
-"f": "CNN Brasil",
-"t": "Embaixador de Cuba no Brasil diz que ataque dos EUA foi uma \"tentativa de assassinato de uma nação\"",
-"l": "https://www.cnnbrasil.com.br/politica/embaixador-de-cuba-no-brasil-diz-que-ataque-dos-eua-foi-uma-tentativa-de-assassinato-de-uma-nacao/"
-},
-{
-"f": "UOL",
-"t": "\"Agressão ilegal, injustificada e inaceitável\", diz representante de Cuba sobre ataque dos EUA",
-"l": "https://mais.uol.com.br/v/17435801"
-}
-]
 }
 ]
 }
