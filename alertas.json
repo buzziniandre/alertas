@@ -1,6 +1,28 @@
 {
-"atualizado": "30/12 15:23",
+"atualizado": "30/12 15:33",
 "alertas": [
+{
+"id": 2166,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Putin conversa com Trump sobre possível acordo entre Estados Unidos e Cuba",
+"link": "https://www.metropoles.com/mundo/putin-conversa-com-trump-sobre-possivel-acordo-entre-estados-unidos-e-cuba",
+"sub": "Putin conversa com Trump sobre possível acordo em Cuba, afetando o prêmio de risco geopolítico.",
+"hora": "30/12 15:32",
+"p": 1798655579,
+"outros": []
+},
+{
+"id": 2165,
+"nota": 8,
+"fonte": "CBN",
+"titulo": "Lula define 41 ministros do mandato, mas ainda vai anunciar últimos nomes; PT deve controlar mais da metade",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/30/lula-define-os-41-ministros-do-proximo-mandato-mas-ainda-vai-anunciar-ultimos-nomes.ghtml",
+"sub": "Apesar de ter anunciado formalmente 20 ministros do próximo mandato, o presidente Lula já definiu todos os 41 nomes do primeiro escalão da Esplanada dos Ministérios e a expectativa é que ele faça novos anúncios durante uma live marcada para esta quarta-feira, ás 18h. O PT, partido do presidente, dev",
+"hora": "30/12 15:23",
+"p": 1798655029,
+"outros": []
+},
 {
 "id": 2164,
 "nota": 7,
