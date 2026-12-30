@@ -1,6 +1,17 @@
 {
-"atualizado": "29/12 20:46",
+"atualizado": "29/12 21:29",
 "alertas": [
+{
+"id": 2117,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula escolhe general Francisco Montenegro como comandante do Exército",
+"link": "https://www.cnnbrasil.com.br/blogs/daniel-rittner/politica/lula-escolhe-general-francisco-montenegro-como-comandante-do-exercito/",
+"sub": "Nomeação de novo comandante do Exército é sinal relevante para a estabilidade institucional e política do governo.",
+"hora": "29/12 21:28",
+"p": 1798590529,
+"outros": []
+},
 {
 "id": 2116,
 "nota": 7,
@@ -10,7 +21,58 @@
 "sub": "O presidente do Brasil, Luiz Inácio Lula da Silva, discursa durante a terceira sessão plenária e almoço de trabalho da Cúpula de Líderes do G20 no resort Trump National Doral Miami em Doral, Flórida, em 15 de dezembro de 2026 Mandel NGAN / POOL / AFP O presidente Luiz Inácio Lula da Silva (PT) telef",
 "hora": "29/12 20:42",
 "p": 1798587769,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Lula liga para presidente de Cuba, critica Conselho de Segurança da ONU e condena ataque dos EUA",
+"l": "https://oglobo.globo.com/mundo/noticia/2026/12/29/lula-liga-para-presidente-de-cuba.ghtml"
+},
+{
+"f": "SBT News",
+"t": "Lula liga para presidente de Cuba e condena ataque dos EUA",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-liga-para-presidente-de-cuba-e-condena-ataque-dos-eua"
+},
+{
+"f": "Metrópoles",
+"t": "Lula fala com presidente de Cuba e presta solidariedade após ataque dos EUA",
+"l": "https://www.metropoles.com/brasil/lula-fala-com-presidente-de-cuba-e-presta-solidariedade-apos-ataque-dos-eua"
+},
+{
+"f": "CNN Brasil",
+"t": "Lula telefona para o presidente de Cuba e defende \"zona de paz e cooperação\" na região e na América Latina",
+"l": "https://www.cnnbrasil.com.br/politica/lula-telefona-para-o-presidente-de-cuba-e-defende-zona-de-paz-e-cooperacao-na-regiao-e-na-america-latina/"
+},
+{
+"f": "Veja",
+"t": "O que Lula falou para o presidente de Cuba em telefonema após o ataque dos EUA",
+"l": "https://veja.abril.com.br/mundo/o-que-lula-falou-para-o-presidente-de-cuba-em-telefonema-apos-o-ataque-dos-eua/"
+},
+{
+"f": "Valor",
+"t": "Em telefonema a presidente cubano, Lula critica ‘omissão’ da ONU e uso da força 'contra soberania de países'",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/29/em-telefonema-a-presidente-cubano-lula-critica-omisso-da-onu-e-uso-da-fora-contra-soberania-de-pases.ghtml"
+},
+{
+"f": "UOL",
+"t": "Lula telefona ao presidente de Cuba para expressar solidariedade após ataque dos EUA",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/lula-telefona-ao-presidente-de-cuba-para-expressar-solidariedade-apos-ataque-dos-eua.htm"
+},
+{
+"f": "UOL",
+"t": "Lula diz que telefonou para Díaz-Canel a fim de expressar solidariedade após ataque dos EUA",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/lula-diz-que-telefonou-para-diaz-canel-a-fim-de-expressar-solidariedade-apos-ataque-dos-eua.htm"
+},
+{
+"f": "UOL",
+"t": "Lula liga para Díaz-Canel após reunião do Conselho de Segurança da ONU",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/lula-liga-para-diaz-canel-apos-reuniao-do-conselho-de-seguranca-da-onu.ghtm"
+},
+{
+"f": "Folha",
+"t": "Lula presta solidariedade a líder de Cuba e cita outras intervenções dos EUA em telefonema",
+"l": "https://www1.folha.uol.com.br/mundo/2026/12/lula-presta-solidariedade-a-lider-de-cuba-e-cita-outras-intervencoes-dos-eua-em-telefonema.shtml"
+}
+]
 },
 {
 "id": 2115,
@@ -369,7 +431,13 @@
 "sub": "A gestão do prefeito Ricardo Nunes ( MDB ) autorizou o empenho de R$ 1,4 bilhão em favor do Consórcio Transvida, responsável pela operação de linhas de ônibus e trólebus na região central da capital paulista, para a implantação do bonde de São Paulo , sistema de transporte elétrico que circulará pel",
 "hora": "29/12 16:31",
 "p": 1798572660,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Nunes aprova R$ 1,4 bilhão a consórcio que irá operar bonde no Centro de SP",
+"l": "https://www.metropoles.com/sao-paulo/nunes-aprova-r-1-bilhao-a-consorcio-que-ira-operar-bonde-no-centro-de-sp"
+}
+]
 },
 {
 "id": 2097,
@@ -464,7 +532,13 @@
 "sub": "Tesouro prevê déficit de até 0,5% do PIB em 2026, sinalizando cumprimento da meta fiscal.",
 "hora": "29/12 15:59",
 "p": 1798570752,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Tesouro estima em 0,5% do PIB o deficit do governo Lula em 2026",
+"l": "https://www.poder360.com.br/poder-governo/tesouro-estima-em-05-do-pib-o-deficit-do-governo-lula-em-2026/"
+}
+]
 },
 {
 "id": 2095,
@@ -547,7 +621,13 @@
 "sub": "O presidente Luiz Inácio Lula da Silva definiu o advogado e coordenador do Grupo Prerrogativas, Marco Aurélio de Carvalho (PT), para assumir o Ministério da Justiça. O nome de Carvalho para a pasta foi defendido pelo PT e por dirigentes da Ordem dos Advogados do Brasil (OAB). O advogado tem entre su",
 "hora": "29/12 15:44",
 "p": 1798569859,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Marco Aurélio terá na Justiça a missão mais espinhosa de Lula 4",
+"l": "https://www.metropoles.com/colunas/matheus-leitao/marco-aurelio-tera-na-justica-a-missao-mais-espinhosa-de-lula-4"
+}
+]
 },
 {
 "id": 2089,
