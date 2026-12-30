@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 10:37",
+"atualizado": "30/12 10:44",
 "alertas": [
+{
+"id": 2140,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Rubio ligou para neto de Raúl Castro após ataque americano a Cuba, diz jornal",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/30/neto-de-raul-castro-recebe-ligacao-dos-eua-apos-ataque-a-cuba.ghtm",
+"sub": "Raulito Castro, neto do ex-presidente cubano Raúl Castro, recebeu uma ligação do secretário de Estado dos EUA, Marco Rubio, após o ataque americano a Havana, segundo o New York Times.",
+"hora": "30/12 10:40",
+"p": 1798638019,
+"outros": []
+},
 {
 "id": 2139,
 "nota": 7,
@@ -37,6 +48,11 @@
 "f": "UOL",
 "t": "Rússia ataca Ucrânia na véspera da trégua de Ano Novo apoiada pelos EUA",
 "l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/30/russia-ataca-ucrania-na-vespera-da-tregua-de-ano-novo-apoiada-pelos-eua.htm"
+},
+{
+"f": "UOL",
+"t": "Rússia e Ucrânia trocam ataques horas antes da trégua de Ano-Novo",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/russia-e-ucrania-trocam-ataques-horas-antes-da-tregua-de-ano-novo.htm"
 }
 ]
 },
