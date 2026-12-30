@@ -1,6 +1,23 @@
 {
-"atualizado": "30/12 19:20",
+"atualizado": "30/12 19:22",
 "alertas": [
+{
+"id": 2191,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Lula oficializa lista final de ministros do novo governo; veja os nomes",
+"link": "https://valor.globo.com/politica/noticia/2026/12/30/lula-oficializa-lista-final-de-ministros-do-novo-governo-veja-os-nomes.ghtml",
+"sub": "O Palácio do Planalto divulgou nesta quarta-feira (30) a lista final dos ministros que integrarão o próximo governo do presidente Luiz Inácio Lula da Silva. O documento foi tornado público durante a live semanal de Lula com o deputado federal André Janones (Rede-MG). Além dos nomes que já haviam sid",
+"hora": "30/12 19:14",
+"p": 1798668886,
+"outros": [
+{
+"f": "O Globo",
+"t": "Lula anuncia todos os ministros do seu quarto mandato; veja a lista",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/lula-anuncia-todos-os-ministros-do-seu-quarto-mandato-veja-a-lista.ghtml"
+}
+]
+},
 {
 "id": 2190,
 "nota": 7,
@@ -139,11 +156,6 @@
 "f": "CNN Brasil",
 "t": "Lula confirma Fonteles na Educação, Freixo nos Direitos Humanos e João Campos na Ciência; veja todos os nomes",
 "l": "https://www.cnnbrasil.com.br/politica/lula-confirma-fonteles-na-educacao-freixo-nos-direitos-humanos-e-joao-campos-na-ciencia-veja-todos-os-nomes/"
-},
-{
-"f": "O Globo",
-"t": "Lula anuncia Ministério recorde com 41 pastas; veja a lista completa",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/lula-anuncia-todos-os-ministros-do-seu-quarto-mandato-veja-a-lista.ghtml"
 }
 ]
 },
