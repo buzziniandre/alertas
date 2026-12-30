@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 15:02",
+"atualizado": "30/12 15:06",
 "alertas": [
 {
 "id": 2164,
@@ -11,11 +11,6 @@
 "hora": "30/12 14:53",
 "p": 1798653231,
 "outros": [
-{
-"f": "UOL",
-"t": "Dívida pública federal cresce 1,82% em novembro, diz Tesouro",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/30/divida-publica-federal-cresce-182-em-novembro-diz-tesouro.htm"
-},
 {
 "f": "UOL",
 "t": "Dívida federal sobe R$ 1,04 tri no ano e juros respondem por 95% da alta",
@@ -30,6 +25,21 @@
 "f": "Metrópoles",
 "t": "Dívida pública federal sobe 1,82% e atinge R$ 9,67 trilhões em novembro",
 "l": "https://www.metropoles.com/brasil/divida-publica-federal-atingiu-r-967-trilhoes-em-novembro-de-2026"
+},
+{
+"f": "Valor",
+"t": "Dívida Pública Federal alcança R$ 9,674 trilhões em novembro, alta de 1,82% em relação a outubro",
+"l": "https://valor.globo.com/financas/noticia/2026/12/30/divida-publica-federal-alcanca-r-9674-trilhoes-em-novembro-alta-de-182percent-em-relacao-a-outubro.ghtml"
+},
+{
+"f": "Veja",
+"t": "Dívida pública federal cresce 14% em um ano e chega a R$ 9,6 trilhões em novembro",
+"l": "https://veja.abril.com.br/economia/divida-publica-federal-cresce-14-em-um-ano-e-chega-a-r-96-trilhoes-em-novembro/"
+},
+{
+"f": "UOL",
+"t": "Dívida pública federal cresce 1,82% em novembro com emissão líquida de títulos e gasto com juros",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/30/divida-publica-federal-cresce-182-em-novembro-diz-tesouro.htm"
 }
 ]
 },
@@ -164,7 +174,13 @@
 "sub": "O senador e futuro ministro da Casa Civil, Camilo Santana (PT-CE), anunciou nesta quarta-feira (30) a advogada Fernanda Pacobahyba para comandar a Secretaria Especial de Análise Governamental e o administrador público Maurício Muniz Barretto de Carvalho para a Secretaria Especial do Programa de Acel",
 "hora": "30/12 13:08",
 "p": 1798646919,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Camilo Santana anuncia mais 2 nomes para a Casa Civil",
+"l": "https://www.poder360.com.br/poder-governo/camilo-santana-anuncia-mais-2-nomes-para-a-casa-civil/"
+}
+]
 },
 {
 "id": 2150,
@@ -3697,45 +3713,6 @@
 "f": "UOL",
 "t": "Ataque dos EUA contra Cuba levanta questões sobre resposta de Havana e riscos regionais",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/ataque-dos-eua-contra-cuba-levanta-questoes-sobre-resposta-de-havana-e-riscos-regionais.htm"
-}
-]
-},
-{
-"id": 1973,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Inadimplência para pessoas físicas no crédito rural sobe e bate recorde",
-"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/28/bc-inadimplencia-para-pfs-no-credito-rural-sobe-a-novo-recorde-da-serie.htm",
-"sub": "Manchete atualizada (antes: “BC: inadimplência para PFs no crédito rural sobe a novo recorde da série”). A inadimplência do crédito rural para pessoas físicas com recursos direcionados subiu para 10,0% em novembro, ante 9,6% em outubro.",
-"hora": "28/12 15:06",
-"p": 1798481174,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Inadimplência rural dispara ao maior nível da história e chega a 10% em novembro",
-"l": "https://www.cnnbrasil.com.br/agro/inadimplencia-rural-dispara-ao-maior-nivel-da-historia-e-chega-a-10-em-novembro/"
-},
-{
-"f": "O Globo",
-"t": "Consumidores lutam para equilibrar orçamento em meio à inadimplência recorde",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/29/consumidores-lutam-para-equilibrar-orcamento-em-meio-a-inadimplencia-recorde.ghtml"
-}
-]
-},
-{
-"id": 1972,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Cuba pede reunião urgente na ONU depois de ataque dos EUA",
-"link": "https://www.poder360.com.br/poder-internacional/cuba-pede-reuniao-urgente-na-onu-depois-de-ataque-dos-eua/",
-"sub": "Chanceler quer reunir Conselho de Segurança e Assembleia Geral; Havana rompeu relações diplomáticas com Washington",
-"hora": "28/12 15:02",
-"p": 1798480920,
-"outros": [
-{
-"f": "UOL",
-"t": "China e Rússia pedem reunião de emergência sobre Cuba no Conselho de Segurança da ONU",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/china-e-russia-pedem-reuniao-de-emergencia-sobre-cuba-no-conselho-de-seguranca-da-onu.htm"
 }
 ]
 }
