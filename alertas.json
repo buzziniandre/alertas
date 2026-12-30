@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 14:00",
+"atualizado": "30/12 14:02",
 "alertas": [
 {
 "id": 2157,
@@ -3793,43 +3793,6 @@
 "hora": "28/12 14:02",
 "p": 1798477333,
 "outros": []
-},
-{
-"id": 1961,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Motta condena ataques dos EUA a Cuba e diz que América Latina e Caribe devem permanecer uma ‘zona de paz’",
-"link": "https://oglobo.globo.com/mundo/noticia/2026/12/28/motta-condena-ataques-dos-eua-a-cuba-e-diz-que-america-latina-e-caribe-devem-permanecer-uma-zona-de-paz.ghtml",
-"sub": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), condenou nesta segunda-feira os ataques militares dos Estados Unidos a Cuba e defendeu que as divergências na América Latina e no Caribe sejam resolvidas pelo diálogo. Em nota, o presidente da Câmara afirmou que os ataques são “inju",
-"hora": "28/12 13:53",
-"p": 1798476833,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Hugo Motta diz que ataques dos EUA a Cuba são \"injustificados e condenáveis\"",
-"l": "https://www.cnnbrasil.com.br/politica/hugo-motta-diz-que-ataques-dos-eua-a-cuba-sao-injustificados-e-condenaveis/"
-},
-{
-"f": "Metrópoles",
-"t": "Motta critica ataques dos EUA contra Cuba: \"Condenáveis e injustificáveis\"",
-"l": "https://www.metropoles.com/brasil/motta-critica-ataques-dos-eua-contra-cuba-condenaveis-e-injustificaveis"
-},
-{
-"f": "Folha",
-"t": "Presidente da Câmara condena ataque dos EUA a Cuba",
-"l": "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/presidente-da-camara-condena-ataque-dos-eua-a-cuba.shtml"
-},
-{
-"f": "SBT News",
-"t": "Hugo Motta diz que ataque dos EUA a Cuba é injustificado",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/hugo-motta-diz-que-ataque-dos-eua-a-cuba-e-injustificado"
-},
-{
-"f": "Valor",
-"t": "Ataque dos EUA a Cuba é injustificado e condenável, afirma Hugo Motta",
-"l": "https://valor.globo.com/politica/noticia/2026/12/28/ataque-dos-eua-a-cuba-injustificado-e-condenvel-afirma-hugo-motta.ghtml"
-}
-]
 }
 ]
 }
