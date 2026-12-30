@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 14:07",
+"atualizado": "30/12 14:10",
 "alertas": [
 {
 "id": 2157,
@@ -110,7 +110,13 @@
 "sub": "presidente dos EUA, Donald Trump, enviará um representante especial de seu governo para a posse do presidente Luiz Inácio Lula da Silva, no dia 5 de janeiro, em Brasília. O novo embaixador americano...",
 "hora": "30/12 12:41",
 "p": 1798645286,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Trump envia representante especial e novo embaixador dos EUA no Brasil para a posse de Lula",
+"l": "https://mais.uol.com.br/v/17435952"
+}
+]
 },
 {
 "id": 2146,
@@ -3765,17 +3771,6 @@
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/28/trump-admite-falta-de-sinal-de-ataque-de-cuba-mas-defende-ofensiva.ghtm"
 }
 ]
-},
-{
-"id": 1963,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Senador brasileiro recorrerá a congressistas dos EUA após ataque militar a Cuba",
-"link": "https://valor.globo.com/politica/noticia/2026/12/28/senador-brasileiro-recorrer-a-congressistas-dos-eua-aps-ataque-militar-a-cuba.ghtml",
-"sub": "O presidente da Comissão de Relações Exteriores do Senado, Nelsinho Trad (PSD-MS), afirmou nesta segunda-feira (28) que deve recorrer a parlamentares americanos para discutir os efeitos geopolíticos na América Latina depois do ataque militar dos Estados Unidos a Cuba. Trad disse que é preciso saber",
-"hora": "28/12 14:02",
-"p": 1798477333,
-"outros": []
 }
 ]
 }
