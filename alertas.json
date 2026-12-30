@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 11:14",
+"atualizado": "30/12 11:36",
 "alertas": [
+{
+"id": 2144,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Associações do agronegócio apoiam uso da Lei de Reciprocidade contra UE",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/associacoes-do-agronegocio-apoiam-uso-da-lei-de-reciprocidade-contra-ue",
+"sub": "Governo brasileiro iniciou processo para adoção de contramedidas provisórias; bloco europeu mantém restrições a exportações de carnes de aves e mel",
+"hora": "30/12 11:32",
+"p": 1798641162,
+"outros": []
+},
 {
 "id": 2143,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "Comércio e serviços foram os únicos grandes setores com saldo positivo; no acumulado do ano, país soma 1,25 milhão de novos postos",
 "hora": "30/12 11:02",
 "p": 1798639330,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Brasil perde 12,7 mil empregos formais no pior novembro desde 2020",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/30/brasil-fecha-127-mil-vagas-de-trabalha-em-novembro-aponta-caged.htm"
+}
+]
 },
 {
 "id": 2142,
@@ -86,6 +103,11 @@
 "f": "UOL",
 "t": "Rússia e Ucrânia trocam ataques horas antes da trégua de Ano-Novo",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/russia-e-ucrania-trocam-ataques-horas-antes-da-tregua-de-ano-novo.htm"
+},
+{
+"f": "Valor",
+"t": "Rússia faz grande ataque à Ucrânia um dia antes da trégua de Ano Novo",
+"l": "https://valor.globo.com/mundo/noticia/2026/12/30/rssia-faz-grande-ataque-ucrnia-um-dia-antes-da-trgua-de-ano-novo.ghtml"
 }
 ]
 },
@@ -412,6 +434,11 @@
 "f": "Veja",
 "t": "Trump fala em ‘conversas extremamente boas’ com Cuba, que mantém silêncio sobre diálogo",
 "l": "https://veja.abril.com.br/mundo/trump-fala-em-conversas-extremamente-boas-com-cuba-que-mantem-silencio-sobre-dialogo/"
+},
+{
+"f": "Metrópoles",
+"t": "Trump diz que Rubio mantém \"conversas produtivas\" com autoridades de Cuba",
+"l": "https://www.metropoles.com/mundo/trump-diz-que-rubio-mantem-conversas-produtivas-com-autoridades-de-cuba"
 }
 ]
 },
