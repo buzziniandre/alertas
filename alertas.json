@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 15:06",
+"atualizado": "30/12 15:09",
 "alertas": [
 {
 "id": 2164,
@@ -3698,23 +3698,6 @@
 "hora": "28/12 15:09",
 "p": 1798481393,
 "outros": []
-},
-{
-"id": 1974,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Lula teme que escalada do conflito entre Cuba e EUA contamine a América Latina",
-"link": "https://www.cnnbrasil.com.br/politica/lula-teme-que-escalada-do-conflito-entre-cuba-e-eua-contamine-a-america-latina/",
-"sub": "Avaliação de Lula sobre contaminação da América Latina pela crise com EUA e Cuba afeta prêmio de risco e câmbio.",
-"hora": "28/12 15:08",
-"p": 1798481319,
-"outros": [
-{
-"f": "UOL",
-"t": "Ataque dos EUA contra Cuba levanta questões sobre resposta de Havana e riscos regionais",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/ataque-dos-eua-contra-cuba-levanta-questoes-sobre-resposta-de-havana-e-riscos-regionais.htm"
-}
-]
 }
 ]
 }
