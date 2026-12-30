@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 12:36",
+"atualizado": "30/12 12:43",
 "alertas": [
+{
+"id": 2148,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Marinho critica fim da taxa das blusinhas e pede reavaliação do governo",
+"link": "https://sbtnews.sbt.com.br/noticia/politica/marinho-critica-fim-da-taxa-das-blusinhas-e-pede-reavaliacao-do-governo",
+"sub": "Ministro do Trabalho discorda da derrubada o fim do imposto de compras internacionais US$ 50 e disse que medida contribuiu para o corte de postos no mercado",
+"hora": "30/12 12:41",
+"p": 1798645314,
+"outros": []
+},
 {
 "id": 2147,
 "nota": 8,
@@ -90,6 +101,11 @@
 "f": "Valor",
 "t": "Fim da escala 6x1 tem 'zero' relação com fechamento de vagas de trabalho em novembro, diz Marinho",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/30/fim-da-escala-6x1-tem-zero-relao-com-fechamento-de-vagas-de-trabalho-em-novembro-diz-marinho.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Brasil fecha 12,7 mil vagas em novembro, pior resultado do mês desde 2020",
+"l": "https://www.metropoles.com/brasil/brasil-fecha-127-mil-vagas-em-novembro-pior-resultado-do-mes-desde-2020"
 }
 ]
 },
@@ -146,7 +162,13 @@
 "sub": "A dívida bruta do Brasil avançou para 83,6% do PIB (Produto Interno Bruto) em novembro, uma alta de 0,3 ponto percentual em relação ao mês anterior sob pressão dos gastos do governo com juros, conforme dados do Banco Central divulgados nesta quarta-feira. Leia mais (12/30/2026 - 10h21)",
 "hora": "30/12 10:21",
 "p": 1798636860,
-"outros": []
+"outros": [
+{
+"f": "CBN",
+"t": "Dívida bruta do Brasil chega a 83,6% do PIB, maior patamar em quase seis anos",
+"l": "https://cbn.globo.com/economia/noticia/2026/12/30/divida-publica-brasileira-chega-a-836percent-do-pib-maior-patamar-em-quase-seis-anos.ghtml"
+}
+]
 },
 {
 "id": 2137,
