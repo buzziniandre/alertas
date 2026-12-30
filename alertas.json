@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 16:26",
+"atualizado": "30/12 16:33",
 "alertas": [
 {
 "id": 2168,
@@ -421,7 +421,13 @@
 "sub": "Marina Silva resiste a assumir Autoridade Climática, mantendo indefinição em pasta ambiental do governo.",
 "hora": "30/12 10:30",
 "p": 1798637416,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Saída de Marina Silva marcaria vitória do desenvolvimentismo petista",
+"l": "https://noticias.uol.com.br/colunas/joao-paulo-charleaux/2026/12/30/saida-de-marina-silva-marcaria-vitoria-do-desenvolvimentismo-petista.htm"
+}
+]
 },
 {
 "id": 2138,
@@ -3433,28 +3439,6 @@
 "sub": "O governo do presidente Luiz Inácio Lula da Silva (PT) pretende apoiar formalmente um pedido feito por Cuba para que os ataques contra a ilha realizados pelos Estados Unidos sejam discutidos numa reunião de emergência do Conselho de Segurança da ONU . Leia mais (12/28/2026 - 16h39)",
 "hora": "28/12 16:39",
 "p": 1798486740,
-"outros": []
-},
-{
-"id": 1987,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Kassab define quem comandará secretaria do Minha Casa, Minha Vida",
-"link": "https://www.metropoles.com/colunas/gustavo-zucchi/kassab-define-quem-comandara-secretaria-do-minha-casa-minha-vida",
-"sub": "Novo ministro das Cidades do governo Lula, Gilberto Kassab convidou Marcos Penido para ocupar a Secretaria de Habitação da pasta",
-"hora": "28/12 16:32",
-"p": 1798486347,
-"outros": []
-},
-{
-"id": 1986,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Trabuco é garantia contra medidas heterodoxas, diz Campos Neto",
-"link": "https://veja.abril.com.br/economia/trabuco-e-garantia-contra-medidas-heterodoxas-diz-campos-neto/",
-"sub": "Ex-presidente do Banco Central afirma que a credibilidade da nova equipe econômica de Lula pode ajudar a reduzir os juros de longo prazo",
-"hora": "28/12 16:30",
-"p": 1798486242,
 "outros": []
 },
 {
