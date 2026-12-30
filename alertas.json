@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 05:10",
+"atualizado": "30/12 05:49",
 "alertas": [
+{
+"id": 2126,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Cúpula do PT tentou até a última hora barrar Pomini em Portos e Aeroportos; saiba o motivo",
+"link": "https://www.estadao.com.br/politica/coluna-do-estadao/cupula-do-pt-tentou-ate-a-ultima-hora-barrar-pomini-em-portos-e-aeroportos-saiba-o-motivo/",
+"sub": "Bastidor da cúpula do PT tentando barrar nome em ministério, revelando atritos na montagem da Esplanada.",
+"hora": "30/12 05:30",
+"p": 1798619400,
+"outros": []
+},
 {
 "id": 2125,
 "nota": 7,
@@ -43,7 +54,13 @@
 "sub": "",
 "hora": "30/12 04:06",
 "p": 1798614383,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "A menos de uma semana da posse, Lula ainda não anunciou 21 ministros",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/lula-definicao-ministerios.ghtm"
+}
+]
 },
 {
 "id": 2122,
