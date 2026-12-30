@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 18:54",
+"atualizado": "30/12 18:56",
 "alertas": [
 {
 "id": 2181,
@@ -7,9 +7,20 @@
 "fonte": "Metrópoles",
 "titulo": "Embraer diz que tarifa de 10% pode afetar passageiros dos Estados Unidos",
 "link": "https://www.metropoles.com/mundo/embraer-diz-que-tarifa-de-10-pode-afetar-passageiros-dos-estados-unidos",
-"sub": "Embraer avalia impacto de possível tarifa americana de 10% sobre passageiros e mercado.",
-"hora": "30/12 18:54",
-"p": 1798667650,
+"sub": "Embraer enviou manifestação ao órgão representante comercial dos EUA, que avalia aplicação de tarifa de 10% sobre aeronaves do Brasil",
+"hora": "30/12 18:51",
+"p": 1798667516,
+"outros": []
+},
+{
+"id": 2182,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Brasil refuta tarifas sobre aviões e açúcar e cobra negociações do governo Trump",
+"link": "https://valor.globo.com/brasil/noticia/2026/12/30/brasil-refuta-tarifas-sobre-avioes-e-acucar-e-cobra-negociacoes-do-governo-trump.ghtml",
+"sub": "AP - Alex Brandon O Brasil refutou os argumentos apresentados pelos Estados Unidos em novembro para impor novas tarifas ao país. Além disso, o governo de Luiz Inácio Lula da Silva (PT) cobrou da administração Donald Trump o prosseguimento das negociações iniciadas em julho e alertou que aumentos tar",
+"hora": "30/12 18:48",
+"p": 1798667294,
 "outros": []
 },
 {
