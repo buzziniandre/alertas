@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 19:57",
+"atualizado": "30/12 19:59",
 "alertas": [
+{
+"id": 2199,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula deixa Podemos sem ministério e Planalto diz que partido terá \"espaços importantes de gestão\"",
+"link": "https://www.cnnbrasil.com.br/politica/lula-deixa-podemos-sem-ministerio-e-planalto-diz-que-partido-tera-espacos-importantes-de-gestao/",
+"sub": "Lula deixa o Podemos sem ministerios na Esplanada, mas governo promete espacos de gestao.",
+"hora": "30/12 19:59",
+"p": 1798671568,
+"outros": []
+},
 {
 "id": 2198,
 "nota": 7,
@@ -282,11 +293,6 @@
 "l": "https://valor.globo.com/politica/noticia/2026/12/30/ex-presidente-da-funai-e-1-advogada-indgena-saiba-quem-a-nova-ministra-dos-povos-indgenas.ghtml"
 },
 {
-"f": "SBT News",
-"t": "Lula fecha ministérios com apenas 10 mulheres entre 41 nomes",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-fecha-ministerios-com-apenas-10-mulheres-entre-41-nomes"
-},
-{
 "f": "Metrópoles",
 "t": "Lula anuncia 10 mulheres como ministras, menos de um quarto da Esplanada",
 "l": "https://www.metropoles.com/brasil/menos-de-um-quarto-da-esplanada-lula-anuncia-10-mulheres-como-ministras"
@@ -375,7 +381,13 @@
 "sub": "AP - Alex Brandon O Brasil refutou os argumentos apresentados pelos Estados Unidos em novembro para impor novas tarifas ao país. Além disso, o governo de Luiz Inácio Lula da Silva (PT) cobrou da administração Donald Trump o prosseguimento das negociações iniciadas em julho e alertou que aumentos tar",
 "hora": "30/12 18:48",
 "p": 1798667294,
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "Lula terá apenas 10 mulheres entre os 41 ministros",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-fecha-ministerios-com-apenas-10-mulheres-entre-41-nomes"
+}
+]
 },
 {
 "id": 2180,
@@ -899,6 +911,11 @@
 "f": "Poder360",
 "t": "Trump enviará representante especial à posse de Lula",
 "l": "https://www.poder360.com.br/poder-internacional/trump-enviara-representante-especial-a-posse-de-lula/"
+},
+{
+"f": "G1",
+"t": "Janja diz que 170 delegações estrangeiras confirmaram presença na posse de Lula",
+"l": "https://g1.globo.com/politica/noticia/2026/12/30/janja-diz-que-170-delegacoes-estrangeiras-confirmaram-presenca-na-posse-de-lula.ghtml"
 }
 ]
 },
