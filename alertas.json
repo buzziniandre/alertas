@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 14:41",
+"atualizado": "30/12 14:55",
 "alertas": [
+{
+"id": 2164,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Dívida pública federal sobe R$ 1 trilhão em 11 meses",
+"link": "https://www.poder360.com.br/poder-economia/divida-publica-federal-sobe-r-1-trilhao-em-11-meses/",
+"sub": "Estoque chega a R$ 9,674 trilhões em novembro, alta de 12,03% no ano; juros respondem por 95% do aumento",
+"hora": "30/12 14:53",
+"p": 1798653231,
+"outros": []
+},
 {
 "id": 2163,
 "nota": 8,
