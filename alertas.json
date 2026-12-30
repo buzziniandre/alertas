@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 11:40",
+"atualizado": "30/12 11:50",
 "alertas": [
 {
 "id": 2144,
@@ -26,6 +26,16 @@
 "f": "UOL",
 "t": "Brasil perde 12,7 mil empregos formais no pior novembro desde 2020",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/30/brasil-fecha-127-mil-vagas-de-trabalha-em-novembro-aponta-caged.htm"
+},
+{
+"f": "O Globo",
+"t": "Ministro do Trabalho atribui parte do corte de vagas à fim da taxa das blusinhas e critica decisão do governo",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/30/ministro-do-trabalho-atribui-parte-do-corte-de-vagas-a-fim-da-taxa-das-blusinhas-e-critica-decisao-do-governo.ghtml"
+},
+{
+"f": "CBN",
+"t": "Brasil registra queda de mais de 12 mil empregos formais em novembro, indicam dados do Ministério do Trabalho",
+"l": "https://cbn.globo.com/economia/noticia/2026/12/30/brasil-registra-queda-de-mais-de-12-mil-empregos-formais-em-novembro-indicam-dados-do-ministerio-do-trabalho.ghtml"
 }
 ]
 },
@@ -439,6 +449,11 @@
 "f": "Metrópoles",
 "t": "Trump diz que Rubio mantém \"conversas produtivas\" com autoridades de Cuba",
 "l": "https://www.metropoles.com/mundo/trump-diz-que-rubio-mantem-conversas-produtivas-com-autoridades-de-cuba"
+},
+{
+"f": "UOL",
+"t": "Trump diz que EUA mantêm 'conversas extremamente boas' com Cuba após ataque a Havana; vídeo",
+"l": "https://mais.uol.com.br/v/17435905"
 }
 ]
 },
@@ -4241,23 +4256,6 @@
 "f": "UOL",
 "t": "Virão outras ações dos EUA em relação ao governo cubano, diz ex-embaixador",
 "l": "https://mais.uol.com.br/v/17435525"
-}
-]
-},
-{
-"id": 1938,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Ataque de Trump a Cuba foi 'ato covarde', dizem fontes do Itamaraty",
-"link": "https://noticias.uol.com.br/colunas/daniela-lima/2026/12/28/ataque-de-trump-a-cuba-foi-ato-covarde-dizem-fontes-do-itamaraty.htm",
-"sub": "Diplomatas brasileiros classificaram o ataque do presidente Donald Trump, dos Estados Unidos, a instalações cubanas como um \"ato de covardia\".",
-"hora": "28/12 11:45",
-"p": 1798469157,
-"outros": [
-{
-"f": "Folha",
-"t": "Cuba deveria responder a ataque com abertura democrática, diz jornalista perseguida pelo regime",
-"l": "https://www1.folha.uol.com.br/mundo/2026/12/cuba-deveria-responder-a-ataque-com-abertura-democratica-diz-jornalista-perseguida-pelo-regime.shtml"
 }
 ]
 }
