@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 19:08",
+"atualizado": "30/12 19:10",
 "alertas": [
+{
+"id": 2186,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Lula anuncia deputado Paulo Pimenta como futuro ministro da Previdência Social",
+"link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-deputado-paulo-pimenta-como-futuro-ministro-da-previdencia-social.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva (PT) anunciou o deputado federal Paulo Pimenta (PT-RS) como o futuro ministro da Previdência Social. O parlamentar vai substituir na função o atual titular da pasta, Wolney Queiroz (PDT). A troca ocorre no momento em que o presidente reorganiza a Esplanada dos",
+"hora": "30/12 19:03",
+"p": 1798668238,
+"outros": []
+},
 {
 "id": 2183,
 "nota": 7,
@@ -42,6 +53,73 @@
 "f": "CNN Brasil",
 "t": "Lula confirma Fonteles na Educação, Freixo nos Direitos Humanos e João Campos na Ciência; veja todos os nomes",
 "l": "https://www.cnnbrasil.com.br/politica/lula-confirma-fonteles-na-educacao-freixo-nos-direitos-humanos-e-joao-campos-na-ciencia-veja-todos-os-nomes/"
+}
+]
+},
+{
+"id": 2185,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Próximo a Motta, deputado do MDB 'fura bloqueio' do PT e vai comandar articulação política de Lula",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/30/proximo-a-motta-deputado-do-mdb-fura-bloqueio-do-pt-e-vai-comandar-articulacao-politica-de-lula.ghtml",
+"sub": "Escolhido pelo presidente Luiz Inácio Lula da Silva para o ministério responsável pela articulação política do governo, o deputado federal Isnaldo Bulhões (MDB-AL) vai ocupar um posto que costuma ser reservado a petistas. A nomeação gerou resistências dentro do partido, que esteve à frente do cargo",
+"hora": "30/12 19:01",
+"p": 1798668097,
+"outros": [
+{
+"f": "O Globo",
+"t": "Relator de reformas econômicas do governo, Claudio Cajado é escolhido ministro do Esporte",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/relator-de-reformas-economicas-do-governo-claudio-cajado-e-escolhido-ministro-do-esporte.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Lula confirma deputado do PSD para comandar Agricultura e tenta reduzir resistências com setor",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/lula-confirma-deputado-do-psd-para-comandar-agricultura-e-tenta-reduzir-resistencias-com-setor.ghtml"
+},
+{
+"f": "G1",
+"t": "Lula anuncia governador do Piauí Rafael Fonteles como futuro ministro da Educação",
+"l": "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-governador-do-piaui-rafael-fonteles-como-futuro-ministro-da-educacao.ghtml"
+},
+{
+"f": "SBT News",
+"t": "Lula fecha equipe ministerial do novo governo; veja lista",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-fecha-equipe-ministerial-do-novo-governo-veja-lista"
+},
+{
+"f": "G1",
+"t": "Lula anuncia João Campos como futuro ministro da Ciência e Tecnologia",
+"l": "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-joao-campos-como-futuro-ministro-da-ciencia-e-tecnologia.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Advogado de Lulinha, Marco Aurélio de Carvalho é escolhido por Lula para Ministério da Justiça",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/advogado-de-lulinha-marco-aurelio-de-carvalho-e-escolhido-por-lula-para-ministerio-da-justica.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Governo Lula anuncia Rafael Fonteles para a Educação após governador ganhar protagonismo na campanha presidencial",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/governo-lula-anuncia-rafael-fonteles-para-a-educacao-apos-governador-ganhar-protagonismo-na-campanha-presidencial.ghtml"
+},
+{
+"f": "O Globo",
+"t": "João Campos é escolhido para o Ministério de Ciência e Tecnologia e amplia espaço de Alckmin no governo Lula",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/joao-campos-e-escolhido-para-o-ministerio-de-ciencia-e-tecnologia-e-amplia-espaco-de-alckmin-no-governo-lula.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Lula anuncia todos os ministros do seu quarto mandato; veja a lista",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/lula-anuncia-todos-os-ministros-do-seu-quarto-mandato-veja-a-lista.ghtml"
+},
+{
+"f": "G1",
+"t": "Lula escolhe Jorge Viana como futuro ministro do Meio Ambiente; saiba quem é",
+"l": "https://g1.globo.com/politica/noticia/2026/12/30/lula-escolhe-jorge-viana-como-futuro-ministro-do-meio-ambiente-saiba-quem-e.ghtml"
+},
+{
+"f": "G1",
+"t": "Lula anuncia João Campos, Rafael Fonteles, Jorge Viana, Freixo e futuros ministros; veja lista",
+"l": "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-joao-campos-rafael-fonteles-jorge-viana-freixo-e-mais-16-futuros-ministros-veja-lista.ghtml"
 }
 ]
 },
