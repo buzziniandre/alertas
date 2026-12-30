@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 19:50",
+"atualizado": "30/12 19:52",
 "alertas": [
+{
+"id": 2198,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Novo ministro da Justiça, Marco Aurélio de Carvalho é alvo de resistência no Congresso e STF",
+"link": "https://cbn.globo.com/politica/noticia/2026/12/30/novo-ministro-da-justica-marco-aurelio-de-carvalho-e-alvo-de-resistencia-no-congresso-e-stf.ghtml",
+"sub": "Comentários recentes do advogado Marco Aurélio de Carvalho estão incomodando os presidentes do Senado e Câmara. O presidente Lula confirmou nesta quarta-feira (30) o atual presidente do Grupo Prerrogativa como o novo ministro da Justiça. Lula oficializa os 41 nomes que vão comandar ministérios no pr",
+"hora": "30/12 19:46",
+"p": 1798670790,
+"outros": []
+},
 {
 "id": 2197,
 "nota": 7,
@@ -86,6 +97,11 @@
 "f": "UOL",
 "t": "SAIBA MAIS-Governo divulga lista completa dos ministros no novo mandato de Lula",
 "l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/30/saiba-mais-governo-divulga-lista-completa-dos-ministros-no-novo-mandato-de-lula.htm"
+},
+{
+"f": "Metrópoles",
+"t": "Lula anuncia 10 mulheres como ministras, número inferior ao de 2023",
+"l": "https://www.metropoles.com/brasil/lula-anuncia-10-mulheres-como-ministras"
 }
 ]
 },
@@ -1089,6 +1105,11 @@
 "f": "Folha",
 "t": "Rússia e Ucrânia se acusam de bombardeios mortais antes de trégua de Ano Novo",
 "l": "https://www1.folha.uol.com.br/mundo/2026/12/russia-e-ucrania-se-acusam-de-bombardeios-mortais-antes-de-tregua-de-ano-novo.shtml"
+},
+{
+"f": "UOL",
+"t": "Trégua entre Rússia e Ucrânia começa marcada por ataques",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/tregua-entre-russia-e-ucrania-comeca-marcada-por-ataques.htm"
 }
 ]
 },
