@@ -1,6 +1,23 @@
 {
-"atualizado": "30/12 19:47",
+"atualizado": "30/12 19:50",
 "alertas": [
+{
+"id": 2197,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Lula escanteia Marina e ex-ministra ficará fora do governo, apesar da pressão internacional",
+"link": "https://valor.globo.com/politica/noticia/2026/12/30/lula-escanteia-marina-e-ex-ministra-ficar-fora-do-governo-apesar-da-presso-internacional.ghtml",
+"sub": "O presidente Luiz Inácio Lula da Silva anunciou o ex-senador Jorge Viana (PT) para comandar o Ministério do Meio Ambiente, apesar da pressão de ambientalistas, grupos da sociedade civil e de artistas para que a ex-ministra Marina Silva (Rede) voltasse para a pasta. Lula não conversou com Marina nem",
+"hora": "30/12 19:44",
+"p": 1798670656,
+"outros": [
+{
+"f": "PlatôBR",
+"t": "Lula confirma Fonteles na Educação e fecha Esplanada do próximo mandato",
+"l": "https://platobr.com.br/lula-confirma-fonteles-na-educacao-e-fecha-esplanada-do-proximo-mandato"
+}
+]
+},
 {
 "id": 2196,
 "nota": 8,
