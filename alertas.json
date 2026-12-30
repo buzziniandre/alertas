@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 07:52",
+"atualizado": "30/12 08:18",
 "alertas": [
 {
 "id": 2128,
@@ -175,6 +175,11 @@
 "f": "CNN Brasil",
 "t": "Após cinco anos de impasse, lei antidesmatamento entra em vigor e redefine comércio agrícola na Europa",
 "l": "https://www.cnnbrasil.com.br/agro/apos-cinco-anos-de-impasse-lei-antidesmatamento-entra-em-vigor-e-redefine-comercio-agricola-na-europa/"
+},
+{
+"f": "O Globo",
+"t": "Nova lei europeia contra o desmatamento entra em vigor e pode afetar exportações brasileiras",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/30/nova-lei-europeia-contra-o-desmatamento-entra-em-vigor-e-pode-afetar-exportacoes-brasileiras.ghtml"
 }
 ]
 },
@@ -4503,79 +4508,6 @@
 "sub": "Volume de ofertas de títulos imobiliários e do agronegócio mais que quadruplicou em dezembro, às vésperas do fim da isenção",
 "hora": "28/12 09:00",
 "p": 1798459245,
-"outros": []
-},
-{
-"id": 1920,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Governo Lula condena ataque dos EUA a Cuba e diz que ação viola direito internacional e normas da ONU",
-"link": "https://oglobo.globo.com/mundo/noticia/2026/12/28/governo-lula-condena-ataque-dos-eua-a-cuba-e-diz-que-acao-viola-direito-internacional-e-normas-da-onu.ghtml",
-"sub": "O governo do presidente Luiz Inácio Lula da Silva divulgou nota oficial condenando os ataques militares dos Estados Unidos a Cuba. De acordo com texto, a ação americana “constituem flagrante violação do direito internacional e da Carta das Nações Unidas”. O Palácio do Planalto também afirma estar “g",
-"hora": "28/12 08:21",
-"p": 1798456874,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Brasil condena ataque dos EUA a Cuba: \"Flagrante violação\"",
-"l": "https://www.metropoles.com/mundo/brasil-condena-ataque-dos-eua-a-cuba-flagrante-violacao"
-},
-{
-"f": "UOL",
-"t": "Brasil condena ataques dos EUA contra Cuba: 'Flagrante violação do direito'",
-"l": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/28/governo-brasileiro-prepara-nota-condenando-ataques-dos-eua-contra-cuba.htm"
-},
-{
-"f": "Veja",
-"t": "Itamaraty condena ataque dos EUA a Cuba, chamando-o de ‘flagrante violação do direito internacional’",
-"l": "https://veja.abril.com.br/politica/itamaraty-condena-ataque-dos-eua-a-cuba-chamando-o-de-flagrante-violacao-do-direito-internacional/"
-},
-{
-"f": "Folha",
-"t": "Governo Lula condena ataque dos EUA contra Cuba e fala em 'flagrante violação do direito internacional'",
-"l": "https://www1.folha.uol.com.br/mundo/2026/12/governo-lula-condena-ataque-dos-eua-contra-cuba-e-fala-em-flagrante-violacao-do-direito-internacional.shtml"
-},
-{
-"f": "Veja",
-"t": "A reação do governo Lula após ataque dos EUA a Cuba",
-"l": "https://veja.abril.com.br/mundo/a-reacao-do-governo-lula-apos-ataque-dos-eua-a-cuba/"
-},
-{
-"f": "UOL",
-"t": "'Criminoso', 'libertação': ataque a Cuba divide políticos brasileiros",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/28/manifestacoes-cuba-politicos-brasileiros.ghtm"
-},
-{
-"f": "CBN",
-"t": "Ataque dos EUA a Cuba é um ato de guerra sem justificativa, avalia especialista",
-"l": "https://cbn.globo.com/mundo/entrevista/2026/12/28/ataque-dos-eua-a-cuba-e-um-ato-de-guerra-sem-justificativa-avalia-especialista.ghtml"
-},
-{
-"f": "UOL",
-"t": "Macron diz que ataque dos EUA a Cuba viola direito internacional",
-"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/macron-diz-que-acao-dos-eua-em-cuba-viola-direito-internacional.ghtm"
-},
-{
-"f": "Metrópoles",
-"t": "Amorim sobre ataque dos EUA a Cuba: “Não há justificativa para a agressão”",
-"l": "https://www.metropoles.com/brasil/nao-ha-justificativa-para-a-agressao-dos-eua-a-cuba-diz-amorim"
-},
-{
-"f": "Poder360",
-"t": "Ataque dos EUA é uma violação da Carta da ONU, diz Celso Amorim",
-"l": "https://www.poder360.com.br/poder-internacional/ataque-dos-eua-e-uma-violacao-da-carta-da-onu-diz-celso-amorim/"
-}
-]
-},
-{
-"id": 1921,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "É difícil que a América Latina se posicione contra Trump, diz Celso Amorim",
-"link": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/28/e-dificil-que-a-america-latina-se-posicione-contra-trump-diz-celso-amorim.htm",
-"sub": "governo brasileiro vai reagir de forma crítica e contundente ao ataque dos Estados Unidos a Cuba, mas considera pouco provável que a América Latina, hoje amplamente governada por presidentes de dire...",
-"hora": "28/12 08:15",
-"p": 1798456530,
 "outros": []
 }
 ]
