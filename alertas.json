@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 14:38",
+"atualizado": "30/12 14:41",
 "alertas": [
+{
+"id": 2163,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Grupo Pão de Açúcar fecha acordo de R$ 10,2 bi e terá desconto de 61% em dívida com a União",
+"link": "https://www.cnnbrasil.com.br/economia/money/negocios/grupo-pao-de-acucar-fecha-acordo-de-r-102-bi-e-tera-desconto-de-61-em-divida-com-a-uniao/",
+"sub": "Grupo Pão de Açúcar fecha acordo fiscal bilionário com a União gerando impacto na arrecadação",
+"hora": "30/12 14:40",
+"p": 1798652457,
+"outros": []
+},
 {
 "id": 2161,
 "nota": 7,
@@ -10,6 +21,17 @@
 "sub": "Brasil fecha quase 13 mil vagas formais em novembro, reforçando desaceleração econômica e abrindo espaço para queda de juros.",
 "hora": "30/12 14:38",
 "p": 1798652314,
+"outros": []
+},
+{
+"id": 2162,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Lula participará da posse de Trabuco em aceno à equipe econômica",
+"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/30/lula-participara-da-posse-de-trabuco-em-aceno-a-equipe-economica.htm",
+"sub": "Em um gesto à sua equipe econômica, o presidente Lula vai participar da cerimônia de transmissão de cargo do futuro ministro da Fazenda, Luiz Carlos Trabuco. A cerimônia está marcada para quinta-feira (7) da próxima semana, às 9h30, no Palácio do Planalto.",
+"hora": "30/12 14:37",
+"p": 1798652268,
 "outros": []
 },
 {
