@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 10:04",
+"atualizado": "30/12 10:07",
 "alertas": [
 {
 "id": 2135,
@@ -74,6 +74,11 @@
 "f": "UOL",
 "t": "Dívida bruta do Brasil chega a 83,6% do PIB, maior nível desde a pandemia",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/30/divida-bruta-do-brasil-vai-a-836-do-pib-em-novembro-diz-bc.ghtm"
+},
+{
+"f": "UOL",
+"t": "Dívida bruta brasileira sobe a 83,6% do PIB em novembro, maior nível desde março de 2021",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/30/divida-bruta-brasileira-sobe-a-836-do-pib-em-novembro-maior-nivel-desde-marco-de-2021.htm"
 }
 ]
 },
@@ -4417,38 +4422,6 @@
 "f": "UOL",
 "t": "Lula se reúne com futuro chanceler e Amorim após ataque dos EUA em Cuba",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/28/lula-ataque-cuba.ghtm"
-}
-]
-},
-{
-"id": 1928,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "EUA pedem que seus cidadãos em Cuba permaneçam onde estão e fora de vista",
-"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/eua-pedem-que-seus-cidadaos-em-cuba-permanecam-onde-estao-e-fora-de-vista.htm",
-"sub": "28 Dez (Reuters) - O governo dos ?Estados Unidos ?instou todos os cidadãos norte-americanos em Cuba ?a ?permanecer ?onde estão ?e fora ?de vista, depois que o ?presidente norte-americano, Donald Trump, ?afirmou, ?nesta segunda-feira, que ?aviões de guerra dos EUA bombardearam instalações militares e",
-"hora": "28/12 10:03",
-"p": 1798462985,
-"outros": [
-{
-"f": "CBN",
-"t": "Embaixada dos EUA em Cuba emite alerta de segurança e pede para cidadãos permanecerem 'fora de vista'",
-"l": "https://cbn.globo.com/mundo/noticia/2026/12/28/embaixada-dos-eua-em-cuba-emite-alerta-de-seguranca-e-pede-para-cidadaos-permanecerem-fora-de-vista.ghtml"
-},
-{
-"f": "UOL",
-"t": "Embaixada dos EUA em Cuba faz alerta a americanos: 'Ambiente imprevisível'",
-"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/pronunciamento-embaixada-eua-cuba.ghtm"
-},
-{
-"f": "Metrópoles",
-"t": "Embaixada dos EUA em Cuba alerta cidadãos: \"Permaneçam em casa\"",
-"l": "https://www.metropoles.com/mundo/embaixada-dos-eua-em-cuba-alerta-cidadaos-permanecam-em-casa"
-},
-{
-"f": "Poder360",
-"t": "EUA pedem discrição a norte-americanos em Cuba após ataque",
-"l": "https://www.poder360.com.br/poder-internacional/eua-pedem-discricao-a-norte-americanos-em-cuba-apos-ataque/"
 }
 ]
 }
