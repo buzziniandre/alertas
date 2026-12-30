@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 18:56",
+"atualizado": "30/12 19:01",
 "alertas": [
 {
 "id": 2181,
@@ -493,6 +493,11 @@
 "f": "CBN",
 "t": "Marinho atribui perda de empregos ao fim do imposto sobre compras internacionais",
 "l": "https://cbn.globo.com/economia/noticia/2026/12/30/marinho-atribui-perda-de-empregos-ao-fim-do-imposto-sobre-compras-internacionais.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Marinho chama de “erro” fim da taxa das blusinhas",
+"l": "https://www.poder360.com.br/poder-economia/marinho-chama-de-erro-fim-da-taxa-das-blusinhas/"
 }
 ]
 },
@@ -3410,17 +3415,6 @@
 "l": "https://www.cnnbrasil.com.br/politica/em-apoio-a-cuba-brasil-deve-participar-de-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-nesta-terca-29/"
 }
 ]
-},
-{
-"id": 2007,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Dois navios-tanque foram atingidos por projéteis perto de Omã enquanto atravessavam o Estreito de Ormuz, diz UKMTO",
-"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/dois-navios-tanque-foram-atingidos-por-projeteis-perto-de-oma-enquanto-atravessavam-o-estreito-de-ormuz-diz-ukmto.htm",
-"sub": "28 Dez (Reuters) - Dois petroleiros foram atingidos nesta ?segunda-feira perto de ?Omã enquanto atravessavam o Estreito de Ormuz, informou a agência britânica ?de ?Operações ?de Comércio Marítimo (UKMTO).",
-"hora": "28/12 18:57",
-"p": 1798495061,
-"outros": []
 }
 ]
 }
