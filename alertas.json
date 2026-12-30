@@ -1,6 +1,23 @@
 {
-"atualizado": "30/12 19:15",
+"atualizado": "30/12 19:20",
 "alertas": [
+{
+"id": 2190,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Lula confirma deputado que apoiou Flávio e recusou ministério em 2025 para comandar Ministério da Integração Nacional",
+"link": "https://oglobo.globo.com/politica/noticia/2026/12/30/lula-confirma-deputado-que-apoiou-flavio-e-recusou-ministerio-em-2025-para-comandar-ministerio-da-integracao-nacional.ghtml",
+"sub": "O deputado federal Pedro Lucas Fernandes (União Brasil-MA), que recusou um convite para integrar o governo de Luiz Inácio Lula da Silva (PT) em 2025 e apoiou a candidatura do senador Flávio Bolsonaro (PL-RJ) à Presidência da República neste ano, foi confirmado pelo petista como ministro da Integraçã",
+"hora": "30/12 19:14",
+"p": 1798668857,
+"outros": [
+{
+"f": "O Globo",
+"t": "Anderson Pomini é confirmado por Lula como novo ministro de Portos e Aeroportos",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/anderson-pomini-e-confirmado-por-lula-como-novo-ministro-de-portos-e-aeroportos.ghtml"
+}
+]
+},
 {
 "id": 2189,
 "nota": 8,
@@ -122,6 +139,11 @@
 "f": "CNN Brasil",
 "t": "Lula confirma Fonteles na Educação, Freixo nos Direitos Humanos e João Campos na Ciência; veja todos os nomes",
 "l": "https://www.cnnbrasil.com.br/politica/lula-confirma-fonteles-na-educacao-freixo-nos-direitos-humanos-e-joao-campos-na-ciencia-veja-todos-os-nomes/"
+},
+{
+"f": "O Globo",
+"t": "Lula anuncia Ministério recorde com 41 pastas; veja a lista completa",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/lula-anuncia-todos-os-ministros-do-seu-quarto-mandato-veja-a-lista.ghtml"
 }
 ]
 },
@@ -174,11 +196,6 @@
 "f": "O Globo",
 "t": "João Campos é escolhido para o Ministério de Ciência e Tecnologia e amplia espaço de Alckmin no governo Lula",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/30/joao-campos-e-escolhido-para-o-ministerio-de-ciencia-e-tecnologia-e-amplia-espaco-de-alckmin-no-governo-lula.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Lula anuncia todos os ministros do seu quarto mandato; veja a lista",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/lula-anuncia-todos-os-ministros-do-seu-quarto-mandato-veja-a-lista.ghtml"
 },
 {
 "f": "G1",
@@ -589,6 +606,31 @@
 "f": "CNN Brasil",
 "t": "Lula decide manter Fernanda Machiaveli à frente do Ministério do Desenvolvimento Agrário",
 "l": "https://www.cnnbrasil.com.br/agro/lula-decide-manter-fernanda-machiaveli-a-frente-do-ministerio-do-desenvolvimento-agrario/"
+},
+{
+"f": "O Globo",
+"t": "Aliado de Hugo Motta, Murilo Galdino é anunciado como novo ministro da Pesca",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/aliado-de-hugo-motta-murilo-galdino-e-anunciado-como-novo-ministro-da-pesca.ghtml"
+},
+{
+"f": "G1",
+"t": "Lula anuncia que Marcelo Freixo será o próximo ministro dos Direitos Humanos",
+"l": "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-que-marcelo-freixo-sera-o-proximo-ministro-dos-direitos-humanos.ghtml"
+},
+{
+"f": "O Globo",
+"t": "De ministro de Dilma a líder de Temer, Aguinaldo Ribeiro volta ao governo PT e vai comandar pasta da Indústria",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/de-ministro-de-dilma-a-lider-de-temer-aguinaldo-ribeiro-volta-ao-governo-pt-e-vai-comandar-pasta-da-industria.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Freixo é escolhido por Lula para comandar Ministério dos Direitos Humanos em quarto mandato",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/freixo-e-escolhido-por-lula-para-comandar-ministerio-dos-direitos-humanos-em-quarto-mandato.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Deputado aliado de Camilo Santana vai comandar Turismo em cargo negociado em aliança com o União Brasil",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/deputado-aliado-de-camilo-santana-vai-comandar-turismo-em-cargo-negociado-em-alianca-com-o-uniao-brasil.ghtml"
 }
 ]
 },
@@ -841,6 +883,11 @@
 "f": "UOL",
 "t": "Marco Rubio ligou para neto de Raúl Castro após ataque dos EUA a Cuba, diz New York Times",
 "l": "https://mais.uol.com.br/v/17435948"
+},
+{
+"f": "Valor",
+"t": "Rubio conversou com neto de Raúl Castro depois dos ataques a Cuba",
+"l": "https://valor.globo.com/mundo/noticia/2026/12/30/rubio-conversou-com-neto-de-ral-castro-depois-dos-ataques-a-cuba.ghtml"
 }
 ]
 },
@@ -2071,7 +2118,13 @@
 "sub": "Confirmação de general Tomás Paiva para o GSI, pasta estratégica na segurança presidencial.",
 "hora": "29/12 15:43",
 "p": 1798569788,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Lula anuncia comandante do Exército para a chefia do GSI no quarto mandato",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/lula-anuncia-comandante-do-exercito-para-a-chefia-do-gsi-no-quarto-mandato.ghtml"
+}
+]
 },
 {
 "id": 2085,
