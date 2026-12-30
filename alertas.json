@@ -1,6 +1,28 @@
 {
-"atualizado": "30/12 13:34",
+"atualizado": "30/12 13:37",
 "alertas": [
+{
+"id": 2156,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lei cria subsídios e abre caminho para Tarifa Zero em Minas",
+"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/lei-cria-subsidios-e-abre-caminho-para-tarifa-zero-em-minas.ghtm",
+"sub": "O governador de Minas Gerais, Mateus Simões (PSD-MG), sancionou a lei que cria uma política estadual de subsídios ao transporte coletivo e abre caminho para financiar a Tarifa Zero.",
+"hora": "30/12 13:35",
+"p": 1798648514,
+"outros": []
+},
+{
+"id": 2155,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Indicação de Marco Aurélio de Carvalho para Ministério da Justiça enfrenta resistência no STF",
+"link": "https://cbn.globo.com/brasilia/noticia/2026/12/30/indicacao-de-marco-aurelio-de-carvalho-para-ministerio-da-justica-enfrenta-resistencia-no-stf.ghtml",
+"sub": "A indicação do advogado Marco Aurélio de Carvalho para o Ministério da Justiça tem enfrentado resistência até mesmo entre ministros do Supremo Tribunal Federal (STF) que estão em lados opostos dentro da corte. Integrantes de diferentes alas do tribunal têm demonstrado ressalvas ao nome do advogado n",
+"hora": "30/12 13:29",
+"p": 1798648141,
+"outros": []
+},
 {
 "id": 2153,
 "nota": 7,
