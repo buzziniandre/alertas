@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 18:07",
+"atualizado": "30/12 18:17",
 "alertas": [
+{
+"id": 2176,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Escolha de Jorge Viana para Ministério do Meio Ambiente desagrada ambientalistas",
+"link": "https://www.cnnbrasil.com.br/blogs/isabel-mega/politica/escolha-de-jorge-viana-para-ministerio-do-meio-ambiente-desagrada-ambientalistas/",
+"sub": "Escolha de Jorge Viana para o Meio Ambiente gera reações de ambientalistas.",
+"hora": "30/12 18:17",
+"p": 1798665426,
+"outros": []
+},
 {
 "id": 2175,
 "nota": 7,
@@ -623,6 +634,11 @@
 "f": "Valor",
 "t": "Rússia faz grande ataque à Ucrânia um dia antes da trégua de Ano Novo",
 "l": "https://valor.globo.com/mundo/noticia/2026/12/30/rssia-faz-grande-ataque-ucrnia-um-dia-antes-da-trgua-de-ano-novo.ghtml"
+},
+{
+"f": "UOL",
+"t": "Entra em vigor cessar-fogo de Ano-Novo entre Ucrânia e Rússia",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/entra-em-vigor-cessar-fogo-de-ano-novo-entre-ucrania-e-russia.htm"
 }
 ]
 },
@@ -810,6 +826,11 @@
 "f": "CBN",
 "t": "Cleitinho Azevedo aciona TCU contra aumento do auxílio-moradia do Senado",
 "l": "https://cbn.globo.com/politica/noticia/2026/12/30/cleitinho-azevedo-aciona-tcu-contra-aumento-do-auxilio-moradia-do-senado.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Cleitinho aciona TCU contra reajuste no auxílio-moradia do Senado",
+"l": "https://www.poder360.com.br/poder-congresso/cleitinho-aciona-tcu-contra-reajuste-no-auxilio-moradia-do-senado/"
 }
 ]
 },
