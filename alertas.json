@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 13:04",
+"atualizado": "30/12 13:13",
 "alertas": [
+{
+"id": 2152,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Camilo Santana anuncia nomes para secretarias do PAC e de análise governamental da Casa Civil",
+"link": "https://valor.globo.com/politica/noticia/2026/12/30/camilo-santana-anuncia-nomes-para-secretarias-do-pac-e-de-anlise-governamental-da-casa-civil.ghtml",
+"sub": "O senador e futuro ministro da Casa Civil, Camilo Santana (PT-CE), anunciou nesta quarta-feira (30) a advogada Fernanda Pacobahyba para comandar a Secretaria Especial de Análise Governamental e o administrador público Maurício Muniz Barretto de Carvalho para a Secretaria Especial do Programa de Acel",
+"hora": "30/12 13:08",
+"p": 1798646919,
+"outros": []
+},
 {
 "id": 2150,
 "nota": 7,
@@ -1992,7 +2003,13 @@
 "sub": "O governo Luiz Inácio Lula da Silva (PT) planeja iniciar um processo de retirada do subsídio à gasolina , reduzindo a desoneração tributária de R$ 0,89 para R$ 0,79 por litro do combustível a partir de janeiro, disse uma pessoa da área econômica. Leia mais (12/29/2026 - 12h32)",
 "hora": "29/12 12:32",
 "p": 1798558320,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Chanceler cubano critica reunião de Trump com aliados após ataque: 'História cobrará'",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/30/chanceler-cubano-acusa-paises-de-cumplicidade-em-ataque-dos-eua.ghtm"
+}
+]
 },
 {
 "id": 2048,
