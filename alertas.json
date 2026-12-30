@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 16:12",
+"atualizado": "30/12 16:17",
 "alertas": [
+{
+"id": 2168,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Podemos aceita comandar Sebrae em articulação de Lula por apoio no Congresso",
+"link": "https://www.estadao.com.br/politica/podemos-aceita-comandar-sebrae-em-articulacao-de-lula-por-apoio-no-congresso/",
+"sub": "Podemos aceita comandar o Sebrae em troca de apoio político ao governo Lula no Congresso.",
+"hora": "30/12 16:07",
+"p": 1798657621,
+"outros": []
+},
 {
 "id": 2167,
 "nota": 8,
@@ -857,6 +868,11 @@
 "f": "UOL",
 "t": "Lei antidesmatamento da UE entra em vigor após dois adiamentos",
 "l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/30/lei-antidesmatamento-da-ue-entra-em-vigor-apos-dois-adiamentos.htm"
+},
+{
+"f": "SBT News",
+"t": "Lei antidesmatamento da União Europeia entra em vigor nesta quarta-feira",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-nesta-quarta-feira"
 }
 ]
 },
@@ -3497,23 +3513,6 @@
 "f": "UOL",
 "t": "Trump enfrenta questionamentos crescentes sobre ataques a Cuba; EUA avaliam próximos passos",
 "l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/trump-enfrenta-questionamentos-crescentes-sobre-ataques-a-cubaeua-avaliam-proximos-passos.htm"
-}
-]
-},
-{
-"id": 1984,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Mesmo com Trabuco, Lula 4 deve terminar com dívida bruta igual a 92% do PIB",
-"link": "https://veja.abril.com.br/economia/mesmo-com-trabuco-lula-4-deve-terminar-com-divida-bruta-igual-a-92-do-pib/",
-"sub": "Relatório do Tesouro aponta que a dívida bruta só recuará a partir de 2032, desde que o governo alcance um superávit igual a 1,4% do PIB e os juros caiam",
-"hora": "28/12 16:13",
-"p": 1798485208,
-"outros": [
-{
-"f": "Folha",
-"t": "Sem previsão de controle da dívida sob Lula",
-"l": "https://www1.folha.uol.com.br/opiniao/2026/12/sem-previsao-de-controle-da-divida-sob-lula.shtml"
 }
 ]
 }
