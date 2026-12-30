@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 06:08",
+"atualizado": "30/12 07:03",
 "alertas": [
 {
 "id": 2127,
@@ -535,6 +535,11 @@
 "f": "Metrópoles",
 "t": "Ataque dos EUA a Cuba expõe impotência do Conselho de Segurança da ONU",
 "l": "https://www.metropoles.com/mundo/ataque-dos-eua-a-cuba-expoe-impotencia-do-conselho-de-seguranca-da-onu"
+},
+{
+"f": "UOL",
+"t": "Ataque a Cuba normaliza agressões na América Latina e exige reação conjunta, diz analista",
+"l": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/30/ataque-a-cuba-normaliza-agressoes-na-america-latina-e-exige-reacao-conjunta-diz-analista.htm"
 }
 ]
 },
@@ -4549,17 +4554,6 @@
 "sub": "Gilberto Kassab, confirmado no Ministério das Cidades do Lula 4, já decidiu quem ocupará a secretaria-executiva da pasta. O futuro ministro fez o convite para que Duarte Nogueira seja seu número 2.",
 "hora": "28/12 07:51",
 "p": 1798455060,
-"outros": []
-},
-{
-"id": 1918,
-"nota": 8,
-"fonte": "Veja",
-"titulo": "Alta do petróleo reacende inflação global e cria desafio para o Brasil em 2027",
-"link": "https://veja.abril.com.br/economia/alta-do-petroleo-reacende-inflacao-global-e-cria-desafio-para-o-brasil-em-2027/",
-"sub": "Economistas calculam que medidas do governo Lula para aliviar o impacto no país custarão até 60 bilhões de reais aos cofres públicos",
-"hora": "28/12 07:00",
-"p": 1798452032,
 "outros": []
 }
 ]
