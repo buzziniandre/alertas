@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 10:25",
+"atualizado": "30/12 10:30",
 "alertas": [
+{
+"id": 2139,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Fora da Esplanada, Marina Silva tem futuro indefinido e resiste a assumir nova Autoridade Climática",
+"link": "https://www.cnnbrasil.com.br/blogs/taina-falcao/politica/fora-da-esplanada-marina-silva-tem-futuro-indefinido-e-resiste-a-assumir-nova-autoridade-climatica/",
+"sub": "Marina Silva resiste a assumir Autoridade Climática, mantendo indefinição em pasta ambiental do governo.",
+"hora": "30/12 10:30",
+"p": 1798637416,
+"outros": []
+},
 {
 "id": 2138,
 "nota": 7,
@@ -362,6 +373,11 @@
 "f": "UOL",
 "t": "Com impacto direto nas exportações brasileiras, nova lei da UE contra o desmatamento entra em vigor",
 "l": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/30/com-impacto-direto-nas-exportacoes-brasileiras-nova-lei-da-ue-contra-o-desmatamento-entra-em-vigor.htm"
+},
+{
+"f": "UOL",
+"t": "Lei antidesmatamento da UE entra em vigor após dois adiamentos",
+"l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/30/lei-antidesmatamento-da-ue-entra-em-vigor-apos-dois-adiamentos.htm"
 }
 ]
 },
