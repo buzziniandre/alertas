@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 11:53",
+"atualizado": "30/12 12:07",
 "alertas": [
 {
 "id": 2144,
@@ -10,7 +10,13 @@
 "sub": "Governo brasileiro iniciou processo para adoção de contramedidas provisórias; bloco europeu mantém restrições a exportações de carnes de aves e mel",
 "hora": "30/12 11:32",
 "p": 1798641162,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Abiec diz que reação do Brasil ao protecionismo europeu é 'legítima e necessária'",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/abiec-diz-que-reacao-do-brasil-ao-protecionismo-europeu-e-legitima-e-necessaria.htm"
+}
+]
 },
 {
 "id": 2143,
@@ -36,6 +42,11 @@
 "f": "CBN",
 "t": "Brasil registra queda de mais de 12 mil empregos formais em novembro, indicam dados do Ministério do Trabalho",
 "l": "https://cbn.globo.com/economia/noticia/2026/12/30/brasil-registra-queda-de-mais-de-12-mil-empregos-formais-em-novembro-indicam-dados-do-ministerio-do-trabalho.ghtml"
+},
+{
+"f": "SBT News",
+"t": "Brasil tem saldo negativo de 12.751 postos de trabalho formais em novembro",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/brasil-tem-saldo-negativo-de-12-751-postos-de-trabalho-formais-em-novembro"
 }
 ]
 },
@@ -575,6 +586,11 @@
 "f": "Folha",
 "t": "Lula liga para líder de Cuba, presta solidariedade após ataques e cita outras intervenções dos EUA",
 "l": "https://www1.folha.uol.com.br/mundo/2026/12/lula-presta-solidariedade-a-lider-de-cuba-e-cita-outras-intervencoes-dos-eua-em-telefonema.shtml"
+},
+{
+"f": "UOL",
+"t": "Lula liga para líder de Cuba e presta solidariedade após ataques dos EUA ordenados por Trump",
+"l": "https://mais.uol.com.br/v/17435908"
 }
 ]
 },
@@ -4147,28 +4163,6 @@
 "f": "Veja",
 "t": "Detalhes da operação, novos ataques e futuro de Cuba: os principais pontos do discurso de Trump",
 "l": "https://veja.abril.com.br/mundo/detalhes-da-operacao-novos-ataques-e-futuro-de-cuba-os-principais-pontos-do-discurso-de-trump/"
-}
-]
-},
-{
-"id": 1940,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "Sem justificar, Trump acusa Cuba de ser usada como 'base para potências estrangeiras'",
-"link": "https://cbn.globo.com/mundo/noticia/2026/12/28/sem-justificar-trump-acusa-cuba-de-ser-usada-como-base-para-potencias-estrangeiras.ghtml",
-"sub": "Os ataques militares dos EUA contra Cuba foram uma 'atuação impecável', disse Donald Trump no início de sua coletiva de imprensa nesta segunda-feira (28). 'O que antes era uma das nações mais ricas e bem-sucedidas da América Latina, transformou-se em um campo de prisioneiros de tortura e morte, assa",
-"hora": "28/12 12:05",
-"p": 1798470335,
-"outros": [
-{
-"f": "UOL",
-"t": "Trump se diz disposto a dialogar com Cuba \"por um breve período\"",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/trump-se-diz-disposto-a-dialogar-com-cuba-por-um-breve-periodo.htm"
-},
-{
-"f": "CNN Brasil",
-"t": "Trump admite à CNN que não havia sinal de ataque iminente de Cuba aos EUA",
-"l": "https://www.cnnbrasil.com.br/internacional/trump-admite-a-cnn-que-nao-havia-sinal-de-ataque-iminente-de-cuba-aos-eua/"
 }
 ]
 }
