@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 20:41",
+"atualizado": "30/12 20:48",
 "alertas": [
 {
 "id": 2204,
@@ -7,9 +7,9 @@
 "fonte": "Metrópoles",
 "titulo": "Após deixar Marina sem pasta, Lula diz querer função internacional para ela",
 "link": "https://www.metropoles.com/brasil/apos-deixar-marina-sem-pasta-lula-diz-querer-funcao-internacional-para-ela",
-"sub": "Lula sinaliza função internacional para Marina Silva após saída do Meio Ambiente, indicando arranjo político na Esplanada.",
-"hora": "30/12 20:41",
-"p": 1798674084,
+"sub": "Marina Silva deixou o Meio Ambiente para disputar o Senado e foi derrotada. Aliado da ex-ministra, Jorge Viana (PT) comandará a pasta",
+"hora": "30/12 20:40",
+"p": 1798674006,
 "outros": []
 },
 {
@@ -3740,17 +3740,6 @@
 "l": "https://www.poder360.com.br/poder-internacional/putin-admite-que-missil-russo-invadiu-espaco-aereo-da-finlandia/"
 }
 ]
-},
-{
-"id": 2014,
-"nota": 8,
-"fonte": "Veja",
-"titulo": "Lula sanciona imposto de 5% sobre renda fixa: entenda o que muda para CRIs e CRAs no mercado",
-"link": "https://veja.abril.com.br/economia/lula-sanciona-imposto-de-5-sobre-renda-fixa-entenda-o-que-muda-para-cris-e-cras-no-mercado/",
-"sub": "Legislação altera regras tributárias para papéis isentos e estimula antecipação de ofertas registradas na CVM até o fim do ano",
-"hora": "28/12 20:47",
-"p": 1798501669,
-"outros": []
 }
 ]
 }
