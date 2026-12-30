@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 12:54",
+"atualizado": "30/12 12:57",
 "alertas": [
 {
 "id": 2150,
@@ -32,6 +32,17 @@
 "sub": "Ministro do Trabalho discorda da derrubada o fim do imposto de compras internacionais US$ 50 e disse que medida contribuiu para o corte de postos no mercado",
 "hora": "30/12 12:41",
 "p": 1798645314,
+"outros": []
+},
+{
+"id": 2151,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Trump envia representante especial e novo embaixador dos EUA no Brasil para a posse de Lula",
+"link": "https://mais.uol.com.br/v/17435925",
+"sub": "presidente dos EUA, Donald Trump, enviará um representante especial de seu governo para a posse do presidente Luiz Inácio Lula da Silva, no dia 5 de janeiro, em Brasília. O novo embaixador americano...",
+"hora": "30/12 12:41",
+"p": 1798645286,
 "outros": []
 },
 {
@@ -3926,17 +3937,6 @@
 ]
 },
 {
-"id": 1952,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Motta elabora carta conjunta com líderes sobre ataque do EUA a Cuba",
-"link": "https://www.metropoles.com/colunas/gustavo-zucchi/motta-elabora-carta-conjunta-com-lideres-sobre-ataque-do-eua-a-cuba",
-"sub": "Presidente a Câmara procura líderes e divulgará carta conjunta sobre ataque dos Estados Unidos contra instalações militares em Cuba",
-"hora": "28/12 12:54",
-"p": 1798473251,
-"outros": []
-},
-{
 "id": 1953,
 "nota": 7,
 "fonte": "UOL",
@@ -3960,28 +3960,6 @@
 "f": "Poder360",
 "t": "Rubio diz ser “intolerável” Cuba ter armas que ameacem os EUA",
 "l": "https://www.poder360.com.br/poder-internacional/rubio-diz-ser-intoleravel-cuba-ter-armas-que-ameacem-os-eua/"
-}
-]
-},
-{
-"id": 1951,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Trump faz nova ameaça a Cuba: 'Se retaliarem, serão enfrentados com uma força que nunca viram'",
-"link": "https://mais.uol.com.br/v/17435550",
-"sub": "pesar de não prever novos ataques, Trump fez uma ameaça direta ao governo cubano. Presidente que seria um erro tentar retaliar a operação e afirmou que os Estados Unidos responderiam com uma força se...",
-"hora": "28/12 12:51",
-"p": 1798473095,
-"outros": [
-{
-"f": "Veja",
-"t": "Trump anuncia diálogo com dirigentes cubanos e ameaça: ‘Não terminamos’; Havana nega",
-"l": "https://veja.abril.com.br/mundo/trump-anuncia-dialogo-com-dirigentes-cubanos-e-ameaca-nao-terminamos-havana-nega/"
-},
-{
-"f": "UOL",
-"t": "Das sanções às bombas: o que Trump busca com seu ataque a Cuba?",
-"l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/28/das-sancoes-as-bombas-o-que-trump-busca-com-seu-ataque-a-cuba.htm"
 }
 ]
 }
