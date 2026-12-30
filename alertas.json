@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 04:06",
+"atualizado": "30/12 05:03",
 "alertas": [
 {
 "id": 2123,
@@ -463,6 +463,11 @@
 "f": "UOL",
 "t": "Ao lado de Bukele e Milei, Trump diz que 'teremos Cuba livre' após ataque",
 "l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/29/ao-lado-de-bukele-e-milei-trump-diz-que-teremos-cuba-livre-apos-ataque.ghtm"
+},
+{
+"f": "Metrópoles",
+"t": "Ataque dos EUA a Cuba expõe impotência do Conselho de Segurança da ONU",
+"l": "https://www.metropoles.com/mundo/ataque-dos-eua-a-cuba-expoe-impotencia-do-conselho-de-seguranca-da-onu"
 }
 ]
 },
@@ -1147,6 +1152,11 @@
 "f": "UOL",
 "t": "Workaholic, Rossano Maranhão quer limitar pressão política em volta ao BB",
 "l": "https://economia.uol.com.br/colunas/patrick-cruz/2026/12/29/workaholic-rossano-maranhao-quer-limitar-pressao-politica-em-volta-ao-bb.htm"
+},
+{
+"f": "CNN Brasil",
+"t": "Rossano Maranhão volta ao BB com o desafio de repetir o feito de 2006",
+"l": "https://www.cnnbrasil.com.br/blogs/lucinda-pinto/economia/money/negocios/rossano-maranhao-volta-ao-bb-com-o-desafio-de-repetir-o-feito-de-2006/"
 }
 ]
 },
@@ -4494,17 +4504,6 @@
 "sub": "Ajuste fiscal permite pagar bolsas universitárias; dirigente da Fiesp diz que mudança busca atender promessa de campanha",
 "hora": "28/12 06:00",
 "p": 1798448450,
-"outros": []
-},
-{
-"id": 1910,
-"nota": 7,
-"fonte": "G1",
-"titulo": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
-"link": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
-"sub": "'Imposto do Pecado' passa a valer em fevereiro O governo federal sancionou, no dia 16 de dezembro, a Lei nº 15.588/2026, que define as regras de cobrança do Imposto Seletivo, conhecido como \"imposto do pecado\". Criado pela reforma tributária, o imposto busca encarecer produtos e serviços considerado",
-"hora": "28/12 05:00",
-"p": 1798444800,
 "outros": []
 },
 {
