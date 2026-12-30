@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 05:49",
+"atualizado": "30/12 06:03",
 "alertas": [
 {
 "id": 2126,
@@ -82,7 +82,13 @@
 "sub": "O presidente dos Estados Unidos, Donald Trump, afirmou ter atacado Cuba para erradicar o comunismo, enquanto enfrentava pressão nesta terça-feira para apresentar provas de que a ilha representava uma ameaça grave o suficiente para justificar o bombardeio americano de Havana na segunda-feira. Ao mesm",
 "hora": "30/12 00:12",
 "p": 1798600353,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Trump promete \"Cuba livre\" em cúpula de aliados latino-americanos e caribenhos",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/30/trump-promete-cuba-livre-emcupula-de-aliados-latino-americanos-e-caribenhos.htm"
+}
+]
 },
 {
 "id": 2120,
@@ -4543,17 +4549,6 @@
 "sub": "Economistas calculam que medidas do governo Lula para aliviar o impacto no país custarão até 60 bilhões de reais aos cofres públicos",
 "hora": "28/12 07:00",
 "p": 1798452032,
-"outros": []
-},
-{
-"id": 1917,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Lula pode tirar recursos de fundo de inovação para bancar Pé-de-Meia",
-"link": "https://www.poder360.com.br/poder-governo/lula-pode-tirar-recursos-de-fundo-de-inovacao-para-bancar-pe-de-meia/",
-"sub": "Ajuste fiscal permite pagar bolsas universitárias; dirigente da Fiesp diz que mudança busca atender promessa de campanha",
-"hora": "28/12 06:00",
-"p": 1798448450,
 "outros": []
 }
 ]
