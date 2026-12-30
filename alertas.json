@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 19:52",
+"atualizado": "30/12 19:54",
 "alertas": [
 {
 "id": 2198,
@@ -102,6 +102,11 @@
 "f": "Metrópoles",
 "t": "Lula anuncia 10 mulheres como ministras, número inferior ao de 2023",
 "l": "https://www.metropoles.com/brasil/lula-anuncia-10-mulheres-como-ministras"
+},
+{
+"f": "Metrópoles",
+"t": "Casa Civil conclui checagem a tempo e Lula anuncia todos os ministros",
+"l": "https://www.metropoles.com/colunas/matheus-leitao/casa-civil-conclui-checagem-a-tempo-e-lula-anuncia-todos-os-ministros"
 }
 ]
 },
@@ -3676,68 +3681,6 @@
 "f": "UOL",
 "t": "Brasil, México e Canadá pedem moderação após ataque dos EUA a Cuba",
 "l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/29/brasil-mexico-e-canada-pedem-moderacao-apos-ataque-dos-eua-a-cuba.htm"
-}
-]
-},
-{
-"id": 2011,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Em carta ao Conselho de Segurança da ONU, Lula diz que ataques dos EUA contra Cuba são 'inaceitáveis'",
-"link": "https://g1.globo.com/politica/noticia/2026/12/28/lula-carta-onu-ataques-eua-cuba.ghtml",
-"sub": "Manchete atualizada (antes: “'Quem paga pelas ações e omissões dos mais poderosos são civis inocentes', diz Lula em carta ao Conselho de Segurança da ONU”). O presidente Luiz Inácio Lula da Silva (PT) divulgou nesta segunda-feira (28) uma carta aos membros do Conselho de Segurança nas Nações Unidas ",
-"hora": "28/12 20:05",
-"p": 1798499152,
-"outros": [
-{
-"f": "O Globo",
-"t": "Em carta aberta, Lula critica ataque dos EUA a Cuba e diz que 'verdadeira ameaça à paz' é o unilateralismo",
-"l": "https://oglobo.globo.com/mundo/noticia/2026/12/28/em-carta-aberta-lula-critica-ataque-dos-eua-a-cuba-e-diz-que-verdadeira-ameaca-a-paz-e-o-unilateralismo.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Lula critica \"paralisia\" da ONU e cobra ação após ataque dos EUA a Cuba",
-"l": "https://www.metropoles.com/brasil/lula-critica-paralisia-da-onu-e-cobra-acao-apos-ataque-dos-eua-a-cuba"
-},
-{
-"f": "UOL",
-"t": "Lula classifica como \"inaceitáveis\" as ações militares dos EUA contra Cuba (carta aberta)",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/lula-classifica-como-inaceitaveis-as-acoes-militares-dos-eua-contra-cuba-carta-aberta.htm"
-},
-{
-"f": "UOL",
-"t": "Lula cita 'paralisia' do Conselho de Segurança da ONU após ataque dos EUA",
-"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/lula-cita-paralisia-do-conselho-de-seguranca-da-onu-apos-ataque-dos-eua.ghtm"
-},
-{
-"f": "Metrópoles",
-"t": "Cuba: Trump pato manco usa black tie e bombas; Lula X turma do nariz marrom",
-"l": "https://www.metropoles.com/colunas/reinaldo-azevedo/cuba-trump-pato-manco-usa-black-tie-e-bombas-lula-x-turma-do-nariz-marrom"
-},
-{
-"f": "CBN",
-"t": "Em carta aberta, Lula critica ataques dos EUA a Cuba e cobra reação urgente da ONU",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/28/lula-critica-ataques-dos-eua-a-cuba-e-cobra-reacao-urgente-do-conselho-de-seguranca-da-onu.ghtml"
-},
-{
-"f": "Valor",
-"t": "Lula critica ataques dos EUA contra Cuba e cobra Conselho de Segurança da ONU",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/28/lula-critica-ataques-dos-eua-contra-cuba-e-cobra-conselho-de-seguranca-da-onu.ghtml"
-},
-{
-"f": "UOL",
-"t": "Lula diz que ações militares dos EUA contra Cuba são \"inaceitáveis\" e afrontam paz na América Latina",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/lula-diz-que-acoes-militares-dos-eua-contra-cuba-sao-inaceitaveis-e-afrontam-paz-na-america-latina.htm"
-},
-{
-"f": "SBT News",
-"t": "Lula critica ataque dos EUA a Cuba em carta e cobra atuação da ONU",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-cobra-reuniao-urgente-da-onu-apos-ataque-dos-eua-a-cuba"
-},
-{
-"f": "Poder360",
-"t": "Leia a íntegra da carta de Lula sobre o ataque dos EUA a Cuba",
-"l": "https://www.poder360.com.br/poder-governo/leia-a-integra-da-carta-de-lula-sobre-o-ataque-dos-eua-a-cuba/"
 }
 ]
 },
