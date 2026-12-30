@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 19:42",
+"atualizado": "30/12 19:47",
 "alertas": [
+{
+"id": 2196,
+"nota": 8,
+"fonte": "Folha",
+"titulo": "Governo Lula indica freio em crédito a estados e municípios e autoriza só R$ 2,25 bi para 2027",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-indica-freio-em-credito-a-estados-e-municipios-e-autoriza-so-r-225-bi-para-2027.shtml",
+"sub": "O governo de Luiz Inácio Lula da Silva (PT) indicou um freio na concessão de crédito a estados e municípios e autorizou um limite de apenas R$ 2,25 bilhões para a contratação de novas operações em 2027. A decisão foi anunciada nesta quarta-feira (30), após reunião extraordinária do CMN (Conselho Mon",
+"hora": "30/12 19:43",
+"p": 1798670580,
+"outros": []
+},
 {
 "id": 2195,
 "nota": 8,
@@ -167,7 +178,13 @@
 "sub": "O Conselho Monetário Nacional (CMN) reduziu os juros dos financiamentos do Programa Minha Casa, Minha Vida com recursos do Fundo Social para famílias da Faixa 3 com renda bruta mensal de R$ 5.000,01 a R$ 7.600,00. A decisão foi tomada em reunião extraordinária nesta quarta-feira (30). Segundo o Mini",
 "hora": "30/12 19:03",
 "p": 1798668212,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Conselho Monetário reduz juros da faixa 3 do Minha Casa, Minha Vida",
+"l": "https://www.metropoles.com/brasil/conselho-monetario-nacional-reduz-juros-da-faixa-3-do-minha-casa-minha-vida"
+}
+]
 },
 {
 "id": 2183,
@@ -220,6 +237,21 @@
 "f": "O Globo",
 "t": "Lula anuncia Ministério recorde com 41 pastas; veja a lista completa",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/30/lula-anuncia-todos-os-ministros-do-seu-quarto-mandato-veja-a-lista.ghtml"
+},
+{
+"f": "Valor",
+"t": "Ex-presidente da Funai e 1ª advogada indígena: saiba quem é a nova ministra dos Povos Indígenas",
+"l": "https://valor.globo.com/politica/noticia/2026/12/30/ex-presidente-da-funai-e-1-advogada-indgena-saiba-quem-a-nova-ministra-dos-povos-indgenas.ghtml"
+},
+{
+"f": "SBT News",
+"t": "Lula fecha ministérios com apenas 10 mulheres entre 41 nomes",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-fecha-ministerios-com-apenas-10-mulheres-entre-41-nomes"
+},
+{
+"f": "Metrópoles",
+"t": "Lula anuncia 10 mulheres como ministras, menos de um quarto da Esplanada",
+"l": "https://www.metropoles.com/brasil/menos-de-um-quarto-da-esplanada-lula-anuncia-10-mulheres-como-ministras"
 }
 ]
 },
@@ -2120,6 +2152,11 @@
 "f": "UOL",
 "t": "Cuba acusa os EUA de agressão, que alegam defesa nacional em reunião do Conselho de Segurança da ONU",
 "l": "https://mais.uol.com.br/v/17435827"
+},
+{
+"f": "Folha",
+"t": "Lula diz que Trump mente ao justificar ataque dos EUA a Cuba",
+"l": "https://www1.folha.uol.com.br/mundo/2026/12/lula-diz-que-trump-mente-ao-justificar-ataque-dos-eua-a-cuba.shtml"
 }
 ]
 },
