@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 13:06",
+"atualizado": "31/12 13:10",
 "alertas": [
 {
 "id": 2244,
@@ -59,6 +59,11 @@
 "f": "UOL",
 "t": "Confirmado no MEC, Fonteles diz que 'chamado de Lula é um chamado do Piauí'",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/31/confirmado-no-mec-fonteles-diz-que-chamado-de-lula-e-um-chamado-do-piaui.ghtm"
+},
+{
+"f": "Folha",
+"t": "Fonteles justifica renúncia no Piauí dizendo atender a chamado de Lula em ministério e pede confiança",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/fonteles-justifica-renuncia-no-piaui-dizendo-atender-a-chamado-de-lula-em-ministerio-e-pede-confianca.shtml"
 }
 ]
 },
@@ -3756,23 +3761,6 @@
 "f": "UOL",
 "t": "Luciana Santos deve comandar Ministério do Empreendedorismo no Lula 4",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/luciana-santos-pc-do-b-ministerio-empreendedorismo.ghtm"
-}
-]
-},
-{
-"id": 2056,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Lula acerta troca no comando do Banco do Brasil e convida Rossano Maranhão para presidência",
-"link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/lula-acerta-troca-no-comando-do-banco-do-brasil-e-convida-rossano-maranhao-para-presidencia.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) acertou a troca no comando do Banco do Brasil (BB). A atual presidente, Tarciana Medeiros, deixará o cargo, e Rossano Maranhão foi convidado para assumir a instituição financeira. Ele já presidiu o banco durante o primeiro mandato de Lula. A troca acontece",
-"hora": "29/12 13:06",
-"p": 1798560361,
-"outros": [
-{
-"f": "Poder360",
-"t": "Lula trocará o comando do Banco do Brasil e escolhe Rossano Maranhão",
-"l": "https://www.poder360.com.br/poder-governo/lula-trocara-o-comando-do-banco-do-brasil-e-escolhe-rossano-maranhao/"
 }
 ]
 }
