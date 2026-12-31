@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 20:12",
+"atualizado": "31/12 20:46",
 "alertas": [
 {
 "id": 2264,
@@ -596,6 +596,11 @@
 "f": "UOL",
 "t": "Aéreas dos EUA contestam tarifa sobre aviões brasileiros",
 "l": "https://aeromagazine.uol.com.br/artigo/aereas-eua-contestam-tarifa-embraer-e175.html"
+},
+{
+"f": "Metrópoles",
+"t": "Empresas aéreas dos EUA pedem a Trump que não taxe aviões brasileiros",
+"l": "https://www.metropoles.com/mundo/empresas-aereas-dos-eua-pedem-a-trump-que-nao-taxe-avioes-brasileiros"
 }
 ]
 },
@@ -2953,83 +2958,6 @@
 "f": "Poder360",
 "t": "Lula escolhe os 3 comandantes das Forças Armadas; saiba quem são",
 "l": "https://www.poder360.com.br/poder-governo/lula-escolhe-os-3-comandantes-das-forcas-armadas-saiba-quem-sao/"
-}
-]
-},
-{
-"id": 2116,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Lula liga para o presidente de Cuba para tratar do ataque militar dos EUA",
-"link": "https://g1.globo.com/politica/noticia/2026/12/29/lula-liga-para-o-presidente-de-cuba-para-tratar-do-ataque-militar-dos-eua.ghtml",
-"sub": "O presidente do Brasil, Luiz Inácio Lula da Silva, discursa durante a terceira sessão plenária e almoço de trabalho da Cúpula de Líderes do G20 no resort Trump National Doral Miami em Doral, Flórida, em 15 de dezembro de 2026 Mandel NGAN / POOL / AFP O presidente Luiz Inácio Lula da Silva (PT) telef",
-"hora": "29/12 20:42",
-"p": 1798587769,
-"outros": [
-{
-"f": "O Globo",
-"t": "Lula liga para presidente de Cuba, critica Conselho de Segurança da ONU e condena ataque dos EUA",
-"l": "https://oglobo.globo.com/mundo/noticia/2026/12/29/lula-liga-para-presidente-de-cuba.ghtml"
-},
-{
-"f": "SBT News",
-"t": "Lula liga para presidente de Cuba e condena ataque dos EUA",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-liga-para-presidente-de-cuba-e-condena-ataque-dos-eua"
-},
-{
-"f": "Metrópoles",
-"t": "Lula fala com presidente de Cuba e presta solidariedade após ataque dos EUA",
-"l": "https://www.metropoles.com/brasil/lula-fala-com-presidente-de-cuba-e-presta-solidariedade-apos-ataque-dos-eua"
-},
-{
-"f": "CNN Brasil",
-"t": "Lula telefona para o presidente de Cuba e defende \"zona de paz e cooperação\" na região e na América Latina",
-"l": "https://www.cnnbrasil.com.br/politica/lula-telefona-para-o-presidente-de-cuba-e-defende-zona-de-paz-e-cooperacao-na-regiao-e-na-america-latina/"
-},
-{
-"f": "Veja",
-"t": "O que Lula falou para o presidente de Cuba em telefonema após o ataque dos EUA",
-"l": "https://veja.abril.com.br/mundo/o-que-lula-falou-para-o-presidente-de-cuba-em-telefonema-apos-o-ataque-dos-eua/"
-},
-{
-"f": "Valor",
-"t": "Em telefonema a presidente cubano, Lula critica ‘omissão’ da ONU e uso da força 'contra soberania de países'",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/29/em-telefonema-a-presidente-cubano-lula-critica-omisso-da-onu-e-uso-da-fora-contra-soberania-de-pases.ghtml"
-},
-{
-"f": "UOL",
-"t": "Lula telefona ao presidente de Cuba para expressar solidariedade após ataque dos EUA",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/lula-telefona-ao-presidente-de-cuba-para-expressar-solidariedade-apos-ataque-dos-eua.htm"
-},
-{
-"f": "UOL",
-"t": "Lula liga para Díaz-Canel após reunião do Conselho de Segurança da ONU",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/lula-liga-para-diaz-canel-apos-reuniao-do-conselho-de-seguranca-da-onu.ghtm"
-},
-{
-"f": "UOL",
-"t": "Lula diz que expressou solidariedade a Díaz-Canel em telefonema",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/lula-diz-que-telefonou-para-diaz-canel-a-fim-de-expressar-solidariedade-apos-ataque-dos-eua.htm"
-},
-{
-"f": "Poder360",
-"t": "Em telefonema, presidente cubano agradece apoio de Lula após ataque",
-"l": "https://www.poder360.com.br/poder-governo/em-telefonema-presidente-cubano-agradece-apoio-de-lula-apos-ataque/"
-},
-{
-"f": "Folha",
-"t": "Lula liga para líder de Cuba, presta solidariedade após ataques e cita outras intervenções dos EUA",
-"l": "https://www1.folha.uol.com.br/mundo/2026/12/lula-presta-solidariedade-a-lider-de-cuba-e-cita-outras-intervencoes-dos-eua-em-telefonema.shtml"
-},
-{
-"f": "UOL",
-"t": "Lula liga para líder de Cuba e presta solidariedade após ataques dos EUA ordenados por Trump",
-"l": "https://mais.uol.com.br/v/17435908"
-},
-{
-"f": "Valor",
-"t": "Lula afirma que EUA mentiram sobre motivo de ataque a Cuba e diz que ficou 'muito nervoso'",
-"l": "https://valor.globo.com/politica/noticia/2026/12/30/lula-afirma-que-eua-mentiram-sobre-motivo-de-ataque-a-cuba-e-diz-que-ficou-muito-nervoso.ghtml"
 }
 ]
 }
