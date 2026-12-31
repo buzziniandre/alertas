@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 12:19",
+"atualizado": "31/12 12:31",
 "alertas": [
 {
 "id": 2241,
@@ -180,6 +180,11 @@
 "f": "Estadão",
 "t": "Aéreas dos Estados Unidos pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
 "l": "https://www.estadao.com.br/economia/negocios/aereas-dos-estados-unidos-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras/"
+},
+{
+"f": "Veja",
+"t": "Aéreas dos EUA pedem a Trump que não imponha tarifa de 10% sobre aviões brasileiros",
+"l": "https://veja.abril.com.br/mundo/aereas-dos-eua-pedem-a-trump-que-nao-imponha-tarifa-de-10-sobre-avioes-brasileiros/"
 }
 ]
 },
@@ -3855,28 +3860,6 @@
 "f": "UOL",
 "t": "Chanceler cubano critica reunião de Trump com aliados após ataque: 'História cobrará'",
 "l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/30/chanceler-cubano-acusa-paises-de-cumplicidade-em-ataque-dos-eua.ghtm"
-}
-]
-},
-{
-"id": 2048,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Brasil tenta enviar ajuda humanitária a Cuba, mas teme sofrer retaliação dos EUA | Figueiredo",
-"link": "https://mais.uol.com.br/v/17435744",
-"sub": "governo brasileiro tenta há bastante tempo enviar ajuda humanitária a Cuba, mas os obstáculos são enormes, confirmou uma fonte diplomática à coluna. Por não ter uma empresa estatal de navegação, o g...",
-"hora": "29/12 12:18",
-"p": 1798557534,
-"outros": [
-{
-"f": "UOL",
-"t": "Medo de retaliação dos EUA impede Brasil de enviar ajuda humanitária a Cuba | Janaína Figueiredo",
-"l": "https://mais.uol.com.br/v/17435753"
-},
-{
-"f": "Folha",
-"t": "Movimentos sociais de esquerda organizam envio de ajuda humanitária a Cuba",
-"l": "https://www1.folha.uol.com.br/mundo/2026/12/movimentos-sociais-de-esquerda-organizam-envio-de-ajuda-humanitaria-a-cuba.shtml"
 }
 ]
 }
