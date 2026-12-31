@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 12:59",
+"atualizado": "31/12 13:03",
 "alertas": [
+{
+"id": 2244,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Lula 4 distribui centrão de forma desigual no Orçamento, e siglas falam em rebelião no Congresso",
+"link": "https://www1.folha.uol.com.br/poder/2026/12/lula-4-distribui-centrao-de-forma-desigual-no-orcamento-e-siglas-falam-em-rebeliao-no-congresso.shtml",
+"sub": "Definidos os ministérios do governo Lula 4, os cinco partidos do centrão que vão compor a base aliada terão um orçamento total para investimentos em 2027 maior do que o do PT, mas a distribuição desigual de espaços entre as siglas do grupo e em relação ao tamanho dos petistas no Congresso Nacional j",
+"hora": "31/12 13:00",
+"p": 1798732800,
+"outros": []
+},
 {
 "id": 2243,
 "nota": 7,
@@ -567,6 +578,11 @@
 "f": "Folha",
 "t": "Destino de Cuba ainda depende da política eleitoral nos EUA",
 "l": "https://www1.folha.uol.com.br/colunas/lucia-guimaraes/2026/12/destino-de-cuba-ainda-depende-da-politica-eleitoral-nos-eua.shtml"
+},
+{
+"f": "UOL",
+"t": "Chanceler de Cuba cita 'defesa da Revolução' e volta a falar em resistência contra EUA",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/31/cuba-promete-defender-revolucao-apos-bombardeio-dos-eua.ghtm"
 }
 ]
 },
