@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 11:47",
+"atualizado": "31/12 11:58",
 "alertas": [
 {
 "id": 2239,
@@ -10,7 +10,13 @@
 "sub": "Fonteles comenta transição para o MEC no novo governo.",
 "hora": "31/12 11:40",
 "p": 1798728011,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Confirmado no MEC, Fonteles diz que 'chamado de Lula é um chamado do Piauí'",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/31/confirmado-no-mec-fonteles-diz-que-chamado-de-lula-e-um-chamado-do-piaui.ghtm"
+}
+]
 },
 {
 "id": 2240,
@@ -3883,17 +3889,6 @@
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) chamou o comandante do Exército, general Tomás Paiva, para uma reunião nesta terça-feira (29) e deve oficializar sua escolha para assumir, como ministro, o Gabinete de Segurança Institucional (GSI). O atual ministro do GSI, general Marcos Antonio Amaro dos",
 "hora": "29/12 12:12",
 "p": 1798557174,
-"outros": []
-},
-{
-"id": 2045,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "'Imposto do Pecado' entrará em vigor em março; veja produtos e alíquotas",
-"link": "https://economia.uol.com.br/noticias/redacao/2026/12/29/imposto-do-pecado-datas-produtos.ghtm",
-"sub": "O Imposto Seletivo, conhecido como \"Imposto do Pecado\", começará a ser cobrado em 1º de março de 2027, mesma data em que terá início a cobrança efetiva da CBS (Contribuição sobre Bens e Serviços), tributo federal que substituirá o PIS e a Cofins.",
-"hora": "29/12 11:54",
-"p": 1798556066,
 "outros": []
 }
 ]
