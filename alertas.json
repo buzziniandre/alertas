@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 05:43",
+"atualizado": "31/12 06:04",
 "alertas": [
+{
+"id": 2224,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Ministério da Segurança deve ter cinco secretarias e dividir espaço com Justiça",
+"link": "https://www1.folha.uol.com.br/cotidiano/2026/12/ministerio-da-seguranca-deve-ter-cinco-secretarias-e-dividir-espaco-com-justica.shtml",
+"sub": "O novo Ministério da Segurança Pública, que será comandado pelo vice-presidente Geraldo Alckmin ( PSB ), deve contar com cinco secretarias. Também fazem parte da estrutura a Polícia Federal e a Polícia Rodoviária Federal, essa última passará a atuar também em hidrovias e ferrovias. Leia mais (12/31/",
+"hora": "31/12 06:00",
+"p": 1798707600,
+"outros": []
+},
 {
 "id": 2223,
 "nota": 7,
