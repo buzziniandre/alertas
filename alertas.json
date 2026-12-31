@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 16:10",
+"atualizado": "31/12 16:17",
 "alertas": [
 {
 "id": 2255,
@@ -74,6 +74,16 @@
 "f": "CNN Brasil",
 "t": "Gleisi anuncia que passou por uma cirurgia de emergência para retirada de tumor no intestino: \"Correu tudo bem\"",
 "l": "https://www.cnnbrasil.com.br/politica/gleisi-anuncia-que-passou-por-uma-cirurgia-de-emergencia-para-retirada-de-tumor-no-intestino-correu-tudo-bem/"
+},
+{
+"f": "Estadão",
+"t": "Gleisi Hoffmann revela cirurgia para retirar tumor e quimioterapia: ‘Volto à ativa`",
+"l": "https://www.estadao.com.br/politica/gleisi-hoffmann-revela-cirurgia-de-emergencia-para-retirada-de-tumor-volto-a-ativa-npr/"
+},
+{
+"f": "Folha",
+"t": "Gleisi diz que tirou tumor do intestino e que encerrou quimioterapia",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/gleisi-diz-que-tirou-tumor-do-intestino-e-que-encerrou-quimioterapia.shtml"
 }
 ]
 },
@@ -402,6 +412,11 @@
 "f": "Veja",
 "t": "Aéreas dos EUA pedem a Trump que não imponha tarifa de 10% sobre aviões brasileiros",
 "l": "https://veja.abril.com.br/mundo/aereas-dos-eua-pedem-a-trump-que-nao-imponha-tarifa-de-10-sobre-avioes-brasileiros/"
+},
+{
+"f": "CNN Brasil",
+"t": "Companhias aéreas dos EUA pedem para Trump não impor tarifas de 10% sobre aeronaves da Embraer",
+"l": "https://www.cnnbrasil.com.br/economia/money/negocios/companhias-aereas-dos-eua-pedem-para-trump-nao-impor-tarifas-de-10-sobre-aeronaves-da-embraer/"
 }
 ]
 },
@@ -1513,7 +1528,13 @@
 "sub": "ABAG pede ampliação de retaliação comercial contra UE, acirrando atrito tarifário com impacto no agro.",
 "hora": "30/12 18:40",
 "p": 1798666814,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Abag defende reciprocidade ampla diante de restrições europeias ao agro",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/abag-defende-reciprocidade-ampla-diante-de-restricoes-europeias-ao-agro.htm"
+}
+]
 },
 {
 "id": 2178,
@@ -3201,73 +3222,6 @@
 "f": "UOL",
 "t": "Alcolumbre aumenta auxílio-moradia e cota parlamentar para senadores a partir de 2027",
 "l": "https://mais.uol.com.br/v/17435954"
-}
-]
-},
-{
-"id": 2096,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do banco",
-"link": "https://g1.globo.com/politica/noticia/2026/12/29/banco-do-brasil-confirma-que-recebeu-indicacao-de-rossano-maranhao-para-presidencia-do-banco.ghtml",
-"sub": "O Banco do Brasil confirmou na tarde desta terça-feira (29) que recebeu a indicação, pelo presidente Luiz Inácio Lula da Silva (PT), de Rossano Maranhão para assumir a presidência do banco. Ele já presidiu o banco durante o primeiro mandato de Lula. O banco afirmou ainda que a indicação será submeti",
-"hora": "29/12 16:12",
-"p": 1798571540,
-"outros": [
-{
-"f": "CBN",
-"t": "Lula escolhe Rossano Maranhão para o comando do Banco do Brasil",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/29/lula-escolhe-rossano-maranhao-para-o-comando-do-banco-do-brasil.ghtml"
-},
-{
-"f": "UOL",
-"t": "BB confirma indicação de Rossano Maranhão para substituir Tarciana Medeiros",
-"l": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/29/bb-confirma-indicacao-de-rossano-maranhao-para-substituir-tarciana-medeiros.ghtm"
-},
-{
-"f": "UOL",
-"t": "BB confirma indicação de Rossano Maranhão para substituir Tarciana Medeiros",
-"l": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/29/bb-confirma-indicacao-de-rossano-maranhao-para-substituir-tarciana-medeiros.htm"
-},
-{
-"f": "O Globo",
-"t": "Governo Lula indica Rossano Maranhão para presidência do Banco do Brasil e confirma saída de Tarciana Medeiros",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/29/banco-do-brasil-confirma-troca-na-presidencia.ghtml"
-},
-{
-"f": "Veja",
-"t": "Rossano Maranhão é confirmado como novo presidente do Banco do Brasil",
-"l": "https://veja.abril.com.br/economia/rossano-maranhao-e-confirmado-como-novo-presidente-do-banco-do-brasil/"
-},
-{
-"f": "Metrópoles",
-"t": "Banco do Brasil: Lula oficializa troca no comando e indica Rossano Maranhão",
-"l": "https://www.metropoles.com/brasil/banco-do-brasil-lula-oficializa-troca-no-comando-e-indica-rossano-maranhao"
-},
-{
-"f": "Valor",
-"t": "Rossano Maranhão será novo presidente do BB no lugar de Tarciana Medeiros",
-"l": "https://valor.globo.com/financas/noticia/2026/12/29/bb-confirma-substituicao-de-tarciana-medeiros-por-rossano-maranhao-na-presidencia.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Banco do Brasil fecha em alta de mais de 2% após indicação de Rossano Maranhão à presidência",
-"l": "https://www.cnnbrasil.com.br/economia/money/mercado/banco-do-brasil-fecha-em-alta-de-mais-de-2-apos-indicacao-de-rossano-maranhao-a-presidencia/"
-},
-{
-"f": "G1",
-"t": "Ações do Banco do Brasil sobem 2,54% com confirmação de troca no comando",
-"l": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml"
-},
-{
-"f": "Veja",
-"t": "Ações do Banco do Brasil sobem 2,5% com Rossano Maranhão confirmado como presidente",
-"l": "https://veja.abril.com.br/economia/acoes-do-banco-do-brasil-sobem-25-com-rossano-maranhao-confirmado-como-presidente/"
-},
-{
-"f": "PlatôBR",
-"t": "Agro, capital e lucro em queda: os desafios do novo presidente do BB",
-"l": "https://platobr.com.br/agro-capital-e-lucro-em-queda-os-desafios-do-novo-presidente-do-bb"
 }
 ]
 }
