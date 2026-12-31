@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 13:52",
+"atualizado": "31/12 13:56",
 "alertas": [
+{
+"id": 2246,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Quem é Fernanda Machiavelli, ministra do Desenvolvimento Agrário e Agricultura Familiar",
+"link": "https://www.cnnbrasil.com.br/agro/quem-e-fernanda-machiavelli-ministra-do-desenvolvimento-agrario-e-agricultura-familiar/",
+"sub": "Perfil da nova ministra do Desenvolvimento Agrário e Agricultura Familiar é divulgado.",
+"hora": "31/12 13:56",
+"p": 1798736205,
+"outros": []
+},
 {
 "id": 2245,
 "nota": 7,
@@ -126,7 +137,13 @@
 "sub": "deputado federal Murilo Galdino (Republicanos-PB), que será o ministro da Pesca e Aquicultura no governo Lula 4, afirmou que seu compromisso à frente do ministério será transformar a vocação do Bras...",
 "hora": "31/12 10:46",
 "p": 1798724760,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Quem é Murilo Galdino, novo ministro da Pesca e Aquicultura",
+"l": "https://www.cnnbrasil.com.br/agro/quem-e-murilo-galdino-novo-ministro-da-pesca-e-aquicultura/"
+}
+]
 },
 {
 "id": 2235,
@@ -316,7 +333,7 @@
 },
 {
 "f": "Estadão",
-"t": "Desconto por litro da gasolina cai R$ 0,10 em janeiro",
+"t": "Governo prorroga desoneração da gasolina até 31 de janeiro, mas reduz desconto em R$ 0,10",
 "l": "https://www.estadao.com.br/economia/desconto-por-litro-da-gasolina-cai-r-010-em-janeiro/"
 }
 ]
@@ -3670,43 +3687,6 @@
 "hora": "29/12 13:53",
 "p": 1798563180,
 "outros": []
-},
-{
-"id": 2064,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Putin telefona para o presidente de Cuba e expressa solidariedade ante ataque ‘ilegal’ dos EUA",
-"link": "https://valor.globo.com/mundo/noticia/2026/12/29/putin-telefona-para-o-presidente-de-cuba-e-expressa-solidariedade-ante-ataque-ilegal-dos-eua.ghtml",
-"sub": "O presidente russo, Vladimir Putin, telefonou na terça-feira para Miguel Díaz-Canel, seu homólogo cubano, para expressar sua solidariedade ao povo cubano em relação ao que o Kremlin classificou como um ataque ilegal dos EUA a Havana. Cuba tem sido um ponto de tensão nas relações entre Moscou e Washi",
-"hora": "29/12 13:52",
-"p": 1798563125,
-"outros": [
-{
-"f": "SBT News",
-"t": "Embaixador dos EUA na ONU defende ataque a Cuba: “defesa do povo americano”",
-"l": "https://sbtnews.sbt.com.br/noticia/mundo/embaixador-dos-eua-na-onu-defende-ataque-a-cuba-defesa-ao-povo-americano"
-},
-{
-"f": "Metrópoles",
-"t": "ONU: representante dos EUA diz que Trump cumpriu seu dever ao invadir Cuba",
-"l": "https://www.metropoles.com/mundo/onu-representante-dos-eua-diz-que-trump-cumpriu-seu-dever-ao-invadir-cuba"
-},
-{
-"f": "CNN Brasil",
-"t": "Em gesto a Cuba, embaixador do Brasil fará discurso em espanhol na ONU",
-"l": "https://www.cnnbrasil.com.br/blogs/priscila-yazbek/internacional/em-gesto-a-cuba-embaixador-do-brasil-fara-discurso-em-espanhol-na-onu/"
-},
-{
-"f": "UOL",
-"t": "Putin liga para presidente cubano para expressar solidariedade sobre ataque \"ilegal\" dos EUA",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/putin-liga-para-presidente-cubano-para-expressar-solidariedade-sobre-ataque-ilegal-dos-eua.htm"
-},
-{
-"f": "UOL",
-"t": "Putin abordou bombardeio dos EUA contra Cuba em ligação com Trump, diz Kremlin",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/putin-abordou-bombardeio-dos-eua-contra-cuba-em-ligacao-com-trump-diz-kremlin.htm"
-}
-]
 }
 ]
 }
