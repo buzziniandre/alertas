@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 14:31",
+"atualizado": "31/12 14:33",
 "alertas": [
+{
+"id": 2249,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Alckmin anuncia coordenador de programa contra violência no ES como secretário-executivo na Segurança",
+"link": "https://www1.folha.uol.com.br/cotidiano/2026/12/alckmin-anuncia-coordenador-de-programa-contra-violencia-no-es-como-secretario-executivo-na-seguranca.shtml",
+"sub": "Alckmin anuncia novo secretário-executivo do Ministério da Segurança Pública.",
+"hora": "31/12 14:30",
+"p": 1798738200,
+"outros": []
+},
 {
 "id": 2248,
 "nota": 8,
