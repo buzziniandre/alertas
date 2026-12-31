@@ -1,5 +1,5 @@
 {
-"atualizado": "30/12 22:56",
+"atualizado": "31/12 00:07",
 "alertas": [
 {
 "id": 2217,
@@ -10,7 +10,13 @@
 "sub": "Só no 11º mês de 2026, o deficit primário somou R$ 2,4 bilhões, segundo o Banco Central",
 "hora": "30/12 22:55",
 "p": 1798682147,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Governo quer levar a estados modelo de núcleo que unifica área administrativa de ministérios",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/governo-quer-levar-a-estados-modelo-de-nucleo-que-unifica-area-administrativa-de-ministerios.shtml"
+}
+]
 },
 {
 "id": 2216,
@@ -59,6 +65,11 @@
 "f": "UOL",
 "t": "Lula: Queremos compromisso da bancada inteira de votar com o governo",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/lula-queremos-compromisso-da-bancada-inteira-de-votar-com-o-governo.htm"
+},
+{
+"f": "Folha",
+"t": "Bancada do Republicanos no Senado diz que se manterá na oposição, apesar de ministros",
+"l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/bancada-do-republicanos-no-senado-diz-que-se-mantera-na-oposicao-apesar-de-ministros.shtml"
 }
 ]
 },
@@ -121,7 +132,13 @@
 "sub": "Presidente compara justificativa do governo Trump à usada para invadir o Iraque em 2003 e defende a soberania cubana",
 "hora": "30/12 20:55",
 "p": 1798674958,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Destino de Cuba ainda depende da política eleitoral nos EUA",
+"l": "https://www1.folha.uol.com.br/colunas/lucia-guimaraes/2026/12/destino-de-cuba-ainda-depende-da-politica-eleitoral-nos-eua.shtml"
+}
+]
 },
 {
 "id": 2207,
@@ -182,6 +199,11 @@
 "f": "O Globo",
 "t": "BRB suspende Pix após 'ocorrência de segurança' e diz que clientes não tiveram prejuízo",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/30/brb-suspende-pix-apos-ocorrencia-de-seguranca-e-diz-que-clientes-nao-tiveram-prejuizo.ghtml"
+},
+{
+"f": "SBT News",
+"t": "BRB suspende Pix após ocorrência de segurança interna",
+"l": "https://sbtnews.sbt.com.br/noticia/brasil/brb-suspende-pix-apos-ocorrencia-de-seguranca-interna"
 }
 ]
 },
@@ -260,7 +282,13 @@
 "sub": "Comentários recentes do advogado Marco Aurélio de Carvalho estão incomodando os presidentes do Senado e Câmara. O presidente Lula confirmou nesta quarta-feira (30) o atual presidente do Grupo Prerrogativa como o novo ministro da Justiça. Lula oficializa os 41 nomes que vão comandar ministérios no pr",
 "hora": "30/12 19:46",
 "p": 1798670790,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Fundador do 'Prerrô', amigo de Lula será ministro da Justiça após oposição a Lava Jato e desconfiança do STF",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/fundador-do-prerro-amigo-de-lula-sera-ministro-da-justica-apos-oposicao-a-lava-jato-e-desconfianca-do-stf.shtml"
+}
+]
 },
 {
 "id": 2197,
@@ -286,6 +314,11 @@
 "f": "CNN Brasil",
 "t": "Lula deixa Marina no escuro e fala sobre cansaço é mal recebida",
 "l": "https://www.cnnbrasil.com.br/blogs/isabel-mega/politica/lula-deixa-marina-no-escuro-e-fala-sobre-cansaco-e-mal-recebida/"
+},
+{
+"f": "Metrópoles",
+"t": "Marina rebate Lula após ficar sem ministério e diz que não está cansada",
+"l": "https://www.metropoles.com/brasil/marina-rebate-lula-apos-ficar-sem-ministerio-e-diz-que-nao-esta-cansada"
 }
 ]
 },
@@ -348,7 +381,13 @@
 "sub": "O presidente Lula (PT) oficializou Jorge Viana como ministro do Meio Ambiente, deixando Marina Silva de fora do cargo ?ocupado por ela no último mandato.",
 "hora": "30/12 19:31",
 "p": 1798669910,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Marina Silva deseja sorte a Jorge Viana no Ministério do Meio Ambiente e discorda de fala de Lula sobre estar cansada",
+"l": "https://www.cnnbrasil.com.br/politica/marina-silva-deseja-sorte-a-jorge-viana-no-ministerio-do-meio-ambiente-e-discorda-de-fala-de-lula-sobre-estar-cansada/"
+}
+]
 },
 {
 "id": 2192,
@@ -399,6 +438,16 @@
 "f": "Estadão",
 "t": "Lula completa Esplanada com recorde de 41 ministros e abre espaço para partidos de centro",
 "l": "https://www.estadao.com.br/politica/lula-anuncia-novos-nomes-para-4-mandato-e-completa-esplanada-com-41-ministros-veja-quem-sao/"
+},
+{
+"f": "G1",
+"t": "Lula dá maior número de ministérios ao PT no próximo governo e inclui Centrão no cálculo para garantir governabilidade",
+"l": "https://g1.globo.com/politica/noticia/2026/12/31/lula-da-maior-numero-de-ministerios-ao-pt-no-proximo-governo-e-inclui-centrao-no-calculo-para-garantir-governabilidade.ghtml"
+},
+{
+"f": "PlatôBR",
+"t": "O que a composição da nova Esplanada indica sobre o Lula 4",
+"l": "https://platobr.com.br/o-que-a-composicao-da-nova-esplanada-indica-sobre-o-lula-4"
 }
 ]
 },
@@ -416,6 +465,11 @@
 "f": "UOL",
 "t": "Secom divulga lista completa de ministros de Lula com nomes restantes",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/secom-divulga-lista-completa-de-ministros-de-lula-com-nomes-restantes.htm"
+},
+{
+"f": "Poder360",
+"t": "Saiba quem são os 41 ministros do Lula 4",
+"l": "https://www.poder360.com.br/poder-governo/saiba-quem-sao-os-41-ministros-do-lula-4/"
 }
 ]
 },
@@ -475,6 +529,16 @@
 "f": "Folha",
 "t": "Linha de crédito do governo para socorrer aéreas prevê até R$ 972 milhões por companhia",
 "l": "https://c-level.folha.uol.com.br/negocios/2026/12/linha-de-credito-do-governo-para-socorrer-aereas-preve-ate-r-972-milhoes-por-companhia.shtml"
+},
+{
+"f": "Estadão",
+"t": "Governo define regras para financiamentos a companhias aéreas; teto será de R$ 972 milhões",
+"l": "https://www.estadao.com.br/economia/governo-define-regras-para-financiamentos-a-companhias-aereas-teto-sera-de-r-972-milhoes/"
+},
+{
+"f": "Poder360",
+"t": "Aéreas terão até R$ 3 bilhões em crédito com risco da União",
+"l": "https://www.poder360.com.br/poder-economia/aereas-terao-ate-r-3-bilhoes-em-credito-com-risco-da-uniao/"
 }
 ]
 },
@@ -3978,17 +4042,6 @@
 "sub": "O Senac e o Sesc terão R$ 589 milhões a menos em recursos em 2027, segundo estimativa das próprias instituições. A redução decorre do Imposto Seletivo —apelidado de \"Imposto do Pecado\" —, que dobra de 3,5% para 7% a remuneração da Receita Federal pela arrecadação das contribuições do Sistema S. A mu",
 "hora": "29/12 00:08",
 "p": 1798513680,
-"outros": []
-},
-{
-"id": 2016,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Lula vai reunir ministros que vão deixar pastas antes de nova leva de anúncio",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/29/lula-vai-reunir-ministros-que-vao-deixar-pastas-antes-de-nova-leva-de-anuncio.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva deve se reunir nos próximos dias com uma série de ministros que deixarão seus cargos, em meio à montagem do governo para o quarto mandato do petista. A expectativa é que os encontros comecem nesta terça-feira e ocorram antes de uma nova rodada de anúncios da eq",
-"hora": "29/12 00:00",
-"p": 1798513200,
 "outros": []
 }
 ]
