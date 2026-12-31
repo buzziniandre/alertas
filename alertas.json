@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 14:17",
+"atualizado": "31/12 14:24",
 "alertas": [
 {
 "id": 2248,
@@ -3623,28 +3623,6 @@
 "f": "CNN Brasil",
 "t": "Lula convida Marco Aurélio de Carvalho para assumir comando do Ministério da Justiça",
 "l": "https://www.cnnbrasil.com.br/blogs/isabel-mega/politica/lula-convida-marco-aurelio-de-carvalho-para-assumir-comando-do-ministerio-da-justica/"
-}
-]
-},
-{
-"id": 2069,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Cuba acusa EUA de agressão e promete resistir a novos ataques",
-"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/29/cuba-conselho-de-seguranca-na-onu.ghtm",
-"sub": "representante de Cuba na Organização das Nações Unidas, o embaixador Ernesto Soberón Guzmán, acusou os Estados Unidos de promover uma agressão militar contra a ilha e afirmou que o país está prepara...",
-"hora": "29/12 14:20",
-"p": 1798564838,
-"outros": [
-{
-"f": "UOL",
-"t": "Cuba insta ONU a \"impedir uma nova agressão\" dos EUA (embaixador)",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/cuba-insta-onu-a-impedir-uma-nova-agressao-dos-eua-embaixador.htm"
-},
-{
-"f": "CNN Brasil",
-"t": "EUA defendem ataques a Cuba e dizem que país recebeu ajuda do Irã para estocar tecnologia",
-"l": "https://www.cnnbrasil.com.br/internacional/eua-defendem-ataques-a-cuba-e-dizem-que-pais-recebeu-ajuda-do-ira-para-estocar-tecnologia/"
 }
 ]
 }
