@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 00:14",
+"atualizado": "31/12 00:32",
 "alertas": [
+{
+"id": 2219,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Trump avalia novos ataques ao Irã, dizem fontes",
+"link": "https://www.cnnbrasil.com.br/internacional/trump-avalia-novos-ataques-ao-ira/",
+"sub": "Possível escalada militar no Irã aumenta prêmio de risco global e pressão sobre preços de petróleo.",
+"hora": "31/12 00:32",
+"p": 1798687957,
+"outros": []
+},
 {
 "id": 2218,
 "nota": 7,
