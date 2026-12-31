@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 12:56",
+"atualizado": "31/12 12:59",
 "alertas": [
 {
 "id": 2243,
@@ -3781,38 +3781,6 @@
 "hora": "29/12 12:56",
 "p": 1798559765,
 "outros": []
-},
-{
-"id": 2052,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Na ONU, Rússia acusa EUA de neocolonialismo após ataque contra Cuba",
-"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/na-onu-russia-acusa-eua-de-neocolonialismo-apos-ataque-contra-cuba.htm",
-"sub": "Na ONU, Rússia acusa EUA de neocolonialismo após ataque contra Cuba",
-"hora": "29/12 12:53",
-"p": 1798559630,
-"outros": [
-{
-"f": "Poder360",
-"t": "ONU diz que ataque dos EUA contra Cuba viola direito internacional",
-"l": "https://www.poder360.com.br/poder-videos/onu-diz-que-ataque-dos-eua-contra-cuba-viola-direito-internacional/"
-},
-{
-"f": "Veja",
-"t": "Na ONU, China e Rússia dizem que ataque a Cuba é ‘lei da selva’ e ‘neocolonialismo’ dos EUA",
-"l": "https://veja.abril.com.br/mundo/na-onu-china-e-russia-dizem-que-ataque-a-cuba-e-lei-da-selva-e-neocolonialismo-dos-eua/"
-},
-{
-"f": "UOL",
-"t": "Cuba acusa na ONU os EUA de colocar \"em grave perigo a segurança regional e internacional\" (embaixador)",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/cuba-acusa-na-onu-os-eua-de-colocar-em-grave-perigo-a-seguranca-regional-e-internacional-embaixador.htm"
-},
-{
-"f": "Metrópoles",
-"t": "ONU: Rússia diz que ataque a Cuba é sinal alarmante para a América Latina",
-"l": "https://www.metropoles.com/mundo/onu-russia-diz-que-ataque-a-cuba-e-sinal-alarmante-para-a-america-latina"
-}
-]
 }
 ]
 }
