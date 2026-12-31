@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 10:09",
+"atualizado": "31/12 10:23",
 "alertas": [
 {
 "id": 2233,
@@ -3826,23 +3826,6 @@
 "f": "CNN Brasil",
 "t": "Lula escolhe Joenia Wapichana para Ministério dos Povos Indígenas",
 "l": "https://www.cnnbrasil.com.br/politica/lula-escolhe-joenia-wapichana-para-ministerio-dos-povos-indigenas/"
-}
-]
-},
-{
-"id": 2040,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "EUA invoca ameaça a exportações de petróleo para justificar ataque em Cuba, mas setor questiona",
-"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/eua-invoca-ameaca-a-exportacoes-de-petroleo-para-justificar-ataque-em-cuba-mas-setor-questiona.htm",
-"sub": "Uma das razões alegadas pelo governo de Donald Trump para atacar Cuba foi uma suposta ameaça às exportações americanas de petróleo e gás natural, uma afirmação que especialistas consideram duvidosa.",
-"hora": "29/12 10:14",
-"p": 1798550052,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Trump joga golfe um dia após ataque dos EUA a Cuba",
-"l": "https://www.cnnbrasil.com.br/internacional/trump-joga-golfe-um-dia-apos-ataque-dos-eua-a-cuba/"
 }
 ]
 }
