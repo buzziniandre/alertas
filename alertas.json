@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 16:20",
+"atualizado": "31/12 16:38",
 "alertas": [
 {
 "id": 2256,
@@ -95,6 +95,11 @@
 "f": "Folha",
 "t": "Gleisi diz que tirou tumor do intestino e que encerrou quimioterapia",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/gleisi-diz-que-tirou-tumor-do-intestino-e-que-encerrou-quimioterapia.shtml"
+},
+{
+"f": "Poder360",
+"t": "Gleisi revela que retirou tumor do intestino",
+"l": "https://www.poder360.com.br/poder-gente/gleisi-revela-que-retirou-tumor-do-intestino/"
 }
 ]
 },
@@ -3189,50 +3194,6 @@
 "f": "Metrópoles",
 "t": "O comentário de Gilmar após convite de Lula para Marco Aurélio na Justiça",
 "l": "https://www.metropoles.com/colunas/andreza-matais/o-comentario-de-gilmar-apos-convite-de-lula-para-marco-aurelio-na-justica"
-}
-]
-},
-{
-"id": 2098,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Nunes autoriza R$ 1,4 bilhão a consórcio que vai implantar bonde no centro de SP sem licitação",
-"link": "https://www1.folha.uol.com.br/cotidiano/2026/12/nunes-autoriza-r-14-bilhao-a-consorcio-que-vai-implantar-bonde-no-centro-de-sp-sem-licitacao.shtml",
-"sub": "A gestão do prefeito Ricardo Nunes ( MDB ) autorizou o empenho de R$ 1,4 bilhão em favor do Consórcio Transvida, responsável pela operação de linhas de ônibus e trólebus na região central da capital paulista, para a implantação do bonde de São Paulo , sistema de transporte elétrico que circulará pel",
-"hora": "29/12 16:31",
-"p": 1798572660,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Nunes aprova R$ 1,4 bilhão a consórcio que irá operar bonde no Centro de SP",
-"l": "https://www.metropoles.com/sao-paulo/nunes-aprova-r-1-bilhao-a-consorcio-que-ira-operar-bonde-no-centro-de-sp"
-}
-]
-},
-{
-"id": 2097,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Alcolumbre promulga reajustes salariais para servidores do TCU, MPU, Judiciário e Senado",
-"link": "https://www.estadao.com.br/politica/alcolumbre-promulga-reajustes-salariais-para-servidores-do-tcu-mpu-judiciario-e-cnmp-nprp/",
-"sub": "Presidente do Senado promulga reajustes salariais para servidores do Judiciário, TCU, MPU e Senado, gerando impacto fiscal adicional.",
-"hora": "29/12 16:28",
-"p": 1798572530,
-"outros": [
-{
-"f": "UOL",
-"t": "Alcolumbre promulga reajustes salariais para servidores do TCU, MPU, Judiciário e Senado",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/29/alcolumbre-promulga-reajustes-salariais-para-servidores-do-tcu-mpu-judiciario-e-senado.htm"
-},
-{
-"f": "Valor",
-"t": "Alcolumbre autoriza aumento do auxílio-moradia e da cota parlamentar dos senadores",
-"l": "https://valor.globo.com/politica/noticia/2026/12/29/alcolumbre-autoriza-aumento-do-auxilio-moradia-e-da-cota-parlamentar-dos-senadores.ghtml"
-},
-{
-"f": "UOL",
-"t": "Alcolumbre aumenta auxílio-moradia e cota parlamentar para senadores a partir de 2027",
-"l": "https://mais.uol.com.br/v/17435954"
 }
 ]
 }
