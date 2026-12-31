@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 09:52",
+"atualizado": "31/12 10:07",
 "alertas": [
 {
 "id": 2233,
@@ -10,7 +10,13 @@
 "sub": "O petróleo opera em forte alta na manhã desta quinta-feira (31), em meio a informações de que Donald Trump , presidente dos Estados Unidos , estaria considerando novos ataques ao Irã . Leia mais (12/31/2026 - 09h46)",
 "hora": "31/12 09:46",
 "p": 1798721160,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Ouro sobe no último pregão do ano, mas caminha para pior desempenho anual desde 2013",
+"l": "https://valor.globo.com/financas/noticia/2026/12/31/ouro-sobe-no-ltimo-prego-do-ano-mas-caminha-para-pior-desempenho-anual-desde-2013.ghtml"
+}
+]
 },
 {
 "id": 2234,
@@ -662,6 +668,11 @@
 "f": "Poder360",
 "t": "Preterida para o Meio Ambiente, Marina contesta Lula e nega estar cansada",
 "l": "https://www.poder360.com.br/poder-governo/preterida-para-o-meio-ambiente-marina-contesta-lula-e-nega-estar-cansada/"
+},
+{
+"f": "O Globo",
+"t": "Erika Hilton e Sônia Guajajara lamentam Marina Silva fora do Ministério do Meio Ambiente",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/31/erika-hilton-e-sonia-guajajara-lamentam-marina-silva-fora-do-ministerio-do-meio-ambiente.ghtml"
 }
 ]
 },
@@ -3844,17 +3855,6 @@
 "sub": "Ainda que a perspectiva de altas dos juros nos Estados Unidos torne o primeiro semestre de 2027 mais desafiador para os mercados emergentes, o real pode se destacar entre os pares com a ajuda de fatores domésticos e, na segunda metade do ano, de uma eventual perda de força do dólar no mundo. A persp",
 "hora": "29/12 10:02",
 "p": 1798549320,
-"outros": []
-},
-{
-"id": 2038,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Ataque com drone mata marinheiro indiano no Estreito de Ormuz",
-"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/ataque-com-drone-mata-marinheiro-indiano-no-estreito-de-ormuz.htm",
-"sub": "MUMBAI, 29 Dez (Reuters) - Um ataque com drone a um navio ?comercial com bandeira de ?Antígua e Barbuda no Estreito de Ormuz matou um marinheiro indiano, informou a ?Índia nesta ?terça-feira, ?enquanto as tensões continuam aumentando ?no Oriente Médio.",
-"hora": "29/12 09:59",
-"p": 1798549141,
 "outros": []
 }
 ]
