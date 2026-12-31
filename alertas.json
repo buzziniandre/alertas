@@ -1,6 +1,28 @@
 {
-"atualizado": "31/12 15:54",
+"atualizado": "31/12 15:59",
 "alertas": [
+{
+"id": 2255,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Fonteles associa ida ao MEC à votação de Lula no Piauí",
+"link": "https://www.poder360.com.br/poder-governo/fonteles-associa-ida-ao-mec-a-votacao-de-lula-no-piaui/",
+"sub": "Governador afirma que Estado deu ao presidente a maior votação proporcional do país e diz que mudança trará mais investimentos à região",
+"hora": "31/12 15:57",
+"p": 1798743474,
+"outros": []
+},
+{
+"id": 2254,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Trump diz que ainda não decidiu se fará novos ataques no Irã; Teerã diz estar preparada",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/31/trump-diz-que-ainda-nao-decidiu-se-retoma-grandes-ataques-ao-ira.ghtm",
+"sub": "Donald Trump disse ao Axios que ainda não decidiu se vai retomar grandes ataques contra o Irã. Uma autoridade israelense disse ao site americano que o republicano avalia novas investidas para forçar o país a retomar as negociações. Teerã, por sua vez, disse estar preparada para reagir, se necessário",
+"hora": "31/12 15:56",
+"p": 1798743362,
+"outros": []
+},
 {
 "id": 2253,
 "nota": 7,
@@ -3236,23 +3258,6 @@
 "f": "PlatôBR",
 "t": "Agro, capital e lucro em queda: os desafios do novo presidente do BB",
 "l": "https://platobr.com.br/agro-capital-e-lucro-em-queda-os-desafios-do-novo-presidente-do-bb"
-}
-]
-},
-{
-"id": 2092,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Tesouro prevê déficit de até 0,5% do PIB em 2026, mas garante cumprimento da meta",
-"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/tesouro-preve-deficit-de-ate-05-do-pib-em-2026-mas-garante-cumprimento-da-meta/",
-"sub": "Tesouro prevê déficit de até 0,5% do PIB em 2026, sinalizando cumprimento da meta fiscal.",
-"hora": "29/12 15:59",
-"p": 1798570752,
-"outros": [
-{
-"f": "Poder360",
-"t": "Tesouro estima em 0,5% do PIB o deficit do governo Lula em 2026",
-"l": "https://www.poder360.com.br/poder-governo/tesouro-estima-em-05-do-pib-o-deficit-do-governo-lula-em-2026/"
 }
 ]
 },
