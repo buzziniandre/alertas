@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 14:15",
+"atualizado": "31/12 14:17",
 "alertas": [
+{
+"id": 2248,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Petróleo sobe 6,6% após notícia de que Trump avalia ataques ao Irã",
+"link": "https://www.poder360.com.br/poder-internacional/petroleo-sobe-66-apos-noticia-de-que-trump-avalia-ataques-ao-ira/",
+"sub": "Presidente dos EUA discute alternativas militares após impasse nas negociações com Teerã e tensão no estreito de Ormuz",
+"hora": "31/12 14:16",
+"p": 1798737387,
+"outros": []
+},
 {
 "id": 2246,
 "nota": 7,
