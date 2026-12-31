@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 05:34",
+"atualizado": "31/12 05:43",
 "alertas": [
+{
+"id": 2223,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Posse será ‘a toque de caixa’ no Planalto, mas Lula pretende prestigiar Trabuco na Fazenda",
+"link": "https://www.estadao.com.br/politica/coluna-do-estadao/posse-sera-a-toque-de-caixa-no-planalto-mas-lula-pretende-prestigiar-trabuco-na-fazenda/",
+"sub": "Lula pretende prestigiar a posse de Trabuco no Ministério da Fazenda, sinalizando apoio à equipe econômica.",
+"hora": "31/12 05:30",
+"p": 1798705800,
+"outros": []
+},
 {
 "id": 2222,
 "nota": 7,
