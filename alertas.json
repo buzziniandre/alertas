@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 11:58",
+"atualizado": "31/12 12:12",
 "alertas": [
+{
+"id": 2241,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Trump considera nova ofensiva contra Irã, diz “WSJ”",
+"link": "https://www.poder360.com.br/poder-internacional/trump-considera-nova-ofensiva-contra-ira-diz-wsj/",
+"sub": "Segundo jornal, presidente norte-americano está insatisfeito com a falta de avanços nas negociações diplomáticas e a intensificação dos ataques a embarcações no estreito de Ormuz",
+"hora": "31/12 12:10",
+"p": 1798729812,
+"outros": []
+},
 {
 "id": 2239,
 "nota": 7,
@@ -249,7 +260,13 @@
 "sub": "Petróleo sobe mais de 5% devido a temor de ataques dos EUA ao Irã, impactando ativos globais e o câmbio.",
 "hora": "31/12 08:14",
 "p": 1798715699,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Bolsas de NY caem com disparada do petróleo e temor de novos ataques dos EUA ao Irã",
+"l": "https://valor.globo.com/financas/noticia/2026/12/31/bolsas-de-ny-caem-com-disparada-do-petroleo-e-temor-de-novos-ataques-dos-eua-ao-ira.ghtml"
+}
+]
 },
 {
 "id": 2225,
