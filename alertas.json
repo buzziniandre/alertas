@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 05:06",
+"atualizado": "31/12 05:22",
 "alertas": [
 {
 "id": 2222,
@@ -3958,23 +3958,6 @@
 "hora": "29/12 05:30",
 "p": 1798533000,
 "outros": []
-},
-{
-"id": 2023,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Casa Branca mantém novos ataques a Cuba em aberto antes de reunião no Conselho de Segurança da ONU",
-"link": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/29/casa-branca-mantem-novos-ataques-a-cuba-em-aberto-antes-de-reuniao-no-conselho-de-seguranca-da-onu.htm",
-"sub": "pós ofensiva da madrugada de segunda-feira (28) e rompimento diplomático anunciado por Havana, Washington pressiona por mudanças na ilha sob protagonismo do secretário de Estado dos Estados Unidos, M...",
-"hora": "29/12 05:13",
-"p": 1798532024,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Casa Branca enfrenta pressão sobre ataques a Cuba e EUA avaliam próximos passos",
-"l": "https://www.cnnbrasil.com.br/internacional/casa-branca-enfrenta-pressao-sobre-ataques-a-cuba-e-eua-avaliam-proximos-passos/"
-}
-]
 },
 {
 "id": 2028,
