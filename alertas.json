@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 08:48",
+"atualizado": "31/12 08:57",
 "alertas": [
 {
 "id": 2229,
@@ -37,6 +37,11 @@
 "f": "CNN Brasil",
 "t": "Governo prorroga desoneração da gasolina até 31 de janeiro",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro/"
+},
+{
+"f": "Poder360",
+"t": "Desoneração da gasolina vai até 31 de janeiro, com novo corte",
+"l": "https://www.poder360.com.br/poder-economia/desoneracao-da-gasolina-vai-ate-31-de-janeiro-com-novo-corte/"
 }
 ]
 },
@@ -143,7 +148,13 @@
 "sub": "Possível escalada militar no Irã aumenta prêmio de risco global e pressão sobre preços de petróleo.",
 "hora": "31/12 00:32",
 "p": 1798687957,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Trump avalia atacar Irã para retomar negociações, diz site",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/31/trump-avalia-atacar-ira-para-retomar-negociacoes-diz-autoridade.ghtm"
+}
+]
 },
 {
 "id": 2218,
@@ -3869,17 +3880,6 @@
 "l": "https://www1.folha.uol.com.br/mundo/2026/12/premie-do-reino-unido-cita-falta-de-evidencias-e-diz-que-nao-apoia-ataque-dos-eua-a-cuba.shtml"
 }
 ]
-},
-{
-"id": 2032,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Petróleo sobe com ataques em Ormuz e rejeição do Irã à proposta de negociação dos EUA",
-"link": "https://valor.globo.com/financas/noticia/2026/12/29/petrleo-sobe-com-ataques-em-ormuz-e-rejeio-do-ir-proposta-de-negociao-dos-eua.ghtml",
-"sub": "Os preços do petróleo operam em alta, diante de novos ataques a embarcações no Estreito de Ormuz e da renovação das tensões geopolíticas no Golfo Pérsico, que alimentam as preocupações com possíveis interrupções na oferta da commodity. O Irã rejeitou uma proposta dos Estados Unidos para negociações",
-"hora": "29/12 08:46",
-"p": 1798544765,
-"outros": []
 }
 ]
 }
