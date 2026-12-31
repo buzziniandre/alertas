@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 07:47",
+"atualizado": "31/12 08:31",
 "alertas": [
+{
+"id": 2226,
+"nota": 9,
+"fonte": "G1",
+"titulo": "Governo mantém desoneração do etanol até o fim de janeiro, mas reduz benefício da gasolina em R$ 0,10 por litro",
+"link": "https://g1.globo.com/economia/noticia/2026/12/31/governo-mantem-desoneracao-do-etanol-ate-o-fim-de-janeiro-mas-reduz-beneficio-da-gasolina-em-r-010-por-litro.ghtml",
+"sub": "O Ministério da Fazenda informou nesta quinta-feira (31) que o governo decidiu manter a desoneração sobre o etanol e sobre a gasolina até o fim de janeiro. Entretanto, o subsídio para a gasolina foi reduzido em R$ 0,10. Ao invés de R$ 0,89 por litro, será de R$ 0,79 por litro a partir do início de 2",
+"hora": "31/12 08:27",
+"p": 1798716459,
+"outros": []
+},
 {
 "id": 2225,
 "nota": 9,
@@ -76,6 +87,11 @@
 "f": "UOL",
 "t": "Trump impõe tarifa de 15% sobre a importação de cobre a partir de 2027",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/31/trump-impoe-tarifa-de-15-sobre-a-importacao-de-cobre-a-partir-de-2027.ghtm"
+},
+{
+"f": "Valor",
+"t": "Trump anuncia tarifa de importação de 15% sobre cobre refinado",
+"l": "https://valor.globo.com/mundo/noticia/2026/12/31/trump-anuncia-tarifa-de-importao-de-15-pontos-percentuais-sobre-cobre-refinado.ghtml"
 }
 ]
 },
@@ -369,6 +385,11 @@
 "f": "Valor",
 "t": "‘Garimpeiro de dinheiro perdido’, Moretti vence resistências e segue no Planejamento",
 "l": "https://valor.globo.com/politica/noticia/2026/12/30/garimpeiro-de-dinheiro-perdido-moretti-vence-resistncias-e-segue-no-planejamento.ghtml"
+},
+{
+"f": "Valor",
+"t": "BRB diz que identificou ‘ocorrência de segurança restrita’ relativa ao Pix",
+"l": "https://valor.globo.com/financas/noticia/2026/12/31/brb-diz-que-identificou-ocorrncia-de-segurana-restrita-relativa-ao-pix.ghtml"
 }
 ]
 },
@@ -496,6 +517,11 @@
 "f": "CNN Brasil",
 "t": "Marina Silva deseja sorte a Jorge Viana no Ministério do Meio Ambiente e discorda de fala de Lula sobre estar cansada",
 "l": "https://www.cnnbrasil.com.br/politica/marina-silva-deseja-sorte-a-jorge-viana-no-ministerio-do-meio-ambiente-e-discorda-de-fala-de-lula-sobre-estar-cansada/"
+},
+{
+"f": "Poder360",
+"t": "Preterida para o Meio Ambiente, Marina contesta Lula e nega estar cansada",
+"l": "https://www.poder360.com.br/poder-governo/preterida-para-o-meio-ambiente-marina-contesta-lula-e-nega-estar-cansada/"
 }
 ]
 },
