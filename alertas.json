@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 08:31",
+"atualizado": "31/12 08:33",
 "alertas": [
 {
 "id": 2226,
@@ -3852,28 +3852,6 @@
 "hora": "29/12 08:39",
 "p": 1798544372,
 "outros": []
-},
-{
-"id": 2029,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Chanceler da China condena ataque a Cuba, mas reafirma estabilidade com os EUA",
-"link": "https://www1.folha.uol.com.br/mundo/2026/12/chanceler-da-china-condena-ataque-a-cuba-mas-reafirma-estabilidade-com-os-eua.shtml",
-"sub": "O chanceler da China , Wang Yi, tornou-se nesta terça-feira (29) a mais alta autoridade do país a condenar os ataques americanos contra Cuba , realizados na madrugada de segunda (28). Ao mesmo tempo, o diplomata reafirmou a estabilidade das relações entre seu país e os Estados Unidos , indicando que",
-"hora": "29/12 08:30",
-"p": 1798543800,
-"outros": [
-{
-"f": "Veja",
-"t": "China alerta que ataque contra Cuba pode ‘minar’ paz em toda a América Latina",
-"l": "https://veja.abril.com.br/mundo/china-alerta-que-ataque-contra-cuba-pode-minar-paz-em-toda-a-america-latina/"
-},
-{
-"f": "Folha",
-"t": "Ataque dos EUA a Cuba testa disposição da China de manter apoio econômico à ilha",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/ataque-dos-eua-a-cuba-testam-disposicao-da-china-de-manter-apoio-economico-a-ilha.shtml"
-}
-]
 },
 {
 "id": 2030,
