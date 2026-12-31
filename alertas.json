@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 10:54",
+"atualizado": "31/12 11:17",
 "alertas": [
 {
 "id": 2236,
@@ -87,6 +87,11 @@
 "f": "UOL",
 "t": "Irã afirma que suas tropas estão \"prontas\" ante um eventual ataque dos EUA",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/31/ira-afirma-que-suas-tropas-estao-prontas-ante-um-eventual-ataque-dos-eua.htm"
+},
+{
+"f": "Folha",
+"t": "Irã diz estar mais pronto do que nunca para voltar à guerra contra os EUA",
+"l": "https://www1.folha.uol.com.br/mundo/2026/12/ira-diz-estar-mais-pronto-do-que-nunca-para-voltar-a-guerra-contra-os-eua.shtml"
 }
 ]
 },
@@ -99,7 +104,13 @@
 "sub": "O setor de aviação dos Estados Unidos fez um apelo nesta quarta-feira (30) ao governo de Donald Trump para não impor tarifas de 10% sobre aeronaves brasileiras importadas , argumentando que isso acarretaria custos significativos para as companhias aéreas que aguardam a entrega de aeronaves Embraer E",
 "hora": "31/12 08:45",
 "p": 1798717500,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Aéreas americanas pedem que Trump não aplique tarifas sobre aviões brasileiros, diz agência Reuters",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/31/aereas-americanas-pedem-que-trump-nao-aplique-tarifas-sobre-avioes-brasileiros-diz-agencia-reuters.ghtml"
+}
+]
 },
 {
 "id": 2228,
@@ -480,6 +491,11 @@
 "f": "Folha",
 "t": "Marina rebate Lula após ficar fora do novo governo e nega estar cansada",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/marina-rebate-lula-apos-ficar-fora-do-novo-governo-e-nega-estar-cansada.shtml"
+},
+{
+"f": "UOL",
+"t": "Marina Silva rebate Lula: 'Concordar que estou cansada seria concordar que cansei de viver'",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/marina-silva-rebate-lula-concordar-que-estou-cansada-seria-concordar-que-cansei-de-viver.htm"
 }
 ]
 },
@@ -700,6 +716,11 @@
 "f": "Folha",
 "t": "Após vencer 'fogo amigo', Fonteles assume riscos ao trocar Piauí por MEC, dizem especialistas",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/apos-vencer-fogo-amigo-fonteles-assume-riscos-ao-trocar-piaui-por-mec-dizem-especialistas.shtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Quem é Washington Bandeira, que deve assumir governo do Piauí após Lula escolher Rafael Fonteles para a Educação",
+"l": "https://www.cnnbrasil.com.br/politica/quem-e-washington-bandeira-que-deve-assumir-governo-do-piaui-apos-lula-escolher-rafael-fonteles-para-a-educacao/"
 }
 ]
 },
@@ -3845,23 +3866,6 @@
 "f": "Valor",
 "t": "Ações do BB disparam com mudança no comando do banco no foco",
 "l": "https://valor.globo.com/financas/noticia/2026/12/29/aes-do-bb-avanam-mais-de-1-pontos-percentuais-com-notcia-sobre-mudana-no-comando-do-banco.ghtml"
-}
-]
-},
-{
-"id": 2043,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Líder da oposição cubana é detido em Havana após ataque militar dos Estados Unidos",
-"link": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/29/lider-da-oposicao-cubana-e-detido-em-havana-apos-ataque-militar-dos-estados-unidos.htm",
-"sub": "O dissidente cubano Manuel Cuesta, de 63 anos, foi detido na segunda-feira (28), em Havana, poucas horas depois de os Estados Unidos lançarem um ataque contra instalações militares na ilha. A prisão foi denunciada nesta terça-feira (29) pelo Conselho para a Transição Democrática em Cuba (CTDC), orga",
-"hora": "29/12 11:05",
-"p": 1798553126,
-"outros": [
-{
-"f": "UOL",
-"t": "EUA atacam Cuba: líder da oposição cubana é detido após bombardeio em Havana, afirma organização",
-"l": "https://mais.uol.com.br/v/17435723"
 }
 ]
 }
