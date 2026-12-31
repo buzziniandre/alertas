@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 14:59",
+"atualizado": "31/12 15:01",
 "alertas": [
 {
 "id": 2251,
@@ -3461,34 +3461,6 @@
 "hora": "29/12 15:13",
 "p": 1798567980,
 "outros": []
-},
-{
-"id": 2079,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "À CNN, Kassab explica decisão de assumir ministério no Lula 4: \"Governo de união nacional\"",
-"link": "https://www.cnnbrasil.com.br/politica/a-cnn-kassab-explica-decisao-de-assumir-ministerio-no-lula-4-governo-de-uniao-nacional/",
-"sub": "Gilberto Kassab explica em entrevista à CNN motivos para assumir ministério no governo Lula 4.",
-"hora": "29/12 15:00",
-"p": 1798567201,
-"outros": []
-},
-{
-"id": 2078,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Governo central tem déficit primário de R$ 9 bilhões em novembro",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/29/governo-central-tem-deficit-primario-de-r-9-bilhoes-em-novembro.ghtml",
-"sub": "O governo central registrou déficit primário de R$ 9,061 bilhões em novembro, conforme divulgado pelo Tesouro Nacional. Com isso, no acumulado de 12 meses, o governo central teve déficit de R$ 23,783 bilhões, o equivalente a 0,18% do Produto Interno Bruto (PIB). Os dados levam em conta Tesouro Nacio",
-"hora": "29/12 14:53",
-"p": 1798566834,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Contas do governo registram déficit de R$ 9,06 bilhões em novembro",
-"l": "https://www.metropoles.com/brasil/contas-do-governo-registram-deficit-de-r-906-bilhoes-em-novembro"
-}
-]
 }
 ]
 }
