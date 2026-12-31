@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 18:45",
+"atualizado": "31/12 19:06",
 "alertas": [
 {
 "id": 2264,
@@ -585,6 +585,11 @@
 "f": "Poder360",
 "t": "Aéreas dos EUA se manifestam contra tarifa para aviões brasileiros",
 "l": "https://www.poder360.com.br/poder-internacional/aereas-dos-eua-se-manifestam-contra-tarifa-para-avioes-brasileiros/"
+},
+{
+"f": "UOL",
+"t": "Aéreas dos EUA contestam tarifa sobre aviões brasileiros",
+"l": "https://aeromagazine.uol.com.br/artigo/aereas-eua-contestam-tarifa-embraer-e175.html"
 }
 ]
 },
@@ -3059,17 +3064,6 @@
 "sub": "Presidente fará nova transmissão ao lado de André Janones e poderá anunciar os demais integrantes da Esplanada de seu quarto mandato",
 "hora": "29/12 19:07",
 "p": 1798582071,
-"outros": []
-},
-{
-"id": 2112,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Bráulio Borges não integrará mais equipe de Trabuco e Vilma Pinto é cotada, diz fonte",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/29/brulio-borges-no-integrar-mais-equipe-de-trabuco-e-vilma-pinto-cotada-diz-fonte.ghtml",
-"sub": "O economista Bráulio Borges não vai mais integrar a futura equipe do Ministério da Fazenda, informou fonte a par do assunto. Ele havia sido anunciado como ocupante de uma das subsecretarias da Secretaria de Política Econômica (SPE). O Valor apurou que Borges alegou questões pessoais para não ocupar",
-"hora": "29/12 18:59",
-"p": 1798581543,
 "outros": []
 }
 ]
