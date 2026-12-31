@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 10:33",
+"atualizado": "31/12 10:35",
 "alertas": [
 {
 "id": 2235,
@@ -71,7 +71,13 @@
 "sub": "O ministro das Relações Exteriores do Irã, Abbas Araghchi, disse hoje que o país está pronto para a guerra. As informações são do The New York Times.",
 "hora": "31/12 09:15",
 "p": 1798719339,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Irã afirma que suas tropas estão \"prontas\" ante um eventual ataque dos EUA",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/31/ira-afirma-que-suas-tropas-estao-prontas-ante-um-eventual-ataque-dos-eua.htm"
+}
+]
 },
 {
 "id": 2229,
@@ -144,6 +150,11 @@
 "f": "Metrópoles",
 "t": "Governo prorroga desoneração da gasolina até 31/1, mas reduz desconto",
 "l": "https://www.metropoles.com/brasil/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-de-2027"
+},
+{
+"f": "Veja",
+"t": "Governo prorroga desoneração da gasolina para até 31 de janeiro de 2027",
+"l": "https://veja.abril.com.br/economia/governo-prorroga-desoneracao-da-gasolina-para-ate-31-de-janeiro-de-2027/"
 }
 ]
 },
@@ -3809,34 +3820,6 @@
 "f": "UOL",
 "t": "EUA atacam Cuba: líder da oposição cubana é detido após bombardeio em Havana, afirma organização",
 "l": "https://mais.uol.com.br/v/17435723"
-}
-]
-},
-{
-"id": 2042,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Novo Congresso americano impõe corrida contra o tempo entre Cuba e EUA",
-"link": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/29/novo-congresso-americano-impoe-corrida-contra-o-tempo-entre-cuba-e-eua.htm",
-"sub": "oucas horas após o ataque militar dos Estados Unidos a Cuba, o presidente Lula tentou se comunicar com o chefe de Estado da ilha, Miguel Díaz-Canel. Foi impossível, confirmaram fontes oficiais à colu...",
-"hora": "29/12 10:31",
-"p": 1798551064,
-"outros": []
-},
-{
-"id": 2041,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Pressionado, Lula decide trocar ministro dos Povos Indígenas e escolhe Joenia Wapichana",
-"link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/pressionado-lula-decide-trocar-ministro-dos-povos-indigenas-e-escolhe-joenia-wapichana.ghtml",
-"sub": "Lula já comunicou a Eloy Terena que ele não seguirá à frente do Ministério dos Povos Indígenas em 2027. O petista bateu o martelo e escolheu a ex-presidente da Funai e ex-deputada federal Joenia Wapichana (PT-RR) para seu lugar. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o l",
-"hora": "29/12 10:23",
-"p": 1798550614,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Lula escolhe Joenia Wapichana para Ministério dos Povos Indígenas",
-"l": "https://www.cnnbrasil.com.br/politica/lula-escolhe-joenia-wapichana-para-ministerio-dos-povos-indigenas/"
 }
 ]
 }
