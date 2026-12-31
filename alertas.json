@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 11:33",
+"atualizado": "31/12 11:40",
 "alertas": [
+{
+"id": 2239,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Fonteles chama de \"grande missão\" ida para o MEC e elogia vice, que deve assumir governo do Piauí",
+"link": "https://www.cnnbrasil.com.br/politica/fonteles-chama-de-grande-missao-ida-para-o-mec-e-elogia-vice-que-deve-assumir-governo-do-piaui/",
+"sub": "Fonteles comenta transição para o MEC no novo governo.",
+"hora": "31/12 11:40",
+"p": 1798728011,
+"outros": []
+},
 {
 "id": 2238,
 "nota": 7,
@@ -127,6 +138,11 @@
 "hora": "31/12 08:45",
 "p": 1798717500,
 "outros": [
+{
+"f": "UOL",
+"t": "Aéreas dos EUA pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
+"l": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/31/aereas-dos-eua-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras.htm"
+},
 {
 "f": "O Globo",
 "t": "Aéreas americanas pedem que Trump não aplique tarifas sobre aviões brasileiros, diz agência Reuters",
@@ -3868,28 +3884,6 @@
 "hora": "29/12 11:54",
 "p": 1798556066,
 "outros": []
-},
-{
-"id": 2044,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Lula comunica troca no comando do Banco do Brasil e diz querer reorganizar bancos públicos",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/lula-comunica-troca-no-banco-do-brasil-e-diz-querer-reorganizar-bancos-publicos.shtml",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) comunicou à presidente do Banco do Brasil , Tarciana Medeiros, que bateu o martelo para a troca de comando na instituição estatal. Lula sinalizou que quer uma reorganização dos bancos públicos com uma maior atuação conjunta entre eles, de acordo com auxili",
-"hora": "29/12 11:34",
-"p": 1798554840,
-"outros": [
-{
-"f": "UOL",
-"t": "Lula: 'Decisão sobre reorganização de bancos públicos é acertadíssima', diz Ronilso",
-"l": "https://mais.uol.com.br/v/17435763"
-},
-{
-"f": "Valor",
-"t": "Ações do BB disparam com mudança no comando do banco no foco",
-"l": "https://valor.globo.com/financas/noticia/2026/12/29/aes-do-bb-avanam-mais-de-1-pontos-percentuais-com-notcia-sobre-mudana-no-comando-do-banco.ghtml"
-}
-]
 }
 ]
 }
