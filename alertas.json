@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 21:55",
+"atualizado": "30/12 22:11",
 "alertas": [
+{
+"id": 2216,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Companhias aéreas dos EUA pedem a Trump que não imponha tarifas de 10% sobre as importações de aeronaves brasileiras",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/30/companhias-aereas-dos-eua-pedem-a-trump-que-nao-imponha-tarifas-de-10-sobre-as-importacoes-de-aeronaves-brasileiras.htm",
+"sub": "WASHINGTON, 30 Dez (Reuters) - O setor de ?aviação dos ?Estados Unidos fez um apelo nesta quarta-feira ?ao ?governo ?Trump para não ?impor tarifas ?de 10% sobre aeronaves brasileiras importadas, ?argumentando que isso ?acarretaria ?custos significativos para as companhias ?aéreas que aguardam a entr",
+"hora": "30/12 22:05",
+"p": 1798679103,
+"outros": []
+},
 {
 "id": 2215,
 "nota": 7,
@@ -389,6 +400,11 @@
 "f": "CNN Brasil",
 "t": "CMN define regras de crédito de até R$ 3 bi para empresas aéreas em 2027",
 "l": "https://www.cnnbrasil.com.br/infra/cmn-define-regras-de-credito-de-ate-r-3-bi-para-empresas-aereas-em-2027/"
+},
+{
+"f": "O Globo",
+"t": "Governo define regras de socorro às aéreas e vai liberar até R$ 972 milhões por empresa",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/30/governo-define-regras-de-socorro-as-aereas-e-vai-liberar-ate-r-972-milhoes-por-empresa.ghtml"
 }
 ]
 },
@@ -655,7 +671,13 @@
 "sub": "Governo atende agro e adia exigência do Prodes para liberar crédito rural, impactando endividamento e custos.",
 "hora": "30/12 18:44",
 "p": 1798667093,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Governo adia para abril checagem de desmatamento no crédito rural de grandes propriedades",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/30/governo-adia-para-abril-checagem-de-desmatamento-no-credito-rural-de-grandes-propriedades.ghtml"
+}
+]
 },
 {
 "id": 2179,
@@ -3903,38 +3925,6 @@
 "hora": "29/12 00:00",
 "p": 1798513200,
 "outros": []
-},
-{
-"id": 2015,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Putin admite que míssil da Rússia invadiu o espaço aéreo da Finlândia",
-"link": "https://www.metropoles.com/mundo/putin-admite-que-missil-da-russia-invadiu-o-espaco-aereo-da-finlandia",
-"sub": "Vladimir Putin admitiu o incidente em conversa telefônica com o presidente finlandês, Alexander Stubb, nesta segunda-feira (28/12)",
-"hora": "28/12 22:09",
-"p": 1798506568,
-"outros": [
-{
-"f": "Folha",
-"t": "Putin admite que míssil da Rússia invadiu espaço aéreo da Finlândia",
-"l": "https://www1.folha.uol.com.br/mundo/2026/12/putin-admite-que-missil-da-russia-invadiu-espaco-aereo-da-finlandia.shtml"
-},
-{
-"f": "UOL",
-"t": "Putin admite que míssil russo entrou no espaço aéreo finlandês",
-"l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/29/putin-admite-que-missil-russo-entrou-no-espaco-aereo-finlandes.htm"
-},
-{
-"f": "CNN Brasil",
-"t": "Putin afirma que míssil russo que entrou no espaço aéreo da Finlândia sofreu desvio de rota",
-"l": "https://www.cnnbrasil.com.br/internacional/putin-afirma-que-missil-russo-que-entrou-no-espaco-aereo-da-finlandia-sofreu-desvio-de-rota/"
-},
-{
-"f": "Poder360",
-"t": "Putin admite que míssil russo invadiu espaço aéreo da Finlândia",
-"l": "https://www.poder360.com.br/poder-internacional/putin-admite-que-missil-russo-invadiu-espaco-aereo-da-finlandia/"
-}
-]
 }
 ]
 }
