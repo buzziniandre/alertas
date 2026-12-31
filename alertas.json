@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 21:25",
+"atualizado": "30/12 21:32",
 "alertas": [
+{
+"id": 2214,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Lula oficializa ministérios ligados à agropecuária com nomes ligados ao setor produtivo e aliados",
+"link": "https://www.cnnbrasil.com.br/agro/lula-oficializa-ministerios-ligados-a-agropecuaria-com-nomes-ligados-ao-setor-produtivo-e-aliados/",
+"sub": "Lula oficializa ministérios da área agropecuária com nomes ligados ao setor produtivo.",
+"hora": "30/12 21:32",
+"p": 1798677161,
+"outros": []
+},
 {
 "id": 2213,
 "nota": 7,
@@ -909,6 +920,11 @@
 "f": "Valor",
 "t": "BASTIDORES: GPA dá em garantia recebíveis de 40 lojas em acordo; rede antecipou divulgação da transação",
 "l": "https://valor.globo.com/empresas/noticia/2026/12/30/bastidores-gpa-d-em-garantia-recebveis-de-40-lojas-em-acordo-rede-antecipou-divulgao-da-transao.ghtml"
+},
+{
+"f": "G1",
+"t": "Grupo Pão de Açúcar fecha acordo com a União e reduz dívida de R$ 10,3 bilhões para R$ 2,47 bilhões",
+"l": "https://g1.globo.com/economia/noticia/2026/12/30/gpa-acordo-uniao.ghtml"
 }
 ]
 },
