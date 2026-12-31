@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 11:24",
+"atualizado": "31/12 11:33",
 "alertas": [
+{
+"id": 2238,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "O benefício de R$ 3,4 bilhões que escapou das travas fiscais de Lula",
+"link": "https://veja.abril.com.br/economia/o-beneficio-de-r-34-bilhoes-que-escapou-das-travas-fiscais-de-lula/",
+"sub": "Presidente sancionou a prorrogação de benefício tributário até 2032 após mobilização de 16 entidades empresariais",
+"hora": "31/12 11:30",
+"p": 1798727457,
+"outros": []
+},
 {
 "id": 2237,
 "nota": 7,
