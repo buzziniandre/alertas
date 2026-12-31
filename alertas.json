@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 16:17",
+"atualizado": "31/12 16:20",
 "alertas": [
+{
+"id": 2256,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Simões sanciona lei para tarifa zero nos ônibus da Grande BH aos domingos",
+"link": "https://www.metropoles.com/minas-gerais/simoes-sanciona-lei-para-tarifa-zero-nos-onibus-da-grande-bh-aos-domingos",
+"sub": "Apesar da sanção de Mateus Simões, a situação financeira do estado deve impedir que a proposta avance no próximo governo",
+"hora": "31/12 16:18",
+"p": 1798744732,
+"outros": []
+},
 {
 "id": 2255,
 "nota": 7,
