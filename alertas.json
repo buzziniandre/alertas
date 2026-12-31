@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 10:35",
+"atualizado": "31/12 10:54",
 "alertas": [
+{
+"id": 2236,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Murilo Galdino: compromisso será transformar vocação do Brasil para pesca em desenvolvimento",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/murilo-galdino-compromisso-sera-transformar-vocacao-do-brasil-para-pesca-em-desenvolvimento.htm",
+"sub": "deputado federal Murilo Galdino (Republicanos-PB), que será o ministro da Pesca e Aquicultura no governo Lula 4, afirmou que seu compromisso à frente do ministério será transformar a vocação do Bras...",
+"hora": "31/12 10:46",
+"p": 1798724760,
+"outros": []
+},
 {
 "id": 2235,
 "nota": 7,
@@ -152,6 +163,11 @@
 "l": "https://www.metropoles.com/brasil/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-de-2027"
 },
 {
+"f": "Estadão",
+"t": "Desconto por litro da gasolina cai R$ 0,10 em janeiro",
+"l": "https://www.estadao.com.br/economia/desconto-por-litro-da-gasolina-cai-r-010-em-janeiro/"
+},
+{
 "f": "Veja",
 "t": "Governo prorroga desoneração da gasolina para até 31 de janeiro de 2027",
 "l": "https://veja.abril.com.br/economia/governo-prorroga-desoneracao-da-gasolina-para-ate-31-de-janeiro-de-2027/"
@@ -254,6 +270,11 @@
 "f": "O Globo",
 "t": "Trump anuncia tarifa de 15% sobre o cobre refinado",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/31/trump-anuncia-tarifa-de-15percent-sobre-o-cobre-refinado.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "2027: Trump impõe tarifa de 15% sobre importações de cobre refinado",
+"l": "https://www.metropoles.com/mundo/2027-trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado"
 }
 ]
 },
@@ -532,7 +553,18 @@
 "sub": "Perfil e confirmação de Domingos Neto como futuro ministro da Agricultura no novo mandato de Lula.",
 "hora": "30/12 20:17",
 "p": 1798672677,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Produtor rural e deputado, veja quem é Domingos Neto, futuro ministro da Agricultura",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/produtor-rural-e-deputado-veja-quem-e-domingos-neto-futuro-ministro-da-agricultura.htm"
+},
+{
+"f": "CNN Brasil",
+"t": "Quem é Domingos Neto, novo ministro da Agricultura e Pecuária",
+"l": "https://www.cnnbrasil.com.br/agro/quem-e-domingos-neto-novo-ministro-da-agricultura-e-pecuaria/"
+}
+]
 },
 {
 "id": 2200,
@@ -1147,6 +1179,16 @@
 "f": "UOL",
 "t": "Rússia e Ucrânia mantêm trégua, embora Moscou denuncie violações",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/31/russia-e-ucrania-mantem-tregua-embora-moscou-denuncie-violacoes.htm"
+},
+{
+"f": "UOL",
+"t": "Dois ataques russos com drones na cidade ucraniana de Kharkiv durante a trégua matam uma criança (prefeito)",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/31/dois-ataques-russos-com-drones-na-cidade-ucraniana-de-kharkiv-durante-a-tregua-matam-uma-crianca-prefeito.htm"
+},
+{
+"f": "UOL",
+"t": "Rússia acusa Ucrânia de violar trégua de Ano-Novo durante troca de 700 prisioneiros de guerra",
+"l": "https://www1.folha.uol.com.br/mundo/2026/12/russia-acusa-ucrania-de-violar-tregua-de-ano-novo-durante-troca-de-700-prisioneiros-de-guerra.shtml"
 }
 ]
 },
