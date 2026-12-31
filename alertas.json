@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 09:02",
+"atualizado": "31/12 09:13",
 "alertas": [
 {
 "id": 2229,
@@ -47,6 +47,21 @@
 "f": "O Globo",
 "t": "Governo prorroga desoneração da gasolina até o fim de janeiro, mas reduz desconto",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/31/governo-prorroga-desoneracao-da-gasolina-ate-o-fim-de-janeiro-mas-reduz-desconto.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Governo prorroga desoneração da gasolina, mas reduz desconto. Veja quanto a medida deve custar",
+"l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/governo-prorroga-desoneracao-da-gasolina-mas-reduz-desconto-veja-quanto-a-medida-deve-custar.ghtml"
+},
+{
+"f": "Folha",
+"t": "Governo prorroga desoneração da gasolina até 31 de janeiro com custo de R$ 1,8 bi",
+"l": "https://www1.folha.uol.com.br/mercado/2026/12/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-com-custo-de-r-18-bi.shtml"
+},
+{
+"f": "Metrópoles",
+"t": "Governo prorroga desoneração da gasolina até 31 de janeiro de 2027",
+"l": "https://www.metropoles.com/brasil/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-de-2027"
 }
 ]
 },
@@ -3833,23 +3848,6 @@
 "f": "UOL",
 "t": "Taxa de desemprego cai para 5% até novembro, a menor da série histórica, aponta o IBGE",
 "l": "https://mais.uol.com.br/v/17435755"
-}
-]
-},
-{
-"id": 2035,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Lula reforça papel de antagonista de Trump, e Brasil vai participar de reunião do Conselho de Segurança da ONU sobre ataque a Cuba",
-"link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/lula-reforca-papel-de-antagonista-de-trump-e-brasil-vai-participar-de-reuniao-do-conselho-de-seguranca-da-onu-sobre-ataque-a-cuba.ghtml",
-"sub": "A crise entre Estados Unidos e Cuba tem servido para o presidente Lula reforçar seu papel de antagonista de Donald Trump na América Latina. E isso deve ficar ainda mais explícito com a participação do Brasil na reunião desta terça-feira (29) no Conselho de Segurança da Organização das Nações Unidas",
-"hora": "29/12 09:10",
-"p": 1798546235,
-"outros": [
-{
-"f": "Veja",
-"t": "Brasil vai a reunião do Conselho de Segurança da ONU sobre Cuba em novo desafio de Lula a Trump",
-"l": "https://veja.abril.com.br/mundo/brasil-vai-a-reuniao-do-conselho-de-seguranca-da-onu-sobre-cuba-em-novo-desafio-de-lula-a-trump/"
 }
 ]
 }
