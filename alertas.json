@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 00:32",
+"atualizado": "31/12 03:25",
 "alertas": [
+{
+"id": 2220,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Trump impõe tarifa de 15% sobre cobre refinado a partir de 1º de janeiro",
+"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trump-impoe-tarifa-de-15-sobre-cobre-refinado-a-partir-de-1o-de-janeiro/",
+"sub": "Tarifa de 15% sobre cobre impacta balança comercial e câmbio, com efeito direto em preços de insumos industriais.",
+"hora": "31/12 03:25",
+"p": 1798698350,
+"outros": []
+},
 {
 "id": 2219,
 "nota": 7,
@@ -192,6 +203,11 @@
 "f": "Metrópoles",
 "t": "Só Marina Silva pode dizer se está cansada de ser ministra",
 "l": "https://www.metropoles.com/colunas/matheus-leitao/so-marina-silva-pode-dizer-se-esta-cansada-de-ser-ministra"
+},
+{
+"f": "Folha",
+"t": "Marina rebate Lula após ficar fora do novo governo e nega estar cansada",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/marina-rebate-lula-apos-ficar-fora-do-novo-governo-e-nega-estar-cansada.shtml"
 }
 ]
 },
