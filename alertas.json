@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 18:15",
+"atualizado": "31/12 18:45",
 "alertas": [
+{
+"id": 2264,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Após ataque, Trump diz que EUA buscam retirar cidadãos americanos de Cuba",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/31/apos-ataque-trump-diz-que-eua-buscam-retirar-cidadaos-de-cuba.ghtm",
+"sub": "O presidente Donald Trump disse que os EUA trabalham para retirar americanos retidos em Cuba após o ataque americano à ilha. Ele falou à NBC News nesta quinta-feira (31).",
+"hora": "31/12 18:42",
+"p": 1798753368,
+"outros": []
+},
 {
 "id": 2263,
 "nota": 7,
@@ -259,6 +270,11 @@
 "f": "CNN Brasil",
 "t": "Petróleo sobe 7% enquanto Trump avalia retomar ataques ao Irã",
 "l": "https://www.cnnbrasil.com.br/economia/money/mercado/petroleo-sobe-7-enquanto-trump-avalia-retomar-ataques-ao-ira/"
+},
+{
+"f": "Valor",
+"t": "Petróleo dispara com Trump avaliando novos ataques ao Irã e Brent sobe 48% no ano",
+"l": "https://valor.globo.com/financas/noticia/2026/12/31/petrleo-dispara-com-trump-avaliando-novos-ataques-ao-ir-e-brent-sobe-48-pontos-percentuais-no-ano.ghtml"
 }
 ]
 },
