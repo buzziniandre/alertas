@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 00:09",
+"atualizado": "31/12 00:14",
 "alertas": [
+{
+"id": 2218,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Trump avalia retomar ataques de grande escala contra Irã",
+"link": "https://www1.folha.uol.com.br/mundo/2026/12/trump-avalia-retomar-ataques-de-grande-escala-contra-ira.shtml",
+"sub": "O presidente dos Estados Unidos , Donald Trump , está ponderando retomar grandes ataques militares contra o Irã , disseram autoridades americanas e de Israel , após semanas de frustração com as ofensivas iranianas no estreito de Hormuz e a ausência de resposta de Teerã para negociações diplomáticas.",
+"hora": "31/12 00:10",
+"p": 1798686600,
+"outros": []
+},
 {
 "id": 2217,
 "nota": 7,
