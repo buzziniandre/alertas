@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 16:54",
+"atualizado": "31/12 16:57",
 "alertas": [
+{
+"id": 2258,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Irã diz estar pronto para guerra total em meio a ameaças de Trump",
+"link": "https://sbtnews.sbt.com.br/noticia/mundo/ira-diz-estar-pronto-para-guerra-total-em-meio-a-ameacas-de-trump",
+"sub": "Abbas Araqchi afirma que o país está “mais pronto do que em qualquer momento anterior”; presidente dos EUA discutiu opções militares com assessores",
+"hora": "31/12 16:53",
+"p": 1798746819,
+"outros": []
+},
 {
 "id": 2257,
 "nota": 8,
@@ -60,7 +71,13 @@
 "sub": "Piso nacional terá reajuste de R$ 122, equivalente a 7,53%; aumento também terá impacto nas aposentadorias, pensões e benefícios sociais",
 "hora": "31/12 15:48",
 "p": 1798742933,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Salário mínimo sobe para R$ 1.743 em janeiro",
+"l": "https://tnonline.uol.com.br/noticias/cotidiano/salario-minimo-sobe-para-r-1743-em-janeiro-1186547"
+}
+]
 },
 {
 "id": 2251,
@@ -3083,48 +3100,6 @@
 "f": "UOL",
 "t": "Lula decide indicar Tomás Paiva, comandante do Exército, ao GSI",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/lula-decide-indicar-tomas-paiva-comandante-do-exercito-ao-gsi.htm"
-}
-]
-},
-{
-"id": 2103,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Governo pede aplicação de Lei da Reciprocidade contra UE por barreiras ao agro brasileiro",
-"link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/29/governo-pede-aplicacao-de-lei-da-reciprocidade-contra-ue-por-barreiras-ao-agro-brasileiro.ghtml",
-"sub": "O governo brasileiro pediu, na segunda-feira (28), ao Comitê Interministerial de Negociação e Contramedidas Econômicas e Comerciais o início do processo para aplicar a Lei da Reciprocidade Econômica contra a União Europeia (UE). A solicitação foi apresentada em conjunto pelos ministérios das Relaçõe",
-"hora": "29/12 16:50",
-"p": 1798573828,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Governo inicia processo para acionar lei de reciprocidade contra UE",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-inicia-processo-para-acionar-lei-de-reciprocidade-contra-ue/"
-},
-{
-"f": "UOL",
-"t": "Brasil inicia procedimentos para usar Lei de Reciprocidade contra União Europeia",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/brasil-inicia-procedimentos-para-usar-lei-de-reciprocidade-contra-uniao-europeia.htm"
-},
-{
-"f": "Veja",
-"t": "Governo pede aplicação da Lei de Reciprocidade contra União Europeia",
-"l": "https://veja.abril.com.br/brasil/governo-pede-aplicacao-da-lei-de-reciprocidade-contra-uniao-europeia/"
-},
-{
-"f": "Metrópoles",
-"t": "Brasil inicia processo de reciprocidade contra União Europeia",
-"l": "https://www.metropoles.com/brasil/brasil-reciprocidade-uniao-europeia-frango-mel"
-},
-{
-"f": "Poder360",
-"t": "Governo Lula pede aplicação da Lei da Reciprocidade contra a Europa",
-"l": "https://www.poder360.com.br/poder-governo/governo-lula-pede-aplicacao-da-lei-da-reciprocidade-contra-a-europa/"
-},
-{
-"f": "UOL",
-"t": "Brasil confirmam pedido de acionamento da lei da reciprocidade contra UE",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/brasil-confirmam-pedido-de-acionamento-da-lei-da-reciprocidade-contra-ue.htm"
 }
 ]
 }
