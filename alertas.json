@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 17:41",
+"atualizado": "31/12 17:57",
 "alertas": [
+{
+"id": 2263,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Trump avalia retomar ataques de grande escala contra o Irã para retomar negociações, diz site",
+"link": "https://mais.uol.com.br/v/17436114",
+"sub": "onald Trump avalia novos ataques aéreos ao Irã para tentar levar o país de volta às negociações, mas ainda não decidiu, diz uma autoridade israelense. A informação é do Axios.O UOL News vai ao ar de ...",
+"hora": "31/12 17:42",
+"p": 1798749779,
+"outros": []
+},
 {
 "id": 2262,
 "nota": 7,
@@ -198,6 +209,11 @@
 "f": "Poder360",
 "t": "Gleisi revela que retirou tumor do intestino",
 "l": "https://www.poder360.com.br/poder-gente/gleisi-revela-que-retirou-tumor-do-intestino/"
+},
+{
+"f": "UOL",
+"t": "Gleisi anuncia retirada de tumor: 'Tive de fazer cirurgia de emergência'",
+"l": "https://mais.uol.com.br/v/17436116"
 }
 ]
 },
@@ -506,6 +522,11 @@
 "f": "Valor",
 "t": "Irã diz estar pronto para nova guerra enquanto Trump avalia retomar ataques",
 "l": "https://valor.globo.com/mundo/noticia/2026/12/31/ir-diz-estar-pronto-para-nova-guerra-enquanto-trump-avalia-retomar-ataques.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Irã ameaça guerra \"dolorosa\" no Oriente Médio caso EUA realizem um novo ataque",
+"l": "https://www.cnnbrasil.com.br/internacional/ira-ameaca-guerra-dolorosa-no-oriente-medio-caso-eua-realizem-um-novo-ataque/"
 }
 ]
 },
@@ -3067,28 +3088,6 @@
 "hora": "29/12 17:57",
 "p": 1798577846,
 "outros": []
-},
-{
-"id": 2109,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "À CNN, embaixador dos EUA na ONU diz que armas de Cuba \"espelham\" as do Irã",
-"link": "https://www.cnnbrasil.com.br/internacional/a-cnn-embaixador-dos-eua-na-onu-diz-que-armas-de-cuba-espelham-as-do-ira/",
-"sub": "Embaixador dos EUA na ONU justifica armas de Cuba e eleva tensão geopolítica global.",
-"hora": "29/12 17:55",
-"p": 1798577709,
-"outros": [
-{
-"f": "Poder360",
-"t": "Trump diz que armas de Cuba podem ter tecnologia iraniana",
-"l": "https://www.poder360.com.br/poder-internacional/trump-diz-que-armas-de-cuba-podem-ter-tecnologia-iraniana/"
-},
-{
-"f": "CNN Brasil",
-"t": "Trump sugere que Irã pode ter fornecido tecnologia para fabricação de armas em Cuba",
-"l": "https://www.cnnbrasil.com.br/internacional/trump-sugere-que-ira-pode-ter-fornecido-tecnologia-para-fabricacao-de-armas-em-cuba/"
-}
-]
 }
 ]
 }
