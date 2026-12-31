@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 16:38",
+"atualizado": "31/12 16:42",
 "alertas": [
+{
+"id": 2257,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Gleisi Hoffmann revela cirurgia para retirar tumor e quimioterapia: 'Volto à ativa'",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/gleisi-hoffmann-revela-cirurgia-para-retirar-tumor-e-quimioterapia-volto-a-ativa.htm",
+"sub": "A futura ministra do Desenvolvimento e Assistência Social, Gleisi Hoffmann (PT), revelou que passou por uma cirurgia de emergência para retirar um tumor do intestino e foi submetida a sessões de quimioterapia. Segundo ela, o tratamento foi concluído neste mês de dezembro.",
+"hora": "31/12 16:34",
+"p": 1798745640,
+"outros": []
+},
 {
 "id": 2256,
 "nota": 7,
@@ -134,7 +145,13 @@
 "sub": "Presidente dos EUA discute alternativas militares após impasse nas negociações com Teerã e tensão no estreito de Ormuz",
 "hora": "31/12 14:16",
 "p": 1798737387,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Petróleo sobe 7% enquanto Trump avalia retomar ataques ao Irã",
+"l": "https://www.cnnbrasil.com.br/economia/money/mercado/petroleo-sobe-7-enquanto-trump-avalia-retomar-ataques-ao-ira/"
+}
+]
 },
 {
 "id": 2246,
@@ -626,6 +643,11 @@
 "f": "SBT News",
 "t": "Trump anuncia tarifa de 15% sobre importações de cobre refinado",
 "l": "https://sbtnews.sbt.com.br/noticia/mundo/trump-anuncia-tarifa-de-15-sobre-importacoes-de-cobre-refinado"
+},
+{
+"f": "Veja",
+"t": "O novo tarifaço anunciado por Donald Trump na reta final de 2026",
+"l": "https://veja.abril.com.br/mundo/o-novo-tarifaco-anunciado-por-donald-trump-na-reta-final-de-2026/"
 }
 ]
 },
