@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 14:56",
+"atualizado": "31/12 14:59",
 "alertas": [
 {
 "id": 2251,
@@ -300,6 +300,11 @@
 "f": "UOL",
 "t": "Irã diz estar pronto para nova guerra enquanto Trump avalia retomar ataques",
 "l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/31/ira-diz-estar-pronto-para-nova-guerra-enquanto-trump-avalia-retomar-ataques.htm"
+},
+{
+"f": "Valor",
+"t": "Irã diz estar pronto para nova guerra enquanto Trump avalia retomar ataques",
+"l": "https://valor.globo.com/mundo/noticia/2026/12/31/ir-diz-estar-pronto-para-nova-guerra-enquanto-trump-avalia-retomar-ataques.ghtml"
 }
 ]
 },
@@ -3469,40 +3474,6 @@
 "outros": []
 },
 {
-"id": 2077,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Contas públicas registram déficit de R$ 9,1 bilhões em novembro, aponta Tesouro",
-"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/contas-publicas-registram-deficit-de-r-91-bilhoes-em-novembro-aponta-tesouro/",
-"sub": "Contas públicas registram déficit de R$ 9,1 bilhões em novembro, impactando a percepção de resultado fiscal.",
-"hora": "29/12 14:57",
-"p": 1798567049,
-"outros": [
-{
-"f": "Poder360",
-"t": "Governo central registra deficit primário de R$ 9,1 bi em novembro",
-"l": "https://www.poder360.com.br/poder-governo/governo-central-registra-deficit-primario-de-r-91-bi-em-novembro/"
-}
-]
-},
-{
-"id": 2076,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Lula convida Luciana Santos, atual ministra da Ciência e Tecnologia, para assumir Ministério do Empreendedorismo",
-"link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/lula-convida-luciana-santos-atual-ministra-da-ciencia-e-tecnologia-para-assumir-ministerio-do-empreendedorismo.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) convidou a atual ministra de Ciência e Tecnologia, Luciana Santos, para ocupar o Ministério do Empreendedorismo. Ela representa o PCdoB na base de apoio do governo no Congresso Nacional. A pasta do Empreendedorismo, que era do PSB, estava sendo reservada p",
-"hora": "29/12 14:55",
-"p": 1798566921,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Lula escolhe Luciana Santos para assumir Ministério do Empreendedorismo",
-"l": "https://www.metropoles.com/brasil/lula-escolhe-luciana-santos-para-assumir-ministerio-do-empreendedorismo"
-}
-]
-},
-{
 "id": 2078,
 "nota": 7,
 "fonte": "Valor",
@@ -3516,43 +3487,6 @@
 "f": "Metrópoles",
 "t": "Contas do governo registram déficit de R$ 9,06 bilhões em novembro",
 "l": "https://www.metropoles.com/brasil/contas-do-governo-registram-deficit-de-r-906-bilhoes-em-novembro"
-}
-]
-},
-{
-"id": 2075,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "Rússia, China, França e Reino Unido condenam bombardeio americano em Cuba",
-"link": "https://cbn.globo.com/mundo/noticia/2026/12/29/russia-china-franca-e-reino-unido-condenam-bombardeio-americano-em-cuba.ghtml",
-"sub": "Rússia, China, França e Reino Unido condenaram o bombardeio americano desta segunda-feira (28) ao porto de Havana, em Cuba. Os quatro membros permanentes do Conselho de Segurança da ONU disseram não ter encontrado evidências que justificassem a ação militar. Guterres alerta para risco de agravamento",
-"hora": "29/12 14:32",
-"p": 1798565521,
-"outros": [
-{
-"f": "Poder360",
-"t": "Em reunião da ONU, Cuba pede reação do Conselho de Segurança",
-"l": "https://www.poder360.com.br/poder-internacional/em-reuniao-da-onu-cuba-pede-reacao-do-conselho-de-seguranca/"
-},
-{
-"f": "UOL",
-"t": "Potências mundiais instam EUA a não voltar a atacar Cuba",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/potencias-mundiais-instam-eua-a-nao-voltar-a-atacar-cuba.htm"
-},
-{
-"f": "Metrópoles",
-"t": "Membros permanentes da ONU isolam EUA e condenam ataques a Cuba",
-"l": "https://www.metropoles.com/mundo/membros-permanentes-da-onu-isolam-eua-e-condenam-ataques-a-cuba"
-},
-{
-"f": "UOL",
-"t": "Em rara divergência com aliado da Otan, França e Reino Unido se distanciam dos EUA na ONU sobre ataques a Cuba",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/em-rara-divergencia-com-aliado-da-otan-franca-e-reino-unido-se-distanciam-dos-eua-na-onu-sobre-ataques-a-cuba.htm"
-},
-{
-"f": "UOL",
-"t": "Aliados negam apoio aos EUA na ONU por ataque a Cuba",
-"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/29/aliados-negam-apoio-aos-eua-na-onu-por-ataque-a-cuba.ghtm"
 }
 ]
 }
