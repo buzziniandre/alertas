@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 17:24",
+"atualizado": "31/12 17:27",
 "alertas": [
 {
 "id": 2260,
@@ -21,6 +21,17 @@
 "sub": "Medida tem como objetivo facilitar deslocamentos de moradores da capital e de visitantes que vão acompanhar a posse, segundo a governadora",
 "hora": "31/12 17:07",
 "p": 1798747635,
+"outros": []
+},
+{
+"id": 2261,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Guilherme Campos deve ser o número 2 do Ministério da Agricultura",
+"link": "https://www.estadao.com.br/economia/agronegocios/guilherme-campos-deve-ser-o-numero-2-do-ministerio-da-agricultura/",
+"sub": "Indicação de Guilherme Campos para número 2 do Ministério da Agricultura na montagem da Esplanada.",
+"hora": "31/12 17:05",
+"p": 1798747558,
 "outros": []
 },
 {
