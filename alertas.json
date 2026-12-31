@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 21:09",
+"atualizado": "30/12 21:21",
 "alertas": [
+{
+"id": 2211,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Lula: Na questão dos benefícios, vamos pagar a quem tem direito, mas não a quem não tem direito",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/lula-na-questao-dos-beneficios-vamos-pagar-a-quem-tem-direito-mas-nao-a-quem-nao-tem-direito.htm",
+"sub": "O presidente reeleito Luiz Inácio Lula da Silva afirmou que haverá \"seriedade econômica\" no próximo mandato e que o pagamento de benefícios sociais será mantido apenas para quem tem direito. As declarações ocorreram durante transmissão ao vivo com o deputado federal André Janones (Rede-MG), nesta qu",
+"hora": "30/12 21:08",
+"p": 1798675680,
+"outros": []
+},
 {
 "id": 2209,
 "nota": 8,
@@ -268,7 +279,13 @@
 "sub": "O Palácio do Planalto divulgou nesta quarta-feira (30) a lista final dos ministros que integrarão o próximo governo do presidente Luiz Inácio Lula da Silva. O documento foi tornado público durante a live semanal de Lula com o deputado federal André Janones (Rede-MG). Além dos nomes que já haviam sid",
 "hora": "30/12 19:14",
 "p": 1798668886,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Secom divulga lista completa de ministros de Lula com nomes restantes",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/secom-divulga-lista-completa-de-ministros-de-lula-com-nomes-restantes.htm"
+}
+]
 },
 {
 "id": 2190,
@@ -284,6 +301,11 @@
 "f": "O Globo",
 "t": "Anderson Pomini é confirmado por Lula como novo ministro de Portos e Aeroportos",
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/30/anderson-pomini-e-confirmado-por-lula-como-novo-ministro-de-portos-e-aeroportos.ghtml"
+},
+{
+"f": "Valor",
+"t": "Futuro ministro da Integração, Pedro Lucas apoiou Flávio Bolsonaro na eleição",
+"l": "https://valor.globo.com/politica/noticia/2026/12/30/futuro-ministro-da-integrao-pedro-lucas-apoiou-flvio-bolsonaro-na-eleio.ghtml"
 }
 ]
 },
