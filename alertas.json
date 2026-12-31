@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 22:11",
+"atualizado": "30/12 22:56",
 "alertas": [
+{
+"id": 2217,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Estatais acumulam rombo de R$ 14,2 bilhões até novembro",
+"link": "https://www.poder360.com.br/poder-economia/estatais-acumulam-rombo-de-r-142-bilhoes-ate-novembro/",
+"sub": "Só no 11º mês de 2026, o deficit primário somou R$ 2,4 bilhões, segundo o Banco Central",
+"hora": "30/12 22:55",
+"p": 1798682147,
+"outros": []
+},
 {
 "id": 2216,
 "nota": 7,
@@ -43,7 +54,13 @@
 "sub": "Presidente Lula durante live com o deputado federal André Janones Foto: Ricardo Stuckert / PR O presidente Luiz Inácio Lula da Silva (PT) afirmou que há um compromisso dos partidos indicados a ministérios para votarem junto ao governo durante o quarto mandato. O petista revelou o nome dos futuros mi",
 "hora": "30/12 21:22",
 "p": 1798676540,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Lula: Queremos compromisso da bancada inteira de votar com o governo",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/lula-queremos-compromisso-da-bancada-inteira-de-votar-com-o-governo.htm"
+}
+]
 },
 {
 "id": 2212,
@@ -76,7 +93,13 @@
 "sub": "Recebimento de R$ 14,86 bi pela Petrobras referente a programa de subvenção de diesel impacta contas públicas e inflação.",
 "hora": "30/12 21:04",
 "p": 1798675479,
-"outros": []
+"outros": [
+{
+"f": "Petrobras",
+"t": "Petrobras recebe pagamento de novas parcelas dos Programas de Subvenção Econômica do diesel",
+"l": "https://agencia.petrobras.com.br/w/negocio/petrobras-recebe-pagamento-de-novas-parcelas-dos-programas-de-subven%C3%A7%C3%A3o-econ%C3%B4mica-do-diesel"
+}
+]
 },
 {
 "id": 2208,
@@ -137,7 +160,13 @@
 "sub": "Marina Silva deixou o Meio Ambiente para disputar o Senado e foi derrotada. Aliado da ex-ministra, Jorge Viana (PT) comandará a pasta",
 "hora": "30/12 20:40",
 "p": 1798674006,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Quero discutir a questão da autoridade climática com Marina Silva depois da posse, diz Lula",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/quero-discutir-a-questao-da-autoridade-climatica-com-marina-silva-depois-da-posse-diz-lula.htm"
+}
+]
 },
 {
 "id": 2202,
@@ -170,6 +199,11 @@
 "f": "O Globo",
 "t": "Fachin suspende pagamento de R$ 1,2 bilhão em precatórios a pedido do governo",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/30/fachin-suspende-pagamento-de-r-12-bilhao-em-precatorios-a-pedido-do-governo.ghtml"
+},
+{
+"f": "Valor",
+"t": "Fachin suspende R$ 1,2 bi em precatórios com base em previsão do pacote do ajuste fiscal",
+"l": "https://valor.globo.com/politica/noticia/2026/12/30/fachin-suspende-r-12-bi-em-precatrios-com-base-em-previso-do-pacote-do-ajuste-fiscal.ghtml"
 }
 ]
 },
@@ -242,6 +276,16 @@
 "f": "PlatôBR",
 "t": "Lula confirma Fonteles na Educação e fecha Esplanada do próximo mandato",
 "l": "https://platobr.com.br/lula-confirma-fonteles-na-educacao-e-fecha-esplanada-do-proximo-mandato"
+},
+{
+"f": "Folha",
+"t": "Marina só teve certeza de que ficaria de fora do governo após anúncio e nega a aliados que esteja cansada",
+"l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/marina-so-teve-certeza-de-que-ficaria-de-fora-do-governo-apos-anuncio-e-nega-a-aliados-que-esteja-cansada.shtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Lula deixa Marina no escuro e fala sobre cansaço é mal recebida",
+"l": "https://www.cnnbrasil.com.br/blogs/isabel-mega/politica/lula-deixa-marina-no-escuro-e-fala-sobre-cansaco-e-mal-recebida/"
 }
 ]
 },
@@ -282,7 +326,18 @@
 "sub": "Fonteles conquistou 2º mandato com cerca de 71% dos votos válidos. Washington Bandeira governará o Piauí pelos próximos quatro anos",
 "hora": "30/12 19:34",
 "p": 1798670048,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Lula diz que quer Fonteles 'emprestado' por 4 anos e justifica escolha de Pomini para Portos",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/lula-diz-que-quer-fonteles-emprestado-por-4-anos-e-justifica-escolha-de-pomini-para-portos.htm"
+},
+{
+"f": "Folha",
+"t": "Após vencer 'fogo amigo', Fonteles assume riscos ao trocar Piauí por MEC, dizem especialistas",
+"l": "https://www1.folha.uol.com.br/poder/2026/12/apos-vencer-fogo-amigo-fonteles-assume-riscos-ao-trocar-piaui-por-mec-dizem-especialistas.shtml"
+}
+]
 },
 {
 "id": 2193,
@@ -334,6 +389,16 @@
 "f": "UOL",
 "t": "Lula terá o maior número de ministérios desde redemocratização",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/lula-tera-o-maior-numero-de-ministerios-desde-redemocratizacao.ghtm"
+},
+{
+"f": "UOL",
+"t": "Lula anuncia lista completa de ministros, com 11 ministérios para o Centrão; veja distribuição",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/lula-anuncia-lista-completa-de-ministros-com-11-ministerios-para-o-centrao-veja-distribuicao.htm"
+},
+{
+"f": "Estadão",
+"t": "Lula completa Esplanada com recorde de 41 ministros e abre espaço para partidos de centro",
+"l": "https://www.estadao.com.br/politica/lula-anuncia-novos-nomes-para-4-mandato-e-completa-esplanada-com-41-ministros-veja-quem-sao/"
 }
 ]
 },
@@ -405,6 +470,11 @@
 "f": "O Globo",
 "t": "Governo define regras de socorro às aéreas e vai liberar até R$ 972 milhões por empresa",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/30/governo-define-regras-de-socorro-as-aereas-e-vai-liberar-ate-r-972-milhoes-por-empresa.ghtml"
+},
+{
+"f": "Folha",
+"t": "Linha de crédito do governo para socorrer aéreas prevê até R$ 972 milhões por companhia",
+"l": "https://c-level.folha.uol.com.br/negocios/2026/12/linha-de-credito-do-governo-para-socorrer-aereas-preve-ate-r-972-milhoes-por-companhia.shtml"
 }
 ]
 },
@@ -525,11 +595,6 @@
 "hora": "30/12 19:02",
 "p": 1798668166,
 "outros": [
-{
-"f": "Estadão",
-"t": "Lula anuncia novos nomes para 4º mandato e completa Esplanada com 41 ministros; veja quem são",
-"l": "https://www.estadao.com.br/politica/lula-anuncia-novos-nomes-para-4-mandato-e-completa-esplanada-com-41-ministros-veja-quem-sao/"
-},
 {
 "f": "Metrópoles",
 "t": "Lula anuncia mais 21 ministros e completa equipe do 4º governo. Veja lista",
