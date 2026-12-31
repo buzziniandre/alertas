@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 13:13",
+"atualizado": "31/12 13:15",
 "alertas": [
 {
 "id": 2244,
@@ -3735,23 +3735,6 @@
 "hora": "29/12 13:18",
 "p": 1798561129,
 "outros": []
-},
-{
-"id": 2058,
-"nota": 8,
-"fonte": "O Globo",
-"titulo": "Lula escolhe Luciana Santos para o Empreendedorismo, ajusta espaço do PCdoB e inicia nova fase de definições para a Esplanada",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/29/luciana-santos-do-pcdob-sera-ministra-do-empreendedorismo-no-quarto-mandato-de-lula.ghtml",
-"sub": "Manchete atualizada (antes: “Luciana Santos, do PCdoB, será ministra do Empreendedorismo no quarto mandato de Lula”). A presidente licenciada do PCdoB, Luciana Santos, será a ministra do Empreendedorismo no quarto mandato do presidente Luiz Inácio Lula da Silva. A legenda pleiteava o comando do Mini",
-"hora": "29/12 13:14",
-"p": 1798560867,
-"outros": [
-{
-"f": "UOL",
-"t": "Luciana Santos deve comandar Ministério do Empreendedorismo no Lula 4",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/luciana-santos-pc-do-b-ministerio-empreendedorismo.ghtm"
-}
-]
 }
 ]
 }
