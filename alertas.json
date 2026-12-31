@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 17:27",
+"atualizado": "31/12 17:41",
 "alertas": [
+{
+"id": 2262,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Alckmin escolhe delegado que comandou plano anticrime no ES como nº 2 da Segurança",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/alckmin-escolhe-delegado-que-comandou-plano-anticrime-no-es-como-n-2-da-seguranca.htm",
+"sub": "O vice-presidente da República, Geraldo Alckmin (PSB), escolheu Álvaro Rogério Duboc Fajardo como secretário-executivo do Ministério da Segurança Pública, pasta que ele vai chefiar a partir de 2027. O anúncio foi feito por meio de nota no site do Palácio do Planalto nesta quinta-feira, 31.",
+"hora": "31/12 17:35",
+"p": 1798749300,
+"outros": []
+},
 {
 "id": 2260,
 "nota": 7,
@@ -210,7 +221,13 @@
 "sub": "Alckmin anuncia novo secretário-executivo do Ministério da Segurança Pública.",
 "hora": "31/12 14:30",
 "p": 1798738200,
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Alckmin escolhe delegado que comandou plano anticrime no ES como nº 2 do Ministério da Segurança",
+"l": "https://www.estadao.com.br/politica/alckmin-escolhe-delegado-que-comandou-plano-anticrime-no-es-como-n-2-do-ministerio-seguranca-npr/"
+}
+]
 },
 {
 "id": 2248,
