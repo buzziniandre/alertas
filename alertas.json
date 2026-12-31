@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 16:08",
+"atualizado": "31/12 16:10",
 "alertas": [
 {
 "id": 2255,
@@ -64,6 +64,11 @@
 "f": "G1",
 "t": "Gleisi Hoffmann revela retirada de tumor do intestino: 'Agora eu volto à ativa'",
 "l": "https://g1.globo.com/politica/noticia/2026/12/31/gleisi-hoffmann-revela-retirada-de-tumor-do-intestino-agora-eu-volto-a-ativa.ghtml"
+},
+{
+"f": "UOL",
+"t": "Gleisi anuncia retirada de tumor: 'Tive de fazer cirurgia de emergência'",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/31/gleisi-anuncia-retirada-de-tumor-tive-de-fazer-cirurgia-de-emergencia.ghtm"
 },
 {
 "f": "CNN Brasil",
@@ -3263,23 +3268,6 @@
 "f": "PlatôBR",
 "t": "Agro, capital e lucro em queda: os desafios do novo presidente do BB",
 "l": "https://platobr.com.br/agro-capital-e-lucro-em-queda-os-desafios-do-novo-presidente-do-bb"
-}
-]
-},
-{
-"id": 2095,
-"nota": 8,
-"fonte": "Estadão",
-"titulo": "Lula escolhe Rossano Maranhão como presidente do BB e comunica decisão a Tarciana Medeiros",
-"link": "https://www.estadao.com.br/economia/lula-escolhe-rossano-maranhao-como-presidente-do-bb-e-comunica-decisao-a-tarciana-medeiros/",
-"sub": "Lula escolhe oficialmente Rossano Maranhão como presidente do Banco do Brasil e comunica Tarciana Medeiros.",
-"hora": "29/12 15:59",
-"p": 1798570742,
-"outros": [
-{
-"f": "O Globo",
-"t": "Rossano Maranhão será o novo presidente do Banco do Brasil: saiba quem é o executivo",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/29/rossano-maranhao-sera-o-novo-presidente-do-banco-do-brasil-saiba-quem-e-o-executivo.ghtml"
 }
 ]
 }
