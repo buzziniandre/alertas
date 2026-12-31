@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 16:06",
+"atualizado": "31/12 16:08",
 "alertas": [
 {
 "id": 2255,
@@ -64,6 +64,11 @@
 "f": "G1",
 "t": "Gleisi Hoffmann revela retirada de tumor do intestino: 'Agora eu volto à ativa'",
 "l": "https://g1.globo.com/politica/noticia/2026/12/31/gleisi-hoffmann-revela-retirada-de-tumor-do-intestino-agora-eu-volto-a-ativa.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Gleisi anuncia que passou por uma cirurgia de emergência para retirada de tumor no intestino: \"Correu tudo bem\"",
+"l": "https://www.cnnbrasil.com.br/politica/gleisi-anuncia-que-passou-por-uma-cirurgia-de-emergencia-para-retirada-de-tumor-no-intestino-correu-tudo-bem/"
 }
 ]
 },
@@ -3275,48 +3280,6 @@
 "f": "O Globo",
 "t": "Rossano Maranhão será o novo presidente do Banco do Brasil: saiba quem é o executivo",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/29/rossano-maranhao-sera-o-novo-presidente-do-banco-do-brasil-saiba-quem-e-o-executivo.ghtml"
-}
-]
-},
-{
-"id": 2094,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Na ONU, Brasil chama de 'ficção' justificativa dos EUA contra Cuba e critica interferência ampla na região",
-"link": "https://valor.globo.com/mundo/noticia/2026/12/29/na-onu-brasil-chama-de-fico-justificativa-dos-eua-contra-cuba-e-critica-interferncia-ampla-na-regio.ghtml",
-"sub": "Em reunião de emergência do Conselho de Segurança da ONU nesta terça-feira (29), Sérgio Danese, representante permanente do Brasil junto à organização, chamou de \"ficção\" a justificativa dos Estados Unidos para a ação militar recente do país em Cuba e rechaçou as intenções americanas, notadamente no",
-"hora": "29/12 15:57",
-"p": 1798570679,
-"outros": [
-{
-"f": "UOL",
-"t": "Brasil diz no Conselho da ONU que justificativa de Trump para ataque dos EUA a Cuba é 'ficção'",
-"l": "https://mais.uol.com.br/v/17435804"
-},
-{
-"f": "Metrópoles",
-"t": "Na ONU, Brasil diz que justificativa dos EUA para atacar Cuba é “ficção”",
-"l": "https://www.metropoles.com/mundo/na-onu-brasil-diz-que-justificativa-dos-eua-para-atacar-cuba-e-ficcao"
-},
-{
-"f": "UOL",
-"t": "Cuba acusa os EUA de agressão, que alegam defesa nacional em reunião do Conselho de Segurança da ONU",
-"l": "https://mais.uol.com.br/v/17435827"
-},
-{
-"f": "Folha",
-"t": "Lula diz que Trump mente ao justificar ataque dos EUA a Cuba",
-"l": "https://www1.folha.uol.com.br/mundo/2026/12/lula-diz-que-trump-mente-ao-justificar-ataque-dos-eua-a-cuba.shtml"
-},
-{
-"f": "CBN",
-"t": "'É mentira', diz Lula sobre argumento de Trump de que Cuba ameaçaria Nova York e Miami com drones",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/30/e-mentira-diz-lula-sobre-argumento-de-trump-de-que-cuba-ameacaria-nova-york-e-miami-com-drones.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Lula acusa EUA de \"inventar história\" para justificar ataque a Cuba",
-"l": "https://www.metropoles.com/brasil/lula-acusa-eua-de-inventar-historia-para-justificar-ataque-a-cuba"
 }
 ]
 }
