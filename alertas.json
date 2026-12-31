@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 14:40",
+"atualizado": "31/12 14:45",
 "alertas": [
+{
+"id": 2250,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Fonteles diz que recebeu 'chamado' de Lula para justificar troca do governo do Piauí pelo MEC",
+"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/fonteles-diz-que-recebeu-chamado-de-lula-para-justificar-troca-do-governo-do-piaui-pelo-mec.htm",
+"sub": "governador reeleito do Piauí, Rafael Fonteles (PT), afirmou nesta quinta-feira, 31, nas redes sociais que o convite do presidente da República, Luiz Inácio Lula da Silva, para assumir o comando do M...",
+"hora": "31/12 14:32",
+"p": 1798738320,
+"outros": []
+},
 {
 "id": 2249,
 "nota": 7,
