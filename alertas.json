@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 16:57",
+"atualizado": "31/12 17:08",
 "alertas": [
+{
+"id": 2259,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Celina decreta tarifa zero no transporte público do DF na posse de Lula",
+"link": "https://www.metropoles.com/distrito-federal/celina-decreta-tarifa-zero-no-transporte-publico-do-df-na-posse-de-lula",
+"sub": "Celina decreta tarifa zero no transporte público do DF na posse de Lula, gerando impacto fiscal local.",
+"hora": "31/12 17:08",
+"p": 1798747702,
+"outros": []
+},
 {
 "id": 2258,
 "nota": 7,
@@ -26,6 +37,11 @@
 "f": "SBT News",
 "t": "Gleisi Hoffmann revela cirurgia para retirar tumor no intestino",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/gleisi-hoffmann-revela-cirurgia-para-retirar-tumor-no-intestino"
+},
+{
+"f": "Veja",
+"t": "Antes de retorno à Esplanada, Gleisi revela retirada de tumor no intestino",
+"l": "https://veja.abril.com.br/politica/antes-de-retorno-a-esplanada-gleisi-revela-retirada-de-tumor-no-intestino/"
 }
 ]
 },
@@ -886,6 +902,11 @@
 "f": "UOL",
 "t": "Marina Silva rebate Lula: 'Concordar que estou cansada seria concordar que cansei de viver'",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/marina-silva-rebate-lula-concordar-que-estou-cansada-seria-concordar-que-cansei-de-viver.htm"
+},
+{
+"f": "UOL",
+"t": "Lula recebe saraivada de críticas na internet após escantear Marina e chamá-la de 'cansada'",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/lula-recebe-saraivada-de-criticas-na-internet-apos-escantear-marina-e-chama-la-de-cansada.htm"
 }
 ]
 },
@@ -930,6 +951,11 @@
 "f": "O Globo",
 "t": "BRB diz que recebimento de Pix foi normalizado, mas envio continua fora do ar",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/31/brb-diz-que-recebimento-de-pix-foi-normalizado-mas-envio-continua-fora-do-ar.ghtml"
+},
+{
+"f": "UOL",
+"t": "BRB normaliza recebimento de Pix, mas envio segue indisponível",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/31/brb-normaliza-recebimento-de-pix-mas-envio-segue-indisponivel.ghtm"
 }
 ]
 },
@@ -3063,45 +3089,6 @@
 "hora": "29/12 17:08",
 "p": 1798574887,
 "outros": []
-},
-{
-"id": 2105,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Governo Lula oferece Sebrae ao Podemos e avalia mais espaços para o partido para fechar aliança",
-"link": "https://mais.uol.com.br/v/17435815",
-"sub": "missários do presidente Luiz Inácio Lula da Silva (PT) confirmaram à cúpula do Podemos que o partido terá o comando do Sebrae (Serviço Brasileiro de Apoio às Micro e Pequenas Empresas). Dessa forma, ...",
-"hora": "29/12 16:57",
-"p": 1798574276,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Insatisfeito, Podemos ameaça permanecer independente em votações no Congresso",
-"l": "https://www.cnnbrasil.com.br/blogs/isabel-mega/politica/insatisfeito-podemos-ameaca-permanecer-independente-em-votacoes-no-congresso/"
-}
-]
-},
-{
-"id": 2104,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Lula define Tomás Paiva para o GSI e Luciana Santos para o Empreendedorismo",
-"link": "https://www.estadao.com.br/politica/lula-define-tomas-paiva-para-o-gsi-e-luciana-santos-para-o-empreendedorismo/",
-"sub": "Lula define Tomás Paiva para o GSI e Luciana Santos para o Empreendedorismo.",
-"hora": "29/12 16:54",
-"p": 1798574081,
-"outros": [
-{
-"f": "Folha",
-"t": "Lula escolhe comandante do Exército para Gabinete de Segurança Institucional",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-escolhe-comandante-do-exercito-para-gabinete-de-seguranca-institucional.shtml"
-},
-{
-"f": "UOL",
-"t": "Lula decide indicar Tomás Paiva, comandante do Exército, ao GSI",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/lula-decide-indicar-tomas-paiva-comandante-do-exercito-ao-gsi.htm"
-}
-]
 }
 ]
 }
