@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 09:18",
+"atualizado": "31/12 09:22",
 "alertas": [
+{
+"id": 2231,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
+"link": "https://www.poder360.com.br/poder-economia/lci-e-lca-passam-a-pagar-ir-de-5-em-2027-veja-o-que-muda/",
+"sub": "Cobrança vale para títulos novos; aplicações antigas continuam isentas",
+"hora": "31/12 09:21",
+"p": 1798719717,
+"outros": []
+},
 {
 "id": 2230,
 "nota": 7,
@@ -73,6 +84,11 @@
 "f": "Metrópoles",
 "t": "Governo prorroga desoneração da gasolina até 31 de janeiro de 2027",
 "l": "https://www.metropoles.com/brasil/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-de-2027"
+},
+{
+"f": "Valor",
+"t": "Governo federal prorroga desoneração da gasolina até 31 de janeiro",
+"l": "https://valor.globo.com/brasil/noticia/2026/12/31/governo-federal-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro.ghtml"
 }
 ]
 },
