@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 15:31",
+"atualizado": "31/12 15:35",
 "alertas": [
 {
 "id": 2251,
@@ -3387,33 +3387,6 @@
 "f": "Valor",
 "t": "Déficit primário será em torno de 0,4% e 0,5% do PIB em 2026, diz secretário do Tesouro",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/29/deficit-primario-sera-em-torno-de-04percent-e-05percent-do-pib-em-2026-diz-secretario-do-tesouro.ghtml"
-}
-]
-},
-{
-"id": 2086,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Subvenção aos combustíveis soma R$ 52,1 bi em 2026, até 27 de dezembro",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/29/subvencao-aos-combustiveis-somam-r-521-bi-em-2026-ate-27-de-dezembro.ghtml",
-"sub": "O Tesouro Nacional informou que as subvenções aos combustíveis totalizaram um gasto de R$ 52,1 bilhões em 2026, na parcial até 27 de dezembro deste ano. A dotação atualizada destinada para a política é de R$ 58,4 bilhões, sendo, portanto, que 89% foi executado no período. Para o óleo diesel, o gover",
-"hora": "29/12 15:25",
-"p": 1798568756,
-"outros": [
-{
-"f": "O Globo",
-"t": "Custo com subsídios a combustíveis soma R$ 76,3 bi no ano, levemente abaixo de arrecadação extra com petróleo",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/29/custo-com-subsidios-a-combustiveis-soma-r-763-bi-no-ano-abaixo-de-arrecadacao-extra-com-petroleo.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Subvenção a combustíveis já custou R$ 52,1 bilhões ao governo",
-"l": "https://www.metropoles.com/brasil/subvencao-a-combustiveis-ja-custou-r-521-bilhoes-ao-governo"
-},
-{
-"f": "UOL",
-"t": "Petrobras recebe R$ 14,8 bi de nova parcela de programa de subvenção ao diesel",
-"l": "https://economia.uol.com.br/noticias/reuters/2026/12/30/petrobras-recebe-r1486-bi-de-programa-de-suvbvencao-ao-diesel.htm"
 }
 ]
 }
