@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 04:39",
+"atualizado": "31/12 05:06",
 "alertas": [
 {
 "id": 2222,
@@ -21,7 +21,13 @@
 "sub": "Microempreendedores individuais (MEIs) começam 2027 com novas regras. A partir desta sexta-feira (1º), o teto de faturamento anual sobe de R$ 81 mil para R$ 110 mil. Além disso, as dívidas com a União serão perdoadas e o governo prepara o Pix MEI: um auxílio de até R$ 5.000 para a categoria sem nece",
 "hora": "31/12 04:00",
 "p": 1798700400,
-"outros": []
+"outros": [
+{
+"f": "G1",
+"t": "MEI terá contribuição mensal maior em 2027; veja os novos valores",
+"l": "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml"
+}
+]
 },
 {
 "id": 2220,
@@ -3967,34 +3973,6 @@
 "f": "CNN Brasil",
 "t": "Casa Branca enfrenta pressão sobre ataques a Cuba e EUA avaliam próximos passos",
 "l": "https://www.cnnbrasil.com.br/internacional/casa-branca-enfrenta-pressao-sobre-ataques-a-cuba-e-eua-avaliam-proximos-passos/"
-}
-]
-},
-{
-"id": 2021,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Guilherme Mello pode ir para assessoria especial",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/29/guilherme-mello-pode-ir-para-assessoria-especial.ghtml",
-"sub": "Atual número dois do Ministério do Planejamento, Guilherme Mello pode ocupar a assessoria especial para temas econômicos que o presidente Luiz Inácio Lula da Silva avalia criar no Palácio do Planalto em seu quarto mandato. A informação foi antecipada pelo jornal O Estado de S. Paulo e confirmada pel",
-"hora": "29/12 05:00",
-"p": 1798531200,
-"outros": []
-},
-{
-"id": 2022,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "China e Rússia convocam reunião do CS da ONU",
-"link": "https://valor.globo.com/mundo/noticia/2026/12/29/china-e-russia-convocam-reuniao-do-cs-da-onu.ghtml",
-"sub": "Rússia e China convocaram para hoje uma reunião de emergência do Conselho de Segurança da ONU sobre os ataques dos EUA a Cuba, informou a missão russa junto às Nações Unidas. A reunião da principal instância decisória da entidade, na qual tanto os dois países solicitantes quanto os EUA têm poder de",
-"hora": "29/12 05:00",
-"p": 1798531200,
-"outros": [
-{
-"f": "UOL",
-"t": "China condena ataque dos EUA a Cuba, mas elogia relações estáveis com Washington",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/china-condena-ataque-dos-eua-a-cuba-mas-elogia-relacoes-estaveis-com-washington.htm"
 }
 ]
 },
