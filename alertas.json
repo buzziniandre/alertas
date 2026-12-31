@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 03:25",
+"atualizado": "31/12 04:05",
 "alertas": [
+{
+"id": 2221,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Novo teto, perdão de dívidas e Pix estão entre as mudanças para o MEI em 2027; entenda o que muda",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/novo-teto-perdao-de-dividas-e-pix-estao-entre-as-mudancas-para-o-mei-em-2027-entenda-o-que-muda.shtml",
+"sub": "Microempreendedores individuais (MEIs) começam 2027 com novas regras. A partir desta sexta-feira (1º), o teto de faturamento anual sobe de R$ 81 mil para R$ 110 mil. Além disso, as dívidas com a União serão perdoadas e o governo prepara o Pix MEI: um auxílio de até R$ 5.000 para a categoria sem nece",
+"hora": "31/12 04:00",
+"p": 1798700400,
+"outros": []
+},
 {
 "id": 2220,
 "nota": 8,
