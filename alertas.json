@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 08:33",
+"atualizado": "31/12 08:38",
 "alertas": [
 {
 "id": 2226,
@@ -10,6 +10,17 @@
 "sub": "O Ministério da Fazenda informou nesta quinta-feira (31) que o governo decidiu manter a desoneração sobre o etanol e sobre a gasolina até o fim de janeiro. Entretanto, o subsídio para a gasolina foi reduzido em R$ 0,10. Ao invés de R$ 0,89 por litro, será de R$ 0,79 por litro a partir do início de 2",
 "hora": "31/12 08:27",
 "p": 1798716459,
+"outros": []
+},
+{
+"id": 2227,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Petróleo sobe mais de 5% diante de temor de novos ataques dos EUA ao Irã",
+"link": "https://www.estadao.com.br/economia/petroleo-sobe-mais-de-5-diante-de-temor-de-novos-ataques-dos-eua-ao-ira/",
+"sub": "Petróleo sobe mais de 5% devido a temor de ataques dos EUA ao Irã, impactando ativos globais e o câmbio.",
+"hora": "31/12 08:14",
+"p": 1798715699,
 "outros": []
 },
 {
