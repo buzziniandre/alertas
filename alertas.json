@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 15:38",
+"atualizado": "31/12 15:45",
 "alertas": [
 {
 "id": 2251,
@@ -26,6 +26,11 @@
 "f": "Metrópoles",
 "t": "Gleisi relata cirurgia para retirar tumor do intestino: \"Correu tudo bem\"",
 "l": "https://www.metropoles.com/brasil/gleisi-relata-cirurgia-para-retirar-tumor-do-intestino-correu-tudo-bem"
+},
+{
+"f": "G1",
+"t": "Gleisi Hoffmann revela retirada de tumor do intestino: 'Agora eu volto à ativa'",
+"l": "https://g1.globo.com/politica/noticia/2026/12/31/gleisi-hoffmann-revela-retirada-de-tumor-do-intestino-agora-eu-volto-a-ativa.ghtml"
 }
 ]
 },
@@ -505,6 +510,11 @@
 "f": "G1",
 "t": "MEI terá contribuição mensal maior em 2027; veja os novos valores",
 "l": "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml"
+},
+{
+"f": "UOL",
+"t": "MEI ganha perdão automático de dívidas e teto de R$ 110 mil em 2027",
+"l": "https://tnonline.uol.com.br/noticias/cotidiano/mei-ganha-perdao-automatico-de-dividas-e-teto-de-r-110-mil-em-2027-1186526"
 }
 ]
 },
@@ -3353,23 +3363,6 @@
 "f": "Folha",
 "t": "Lula define petista Jorge Viana no Meio Ambiente, e PC do B ficará com Empreendedorismo",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/lula-define-petista-jorge-viana-no-meio-ambiente-e-pc-do-b-ficara-com-empreendedorismo.shtml"
-}
-]
-},
-{
-"id": 2088,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Lula convida general Tomás Paiva para comandar GSI; pasta é responsável pela segurança presidencial",
-"link": "https://www.cnnbrasil.com.br/blogs/taina-falcao/politica/lula-convida-general-tomas-paiva-para-comandar-gsi-pasta-e-responsavel-pela-seguranca-presidencial/",
-"sub": "Confirmação de general Tomás Paiva para o GSI, pasta estratégica na segurança presidencial.",
-"hora": "29/12 15:43",
-"p": 1798569788,
-"outros": [
-{
-"f": "O Globo",
-"t": "Lula anuncia comandante do Exército para a chefia do GSI no quarto mandato",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/lula-anuncia-comandante-do-exercito-para-a-chefia-do-gsi-no-quarto-mandato.ghtml"
 }
 ]
 }
