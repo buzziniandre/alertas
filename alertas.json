@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 21:32",
+"atualizado": "30/12 21:55",
 "alertas": [
+{
+"id": 2215,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Aposentadoria sem IR: proposta cria descontos no Imposto de Renda a cada cinco anos de idade",
+"link": "https://veja.abril.com.br/economia/aposentadoria-sem-ir-proposta-cria-descontos-no-imposto-de-renda-a-cada-cinco-anos-de-idade/",
+"sub": "Texto em análise na Câmara estabelece faixas graduais que podem elevar o limite livre de cobrança para até 15,2 mil reais",
+"hora": "30/12 21:53",
+"p": 1798678439,
+"outros": []
+},
 {
 "id": 2214,
 "nota": 7,
@@ -126,7 +137,13 @@
 "sub": "Criminosos tentaram roubar dinheiro do banco; clientes não perderam recursos e podem fazer saques em caixas eletrônicos",
 "hora": "30/12 20:28",
 "p": 1798673280,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "BRB suspende Pix após 'ocorrência de segurança' e diz que clientes não tiveram prejuízo",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/30/brb-suspende-pix-apos-ocorrencia-de-seguranca-e-diz-que-clientes-nao-tiveram-prejuizo.ghtml"
+}
+]
 },
 {
 "id": 2201,
@@ -137,7 +154,13 @@
 "sub": "O presidente do CNJ (Conselho Nacional de Justiça), Edson Fachin , aceitou pedido da União para suspender o pagamento de R$ 1,2 bilhão em precatórios da Funai (Fundação Nacional dos Povos Indígenas) com base em mecanismo criado pela emenda constitucional de ajuste fiscal aprovada pelo Congresso no i",
 "hora": "30/12 20:21",
 "p": 1798672860,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Fachin suspende pagamento de R$ 1,2 bilhão em precatórios a pedido do governo",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/30/fachin-suspende-pagamento-de-r-12-bilhao-em-precatorios-a-pedido-do-governo.ghtml"
+}
+]
 },
 {
 "id": 2203,
@@ -339,6 +362,11 @@
 "f": "Valor",
 "t": "Futuro ministro da Integração, Pedro Lucas apoiou Flávio Bolsonaro na eleição",
 "l": "https://valor.globo.com/politica/noticia/2026/12/30/futuro-ministro-da-integrao-pedro-lucas-apoiou-flvio-bolsonaro-na-eleio.ghtml"
+},
+{
+"f": "UOL",
+"t": "Lula confirma ministro que apoiou Flávio Bolsonaro na eleição",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/lula-confirma-ministro-que-apoiou-flavio-bolsonaro-na-eleicao.ghtm"
 }
 ]
 },
@@ -1340,6 +1368,11 @@
 "f": "Estadão",
 "t": "Dívida pública sobe para 83,6% do PIB em novembro, maior patamar desde março de 2021",
 "l": "https://www.estadao.com.br/economia/divida-publica-sobe-para-836-do-pib-em-novembro-maior-patamar-desde-marco-de-2021/"
+},
+{
+"f": "Poder360",
+"t": "Dívida bruta do Brasil atinge 83,6% do PIB, maior nível desde 2021",
+"l": "https://www.poder360.com.br/poder-economia/divida-bruta-do-brasil-atinge-836-do-pib-maior-nivel-desde-2021/"
 }
 ]
 },
