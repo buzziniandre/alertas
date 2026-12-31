@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 17:10",
+"atualizado": "31/12 17:17",
 "alertas": [
 {
 "id": 2259,
@@ -7,9 +7,9 @@
 "fonte": "Metrópoles",
 "titulo": "Celina decreta tarifa zero no transporte público do DF na posse de Lula",
 "link": "https://www.metropoles.com/distrito-federal/celina-decreta-tarifa-zero-no-transporte-publico-do-df-na-posse-de-lula",
-"sub": "Celina decreta tarifa zero no transporte público do DF na posse de Lula, gerando impacto fiscal local.",
-"hora": "31/12 17:08",
-"p": 1798747702,
+"sub": "Medida tem como objetivo facilitar deslocamentos de moradores da capital e de visitantes que vão acompanhar a posse, segundo a governadora",
+"hora": "31/12 17:07",
+"p": 1798747635,
 "outros": []
 },
 {
@@ -39,9 +39,19 @@
 "l": "https://sbtnews.sbt.com.br/noticia/politica/gleisi-hoffmann-revela-cirurgia-para-retirar-tumor-no-intestino"
 },
 {
+"f": "CBN",
+"t": "Gleisi Hoffmann revela retirada de tumor do intestino e tratamento com quimioterapia",
+"l": "https://cbn.globo.com/brasilia/noticia/2026/12/31/gleisi-hoffmann-revela-retirada-de-tumor-do-intestino-e-tratamento-com-quimioterapia.ghtml"
+},
+{
 "f": "Veja",
 "t": "Antes de retorno à Esplanada, Gleisi revela retirada de tumor no intestino",
 "l": "https://veja.abril.com.br/politica/antes-de-retorno-a-esplanada-gleisi-revela-retirada-de-tumor-no-intestino/"
+},
+{
+"f": "Valor",
+"t": "Gleisi revela retirada de tumor no intestino e diz estar ‘de volta à ativa’",
+"l": "https://valor.globo.com/politica/noticia/2026/12/31/gleisi-revela-retirada-de-tumor-no-intestino-e-diz-estar-de-volta-ativa.ghtml"
 }
 ]
 },
@@ -489,6 +499,11 @@
 "f": "CNN Brasil",
 "t": "Companhias aéreas dos EUA pedem para Trump não impor tarifas de 10% sobre aeronaves da Embraer",
 "l": "https://www.cnnbrasil.com.br/economia/money/negocios/companhias-aereas-dos-eua-pedem-para-trump-nao-impor-tarifas-de-10-sobre-aeronaves-da-embraer/"
+},
+{
+"f": "Poder360",
+"t": "Aéreas dos EUA se manifestam contra tarifa para aviões brasileiros",
+"l": "https://www.poder360.com.br/poder-internacional/aereas-dos-eua-se-manifestam-contra-tarifa-para-avioes-brasileiros/"
 }
 ]
 },
@@ -1603,6 +1618,11 @@
 "f": "O Globo",
 "t": "Governo adia para abril checagem de desmatamento no crédito rural de grandes propriedades",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/30/governo-adia-para-abril-checagem-de-desmatamento-no-credito-rural-de-grandes-propriedades.ghtml"
+},
+{
+"f": "UOL",
+"t": "Faep comemora prorrogação de prazo para exigência do Prodes no crédito rural",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/faep-comemora-prorrogacao-de-prazo-para-exigencia-do-prodes-no-credito-rural.htm"
 }
 ]
 },
@@ -3067,17 +3087,6 @@
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/30/governo-lula-da-primeiro-passo-para-acionar-reciprocidade-contra-uniao-europeia-por-restricoes-a-produtos-brasileiros.ghtml"
 }
 ]
-},
-{
-"id": 2107,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "É factível esforço fiscal para entregar superávit primário acima de R$ 80 bilhões em 2027, diz Leal",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/29/factvel-esforo-fiscal-para-entregar-supervit-primrio-acima-de-r-80-bilhes-em-2027-diz-leal.ghtml",
-"sub": "O secretário do Tesouro Nacional, Daniel Cardoso Leal, disse nesta terça-feira (29) que é factível o governo central \"entregar\" um esforço fiscal para fechar 2027 com superávit primário acima de R$ 80 bilhões. O Projeto de Lei Orçamentária Anual (Ploa) de 2027, aprovado, prevê um superávit primário",
-"hora": "29/12 17:08",
-"p": 1798574887,
-"outros": []
 }
 ]
 }
