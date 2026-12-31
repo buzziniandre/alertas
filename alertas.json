@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 18:01",
+"atualizado": "31/12 18:15",
 "alertas": [
 {
 "id": 2263,
@@ -3055,28 +3055,6 @@
 "hora": "29/12 18:59",
 "p": 1798581543,
 "outros": []
-},
-{
-"id": 2111,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Bráulio Borges desiste de assumir a Subsecretaria de Política Econômica de Trabuco",
-"link": "https://www.estadao.com.br/economia/braulio-borges-desiste-de-assumir-a-subsecretaria-de-politica-economica-de-trabuco/",
-"sub": "Desistência de Bráulio Borges da SPE na Fazenda gera incerteza sobre a equipe econômica de Trabuco.",
-"hora": "29/12 18:04",
-"p": 1798578282,
-"outros": [
-{
-"f": "O Globo",
-"t": "Bráulio Borges desiste de compor equipe de Trabuco na Fazenda",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/29/braulio-borges-desiste-de-compor-equipe-de-trabuco-na-fazenda.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Bráulio Borges desiste de cargo na equipe de Trabuco",
-"l": "https://www.poder360.com.br/poder-governo/braulio-borges-desiste-de-cargo-na-equipe-de-trabuco/"
-}
-]
 }
 ]
 }
