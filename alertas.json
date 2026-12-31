@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 17:17",
+"atualizado": "31/12 17:24",
 "alertas": [
+{
+"id": 2260,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Trump anuncia tarifa de 15% sobre cobre refinado",
+"link": "https://www.poder360.com.br/poder-internacional/trump-anuncia-tarifa-de-15-sobre-cobre-refinado/",
+"sub": "Alíquota entra em vigor em 1º de janeiro de 2027 e subirá para 30% em 2028; medida inclui ligas metálicas e impulsiona preços nas bolsas",
+"hora": "31/12 17:22",
+"p": 1798748525,
+"outros": []
+},
 {
 "id": 2259,
 "nota": 7,
@@ -47,6 +58,11 @@
 "f": "Veja",
 "t": "Antes de retorno à Esplanada, Gleisi revela retirada de tumor no intestino",
 "l": "https://veja.abril.com.br/politica/antes-de-retorno-a-esplanada-gleisi-revela-retirada-de-tumor-no-intestino/"
+},
+{
+"f": "UOL",
+"t": "Gleisi Hoffmann diz que fez cirurgia de emergência para retirar tumor no intestino",
+"l": "https://mais.uol.com.br/v/17436107"
 },
 {
 "f": "Valor",
@@ -660,6 +676,11 @@
 "f": "UOL",
 "t": "MEI ganha perdão automático de dívidas e teto de R$ 110 mil em 2027",
 "l": "https://tnonline.uol.com.br/noticias/cotidiano/mei-ganha-perdao-automatico-de-dividas-e-teto-de-r-110-mil-em-2027-1186526"
+},
+{
+"f": "Veja",
+"t": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+"l": "https://veja.abril.com.br/economia/dividas-do-mei-serao-perdoadas-automaticamente-a-partir-desta-sexta/"
 }
 ]
 },
@@ -3038,53 +3059,6 @@
 "f": "CNN Brasil",
 "t": "Trump sugere que Irã pode ter fornecido tecnologia para fabricação de armas em Cuba",
 "l": "https://www.cnnbrasil.com.br/internacional/trump-sugere-que-ira-pode-ter-fornecido-tecnologia-para-fabricacao-de-armas-em-cuba/"
-}
-]
-},
-{
-"id": 2108,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Brasil inicia processo para acionar Lei de Reciprocidade contra UE",
-"link": "https://sbtnews.sbt.com.br/noticia/economia/brasil-inicia-processo-para-acionar-lei-de-reciprocidade-contra-ue",
-"sub": "Governo contesta restrições europeias à importação de carne de aves e mel e solicita adoção de contramedidas provisórias",
-"hora": "29/12 17:20",
-"p": 1798575608,
-"outros": [
-{
-"f": "Estadão",
-"t": "Agricultura e Itamaraty confirmam pedido de acionamento da lei da reciprocidade contra UE",
-"l": "https://www.estadao.com.br/economia/agronegocios/agricultura-e-itamaraty-confirmam-pedido-de-acionamento-da-lei-da-reciprocidade-contra-ue/"
-},
-{
-"f": "O Globo",
-"t": "Governo Lula aciona mecanismo para aplicar reciprocidade de forma rápida contra União Europeia",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/29/governo-lula-aciona-mecanismo-para-aplicar-reciprocidade-de-forma-rapida-contra-uniao-europeia.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Brasil endurece resposta à União Europeia após pressão do agro contra protecionismo",
-"l": "https://www.cnnbrasil.com.br/blogs/isadora-camargo/agro/brasil-endurece-resposta-a-uniao-europeia-apos-pressao-do-agro-contra-protecionismo/"
-},
-{
-"f": "Folha",
-"t": "Governo aciona Lei de Reciprocidade contra União Europeia por restrições ao agro brasileiro",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/governo-aciona-lei-de-reciprocidade-contra-uniao-europeia-por-restricoes-ao-agro-brasileiro.shtml"
-},
-{
-"f": "CNN Brasil",
-"t": "\"Restrições injustificadas e discriminatórias\": setor produtivo apoia reciprocidade contra UE",
-"l": "https://www.cnnbrasil.com.br/agro/setores-de-mel-e-proteina-animal-apoiam-medida-de-reciprocidade-contra-ue/"
-},
-{
-"f": "UOL",
-"t": "Brasil busca adotar medidas recíprocas contra UE por veto às suas carnes",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/brasil-busca-adotar-medidas-reciprocas-contra-ue-por-veto-as-suas-carnes.htm"
-},
-{
-"f": "O Globo",
-"t": "Governo Lula dá primeiro passo para acionar reciprocidade contra União Europeia por restrições a produtos brasileiros",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/30/governo-lula-da-primeiro-passo-para-acionar-reciprocidade-contra-uniao-europeia-por-restricoes-a-produtos-brasileiros.ghtml"
 }
 ]
 }
