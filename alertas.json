@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 13:15",
+"atualizado": "31/12 13:22",
 "alertas": [
 {
 "id": 2244,
@@ -32,7 +32,13 @@
 "sub": "O vice-presidente Geraldo Alckmin (PSB) anunciou Álvaro Duboc como seu número 2 no Ministério da Segurança Pública. Delegado aposentado da Polícia Federal, ele assume a secretaria-executiva da pasta no próximo ano.",
 "hora": "31/12 12:51",
 "p": 1798732274,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Alckmin formaliza escolha de Álvaro Duboc como nº 2 da Segurança",
+"l": "https://www.poder360.com.br/poder-governo/alckmin-formaliza-escolha-de-alvaro-duboc-como-no-2-da-seguranca/"
+}
+]
 },
 {
 "id": 2241,
@@ -2133,6 +2139,11 @@
 "f": "Valor",
 "t": "Lula escolhe chefe do Estado-Maior, Francisco Montenegro Jr, para assumir comando do Exército",
 "l": "https://valor.globo.com/politica/noticia/2026/12/30/lula-escolhe-chefe-do-estado-maior-francisco-montenegro-jr-para-assumir-comando-do-exrcito.ghtml"
+},
+{
+"f": "Estadão",
+"t": "Redução das verbas do Sistema S vai afetar em cheio formação do capital humano do Brasil",
+"l": "https://www.estadao.com.br/economia/jose-pastore/reducao-das-verbas-do-sistema-s-vai-afetar-em-cheio-a-formacao-do-capital-humano-do-brasil/"
 }
 ]
 },
@@ -3723,17 +3734,6 @@
 "sub": "Escolhido pelo presidente Luiz Inácio Lula da Silva para comandar o Banco do Brasil, o economista Rossano Maranhão teve o seu nome endossado também pelo futuro ministro da Fazenda, Luiz Carlos Trabuco, segundo apurou o coluna.",
 "hora": "29/12 13:35",
 "p": 1798562118,
-"outros": []
-},
-{
-"id": 2059,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Cotado para o Ministério da Justiça, Marco Aurélio Carvalho terá desafio de articular reforma do Judiciário se assumir pasta",
-"link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/cotado-para-o-ministerio-da-justica-marco-aurelio-carvalho-tera-desafio-de-articular-reforma-do-judiciario-se-assumir-pasta.ghtml",
-"sub": "O advogado Marco Aurélio de Carvalho é visto como nome certo para assumir o Ministério da Justiça no quarto mandato do presidente Lula. Interlocutores afirmam que uma primeira conversa reservada ocorreu com o presidente, na semana passada. A expectativa é que o anúncio oficial seja feito até o fim d",
-"hora": "29/12 13:18",
-"p": 1798561129,
 "outros": []
 }
 ]
