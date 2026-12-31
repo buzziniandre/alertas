@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 15:47",
+"atualizado": "31/12 15:52",
 "alertas": [
 {
 "id": 2251,
@@ -3318,34 +3318,6 @@
 "f": "SBT News",
 "t": "Governo Central tem déficit de R$ 9,1 bilhões em novembro",
 "l": "https://sbtnews.sbt.com.br/noticia/economia/governo-central-tem-deficit-de-r-9-1-bilhoes-em-novembro"
-}
-]
-},
-{
-"id": 2091,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Lula convida Tomás Paiva, comandante do Exército, para assumir GSI, diz fonte",
-"link": "https://valor.globo.com/politica/noticia/2026/12/29/lula-convida-toms-paiva-comandante-do-exrcito-para-assumir-gsi-diz-fonte.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) escolheu o comandante do Exército, general Tomás Paiva, para comandar o Gabinete de Segurança Institucional (GSI) no quarto mandato. Segundo fontes ouvidas pelo Valor, o anúncio sobre a troca foi dado ao atual comandante do GSI, general Marcos Amaro, em re",
-"hora": "29/12 15:45",
-"p": 1798569958,
-"outros": []
-},
-{
-"id": 2090,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Lula define Marco Aurélio Carvalho para o Ministério da Justiça",
-"link": "https://valor.globo.com/politica/noticia/2026/12/29/lula-define-marco-aurlio-carvalho-para-o-ministrio-da-justia.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva definiu o advogado e coordenador do Grupo Prerrogativas, Marco Aurélio de Carvalho (PT), para assumir o Ministério da Justiça. O nome de Carvalho para a pasta foi defendido pelo PT e por dirigentes da Ordem dos Advogados do Brasil (OAB). O advogado tem entre su",
-"hora": "29/12 15:44",
-"p": 1798569859,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Marco Aurélio terá na Justiça a missão mais espinhosa de Lula 4",
-"l": "https://www.metropoles.com/colunas/matheus-leitao/marco-aurelio-tera-na-justica-a-missao-mais-espinhosa-de-lula-4"
 }
 ]
 }
