@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 09:49",
+"atualizado": "31/12 09:52",
 "alertas": [
 {
 "id": 2233,
@@ -10,6 +10,17 @@
 "sub": "O petróleo opera em forte alta na manhã desta quinta-feira (31), em meio a informações de que Donald Trump , presidente dos Estados Unidos , estaria considerando novos ataques ao Irã . Leia mais (12/31/2026 - 09h46)",
 "hora": "31/12 09:46",
 "p": 1798721160,
+"outros": []
+},
+{
+"id": 2234,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "EUA avaliam retomar ataques e Irã ameaça retaliar países do Oriente Médio",
+"link": "https://valor.globo.com/mundo/noticia/2026/12/31/eua-avaliam-retomar-ataques-e-ir-ameaa-retaliar-pases-do-oriente-mdio.ghtml",
+"sub": "As tensões entre EUA e Irã e os sinais de uma nova intensificação dos ataques voltaram a aumentar depois que o presidente americano, Donald Trump, se reuniu com altos funcionários de segurança para discutir os próximos passos no conflito. Uma das ideias na mesa é uma possível retomada das ações mili",
+"hora": "31/12 09:45",
+"p": 1798721104,
 "outros": []
 },
 {
@@ -1098,6 +1109,11 @@
 "f": "UOL",
 "t": "Entra em vigor cessar-fogo de fim de ano entre Ucrânia e Rússia",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/entra-em-vigor-cessar-fogo-de-fim-de-ano-entre-ucrania-e-russia.htm"
+},
+{
+"f": "UOL",
+"t": "Rússia e Ucrânia mantêm trégua, embora Moscou denuncie violações",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/31/russia-e-ucrania-mantem-tregua-embora-moscou-denuncie-violacoes.htm"
 }
 ]
 },
@@ -3840,43 +3856,6 @@
 "hora": "29/12 09:59",
 "p": 1798549141,
 "outros": []
-},
-{
-"id": 2037,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "Brasil vai participar de reunião do Conselho de Segurança da ONU sobre ataques dos EUA contra Cuba",
-"link": "https://cbn.globo.com/mundo/noticia/2026/12/29/brasil-vai-participar-de-reuniao-do-conselho-de-seguranca-da-onu-sobre-ataques-dos-eua-contra-cuba.ghtml",
-"sub": "O Brasil participa nesta terça-feira (29) de uma reunião de emergência do Conselho de Segurança da ONU para discutir a crise entre Estados Unidos e Cuba. O encontro está marcado para o meio-dia, no horário de Brasília, e foi convocado após os ataques militares norte-americanos contra a ilha, ordenad",
-"hora": "29/12 09:48",
-"p": 1798548520,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Brasil participará de reunião do Conselho de Segurança da ONU sobre Cuba",
-"l": "https://www.metropoles.com/brasil/brasil-participara-de-reuniao-do-conselho-de-seguranca-da-onu-sobre-cuba"
-},
-{
-"f": "Poder360",
-"t": "Brasil participa de reunião da ONU sobre ataque dos EUA a Cuba",
-"l": "https://www.poder360.com.br/poder-governo/brasil-participa-de-reuniao-da-onu-sobre-ataque-dos-eua-a-cuba/"
-},
-{
-"f": "G1",
-"t": "Brasil diz na ONU que justificativa dos EUA para ataque a Cuba é 'ficção'",
-"l": "https://g1.globo.com/politica/noticia/2026/12/29/brasil-diz-na-onu-que-justificativa-dos-eua-para-ataque-a-cuba-e-ficcao.ghtml"
-},
-{
-"f": "UOL",
-"t": "Justificativa dos EUA para ataque a Cuba é ficção, diz Brasil na ONU",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/brasil-governo-lula-conselho-seguranca-onu-ataque-eua-cuba.ghtm"
-},
-{
-"f": "CNN Brasil",
-"t": "Na ONU, Brasil diz que justificativa dos EUA para atacar Cuba \"parece ficção\"",
-"l": "https://www.cnnbrasil.com.br/internacional/na-onu-brasil-diz-que-ataque-dos-eua-a-cuba-e-uma-afronta-a-soberania-cubana/"
-}
-]
 }
 ]
 }
