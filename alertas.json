@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 15:59",
+"atualizado": "31/12 16:06",
 "alertas": [
 {
 "id": 2255,
@@ -3317,23 +3317,6 @@
 "f": "Metrópoles",
 "t": "Lula acusa EUA de \"inventar história\" para justificar ataque a Cuba",
 "l": "https://www.metropoles.com/brasil/lula-acusa-eua-de-inventar-historia-para-justificar-ataque-a-cuba"
-}
-]
-},
-{
-"id": 2093,
-"nota": 8,
-"fonte": "CBN",
-"titulo": "Contas públicas registram déficit de R$ 9,1 bilhões em novembro",
-"link": "https://cbn.globo.com/economia/noticia/2026/12/29/contas-publicas-registram-deficit-de-r-91-bilhoes-em-novembro.ghtml",
-"sub": "O governo registrou em novembro um déficit nas contas públicas de R$ 9,1 bilhões. Esse resultado é melhor do que o registrado no mesmo período do ano passado, quando foi contabilizado um déficit de R$ 21,1 bilhões. O governo atribui esse resultado principalmente com aumento das receitas. Os gastos a",
-"hora": "29/12 15:56",
-"p": 1798570561,
-"outros": [
-{
-"f": "SBT News",
-"t": "Governo Central tem déficit de R$ 9,1 bilhões em novembro",
-"l": "https://sbtnews.sbt.com.br/noticia/economia/governo-central-tem-deficit-de-r-9-1-bilhoes-em-novembro"
 }
 ]
 }
