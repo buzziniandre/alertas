@@ -1,6 +1,17 @@
 {
-"atualizado": "30/12 21:00",
+"atualizado": "30/12 21:04",
 "alertas": [
+{
+"id": 2209,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Petrobras recebe R$ 14,86 bi de programa de prevenção ao diesel",
+"link": "https://www.cnnbrasil.com.br/infra/petrobras-recebe-r-1486-bi-de-programa-de-prevencao-ao-diesel/",
+"sub": "Recebimento de R$ 14,86 bi pela Petrobras referente a programa de subvenção de diesel impacta contas públicas e inflação.",
+"hora": "30/12 21:04",
+"p": 1798675479,
+"outros": []
+},
 {
 "id": 2208,
 "nota": 7,
@@ -43,7 +54,13 @@
 "sub": "O presidente Luiz Inácio Lula da Silva (PT) voltou a falar na criação de uma autoridade climática para enfrentar os desafios relacionados ao aquecimento global e aos eventos extremos que têm afetado o Brasil e quer que a ex-ministra do Meio Ambiente, Marina Silva, represente o Brasil internacionalme",
 "hora": "30/12 20:51",
 "p": 1798674677,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Só Marina Silva pode dizer se está cansada de ser ministra",
+"l": "https://www.metropoles.com/colunas/matheus-leitao/so-marina-silva-pode-dizer-se-esta-cansada-de-ser-ministra"
+}
+]
 },
 {
 "id": 2204,
@@ -234,6 +251,11 @@
 "f": "Metrópoles",
 "t": "Casa Civil conclui checagem a tempo e Lula anuncia todos os ministros",
 "l": "https://www.metropoles.com/colunas/matheus-leitao/casa-civil-conclui-checagem-a-tempo-e-lula-anuncia-todos-os-ministros"
+},
+{
+"f": "UOL",
+"t": "Lula terá o maior número de ministérios desde redemocratização",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/lula-tera-o-maior-numero-de-ministerios-desde-redemocratizacao.ghtm"
 }
 ]
 },
@@ -279,6 +301,11 @@
 "f": "Metrópoles",
 "t": "Governo define regras para acesso a crédito de até R$ 3 bilhões por aéreas",
 "l": "https://www.metropoles.com/brasil/governo-define-regras-para-acesso-a-credito-de-ate-r-3-bilhoes-por-aereas"
+},
+{
+"f": "CNN Brasil",
+"t": "CMN define regras de crédito de até R$ 3 bi para empresas aéreas em 2027",
+"l": "https://www.cnnbrasil.com.br/infra/cmn-define-regras-de-credito-de-ate-r-3-bi-para-empresas-aereas-em-2027/"
 }
 ]
 },
@@ -326,6 +353,11 @@
 "f": "Folha",
 "t": "Lula anuncia mais 21 ministros e conclui formação de governo sem Haddad, Marina e outros aliados",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/lula-anuncia-mais-21-ministros-e-conclui-formacao-de-governo-sem-haddad-marina-e-outros-aliados.shtml"
+},
+{
+"f": "Valor",
+"t": "Ambientalista de viés pragmático, Jorge Viana estreia no ministério com capital político que faltou a Marina",
+"l": "https://valor.globo.com/politica/noticia/2026/12/30/ambientalista-de-vis-pragmtico-jorge-viana-estreia-no-ministrio-com-capital-poltico-que-faltou-a-marina.ghtml"
 }
 ]
 },
@@ -359,6 +391,11 @@
 "f": "Poder360",
 "t": "Governo reduz juros do Minha Casa, Minha Vida para beneficiários",
 "l": "https://www.poder360.com.br/poder-economia/governo-reduz-juros-do-minha-casa-minha-vida-para-beneficiarios/"
+},
+{
+"f": "CNN Brasil",
+"t": "CMN reduz juros para financiamento da faixa 3 do Minha Casa, Minha Vida",
+"l": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/cmn-reduz-juros-para-financiamento-da-faixa-3-do-minha-casa-minha-vida/"
 }
 ]
 },
