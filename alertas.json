@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 13:59",
+"atualizado": "31/12 14:03",
 "alertas": [
 {
 "id": 2246,
@@ -108,6 +108,11 @@
 "f": "Folha",
 "t": "Fonteles justifica renúncia no Piauí dizendo atender a chamado de Lula em ministério e pede confiança",
 "l": "https://www1.folha.uol.com.br/poder/2026/12/fonteles-justifica-renuncia-no-piaui-dizendo-atender-a-chamado-de-lula-em-ministerio-e-pede-confianca.shtml"
+},
+{
+"f": "Valor",
+"t": "Fonteles diz que indicação para o MEC é ‘grande missão’ e ‘chamado do povo’ do Estado",
+"l": "https://valor.globo.com/politica/noticia/2026/12/31/fonteles-diz-que-indicacao-para-o-mec-e-grande-missao-e-chamado-do-povo-do-estado.ghtml"
 }
 ]
 },
@@ -3646,50 +3651,6 @@
 "f": "UOL",
 "t": "América Latina 'não é o quintal' dos EUA: Rússia condena ataques norte-americanos a Cuba na ONU",
 "l": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/29/america-latina-nao-e-o-quintal-dos-eua-russia-condena-ataques-norte-americanos-a-cuba-na-onu.htm"
-}
-]
-},
-{
-"id": 2067,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Rossano Maranhão volta à presidência do BB para enfrentar inadimplência no agro de novo; saiba quem é",
-"link": "https://c-level.folha.uol.com.br/financas/2026/12/rossano-maranhao-volta-a-presidencia-do-bb-para-enfrentar-inadimplencia-no-agro-de-novo-saiba-quem-e.shtml",
-"sub": "O presidente Lula (PT) bateu o martelo sobre a troca de comando do Banco do Brasil e convidou Rossano Maranhão para retornar à presidência da estatal , em substituição a Tarciana Medeiros. Leia mais (12/29/2026 - 13h57)",
-"hora": "29/12 13:57",
-"p": 1798563420,
-"outros": [
-{
-"f": "UOL",
-"t": "Workaholic, Rossano Maranhão quer limitar pressão política em volta ao BB",
-"l": "https://economia.uol.com.br/colunas/patrick-cruz/2026/12/29/workaholic-rossano-maranhao-quer-limitar-pressao-politica-em-volta-ao-bb.htm"
-},
-{
-"f": "CNN Brasil",
-"t": "Rossano Maranhão volta ao BB com o desafio de repetir o feito de 2006",
-"l": "https://www.cnnbrasil.com.br/blogs/lucinda-pinto/economia/money/negocios/rossano-maranhao-volta-ao-bb-com-o-desafio-de-repetir-o-feito-de-2006/"
-}
-]
-},
-{
-"id": 2066,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Quem é Rossano Maranhão, que deve voltar ao comando do BB",
-"link": "https://valor.globo.com/financas/noticia/2026/12/29/quem-rossano-maranho-que-deve-voltar-ao-comando-do-bb.ghtml",
-"sub": "O economista Rossano Maranhão Pinto deve voltar ao comando do Banco do Brasil, que já havia liderado entre o fim de 2004 e o término de 2006, no primeiro governo Lula. Conforme o jornal Folha de S.Paulo, o presidente Luiz Inácio Lula da Silva já bateu o martelo pelo nome de Rossano. Funcionário de c",
-"hora": "29/12 13:54",
-"p": 1798563274,
-"outros": [
-{
-"f": "Estadão",
-"t": "Quem é Rossano Maranhão, executivo que volta ao comando do Banco do Brasil",
-"l": "https://www.estadao.com.br/economia/quem-e-rossano-maranhao-executivo-que-volta-ao-comando-do-banco-do-brasil/"
-},
-{
-"f": "Veja",
-"t": "Quem é Rossano Maranhão, que assumirá o Banco do Brasil no governo Lula 4",
-"l": "https://veja.abril.com.br/economia/quem-e-rossano-maranhao-que-assumira-o-banco-do-brasil-no-governo-lula-4/"
 }
 ]
 }
