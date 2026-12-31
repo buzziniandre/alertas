@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 08:40",
+"atualizado": "31/12 08:48",
 "alertas": [
+{
+"id": 2229,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Aéreas dos EUA pedem a Trump que não imponha tarifa de 10% sobre aviões brasileiros",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/aereas-dos-eua-pedem-a-trump-que-nao-imponha-tarifa-de-10-sobre-avioes-brasileiros.shtml",
+"sub": "O setor de aviação dos Estados Unidos fez um apelo nesta quarta-feira (30) ao governo de Donald Trump para não impor tarifas de 10% sobre aeronaves brasileiras importadas , argumentando que isso acarretaria custos significativos para as companhias aéreas que aguardam a entrega de aeronaves Embraer E",
+"hora": "31/12 08:45",
+"p": 1798717500,
+"outros": []
+},
 {
 "id": 2228,
 "nota": 8,
@@ -21,7 +32,13 @@
 "sub": "O Ministério da Fazenda informou nesta quinta-feira (31) que o governo decidiu manter a desoneração sobre o etanol e sobre a gasolina até o fim de janeiro. Entretanto, o subsídio para a gasolina foi reduzido em R$ 0,10. Ao invés de R$ 0,89 por litro, será de R$ 0,79 por litro a partir do início de 2",
 "hora": "31/12 08:27",
 "p": 1798716459,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Governo prorroga desoneração da gasolina até 31 de janeiro",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro/"
+}
+]
 },
 {
 "id": 2227,
