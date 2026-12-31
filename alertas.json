@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 15:03",
+"atualizado": "31/12 15:17",
 "alertas": [
 {
 "id": 2251,
@@ -21,7 +21,13 @@
 "sub": "A deputada e futura ministra do governo Lula 4, Gleisi Hoffmann (PT) foi às redes nesta quinta-feira anunciar o fim de um tratamento para retirada de um tumor no intestino. (matéria em atualização",
 "hora": "31/12 14:51",
 "p": 1798739463,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Gleisi relata cirurgia para retirar tumor do intestino: \"Correu tudo bem\"",
+"l": "https://www.metropoles.com/brasil/gleisi-relata-cirurgia-para-retirar-tumor-do-intestino-correu-tudo-bem"
+}
+]
 },
 {
 "id": 2250,
@@ -3460,17 +3466,6 @@
 "sub": "No seu quarto mandato, o presidente Luiz Inácio Lula da Silva (PT) irá trocar Tarciana Medeiros por Rossano Maranhão no comando do Banco do Brasil, segundo fontes ouvidas pelo Valor. Lula avisou sobre a troca a Medeiros em reunião na Granja do Torto nesta segunda-feira (28). Matéria exclusiva para a",
 "hora": "29/12 15:14",
 "p": 1798568091,
-"outros": []
-},
-{
-"id": 2080,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Lula escolhe Luciana Santos (PCdoB) para o Ministério do Empreendedorismo, dizem fontes",
-"link": "https://valor.globo.com/politica/noticia/2026/12/29/lula-escolhe-luciana-santos-pcdob-para-o-ministrio-do-empreendedorismo-dizem-fontes.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) convidou a ministra Luciana Santos (PCdoB), de Ciência e Tecnologia, para assumir o Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte, no quarto mandato. A informação foi revelada pelo jornal O Globo. Luciana é presidente licenc",
-"hora": "29/12 15:13",
-"p": 1798567980,
 "outros": []
 }
 ]
