@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 13:40",
+"atualizado": "31/12 13:45",
 "alertas": [
+{
+"id": 2245,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Zanin derruba decisão que validou \"penduricalhos\" de R$ 5,8 milhões no TCDF",
+"link": "https://www.metropoles.com/colunas/andreza-matais/zanin-derruba-decisao-que-validou-penduricalhos-de-r-58-milhoes-no-tcdf",
+"sub": "Cristiano Zanin, do STF, cassou sentença do TJDFT que considerou legais pagamentos retroativos de R$ 5,8 milhões a conselheiros do TCDF",
+"hora": "31/12 13:44",
+"p": 1798735471,
+"outros": []
+},
 {
 "id": 2244,
 "nota": 7,
