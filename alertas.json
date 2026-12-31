@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 09:13",
+"atualizado": "31/12 09:18",
 "alertas": [
+{
+"id": 2230,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Irã diz estar pronto para guerra diante de possíveis ataques dos EUA",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/31/ira-diz-estar-pronto-para-guerra-diante-de-possiveis-ataques-dos-eua.ghtm",
+"sub": "O ministro das Relações Exteriores do Irã, Abbas Araghchi, disse hoje que o país está pronto para a guerra. As informações são do The New York Times.",
+"hora": "31/12 09:15",
+"p": 1798719339,
+"outros": []
+},
 {
 "id": 2229,
 "nota": 7,
