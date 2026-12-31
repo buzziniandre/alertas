@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 09:29",
+"atualizado": "31/12 09:49",
 "alertas": [
+{
+"id": 2233,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Petróleo dispara com notícia de que Trump avalia novos ataques ao Irã",
+"link": "https://www1.folha.uol.com.br/mercado/2026/12/petroleo-dispara-com-noticia-de-que-trump-avalia-novos-ataques-ao-ira.shtml",
+"sub": "O petróleo opera em forte alta na manhã desta quinta-feira (31), em meio a informações de que Donald Trump , presidente dos Estados Unidos , estaria considerando novos ataques ao Irã . Leia mais (12/31/2026 - 09h46)",
+"hora": "31/12 09:46",
+"p": 1798721160,
+"outros": []
+},
 {
 "id": 2232,
 "nota": 8,
