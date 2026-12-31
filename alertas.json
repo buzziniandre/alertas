@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 08:57",
+"atualizado": "31/12 08:59",
 "alertas": [
 {
 "id": 2229,
@@ -42,6 +42,11 @@
 "f": "Poder360",
 "t": "Desoneração da gasolina vai até 31 de janeiro, com novo corte",
 "l": "https://www.poder360.com.br/poder-economia/desoneracao-da-gasolina-vai-ate-31-de-janeiro-com-novo-corte/"
+},
+{
+"f": "O Globo",
+"t": "Governo prorroga desoneração da gasolina até o fim de janeiro, mas reduz desconto",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/31/governo-prorroga-desoneracao-da-gasolina-ate-o-fim-de-janeiro-mas-reduz-desconto.ghtml"
 }
 ]
 },
@@ -3858,28 +3863,6 @@
 "hora": "29/12 09:00",
 "p": 1798545604,
 "outros": []
-},
-{
-"id": 2033,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Reino Unido diz que não pode apoiar ataque dos EUA a Cuba por falta de evidências",
-"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/reino-unido-diz-que-nao-pode-apoiar-ataque-dos-eua-a-cuba-por-falta-de-evidencias.htm",
-"sub": "29 Dez (Reuters) - O governo britânico não pode apoiar o ataque dos Estados Unidos a ?Cuba porque não viu nenhuma ?evidência que justificasse a ação militar, afirmou o ministro das Relações Exteriores, Ed Miliband, nesta terça-feira.",
-"hora": "29/12 08:51",
-"p": 1798545075,
-"outros": [
-{
-"f": "Valor",
-"t": "Reino Unido soma-se a países que condenam ataques dos EUA contra Cuba",
-"l": "https://valor.globo.com/mundo/noticia/2026/12/29/reino-unido-soma-se-a-paises-que-condenam-ataques-dos-eua-contra-cuba.ghtml"
-},
-{
-"f": "Folha",
-"t": "Premiê do Reino Unido cita falta de evidências e diz que não apoia ataque dos EUA a Cuba",
-"l": "https://www1.folha.uol.com.br/mundo/2026/12/premie-do-reino-unido-cita-falta-de-evidencias-e-diz-que-nao-apoia-ataque-dos-eua-a-cuba.shtml"
-}
-]
 }
 ]
 }
