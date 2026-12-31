@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 15:24",
+"atualizado": "31/12 15:26",
 "alertas": [
 {
 "id": 2251,
@@ -796,6 +796,11 @@
 "f": "SBT News",
 "t": "BRB suspende Pix após ocorrência de segurança interna",
 "l": "https://sbtnews.sbt.com.br/noticia/brasil/brb-suspende-pix-apos-ocorrencia-de-seguranca-interna"
+},
+{
+"f": "O Globo",
+"t": "BRB diz que recebimento de Pix foi normalizado, mas envio continua fora do ar",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/31/brb-diz-que-recebimento-de-pix-foi-normalizado-mas-envio-continua-fora-do-ar.ghtml"
 }
 ]
 },
@@ -3417,17 +3422,6 @@
 "l": "https://economia.uol.com.br/noticias/reuters/2026/12/30/petrobras-recebe-r1486-bi-de-programa-de-suvbvencao-ao-diesel.htm"
 }
 ]
-},
-{
-"id": 2084,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Cuba não adquiriu nem desenvolveu armas, diz embaixador do país em reunião da ONU",
-"link": "https://valor.globo.com/mundo/noticia/2026/12/29/cuba-no-adquiriu-nem-desenvolveu-armas-diz-embaixador-do-pas-em-reunio-da-onu.ghtml",
-"sub": "O embaixador de Cuba nas Nações Unidas afirmou, em reunião do Conselho de Segurança nesta terça-feira (29), que seu país “não adquiriu nem desenvolveu armas ofensivas para atacar os Estados Unidos”. Ao discursar na reunião do Conselho para discutir os ataques dos EUA a Cuba, ocorridos na segunda-fei",
-"hora": "29/12 15:23",
-"p": 1798568605,
-"outros": []
 }
 ]
 }
