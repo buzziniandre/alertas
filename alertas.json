@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 14:24",
+"atualizado": "31/12 14:29",
 "alertas": [
 {
 "id": 2248,
@@ -3608,23 +3608,6 @@
 "hora": "29/12 14:29",
 "p": 1798565375,
 "outros": []
-},
-{
-"id": 2070,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Lula bate o martelo, escolhe Marco Aurélio para Justiça e comunica decisão a atual ministro",
-"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-bate-o-martelo-escolhe-marco-aurelio-para-justica-e-comunica-decisao-a-atual-ministro.shtml",
-"sub": "O presidente Lula bateu o martelo e o advogado e coordenador do grupo Prerrogativas, Marco Aurélio Carvalho, será o futuro ministro da Justiça no Lula 4. O convite foi feito há dez dias, mas mantido sob sigilo até que Lula informasse a decisão ao atual ocupante da pasta, o ministro Wellington Lima e",
-"hora": "29/12 14:23",
-"p": 1798564980,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Lula convida Marco Aurélio de Carvalho para assumir comando do Ministério da Justiça",
-"l": "https://www.cnnbrasil.com.br/blogs/isabel-mega/politica/lula-convida-marco-aurelio-de-carvalho-para-assumir-comando-do-ministerio-da-justica/"
-}
-]
 }
 ]
 }
