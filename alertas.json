@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 14:45",
+"atualizado": "31/12 14:52",
 "alertas": [
+{
+"id": 2251,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Alckmin escolhe secretário do Espírito Santo para número 2 e Lincoln Gakiya vira dúvida",
+"link": "https://www.cnnbrasil.com.br/blogs/caio-junqueira/politica/alckmin-escolhe-secretario-do-espirito-santo-para-numero-2-e-lincoln-gakiya-vira-duvida/",
+"sub": "Alckmin define número dois no ministério da Segurança, detalhando a nova estrutura institucional do governo.",
+"hora": "31/12 14:52",
+"p": 1798739523,
+"outros": []
+},
 {
 "id": 2250,
 "nota": 7,
@@ -284,6 +295,11 @@
 "f": "Metrópoles",
 "t": "Irã ameaça resposta a novos ataques dos EUA: “Estamos prontos para agir”",
 "l": "https://www.metropoles.com/mundo/ira-ameaca-resposta-a-novos-ataques-dos-eua-estamos-prontos-para-agir"
+},
+{
+"f": "UOL",
+"t": "Irã diz estar pronto para nova guerra enquanto Trump avalia retomar ataques",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/31/ira-diz-estar-pronto-para-nova-guerra-enquanto-trump-avalia-retomar-ataques.htm"
 }
 ]
 },
@@ -1060,6 +1076,11 @@
 "f": "Poder360",
 "t": "Saiba quem são os 41 ministros do Lula 4",
 "l": "https://www.poder360.com.br/poder-governo/saiba-quem-sao-os-41-ministros-do-lula-4/"
+},
+{
+"f": "UOL",
+"t": "Quem entra e quem sai da Esplanada no novo governo Lula",
+"l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/31/quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula.htm"
 }
 ]
 },
@@ -3497,17 +3518,6 @@
 "l": "https://www.metropoles.com/brasil/contas-do-governo-registram-deficit-de-r-906-bilhoes-em-novembro"
 }
 ]
-},
-{
-"id": 2073,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Lula convida Luciana Santos para assumir Ministério do Empreendedorismo",
-"link": "https://www.cnnbrasil.com.br/politica/lula-convida-luciana-santos-para-assumir-ministerio-do-empreendedorismo/",
-"sub": "Lula convida oficialmente Luciana Santos para o Ministério do Empreendedorismo, avançando na composição da Esplanada.",
-"hora": "29/12 14:50",
-"p": 1798566629,
-"outros": []
 },
 {
 "id": 2074,
