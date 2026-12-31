@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 13:56",
+"atualizado": "31/12 13:59",
 "alertas": [
 {
 "id": 2246,
@@ -10,6 +10,17 @@
 "sub": "Perfil da nova ministra do Desenvolvimento Agrário e Agricultura Familiar é divulgado.",
 "hora": "31/12 13:56",
 "p": 1798736205,
+"outros": []
+},
+{
+"id": 2247,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Rafael Fonteles diz que recebeu ‘chamado’ de Lula para justificar troca do governo do Piauí pelo MEC",
+"link": "https://www.estadao.com.br/politica/rafael-fonteles-diz-que-recebeu-chamado-de-lula-para-justificar-troca-do-governo-do-piaui-pelo-mec-npr/",
+"sub": "Rafael Fonteles comenta convite para assumir o Ministério da Educação e trocar o governo do Piauí.",
+"hora": "31/12 13:50",
+"p": 1798735817,
 "outros": []
 },
 {
@@ -59,6 +70,11 @@
 "f": "Poder360",
 "t": "Alckmin formaliza escolha de Álvaro Duboc como nº 2 da Segurança",
 "l": "https://www.poder360.com.br/poder-governo/alckmin-formaliza-escolha-de-alvaro-duboc-como-no-2-da-seguranca/"
+},
+{
+"f": "SBT News",
+"t": "Alckmin escolhe ex-delegado Álvaro Duboc como número 2 da Segurança Pública",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/alckmin-escolhe-ex-delegado-alvaro-duboc-como-numero-2-da-seguranca-publica"
 }
 ]
 },
@@ -3676,17 +3692,6 @@
 "l": "https://veja.abril.com.br/economia/quem-e-rossano-maranhao-que-assumira-o-banco-do-brasil-no-governo-lula-4/"
 }
 ]
-},
-{
-"id": 2065,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Governo Lula oferece Sebrae ao Podemos e avalia mais espaços para fechar aliança",
-"link": "https://www1.folha.uol.com.br/poder/2026/12/governo-lula-oferece-sebrae-ao-podemos-e-avalia-mais-espacos-para-fechar-alianca.shtml",
-"sub": "Emissários do presidente Luiz Inácio Lula da Silva (PT) confirmaram à cúpula do Podemos que o partido terá o comando do Sebrae (Serviço Brasileiro de Apoio às Micro e Pequenas Empresas). Dessa forma, a bancada da legenda no Congresso vai aliar-se ao Planalto, mesmo sem fazer parte do primeiro escalã",
-"hora": "29/12 13:53",
-"p": 1798563180,
-"outros": []
 }
 ]
 }
