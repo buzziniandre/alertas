@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 09:22",
+"atualizado": "31/12 09:29",
 "alertas": [
+{
+"id": 2232,
+"nota": 8,
+"fonte": "Valor",
+"titulo": "Petróleo dispara com possibilidade de os EUA promoverem novos ataques ao Irã",
+"link": "https://valor.globo.com/financas/noticia/2026/12/31/petroleo-dispara-com-possibilidade-de-os-eua-promoverem-novos-ataques-ao-ira.ghtml",
+"sub": "Os preços do petróleo subiram após o The Wall Street Journal noticiar que o presidente americano, Donald Trump, está considerando novos ataques contra o Irã, citando autoridades dos Estados Unidos. Por volta das 9h20 (de Brasília, o petróleo Brent para entrega em março subia 5,49%, a US$ 88,93 por b",
+"hora": "31/12 09:27",
+"p": 1798720052,
+"outros": []
+},
 {
 "id": 2231,
 "nota": 7,
@@ -81,14 +92,19 @@
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-com-custo-de-r-18-bi.shtml"
 },
 {
-"f": "Metrópoles",
-"t": "Governo prorroga desoneração da gasolina até 31 de janeiro de 2027",
-"l": "https://www.metropoles.com/brasil/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-de-2027"
-},
-{
 "f": "Valor",
 "t": "Governo federal prorroga desoneração da gasolina até 31 de janeiro",
 "l": "https://valor.globo.com/brasil/noticia/2026/12/31/governo-federal-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro.ghtml"
+},
+{
+"f": "UOL",
+"t": "Governo prorroga desoneração da gasolina até 31 de janeiro e reduz desconto",
+"l": "https://economia.uol.com.br/noticias/redacao/2026/12/31/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-e-reduz-desconto.ghtm"
+},
+{
+"f": "Metrópoles",
+"t": "Governo prorroga desoneração da gasolina até 31/1, mas reduz desconto",
+"l": "https://www.metropoles.com/brasil/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-de-2027"
 }
 ]
 },
@@ -183,6 +199,11 @@
 "f": "Valor",
 "t": "Trump anuncia tarifa de importação de 15% sobre cobre refinado",
 "l": "https://valor.globo.com/mundo/noticia/2026/12/31/trump-anuncia-tarifa-de-importao-de-15-pontos-percentuais-sobre-cobre-refinado.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Trump anuncia tarifa de 15% sobre o cobre refinado",
+"l": "https://oglobo.globo.com/economia/noticia/2026/12/31/trump-anuncia-tarifa-de-15percent-sobre-o-cobre-refinado.ghtml"
 }
 ]
 },
@@ -3843,38 +3864,6 @@
 "f": "CNN Brasil",
 "t": "Na ONU, Brasil diz que justificativa dos EUA para atacar Cuba \"parece ficção\"",
 "l": "https://www.cnnbrasil.com.br/internacional/na-onu-brasil-diz-que-ataque-dos-eua-a-cuba-e-uma-afronta-a-soberania-cubana/"
-}
-]
-},
-{
-"id": 2036,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "Desemprego cai para 5% em novembro e atinge menor taxa da série histórica",
-"link": "https://cbn.globo.com/brasil/noticia/2026/12/29/desemprego-cai-para-5percent-em-novembro-e-atinge-menor-taxa-da-serie-historica.ghtml",
-"sub": "A taxa de desemprego no Brasil caiu para 5% no trimestre encerrado em novembro de 2026, o menor patamar desde o início da série histórica, em 2012. O resultado representa uma redução de 0,3 ponto percentual em relação ao trimestre encerrado em agosto (5,3%). Na comparação com o mesmo período de 2025",
-"hora": "29/12 09:28",
-"p": 1798547335,
-"outros": [
-{
-"f": "Valor",
-"t": "Desemprego fica em 5% no trimestre encerrado em novembro, menor da série iniciada em 2012, diz IBGE",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/29/desemprego-fica-em-5percent-no-trimestre-encerrado-em-novembro-menor-da-serie-iniciada-em-2012-diz-ibge.ghtml"
-},
-{
-"f": "UOL",
-"t": "Desemprego no Brasil cai a 5,0% em novembro, menor nível da série",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/brasil-tem-desemprego-de-50-no-tri-ate-novembro-diz-ibge.htm"
-},
-{
-"f": "O Globo",
-"t": "Desemprego atinge mínima histórica de 5%; o que esperar do mercado de trabalho em 2027?",
-"l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/desemprego-atinge-minima-historica-de-5percent-o-que-esperar-do-mercado-de-trabalho-em-2027.ghtml"
-},
-{
-"f": "UOL",
-"t": "Taxa de desemprego cai para 5% até novembro, a menor da série histórica, aponta o IBGE",
-"l": "https://mais.uol.com.br/v/17435755"
 }
 ]
 }
