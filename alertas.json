@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 13:36",
+"atualizado": "31/12 13:40",
 "alertas": [
 {
 "id": 2244,
@@ -3702,28 +3702,6 @@
 "hora": "29/12 13:42",
 "p": 1798562558,
 "outros": []
-},
-{
-"id": 2061,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Miguel Díaz-Canel conversou por telefone com Putin após ataques dos EUA em Cuba, segundo o Kremlin",
-"link": "https://www.cnnbrasil.com.br/internacional/miguel-diaz-canel-conversou-por-telefone-com-putin-apos-ataques-dos-eua-em-cuba-segundo-o-kremlin/",
-"sub": "Putin conversa com Díaz-Canel sobre ataques em Cuba, elevando tensão geopolítica com reflexos em ativos.",
-"hora": "29/12 13:38",
-"p": 1798562302,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Putin e Sheinbaum conversam com presidente de Cuba por telefone após ataque dos EUA",
-"l": "https://www.cnnbrasil.com.br/internacional/putin-e-sheinbaum-conversam-com-presidente-de-cuba-por-telefone-apos-ataque-dos-eua/"
-},
-{
-"f": "Metrópoles",
-"t": "Díaz-Canel conversa com Vladimir Putin após ataque dos EUA a Cuba",
-"l": "https://www.metropoles.com/mundo/diaz-canel-conversa-com-vladimir-putin-apos-ataque-dos-eua-a-cuba"
-}
-]
 }
 ]
 }
