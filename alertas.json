@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 00:07",
+"atualizado": "31/12 00:09",
 "alertas": [
 {
 "id": 2217,
@@ -70,6 +70,11 @@
 "f": "Folha",
 "t": "Bancada do Republicanos no Senado diz que se manterá na oposição, apesar de ministros",
 "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/bancada-do-republicanos-no-senado-diz-que-se-mantera-na-oposicao-apesar-de-ministros.shtml"
+},
+{
+"f": "O Globo",
+"t": "Da ameaça de rompimento à promessa de mais cargos: os recados e acenos de Lula ao Centrão e a aliados às vésperas da posse",
+"l": "https://oglobo.globo.com/politica/noticia/2026/12/31/da-ameaca-de-rompimento-a-promessa-de-mais-cargos-os-recados-e-acenos-de-lula-ao-centrao-e-a-aliados-as-vesperas-da-posse.ghtml"
 }
 ]
 },
@@ -4032,17 +4037,6 @@
 "l": "https://www.cnnbrasil.com.br/internacional/ataques-dos-eua-pioram-crise-humanitaria-em-cuba-diz-economista/"
 }
 ]
-},
-{
-"id": 2017,
-"nota": 7,
-"fonte": "PlatôBR",
-"titulo": "Sistema S terá R$ 589 milhões a menos nos caixas em 2027",
-"link": "https://platobr.com.br/sistema-s-tera-r-589-milhoes-a-menos-nos-caixas-em-2027",
-"sub": "O Senac e o Sesc terão R$ 589 milhões a menos em recursos em 2027, segundo estimativa das próprias instituições. A redução decorre do Imposto Seletivo —apelidado de \"Imposto do Pecado\" —, que dobra de 3,5% para 7% a remuneração da Receita Federal pela arrecadação das contribuições do Sistema S. A mu",
-"hora": "29/12 00:08",
-"p": 1798513680,
-"outros": []
 }
 ]
 }
