@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 10:50",
+"atualizado": "01/01 10:57",
 "alertas": [
 {
 "id": 2273,
@@ -10,7 +10,13 @@
 "sub": "Ajuste nos preços do querosene de aviação pela Petrobras.",
 "hora": "01/01 10:02",
 "p": 1798808537,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2027/01/01/petrobras-anuncia-queda-de-209-no-preco-do-qav-para-distribuidoras.htm"
+}
+]
 },
 {
 "id": 2272,
@@ -2583,23 +2589,6 @@
 "f": "Poder360",
 "t": "Brasil fecha 12,8 mil vagas no pior novembro em 10 anos",
 "l": "https://www.poder360.com.br/poder-economia/brasil-fecha-128-mil-vagas-no-pior-novembro-em-10-anos/"
-}
-]
-},
-{
-"id": 2142,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Fachin autoriza R$ 3 bilhões em precatórios a sete estados",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/fachin-autoriza-r-3-bilhoes-em-precatorios-a-sete-estados.ghtm",
-"sub": "O presidente do STF (Supremo Tribunal Federal), Luiz Edson Fachin, autorizou a antecipação de R$ 3,03 bilhões de precatórios para sete estados. O valor é referente a acordos homologados entre os governos estaduais e a União sobre repasses do antigo Fundef (Fundo de Manutenção e Desenvolvimento do En",
-"hora": "30/12 10:53",
-"p": 1798638826,
-"outros": [
-{
-"f": "Estadão",
-"t": "Fachin autoriza antecipação do pagamento de R$3 bi em precatórios para sete estados",
-"l": "https://www.estadao.com.br/politica/fachin-autoriza-antecipacao-do-pagamento-de-r3-bi-em-precatorios-para-sete-estados-nprp/"
 }
 ]
 }
