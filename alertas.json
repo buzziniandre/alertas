@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 12:56",
+"atualizado": "01/01 12:59",
 "alertas": [
 {
 "id": 2278,
@@ -2532,38 +2532,6 @@
 "f": "Poder360",
 "t": "Camilo Santana anuncia mais 2 nomes para a Casa Civil",
 "l": "https://www.poder360.com.br/poder-governo/camilo-santana-anuncia-mais-2-nomes-para-a-casa-civil/"
-}
-]
-},
-{
-"id": 2151,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Trump envia representante especial e novo embaixador dos EUA no Brasil para a posse de Lula",
-"link": "https://mais.uol.com.br/v/17435925",
-"sub": "presidente dos EUA, Donald Trump, enviará um representante especial de seu governo para a posse do presidente Luiz Inácio Lula da Silva, no dia 5 de janeiro, em Brasília. O novo embaixador americano...",
-"hora": "30/12 12:41",
-"p": 1798645286,
-"outros": [
-{
-"f": "UOL",
-"t": "Trump envia representante especial e novo embaixador dos EUA no Brasil para a posse de Lula",
-"l": "https://mais.uol.com.br/v/17435952"
-},
-{
-"f": "Poder360",
-"t": "Trump enviará representante especial à posse de Lula",
-"l": "https://www.poder360.com.br/poder-internacional/trump-enviara-representante-especial-a-posse-de-lula/"
-},
-{
-"f": "G1",
-"t": "Janja diz que 170 delegações estrangeiras confirmaram presença na posse de Lula",
-"l": "https://g1.globo.com/politica/noticia/2026/12/30/janja-diz-que-170-delegacoes-estrangeiras-confirmaram-presenca-na-posse-de-lula.ghtml"
-},
-{
-"f": "Valor",
-"t": "Janja afirma que EUA mandarão representante para posse de Lula em Brasília",
-"l": "https://valor.globo.com/politica/noticia/2026/12/30/janja-afirma-que-eua-mandaro-representante-para-posse-de-lula-em-braslia.ghtml"
 }
 ]
 }
