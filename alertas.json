@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 13:51",
+"atualizado": "01/01 14:02",
 "alertas": [
 {
 "id": 2281,
@@ -7,9 +7,9 @@
 "fonte": "Metrópoles",
 "titulo": "Tarifa de ônibus em SP entra no debate de conselho na segunda-feira",
 "link": "https://www.metropoles.com/sao-paulo/tarifa-de-onibus-em-sp-entra-no-debate-de-conselho-na-segunda-feira",
-"sub": "Discussao sobre reajuste de tarifa de onibus em Sao Paulo impacta custos e expectativas de inflacao urbana.",
-"hora": "01/01 13:51",
-"p": 1798822277,
+"sub": "Conselho Municipal de Trânsito e Transporte vai discutir custos operacionais e subsídios do sistema; decisão cabe ao prefeito Ricardo Nunes.",
+"hora": "01/01 13:49",
+"p": 1798822199,
 "outros": []
 },
 {
@@ -2501,48 +2501,6 @@
 "hora": "30/12 14:08",
 "p": 1798650480,
 "outros": []
-},
-{
-"id": 2157,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "Lula define desenho final da nova Esplanada dos Ministérios; veja nomes",
-"link": "https://www.cnnbrasil.com.br/politica/lula-define-desenho-final-da-nova-esplanada-dos-ministerios-veja-nomes/",
-"sub": "Definição do desenho final da nova Esplanada dos Ministérios e nomes consolida equipe econômica e política.",
-"hora": "30/12 14:00",
-"p": 1798650025,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Lula decide manter Fernanda Machiaveli à frente do Ministério do Desenvolvimento Agrário",
-"l": "https://www.cnnbrasil.com.br/agro/lula-decide-manter-fernanda-machiaveli-a-frente-do-ministerio-do-desenvolvimento-agrario/"
-},
-{
-"f": "O Globo",
-"t": "Aliado de Hugo Motta, Murilo Galdino é anunciado como novo ministro da Pesca",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/aliado-de-hugo-motta-murilo-galdino-e-anunciado-como-novo-ministro-da-pesca.ghtml"
-},
-{
-"f": "G1",
-"t": "Lula anuncia que Marcelo Freixo será o próximo ministro dos Direitos Humanos",
-"l": "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-que-marcelo-freixo-sera-o-proximo-ministro-dos-direitos-humanos.ghtml"
-},
-{
-"f": "O Globo",
-"t": "De ministro de Dilma a líder de Temer, Aguinaldo Ribeiro volta ao governo PT e vai comandar pasta da Indústria",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/de-ministro-de-dilma-a-lider-de-temer-aguinaldo-ribeiro-volta-ao-governo-pt-e-vai-comandar-pasta-da-industria.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Freixo é escolhido por Lula para comandar Ministério dos Direitos Humanos em quarto mandato",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/freixo-e-escolhido-por-lula-para-comandar-ministerio-dos-direitos-humanos-em-quarto-mandato.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Deputado aliado de Camilo Santana vai comandar Turismo em cargo negociado em aliança com o União Brasil",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/deputado-aliado-de-camilo-santana-vai-comandar-turismo-em-cargo-negociado-em-alianca-com-o-uniao-brasil.ghtml"
-}
-]
 }
 ]
 }
