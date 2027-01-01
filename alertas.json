@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 19:43",
+"atualizado": "01/01 19:47",
 "alertas": [
 {
 "id": 2294,
@@ -10,7 +10,13 @@
 "sub": "Três explosões são ouvidas em Mashhad, a segunda maior cidade do Irã (mídia estatal)",
 "hora": "01/01 19:38",
 "p": 1798843112,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Irã relata explosões na segunda maior cidade do país",
+"l": "https://oglobo.globo.com/mundo/noticia/2027/01/01/ira-relata-explosoes-na-segunda-maior-cidade-do-pais.ghtml"
+}
+]
 },
 {
 "id": 2293,
@@ -1864,17 +1870,6 @@
 "l": "https://www.metropoles.com/brasil/marina-rebate-lula-apos-ficar-sem-ministerio-e-diz-que-nao-esta-cansada"
 }
 ]
-},
-{
-"id": 2196,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Governo Lula indica freio em crédito a estados e municípios e autoriza só R$ 2,25 bi para 2027",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-indica-freio-em-credito-a-estados-e-municipios-e-autoriza-so-r-225-bi-para-2027.shtml",
-"sub": "O governo de Luiz Inácio Lula da Silva (PT) indicou um freio na concessão de crédito a estados e municípios e autorizou um limite de apenas R$ 2,25 bilhões para a contratação de novas operações em 2027. A decisão foi anunciada nesta quarta-feira (30), após reunião extraordinária do CMN (Conselho Mon",
-"hora": "30/12 19:43",
-"p": 1798670580,
-"outros": []
 },
 {
 "id": 2210,
