@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 10:16",
+"atualizado": "01/01 10:25",
 "alertas": [
 {
 "id": 2273,
@@ -2635,75 +2635,6 @@
 "f": "UOL",
 "t": "Saída de Marina Silva marcaria vitória do desenvolvimentismo petista",
 "l": "https://noticias.uol.com.br/colunas/joao-paulo-charleaux/2026/12/30/saida-de-marina-silva-marcaria-vitoria-do-desenvolvimentismo-petista.htm"
-}
-]
-},
-{
-"id": 2138,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Dívida bruta do Brasil chega a 83,6% do PIB, maior nível desde 2021",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/divida-bruta-do-brasil-chega-a-836-do-pib-maior-nivel-desde-2021.shtml",
-"sub": "A dívida bruta do Brasil avançou para 83,6% do PIB (Produto Interno Bruto) em novembro, uma alta de 0,3 ponto percentual em relação ao mês anterior sob pressão dos gastos do governo com juros, conforme dados do Banco Central divulgados nesta quarta-feira. Leia mais (12/30/2026 - 10h21)",
-"hora": "30/12 10:21",
-"p": 1798636860,
-"outros": [
-{
-"f": "CBN",
-"t": "Dívida bruta do Brasil chega a 83,6% do PIB, maior patamar em quase seis anos",
-"l": "https://cbn.globo.com/economia/noticia/2026/12/30/divida-publica-brasileira-chega-a-836percent-do-pib-maior-patamar-em-quase-seis-anos.ghtml"
-},
-{
-"f": "Estadão",
-"t": "Dívida pública sobe para 83,6% do PIB em novembro, maior patamar desde março de 2021",
-"l": "https://www.estadao.com.br/economia/divida-publica-sobe-para-836-do-pib-em-novembro-maior-patamar-desde-marco-de-2021/"
-},
-{
-"f": "Poder360",
-"t": "Dívida bruta do Brasil atinge 83,6% do PIB, maior nível desde 2021",
-"l": "https://www.poder360.com.br/poder-economia/divida-bruta-do-brasil-atinge-836-do-pib-maior-nivel-desde-2021/"
-}
-]
-},
-{
-"id": 2137,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Ucrânia e Rússia trocam ataques duros na véspera de trégua, com mortes e danos amplos",
-"link": "https://veja.abril.com.br/mundo/ucrania-e-russia-trocam-ataques-duros-na-vespera-de-tregua-com-mortes-e-danos-amplos/",
-"sub": "Com 400 mísseis e drones, Moscou atinge usinas elétricas e deixa centenas de mineiros ucranianos presos; disparos cruzados matam ao menos 18 pessoas",
-"hora": "30/12 10:20",
-"p": 1798636815,
-"outros": [
-{
-"f": "UOL",
-"t": "Rússia ataca Ucrânia na véspera da trégua de Ano Novo apoiada pelos EUA",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/30/russia-ataca-ucrania-na-vespera-da-tregua-de-ano-novo-apoiada-pelos-eua.htm"
-},
-{
-"f": "UOL",
-"t": "Rússia e Ucrânia trocam ataques horas antes da trégua de Ano-Novo",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/russia-e-ucrania-trocam-ataques-horas-antes-da-tregua-de-ano-novo.htm"
-},
-{
-"f": "Valor",
-"t": "Rússia faz grande ataque à Ucrânia um dia antes da trégua de Ano Novo",
-"l": "https://valor.globo.com/mundo/noticia/2026/12/30/rssia-faz-grande-ataque-ucrnia-um-dia-antes-da-trgua-de-ano-novo.ghtml"
-},
-{
-"f": "UOL",
-"t": "Entra em vigor cessar-fogo de Ano-Novo entre Ucrânia e Rússia",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/entra-em-vigor-cessar-fogo-de-ano-novo-entre-ucrania-e-russia.htm"
-},
-{
-"f": "Folha",
-"t": "Rússia e Ucrânia se acusam de bombardeios mortais antes de trégua de Ano Novo",
-"l": "https://www1.folha.uol.com.br/mundo/2026/12/russia-e-ucrania-se-acusam-de-bombardeios-mortais-antes-de-tregua-de-ano-novo.shtml"
-},
-{
-"f": "UOL",
-"t": "Trégua entre Rússia e Ucrânia começa marcada por ataques",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/tregua-entre-russia-e-ucrania-comeca-marcada-por-ataques.htm"
 }
 ]
 }
