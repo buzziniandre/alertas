@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 11:29",
+"atualizado": "01/01 11:38",
 "alertas": [
 {
 "id": 2274,
@@ -31,6 +31,11 @@
 "f": "UOL",
 "t": "Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras",
 "l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2027/01/01/petrobras-anuncia-queda-de-209-no-preco-do-qav-para-distribuidoras.htm"
+},
+{
+"f": "Valor",
+"t": "Petrobras reduz preços médios do querosene de aviação em 20,9% a partir desta sexta",
+"l": "https://valor.globo.com/brasil/noticia/2027/01/01/petrobras-reduz-precos-medios-do-querosene-de-aviacao-em-209percent-a-partir-desta-sexta.ghtml"
 }
 ]
 },
@@ -2533,28 +2538,6 @@
 "hora": "30/12 12:12",
 "p": 1798643540,
 "outros": []
-},
-{
-"id": 2144,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Associações do agronegócio apoiam uso da Lei de Reciprocidade contra UE",
-"link": "https://sbtnews.sbt.com.br/noticia/economia/associacoes-do-agronegocio-apoiam-uso-da-lei-de-reciprocidade-contra-ue",
-"sub": "Governo brasileiro iniciou processo para adoção de contramedidas provisórias; bloco europeu mantém restrições a exportações de carnes de aves e mel",
-"hora": "30/12 11:32",
-"p": 1798641162,
-"outros": [
-{
-"f": "UOL",
-"t": "Abiec diz que reação do Brasil ao protecionismo europeu é 'legítima e necessária'",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/abiec-diz-que-reacao-do-brasil-ao-protecionismo-europeu-e-legitima-e-necessaria.htm"
-},
-{
-"f": "O Globo",
-"t": "Exportações de carne e aves do Brasil para a UE despencam em outubro e novembro",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/30/exportacoes-de-carne-e-aves-do-brasil-para-a-ue-despencam-em-outubro-e-novembro.ghtml"
-}
-]
 }
 ]
 }
