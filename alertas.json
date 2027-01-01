@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 18:57",
+"atualizado": "01/01 18:59",
 "alertas": [
+{
+"id": 2292,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "EUA deslocam equipamentos militares para possível novo ataque a Cuba, diz jornal",
+"link": "https://www1.folha.uol.com.br/mundo/2027/01/eua-deslocam-equipamentos-militares-para-possivel-novo-ataque-a-cuba-diz-jornal.shtml",
+"sub": "O governo dos Estados Unidos está deslocando equipamentos militares ofensivos para preparar uma possível segunda rodada de ataques a Cuba , caso o presidente Donald Trump autorize a operação, segundo autoridades americanas ouvidas pelo jornal Wall Street Journal . Leia mais (01/01/2027 - 18h56)",
+"hora": "01/01 18:56",
+"p": 1798840560,
+"outros": []
+},
 {
 "id": 2291,
 "nota": 7,
