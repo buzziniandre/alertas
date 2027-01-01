@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 10:02",
+"atualizado": "01/01 10:06",
 "alertas": [
 {
 "id": 2273,
@@ -2711,17 +2711,6 @@
 "sub": "Negociação entre EUA e Cuba traz desenvolvimento concreto para crise geopolítica com reflexos em prêmio de risco.",
 "hora": "30/12 10:14",
 "p": 1798636482,
-"outros": []
-},
-{
-"id": 2135,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Sistema S perde R$ 589 milhões para 2027 e Sesc faz balanço de serviços ameaçados",
-"link": "https://veja.abril.com.br/brasil/sistema-s-perde-r-589-milhoes-para-2027-e-sesc-faz-balanco-de-servicos-ameacados/",
-"sub": "Lei que dobra de 3,5% para 7% a remuneração da Receita Federal pela arrecadação das contribuições pode reduzir atendimentos e investimentos",
-"hora": "30/12 10:01",
-"p": 1798635679,
 "outros": []
 }
 ]
