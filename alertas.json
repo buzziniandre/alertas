@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 13:44",
+"atualizado": "01/01 13:51",
 "alertas": [
+{
+"id": 2281,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Tarifa de ônibus em SP entra no debate de conselho na segunda-feira",
+"link": "https://www.metropoles.com/sao-paulo/tarifa-de-onibus-em-sp-entra-no-debate-de-conselho-na-segunda-feira",
+"sub": "Discussao sobre reajuste de tarifa de onibus em Sao Paulo impacta custos e expectativas de inflacao urbana.",
+"hora": "01/01 13:51",
+"p": 1798822277,
+"outros": []
+},
 {
 "id": 2280,
 "nota": 8,
