@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 20:17",
+"atualizado": "01/01 20:26",
 "alertas": [
 {
 "id": 2300,
@@ -10,7 +10,23 @@
 "sub": "Manchete atualizada (antes: “Trump ordena nova rodada de ataques ao Irã após dez meses de guerra”). Explosões foram registradas hoje (1º) no Irã, de acordo com New York Post e a agência Mehr.",
 "hora": "01/01 20:17",
 "p": 1798845432,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Irã registra explosões após dez meses de guerra, diz jornal e agência",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/ira-explosoes.ghtm"
+},
+{
+"f": "UOL",
+"t": "Forças Armadas do Irã \"disparam contra alvos\" (televisão estatal)",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/forcas-armadas-do-ira-disparam-contra-alvos-televisao-estatal.htm"
+},
+{
+"f": "Metrópoles",
+"t": "Israel e Estados Unidos retomam ataques contra o Irã",
+"l": "https://www.metropoles.com/mundo/ira-explosoes-eua"
+}
+]
 },
 {
 "id": 2298,
@@ -22,6 +38,11 @@
 "hora": "01/01 20:08",
 "p": 1798844927,
 "outros": [
+{
+"f": "UOL",
+"t": "Exército pede que israelenses se preparem para a \"possibilidade de lançamentos de mísseis\" contra Israel (comunicado)",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/exercito-pede-que-israelenses-se-preparem-para-a-possibilidade-de-lancamentos-de-misseis-contra-israel-comunicado.htm"
+},
 {
 "f": "CNN Brasil",
 "t": "Sirenes são acionadas em Israel para alerta preventivo, diz exército",
@@ -38,7 +59,18 @@
 "sub": "A agência de notícias Axios informou na noite desta sexta-feira que lançaram novos ataques ao território do Irã, ao mesmo tempo em que a agência de notícias semioficial iraniana Fars relatou que pelo menos três grandes explosões foram ouvidas em Mashad, região próxima da capital iraniana, Teerã. Ime",
 "hora": "01/01 20:07",
 "p": 1798844877,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "EUA e Israel lançam ataques contra Irã",
+"l": "https://www1.folha.uol.com.br/mundo/2027/01/eua-e-israel-lancam-ataques-contra-ira.shtml"
+},
+{
+"f": "SBT News",
+"t": "EUA e Israel lançam novos ataques contra o Irã",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/explosoes-sao-ouvidas-em-teera-diz-midia-estatal-iraniana"
+}
+]
 },
 {
 "id": 2297,
@@ -59,6 +91,11 @@
 "f": "CNN Brasil",
 "t": "EUA e Israel lançam novos ataques aéreos contra o Irã, dizem fontes",
 "l": "https://www.cnnbrasil.com.br/internacional/eua-e-israel-lancam-novos-ataques-aereos-contra-o-ira-dizem-fontes/"
+},
+{
+"f": "CNN Brasil",
+"t": "EUA atacaram Irã com mísseis e drones em \"proporções raramente vistas na era moderna da guerra\", diz Trump",
+"l": "https://www.cnnbrasil.com.br/internacional/eua-atacaram-ira-com-misseis-e-drones-em-proporcoes-raramente-vistas-na-era-moderna-da-guerra-diz-trump/"
 }
 ]
 },
@@ -104,16 +141,6 @@
 "f": "UOL",
 "t": "Três explosões são ouvidas em Mashhad, a segunda maior cidade do Irã",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/tres-explosoes-sao-ouvidas-em-mashhad-a-segunda-maior-cidade-do-ira.htm"
-},
-{
-"f": "Metrópoles",
-"t": "Explosões são registradas em cidades do Irã em meio a ameaças dos EUA",
-"l": "https://www.metropoles.com/mundo/ira-explosoes-eua"
-},
-{
-"f": "SBT News",
-"t": "Explosões são ouvidas em Teerã, diz mídia estatal iraniana",
-"l": "https://sbtnews.sbt.com.br/noticia/mundo/explosoes-sao-ouvidas-em-teera-diz-midia-estatal-iraniana"
 },
 {
 "f": "O Globo",
@@ -1842,28 +1869,6 @@
 "f": "Valor",
 "t": "BRB segue com Pix fora do ar pelo 3º dia seguido após ocorrência de segurança",
 "l": "https://valor.globo.com/financas/noticia/2027/01/01/brb-segue-com-pix-fora-do-ar-pelo-3-dia-seguido-aps-ocorrncia-de-segurana.ghtml"
-}
-]
-},
-{
-"id": 2201,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Fachin recorre a mecanismo da PEC do ajuste fiscal e suspende R$ 1,2 bi em precatórios",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/fachin-recorre-a-mecanismo-da-pec-do-ajuste-fiscal-e-suspende-r-12-bi-em-precatorios.shtml",
-"sub": "O presidente do CNJ (Conselho Nacional de Justiça), Edson Fachin , aceitou pedido da União para suspender o pagamento de R$ 1,2 bilhão em precatórios da Funai (Fundação Nacional dos Povos Indígenas) com base em mecanismo criado pela emenda constitucional de ajuste fiscal aprovada pelo Congresso no i",
-"hora": "30/12 20:21",
-"p": 1798672860,
-"outros": [
-{
-"f": "O Globo",
-"t": "Fachin suspende pagamento de R$ 1,2 bilhão em precatórios a pedido do governo",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/30/fachin-suspende-pagamento-de-r-12-bilhao-em-precatorios-a-pedido-do-governo.ghtml"
-},
-{
-"f": "Valor",
-"t": "Fachin suspende R$ 1,2 bi em precatórios com base em previsão do pacote do ajuste fiscal",
-"l": "https://valor.globo.com/politica/noticia/2026/12/30/fachin-suspende-r-12-bi-em-precatrios-com-base-em-previso-do-pacote-do-ajuste-fiscal.ghtml"
 }
 ]
 },
