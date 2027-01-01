@@ -1,6 +1,17 @@
 {
-"atualizado": "31/12 20:46",
+"atualizado": "31/12 21:25",
 "alertas": [
+{
+"id": 2265,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Explosões são relatadas no sul do Irã, diz jornal",
+"link": "https://sbtnews.sbt.com.br/noticia/mundo/explosoes-sao-relatadas-no-sul-do-ira-diz-jornal",
+"sub": "Segundo o Times of Israel, áreas atingidas já foram alvo de ataques dos Estados Unidos nos últimos meses; Trump avalia nova ofensiva militar",
+"hora": "31/12 21:23",
+"p": 1798763004,
+"outros": []
+},
 {
 "id": 2264,
 "nota": 7,
