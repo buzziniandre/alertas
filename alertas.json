@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 12:17",
+"atualizado": "01/01 12:45",
 "alertas": [
 {
 "id": 2275,
@@ -52,6 +52,11 @@
 "f": "CNN Brasil",
 "t": "Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/petrobras-anuncia-queda-de-209-no-preco-do-qav-para-distribuidoras/"
+},
+{
+"f": "SBT News",
+"t": "Petrobras anuncia redução de 20,9% no preço do querosene de aviação",
+"l": "https://sbtnews.sbt.com.br/noticia/economia/petrobras-anuncia-reducao-de-20-9-no-preco-do-querosene-de-aviacao"
 }
 ]
 },
@@ -171,6 +176,16 @@
 "f": "O Globo",
 "t": "Fux sugere fim das turmas do STF, limite para decisões individuais e mudança em sistema de votação do plenário",
 "l": "https://oglobo.globo.com/politica/noticia/2027/01/01/fux-sugere-fim-das-turmas-do-stf-limite-para-decisoes-individuais-e-mudanca-em-sistema-de-votacao-do-plenario.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Fux propõe extinguir Turmas do STF e restringir decisões monocráticas",
+"l": "https://www.metropoles.com/brasil/fux-propoe-extinguir-turmas-do-stf-e-restringir-decisoes-monocraticas"
+},
+{
+"f": "Valor",
+"t": "Fux propõe acabar com Turmas no STF e submeter todas decisões ao plenário",
+"l": "https://valor.globo.com/politica/noticia/2027/01/01/fux-prope-acabar-com-turmas-no-stf-e-submeter-todas-decises-ao-plenrio.ghtml"
 }
 ]
 },
@@ -382,6 +397,11 @@
 "f": "Poder360",
 "t": "Salário mínimo de R$ 1.743 entra em vigor nesta 6ª feira",
 "l": "https://www.poder360.com.br/poder-economia/salario-minimo-de-r-1-743-entra-em-vigor-nesta-6a-feira/"
+},
+{
+"f": "Valor",
+"t": "Salário mínimo de R$ 1.743 passa a valer a partir desta sexta-feira",
+"l": "https://valor.globo.com/brasil/noticia/2027/01/01/salario-minimo-de-r-1743-passa-a-valer-a-partir-desta-sexta-feira.ghtml"
 }
 ]
 },
@@ -2492,28 +2512,6 @@
 "f": "UOL",
 "t": "Trump e Putin conversaram sobre troca de prisioneiros e ataque a Cuba, diz Kremlin",
 "l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/30/trump-diz-que-falou-com-putin-sobre-troca-de-prisioneiros-e-ucrania.ghtm"
-}
-]
-},
-{
-"id": 2148,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Marinho critica fim da taxa das blusinhas e pede reavaliação do governo",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/marinho-critica-fim-da-taxa-das-blusinhas-e-pede-reavaliacao-do-governo",
-"sub": "Ministro do Trabalho discorda da derrubada o fim do imposto de compras internacionais US$ 50 e disse que medida contribuiu para o corte de postos no mercado",
-"hora": "30/12 12:41",
-"p": 1798645314,
-"outros": [
-{
-"f": "CBN",
-"t": "Marinho atribui perda de empregos ao fim do imposto sobre compras internacionais",
-"l": "https://cbn.globo.com/economia/noticia/2026/12/30/marinho-atribui-perda-de-empregos-ao-fim-do-imposto-sobre-compras-internacionais.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Marinho chama de “erro” fim da taxa das blusinhas",
-"l": "https://www.poder360.com.br/poder-economia/marinho-chama-de-erro-fim-da-taxa-das-blusinhas/"
 }
 ]
 },
