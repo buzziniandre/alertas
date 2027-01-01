@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 14:55",
+"atualizado": "01/01 15:11",
 "alertas": [
+{
+"id": 2282,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "União recusa ações de três estatais de MG para abatimento da dívida",
+"link": "https://www.metropoles.com/minas-gerais/uniao-recusa-acoes-de-tres-estatais-de-mg-para-abatimento-da-divida",
+"sub": "Tesouro Nacional rejeitou participações na Cemig, MGI e Codemge ofertadas por Minas para abater dívida no âmbito do Propag",
+"hora": "01/01 15:10",
+"p": 1798827001,
+"outros": []
+},
 {
 "id": 2281,
 "nota": 7,
@@ -892,6 +903,11 @@
 "f": "Folha",
 "t": "LCIs e LCAs passam a pagar IR de 5% a partir desta sexta-feira (1º); entenda o que muda",
 "l": "https://www1.folha.uol.com.br/mercado/2027/01/lcis-e-lcas-passam-a-pagar-ir-de-5-a-partir-desta-sexta-feira-1o-entenda-o-que-muda.shtml"
+},
+{
+"f": "Valor",
+"t": "LCIs e LCAs passam a pagar IR de 5% a partir desta sexta-feira",
+"l": "https://valor.globo.com/financas/noticia/2027/01/01/lcis-e-lcas-passam-a-pagar-ir-de-5-pontos-percentuais-a-partir-desta-sexta-feira.ghtml"
 }
 ]
 },
