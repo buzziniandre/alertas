@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 05:07",
+"atualizado": "01/01 05:49",
 "alertas": [
 {
 "id": 2268,
@@ -578,6 +578,11 @@
 "f": "CNN Brasil",
 "t": "LCI, LCA, CRI e CRA passam a ter cobrança de 5% de IR a partir de hoje",
 "l": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/lci-lca-cri-e-cra-passam-a-ter-cobranca-de-5-de-ir-a-partir-de-hoje/"
+},
+{
+"f": "UOL",
+"t": "LCI e LCA pagam IR a partir desta sexta (1º); veja o que muda nos papéis",
+"l": "https://economia.uol.com.br/noticias/redacao/2027/01/01/lci-e-lca-terao-imposto-de-5-em-2027-veja-quem-segue-isento.ghtm"
 }
 ]
 },
@@ -2825,17 +2830,6 @@
 "l": "https://www.metropoles.com/blog-do-noblat/alcolumbre-motta-e-a-campanha-mais-cara-do-mundo"
 }
 ]
-},
-{
-"id": 2126,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Cúpula do PT tentou até a última hora barrar Pomini em Portos e Aeroportos; saiba o motivo",
-"link": "https://www.estadao.com.br/politica/coluna-do-estadao/cupula-do-pt-tentou-ate-a-ultima-hora-barrar-pomini-em-portos-e-aeroportos-saiba-o-motivo/",
-"sub": "Bastidor da cúpula do PT tentando barrar nome em ministério, revelando atritos na montagem da Esplanada.",
-"hora": "30/12 05:30",
-"p": 1798619400,
-"outros": []
 }
 ]
 }
