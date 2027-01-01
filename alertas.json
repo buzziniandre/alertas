@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 10:57",
+"atualizado": "01/01 11:06",
 "alertas": [
 {
 "id": 2273,
@@ -11,6 +11,11 @@
 "hora": "01/01 10:02",
 "p": 1798808537,
 "outros": [
+{
+"f": "Estadão",
+"t": "Petrobras anuncia redução do preço do querosene de aviação a partir desta sexta-feira",
+"l": "https://www.estadao.com.br/economia/negocios/petrobras-reducao-preco-querosene-de-aviacao/"
+},
 {
 "f": "UOL",
 "t": "Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras",
@@ -2537,58 +2542,6 @@
 "f": "O Globo",
 "t": "Exportações de carne e aves do Brasil para a UE despencam em outubro e novembro",
 "l": "https://oglobo.globo.com/economia/noticia/2026/12/30/exportacoes-de-carne-e-aves-do-brasil-para-a-ue-despencam-em-outubro-e-novembro.ghtml"
-}
-]
-},
-{
-"id": 2143,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Brasil fecha novembro com saldo negativo de 12,7 mil empregos formais, aponta Caged",
-"link": "https://veja.abril.com.br/economia/brasil-fecha-novembro-com-saldo-negativo-de-127-mil-empregos-formais-aponta-caged/",
-"sub": "Comércio e serviços foram os únicos grandes setores com saldo positivo; no acumulado do ano, país soma 1,25 milhão de novos postos",
-"hora": "30/12 11:02",
-"p": 1798639330,
-"outros": [
-{
-"f": "UOL",
-"t": "Brasil perde 12,7 mil empregos formais no pior novembro desde 2020",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/30/brasil-fecha-127-mil-vagas-de-trabalha-em-novembro-aponta-caged.htm"
-},
-{
-"f": "O Globo",
-"t": "Ministro do Trabalho atribui parte do corte de vagas à fim da taxa das blusinhas e critica decisão do governo",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/30/ministro-do-trabalho-atribui-parte-do-corte-de-vagas-a-fim-da-taxa-das-blusinhas-e-critica-decisao-do-governo.ghtml"
-},
-{
-"f": "CBN",
-"t": "Brasil registra queda de mais de 12 mil empregos formais em novembro, indicam dados do Ministério do Trabalho",
-"l": "https://cbn.globo.com/economia/noticia/2026/12/30/brasil-registra-queda-de-mais-de-12-mil-empregos-formais-em-novembro-indicam-dados-do-ministerio-do-trabalho.ghtml"
-},
-{
-"f": "SBT News",
-"t": "Brasil tem saldo negativo de 12.751 postos de trabalho formais em novembro",
-"l": "https://sbtnews.sbt.com.br/noticia/economia/brasil-tem-saldo-negativo-de-12-751-postos-de-trabalho-formais-em-novembro"
-},
-{
-"f": "Valor",
-"t": "Fim da escala 6x1 tem 'zero' relação com fechamento de vagas de trabalho em novembro, diz Marinho",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/30/fim-da-escala-6x1-tem-zero-relao-com-fechamento-de-vagas-de-trabalho-em-novembro-diz-marinho.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "Brasil fecha 12,7 mil vagas em novembro, pior resultado do mês desde 2020",
-"l": "https://www.metropoles.com/brasil/brasil-fecha-127-mil-vagas-em-novembro-pior-resultado-do-mes-desde-2020"
-},
-{
-"f": "UOL",
-"t": "Brasil fecha 12,7 mil vagas formais em novembro; ano soma 1,25 milhão",
-"l": "https://tnonline.uol.com.br/noticias/cotidiano/brasil-fecha-127-mil-vagas-formais-em-novembro-ano-soma-125-milhao-1186131"
-},
-{
-"f": "Poder360",
-"t": "Brasil fecha 12,8 mil vagas no pior novembro em 10 anos",
-"l": "https://www.poder360.com.br/poder-economia/brasil-fecha-128-mil-vagas-no-pior-novembro-em-10-anos/"
 }
 ]
 }
