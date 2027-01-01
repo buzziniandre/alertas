@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 08:22",
+"atualizado": "01/01 08:24",
 "alertas": [
 {
 "id": 2271,
@@ -2808,43 +2808,6 @@
 "hora": "30/12 08:27",
 "p": 1798630065,
 "outros": []
-},
-{
-"id": 2129,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Cleitinho aciona TCU contra aumento de 90% no auxílio-moradia do Senado",
-"link": "https://www.metropoles.com/minas-gerais/cleitinho-aciona-tcu-contra-aumento-de-90-no-auxilio-moradia-do-senado",
-"sub": "Cleitinho também questiona pagamento de auxílio-mudança a parlamentares reeleitos e pretende acionar a PGR",
-"hora": "30/12 08:22",
-"p": 1798629733,
-"outros": [
-{
-"f": "Estadão",
-"t": "Cleitinho aciona TCU contra aumento de auxílio-moradia no Senado e auxílio-mudança a reeleitos",
-"l": "https://www.estadao.com.br/politica/coluna-do-estadao/cleitinho-aciona-tcu-contra-aumento-de-auxilio-moradia-no-senado-e-auxilio-mudanca-a-reeleitos/"
-},
-{
-"f": "CNN Brasil",
-"t": "Cleitinho aciona TCU contra aumento de 90% no auxílio-moradia de senadores a partir de 2027",
-"l": "https://www.cnnbrasil.com.br/politica/cleitinho-aciona-tcu-contra-aumento-de-90-no-auxilio-moradia-de-senadores-a-partir-de-2027/"
-},
-{
-"f": "UOL",
-"t": "Cleitinho pede ao TCU suspensão de aumento de 90% em auxílio no Senado",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/cleitinho-pede-ao-tcu-suspensao-de-aumento-de-90-em-auxilio-no-senado.ghtm"
-},
-{
-"f": "CBN",
-"t": "Cleitinho Azevedo aciona TCU contra aumento do auxílio-moradia do Senado",
-"l": "https://cbn.globo.com/politica/noticia/2026/12/30/cleitinho-azevedo-aciona-tcu-contra-aumento-do-auxilio-moradia-do-senado.ghtml"
-},
-{
-"f": "Poder360",
-"t": "Cleitinho aciona TCU contra reajuste no auxílio-moradia do Senado",
-"l": "https://www.poder360.com.br/poder-congresso/cleitinho-aciona-tcu-contra-reajuste-no-auxilio-moradia-do-senado/"
-}
-]
 }
 ]
 }
