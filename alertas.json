@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 17:53",
+"atualizado": "01/01 17:56",
 "alertas": [
+{
+"id": 2287,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Cuba reconhece programa de drones para defesa, mas nega ameaça aos EUA",
+"link": "https://mais.uol.com.br/v/17436194",
+"sub": "uba reconheceu nesta sexta-feira (1º) que fabricava drones militares de caráter defensivo nas instalações bombardeadas pelos Estados Unidos, mas negou representar uma ameaça a Washington. A declaraçã...",
+"hora": "01/01 17:50",
+"p": 1798836633,
+"outros": []
+},
 {
 "id": 2286,
 "nota": 7,
