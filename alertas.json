@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 18:46",
+"atualizado": "01/01 18:50",
 "alertas": [
+{
+"id": 2289,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "EUA se preparam para possível nova ofensiva contra Cuba, diz jornal",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/eua-se-preparam-para-possivel-nova-ofensiva-contra-cuba-diz-jornal.ghtm",
+"sub": "Os Estados Unidos se preparam para uma possível segunda rodada de ataques contra Cuba e renovaram amplas exigências aos líderes da ilha. A informação foi revelada hoje pelo jornal americano \"The Wall Street Journal\", que citou autoridades norte-americanas.",
+"hora": "01/01 18:47",
+"p": 1798840027,
+"outros": []
+},
 {
 "id": 2288,
 "nota": 7,
