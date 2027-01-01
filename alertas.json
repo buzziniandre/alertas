@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 16:38",
+"atualizado": "01/01 17:03",
 "alertas": [
 {
 "id": 2285,
@@ -85,6 +85,16 @@
 "f": "CNN Brasil",
 "t": "Lula sanciona LDO de 2027 e veta regras que ampliavam despesas no Judiciário e Legislativo",
 "l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-sanciona-ldo-de-2027-e-veta-regras-que-ampliavam-despesas-no-judiciario-e-legislativo/"
+},
+{
+"f": "O Globo",
+"t": "Lula veta regra aprovada por parlamentares que poupava Congresso e Judiciário de cortes para cumprir meta fiscal",
+"l": "https://oglobo.globo.com/economia/noticia/2027/01/01/lula-veta-regra-aprovada-por-parlamentares-que-poupava-congresso-e-judiciario-de-cortes-para-cumprir-meta-fiscal.ghtml"
+},
+{
+"f": "UOL",
+"t": "Lula sanciona LDO de 2027 e veta trecho que livrava Congresso e Judiciário de novos cortes de gastos",
+"l": "https://mais.uol.com.br/v/17436179"
 }
 ]
 },
@@ -2359,23 +2369,6 @@
 "hora": "30/12 17:18",
 "p": 1798661917,
 "outros": []
-},
-{
-"id": 2170,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Pão de Açúcar faz acordo com a União e reduz débitos de R$ 10,2 bi para R$ 2,5 bi",
-"link": "https://c-level.folha.uol.com.br/negocios/2026/12/pao-de-acucar-faz-acordo-com-a-uniao-e-reduz-debitos-de-r-102-bi-para-r-25-bi.shtml",
-"sub": "O Grupo Pão de Açúcar (GPA) firmou um acordo para encerrar uma cobrança de R$ 10,2 bilhões em tributos junto à PGFN (Procuradoria-Geral da Fazenda Nacional) e à Receita Federal. A transação tributária estabelece condições para a regularização do débito, com desembolso total de R$ 2,47 bilhões, um de",
-"hora": "30/12 16:58",
-"p": 1798660680,
-"outros": [
-{
-"f": "Valor",
-"t": "Assaí diz que aceitou ser fiador do GPA para evitar anos de incerteza jurídica",
-"l": "https://valor.globo.com/empresas/noticia/2026/12/30/assa-diz-que-aceitou-ser-fiador-do-gpa-para-evitar-anos-de-incerteza-jurdica.ghtml"
-}
-]
 }
 ]
 }
