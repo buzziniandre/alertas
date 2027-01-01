@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 20:46",
+"atualizado": "01/01 20:49",
 "alertas": [
+{
+"id": 2311,
+"nota": 8,
+"fonte": "Poder360",
+"titulo": "Trump anuncia que EUA retomaram ofensiva militar contra o Irã",
+"link": "https://www.poder360.com.br/poder-internacional/trump-anuncia-que-eua-retomaram-ofensiva-militar-contra-o-ira/",
+"sub": "Republicano ameaça destruir infraestrutura energética iraniana caso Teerã atinja instalações do setor na região",
+"hora": "01/01 20:47",
+"p": 1798847233,
+"outros": []
+},
 {
 "id": 2308,
 "nota": 7,
@@ -10,6 +21,17 @@
 "sub": "Ataques de EUA e Israel miram cúpula iraniana, elevando prêmio de risco no petróleo e impacto no câmbio",
 "hora": "01/01 20:44",
 "p": 1798847069,
+"outros": []
+},
+{
+"id": 2310,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Israel teve como alvo altos dirigentes iranianos como parte da operação contra Irã, diz fonte a par do assunto",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2027/01/01/israel-teve-como-alvo-altos-dirigentes-iranianos-como-parte-da-operacao-contra-ira-diz-fonte-a-par-do-assunto.htm",
+"sub": "WASHINGTON, 1 ?Jan (Reuters) - ?Israel teve ?como ?alvo ?altos ?dirigentes ?iranianos como ?parte da operação ?conjunta ?entre ?os Estados Unidos e ?Israel contra o Irã, ?informou ?à Reuters, ?nesta sexta-feira, ?uma ?fonte a ?par ?do plano de ataque.",
+"hora": "01/01 20:43",
+"p": 1798847004,
 "outros": []
 },
 {
