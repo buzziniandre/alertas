@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 07:41",
+"atualizado": "01/01 08:22",
 "alertas": [
+{
+"id": 2271,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "\"Venceremos todos os obstáculos\", afirma Raúl Castro em primeira mensagem desde o ataque dos EUA",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/venceremos-todos-os-obstaculos-afirma-raul-castro-em-primeira-mensagem-desde-o-ataque-dos-eua.htm",
+"sub": "O ex-presidente cubano Raúl Castro afirmou, nesta sexta-feira (1º), que a ilha superará \"todos os obstáculos\", em suas primeiras declarações públicas desde o ataque dos Estados Unidos contra Havana.",
+"hora": "01/01 08:14",
+"p": 1798802078,
+"outros": []
+},
 {
 "id": 2270,
 "nota": 7,
@@ -610,6 +621,11 @@
 "f": "UOL",
 "t": "LCI e LCA pagam IR a partir desta sexta (1º); veja o que muda nos papéis",
 "l": "https://economia.uol.com.br/noticias/redacao/2027/01/01/lci-e-lca-terao-imposto-de-5-em-2027-veja-quem-segue-isento.ghtm"
+},
+{
+"f": "Folha",
+"t": "LCIs e LCAs passam a pagar IR de 5% a partir desta sexta-feira (1º); entenda o que muda",
+"l": "https://www1.folha.uol.com.br/mercado/2027/01/lcis-e-lcas-passam-a-pagar-ir-de-5-a-partir-desta-sexta-feira-1o-entenda-o-que-muda.shtml"
 }
 ]
 },
