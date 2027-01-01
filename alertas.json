@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 06:08",
+"atualizado": "01/01 07:09",
 "alertas": [
+{
+"id": 2270,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Trabuco é peça chave para valorização do real em 2027, dizem gigantes gestoras globais",
+"link": "https://valor.globo.com/financas/intraday/post/2027/01/trabuco-e-peca-chave-para-valorizacao-do-real-em-2027-dizem-gigantes-gestoras-globais.ghtml",
+"sub": "Luiz Carlos Trabuco é o nome mais citado por grandes gestoras globais e bancos internacionais nos comentários sobre a perspectiva do câmbio brasileiro em 2027. Segundo as casas, o calcanhar de Aquiles do país continuará sendo o endividamento público, e é justamente o ministro que pode mudar as persp",
+"hora": "01/01 07:00",
+"p": 1798797600,
+"outros": []
+},
 {
 "id": 2269,
 "nota": 7,
