@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 14:41",
+"atualizado": "01/01 14:55",
 "alertas": [
 {
 "id": 2281,
@@ -21,7 +21,13 @@
 "sub": "O presidente Lula (PT) sancionou nesta quinta-feira (31) a LDO (Lei de Diretrizes Orçamentárias) para 2027, vetando a blindagem ao Judiciário e ao Legislativo contra cortes. Com a medida, em caso de risco às metas fiscais, todos os Poderes poderão ter contas limitadas.",
 "hora": "01/01 13:43",
 "p": 1798821801,
-"outros": []
+"outros": [
+{
+"f": "Veja",
+"t": "Veto de Lula abre caminho para contingenciamento de gastos do Judiciário e do Congresso",
+"l": "https://veja.abril.com.br/politica/veto-de-lula-abre-caminho-para-contingenciamento-de-gastos-do-judiciario-e-do-congresso/"
+}
+]
 },
 {
 "id": 2279,
@@ -299,6 +305,11 @@
 "f": "UOL",
 "t": "Fux propõe acabar com turmas do STF e limitar decisões individuais",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2027/01/01/fux-propoe-acabar-com-turmas-do-stf-e-limitar-decisoes-individuais.htm"
+},
+{
+"f": "Folha",
+"t": "Fux propõe extinguir turmas do STF e deixar execução de penas na 1ª instância",
+"l": "https://www1.folha.uol.com.br/poder/2027/01/fux-propoe-extinguir-turmas-do-stf-e-deixar-execucao-de-penas-na-1a-instancia.shtml"
 }
 ]
 },
@@ -2372,58 +2383,6 @@
 "hora": "30/12 15:23",
 "p": 1798655029,
 "outros": []
-},
-{
-"id": 2164,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Dívida pública federal sobe R$ 1 trilhão em 11 meses",
-"link": "https://www.poder360.com.br/poder-economia/divida-publica-federal-sobe-r-1-trilhao-em-11-meses/",
-"sub": "Estoque chega a R$ 9,674 trilhões em novembro, alta de 12,03% no ano; juros respondem por 95% do aumento",
-"hora": "30/12 14:53",
-"p": 1798653231,
-"outros": [
-{
-"f": "UOL",
-"t": "Dívida federal sobe R$ 1,04 tri no ano e juros respondem por 95% da alta",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/30/divida-federal-sobe-r-104-tri-no-ano-e-juros-respondem-por-95-da-alta.ghtm"
-},
-{
-"f": "UOL",
-"t": "Dívida federal sobe R$ 1,04 tri no ano e juros respondem por 95% da alta",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/30/divida-federal-sobe-r-104-tri-no-ano-e-juros-respondem-por-95-da-alta.htm"
-},
-{
-"f": "CNN Brasil",
-"t": "Dívida pública federal cresce 1,82% em novembro e atinge R$ 9,67 trilhões, diz Tesouro",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/divida-publica-federal-cresce-182-em-novembro-e-atinge-r-967-trilhoes-diz-tesouro/"
-},
-{
-"f": "Metrópoles",
-"t": "Dívida pública federal sobe 1,82% e atinge R$ 9,67 trilhões em novembro",
-"l": "https://www.metropoles.com/brasil/divida-publica-federal-atingiu-r-967-trilhoes-em-novembro-de-2026"
-},
-{
-"f": "Valor",
-"t": "Dívida Pública Federal alcança R$ 9,674 trilhões em novembro, alta de 1,82% em relação a outubro",
-"l": "https://valor.globo.com/financas/noticia/2026/12/30/divida-publica-federal-alcanca-r-9674-trilhoes-em-novembro-alta-de-182percent-em-relacao-a-outubro.ghtml"
-},
-{
-"f": "Veja",
-"t": "Dívida pública federal cresce 14% em um ano e chega a R$ 9,6 trilhões em novembro",
-"l": "https://veja.abril.com.br/economia/divida-publica-federal-cresce-14-em-um-ano-e-chega-a-r-96-trilhoes-em-novembro/"
-},
-{
-"f": "UOL",
-"t": "Dívida pública federal cresce 1,82% em novembro com emissão líquida de títulos e gasto com juros",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/30/divida-publica-federal-cresce-182-em-novembro-diz-tesouro.htm"
-},
-{
-"f": "UOL",
-"t": "Dívida pública federal sobe 1,82% em novembro e vai a R$ 9,67 tri",
-"l": "https://tnonline.uol.com.br/noticias/cotidiano/divida-publica-federal-sobe-182-em-novembro-e-vai-a-r-967-tri-1186170"
-}
-]
 }
 ]
 }
