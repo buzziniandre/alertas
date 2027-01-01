@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 20:14",
+"atualizado": "01/01 20:17",
 "alertas": [
+{
+"id": 2300,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Irã registra explosões após dez meses de guerra, diz jornal e agência",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/trump-ordena-nova-rodada-de-ataques-ao-ira-apos-dez-meses-de-guerra.ghtm",
+"sub": "Manchete atualizada (antes: “Trump ordena nova rodada de ataques ao Irã após dez meses de guerra”). Explosões foram registradas hoje (1º) no Irã, de acordo com New York Post e a agência Mehr.",
+"hora": "01/01 20:17",
+"p": 1798845432,
+"outros": []
+},
 {
 "id": 2298,
 "nota": 7,
@@ -33,16 +44,16 @@
 "id": 2297,
 "nota": 8,
 "fonte": "UOL",
-"titulo": "Trump ordena nova rodada de ataques ao Irã após dez meses de guerra",
-"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/trump-ordena-nova-rodada-de-ataques-ao-ira-apos-dez-meses-de-guerra.ghtm",
-"sub": "Os Estados Unidos lançaram uma nova rodada de ataques aéreos contra o Irã.",
-"hora": "01/01 20:04",
-"p": 1798844663,
+"titulo": "Forças dos EUA e de Israel lançam ataques militares contra o Irã (imprensa americana)",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/forcas-dos-eua-e-de-israel-lancam-ataques-militares-contra-o-ira-imprensa-americana.htm",
+"sub": "Forças dos EUA e de Israel lançam ataques militares contra o Irã (imprensa americana)",
+"hora": "01/01 20:03",
+"p": 1798844613,
 "outros": [
 {
 "f": "UOL",
-"t": "Forças dos EUA e de Israel lançam ataques militares contra o Irã (imprensa americana)",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/forcas-dos-eua-e-de-israel-lancam-ataques-militares-contra-o-ira-imprensa-americana.htm"
+"t": "Explosões são ouvidas na cidade de Isfahan, no centro do Irã",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/explosoes-sao-ouvidas-na-cidade-de-isfahan-no-centro-do-ira.htm"
 },
 {
 "f": "CNN Brasil",
@@ -1880,33 +1891,6 @@
 "f": "UOL",
 "t": "Produtor rural e deputado, veja quem é o futuro ministro da Agricultura",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/produtor-rural-e-deputado-veja-quem-e-o-futuro-ministro-da-agricultura.htm"
-}
-]
-},
-{
-"id": 2200,
-"nota": 8,
-"fonte": "Folha",
-"titulo": "Governo Lula confirma permanência de Bruno Moretti no Ministério do Planejamento",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-confirma-permanencia-de-bruno-moretti-no-ministerio-do-planejamento.shtml",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) anunciou que Bruno Moretti continuará no comando do Ministério do Planejamento em seu próximo mandato. A informação foi confirmada pelo petista em live ao lado do deputado André Janones (Rede-MG) e por nota do Palácio do Planalto. Leia mais (12/30/2026 - 2",
-"hora": "30/12 20:12",
-"p": 1798672320,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "PT ficará com quase metade da equipe ministerial de Lula; MDB terá três postos e demais partidos, no máximo dois",
-"l": "https://www.cnnbrasil.com.br/politica/pt-ficara-com-quase-metade-da-equipe-ministerial-de-lula-mdb-tera-tres-postos-e-demais-partidos-no-maximo-dois/"
-},
-{
-"f": "Valor",
-"t": "‘Garimpeiro de dinheiro perdido’, Moretti vence resistências e segue no Planejamento",
-"l": "https://valor.globo.com/politica/noticia/2026/12/30/garimpeiro-de-dinheiro-perdido-moretti-vence-resistncias-e-segue-no-planejamento.ghtml"
-},
-{
-"f": "Valor",
-"t": "BRB diz que identificou ‘ocorrência de segurança restrita’ relativa ao Pix",
-"l": "https://valor.globo.com/financas/noticia/2026/12/31/brb-diz-que-identificou-ocorrncia-de-segurana-restrita-relativa-ao-pix.ghtml"
 }
 ]
 },
