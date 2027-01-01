@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 10:25",
+"atualizado": "01/01 10:31",
 "alertas": [
 {
 "id": 2273,
@@ -1971,6 +1971,11 @@
 "f": "UOL",
 "t": "Ucrânia e Rússia trocam acusações de violações de trégua",
 "l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2027/01/01/ucrania-e-russia-trocam-acusacoes-de-violacoes-de-tregua.htm"
+},
+{
+"f": "Valor",
+"t": "Rússia e Ucrânia trocam acusações de violações da trégua de Ano Novo",
+"l": "https://valor.globo.com/mundo/noticia/2027/01/01/rssia-e-ucrnia-trocam-acusaes-de-violaes-da-trgua-de-ano-novo.ghtml"
 }
 ]
 },
@@ -2618,23 +2623,6 @@
 "f": "Valor",
 "t": "Rubio conversou com neto de Raúl Castro depois dos ataques a Cuba",
 "l": "https://valor.globo.com/mundo/noticia/2026/12/30/rubio-conversou-com-neto-de-ral-castro-depois-dos-ataques-a-cuba.ghtml"
-}
-]
-},
-{
-"id": 2139,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Fora da Esplanada, Marina Silva tem futuro indefinido e resiste a assumir nova Autoridade Climática",
-"link": "https://www.cnnbrasil.com.br/blogs/taina-falcao/politica/fora-da-esplanada-marina-silva-tem-futuro-indefinido-e-resiste-a-assumir-nova-autoridade-climatica/",
-"sub": "Marina Silva resiste a assumir Autoridade Climática, mantendo indefinição em pasta ambiental do governo.",
-"hora": "30/12 10:30",
-"p": 1798637416,
-"outros": [
-{
-"f": "UOL",
-"t": "Saída de Marina Silva marcaria vitória do desenvolvimentismo petista",
-"l": "https://noticias.uol.com.br/colunas/joao-paulo-charleaux/2026/12/30/saida-de-marina-silva-marcaria-vitoria-do-desenvolvimentismo-petista.htm"
 }
 ]
 }
