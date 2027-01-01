@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 20:35",
+"atualizado": "01/01 20:42",
 "alertas": [
 {
 "id": 2306,
@@ -10,6 +10,33 @@
 "sub": "Manchete atualizada (antes: “Trump confirma ataque dos Estados Unidos contra o Irã”). Presidente dos EUA anunciou ofensiva militar contra o país e ameaçou destruir a infraestrutura energética iraniana em caso de ataques ao setor na região",
 "hora": "01/01 20:35",
 "p": 1798846520,
+"outros": [
+{
+"f": "UOL",
+"t": "Trump diz que EUA atacaram Irã com mísseis, aeronaves e drones",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2027/01/01/trump-diz-que-eua-atacaramira-com-misseis-aeronaves-e-drones.htm"
+},
+{
+"f": "Veja",
+"t": "EUA e Israel retomam ataques contra o Irã; explosões são registradas na capital do país",
+"l": "https://veja.abril.com.br/mundo/eua-e-israel-retomam-ataques-contra-o-ira-explosoes-sao-registradas-na-capital-do-pais/"
+},
+{
+"f": "CBN",
+"t": "Trump confirma retomada de ataques dos EUA e Israel ao Irã; explosões são registradas em Teerã",
+"l": "https://cbn.globo.com/mundo/noticia/2027/01/01/trump-confirma-ofensiva-militar-dos-eua-contra-o-ira-em-conjunto-com-israel.ghtml"
+}
+]
+},
+{
+"id": 2307,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Ataques tiveram como alvo \"comandantes militares\" e instalações de defesa antiaérea (Exército israelense)",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/ataques-tiveram-como-alvo-comandantes-militares-e-instalacoes-de-defesa-antiaerea-exercito-israelense.htm",
+"sub": "Ataques tiveram como alvo \"comandantes militares\" e instalações de defesa antiaérea (Exército israelense)",
+"hora": "01/01 20:33",
+"p": 1798846392,
 "outros": []
 },
 {
@@ -77,11 +104,6 @@
 "hora": "01/01 20:21",
 "p": 1798845711,
 "outros": [
-{
-"f": "CBN",
-"t": "Trump confirma ofensiva militar dos EUA contra o Irã em conjunto com Israel",
-"l": "https://cbn.globo.com/mundo/noticia/2027/01/01/trump-confirma-ofensiva-militar-dos-eua-contra-o-ira-em-conjunto-com-israel.ghtml"
-},
 {
 "f": "Metrópoles",
 "t": "Trump confirma ataque dos EUA contra o Irã: \"Proporções raramente vistas\"",
@@ -1898,50 +1920,6 @@
 "f": "UOL",
 "t": "Lula recebe saraivada de críticas na internet após escantear Marina e chamá-la de 'cansada'",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/lula-recebe-saraivada-de-criticas-na-internet-apos-escantear-marina-e-chama-la-de-cansada.htm"
-}
-]
-},
-{
-"id": 2204,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Após deixar Marina sem pasta, Lula diz querer função internacional para ela",
-"link": "https://www.metropoles.com/brasil/apos-deixar-marina-sem-pasta-lula-diz-querer-funcao-internacional-para-ela",
-"sub": "Marina Silva deixou o Meio Ambiente para disputar o Senado e foi derrotada. Aliado da ex-ministra, Jorge Viana (PT) comandará a pasta",
-"hora": "30/12 20:40",
-"p": 1798674006,
-"outros": [
-{
-"f": "UOL",
-"t": "Quero discutir a questão da autoridade climática com Marina Silva depois da posse, diz Lula",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/quero-discutir-a-questao-da-autoridade-climatica-com-marina-silva-depois-da-posse-diz-lula.htm"
-}
-]
-},
-{
-"id": 2203,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Produtor rural e deputado, veja quem é Domingos Neto, futuro ministro da Agricultura",
-"link": "https://www.estadao.com.br/economia/agronegocios/produtor-rural-e-deputado-veja-quem-e-domingos-neto-futuro-ministro-da-agricultura/",
-"sub": "Perfil e confirmação de Domingos Neto como futuro ministro da Agricultura no novo mandato de Lula.",
-"hora": "30/12 20:17",
-"p": 1798672677,
-"outros": [
-{
-"f": "UOL",
-"t": "Produtor rural e deputado, veja quem é Domingos Neto, futuro ministro da Agricultura",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/produtor-rural-e-deputado-veja-quem-e-domingos-neto-futuro-ministro-da-agricultura.htm"
-},
-{
-"f": "CNN Brasil",
-"t": "Quem é Domingos Neto, novo ministro da Agricultura e Pecuária",
-"l": "https://www.cnnbrasil.com.br/agro/quem-e-domingos-neto-novo-ministro-da-agricultura-e-pecuaria/"
-},
-{
-"f": "UOL",
-"t": "Produtor rural e deputado, veja quem é o futuro ministro da Agricultura",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/produtor-rural-e-deputado-veja-quem-e-o-futuro-ministro-da-agricultura.htm"
 }
 ]
 },
