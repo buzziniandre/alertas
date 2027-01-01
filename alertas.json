@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 09:14",
+"atualizado": "01/01 09:37",
 "alertas": [
+{
+"id": 2272,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Petróleo disparou mais de 40% em 2026, impulsionado pela guerra no Oriente Médio",
+"link": "https://www1.folha.uol.com.br/mercado/2027/01/petroleo-disparou-mais-de-40-em-2026-impulsionado-pela-guerra-no-oriente-medio.shtml",
+"sub": "Os preços do petróleo subiram nesta quinta-feira (31), em meio a temores de que os Estados Unidos voltem a atacar o Irã , em um conflito que levou o petróleo a encerrar 2026 com uma valorização superior a 40%. Leia mais (01/01/2027 - 09h33)",
+"hora": "01/01 09:33",
+"p": 1798806780,
+"outros": []
+},
 {
 "id": 2271,
 "nota": 7,
@@ -15,6 +26,11 @@
 "f": "Veja",
 "t": "A primeira manifestação de Raúl Castro após o ataque dos EUA a Cuba",
 "l": "https://veja.abril.com.br/mundo/a-primeira-manifestacao-de-raul-castro-apos-o-ataque-dos-eua-a-cuba/"
+},
+{
+"f": "UOL",
+"t": "Raúl Castro afirma que Cuba vencerá \"todos os obstáculos\" em sua primeira mensagem após ataque dos EUA",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/raul-castro-afirma-que-cuba-vencera-todos-os-obstaculos-em-sua-primeira-mensagem-apos-ataque-dos-eua.htm"
 }
 ]
 },
