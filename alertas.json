@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 08:42",
+"atualizado": "01/01 09:14",
 "alertas": [
 {
 "id": 2271,
@@ -10,7 +10,13 @@
 "sub": "O ex-presidente cubano Raúl Castro afirmou, nesta sexta-feira (1º), que a ilha superará \"todos os obstáculos\", em suas primeiras declarações públicas desde o ataque dos Estados Unidos contra Havana.",
 "hora": "01/01 08:14",
 "p": 1798802078,
-"outros": []
+"outros": [
+{
+"f": "Veja",
+"t": "A primeira manifestação de Raúl Castro após o ataque dos EUA a Cuba",
+"l": "https://veja.abril.com.br/mundo/a-primeira-manifestacao-de-raul-castro-apos-o-ataque-dos-eua-a-cuba/"
+}
+]
 },
 {
 "id": 2270,
@@ -276,6 +282,11 @@
 "f": "O Globo",
 "t": "De benefício do INSS ao PIS/Pasep, veja o que muda com o salário mínimo de R$ 1.743 que entra em vigor hoje",
 "l": "https://oglobo.globo.com/economia/noticia/2027/01/01/de-beneficio-do-inss-ao-pispasep-veja-o-que-muda-com-o-salario-minimo-de-r-1743-que-entra-em-vigor-hoje.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Salário mínimo de R$ 1.743 entra em vigor nesta 6ª feira",
+"l": "https://www.poder360.com.br/poder-economia/salario-minimo-de-r-1-743-entra-em-vigor-nesta-6a-feira/"
 }
 ]
 },
@@ -1918,6 +1929,11 @@
 "f": "UOL",
 "t": "Rússia acusa Ucrânia de violar trégua de Ano-Novo durante troca de 700 prisioneiros de guerra",
 "l": "https://www1.folha.uol.com.br/mundo/2026/12/russia-acusa-ucrania-de-violar-tregua-de-ano-novo-durante-troca-de-700-prisioneiros-de-guerra.shtml"
+},
+{
+"f": "UOL",
+"t": "Ucrânia e Rússia trocam acusações de violações de trégua",
+"l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2027/01/01/ucrania-e-russia-trocam-acusacoes-de-violacoes-de-tregua.htm"
 }
 ]
 },
@@ -2711,43 +2727,6 @@
 "f": "Estadão",
 "t": "Redução das verbas do Sistema S vai afetar em cheio formação do capital humano do Brasil",
 "l": "https://www.estadao.com.br/economia/jose-pastore/reducao-das-verbas-do-sistema-s-vai-afetar-em-cheio-a-formacao-do-capital-humano-do-brasil/"
-}
-]
-},
-{
-"id": 2132,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado",
-"link": "https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml",
-"sub": "O Banco Central (BC) informou nesta quarta-feira (30) que as empresas estatais federais registraram um déficit de R$ 11,8 bilhões de janeiro a novembro deste ano. 🔎O termo \"déficit\" significa que o gasto somado dessas estatais foi maior que a receita que elas conseguiram gerar no ano. ➡️Esse é o pio",
-"hora": "30/12 09:11",
-"p": 1798632674,
-"outros": [
-{
-"f": "Veja",
-"t": "Rombo das estatais federais salta 130% e soma quase R$ 12 bilhões até novembro",
-"l": "https://veja.abril.com.br/economia/rombo-das-estatais-federais-salta-130-e-soma-quase-r-12-bilhoes-ate-novembro/"
-},
-{
-"f": "O Globo",
-"t": "Estatais federais têm déficit primário de R$ 11,823 bi no ano até novembro, pior resultado para período da história",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/30/estatais-federais-tem-deficit-primario-de-r-11823-bi-no-ano-ate-novembro-pior-resultado-para-periodo-da-historia.ghtml"
-},
-{
-"f": "Valor",
-"t": "Estatais federais têm déficit de R$ 11,823 bi de janeiro a novembro, diz BC",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/30/estatais-federais-tem-deficit-de-r-11823-bi-de-janeiro-a-novembro-diz-bc.ghtml"
-},
-{
-"f": "Folha",
-"t": "Estatais federais têm rombo recorde de R$ 11,8 bi no ano até novembro, aponta BC",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/estatais-federais-tem-rombo-recorde-de-r-118-bi-no-ano-ate-novembro-aponta-bc.shtml"
-},
-{
-"f": "Metrópoles",
-"t": "Recorde: estatais federais têm déficit de R$ 11,8 bilhões até novembro",
-"l": "https://www.metropoles.com/brasil/recorde-estatais-federais-tem-deficit-de-r-118-bilhoes-ate-novembro"
 }
 ]
 }
