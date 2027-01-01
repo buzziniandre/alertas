@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 07:09",
+"atualizado": "01/01 07:41",
 "alertas": [
 {
 "id": 2270,
@@ -870,6 +870,11 @@
 "f": "G1",
 "t": "MEI 2027: entenda perdão de dívidas, aumento do teto, concessão de R$ 5 mil, tributos e contribuição maior",
 "l": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/mei-2027-dividas-teto-pix-contribuicao.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Novo teto, Pix e perdão de dívidas: saiba o que muda para MEIs a partir de hoje",
+"l": "https://www.cnnbrasil.com.br/economia/seu-bolso/empreendedorismo-e-trabalho/novo-teto-pix-e-perdao-de-dividas-saiba-o-que-muda-para-meis-a-partir-de-hoje/"
 }
 ]
 },
@@ -2824,17 +2829,6 @@
 "l": "https://www.poder360.com.br/poder-congresso/cleitinho-aciona-tcu-contra-reajuste-no-auxilio-moradia-do-senado/"
 }
 ]
-},
-{
-"id": 2128,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Navio atingido por projétil na Arábia Saudita",
-"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/navio-atingido-por-projetil-na-arabia-saudita.htm",
-"sub": "Um navio-petroleiro atracado na refinaria de Jazan, na Arábia Saudita, foi atingido nesta quarta-feira por um \"projétil não identificado\", anunciou a agência britânica de segurança marítima UKMTO.",
-"hora": "30/12 07:37",
-"p": 1798627064,
-"outros": []
 }
 ]
 }
