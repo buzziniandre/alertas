@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 04:08",
+"atualizado": "01/01 05:07",
 "alertas": [
 {
 "id": 2268,
@@ -223,6 +223,16 @@
 "f": "Folha",
 "t": "Salário mínimo sobe para R$ 1.743 nesta sexta (1º) e muda aposentadorias do INSS",
 "l": "https://www1.folha.uol.com.br/mercado/2027/01/salario-minimo-sobe-para-r-1743-nesta-sexta-1o-e-muda-aposentadorias-do-inss.shtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Salário mínimo, aposentadoria, MEI e investimentos: O que muda a partir de 1º de janeiro de 2027",
+"l": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/salario-minimo-aposentadoria-mei-e-investimentos-o-que-muda-a-partir-de-1o-de-janeiro-de-2027/"
+},
+{
+"f": "Metrópoles",
+"t": "Novo salário mínimo, MEI e licença-paternidade maior: o que muda em janeiro",
+"l": "https://www.metropoles.com/brasil/novo-salario-minimo-mei-e-licenca-paternidade-maior-o-que-muda-em-janeiro"
 }
 ]
 },
@@ -2826,39 +2836,6 @@
 "hora": "30/12 05:30",
 "p": 1798619400,
 "outros": []
-},
-{
-"id": 2125,
-"nota": 7,
-"fonte": "Valor (impresso)",
-"titulo": "Déficit primário deve encerrar 2026 próximo de 0,5% do PIB projeta Tesouro",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/30/deficit-primario-deve-encerrar-2026-proximo-de-05-do-pib-projeta-tesouro.ghtml",
-"sub": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-"hora": "30/12 05:00",
-"p": 1798617601,
-"outros": []
-},
-{
-"id": 2124,
-"nota": 8,
-"fonte": "Valor (impresso)",
-"titulo": "Bráulio Borges desiste de subsecretária na SPE",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/30/braulio-borges-desiste-de-subsecretaria-na-spe.ghtml",
-"sub": "O economista Bráulio Borges não vai mais integrar a futura equipe do Ministério da Fazenda, informou fonte a par do assunto. Ele havia sido anunciado como ocupante de uma das subsecretarias da Secretaria de Política Econômica (SPE). O Valor apurou que Borges alegou questões pessoais. Entre elas, a c",
-"hora": "30/12 05:00",
-"p": 1798617600,
-"outros": [
-{
-"f": "Valor (impresso)",
-"t": "Lula define nomes para pastas da Justiça, GSI e Empreendedorismo",
-"l": "https://valor.globo.com/politica/noticia/2026/12/30/lula-define-nomes-para-pastas-da-justica-gsi-e-empreendedorismo.ghtml"
-},
-{
-"f": "Valor (impresso)",
-"t": "Rossano Maranhão voltará a assumir a presidência do BB",
-"l": "https://valor.globo.com/impresso/noticia/2026/12/30/rossano-maranhao-voltara-a-assumir-a-presidencia-do-bb.ghtml"
-}
-]
 }
 ]
 }
