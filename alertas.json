@@ -1,15 +1,26 @@
 {
-"atualizado": "01/01 12:59",
+"atualizado": "01/01 13:15",
 "alertas": [
+{
+"id": 2279,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula veta proteção contra cortes em verbas de universidades federais",
+"link": "https://www.metropoles.com/brasil/lula-veta-protecao-contra-cortes-em-verbas-de-universidades-federais",
+"sub": "Lula veta proteção contra cortes em verbas de universidades federais, gerando impacto fiscal.",
+"hora": "01/01 13:15",
+"p": 1798820103,
+"outros": []
+},
 {
 "id": 2278,
 "nota": 7,
 "fonte": "Metrópoles",
 "titulo": "Lula barra controle de emendas por deputados e senadores não reeleitos",
 "link": "https://www.metropoles.com/brasil/lula-barra-controle-de-emendas-por-deputados-e-senadores-nao-reeleitos",
-"sub": "Lula barra controle de emendas por parlamentares não reeleitos, com impacto fiscal e na relação com o Congresso.",
-"hora": "01/01 12:56",
-"p": 1798819009,
+"sub": "Presidente também vetou regra que deixaria os novos deputados e senadores de fora das decisões sobre as emendas de bancada de 2027",
+"hora": "01/01 12:55",
+"p": 1798818911,
 "outros": []
 },
 {
@@ -21,7 +32,13 @@
 "sub": "Presidente barrou proteção de verbas das universidades e manteve autorização para reajuste do auxílio-moradia de deputados e senadores",
 "hora": "01/01 12:52",
 "p": 1798818778,
-"outros": []
+"outros": [
+{
+"f": "G1",
+"t": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal",
+"l": "https://g1.globo.com/politica/noticia/2027/01/01/lula-veta-regra-que-pouparia-congresso-e-judiciario-de-cortar-gastos-para-atingir-meta-fiscal.ghtml"
+}
+]
 },
 {
 "id": 2276,
@@ -2517,23 +2534,6 @@
 "hora": "30/12 13:18",
 "p": 1798647497,
 "outros": []
-},
-{
-"id": 2152,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Camilo Santana anuncia nomes para secretarias do PAC e de análise governamental da Casa Civil",
-"link": "https://valor.globo.com/politica/noticia/2026/12/30/camilo-santana-anuncia-nomes-para-secretarias-do-pac-e-de-anlise-governamental-da-casa-civil.ghtml",
-"sub": "O senador e futuro ministro da Casa Civil, Camilo Santana (PT-CE), anunciou nesta quarta-feira (30) a advogada Fernanda Pacobahyba para comandar a Secretaria Especial de Análise Governamental e o administrador público Maurício Muniz Barretto de Carvalho para a Secretaria Especial do Programa de Acel",
-"hora": "30/12 13:08",
-"p": 1798646919,
-"outros": [
-{
-"f": "Poder360",
-"t": "Camilo Santana anuncia mais 2 nomes para a Casa Civil",
-"l": "https://www.poder360.com.br/poder-governo/camilo-santana-anuncia-mais-2-nomes-para-a-casa-civil/"
-}
-]
 }
 ]
 }
