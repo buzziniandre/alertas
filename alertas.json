@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 17:56",
+"atualizado": "01/01 18:09",
 "alertas": [
 {
 "id": 2287,
@@ -10,7 +10,18 @@
 "sub": "uba reconheceu nesta sexta-feira (1º) que fabricava drones militares de caráter defensivo nas instalações bombardeadas pelos Estados Unidos, mas negou representar uma ameaça a Washington. A declaraçã...",
 "hora": "01/01 17:50",
 "p": 1798836633,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Cuba mostra drones após ataque dos EUA e nega ameaça",
+"l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2027/01/01/cuba-mostra-drones-apos-ataque-dos-eua-e-nega-ameaca.htm"
+},
+{
+"f": "CNN Brasil",
+"t": "Cuba diz que drones fabricados em instalação militar bombardeada pelos EUA se destinavam à defesa",
+"l": "https://www.cnnbrasil.com.br/internacional/cuba-diz-que-drones-fabricados-em-instalacao-militar-bombardeada-pelos-eua-se-destinavam-a-defesa/"
+}
+]
 },
 {
 "id": 2286,
@@ -201,7 +212,18 @@
 "sub": "O ministro Luiz Fux, do Supremo Tribunal Federal, apresentou uma proposta de mudanças no Regimento Interno da Corte para limitar as decisões individuais dos ministros e acabar com as duas Turmas do tribunal. O texto também estabelece novas regras para a distribuição de processos e aumenta o número d",
 "hora": "01/01 12:51",
 "p": 1798818666,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Fux propõe fim das Turmas do STF: Ministro tem boas ideias, mas Diabo mora no detalhe, diz Dani Lima",
+"l": "https://mais.uol.com.br/v/17436193"
+},
+{
+"f": "Estadão",
+"t": "Juristas elogiam proposta de Fux de limitar decisões individuais, mas criticam fim de Turmas do STF",
+"l": "https://www.estadao.com.br/politica/juristas-elogiam-proposta-de-fux-de-limitar-decisoes-individuais-mas-criticam-fim-de-turmas-do-stf/"
+}
+]
 },
 {
 "id": 2275,
@@ -2346,17 +2368,6 @@
 "sub": "Escolha de Jorge Viana para o Meio Ambiente gera reações de ambientalistas.",
 "hora": "30/12 18:17",
 "p": 1798665426,
-"outros": []
-},
-{
-"id": 2175,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Os bastidores da escolha do novo comandante do Exército",
-"link": "https://www.cnnbrasil.com.br/blogs/caio-junqueira/politica/os-bastidores-da-escolha-do-novo-comandante-do-exercito/",
-"sub": "Bastidores sobre a escolha do novo comandante do Exército na montagem da Esplanada",
-"hora": "30/12 18:07",
-"p": 1798664864,
 "outros": []
 },
 {
