@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 19:52",
+"atualizado": "01/01 19:54",
 "alertas": [
 {
 "id": 2295,
@@ -1837,23 +1837,6 @@
 "hora": "30/12 19:59",
 "p": 1798671568,
 "outros": []
-},
-{
-"id": 2198,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "Novo ministro da Justiça, Marco Aurélio de Carvalho é alvo de resistência no Congresso e STF",
-"link": "https://cbn.globo.com/politica/noticia/2026/12/30/novo-ministro-da-justica-marco-aurelio-de-carvalho-e-alvo-de-resistencia-no-congresso-e-stf.ghtml",
-"sub": "Comentários recentes do advogado Marco Aurélio de Carvalho estão incomodando os presidentes do Senado e Câmara. O presidente Lula confirmou nesta quarta-feira (30) o atual presidente do Grupo Prerrogativa como o novo ministro da Justiça. Lula oficializa os 41 nomes que vão comandar ministérios no pr",
-"hora": "30/12 19:46",
-"p": 1798670790,
-"outros": [
-{
-"f": "Folha",
-"t": "Fundador do 'Prerrô', amigo de Lula será ministro da Justiça após oposição a Lava Jato e desconfiança do STF",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/fundador-do-prerro-amigo-de-lula-sera-ministro-da-justica-apos-oposicao-a-lava-jato-e-desconfianca-do-stf.shtml"
-}
-]
 },
 {
 "id": 2210,
