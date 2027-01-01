@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 09:50",
+"atualizado": "01/01 10:02",
 "alertas": [
+{
+"id": 2273,
+"nota": 8,
+"fonte": "Petrobras",
+"titulo": "Novos preços de venda de Querosene de Aviação da Petrobras para as distribuidoras, a partir de 1º de janeiro de 2027",
+"link": "https://agencia.petrobras.com.br/w/negocio/novos-pre%C3%A7os-de-venda-de-querosene-de-avia%C3%A7%C3%A3o-da-petrobras-para-as-distribuidoras-a-partir-de-1%C2%BA-de-janeiro-de-2027",
+"sub": "Ajuste nos preços do querosene de aviação pela Petrobras.",
+"hora": "01/01 10:02",
+"p": 1798808537,
+"outros": []
+},
 {
 "id": 2272,
 "nota": 7,
@@ -31,6 +42,11 @@
 "f": "UOL",
 "t": "Raúl Castro afirma que Cuba vencerá \"todos os obstáculos\" em sua primeira mensagem após ataque dos EUA",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/raul-castro-afirma-que-cuba-vencera-todos-os-obstaculos-em-sua-primeira-mensagem-apos-ataque-dos-eua.htm"
+},
+{
+"f": "CNN Brasil",
+"t": "\"Vamos superar\": Raúl Castro se manifesta pela primeira vez após ataques dos EUA",
+"l": "https://www.cnnbrasil.com.br/internacional/vamos-superar-raul-castro-se-manifesta-pela-primeira-vez-apos-ataques-dos-eua/"
 }
 ]
 },
