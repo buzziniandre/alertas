@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 18:27",
+"atualizado": "01/01 18:32",
 "alertas": [
 {
 "id": 2288,
@@ -150,6 +150,11 @@
 "f": "CBN",
 "t": "Lula sanciona LDO de 2027 e veta trecho que blindava Congresso e Judiciário de cortes no Orçamento",
 "l": "https://cbn.globo.com/politica/noticia/2027/01/01/lula-sanciona-ldo-de-2027-e-veta-trecho-que-blindava-congresso-e-judiciario-de-cortes-no-orcamento.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Lula veta regra que livrava Congresso de cortes no Orçamento",
+"l": "https://www.poder360.com.br/poder-governo/lula-veta-regra-que-livrava-congresso-de-cortes-no-orcamento/"
 }
 ]
 },
@@ -1059,6 +1064,11 @@
 "f": "Valor",
 "t": "LCIs e LCAs passam a pagar IR de 5% a partir desta sexta-feira",
 "l": "https://valor.globo.com/financas/noticia/2027/01/01/lcis-e-lcas-passam-a-pagar-ir-de-5-pontos-percentuais-a-partir-desta-sexta-feira.ghtml"
+},
+{
+"f": "CBN",
+"t": "Entenda como fica a tributação de LCIs e LCAs a partir de 2027",
+"l": "https://cbn.globo.com/economia/noticia/2027/01/01/entenda-como-fica-a-tributacao-de-lcis-e-lcas-a-partir-de-2027.ghtml"
 }
 ]
 },
@@ -2319,48 +2329,6 @@
 "f": "UOL",
 "t": "Abag defende reciprocidade ampla diante de restrições europeias ao agro",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/abag-defende-reciprocidade-ampla-diante-de-restricoes-europeias-ao-agro.htm"
-}
-]
-},
-{
-"id": 2178,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Entra em vigor cessar-fogo de dois dias entre Ucrânia e Rússia",
-"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/30/entra-em-vigor-cessar-fogo-de-dois-dias-entre-ucrania-e-russia.ghtm",
-"sub": "O cessar-fogo de Ano-Novo entre Rússia e Ucrânia entrou hoje em vigor, com previsão de durar 48 horas. A pausa foi negociada com mediação dos Estados Unidos e começou depois de novos ataques dos dois lados, poucas horas antes da suspensão temporária das hostilidades.",
-"hora": "30/12 18:28",
-"p": 1798666120,
-"outros": [
-{
-"f": "UOL",
-"t": "Entra em vigor cessar-fogo de fim de ano entre Ucrânia e Rússia",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/entra-em-vigor-cessar-fogo-de-fim-de-ano-entre-ucrania-e-russia.htm"
-},
-{
-"f": "UOL",
-"t": "Rússia e Ucrânia mantêm trégua, embora Moscou denuncie violações",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/31/russia-e-ucrania-mantem-tregua-embora-moscou-denuncie-violacoes.htm"
-},
-{
-"f": "UOL",
-"t": "Dois ataques russos com drones na cidade ucraniana de Kharkiv durante a trégua matam uma criança (prefeito)",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/31/dois-ataques-russos-com-drones-na-cidade-ucraniana-de-kharkiv-durante-a-tregua-matam-uma-crianca-prefeito.htm"
-},
-{
-"f": "UOL",
-"t": "Rússia acusa Ucrânia de violar trégua de Ano-Novo durante troca de 700 prisioneiros de guerra",
-"l": "https://www1.folha.uol.com.br/mundo/2026/12/russia-acusa-ucrania-de-violar-tregua-de-ano-novo-durante-troca-de-700-prisioneiros-de-guerra.shtml"
-},
-{
-"f": "UOL",
-"t": "Ucrânia e Rússia trocam acusações de violações de trégua",
-"l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2027/01/01/ucrania-e-russia-trocam-acusacoes-de-violacoes-de-tregua.htm"
-},
-{
-"f": "Valor",
-"t": "Rússia e Ucrânia trocam acusações de violações da trégua de Ano Novo",
-"l": "https://valor.globo.com/mundo/noticia/2027/01/01/rssia-e-ucrnia-trocam-acusaes-de-violaes-da-trgua-de-ano-novo.ghtml"
 }
 ]
 },
