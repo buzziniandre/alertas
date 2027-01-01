@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 18:09",
+"atualizado": "01/01 18:18",
 "alertas": [
 {
 "id": 2287,
@@ -1624,6 +1624,11 @@
 "f": "UOL",
 "t": "BRB normaliza recebimento de Pix, mas envio segue indisponível",
 "l": "https://economia.uol.com.br/noticias/redacao/2026/12/31/brb-normaliza-recebimento-de-pix-mas-envio-segue-indisponivel.ghtm"
+},
+{
+"f": "Folha",
+"t": "BRB segue com Pix fora do ar pelo 3º dia seguido após ocorrência de segurança",
+"l": "https://c-level.folha.uol.com.br/financas/2027/01/brb-segue-com-pix-fora-do-ar-pelo-3o-dia-seguido-apos-ocorrencia-de-seguranca.shtml"
 }
 ]
 },
@@ -2357,17 +2362,6 @@
 "sub": "A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) informaram, em nota, que a primeira etapa de implementação do split payment ocorrerá gradualmente, a partir de 2027, com conclusão prevista para 2028. Não foi detalhado em qual mês começam os testes. Matéria exclusiva para",
 "hora": "30/12 18:23",
 "p": 1798665808,
-"outros": []
-},
-{
-"id": 2176,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Escolha de Jorge Viana para Ministério do Meio Ambiente desagrada ambientalistas",
-"link": "https://www.cnnbrasil.com.br/blogs/isabel-mega/politica/escolha-de-jorge-viana-para-ministerio-do-meio-ambiente-desagrada-ambientalistas/",
-"sub": "Escolha de Jorge Viana para o Meio Ambiente gera reações de ambientalistas.",
-"hora": "30/12 18:17",
-"p": 1798665426,
 "outros": []
 },
 {
