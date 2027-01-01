@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 20:42",
+"atualizado": "01/01 20:44",
 "alertas": [
+{
+"id": 2308,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Mojtaba Khamenei, Líder Supremo do Irã, está entre alvos dos ataques dos EUA e de Israel, diz fonte",
+"link": "https://www.cnnbrasil.com.br/internacional/mojtaba-khamenei-lider-supremo-do-ira-esta-entre-alvos-dos-ataques-dos-eua-e-de-israel-diz-fonte/",
+"sub": "Ataques de EUA e Israel miram cúpula iraniana, elevando prêmio de risco no petróleo e impacto no câmbio",
+"hora": "01/01 20:44",
+"p": 1798847069,
+"outros": []
+},
 {
 "id": 2306,
 "nota": 7,
