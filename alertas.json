@@ -1,6 +1,23 @@
 {
-"atualizado": "01/01 20:08",
+"atualizado": "01/01 20:12",
 "alertas": [
+{
+"id": 2298,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Sirenes de alerta aéreo são ouvidas em Israel após explosões no Irã (AFP)",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/sirenes-de-alerta-aereo-sao-ouvidas-em-israel-apos-explosoes-no-ira-afp.htm",
+"sub": "Sirenes de alerta aéreo são ouvidas em Israel após explosões no Irã (AFP)",
+"hora": "01/01 20:08",
+"p": 1798844927,
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Sirenes são acionadas em Israel para alerta preventivo, diz exército",
+"l": "https://www.cnnbrasil.com.br/internacional/sirenes-sao-acionadas-em-israel-para-alerta-preventivo-diz-exercito/"
+}
+]
+},
 {
 "id": 2297,
 "nota": 8,
@@ -10,7 +27,18 @@
 "sub": "Os Estados Unidos lançaram uma nova rodada de ataques aéreos contra o Irã.",
 "hora": "01/01 20:04",
 "p": 1798844663,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Forças dos EUA e de Israel lançam ataques militares contra o Irã (imprensa americana)",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/forcas-dos-eua-e-de-israel-lancam-ataques-militares-contra-o-ira-imprensa-americana.htm"
+},
+{
+"f": "CNN Brasil",
+"t": "EUA e Israel lançam novos ataques aéreos contra o Irã, dizem fontes",
+"l": "https://www.cnnbrasil.com.br/internacional/eua-e-israel-lancam-novos-ataques-aereos-contra-o-ira-dizem-fontes/"
+}
+]
 },
 {
 "id": 2296,
