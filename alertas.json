@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 19:13",
+"atualizado": "01/01 19:15",
 "alertas": [
 {
 "id": 2292,
@@ -2038,115 +2038,6 @@
 "f": "UOL",
 "t": "Lula confirma ministro que apoiou Flávio Bolsonaro na eleição",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/lula-confirma-ministro-que-apoiou-flavio-bolsonaro-na-eleicao.ghtm"
-}
-]
-},
-{
-"id": 2189,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "CMN define regras de linha de crédito de até R$ 3 bilhões para empresas aéreas em 2027",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/30/cmn-define-regras-de-linha-de-crdito-de-at-r-3-bilhes-para-empresas-areas-em-2027.ghtml",
-"sub": "O Conselho Monetário Nacional (CMN) aprovou nesta quarta-feira (30) resolução que regulamenta a linha de crédito de até R$ 3 bilhões para empresas aéreas em 2027. Segundo o Ministério da Fazenda, os recursos serão destinados a capital de giro. \"O objetivo é ajudá-las a manter suas operações diante d",
-"hora": "30/12 19:09",
-"p": 1798668586,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Governo define regras para acesso a crédito de até R$ 3 bilhões por aéreas",
-"l": "https://www.metropoles.com/brasil/governo-define-regras-para-acesso-a-credito-de-ate-r-3-bilhoes-por-aereas"
-},
-{
-"f": "CNN Brasil",
-"t": "CMN define regras de crédito de até R$ 3 bi para empresas aéreas em 2027",
-"l": "https://www.cnnbrasil.com.br/infra/cmn-define-regras-de-credito-de-ate-r-3-bi-para-empresas-aereas-em-2027/"
-},
-{
-"f": "O Globo",
-"t": "Governo define regras de socorro às aéreas e vai liberar até R$ 972 milhões por empresa",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/30/governo-define-regras-de-socorro-as-aereas-e-vai-liberar-ate-r-972-milhoes-por-empresa.ghtml"
-},
-{
-"f": "Folha",
-"t": "Linha de crédito do governo para socorrer aéreas prevê até R$ 972 milhões por companhia",
-"l": "https://c-level.folha.uol.com.br/negocios/2026/12/linha-de-credito-do-governo-para-socorrer-aereas-preve-ate-r-972-milhoes-por-companhia.shtml"
-},
-{
-"f": "Estadão",
-"t": "Governo define regras para financiamentos a companhias aéreas; teto será de R$ 972 milhões",
-"l": "https://www.estadao.com.br/economia/governo-define-regras-para-financiamentos-a-companhias-aereas-teto-sera-de-r-972-milhoes/"
-},
-{
-"f": "Poder360",
-"t": "Aéreas terão até R$ 3 bilhões em crédito com risco da União",
-"l": "https://www.poder360.com.br/poder-economia/aereas-terao-ate-r-3-bilhoes-em-credito-com-risco-da-uniao/"
-}
-]
-},
-{
-"id": 2188,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Com Marina Silva fora, Lula anuncia Jorge Viana no Ministério do Meio Ambiente; veja perfil",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/30/com-marina-silva-fora-lula-anuncia-jorge-viana-no-ministerio-do-meio-ambiente-veja-perfil.ghtml",
-"sub": "O ex-governador do Acre Jorge Viana foi anunciado pelo presidente Luiz Inácio Lula da Silva como ministro do Meio Ambiente em seu quarto mandato. A escolha frustou parte de aliados do petista, que esperava a volta da ex-ministra Marina Silva ao cargo. A lista completa de ministros foi divulgada nest",
-"hora": "30/12 19:07",
-"p": 1798668466,
-"outros": [
-{
-"f": "O Globo",
-"t": "Lula anuncia Bruno Moretti no Planejamento, após aprovação de pacote fiscal e êxito em negociação com o Congresso",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/30/lula-anuncia-bruno-moretti-no-planejamento-apos-aprovacao-de-pacote-fiscal-e-exito-em-negociacao-com-o-congresso.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Lula anuncia Paulo Pimenta como próximo ministro da Previdência Social",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/30/lula-anuncia-paulo-pimenta-como-proximo-ministro-da-previdencia-social.ghtml"
-},
-{
-"f": "Folha",
-"t": "Lula confirma escolha de Rafael Fonteles como novo ministro da Educação",
-"l": "https://www1.folha.uol.com.br/educacao/2026/12/lula-confirma-escolha-de-rafael-fonteles-como-novo-ministro-da-educacao.shtml"
-},
-{
-"f": "O Globo",
-"t": "Renan Filho volta ao Ministério dos Transportes e preserva espaço dos Calheiros no governo Lula",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/renan-filho-volta-ao-ministerio-dos-transportes-e-preserva-espaco-dos-calheiros-no-governo-lula.ghtml"
-},
-{
-"f": "G1",
-"t": "Governo anuncia que Bruno Moretti permanece ministro do Planejamento no próximo mandato",
-"l": "https://g1.globo.com/politica/noticia/2026/12/30/governo-anuncia-que-bruno-moretti-permanece-ministro-do-planejamento-no-proximo-mandato.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Ex-ministro das Cidades e de família de caciques do MDB, Jader Filho vai comandar Ministério das Comunicações",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/ex-ministro-das-cidades-e-de-familia-de-caciques-do-mdb-jader-filho-vai-comandar-ministerio-das-comunicacoes.ghtml"
-},
-{
-"f": "Folha",
-"t": "Lula anuncia mais 21 ministros e conclui formação de governo sem Haddad, Marina e outros aliados",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-anuncia-mais-21-ministros-e-conclui-formacao-de-governo-sem-haddad-marina-e-outros-aliados.shtml"
-},
-{
-"f": "Valor",
-"t": "Ambientalista de viés pragmático, Jorge Viana estreia no ministério com capital político que faltou a Marina",
-"l": "https://valor.globo.com/politica/noticia/2026/12/30/ambientalista-de-vis-pragmtico-jorge-viana-estreia-no-ministrio-com-capital-poltico-que-faltou-a-marina.ghtml"
-},
-{
-"f": "UOL",
-"t": "Escolhido ministro no lugar de Marina, Jorge Viana diz que 'não haverá retrocesso'",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/31/jorge-viana-diz-que-nao-havera-retrocesso-na-politica-ambiental-de-marina.ghtm"
-},
-{
-"f": "Valor",
-"t": "Após polêmica, Viana posta foto com Marina e diz que manterá política ambiental",
-"l": "https://valor.globo.com/politica/noticia/2026/12/31/aps-polmica-viana-posta-foto-com-marina-e-diz-que-manter-poltica-ambiental.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Receio de 'boiada' e melhor relação com Congresso: entenda as reações à decisão de Lula de deixar Marina fora do governo",
-"l": "https://oglobo.globo.com/politica/noticia/2027/01/01/receio-de-boiada-e-melhor-relacao-com-congresso-entenda-as-reacoes-a-decisao-de-lula-de-deixar-marina-fora-do-governo.ghtml"
 }
 ]
 },
