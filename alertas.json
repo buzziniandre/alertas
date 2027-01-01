@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 14:02",
+"atualizado": "01/01 14:14",
 "alertas": [
 {
 "id": 2281,
@@ -43,7 +43,13 @@
 "sub": "Presidente também vetou regra que deixaria os novos deputados e senadores de fora das decisões sobre as emendas de bancada de 2027",
 "hora": "01/01 12:55",
 "p": 1798818911,
-"outros": []
+"outros": [
+{
+"f": "Estadão",
+"t": "Lula veta trecho na LDO que permitia a ex-parlamentares manter controle sobre emendas",
+"l": "https://www.estadao.com.br/economia/lula-vetos-dispositivos-ldo/"
+}
+]
 },
 {
 "id": 2277,
@@ -2490,17 +2496,6 @@
 "l": "https://economia.uol.com.br/noticias/reuters/2026/12/30/ons-eleva-previsao-de-crescimento-da-carga-de-energia-no-brasil-em-janeiro-para-85.htm"
 }
 ]
-},
-{
-"id": 2158,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Atual ministro do Turismo vai comandar Embratur no Lula 4",
-"link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/atual-ministro-do-turismo-vai-comandar-embratur-no-lula-4.shtml",
-"sub": "Com as trocas na Esplanada dos Ministérios no Lula 4, o atual ministro do Turismo, Gustavo Feliciano, não ficará sem cargo. Ele foi escolhido para chefiar a Embratur no novo mandato do petista. Leia mais (12/30/2026 - 14h08)",
-"hora": "30/12 14:08",
-"p": 1798650480,
-"outros": []
 }
 ]
 }
