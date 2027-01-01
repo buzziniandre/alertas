@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 19:36",
+"atualizado": "01/01 19:43",
 "alertas": [
+{
+"id": 2294,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Três explosões são ouvidas em Mashhad, a segunda maior cidade do Irã (mídia estatal)",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/tres-explosoes-sao-ouvidas-em-mashhad-a-segunda-maior-cidade-do-ira-midia-estatal.htm",
+"sub": "Três explosões são ouvidas em Mashhad, a segunda maior cidade do Irã (mídia estatal)",
+"hora": "01/01 19:38",
+"p": 1798843112,
+"outros": []
+},
 {
 "id": 2293,
 "nota": 7,
@@ -1864,23 +1875,6 @@
 "hora": "30/12 19:43",
 "p": 1798670580,
 "outros": []
-},
-{
-"id": 2195,
-"nota": 8,
-"fonte": "Veja",
-"titulo": "Lula anuncia Fonteles, Freixo e João Campos como ministros do próximo governo",
-"link": "https://veja.abril.com.br/brasil/lula-anuncia-fonteles-freixo-e-joao-campos-como-ministros-do-proximo-governo/",
-"sub": "Jorge Viana foi escolhido para o Meio Ambiente, o que deixa Marina Silva fora do primeiro escalão de Lula 4",
-"hora": "30/12 19:41",
-"p": 1798670469,
-"outros": [
-{
-"f": "Valor",
-"t": "Após primeira derrota eleitoral, João Campos recomeça em ministério que já foi do pai; leia perfil",
-"l": "https://valor.globo.com/politica/noticia/2026/12/30/apos-primeira-derrota-eleitoral-joao-campos-recomeca-em-ministerio-que-ja-foi-do-pai-leia-perfil.ghtml"
-}
-]
 },
 {
 "id": 2210,
