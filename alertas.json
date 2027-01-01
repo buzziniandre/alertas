@@ -1,6 +1,23 @@
 {
-"atualizado": "01/01 19:54",
+"atualizado": "01/01 20:01",
 "alertas": [
+{
+"id": 2296,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Explosões são relatadas em Teerã",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/explosoes-sao-relatadas-em-teera.htm",
+"sub": "Várias explosões foram ouvidas neste sábado (2) no centro de Teerã, capital do Irã, e as detonações fizeram tremer as janelas dos prédios, verificou um jornalista da AFP.",
+"hora": "01/01 19:55",
+"p": 1798844154,
+"outros": [
+{
+"f": "UOL",
+"t": "Explosões são ouvidas na cidade de Isfahan, no centro do Irã (televisão estatal)",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/explosoes-sao-ouvidas-na-cidade-de-isfahan-no-centro-do-ira-televisao-estatal.htm"
+}
+]
+},
 {
 "id": 2295,
 "nota": 7,
@@ -23,14 +40,24 @@
 "p": 1798843112,
 "outros": [
 {
-"f": "O Globo",
-"t": "Irã relata explosões na segunda maior cidade do país",
-"l": "https://oglobo.globo.com/mundo/noticia/2027/01/01/ira-relata-explosoes-na-segunda-maior-cidade-do-pais.ghtml"
-},
-{
 "f": "UOL",
 "t": "Três explosões são ouvidas em Mashhad, a segunda maior cidade do Irã",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/tres-explosoes-sao-ouvidas-em-mashhad-a-segunda-maior-cidade-do-ira.htm"
+},
+{
+"f": "Metrópoles",
+"t": "Explosões são registradas em cidades do Irã em meio a ameaças dos EUA",
+"l": "https://www.metropoles.com/mundo/ira-explosoes-eua"
+},
+{
+"f": "SBT News",
+"t": "Explosões são ouvidas em Teerã, diz mídia estatal iraniana",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/explosoes-sao-ouvidas-em-teera-diz-midia-estatal-iraniana"
+},
+{
+"f": "O Globo",
+"t": "Irã relata explosões em três cidades do país, incluindo Teerã",
+"l": "https://oglobo.globo.com/mundo/noticia/2027/01/01/ira-relata-explosoes-na-segunda-maior-cidade-do-pais.ghtml"
 }
 ]
 },
@@ -186,7 +213,13 @@
 "sub": "Petrobras reduz em 20,9% o preço do querosene de aviação em janeiro de 2027, com queda de R$ 1,41 por litro na venda às distribuidoras",
 "hora": "01/01 15:03",
 "p": 1798826637,
-"outros": []
+"outros": [
+{
+"f": "Veja",
+"t": "Petrobras reduz preço do querosene de aviação em 20,9% em janeiro",
+"l": "https://veja.abril.com.br/economia/petrobras-reduz-preco-do-querosene-de-aviacao-em-209-em-janeiro/"
+}
+]
 },
 {
 "id": 2281,
@@ -1826,17 +1859,6 @@
 "l": "https://valor.globo.com/financas/noticia/2026/12/31/brb-diz-que-identificou-ocorrncia-de-segurana-restrita-relativa-ao-pix.ghtml"
 }
 ]
-},
-{
-"id": 2199,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Lula deixa Podemos sem ministério e Planalto diz que partido terá \"espaços importantes de gestão\"",
-"link": "https://www.cnnbrasil.com.br/politica/lula-deixa-podemos-sem-ministerio-e-planalto-diz-que-partido-tera-espacos-importantes-de-gestao/",
-"sub": "Lula deixa o Podemos sem ministerios na Esplanada, mas governo promete espacos de gestao.",
-"hora": "30/12 19:59",
-"p": 1798671568,
-"outros": []
 },
 {
 "id": 2210,
