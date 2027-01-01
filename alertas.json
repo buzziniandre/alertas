@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 10:31",
+"atualizado": "01/01 10:45",
 "alertas": [
 {
 "id": 2273,
@@ -52,6 +52,11 @@
 "f": "Folha",
 "t": "'Venceremos todos os obstáculos', diz Raúl Castro na primeira declaração desde ataque dos EUA",
 "l": "https://www1.folha.uol.com.br/mundo/2027/01/venceremos-todos-os-obstaculos-diz-raul-castro-na-primeira-declaracao-desde-ataque-dos-eua.shtml"
+},
+{
+"f": "Metrópoles",
+"t": "“Venceremos todos os obstáculos”, diz Raúl Castro após ataques dos EUA",
+"l": "https://www.metropoles.com/mundo/venceremos-todos-os-obstaculos-diz-raul-castro-apos-ataques-dos-eua"
 }
 ]
 },
@@ -2603,28 +2608,6 @@
 "hora": "30/12 10:47",
 "p": 1798638445,
 "outros": []
-},
-{
-"id": 2140,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Rubio ligou para neto de Raúl Castro após ataque americano a Cuba, diz jornal",
-"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/30/neto-de-raul-castro-recebe-ligacao-dos-eua-apos-ataque-a-cuba.ghtm",
-"sub": "Raulito Castro, neto do ex-presidente cubano Raúl Castro, recebeu uma ligação do secretário de Estado dos EUA, Marco Rubio, após o ataque americano a Havana, segundo o New York Times.",
-"hora": "30/12 10:40",
-"p": 1798638019,
-"outros": [
-{
-"f": "UOL",
-"t": "Marco Rubio ligou para neto de Raúl Castro após ataque dos EUA a Cuba, diz New York Times",
-"l": "https://mais.uol.com.br/v/17435948"
-},
-{
-"f": "Valor",
-"t": "Rubio conversou com neto de Raúl Castro depois dos ataques a Cuba",
-"l": "https://valor.globo.com/mundo/noticia/2026/12/30/rubio-conversou-com-neto-de-ral-castro-depois-dos-ataques-a-cuba.ghtml"
-}
-]
 }
 ]
 }
