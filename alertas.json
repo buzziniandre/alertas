@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 18:18",
+"atualizado": "01/01 18:27",
 "alertas": [
+{
+"id": 2288,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "EUA se preparam para uma possível segunda rodada de ataques em Cuba, segundo WSJ",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2027/01/01/eua-se-preparam-para-uma-possivel-segunda-rodada-de-ataques-em-cuba-segundowsj.htm",
+"sub": "1 Jan (Reuters) - Os ?Estados Unidos estão ?se preparando para uma possível ?segunda ?rodada ?de ?ataques ?em Cuba e renovaram amplas ?exigências aos líderes ?da ?ilha, ?informou o Wall Street Journal nesta sexta-feira, citando autoridades norte-americanas.",
+"hora": "01/01 18:23",
+"p": 1798838585,
+"outros": []
+},
 {
 "id": 2287,
 "nota": 7,
@@ -2352,17 +2363,6 @@
 "l": "https://valor.globo.com/mundo/noticia/2027/01/01/rssia-e-ucrnia-trocam-acusaes-de-violaes-da-trgua-de-ano-novo.ghtml"
 }
 ]
-},
-{
-"id": 2177,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Receita e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027",
-"link": "https://valor.globo.com/legislacao/noticia/2026/12/30/receita-e-comit-gestor-do-ibs-anunciam-implementao-gradual-do-split-payment-a-partir-de-2027.ghtml",
-"sub": "A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) informaram, em nota, que a primeira etapa de implementação do split payment ocorrerá gradualmente, a partir de 2027, com conclusão prevista para 2028. Não foi detalhado em qual mês começam os testes. Matéria exclusiva para",
-"hora": "30/12 18:23",
-"p": 1798665808,
-"outros": []
 },
 {
 "id": 2210,
