@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 00:14",
+"atualizado": "01/01 00:19",
 "alertas": [
 {
 "id": 2266,
@@ -2848,28 +2848,6 @@
 "hora": "30/12 00:53",
 "p": 1798602780,
 "outros": []
-},
-{
-"id": 2121,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Trump diz que atacou Cuba para erradicar o comunismo na região",
-"link": "https://valor.globo.com/mundo/noticia/2026/12/30/trump-diz-que-atacou-cuba-para-erradicar-o-comunismo-na-regio.ghtml",
-"sub": "O presidente dos Estados Unidos, Donald Trump, afirmou ter atacado Cuba para erradicar o comunismo, enquanto enfrentava pressão nesta terça-feira para apresentar provas de que a ilha representava uma ameaça grave o suficiente para justificar o bombardeio americano de Havana na segunda-feira. Ao mesm",
-"hora": "30/12 00:12",
-"p": 1798600353,
-"outros": [
-{
-"f": "UOL",
-"t": "Trump promete \"Cuba livre\" em cúpula de aliados latino-americanos e caribenhos",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/30/trump-promete-cuba-livre-emcupula-de-aliados-latino-americanos-e-caribenhos.htm"
-},
-{
-"f": "Valor",
-"t": "Trump promete ‘Cuba livre’ e ‘expulsão do comunismo’",
-"l": "https://valor.globo.com/mundo/noticia/2026/12/30/trump-promete-cuba-livre-e-expulsao-do-comunismo.ghtml"
-}
-]
 }
 ]
 }
