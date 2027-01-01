@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 20:49",
+"atualizado": "01/01 20:55",
 "alertas": [
 {
 "id": 2311,
@@ -43,7 +43,13 @@
 "sub": "Detonações são ouvidas em Tel Aviv (AFP)",
 "hora": "01/01 20:41",
 "p": 1798846884,
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "Explosões são ouvidas em Tel Aviv, em Israel, após ataques",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/israel-diz-ter-identificado-misseis-lancados-pelo-ira-e-alerta-populacao"
+}
+]
 },
 {
 "id": 2306,
@@ -127,14 +133,14 @@
 "p": 1798845932,
 "outros": [
 {
-"f": "SBT News",
-"t": "Israel diz ter identificado mísseis lançados pelo Irã e alerta população",
-"l": "https://sbtnews.sbt.com.br/noticia/mundo/israel-diz-ter-identificado-misseis-lancados-pelo-ira-e-alerta-populacao"
-},
-{
 "f": "CNN Brasil",
 "t": "Israel detecta mísseis vindos do Irã",
 "l": "https://www.cnnbrasil.com.br/internacional/israel-detecta-misseis-vindos-do-ira/"
+},
+{
+"f": "O Globo",
+"t": "Irã responde ataque com mísseis contra Jerusalém",
+"l": "https://oglobo.globo.com/mundo/noticia/2027/01/01/ira-responde-ataque-com-misseis-contra-jerusalem.ghtml"
 }
 ]
 },
@@ -228,6 +234,11 @@
 "f": "O Globo",
 "t": "EUA e Israel lançam novos ataques aéreos contra o Irã; explosões são ouvidas em três cidades, incluindo Teerã",
 "l": "https://oglobo.globo.com/mundo/noticia/2027/01/01/ira-relata-explosoes-na-segunda-maior-cidade-do-pais.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "EUA e Israel lançam novos ataques aéreos contra o Irã; veja o que sabemos até o momento",
+"l": "https://www.cnnbrasil.com.br/internacional/eua-e-israel-lancam-novos-ataques-aereos-contra-o-ira-dizem-fontes/"
 }
 ]
 },
@@ -245,11 +256,6 @@
 "f": "UOL",
 "t": "Explosões são ouvidas na cidade de Isfahan, no centro do Irã",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/explosoes-sao-ouvidas-na-cidade-de-isfahan-no-centro-do-ira.htm"
-},
-{
-"f": "CNN Brasil",
-"t": "EUA e Israel lançam novos ataques aéreos contra o Irã, dizem fontes",
-"l": "https://www.cnnbrasil.com.br/internacional/eua-e-israel-lancam-novos-ataques-aereos-contra-o-ira-dizem-fontes/"
 },
 {
 "f": "CNN Brasil",
@@ -1939,38 +1945,6 @@
 "hora": "30/12 20:53",
 "p": 1798674816,
 "outros": []
-},
-{
-"id": 2205,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Lula deixa Marina Silva de fora do governo, diz que não conversou com ex-ministra e volta a falar em criar Autoridade Climática",
-"link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-deixa-marina-silva-de-fora-do-governo-diz-que-nao-conversou-com-ex-ministra-e-volta-a-falar-em-criar-autoridade-climatica.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) voltou a falar na criação de uma autoridade climática para enfrentar os desafios relacionados ao aquecimento global e aos eventos extremos que têm afetado o Brasil e quer que a ex-ministra do Meio Ambiente, Marina Silva, represente o Brasil internacionalme",
-"hora": "30/12 20:51",
-"p": 1798674677,
-"outros": [
-{
-"f": "Metrópoles",
-"t": "Só Marina Silva pode dizer se está cansada de ser ministra",
-"l": "https://www.metropoles.com/colunas/matheus-leitao/so-marina-silva-pode-dizer-se-esta-cansada-de-ser-ministra"
-},
-{
-"f": "Folha",
-"t": "Marina rebate Lula após ficar fora do novo governo e nega estar cansada",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/marina-rebate-lula-apos-ficar-fora-do-novo-governo-e-nega-estar-cansada.shtml"
-},
-{
-"f": "UOL",
-"t": "Marina Silva rebate Lula: 'Concordar que estou cansada seria concordar que cansei de viver'",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/marina-silva-rebate-lula-concordar-que-estou-cansada-seria-concordar-que-cansei-de-viver.htm"
-},
-{
-"f": "UOL",
-"t": "Lula recebe saraivada de críticas na internet após escantear Marina e chamá-la de 'cansada'",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/lula-recebe-saraivada-de-criticas-na-internet-apos-escantear-marina-e-chama-la-de-cansada.htm"
-}
-]
 },
 {
 "id": 2210,
