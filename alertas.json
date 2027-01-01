@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 10:45",
+"atualizado": "01/01 10:50",
 "alertas": [
 {
 "id": 2273,
@@ -52,6 +52,11 @@
 "f": "Folha",
 "t": "'Venceremos todos os obstáculos', diz Raúl Castro na primeira declaração desde ataque dos EUA",
 "l": "https://www1.folha.uol.com.br/mundo/2027/01/venceremos-todos-os-obstaculos-diz-raul-castro-na-primeira-declaracao-desde-ataque-dos-eua.shtml"
+},
+{
+"f": "UOL",
+"t": "Raúl Castro pede união em primeira manifestação após ataque dos EUA",
+"l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2027/01/01/raul-castro-pede-uniao-em-primeira-manifestacao-apos-ataque-dos-eua.htm"
 },
 {
 "f": "Metrópoles",
@@ -2597,17 +2602,6 @@
 "l": "https://www.estadao.com.br/politica/fachin-autoriza-antecipacao-do-pagamento-de-r3-bi-em-precatorios-para-sete-estados-nprp/"
 }
 ]
-},
-{
-"id": 2141,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Rui assume Minas e Energia no dia 7 após disputa pelo comando da pasta",
-"link": "https://www.metropoles.com/colunas/milena-teixeira/rui-assume-minas-e-energia-no-dia-7-apos-disputa-pelo-comando-da-pasta",
-"sub": "Após disputa nos bastidores, Alexandre Silveira passará o comando de Minas e Energia ao senador eleito Rui Costa, no dia 7",
-"hora": "30/12 10:47",
-"p": 1798638445,
-"outros": []
 }
 ]
 }
