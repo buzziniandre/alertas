@@ -1,6 +1,28 @@
 {
-"atualizado": "01/01 12:52",
+"atualizado": "01/01 12:54",
 "alertas": [
+{
+"id": 2277,
+"nota": 9,
+"fonte": "Metrópoles",
+"titulo": "Lula sanciona diretrizes do Orçamento de 2027; meta é superávit de R$ 73 bi",
+"link": "https://www.metropoles.com/brasil/lula-sanciona-diretrizes-do-orcamento-de-2027-meta-e-superavit-de-r-73-bi",
+"sub": "Lula sanciona Orçamento de 2027 com meta de superávit de R$ 73 bi, impactando DI e BRL.",
+"hora": "01/01 12:54",
+"p": 1798818870,
+"outros": []
+},
+{
+"id": 2276,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "Fux apresenta proposta de mudança no regimento do STF limitando decisões individuais e fim das duas turmas",
+"link": "https://cbn.globo.com/politica/noticia/2027/01/01/fux-apresenta-proposta-de-mudanca-no-regimento-do-stf-limitando-decisoes-individuais-e-fim-das-duas-turmas.ghtml",
+"sub": "O ministro Luiz Fux, do Supremo Tribunal Federal, apresentou uma proposta de mudanças no Regimento Interno da Corte para limitar as decisões individuais dos ministros e acabar com as duas Turmas do tribunal. O texto também estabelece novas regras para a distribuição de processos e aumenta o número d",
+"hora": "01/01 12:51",
+"p": 1798818666,
+"outros": []
+},
 {
 "id": 2275,
 "nota": 7,
