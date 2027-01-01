@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 12:45",
+"atualizado": "01/01 12:52",
 "alertas": [
 {
 "id": 2275,
@@ -183,9 +183,19 @@
 "l": "https://www.metropoles.com/brasil/fux-propoe-extinguir-turmas-do-stf-e-restringir-decisoes-monocraticas"
 },
 {
+"f": "Estadão",
+"t": "Fux propõe acabar com turmas do STF e limitar decisões individuais",
+"l": "https://www.estadao.com.br/politica/fux-propoe-acabar-com-turmas-do-stf-e-limitar-decisoes-individuais/"
+},
+{
 "f": "Valor",
 "t": "Fux propõe acabar com Turmas no STF e submeter todas decisões ao plenário",
 "l": "https://valor.globo.com/politica/noticia/2027/01/01/fux-prope-acabar-com-turmas-no-stf-e-submeter-todas-decises-ao-plenrio.ghtml"
+},
+{
+"f": "Poder360",
+"t": "Fux propõe limitar decisões individuais no STF e extinguir Turmas",
+"l": "https://www.poder360.com.br/poder-justica/fux-propoe-limitar-decisoes-individuais-no-stf-e-extinguir-turmas/"
 }
 ]
 },
@@ -2497,23 +2507,6 @@
 "hora": "30/12 12:51",
 "p": 1798645877,
 "outros": []
-},
-{
-"id": 2149,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Putin liberta 1.000 prisioneiros e fará nova troca com Ucrânia, diz Trump",
-"link": "https://www.metropoles.com/mundo/putin-liberta-1-000-prisioneiros-e-fara-nova-troca-com-ucrania-diz-trump",
-"sub": "Presidente dos EUA afirmou que operação envolvendo outros 1.404 combatentes ocorrerá nesta quinta-feira (31/12), antes do Ano-Novo",
-"hora": "30/12 12:48",
-"p": 1798645724,
-"outros": [
-{
-"f": "UOL",
-"t": "Trump e Putin conversaram sobre troca de prisioneiros e ataque a Cuba, diz Kremlin",
-"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/30/trump-diz-que-falou-com-putin-sobre-troca-de-prisioneiros-e-ucrania.ghtm"
-}
-]
 },
 {
 "id": 2151,
