@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 16:36",
+"atualizado": "01/01 16:38",
 "alertas": [
 {
 "id": 2285,
@@ -2374,38 +2374,6 @@
 "f": "Valor",
 "t": "Assaí diz que aceitou ser fiador do GPA para evitar anos de incerteza jurídica",
 "l": "https://valor.globo.com/empresas/noticia/2026/12/30/assa-diz-que-aceitou-ser-fiador-do-gpa-para-evitar-anos-de-incerteza-jurdica.ghtml"
-}
-]
-},
-{
-"id": 2169,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "FED indica nova alta dos juros nos EUA e alega falta de combate à inflação",
-"link": "https://www.metropoles.com/mundo/fed-indica-nova-alta-dos-juros-nos-eua-e-alega-falta-de-combate-a-inflacao",
-"sub": "Na última reunião do colegiado, neste mês, membros do FED chegaram a cogitar um aumento dos juros nos EUA de 0,5 ponto percentual",
-"hora": "30/12 16:35",
-"p": 1798659320,
-"outros": [
-{
-"f": "UOL",
-"t": "Maioria dos membros do Fed considerou necessária a continuidade da alta de juros em 2027",
-"l": "https://economia.uol.com.br/noticias/reuters/2026/12/30/maioria-dos-membros-do-fed-considerou-necessaria-a-continuidade-da-alta-de-juros-em-2027.htm"
-},
-{
-"f": "Valor",
-"t": "Ata do Fed sinaliza necessidade de novas altas de juros diante de inflação persistente",
-"l": "https://valor.globo.com/financas/noticia/2026/12/30/ata-do-fed-sinaliza-necessidade-de-novas-altas-de-juros-diante-de-inflacao-persistente.ghtml"
-},
-{
-"f": "Folha",
-"t": "Maioria dos membros do Fed considera necessária a continuidade da alta de juros nos EUA em 2027",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/maioria-dos-membros-do-fed-considera-necessaria-a-continuidade-da-alta-de-juros-nos-eua-em-2027.shtml"
-},
-{
-"f": "Poder360",
-"t": "Federal Reserve estima novas altas de juros nos EUA em 2027",
-"l": "https://www.poder360.com.br/poder-internacional/federal-reserve-estima-novas-altas-de-juros-nos-eua-em-2027/"
 }
 ]
 }
