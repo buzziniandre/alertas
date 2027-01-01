@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 23:01",
+"atualizado": "31/12 23:04",
 "alertas": [
 {
 "id": 2266,
@@ -2871,53 +2871,6 @@
 "hora": "30/12 00:00",
 "p": 1798599600,
 "outros": []
-},
-{
-"id": 2119,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Trump diz que Rubio está tendo “conversas excelentes” com Cuba",
-"link": "https://sbtnews.sbt.com.br/noticia/mundo/trump-diz-que-rubio-esta-tendo-conversas-excelentes-com-cuba",
-"sub": "Presidente dos EUA afirmou que secretário de Estado foi encarregado de apresentar exigências a Havana e disse esperar uma Cuba livre em breve",
-"hora": "29/12 23:00",
-"p": 1798596039,
-"outros": [
-{
-"f": "Poder360",
-"t": "“Paciência dos EUA com a ditadura cubana não é ilimitada”, diz Trump",
-"l": "https://www.poder360.com.br/poder-internacional/paciencia-dos-eua-com-a-ditadura-cubana-nao-e-ilimitada-diz-trump/"
-},
-{
-"f": "CNN Brasil",
-"t": "Trump diz que Rubio mantém \"conversas muito boas\" com autoridades de Cuba",
-"l": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-rubio-mantem-conversas-muito-boas-com-autoridades-de-cuba/"
-},
-{
-"f": "UOL",
-"t": "Trump diz que EUA estão negociando com lideranças cubanas",
-"l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/30/trump-diz-que-eua-estao-negociando-com-liderancas-cubanas.htm"
-},
-{
-"f": "UOL",
-"t": "Trump diz que EUA mantém \"conversas extremamente boas\" com Cuba",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/trump-diz-que-eua-mantem-conversas-extremamente-boas-com-cuba.htm"
-},
-{
-"f": "Veja",
-"t": "Trump fala em ‘conversas extremamente boas’ com Cuba, que mantém silêncio sobre diálogo",
-"l": "https://veja.abril.com.br/mundo/trump-fala-em-conversas-extremamente-boas-com-cuba-que-mantem-silencio-sobre-dialogo/"
-},
-{
-"f": "Metrópoles",
-"t": "Trump diz que Rubio mantém \"conversas produtivas\" com autoridades de Cuba",
-"l": "https://www.metropoles.com/mundo/trump-diz-que-rubio-mantem-conversas-produtivas-com-autoridades-de-cuba"
-},
-{
-"f": "UOL",
-"t": "Trump diz que EUA mantêm 'conversas extremamente boas' com Cuba após ataque a Havana; vídeo",
-"l": "https://mais.uol.com.br/v/17435905"
-}
-]
 }
 ]
 }
