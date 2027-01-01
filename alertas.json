@@ -1,5 +1,5 @@
 {
-"atualizado": "31/12 23:04",
+"atualizado": "01/01 00:14",
 "alertas": [
 {
 "id": 2266,
@@ -190,6 +190,11 @@
 "f": "UOL",
 "t": "Salário mínimo sobe para R$ 1.743 em janeiro",
 "l": "https://tnonline.uol.com.br/noticias/cotidiano/salario-minimo-sobe-para-r-1743-em-janeiro-1186547"
+},
+{
+"f": "G1",
+"t": "Salário mínimo de R$ 1.743 passa a valer: o que muda no INSS, PIS/Pasep e outros benefícios",
+"l": "https://g1.globo.com/economia/noticia/2027/01/01/salario-minimo-o-que-muda.ghtml"
 }
 ]
 },
@@ -784,6 +789,11 @@
 "f": "Veja",
 "t": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
 "l": "https://veja.abril.com.br/economia/dividas-do-mei-serao-perdoadas-automaticamente-a-partir-desta-sexta/"
+},
+{
+"f": "G1",
+"t": "MEI 2027: entenda perdão de dívidas, aumento do teto, concessão de R$ 5 mil, tributos e contribuição maior",
+"l": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/mei-2027-dividas-teto-pix-contribuicao.ghtml"
 }
 ]
 },
@@ -2860,17 +2870,6 @@
 "l": "https://valor.globo.com/mundo/noticia/2026/12/30/trump-promete-cuba-livre-e-expulsao-do-comunismo.ghtml"
 }
 ]
-},
-{
-"id": 2120,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Lula faz nova live e deve anunciar mais ministros de seu governo",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/30/lula-faz-nova-live-e-deve-anunciar-mais-ministros-de-seu-governo.ghtml",
-"sub": "O presidente Luiz Inácio Lula da Silva (PT) realiza live na noite desta quarta-feira e deve anunciar mais nomes de ministros que integrarão a Esplanada em seu quarto mandato. A expectativa de aliados do petista é que ele oficialize parte dos 21 ministérios cujos nomes já estão definidos, mas ainda n",
-"hora": "30/12 00:00",
-"p": 1798599600,
-"outros": []
 }
 ]
 }
