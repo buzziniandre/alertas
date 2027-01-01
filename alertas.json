@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 18:59",
+"atualizado": "01/01 19:06",
 "alertas": [
 {
 "id": 2292,
@@ -75,6 +75,11 @@
 "f": "CNN Brasil",
 "t": "Cuba diz que drones fabricados em instalação militar bombardeada pelos EUA se destinavam à defesa",
 "l": "https://www.cnnbrasil.com.br/internacional/cuba-diz-que-drones-fabricados-em-instalacao-militar-bombardeada-pelos-eua-se-destinavam-a-defesa/"
+},
+{
+"f": "Veja",
+"t": "Cuba confirma fabricação de drones ‘defensivos’, mas nega ameaça aos Estados Unidos",
+"l": "https://veja.abril.com.br/mundo/cuba-confirma-fabricacao-de-drones-defensivos-mas-nega-ameaca-aos-estados-unidos/"
 }
 ]
 },
@@ -1694,6 +1699,11 @@
 "f": "Folha",
 "t": "BRB segue com Pix fora do ar pelo 3º dia seguido após ocorrência de segurança",
 "l": "https://c-level.folha.uol.com.br/financas/2027/01/brb-segue-com-pix-fora-do-ar-pelo-3o-dia-seguido-apos-ocorrencia-de-seguranca.shtml"
+},
+{
+"f": "Valor",
+"t": "BRB segue com Pix fora do ar pelo 3º dia seguido após ocorrência de segurança",
+"l": "https://valor.globo.com/financas/noticia/2027/01/01/brb-segue-com-pix-fora-do-ar-pelo-3-dia-seguido-aps-ocorrncia-de-segurana.ghtml"
 }
 ]
 },
@@ -2175,23 +2185,6 @@
 "f": "CNN Brasil",
 "t": "CMN reduz juros para financiamento da faixa 3 do Minha Casa, Minha Vida",
 "l": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/cmn-reduz-juros-para-financiamento-da-faixa-3-do-minha-casa-minha-vida/"
-}
-]
-},
-{
-"id": 2183,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Lula anuncia novos ministros em live com André Janones",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/lula-anuncia-novos-ministros-em-live-com-andre-janones",
-"sub": "Presidente fechou a composição do primeiro escalão de seu quarto mandato; ministros serão empossados no dia 5 de janeiro, no Palácio do Planalto",
-"hora": "30/12 19:03",
-"p": 1798668210,
-"outros": [
-{
-"f": "UOL",
-"t": "Lula confirma Rafael Fonteles na Educação e outros 20 ministros; veja lista",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/lula-anuncia-novos-ministros-live-exercito-janones.ghtm"
 }
 ]
 },
