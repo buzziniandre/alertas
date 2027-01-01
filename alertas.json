@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 20:30",
+"atualizado": "01/01 20:33",
 "alertas": [
+{
+"id": 2305,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Israel suspende voos comerciais e impõe restrições em todo o país após ataques contra o Irã",
+"link": "https://www.cnnbrasil.com.br/internacional/israel-suspende-voos-comerciais-e-impoe-restricoes-em-todo-o-pais-apos-ataques-contra-o-ira/",
+"sub": "Israel suspende voos comerciais e impõe restrições após ataques contra o Irã, elevando prêmio de risco.",
+"hora": "01/01 20:33",
+"p": 1798846385,
+"outros": []
+},
 {
 "id": 2302,
 "nota": 8,
@@ -39,6 +50,11 @@
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/trump-diz-que-eua-atacou-ira-com-misseis-e-drones.htm"
 },
 {
+"f": "CBN",
+"t": "Trump confirma ofensiva militar dos EUA contra o Irã em conjunto com Israel",
+"l": "https://cbn.globo.com/mundo/noticia/2027/01/01/trump-confirma-ofensiva-militar-dos-eua-contra-o-ira-em-conjunto-com-israel.ghtml"
+},
+{
 "f": "Metrópoles",
 "t": "Trump confirma ataque dos EUA contra o Irã: \"Proporções raramente vistas\"",
 "l": "https://www.metropoles.com/mundo/trump-confirma-ataque-dos-eua-contra-o-ira-proporcoes-raramente-vistas"
@@ -54,7 +70,18 @@
 "sub": "Exército israelense anuncia lançamento de mísseis do Irã contra Israel",
 "hora": "01/01 20:25",
 "p": 1798845932,
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "Israel diz ter identificado mísseis lançados pelo Irã e alerta população",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/israel-diz-ter-identificado-misseis-lancados-pelo-ira-e-alerta-populacao"
+},
+{
+"f": "CNN Brasil",
+"t": "Israel detecta mísseis vindos do Irã",
+"l": "https://www.cnnbrasil.com.br/internacional/israel-detecta-misseis-vindos-do-ira/"
+}
+]
 },
 {
 "id": 2300,
