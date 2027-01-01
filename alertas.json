@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 18:55",
+"atualizado": "01/01 18:57",
 "alertas": [
 {
 "id": 2291,
@@ -2285,33 +2285,6 @@
 "f": "G1",
 "t": "Lula anuncia João Campos, Rafael Fonteles, Jorge Viana, Freixo e futuros ministros; veja lista",
 "l": "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-joao-campos-rafael-fonteles-jorge-viana-freixo-e-mais-16-futuros-ministros-veja-lista.ghtml"
-}
-]
-},
-{
-"id": 2182,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Brasil refuta tarifas sobre aviões e açúcar e cobra negociações do governo Trump",
-"link": "https://valor.globo.com/brasil/noticia/2026/12/30/brasil-refuta-tarifas-sobre-avioes-e-acucar-e-cobra-negociacoes-do-governo-trump.ghtml",
-"sub": "AP - Alex Brandon O Brasil refutou os argumentos apresentados pelos Estados Unidos em novembro para impor novas tarifas ao país. Além disso, o governo de Luiz Inácio Lula da Silva (PT) cobrou da administração Donald Trump o prosseguimento das negociações iniciadas em julho e alertou que aumentos tar",
-"hora": "30/12 18:48",
-"p": 1798667294,
-"outros": [
-{
-"f": "SBT News",
-"t": "Lula terá apenas 10 mulheres entre os 41 ministros",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-fecha-ministerios-com-apenas-10-mulheres-entre-41-nomes"
-},
-{
-"f": "SBT News",
-"t": "Lula se irrita com divulgação antecipada de nomes para ministérios",
-"l": "https://sbtnews.sbt.com.br/noticia/politica/lula-se-irrita-com-divulgacao-antecipada-de-nomes-para-ministerios"
-},
-{
-"f": "UOL",
-"t": "João Campos, Gleisi e mais: derrotados nas eleições assumem ministérios",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/joao-campos-gleisi-e-mais-derrotados-nas-eleicoes-assumem-ministerios.ghtm"
 }
 ]
 },
