@@ -1,6 +1,28 @@
 {
-"atualizado": "01/01 20:26",
+"atualizado": "01/01 20:28",
 "alertas": [
+{
+"id": 2302,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Fontes dizem que as forças israelenses estão visando altos líderes iranianos",
+"link": "https://www.cnnbrasil.com.br/internacional/fontes-dizem-que-as-forcas-israelenses-estao-visando-altos-lideres-iranianos/",
+"sub": "Forças israelenses miram lideranças iranianas em escalada do conflito militar no Oriente Médio.",
+"hora": "01/01 20:28",
+"p": 1798846113,
+"outros": []
+},
+{
+"id": 2301,
+"nota": 8,
+"fonte": "SBT News",
+"titulo": "Trump confirma ataque dos Estados Unidos contra o Irã",
+"link": "https://sbtnews.sbt.com.br/noticia/mundo/trump-confirma-ataque-dos-estados-unidos-contra-o-ira",
+"sub": "Presidente americano anunciou ofensiva militar após relatos de explosões em Teerã e ameaçou destruir a infraestrutura energética iraniana em caso de retaliação",
+"hora": "01/01 20:25",
+"p": 1798845952,
+"outros": []
+},
 {
 "id": 2300,
 "nota": 7,
@@ -69,6 +91,11 @@
 "f": "SBT News",
 "t": "EUA e Israel lançam novos ataques contra o Irã",
 "l": "https://sbtnews.sbt.com.br/noticia/mundo/explosoes-sao-ouvidas-em-teera-diz-midia-estatal-iraniana"
+},
+{
+"f": "O Globo",
+"t": "EUA e Israel lançam novos ataques aéreos contra o Irã; explosões são ouvidas em três cidades, incluindo Teerã",
+"l": "https://oglobo.globo.com/mundo/noticia/2027/01/01/ira-relata-explosoes-na-segunda-maior-cidade-do-pais.ghtml"
 }
 ]
 },
@@ -141,11 +168,6 @@
 "f": "UOL",
 "t": "Três explosões são ouvidas em Mashhad, a segunda maior cidade do Irã",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/tres-explosoes-sao-ouvidas-em-mashhad-a-segunda-maior-cidade-do-ira.htm"
-},
-{
-"f": "O Globo",
-"t": "Irã relata explosões em três cidades do país, incluindo Teerã",
-"l": "https://oglobo.globo.com/mundo/noticia/2027/01/01/ira-relata-explosoes-na-segunda-maior-cidade-do-pais.ghtml"
 }
 ]
 },
