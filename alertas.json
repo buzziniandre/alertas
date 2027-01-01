@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 08:29",
+"atualizado": "01/01 08:42",
 "alertas": [
 {
 "id": 2271,
@@ -2748,58 +2748,6 @@
 "f": "Metrópoles",
 "t": "Recorde: estatais federais têm déficit de R$ 11,8 bilhões até novembro",
 "l": "https://www.metropoles.com/brasil/recorde-estatais-federais-tem-deficit-de-r-118-bilhoes-ate-novembro"
-}
-]
-},
-{
-"id": 2131,
-"nota": 8,
-"fonte": "G1",
-"titulo": "Contas públicas têm déficit de R$ 12,4 bilhões em novembro; dívida sobe para 83,6% do PIB, maior nível em quase seis anos",
-"link": "https://g1.globo.com/economia/noticia/2026/12/30/contas-publicas-tem-deficit-de-r-124-bilhoes-em-novembro-divida-sobe-para-836percent-do-pib-maior-nivel-em-quase-seis-anos.ghtml",
-"sub": "As contas do setor público consolidado apresentaram um déficit primário de R$ 12,4 bilhões em novembro, informou o Banco Central (BC) nesta quarta-feira (30). 🔎 O déficit primário ocorre quando as receitas com tributos e impostos ficam abaixo das despesas do governo. Se o contrário acontece, o resul",
-"hora": "30/12 08:37",
-"p": 1798630676,
-"outros": [
-{
-"f": "O Globo",
-"t": "Dívida bruta do país sobe para 83,6% em novembro, maior patamar desde março de 2021",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/30/divida-bruta-do-pais-sobe-para-836percent-em-novembro-maior-patamar-desde-marco-de-2021.ghtml"
-},
-{
-"f": "UOL",
-"t": "Setor público tem déficit primário de R$ 12,4 bilhões em novembro, diz BC",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/30/setor-publico-temdeficit-primario-de-r-124-bilhoes-em-novembro-diz-bc.ghtm"
-},
-{
-"f": "Valor",
-"t": "Setor público consolidado registra déficit primário de R$ 12,407 bi em novembro",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/30/setor-publico-consolidado-registra-deficit-primario-de-r-12407-bi-em-novembro.ghtml"
-},
-{
-"f": "UOL",
-"t": "Dívida bruta do Brasil chega a 83,6% do PIB, maior nível desde a pandemia",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/30/divida-bruta-do-brasil-vai-a-836-do-pib-em-novembro-diz-bc.ghtm"
-},
-{
-"f": "UOL",
-"t": "Dívida bruta brasileira sobe a 83,6% do PIB em novembro, maior nível desde março de 2021",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/30/divida-bruta-brasileira-sobe-a-836-do-pib-em-novembro-maior-nivel-desde-marco-de-2021.htm"
-},
-{
-"f": "Veja",
-"t": "Dívida bruta do governo sobe para 83,6% do PIB, mesmo com recuo do déficit primário",
-"l": "https://veja.abril.com.br/economia/divida-bruta-do-governo-sobe-para-836-do-pib-mesmo-com-recuo-do-deficit-primario/"
-},
-{
-"f": "CNN Brasil",
-"t": "Dívida bruta brasileira atinge 83,6% do PIB em novembro, segundo BC",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/divida-bruta-brasileira-atinge-836-do-pib-em-novembro-segundo-bc/"
-},
-{
-"f": "Metrópoles",
-"t": "Contas públicas têm déficit de R$ 12,4 bilhões em novembro",
-"l": "https://www.metropoles.com/brasil/contas-publicas-tem-deficit-de-r-124-bilhoes-em-novembro"
 }
 ]
 }
