@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 13:15",
+"atualizado": "01/01 13:19",
 "alertas": [
 {
 "id": 2279,
@@ -7,9 +7,9 @@
 "fonte": "Metrópoles",
 "titulo": "Lula veta proteção contra cortes em verbas de universidades federais",
 "link": "https://www.metropoles.com/brasil/lula-veta-protecao-contra-cortes-em-verbas-de-universidades-federais",
-"sub": "Lula veta proteção contra cortes em verbas de universidades federais, gerando impacto fiscal.",
-"hora": "01/01 13:15",
-"p": 1798820103,
+"sub": "Decisão também atinge institutos federais e permite que o governo congele parte das verbas para cumprir a meta fiscal de 2027",
+"hora": "01/01 13:13",
+"p": 1798820015,
 "outros": []
 },
 {
@@ -107,6 +107,11 @@
 "f": "SBT News",
 "t": "Petrobras anuncia redução de 20,9% no preço do querosene de aviação",
 "l": "https://sbtnews.sbt.com.br/noticia/economia/petrobras-anuncia-reducao-de-20-9-no-preco-do-querosene-de-aviacao"
+},
+{
+"f": "O Globo",
+"t": "A partir de hoje, preço médio do Querosene de Aviação às distribuidoras terá redução de 20,9%",
+"l": "https://oglobo.globo.com/economia/noticia/2027/01/01/a-partir-de-hoje-preco-medio-do-querosene-de-aviacao-as-distribuidoras-tera-reducao-de-209percent.ghtml"
 }
 ]
 },
@@ -2522,17 +2527,6 @@
 "sub": "A indicação do advogado Marco Aurélio de Carvalho para o Ministério da Justiça tem enfrentado resistência até mesmo entre ministros do Supremo Tribunal Federal (STF) que estão em lados opostos dentro da corte. Integrantes de diferentes alas do tribunal têm demonstrado ressalvas ao nome do advogado n",
 "hora": "30/12 13:29",
 "p": 1798648141,
-"outros": []
-},
-{
-"id": 2153,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Anunciado para compor Fazenda, Bráulio Borges desiste de cargo; e futuro secretário assina artigo com crítica à gestão Dilma",
-"link": "https://g1.globo.com/economia/noticia/2026/12/30/anunciado-para-a-equipe-da-fazenda-braulio-borges-desiste-do-cargo-samuel-pessoa-critica-gestao-de-dilma-na-economia-em-artigo.ghtml",
-"sub": "Manchete atualizada (antes: “Anunciado para a equipe da Fazenda, Bráulio Borges desiste do cargo; Samuel Pessôa critica gestão de Dilma na economia em artigo”). O economista Bráulio Borges, do FGV Ibre, que chegou a ser anunciado na semana passada como subsecretário de Política Econômica (SPE) no qu",
-"hora": "30/12 13:18",
-"p": 1798647497,
 "outros": []
 }
 ]
