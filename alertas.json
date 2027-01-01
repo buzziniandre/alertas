@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 17:37",
+"atualizado": "01/01 17:53",
 "alertas": [
 {
 "id": 2286,
@@ -134,6 +134,11 @@
 "f": "UOL",
 "t": "Lula veta proteção contra bloqueio de verbas em universidades e institutos federais",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2027/01/01/lula-veta-protecao-contra-bloqueio-de-verbas-em-universidades-e-institutos-federais.htm"
+},
+{
+"f": "Metrópoles",
+"t": "Duda Salabert critica veto de Lula sobre verbas de universidades federais",
+"l": "https://www.metropoles.com/minas-gerais/duda-salabert-critica-veto-de-lula-sobre-verbas-de-universidades-federais"
 }
 ]
 },
@@ -2341,17 +2346,6 @@
 "sub": "Bastidores sobre a escolha do novo comandante do Exército na montagem da Esplanada",
 "hora": "30/12 18:07",
 "p": 1798664864,
-"outros": []
-},
-{
-"id": 2174,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Ao vivo: Lula realiza live com Janones",
-"link": "https://www.poder360.com.br/poder-governo/ao-vivo-lula-realiza-live-com-janones/",
-"sub": "Presidente deve anunciar novos integrantes da Esplanada dos Ministérios para 2027",
-"hora": "30/12 17:50",
-"p": 1798663847,
 "outros": []
 },
 {
