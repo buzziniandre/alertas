@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 14:39",
+"atualizado": "01/01 14:41",
 "alertas": [
 {
 "id": 2281,
@@ -2424,44 +2424,6 @@
 "l": "https://tnonline.uol.com.br/noticias/cotidiano/divida-publica-federal-sobe-182-em-novembro-e-vai-a-r-967-tri-1186170"
 }
 ]
-},
-{
-"id": 2163,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "Grupo Pão de Açúcar fecha acordo de R$ 10,2 bi e terá desconto de 61% em dívida com a União",
-"link": "https://www.cnnbrasil.com.br/economia/money/negocios/grupo-pao-de-acucar-fecha-acordo-de-r-102-bi-e-tera-desconto-de-61-em-divida-com-a-uniao/",
-"sub": "Grupo Pão de Açúcar fecha acordo fiscal bilionário com a União gerando impacto na arrecadação",
-"hora": "30/12 14:40",
-"p": 1798652457,
-"outros": [
-{
-"f": "UOL",
-"t": "Dono do Pão de Açúcar obtém desconto de R$ 7,8 bi em dívidas com a União",
-"l": "https://economia.uol.com.br/noticias/reuters/2026/12/30/gpa-faz-acordo-que-garante-desconto-de-76-em-dividas-federais-de-r103-bi.htm"
-},
-{
-"f": "Valor",
-"t": "BASTIDORES: GPA dá em garantia recebíveis de 40 lojas em acordo; rede antecipou divulgação da transação",
-"l": "https://valor.globo.com/empresas/noticia/2026/12/30/bastidores-gpa-d-em-garantia-recebveis-de-40-lojas-em-acordo-rede-antecipou-divulgao-da-transao.ghtml"
-},
-{
-"f": "G1",
-"t": "Grupo Pão de Açúcar fecha acordo com a União e reduz dívida de R$ 10,3 bilhões para R$ 2,47 bilhões",
-"l": "https://g1.globo.com/economia/noticia/2026/12/30/gpa-acordo-uniao.ghtml"
-}
-]
-},
-{
-"id": 2162,
-"nota": 8,
-"fonte": "UOL",
-"titulo": "Lula participará da posse de Trabuco em aceno à equipe econômica",
-"link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/30/lula-participara-da-posse-de-trabuco-em-aceno-a-equipe-economica.htm",
-"sub": "Em um gesto à sua equipe econômica, o presidente Lula vai participar da cerimônia de transmissão de cargo do futuro ministro da Fazenda, Luiz Carlos Trabuco. A cerimônia está marcada para quinta-feira (7) da próxima semana, às 9h30, no Palácio do Planalto.",
-"hora": "30/12 14:37",
-"p": 1798652268,
-"outros": []
 }
 ]
 }
