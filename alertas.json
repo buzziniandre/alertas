@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 18:50",
+"atualizado": "01/01 18:55",
 "alertas": [
+{
+"id": 2291,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "EUA preparam nova rodada de ataques a Cuba, diz jornal",
+"link": "https://sbtnews.sbt.com.br/noticia/mundo/eua-preparam-nova-rodada-de-ataques-a-cuba-diz-jornal",
+"sub": "Pentágono posiciona equipamentos militares ofensivos, mas Trump ainda não decidiu se autorizará uma nova operação, segundo o Wall Street Journal",
+"hora": "01/01 18:53",
+"p": 1798840436,
+"outros": []
+},
 {
 "id": 2289,
 "nota": 7,
@@ -10,6 +21,17 @@
 "sub": "Os Estados Unidos se preparam para uma possível segunda rodada de ataques contra Cuba e renovaram amplas exigências aos líderes da ilha. A informação foi revelada hoje pelo jornal americano \"The Wall Street Journal\", que citou autoridades norte-americanas.",
 "hora": "01/01 18:47",
 "p": 1798840027,
+"outros": []
+},
+{
+"id": 2290,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Luiz Fux propõe fim das Turmas do STF e limite a decisões individuais",
+"link": "https://mais.uol.com.br/v/17436198",
+"sub": "ministro Luiz Fux propôs na quinta-feira (31) extinguir as Turmas do STF (Supremo Tribunal Federal), ampliar os julgamentos em plenário e limitar decisões individuais.O UOL News vai ao ar de segunda...",
+"hora": "01/01 18:46",
+"p": 1798839997,
 "outros": []
 },
 {
@@ -2265,17 +2287,6 @@
 "l": "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-joao-campos-rafael-fonteles-jorge-viana-freixo-e-mais-16-futuros-ministros-veja-lista.ghtml"
 }
 ]
-},
-{
-"id": 2181,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Embraer diz que tarifa de 10% pode afetar passageiros dos Estados Unidos",
-"link": "https://www.metropoles.com/mundo/embraer-diz-que-tarifa-de-10-pode-afetar-passageiros-dos-estados-unidos",
-"sub": "Embraer enviou manifestação ao órgão representante comercial dos EUA, que avalia aplicação de tarifa de 10% sobre aeronaves do Brasil",
-"hora": "30/12 18:51",
-"p": 1798667516,
-"outros": []
 },
 {
 "id": 2182,
