@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 09:37",
+"atualizado": "01/01 09:41",
 "alertas": [
 {
 "id": 2272,
@@ -2718,33 +2718,6 @@
 "hora": "30/12 09:43",
 "p": 1798634624,
 "outros": []
-},
-{
-"id": 2133,
-"nota": 7,
-"fonte": "Metrópoles",
-"titulo": "Lula vai convidar general Francisco Montenegro para comandar Exército",
-"link": "https://www.metropoles.com/brasil/lula-vai-convidar-general-francisco-montenegro-para-comandar-exercito",
-"sub": "Atual chefe do Estado-Maior do Exército substituirá Tomás Paiva, escolhido para comandar o GSI a partir de 2027",
-"hora": "30/12 09:38",
-"p": 1798634311,
-"outros": [
-{
-"f": "Folha",
-"t": "Lula escolhe número 2 do Exército para comandar a Força",
-"l": "https://www1.folha.uol.com.br/poder/2026/12/lula-escolhe-numero-2-do-exercito-para-comandar-a-forca.shtml"
-},
-{
-"f": "Valor",
-"t": "Lula escolhe chefe do Estado-Maior, Francisco Montenegro Jr, para assumir comando do Exército",
-"l": "https://valor.globo.com/politica/noticia/2026/12/30/lula-escolhe-chefe-do-estado-maior-francisco-montenegro-jr-para-assumir-comando-do-exrcito.ghtml"
-},
-{
-"f": "Estadão",
-"t": "Redução das verbas do Sistema S vai afetar em cheio formação do capital humano do Brasil",
-"l": "https://www.estadao.com.br/economia/jose-pastore/reducao-das-verbas-do-sistema-s-vai-afetar-em-cheio-a-formacao-do-capital-humano-do-brasil/"
-}
-]
 }
 ]
 }
