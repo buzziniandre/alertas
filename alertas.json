@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 20:28",
+"atualizado": "01/01 20:30",
 "alertas": [
 {
 "id": 2302,
@@ -13,6 +13,17 @@
 "outros": []
 },
 {
+"id": 2304,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Ataques conjuntos de EUA e Israel contra o Irã foram retomados, diz funcionário de Washington",
+"link": "https://valor.globo.com/mundo/noticia/2027/01/01/ataques-conjuntos-de-eua-e-israel-contra-o-ir-foram-retomados-diz-funcionrio-de-washington.ghtml",
+"sub": "Os ataques conjuntos dos EUA e de Israel foram retomados no Irã, segundo informou, sob anonimato, um funcionário graduado americano nesta sexta-feira. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+"hora": "01/01 20:28",
+"p": 1798846099,
+"outros": []
+},
+{
 "id": 2301,
 "nota": 8,
 "fonte": "SBT News",
@@ -21,6 +32,28 @@
 "sub": "Presidente americano anunciou ofensiva militar após relatos de explosões em Teerã e ameaçou destruir a infraestrutura energética iraniana em caso de retaliação",
 "hora": "01/01 20:25",
 "p": 1798845952,
+"outros": [
+{
+"f": "UOL",
+"t": "Trump diz que EUA atacou Irã com mísseis e drones",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/trump-diz-que-eua-atacou-ira-com-misseis-e-drones.htm"
+},
+{
+"f": "Metrópoles",
+"t": "Trump confirma ataque dos EUA contra o Irã: \"Proporções raramente vistas\"",
+"l": "https://www.metropoles.com/mundo/trump-confirma-ataque-dos-eua-contra-o-ira-proporcoes-raramente-vistas"
+}
+]
+},
+{
+"id": 2303,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Exército israelense anuncia lançamento de mísseis do Irã contra Israel",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/exercito-israelense-anuncia-lancamento-de-misseis-do-ira-contra-israel.htm",
+"sub": "Exército israelense anuncia lançamento de mísseis do Irã contra Israel",
+"hora": "01/01 20:25",
+"p": 1798845932,
 "outros": []
 },
 {
@@ -1849,48 +1882,6 @@
 "f": "UOL",
 "t": "Quero discutir a questão da autoridade climática com Marina Silva depois da posse, diz Lula",
 "l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/quero-discutir-a-questao-da-autoridade-climatica-com-marina-silva-depois-da-posse-diz-lula.htm"
-}
-]
-},
-{
-"id": 2202,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "BRB sofre ataque hacker e suspende transações via Pix",
-"link": "https://www.poder360.com.br/poder-economia/brb-sofre-ataque-hacker-e-suspende-transacoes-via-pix/",
-"sub": "Criminosos tentaram roubar dinheiro do banco; clientes não perderam recursos e podem fazer saques em caixas eletrônicos",
-"hora": "30/12 20:28",
-"p": 1798673280,
-"outros": [
-{
-"f": "O Globo",
-"t": "BRB suspende Pix após 'ocorrência de segurança' e diz que clientes não tiveram prejuízo",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/30/brb-suspende-pix-apos-ocorrencia-de-seguranca-e-diz-que-clientes-nao-tiveram-prejuizo.ghtml"
-},
-{
-"f": "SBT News",
-"t": "BRB suspende Pix após ocorrência de segurança interna",
-"l": "https://sbtnews.sbt.com.br/noticia/brasil/brb-suspende-pix-apos-ocorrencia-de-seguranca-interna"
-},
-{
-"f": "O Globo",
-"t": "BRB diz que recebimento de Pix foi normalizado, mas envio continua fora do ar",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/31/brb-diz-que-recebimento-de-pix-foi-normalizado-mas-envio-continua-fora-do-ar.ghtml"
-},
-{
-"f": "UOL",
-"t": "BRB normaliza recebimento de Pix, mas envio segue indisponível",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/31/brb-normaliza-recebimento-de-pix-mas-envio-segue-indisponivel.ghtm"
-},
-{
-"f": "Folha",
-"t": "BRB segue com Pix fora do ar pelo 3º dia seguido após ocorrência de segurança",
-"l": "https://c-level.folha.uol.com.br/financas/2027/01/brb-segue-com-pix-fora-do-ar-pelo-3o-dia-seguido-apos-ocorrencia-de-seguranca.shtml"
-},
-{
-"f": "Valor",
-"t": "BRB segue com Pix fora do ar pelo 3º dia seguido após ocorrência de segurança",
-"l": "https://valor.globo.com/financas/noticia/2027/01/01/brb-segue-com-pix-fora-do-ar-pelo-3-dia-seguido-aps-ocorrncia-de-segurana.ghtml"
 }
 ]
 },
