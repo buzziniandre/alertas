@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 13:19",
+"atualizado": "01/01 13:37",
 "alertas": [
 {
 "id": 2279,
@@ -112,6 +112,11 @@
 "f": "O Globo",
 "t": "A partir de hoje, preço médio do Querosene de Aviação às distribuidoras terá redução de 20,9%",
 "l": "https://oglobo.globo.com/economia/noticia/2027/01/01/a-partir-de-hoje-preco-medio-do-querosene-de-aviacao-as-distribuidoras-tera-reducao-de-209percent.ghtml"
+},
+{
+"f": "Folha",
+"t": "Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras",
+"l": "https://www1.folha.uol.com.br/mercado/2027/01/petrobras-anuncia-queda-de-209-no-preco-do-qav-para-distribuidoras.shtml"
 }
 ]
 },
@@ -165,6 +170,11 @@
 "f": "Metrópoles",
 "t": "“Venceremos todos os obstáculos”, diz Raúl Castro após ataques dos EUA",
 "l": "https://www.metropoles.com/mundo/venceremos-todos-os-obstaculos-diz-raul-castro-apos-ataques-dos-eua"
+},
+{
+"f": "UOL",
+"t": "Raúl Castro se pronuncia pela primeira vez após ataque dos EUA e diz que Cuba vencerá obstáculos",
+"l": "https://mais.uol.com.br/v/17436161"
 }
 ]
 },
@@ -256,6 +266,11 @@
 "f": "SBT News",
 "t": "Fux propõe extinção de Turmas do STF e concentrar julgamentos no plenário",
 "l": "https://sbtnews.sbt.com.br/noticia/politica/fux-propoe-extincao-de-turmas-do-stf-e-concentrar-julgamentos-no-plenario"
+},
+{
+"f": "UOL",
+"t": "Fux propõe acabar com turmas do STF e limitar decisões individuais",
+"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2027/01/01/fux-propoe-acabar-com-turmas-do-stf-e-limitar-decisoes-individuais.htm"
 }
 ]
 },
@@ -2506,28 +2521,6 @@
 "l": "https://oglobo.globo.com/politica/noticia/2026/12/30/deputado-aliado-de-camilo-santana-vai-comandar-turismo-em-cargo-negociado-em-alianca-com-o-uniao-brasil.ghtml"
 }
 ]
-},
-{
-"id": 2156,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Lei cria subsídios e abre caminho para Tarifa Zero em Minas",
-"link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/lei-cria-subsidios-e-abre-caminho-para-tarifa-zero-em-minas.ghtm",
-"sub": "O governador de Minas Gerais, Mateus Simões (PSD-MG), sancionou a lei que cria uma política estadual de subsídios ao transporte coletivo e abre caminho para financiar a Tarifa Zero.",
-"hora": "30/12 13:35",
-"p": 1798648514,
-"outros": []
-},
-{
-"id": 2155,
-"nota": 7,
-"fonte": "CBN",
-"titulo": "Indicação de Marco Aurélio de Carvalho para Ministério da Justiça enfrenta resistência no STF",
-"link": "https://cbn.globo.com/brasilia/noticia/2026/12/30/indicacao-de-marco-aurelio-de-carvalho-para-ministerio-da-justica-enfrenta-resistencia-no-stf.ghtml",
-"sub": "A indicação do advogado Marco Aurélio de Carvalho para o Ministério da Justiça tem enfrentado resistência até mesmo entre ministros do Supremo Tribunal Federal (STF) que estão em lados opostos dentro da corte. Integrantes de diferentes alas do tribunal têm demonstrado ressalvas ao nome do advogado n",
-"hora": "30/12 13:29",
-"p": 1798648141,
-"outros": []
 }
 ]
 }
