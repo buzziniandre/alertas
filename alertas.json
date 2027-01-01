@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 12:04",
+"atualizado": "01/01 12:17",
 "alertas": [
 {
 "id": 2275,
@@ -47,6 +47,11 @@
 "f": "Valor",
 "t": "Petrobras reduz preços médios do querosene de aviação em 20,9% a partir desta sexta",
 "l": "https://valor.globo.com/brasil/noticia/2027/01/01/petrobras-reduz-precos-medios-do-querosene-de-aviacao-em-209percent-a-partir-desta-sexta.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras",
+"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/petrobras-anuncia-queda-de-209-no-preco-do-qav-para-distribuidoras/"
 }
 ]
 },
@@ -161,6 +166,11 @@
 "f": "UOL",
 "t": "Luiz Fux propõe fim das Turmas do STF e limite a decisões individuais",
 "l": "https://noticias.uol.com.br/politica/ultimas-noticias/2027/01/01/fux-propoe-fim-das-turmas-e-oito-votos-para-liminares-no-stf.ghtm"
+},
+{
+"f": "O Globo",
+"t": "Fux sugere fim das turmas do STF, limite para decisões individuais e mudança em sistema de votação do plenário",
+"l": "https://oglobo.globo.com/politica/noticia/2027/01/01/fux-sugere-fim-das-turmas-do-stf-limite-para-decisoes-individuais-e-mudanca-em-sistema-de-votacao-do-plenario.ghtml"
 }
 ]
 },
@@ -2538,17 +2548,6 @@
 "l": "https://valor.globo.com/politica/noticia/2026/12/30/janja-afirma-que-eua-mandaro-representante-para-posse-de-lula-em-braslia.ghtml"
 }
 ]
-},
-{
-"id": 2146,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Governo Lula inicia processo de reciprocidade contra a União Europeia por embargos à carne e às aves",
-"link": "https://mais.uol.com.br/v/17435914",
-"sub": "governo brasileiro decidiu iniciar um processo de investigação para avançar na implementação da Lei de Reciprocidade contra a União Europeia (UE) pelas barreiras sanitárias aplicadas às exportações ...",
-"hora": "30/12 12:12",
-"p": 1798643540,
-"outros": []
 }
 ]
 }
