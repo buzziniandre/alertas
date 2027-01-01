@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 17:33",
+"atualizado": "01/01 17:35",
 "alertas": [
 {
 "id": 2286,
@@ -112,6 +112,11 @@
 "f": "UOL",
 "t": "Lula sanciona LDO de 2027 e veta trecho que livrava Congresso e Judiciário de novos cortes de gastos",
 "l": "https://mais.uol.com.br/v/17436179"
+},
+{
+"f": "CBN",
+"t": "Lula sanciona LDO de 2027 e veta trecho que blindava Congresso e Judiciário de cortes no Orçamento",
+"l": "https://cbn.globo.com/politica/noticia/2027/01/01/lula-sanciona-ldo-de-2027-e-veta-trecho-que-blindava-congresso-e-judiciario-de-cortes-no-orcamento.ghtml"
 }
 ]
 },
@@ -2347,17 +2352,6 @@
 "sub": "Presidente deve anunciar novos integrantes da Esplanada dos Ministérios para 2027",
 "hora": "30/12 17:50",
 "p": 1798663847,
-"outros": []
-},
-{
-"id": 2172,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Trump define representantes dos EUA na posse de Lula​",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/30/trump-define-representantes-dos-eua-na-posse-de-lula.ghtml",
-"sub": "O presidente dos Estados Unidos, Donald Trump, decidiu a comitiva que enviará a Brasília para a posse do presidente Luiz Inácio Lula da Silva, em 5 de janeiro. A Casa Branca escolheu mandar dois nomes do Departamento de Estado: Juan Pablo Segura, atual secretário de Estado adjunto e chefe do Escritó",
-"hora": "30/12 17:27",
-"p": 1798662431,
 "outros": []
 },
 {
