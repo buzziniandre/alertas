@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 10:06",
+"atualizado": "01/01 10:16",
 "alertas": [
 {
 "id": 2273,
@@ -47,6 +47,11 @@
 "f": "CNN Brasil",
 "t": "\"Vamos superar\": Raúl Castro se manifesta pela primeira vez após ataques dos EUA",
 "l": "https://www.cnnbrasil.com.br/internacional/vamos-superar-raul-castro-se-manifesta-pela-primeira-vez-apos-ataques-dos-eua/"
+},
+{
+"f": "Folha",
+"t": "'Venceremos todos os obstáculos', diz Raúl Castro na primeira declaração desde ataque dos EUA",
+"l": "https://www1.folha.uol.com.br/mundo/2027/01/venceremos-todos-os-obstaculos-diz-raul-castro-na-primeira-declaracao-desde-ataque-dos-eua.shtml"
 }
 ]
 },
@@ -2701,17 +2706,6 @@
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/tregua-entre-russia-e-ucrania-comeca-marcada-por-ataques.htm"
 }
 ]
-},
-{
-"id": 2136,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Rubio conversou com neto de Raúl Castro para propor acordo sobre Cuba, diz fonte",
-"link": "https://www.cnnbrasil.com.br/internacional/rubio-conversou-com-neto-de-raul-castro-para-propor-acordo-sobre-cuba-diz-fonte/",
-"sub": "Negociação entre EUA e Cuba traz desenvolvimento concreto para crise geopolítica com reflexos em prêmio de risco.",
-"hora": "30/12 10:14",
-"p": 1798636482,
-"outros": []
 }
 ]
 }
