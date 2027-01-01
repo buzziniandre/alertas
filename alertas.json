@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 20:44",
+"atualizado": "01/01 20:46",
 "alertas": [
 {
 "id": 2308,
@@ -10,6 +10,17 @@
 "sub": "Ataques de EUA e Israel miram cúpula iraniana, elevando prêmio de risco no petróleo e impacto no câmbio",
 "hora": "01/01 20:44",
 "p": 1798847069,
+"outros": []
+},
+{
+"id": 2309,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Detonações são ouvidas em Tel Aviv (AFP)",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/detonacoes-sao-ouvidas-em-tel-aviv-afp.htm",
+"sub": "Detonações são ouvidas em Tel Aviv (AFP)",
+"hora": "01/01 20:41",
+"p": 1798846884,
 "outros": []
 },
 {
@@ -141,6 +152,11 @@
 "f": "Metrópoles",
 "t": "Israel e Estados Unidos retomam ataques contra o Irã",
 "l": "https://www.metropoles.com/mundo/ira-explosoes-eua"
+},
+{
+"f": "UOL",
+"t": "Irã e Israel voltam a atacar o Irã",
+"l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2027/01/01/ira-e-israel-voltam-a-atacar-o-ira.htm"
 }
 ]
 },
