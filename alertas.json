@@ -1,15 +1,26 @@
 {
-"atualizado": "01/01 12:54",
+"atualizado": "01/01 12:56",
 "alertas": [
+{
+"id": 2278,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Lula barra controle de emendas por deputados e senadores não reeleitos",
+"link": "https://www.metropoles.com/brasil/lula-barra-controle-de-emendas-por-deputados-e-senadores-nao-reeleitos",
+"sub": "Lula barra controle de emendas por parlamentares não reeleitos, com impacto fiscal e na relação com o Congresso.",
+"hora": "01/01 12:56",
+"p": 1798819009,
+"outros": []
+},
 {
 "id": 2277,
 "nota": 9,
 "fonte": "Metrópoles",
 "titulo": "Lula sanciona diretrizes do Orçamento de 2027; meta é superávit de R$ 73 bi",
 "link": "https://www.metropoles.com/brasil/lula-sanciona-diretrizes-do-orcamento-de-2027-meta-e-superavit-de-r-73-bi",
-"sub": "Lula sanciona Orçamento de 2027 com meta de superávit de R$ 73 bi, impactando DI e BRL.",
-"hora": "01/01 12:54",
-"p": 1798818870,
+"sub": "Presidente barrou proteção de verbas das universidades e manteve autorização para reajuste do auxílio-moradia de deputados e senadores",
+"hora": "01/01 12:52",
+"p": 1798818778,
 "outros": []
 },
 {
@@ -218,6 +229,11 @@
 "f": "Poder360",
 "t": "Fux propõe limitar decisões individuais no STF e extinguir Turmas",
 "l": "https://www.poder360.com.br/poder-justica/fux-propoe-limitar-decisoes-individuais-no-stf-e-extinguir-turmas/"
+},
+{
+"f": "SBT News",
+"t": "Fux propõe extinção de Turmas do STF e concentrar julgamentos no plenário",
+"l": "https://sbtnews.sbt.com.br/noticia/politica/fux-propoe-extincao-de-turmas-do-stf-e-concentrar-julgamentos-no-plenario"
 }
 ]
 },
@@ -2518,17 +2534,6 @@
 "l": "https://www.poder360.com.br/poder-governo/camilo-santana-anuncia-mais-2-nomes-para-a-casa-civil/"
 }
 ]
-},
-{
-"id": 2150,
-"nota": 7,
-"fonte": "G1",
-"titulo": "Trump decide enviar representante para posse de Lula",
-"link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/30/trump-decide-enviar-representante-para-posse-de-lula.ghtml",
-"sub": "O presidente dos Estados Unidos, Donald Trump, decidiu enviar um representante para a posse do presidente Luiz Inácio Lula da Silva (PT), em 5 de janeiro. Trata-se de Juan Pablo Segura, secretário de Estado adjunto para Assuntos do Hemisfério Ocidental. A informação foi revelada pela \"Folha de S.Pau",
-"hora": "30/12 12:51",
-"p": 1798645877,
-"outros": []
 },
 {
 "id": 2151,
