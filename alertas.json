@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 15:11",
+"atualizado": "01/01 15:27",
 "alertas": [
 {
 "id": 2282,
@@ -10,6 +10,17 @@
 "sub": "Tesouro Nacional rejeitou participações na Cemig, MGI e Codemge ofertadas por Minas para abater dívida no âmbito do Propag",
 "hora": "01/01 15:10",
 "p": 1798827001,
+"outros": []
+},
+{
+"id": 2283,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Querosene de aviação fica 20,9% mais barato com reajuste da Petrobras",
+"link": "https://aeromagazine.uol.com.br/artigo/petrobras-reduz-preco-qav-janeiro-2027.html",
+"sub": "Petrobras reduz em 20,9% o preço do querosene de aviação em janeiro de 2027, com queda de R$ 1,41 por litro na venda às distribuidoras",
+"hora": "01/01 15:03",
+"p": 1798826637,
 "outros": []
 },
 {
