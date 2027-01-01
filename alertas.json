@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 00:53",
+"atualizado": "01/01 03:38",
 "alertas": [
+{
+"id": 2268,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Com Esplanada definida, Lula deve reunir aliados para discutir indicações a bancos públicos e agências reguladoras",
+"link": "https://www.cnnbrasil.com.br/politica/com-esplanada-definida-lula-deve-reunir-aliados-para-discutir-indicacoes-a-bancos-publicos-e-agencias-reguladoras/",
+"sub": "Lula articula indicações para bancos públicos e agências reguladoras, gerando repercussão na política econômica.",
+"hora": "01/01 03:38",
+"p": 1798785535,
+"outros": []
+},
 {
 "id": 2266,
 "nota": 7,
@@ -21,7 +32,13 @@
 "sub": "Fux propõe extinção de turmas e limites a decisões monocráticas no STF.",
 "hora": "31/12 22:04",
 "p": 1798765447,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Luiz Fux propõe fim das Turmas do STF e limite a decisões individuais",
+"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2027/01/01/fux-propoe-fim-das-turmas-e-oito-votos-para-liminares-no-stf.ghtm"
+}
+]
 },
 {
 "id": 2264,
