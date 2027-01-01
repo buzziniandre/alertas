@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 19:15",
+"atualizado": "01/01 19:20",
 "alertas": [
+{
+"id": 2293,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "EUA se preparam para possível segunda rodada de ataques em Cuba, diz jornal",
+"link": "https://www.cnnbrasil.com.br/internacional/eua-se-preparam-para-possivel-segunda-rodada-de-ataques-em-cuba-diz-jornal/",
+"sub": "Novas informações sobre os preparativos dos EUA para um segundo ataque a Cuba elevam o prêmio de risco.",
+"hora": "01/01 19:20",
+"p": 1798842007,
+"outros": []
+},
 {
 "id": 2292,
 "nota": 7,
@@ -2011,33 +2022,6 @@
 "f": "UOL",
 "t": "Quem entra e quem sai da Esplanada no novo governo Lula",
 "l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/31/quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula.htm"
-}
-]
-},
-{
-"id": 2190,
-"nota": 7,
-"fonte": "O Globo",
-"titulo": "Lula confirma deputado que apoiou Flávio e recusou ministério em 2025 para comandar Ministério da Integração Nacional",
-"link": "https://oglobo.globo.com/politica/noticia/2026/12/30/lula-confirma-deputado-que-apoiou-flavio-e-recusou-ministerio-em-2025-para-comandar-ministerio-da-integracao-nacional.ghtml",
-"sub": "O deputado federal Pedro Lucas Fernandes (União Brasil-MA), que recusou um convite para integrar o governo de Luiz Inácio Lula da Silva (PT) em 2025 e apoiou a candidatura do senador Flávio Bolsonaro (PL-RJ) à Presidência da República neste ano, foi confirmado pelo petista como ministro da Integraçã",
-"hora": "30/12 19:14",
-"p": 1798668857,
-"outros": [
-{
-"f": "O Globo",
-"t": "Anderson Pomini é confirmado por Lula como novo ministro de Portos e Aeroportos",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/30/anderson-pomini-e-confirmado-por-lula-como-novo-ministro-de-portos-e-aeroportos.ghtml"
-},
-{
-"f": "Valor",
-"t": "Futuro ministro da Integração, Pedro Lucas apoiou Flávio Bolsonaro na eleição",
-"l": "https://valor.globo.com/politica/noticia/2026/12/30/futuro-ministro-da-integrao-pedro-lucas-apoiou-flvio-bolsonaro-na-eleio.ghtml"
-},
-{
-"f": "UOL",
-"t": "Lula confirma ministro que apoiou Flávio Bolsonaro na eleição",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/lula-confirma-ministro-que-apoiou-flavio-bolsonaro-na-eleicao.ghtm"
 }
 ]
 },
