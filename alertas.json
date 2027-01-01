@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 03:38",
+"atualizado": "01/01 04:08",
 "alertas": [
 {
 "id": 2268,
@@ -49,7 +49,13 @@
 "sub": "O presidente Donald Trump disse que os EUA trabalham para retirar americanos retidos em Cuba após o ataque americano à ilha. Ele falou à NBC News nesta quinta-feira (31).",
 "hora": "31/12 18:42",
 "p": 1798753368,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "A 145 km de Cuba, cidade de Key West mantém a calma dias após ataque dos EUA: 'Nunca tivemos medo de vir um drone'",
+"l": "https://oglobo.globo.com/mundo/noticia/2027/01/01/a-145-km-de-cuba-cidade-de-key-west-mantem-a-calma-dias-apos-ataque-dos-eua-nunca-tivemos-medo-de-vir-um-drone.ghtml"
+}
+]
 },
 {
 "id": 2263,
@@ -212,6 +218,11 @@
 "f": "G1",
 "t": "Salário mínimo de R$ 1.743 passa a valer: o que muda no INSS, PIS/Pasep e outros benefícios",
 "l": "https://g1.globo.com/economia/noticia/2027/01/01/salario-minimo-o-que-muda.ghtml"
+},
+{
+"f": "Folha",
+"t": "Salário mínimo sobe para R$ 1.743 nesta sexta (1º) e muda aposentadorias do INSS",
+"l": "https://www1.folha.uol.com.br/mercado/2027/01/salario-minimo-sobe-para-r-1743-nesta-sexta-1o-e-muda-aposentadorias-do-inss.shtml"
 }
 ]
 },
@@ -552,7 +563,13 @@
 "sub": "Cobrança vale para títulos novos; aplicações antigas continuam isentas",
 "hora": "31/12 09:21",
 "p": 1798719717,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "LCI, LCA, CRI e CRA passam a ter cobrança de 5% de IR a partir de hoje",
+"l": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/lci-lca-cri-e-cra-passam-a-ter-cobranca-de-5-de-ir-a-partir-de-hoje/"
+}
+]
 },
 {
 "id": 2230,
@@ -1560,6 +1577,11 @@
 "f": "Valor",
 "t": "Após polêmica, Viana posta foto com Marina e diz que manterá política ambiental",
 "l": "https://valor.globo.com/politica/noticia/2026/12/31/aps-polmica-viana-posta-foto-com-marina-e-diz-que-manter-poltica-ambiental.ghtml"
+},
+{
+"f": "O Globo",
+"t": "Receio de 'boiada' e melhor relação com Congresso: entenda as reações à decisão de Lula de deixar Marina fora do governo",
+"l": "https://oglobo.globo.com/politica/noticia/2027/01/01/receio-de-boiada-e-melhor-relacao-com-congresso-entenda-as-reacoes-a-decisao-de-lula-de-deixar-marina-fora-do-governo.ghtml"
 }
 ]
 },
@@ -2835,23 +2857,6 @@
 "f": "Valor (impresso)",
 "t": "Rossano Maranhão voltará a assumir a presidência do BB",
 "l": "https://valor.globo.com/impresso/noticia/2026/12/30/rossano-maranhao-voltara-a-assumir-a-presidencia-do-bb.ghtml"
-}
-]
-},
-{
-"id": 2123,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Lula define ministros palacianos e prepara nova rodada de anúncios da Esplanada",
-"link": "https://www.cnnbrasil.com.br/politica/lula-define-ministros-palacianos-e-prepara-nova-rodada-de-anuncios-da-esplanada/",
-"sub": "",
-"hora": "30/12 04:06",
-"p": 1798614383,
-"outros": [
-{
-"f": "UOL",
-"t": "A menos de uma semana da posse, Lula ainda não anunciou 21 ministros",
-"l": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/lula-definicao-ministerios.ghtm"
 }
 ]
 }
