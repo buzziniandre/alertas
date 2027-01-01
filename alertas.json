@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 17:03",
+"atualizado": "01/01 17:30",
 "alertas": [
 {
 "id": 2285,
@@ -32,7 +32,13 @@
 "sub": "Tesouro Nacional rejeitou participações na Cemig, MGI e Codemge ofertadas por Minas para abater dívida no âmbito do Propag",
 "hora": "01/01 15:10",
 "p": 1798827001,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "União recusa ações da Cemig, MGI e Codemge para abater dívida de MG no âmbito do Propag",
+"l": "https://valor.globo.com/brasil/noticia/2027/01/01/unio-recusa-aes-da-cemig-mgi-e-codemge-para-abater-dvida-de-mg-no-mbito-do-propag.ghtml"
+}
+]
 },
 {
 "id": 2283,
@@ -435,7 +441,13 @@
 "sub": "O vice-presidente da República, Geraldo Alckmin (PSB), escolheu Álvaro Rogério Duboc Fajardo como secretário-executivo do Ministério da Segurança Pública, pasta que ele vai chefiar a partir de 2027. O anúncio foi feito por meio de nota no site do Palácio do Planalto nesta quinta-feira, 31.",
 "hora": "31/12 17:35",
 "p": 1798749300,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Alckmin escolhe delegado que liderou plano anticrime no ES para número 2 da Segurança Pública",
+"l": "https://mais.uol.com.br/v/17436188"
+}
+]
 },
 {
 "id": 2260,
@@ -2335,17 +2347,6 @@
 "sub": "O presidente dos Estados Unidos, Donald Trump, decidiu a comitiva que enviará a Brasília para a posse do presidente Luiz Inácio Lula da Silva, em 5 de janeiro. A Casa Branca escolheu mandar dois nomes do Departamento de Estado: Juan Pablo Segura, atual secretário de Estado adjunto e chefe do Escritó",
 "hora": "30/12 17:27",
 "p": 1798662431,
-"outros": []
-},
-{
-"id": 2171,
-"nota": 7,
-"fonte": "SBT News",
-"titulo": "Kassab diz que tarifa zero será prioridade no Ministério das Cidades",
-"link": "https://sbtnews.sbt.com.br/noticia/politica/kassab-diz-que-tarifa-zero-sera-prioridade-no-ministerio-das-cidades",
-"sub": "Futuro ministro também defendeu a manutenção do atual ritmo do Minha Casa, Minha Vida e afirmou que montará uma equipe de perfil técnico",
-"hora": "30/12 17:25",
-"p": 1798662318,
 "outros": []
 },
 {
