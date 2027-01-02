@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 04:18",
+"atualizado": "02/01 04:29",
 "alertas": [
+{
+"id": 2362,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "EUA dizem que Irã tinha planos para matar Trump, seus familiares e JD Vance",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/eua-dizem-que-ira-tinha-planos-para-matar-trump-seus-familiares-e-jd-vance.ghtm",
+"sub": "O secretário de imprensa da Casa Branca, Mike Waltz, afirmou que a inteligência dos Estados Unidos tinha planos do Irã para assassinar o presidente Donald Trump e outras autoridades norte-americanas.",
+"hora": "02/01 04:27",
+"p": 1798874846,
+"outros": []
+},
 {
 "id": 2361,
 "nota": 7,
