@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 21:00",
+"atualizado": "01/01 21:05",
 "alertas": [
+{
+"id": 2313,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "EUA e Israel retomam ataques ao Irã",
+"link": "https://valor.globo.com/mundo/noticia/2027/01/01/eua-e-israel-lanam-novos-ataques-ao-ir-relata-agncia.ghtml",
+"sub": "Manchete atualizada (antes: “EUA e Israel lançam novos ataques ao Irã, relata agência”). Estados Unidos e Israel atacaram alvos no Irã nesta sexta-feira, em uma retomada significativa das hostilidades militares após meses de negociações em impasse sobre o Estreito de Ormuz e o programa nuclear de Te",
+"hora": "01/01 21:04",
+"p": 1798848299,
+"outros": []
+},
 {
 "id": 2312,
 "nota": 7,
@@ -158,6 +169,16 @@
 "f": "O Globo",
 "t": "Irã responde ataque com mísseis contra Jerusalém",
 "l": "https://oglobo.globo.com/mundo/noticia/2027/01/01/ira-responde-ataque-com-misseis-contra-jerusalem.ghtml"
+},
+{
+"f": "Metrópoles",
+"t": "Irã revida e lança mísseis contra Israel, que ativa sistema de defesa aérea.",
+"l": "https://www.metropoles.com/mundo/ira-revida-e-lanca-misseis-contra-israel-que-ativa-sistema-de-defesa-aerea"
+},
+{
+"f": "Poder360",
+"t": "Irã reage a ataque dos EUA e lança mísseis contra Israel",
+"l": "https://www.poder360.com.br/poder-internacional/ira-reage-a-ataque-dos-eua-e-lanca-misseis-contra-israel/"
 }
 ]
 },
@@ -175,6 +196,11 @@
 "f": "Metrópoles",
 "t": "Trump confirma ataque dos EUA contra o Irã: \"Proporções raramente vistas\"",
 "l": "https://www.metropoles.com/mundo/trump-confirma-ataque-dos-eua-contra-o-ira-proporcoes-raramente-vistas"
+},
+{
+"f": "Valor",
+"t": "Trump confirma retomada de ataques dos EUA e Israel contra o Irã",
+"l": "https://valor.globo.com/mundo/noticia/2027/01/01/trump-confirma-retomada-de-ataques-dos-eua-e-israel-contra-o-ira.ghtml"
 }
 ]
 },
@@ -206,6 +232,38 @@
 ]
 },
 {
+"id": 2299,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "EUA e Israel lançam ataques contra Irã",
+"link": "https://www1.folha.uol.com.br/mundo/2027/01/eua-e-israel-lancam-ataques-contra-ira.shtml",
+"sub": "Os Estados Unidos e Israel lançaram ataques contra o Irã nesta sexta-feira (1º), afirmaram autoridades americanas e israelenses. A ofensiva pode representar uma retomada da guerra em larga escala no Oriente Médio . Leia mais (01/01/2027 - 20h13)",
+"hora": "01/01 20:13",
+"p": 1798845180,
+"outros": [
+{
+"f": "SBT News",
+"t": "EUA e Israel lançam novos ataques contra o Irã",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/explosoes-sao-ouvidas-em-teera-diz-midia-estatal-iraniana"
+},
+{
+"f": "O Globo",
+"t": "EUA e Israel lançam novos ataques aéreos contra o Irã; explosões são ouvidas em três cidades, incluindo Teerã",
+"l": "https://oglobo.globo.com/mundo/noticia/2027/01/01/ira-relata-explosoes-na-segunda-maior-cidade-do-pais.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "EUA e Israel lançam novos ataques aéreos contra o Irã; veja o que sabemos até o momento",
+"l": "https://www.cnnbrasil.com.br/internacional/eua-e-israel-lancam-novos-ataques-aereos-contra-o-ira-dizem-fontes/"
+},
+{
+"f": "UOL",
+"t": "EUA e Israel lançam novos ataques aéreos contra o Irã após meses de pausa nos combates",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2027/01/01/eua-e-israel-lancam-novos-ataques-aereos-contra-o-ira-apos-meses-de-pausa-nos-combates.htm"
+}
+]
+},
+{
 "id": 2298,
 "nota": 7,
 "fonte": "UOL",
@@ -224,38 +282,6 @@
 "f": "CNN Brasil",
 "t": "Sirenes são acionadas em Israel para alerta preventivo, diz exército",
 "l": "https://www.cnnbrasil.com.br/internacional/sirenes-sao-acionadas-em-israel-para-alerta-preventivo-diz-exercito/"
-}
-]
-},
-{
-"id": 2299,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "EUA e Israel lançam novos ataques ao Irã, relata agência",
-"link": "https://valor.globo.com/mundo/noticia/2027/01/01/eua-e-israel-lanam-novos-ataques-ao-ir-relata-agncia.ghtml",
-"sub": "A agência de notícias Axios informou na noite desta sexta-feira que lançaram novos ataques ao território do Irã, ao mesmo tempo em que a agência de notícias semioficial iraniana Fars relatou que pelo menos três grandes explosões foram ouvidas em Mashad, região próxima da capital iraniana, Teerã. Ime",
-"hora": "01/01 20:07",
-"p": 1798844877,
-"outros": [
-{
-"f": "Folha",
-"t": "EUA e Israel lançam ataques contra Irã",
-"l": "https://www1.folha.uol.com.br/mundo/2027/01/eua-e-israel-lancam-ataques-contra-ira.shtml"
-},
-{
-"f": "SBT News",
-"t": "EUA e Israel lançam novos ataques contra o Irã",
-"l": "https://sbtnews.sbt.com.br/noticia/mundo/explosoes-sao-ouvidas-em-teera-diz-midia-estatal-iraniana"
-},
-{
-"f": "O Globo",
-"t": "EUA e Israel lançam novos ataques aéreos contra o Irã; explosões são ouvidas em três cidades, incluindo Teerã",
-"l": "https://oglobo.globo.com/mundo/noticia/2027/01/01/ira-relata-explosoes-na-segunda-maior-cidade-do-pais.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "EUA e Israel lançam novos ataques aéreos contra o Irã; veja o que sabemos até o momento",
-"l": "https://www.cnnbrasil.com.br/internacional/eua-e-israel-lancam-novos-ataques-aereos-contra-o-ira-dizem-fontes/"
 }
 ]
 },
@@ -1901,23 +1927,6 @@
 "hora": "30/12 21:08",
 "p": 1798675680,
 "outros": []
-},
-{
-"id": 2209,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "Petrobras recebe R$ 14,86 bi de programa de prevenção ao diesel",
-"link": "https://www.cnnbrasil.com.br/infra/petrobras-recebe-r-1486-bi-de-programa-de-prevencao-ao-diesel/",
-"sub": "Recebimento de R$ 14,86 bi pela Petrobras referente a programa de subvenção de diesel impacta contas públicas e inflação.",
-"hora": "30/12 21:04",
-"p": 1798675479,
-"outros": [
-{
-"f": "Petrobras",
-"t": "Petrobras recebe pagamento de novas parcelas dos Programas de Subvenção Econômica do diesel",
-"l": "https://agencia.petrobras.com.br/w/negocio/petrobras-recebe-pagamento-de-novas-parcelas-dos-programas-de-subven%C3%A7%C3%A3o-econ%C3%B4mica-do-diesel"
-}
-]
 },
 {
 "id": 2210,
