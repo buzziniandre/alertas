@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 08:08",
+"atualizado": "02/01 08:13",
 "alertas": [
+{
+"id": 2373,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Irã diz que líder supremo está vivo; Israel e EUA afirmam que o tinham como alvo",
+"link": "https://www1.folha.uol.com.br/mundo/2027/01/ira-diz-que-lider-supremo-esta-vivo-israel-e-eua-afirmam-que-o-tinha-como-alvo.shtml",
+"sub": "O Irã afirmou a autoridades regionais que o líder supremo do país, Mojtaba Khamenei , está vivo após a retomada de ataques de larga escala dos Estados Unidos e de Israel , neste sábado (2), segundo o jornal britânico The Guardian. Leia mais (01/02/2027 - 08h07)",
+"hora": "02/01 08:07",
+"p": 1798888020,
+"outros": []
+},
 {
 "id": 2372,
 "nota": 7,
