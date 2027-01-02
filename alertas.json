@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 05:44",
+"atualizado": "02/01 05:46",
 "alertas": [
+{
+"id": 2365,
+"nota": 7,
+"fonte": "Estadão",
+"titulo": "Lula fixou dois critérios para indicar ministro do STF: Confiança pessoal e certeza de aprovação",
+"link": "https://www.estadao.com.br/politica/coluna-do-estadao/lula-fixou-dois-criterios-para-indicar-ministro-do-stf-confianca-pessoal-e-certeza-de-aprovacao/",
+"sub": "Coluna aponta critérios definidos por Lula para escolha de novo ministro do STF.",
+"hora": "02/01 05:30",
+"p": 1798878600,
+"outros": []
+},
 {
 "id": 2364,
 "nota": 7,
