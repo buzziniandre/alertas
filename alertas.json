@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 02:50",
+"atualizado": "02/01 03:17",
 "alertas": [
+{
+"id": 2359,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Primeiro-ministro pede que israelenses se preparem para 'dias desafiadores' de guerra com o Irã",
+"link": "https://oglobo.globo.com/mundo/noticia/2027/01/02/primeiro-ministro-pede-que-israelenses-se-preparem-para-dias-desafiadores-de-guerra-com-o-ira.ghtml",
+"sub": "O primeiro-ministro israelense, Gadi Eisenkot, discursou para os israelenses na manhã deste sábado, enquanto muitos se refugiavam em abrigos antibombas fortificados, alertando para \"dias difíceis que virão\", mas argumentando que Israel havia sido forçado a agir contra o programa nuclear do Irã. Eise",
+"hora": "02/01 03:03",
+"p": 1798869829,
+"outros": []
+},
 {
 "id": 2358,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "Irã atualiza lista de alvos militares após ataques dos EUA e Israel, elevando risco geopolítico.",
 "hora": "02/01 02:50",
 "p": 1798869027,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Irã diz que atacará qualquer petroleiro que atracar nos golfos Pérsico e de Omã no fim da tarde de sábado",
+"l": "https://www.cnnbrasil.com.br/internacional/ira-diz-que-atacara-qualquer-petroleiro-que-atracar-nos-golfos-persico-e-de-oma-no-fim-da-tarde-de-sabado/"
+}
+]
 },
 {
 "id": 2357,
