@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 09:23",
+"atualizado": "02/01 09:30",
 "alertas": [
+{
+"id": 2378,
+"nota": 7,
+"fonte": "Valor",
+"titulo": "Portos no Oriente Médio ordenam que embarcações deixem a região após ameaças do Irã",
+"link": "https://valor.globo.com/mundo/noticia/2027/01/02/portos-no-oriente-mdio-ordenam-que-embarcaes-deixem-a-regio-aps-ameaas-do-ir.ghtml",
+"sub": "Grandes portos no Oriente Médio ordenaram que embarcações deixem a região, após o Irã ameaçar atacar petroleiros e infraestruturas de energia no Golfo, na sequência de ataques dos Estados Unidos e de Israel que reacenderam um conflito que já dura 10 meses. A Guarda Revolucionária Islâmica do Irã anu",
+"hora": "02/01 09:25",
+"p": 1798892736,
+"outros": []
+},
 {
 "id": 2377,
 "nota": 7,
@@ -48,6 +59,11 @@
 "f": "CNN Brasil",
 "t": "Ataque dos EUA e Israel deixaram 97 mortos e 389 feridos, diz Irã",
 "l": "https://www.cnnbrasil.com.br/internacional/ataque-dos-eua-e-israel-deixaram-97-mortos-e-389-feridos-diz-ira/"
+},
+{
+"f": "Veja",
+"t": "O número de mortos nos ataques ao Irã, segundo o governo do país",
+"l": "https://veja.abril.com.br/mundo/o-numero-de-mortos-nos-ataques-ao-ira-segundo-o-governo-do-pais/"
 }
 ]
 },
@@ -342,6 +358,11 @@
 "f": "UOL",
 "t": "Irã lança mísseis e drones contra países do Golfo, em resposta a ataques dos EUA e de Israel; vídeo",
 "l": "https://mais.uol.com.br/v/17436223"
+},
+{
+"f": "UOL",
+"t": "Irã inicia contra-ataque após ofensiva conjunta de EUA e Israel",
+"l": "https://tnonline.uol.com.br/noticias/cotidiano/ira-inicia-contra-ataque-apos-ofensiva-conjunta-de-eua-e-israel-1186714"
 }
 ]
 },
@@ -2659,17 +2680,6 @@
 "sub": "As tensões entre EUA e Irã e os sinais de uma nova intensificação dos ataques voltaram a aumentar depois que o presidente americano, Donald Trump, se reuniu com altos funcionários de segurança para discutir os próximos passos no conflito. Uma das ideias na mesa é uma possível retomada das ações mili",
 "hora": "31/12 09:45",
 "p": 1798721104,
-"outros": []
-},
-{
-"id": 2232,
-"nota": 8,
-"fonte": "Valor",
-"titulo": "Petróleo dispara com possibilidade de os EUA promoverem novos ataques ao Irã",
-"link": "https://valor.globo.com/financas/noticia/2026/12/31/petroleo-dispara-com-possibilidade-de-os-eua-promoverem-novos-ataques-ao-ira.ghtml",
-"sub": "Os preços do petróleo subiram após o The Wall Street Journal noticiar que o presidente americano, Donald Trump, está considerando novos ataques contra o Irã, citando autoridades dos Estados Unidos. Por volta das 9h20 (de Brasília, o petróleo Brent para entrega em março subia 5,49%, a US$ 88,93 por b",
-"hora": "31/12 09:27",
-"p": 1798720052,
 "outros": []
 }
 ]
