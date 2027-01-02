@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 10:15",
+"atualizado": "02/01 10:17",
 "alertas": [
+{
+"id": 2383,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Parlamento do Iraque culpa EUA e Israel por ataques com mais de 40 mortos",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/ira-culpa-eua-e-israel-mortes-ataques.ghtm",
+"sub": "A Estrutura de Coordenação Xiita, órgão parlamentar que tem maioria no parlamento e governa o Iraque, atribuiu os ataques que deixaram mais de 40 mortos no país aos Estados Unidos e a Israel, segundo a agência de notícias irquiana Rudaw. Os ataques aconteceram ao mesmo tempo em que as duas nações at",
+"hora": "02/01 10:15",
+"p": 1798895705,
+"outros": []
+},
 {
 "id": 2381,
 "nota": 7,
