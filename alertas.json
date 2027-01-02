@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 21:11",
+"atualizado": "01/01 21:18",
 "alertas": [
+{
+"id": 2317,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Ataque ao Irã tem proporção raramente vista na era militar moderna, diz Trump",
+"link": "https://www1.folha.uol.com.br/mundo/2027/01/ataque-ao-ira-tem-proporcao-raramente-vista-na-era-militar-moderna-diz-trump.shtml",
+"sub": "O presidente dos Estados Unidos , Donald Trump , anunciou nesta sexta-feira (1º) a retomada dos bombardeios contra o Irã , horas depois de afirmar que não havia uma ofensiva iminente contra a República Islâmica, e disse que irá aniquilar diversos elementos do país em caso de retaliação. Leia mais (0",
+"hora": "01/01 21:13",
+"p": 1798848780,
+"outros": []
+},
 {
 "id": 2315,
 "nota": 8,
@@ -201,6 +212,11 @@
 "f": "Poder360",
 "t": "Irã reage a ataque dos EUA e lança mísseis contra Israel",
 "l": "https://www.poder360.com.br/poder-internacional/ira-reage-a-ataque-dos-eua-e-lanca-misseis-contra-israel/"
+},
+{
+"f": "UOL",
+"t": "Israel aciona defesa aérea após lançamento de mísseis do Irã",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/israel-aciona-defesa-aerea-apos-lancamento-de-misseis-do-ira.ghtm"
 }
 ]
 },
