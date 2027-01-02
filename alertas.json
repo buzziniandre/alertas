@@ -1,5 +1,5 @@
 {
-"atualizado": "02/01 09:18",
+"atualizado": "02/01 09:23",
 "alertas": [
 {
 "id": 2377,
@@ -728,7 +728,13 @@
 "sub": "Ataques aéreos no Oriente Médio atingem produtores de petróleo, elevando prêmio de risco e pressionando câmbio.",
 "hora": "01/01 23:13",
 "p": 1798856012,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Doze mortos na capital da Arábia Saudita por ataques iranianos (defesa civil)",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/02/doze-mortos-na-capital-da-arabia-saudita-por-ataques-iranianos-defesa-civil.htm"
+}
+]
 },
 {
 "id": 2338,
@@ -2665,43 +2671,6 @@
 "hora": "31/12 09:27",
 "p": 1798720052,
 "outros": []
-},
-{
-"id": 2231,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
-"link": "https://www.poder360.com.br/poder-economia/lci-e-lca-passam-a-pagar-ir-de-5-em-2027-veja-o-que-muda/",
-"sub": "Cobrança vale para títulos novos; aplicações antigas continuam isentas",
-"hora": "31/12 09:21",
-"p": 1798719717,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "LCI, LCA, CRI e CRA passam a ter cobrança de 5% de IR a partir de hoje",
-"l": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/lci-lca-cri-e-cra-passam-a-ter-cobranca-de-5-de-ir-a-partir-de-hoje/"
-},
-{
-"f": "UOL",
-"t": "LCI e LCA pagam IR a partir desta sexta (1º); veja o que muda nos papéis",
-"l": "https://economia.uol.com.br/noticias/redacao/2027/01/01/lci-e-lca-terao-imposto-de-5-em-2027-veja-quem-segue-isento.ghtm"
-},
-{
-"f": "Folha",
-"t": "LCIs e LCAs passam a pagar IR de 5% a partir desta sexta-feira (1º); entenda o que muda",
-"l": "https://www1.folha.uol.com.br/mercado/2027/01/lcis-e-lcas-passam-a-pagar-ir-de-5-a-partir-desta-sexta-feira-1o-entenda-o-que-muda.shtml"
-},
-{
-"f": "Valor",
-"t": "LCIs e LCAs passam a pagar IR de 5% a partir desta sexta-feira",
-"l": "https://valor.globo.com/financas/noticia/2027/01/01/lcis-e-lcas-passam-a-pagar-ir-de-5-pontos-percentuais-a-partir-desta-sexta-feira.ghtml"
-},
-{
-"f": "CBN",
-"t": "Entenda como fica a tributação de LCIs e LCAs a partir de 2027",
-"l": "https://cbn.globo.com/economia/noticia/2027/01/01/entenda-como-fica-a-tributacao-de-lcis-e-lcas-a-partir-de-2027.ghtml"
-}
-]
 }
 ]
 }
