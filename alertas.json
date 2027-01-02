@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 10:27",
+"atualizado": "02/01 10:29",
 "alertas": [
+{
+"id": 2387,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Ataque foi acertado após encontro de Trump e Eisenkot nos EUA, diz Israel",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/ataque-foi-acertado-apos-encontro-de-trump-e-eisenkot-nos-eua-diz-israel.ghtm",
+"sub": "Um porta-voz do governo israelense disse que o primeiro-ministro Gadi Einsekot e o presidente americano, Donald Trump, concordaram com uma ação militar conjunta contra o Irã durante o encontro que tiveram em Mar-a-Lago, na Flórida, EUA, no dia 22 de dezembro. Foi o primeiro encontro entre os dois ap",
+"hora": "02/01 10:26",
+"p": 1798896392,
+"outros": []
+},
 {
 "id": 2386,
 "nota": 7,
