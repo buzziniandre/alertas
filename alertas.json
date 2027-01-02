@@ -1,5 +1,5 @@
 {
-"atualizado": "02/01 05:32",
+"atualizado": "02/01 05:44",
 "alertas": [
 {
 "id": 2364,
@@ -131,6 +131,11 @@
 "f": "UOL",
 "t": "EUA e Israel retomam bombardeios ao Irã, que reage e ataca vários países do Golfo",
 "l": "https://noticias.uol.com.br/ultimas-noticias/rfi/2027/01/02/eua-e-israel-retomam-bombardeios-ao-ira-que-reage-e-ataca-varios-paises-do-golfo.htm"
+},
+{
+"f": "UOL",
+"t": "Ataques dos EUA e de Israel deixam ao menos 23 mortos no Irã e no Iraque",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/mortos-ataques-eua-israel-ira.ghtm"
 }
 ]
 },
@@ -2542,17 +2547,6 @@
 "sub": "O novo Ministério da Segurança Pública, que será comandado pelo vice-presidente Geraldo Alckmin ( PSB ), deve contar com cinco secretarias. Também fazem parte da estrutura a Polícia Federal e a Polícia Rodoviária Federal, essa última passará a atuar também em hidrovias e ferrovias. Leia mais (12/31/",
 "hora": "31/12 06:00",
 "p": 1798707600,
-"outros": []
-},
-{
-"id": 2223,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Posse será ‘a toque de caixa’ no Planalto, mas Lula pretende prestigiar Trabuco na Fazenda",
-"link": "https://www.estadao.com.br/politica/coluna-do-estadao/posse-sera-a-toque-de-caixa-no-planalto-mas-lula-pretende-prestigiar-trabuco-na-fazenda/",
-"sub": "Lula pretende prestigiar a posse de Trabuco no Ministério da Fazenda, sinalizando apoio à equipe econômica.",
-"hora": "31/12 05:30",
-"p": 1798705800,
 "outros": []
 }
 ]
