@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 23:15",
+"atualizado": "01/01 23:24",
 "alertas": [
+{
+"id": 2341,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Trump afirma que os EUA “provavelmente” atacarão o Monte Picareta “antes que tudo termine”",
+"link": "https://www.cnnbrasil.com.br/internacional/trump-afirma-que-os-eua-provavelmente-atacarao-o-monte-picareta-antes-que-tudo-termine/",
+"sub": "Ataque militar dos EUA a outro país altera prêmio de risco global e afeta o dólar.",
+"hora": "01/01 23:24",
+"p": 1798856690,
+"outros": []
+},
 {
 "id": 2340,
 "nota": 7,
