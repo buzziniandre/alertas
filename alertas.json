@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 22:30",
+"atualizado": "01/01 22:32",
 "alertas": [
+{
+"id": 2328,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "EUA concluiu que via diplomática com o Irã se esgotou, diz premiê de Israel.",
+"link": "https://www.metropoles.com/mundo/eua-concluiu-que-via-diplomatica-com-o-ira-se-esgotou-diz-premie-de-israel",
+"sub": "Premiê de Israel indica esgotamento da via diplomática com o Irã, mantendo prêmio de risco no petróleo e câmbio.",
+"hora": "01/01 22:32",
+"p": 1798853564,
+"outros": []
+},
 {
 "id": 2326,
 "nota": 8,
@@ -21,6 +32,17 @@
 "sub": "País islâmico foi alvo de uma ofensiva militar israelense e americana nesta sexta-feira",
 "hora": "01/01 22:28",
 "p": 1798853322,
+"outros": []
+},
+{
+"id": 2327,
+"nota": 8,
+"fonte": "CBN",
+"titulo": "Líder supremo do Irã estava em bunker atingido por ataque, diz jornal",
+"link": "https://cbn.globo.com/mundo/noticia/2027/01/01/lider-supremo-do-ira-estava-em-bunker-atingido-por-ataque-diz-jornal.ghtml",
+"sub": "O líder supremo do Irã, Mojtaba Khamenei, estava em um bunker na cidade de Mashhad atingido durante os ataques realizados por Estados Unidos e Israel nesta sexta-feira (1º), segundo informações do jornal The New York Times. O comandante da Guarda Revolucionária iraniana, general Ahmad Vehidi, também",
+"hora": "01/01 22:27",
+"p": 1798853235,
 "outros": []
 },
 {
