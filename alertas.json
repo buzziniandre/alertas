@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 23:27",
+"atualizado": "01/01 23:31",
 "alertas": [
+{
+"id": 2343,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Ataques ao Irã ameaçam provocar novo salto do petróleo, além de “ciclo de hostilidades crescentes em toda região”, dizem analistas",
+"link": "https://www.cnnbrasil.com.br/economia/money/mercado/ataques-ao-ira-ameacam-provocar-novo-salto-do-petroleo-alem-de-ciclo-de-hostilidades-crescentes-em-toda-regiao-dizem-analistas/",
+"sub": "Analistas alertam que ataques ao Irã podem gerar salto nos preços do petróleo e instabilidade global.",
+"hora": "01/01 23:31",
+"p": 1798857100,
+"outros": []
+},
 {
 "id": 2341,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "Ataque militar dos EUA a outro país altera prêmio de risco global e afeta o dólar.",
 "hora": "01/01 23:24",
 "p": 1798856690,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Trump diz que é \"muito provável\" atacar Montanha Pickaxe, suposto sítio nuclear iraniano: \"Não há nada a fazer\"",
+"l": "https://www.cnnbrasil.com.br/internacional/trump-afirma-que-os-eua-provavelmente-atacarao-o-monte-pickaxe-antes-que-tudo-termine/"
+}
+]
 },
 {
 "id": 2342,
@@ -26,6 +43,11 @@
 "f": "UOL",
 "t": "Novas explosões são ouvidas em Dubai (jornalistas da AFP)",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/novas-explosoes-sao-ouvidas-em-dubai-jornalistas-da-afp.htm"
+},
+{
+"f": "UOL",
+"t": "EUA está usando a \"mãe de todas as bombas\" contra o Irã, segundo a mídia americana",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/eua-esta-usando-a-mae-de-todas-as-bombas-contra-o-ira-segundo-a-midia-americana.htm"
 }
 ]
 },
