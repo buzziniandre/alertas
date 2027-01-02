@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 06:31",
+"atualizado": "02/01 07:28",
 "alertas": [
+{
+"id": 2369,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Bombardeios dos EUA mataram cientista nuclear e o ex-negociador, diz Irã",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/ataque-de-eua-e-israel-mata-cientista-nuclear-iraniano.ghtm",
+"sub": "O cientista nuclear iraniano Kamran Daneshjoo foi morto em um ataque aéreo atribuído aos Estados Unidos e a Israel, segundo a mídia estatal do Irã. Mais cedo em outro ataque, o conselheiro do líder supremo do Irã e ex-negociador nuclear Saeed Jalili também morreu em um ataque conjunto das tropas de",
+"hora": "02/01 07:26",
+"p": 1798885618,
+"outros": []
+},
 {
 "id": 2368,
 "nota": 7,
@@ -10,7 +21,23 @@
 "sub": "O presidente do Irã, Masud Pezeshkián, prometeu neste sábado (2) uma resposta \"arrasadora\" à nova onda de ataques dos Estados Unidos e de Israel, segundo a Al Jazeera.",
 "hora": "02/01 06:29",
 "p": 1798882154,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "China condena ofensiva e Alemanha convoca conselho de segurança; veja reações aos ataques dos EUA e de Israel contra o Irã",
+"l": "https://oglobo.globo.com/mundo/noticia/2027/01/02/china-condena-ofensiva-e-alemanha-convoca-conselho-de-seguranca-veja-reacoes-aos-ataques-dos-eua-e-de-israel-contra-o-ira.ghtml"
+},
+{
+"f": "UOL",
+"t": "Donald Trump publica gráfico com relatos de ataques em 159 locais do Irã",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/trump-publica-grafico-com-relatos-de-ataques-em-159-locais-do-ira.ghtm"
+},
+{
+"f": "CNN Brasil",
+"t": "Irã diz à CNN que ataques visam \"desviar a atenção\" de fracassos de Trump",
+"l": "https://www.cnnbrasil.com.br/internacional/ira-diz-a-cnn-que-ataques-visam-desviar-a-atencao-de-fracassos-de-trump/"
+}
+]
 },
 {
 "id": 2367,
@@ -32,7 +59,13 @@
 "sub": "Ataque com drones à embaixada dos EUA em Bagdá eleva risco geopolítico e prêmio de risco.",
 "hora": "02/01 05:57",
 "p": 1798880268,
-"outros": []
+"outros": [
+{
+"f": "CBN",
+"t": "Embaixadas dos EUA no Iraque e na Arábia Saudita são alvos de ataque do Irã em retaliação a bombadeios",
+"l": "https://cbn.globo.com/mundo/noticia/2027/01/02/embaixadas-dos-eua-no-iraque-e-na-arabia-saudita-sao-alvos-de-ataque-do-ira-em-retaliacao-a-bombadeios.ghtml"
+}
+]
 },
 {
 "id": 2365,
@@ -54,7 +87,13 @@
 "sub": "A embaixada dos Estados Unidos em Riad, capital da Arábia Saudita, foi atingida três vezes por drones neste sábado, informaram diplomatas ocidentais à AFP; um deles relatou também um incêndio no edifício. Segundo testemunhas, uma coluna de fumaça também era visível sobre a embaixada, local que já ha",
 "hora": "02/01 05:21",
 "p": 1798878073,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Embaixada dos EUA em Riad é atingida por drones e pega fogo",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/embaixada-dos-eua-em-riad-e-atingida-por-drones-e-pega-fogo.ghtm"
+}
+]
 },
 {
 "id": 2362,
@@ -180,6 +219,26 @@
 "f": "UOL",
 "t": "Ataques dos EUA e de Israel deixam ao menos 23 mortos no Irã e no Iraque",
 "l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/mortos-ataques-eua-israel-ira.ghtm"
+},
+{
+"f": "Metrópoles",
+"t": "Trump publica mapa de ataques ao Irã, com 159 locais atingidos",
+"l": "https://www.metropoles.com/mundo/trump-publica-mapa-de-ataques-ao-ira-com-159-locais-atingidos"
+},
+{
+"f": "Metrópoles",
+"t": "Novos ataques dos EUA contra o Irã deixam ao menos oito mortos",
+"l": "https://www.metropoles.com/mundo/ira-mortes-apos-novos-ataques-dos-eua-e-israel"
+},
+{
+"f": "UOL",
+"t": "Estados Unidos e Israel lançam novos bombardeios massivos contra o Irã",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/02/estados-unidos-e-israel-lancam-novos-bombardeios-massivos-contra-o-ira.htm"
+},
+{
+"f": "CNN Brasil",
+"t": "Trump diz ter atingido 159 locais no Irã; veja MAPA",
+"l": "https://www.cnnbrasil.com.br/internacional/trump-diz-ter-atingido-159-locais-no-ira-veja-mapa/"
 }
 ]
 },
@@ -224,6 +283,11 @@
 "f": "CNN Brasil",
 "t": "Instalação nuclear de Fordow é alvo de ataque dos EUA e de Israel, informa imprensa iraniana",
 "l": "https://www.cnnbrasil.com.br/internacional/instalacao-nuclear-de-fordow-e-alvo-de-ataque-dos-eua-e-de-israel-informa-imprensa-iraniana/"
+},
+{
+"f": "Metrópoles",
+"t": "Agência nuclear da ONU confirma bombardeios contra usina nuclear do Irã",
+"l": "https://www.metropoles.com/mundo/agencia-nuclear-da-onu-confirma-bombardeios-contra-usina-nuclear-do-ira"
 }
 ]
 },
@@ -420,6 +484,11 @@
 "f": "UOL",
 "t": "Ataque de EUA e Israel mata ex-negociador nuclear do Irã Saeed Jalili",
 "l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/ataque-de-eua-e-israel-mata-ex-negociador-nuclear-do-ira-saeed-jalili.ghtm"
+},
+{
+"f": "CNN Brasil",
+"t": "Ex-ministro do Irã ligado a pesquisa de armas nucleares é morto em ataque",
+"l": "https://www.cnnbrasil.com.br/internacional/ex-ministro-do-ira-ligado-a-pesquisa-de-armas-nucleares-e-morto-em-ataque/"
 }
 ]
 },
@@ -596,6 +665,11 @@
 "f": "CNN Brasil",
 "t": "Secretário de Defesa anuncia ataque dos EUA e reitera alegações de Trump sobre planos terroristas iranianos",
 "l": "https://www.cnnbrasil.com.br/internacional/secretario-de-defesa-anuncia-ataque-dos-eua-e-reitera-alegacoes-de-trump-sobre-planos-terroristas-iranianos/"
+},
+{
+"f": "Folha",
+"t": "Guerra no Irã se intensifica com ataques no Golfo e ameaças ao transporte de petróleo",
+"l": "https://www1.folha.uol.com.br/mundo/2027/01/guerra-no-ira-se-intensifica-com-ataques-no-golfo-e-ameacas-ao-transporte-de-petroleo.shtml"
 }
 ]
 },
