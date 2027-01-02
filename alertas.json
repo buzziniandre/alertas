@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 22:50",
+"atualizado": "01/01 22:57",
 "alertas": [
+{
+"id": 2335,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Bunker de líder supremo do Irã é atingido por ataque de EUA e Israel",
+"link": "https://www.metropoles.com/mundo/bunker-de-lider-supremo-do-ira-e-atingido-por-ataque-de-eua-e-israel",
+"sub": "De acordo com o jornal The New York Times, o aiatolá Mojtaba Khamenei estava com um comandante militar no momento do ataque",
+"hora": "01/01 22:56",
+"p": 1798855014,
+"outros": []
+},
 {
 "id": 2334,
 "nota": 7,
@@ -371,7 +382,13 @@
 "sub": "Ataques de EUA e Israel miram cúpula iraniana, elevando prêmio de risco no petróleo e impacto no câmbio",
 "hora": "01/01 20:44",
 "p": 1798847069,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "O que sabemos sobre Mojtaba Khamenei, líder iraniano que, segundo fontes, foi alvo de ataques",
+"l": "https://www.cnnbrasil.com.br/internacional/o-que-sabemos-sobre-mojtaba-khamenei-lider-iraniano-que-segundo-fontes-foi-alvo-de-ataques/"
+}
+]
 },
 {
 "id": 2310,
@@ -2181,23 +2198,6 @@
 "hora": "31/12 00:10",
 "p": 1798686600,
 "outros": []
-},
-{
-"id": 2217,
-"nota": 7,
-"fonte": "Poder360",
-"titulo": "Estatais acumulam rombo de R$ 14,2 bilhões até novembro",
-"link": "https://www.poder360.com.br/poder-economia/estatais-acumulam-rombo-de-r-142-bilhoes-ate-novembro/",
-"sub": "Só no 11º mês de 2026, o deficit primário somou R$ 2,4 bilhões, segundo o Banco Central",
-"hora": "30/12 22:55",
-"p": 1798682147,
-"outros": [
-{
-"f": "Folha",
-"t": "Governo quer levar a estados modelo de núcleo que unifica área administrativa de ministérios",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/governo-quer-levar-a-estados-modelo-de-nucleo-que-unifica-area-administrativa-de-ministerios.shtml"
-}
-]
 }
 ]
 }
