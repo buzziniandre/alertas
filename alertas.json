@@ -1,5 +1,5 @@
 {
-"atualizado": "02/01 08:29",
+"atualizado": "02/01 08:33",
 "alertas": [
 {
 "id": 2374,
@@ -376,6 +376,11 @@
 "f": "Metrópoles",
 "t": "Agência nuclear da ONU confirma bombardeios contra usina nuclear do Irã",
 "l": "https://www.metropoles.com/mundo/agencia-nuclear-da-onu-confirma-bombardeios-contra-usina-nuclear-do-ira"
+},
+{
+"f": "UOL",
+"t": "Exército israelense afirma que realiza um grande ataque contra a instalação nuclear iraniana de Natanz",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/02/exercito-israelense-afirma-que-realiza-um-grande-ataque-contra-a-instalacao-nuclear-iraniana-de-natanz.htm"
 }
 ]
 },
@@ -2678,68 +2683,6 @@
 "hora": "31/12 08:36",
 "p": 1798717019,
 "outros": []
-},
-{
-"id": 2226,
-"nota": 9,
-"fonte": "G1",
-"titulo": "Governo mantém desoneração do etanol até o fim de janeiro, mas reduz benefício da gasolina em R$ 0,10 por litro",
-"link": "https://g1.globo.com/economia/noticia/2026/12/31/governo-mantem-desoneracao-do-etanol-ate-o-fim-de-janeiro-mas-reduz-beneficio-da-gasolina-em-r-010-por-litro.ghtml",
-"sub": "O Ministério da Fazenda informou nesta quinta-feira (31) que o governo decidiu manter a desoneração sobre o etanol e sobre a gasolina até o fim de janeiro. Entretanto, o subsídio para a gasolina foi reduzido em R$ 0,10. Ao invés de R$ 0,89 por litro, será de R$ 0,79 por litro a partir do início de 2",
-"hora": "31/12 08:27",
-"p": 1798716459,
-"outros": [
-{
-"f": "CNN Brasil",
-"t": "Governo prorroga desoneração da gasolina até 31 de janeiro",
-"l": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro/"
-},
-{
-"f": "Poder360",
-"t": "Desoneração da gasolina vai até 31 de janeiro, com novo corte",
-"l": "https://www.poder360.com.br/poder-economia/desoneracao-da-gasolina-vai-ate-31-de-janeiro-com-novo-corte/"
-},
-{
-"f": "O Globo",
-"t": "Governo prorroga desoneração da gasolina até o fim de janeiro, mas reduz desconto",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/31/governo-prorroga-desoneracao-da-gasolina-ate-o-fim-de-janeiro-mas-reduz-desconto.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Governo prorroga desoneração da gasolina, mas reduz desconto. Veja quanto a medida deve custar",
-"l": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/governo-prorroga-desoneracao-da-gasolina-mas-reduz-desconto-veja-quanto-a-medida-deve-custar.ghtml"
-},
-{
-"f": "Folha",
-"t": "Governo prorroga desoneração da gasolina até 31 de janeiro com custo de R$ 1,8 bi",
-"l": "https://www1.folha.uol.com.br/mercado/2026/12/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-com-custo-de-r-18-bi.shtml"
-},
-{
-"f": "Valor",
-"t": "Governo federal prorroga desoneração da gasolina até 31 de janeiro",
-"l": "https://valor.globo.com/brasil/noticia/2026/12/31/governo-federal-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro.ghtml"
-},
-{
-"f": "UOL",
-"t": "Governo prorroga desoneração da gasolina até 31 de janeiro e reduz desconto",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/31/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-e-reduz-desconto.ghtm"
-},
-{
-"f": "Metrópoles",
-"t": "Governo prorroga desoneração da gasolina até 31/1, mas reduz desconto",
-"l": "https://www.metropoles.com/brasil/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-de-2027"
-},
-{
-"f": "Veja",
-"t": "Governo prorroga desoneração da gasolina para até 31 de janeiro de 2027",
-"l": "https://veja.abril.com.br/economia/governo-prorroga-desoneracao-da-gasolina-para-ate-31-de-janeiro-de-2027/"
-},
-{
-"f": "Estadão",
-"t": "Governo prorroga desoneração da gasolina até 31 de janeiro, mas reduz desconto em R$ 0,10",
-"l": "https://www.estadao.com.br/economia/desconto-por-litro-da-gasolina-cai-r-010-em-janeiro/"
-}
-]
 },
 {
 "id": 2227,
