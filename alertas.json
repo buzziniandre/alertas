@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 22:37",
+"atualizado": "01/01 22:44",
 "alertas": [
+{
+"id": 2332,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Local onde estava o líder supremo do Irã foi atingido em ataque dos EUA e Israel",
+"link": "https://veja.abril.com.br/mundo/local-onde-estava-o-lider-supremo-do-ira-foi-atingido-em-ataque-dos-eua-e-israel/",
+"sub": "EUA e Israel retomaram ofensiva militar contra o país islâmico nesta sexta-feira; New York Times aponta que Khamenei foi atingido",
+"hora": "01/01 22:42",
+"p": 1798854129,
+"outros": []
+},
 {
 "id": 2331,
 "nota": 7,
