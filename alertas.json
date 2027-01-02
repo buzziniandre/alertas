@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 09:52",
+"atualizado": "02/01 10:01",
 "alertas": [
+{
+"id": 2379,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Governo Lula fala em pente-fino desde 2023; iniciativas anteriores falharam",
+"link": "https://www.poder360.com.br/poder-governo/governo-lula-fala-em-pente-fino-desde-2023-iniciativas-anteriores-falharam/",
+"sub": "União gastou R$ 86 bilhões a mais que o esperado com benefícios de 2023 a 2025; governo agora estima economizar R$ 16 bi em 2027",
+"hora": "02/01 10:00",
+"p": 1798894802,
+"outros": []
+},
 {
 "id": 2378,
 "nota": 7,
@@ -390,6 +401,11 @@
 "f": "CNN Brasil",
 "t": "Restos de míssil iraniano caem na Cisjordânia em meio a ataques dos EUA-Israel; veja imagem",
 "l": "https://www.cnnbrasil.com.br/internacional/restos-de-missil-iraniano-caem-na-cisjordania-em-meio-a-ataques-dos-eua-israel-veja-imagem/"
+},
+{
+"f": "CNN Brasil",
+"t": "Irã lança nova onda de mísseis contra Israel após ataques conjuntos com EUA",
+"l": "https://www.cnnbrasil.com.br/internacional/ira-lanca-nova-onda-de-misseis-contra-israel-apos-ataques-conjuntos-com-eua/"
 }
 ]
 },
@@ -517,7 +533,13 @@
 "sub": "Relatório de inteligência dos EUA indica aprimoramento de meios para guerra química e biológica pelo Irã, impactando prêmio de risco.",
 "hora": "02/01 00:19",
 "p": 1798859951,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Irã nega alegação de Trump sobre desenvolvimento de armas químicas",
+"l": "https://www.poder360.com.br/poder-internacional/ira-nega-alegacao-de-trump-sobre-desenvolvimento-de-armas-quimicas/"
+}
+]
 },
 {
 "id": 2352,
@@ -884,6 +906,11 @@
 "f": "UOL",
 "t": "Cinco mortos em ataques no oeste do Iraque",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/02/cinco-mortos-em-ataques-no-oeste-do-iraque.htm"
+},
+{
+"f": "CNN Brasil",
+"t": "Por que o Iraque é alvo de bombardeios em meio à ofensiva dos EUA e Israel contra o Irã? Entenda",
+"l": "https://www.cnnbrasil.com.br/internacional/por-que-o-iraque-e-alvo-de-bombardeios-em-meio-a-ofensiva-dos-eua-e-israel-contra-o-ira-entenda/"
 }
 ]
 },
@@ -1668,7 +1695,13 @@
 "sub": "Os Estados Unidos se preparam para uma possível segunda rodada de ataques contra Cuba e renovaram amplas exigências aos líderes da ilha. A informação foi revelada hoje pelo jornal americano \"The Wall Street Journal\", que citou autoridades norte-americanas.",
 "hora": "01/01 18:47",
 "p": 1798840027,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Fachin quer reunir ministros da Comissão de Regimento para buscar consenso sobre mudanças nas regras do STF",
+"l": "https://www.cnnbrasil.com.br/politica/fachin-quer-reunir-ministros-da-comissao-de-regimento-para-buscar-consenso-sobre-mudancas-nas-regras-do-stf/"
+}
+]
 },
 {
 "id": 2290,
