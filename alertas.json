@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 00:32",
+"atualizado": "02/01 00:57",
 "alertas": [
+{
+"id": 2355,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Estados Unidos e Israel retomam guerra e atacam Irã, que retalia",
+"link": "https://www1.folha.uol.com.br/mundo/2027/01/eua-e-israel-lancam-ataques-contra-ira.shtml",
+"sub": "Manchete atualizada (antes: “EUA e Israel retomam ataques contra Irã; explosões são ouvidas em várias cidades”). Forças dos Estados Unidos e de Israel lançaram ataques contra o Irã nesta sexta-feira (1º), em uma ofensiva que pode marcar a retomada da guerra em larga escala no Oriente Médio . O presi",
+"hora": "02/01 00:57",
+"p": 1798862264,
+"outros": []
+},
 {
 "id": 2354,
 "nota": 7,
@@ -32,7 +43,18 @@
 "sub": "Irã diz que EUA e Israel atacaram instalação nuclear de Fordo",
 "hora": "02/01 00:12",
 "p": 1798859539,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Irã diz que EUA e Israel atacaram instalação nuclear de Fordow; conheça o local",
+"l": "https://oglobo.globo.com/mundo/noticia/2027/01/02/ira-diz-que-eua-e-israel-atacaram-instalacao-nuclear-de-fordow-conheca-o-local.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Instalação nuclear de Fordow é alvo de ataque dos EUA e de Israel, informa imprensa iraniana",
+"l": "https://www.cnnbrasil.com.br/internacional/instalacao-nuclear-de-fordow-e-alvo-de-ataque-dos-eua-e-de-israel-informa-imprensa-iraniana/"
+}
+]
 },
 {
 "id": 2350,
@@ -420,7 +442,13 @@
 "sub": "O líder supremo do Irã, Mojtaba Khamenei, estava em um bunker na cidade de Mashhad atingido durante os ataques realizados por Estados Unidos e Israel nesta sexta-feira (1º), segundo informações do jornal The New York Times. O comandante da Guarda Revolucionária iraniana, general Ahmad Vehidi, também",
 "hora": "01/01 22:27",
 "p": 1798853235,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Trump: EUA atingiram local onde estava o Líder Supremo do Irã, Mojtaba Khamenei",
+"l": "https://www.cnnbrasil.com.br/internacional/trump-eua-atingiram-local-onde-estava-o-lider-supremo-do-ira-mojtaba-khamenei/"
+}
+]
 },
 {
 "id": 2324,
@@ -615,11 +643,6 @@
 "f": "UOL",
 "t": "EUA e Israel fazem novos ataques ao Irã após dez meses de guerra; vídeo",
 "l": "https://mais.uol.com.br/v/17436209"
-},
-{
-"f": "Folha",
-"t": "EUA e Israel retomam ataques contra Irã; explosões são ouvidas em várias cidades",
-"l": "https://www1.folha.uol.com.br/mundo/2027/01/eua-e-israel-lancam-ataques-contra-ira.shtml"
 },
 {
 "f": "UOL",
@@ -1250,6 +1273,11 @@
 "f": "Poder360",
 "t": "Lula veta regra que livrava Congresso de cortes no Orçamento",
 "l": "https://www.poder360.com.br/poder-governo/lula-veta-regra-que-livrava-congresso-de-cortes-no-orcamento/"
+},
+{
+"f": "PlatôBR",
+"t": "Lula puxa Congresso e Judiciário para a conta do aperto fiscal",
+"l": "https://platobr.com.br/lula-puxa-congresso-e-judiciario-para-a-conta-do-aperto-fiscal"
 }
 ]
 },
