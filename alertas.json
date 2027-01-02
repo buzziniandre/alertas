@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 10:31",
+"atualizado": "02/01 10:33",
 "alertas": [
+{
+"id": 2390,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Ministro das Relações Exteriores do Irã diz à CNN que está confiante de que o líder supremo está \"bem\"",
+"link": "https://www.cnnbrasil.com.br/internacional/ministro-das-relacoes-exteriores-do-ira-diz-a-cnn-que-esta-confiante-de-que-o-lider-supremo-esta-bem/",
+"sub": "Irã indica que líder supremo está bem após ataques, impactando prêmio de risco do petróleo e câmbio.",
+"hora": "02/01 10:33",
+"p": 1798896827,
+"outros": []
+},
 {
 "id": 2389,
 "nota": 7,
@@ -2875,17 +2886,6 @@
 "l": "https://www.cnnbrasil.com.br/agro/quem-e-murilo-galdino-novo-ministro-da-pesca-e-aquicultura/"
 }
 ]
-},
-{
-"id": 2235,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Novo ministro da Justiça escolhe Bruno Salles para criar pasta de reforma do Judiciário e mulheres para quatro secretarias",
-"link": "https://www.cnnbrasil.com.br/politica/novo-ministro-da-justica-escolhe-bruno-salles-para-criar-pasta-de-reforma-do-judiciario-e-mulheres-para-quatro-secretarias/",
-"sub": "Novo ministro da Justiça define secretários e cria pasta de reforma do Judiciário na equipe.",
-"hora": "31/12 10:33",
-"p": 1798724001,
-"outros": []
 }
 ]
 }
