@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 00:19",
+"atualizado": "02/01 00:23",
 "alertas": [
+{
+"id": 2354,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Irã divulga imagens dos ataques com drones e mísseis realizados contra Israel",
+"link": "https://www.cnnbrasil.com.br/internacional/ira-divulga-imagens-dos-ataques-com-drones-e-misseis-realizados-contra-israel/",
+"sub": "Irã divulga imagens de ataques a Israel, mantendo tensão militar no Oriente Médio e prêmio de risco.",
+"hora": "02/01 00:23",
+"p": 1798860220,
+"outros": []
+},
 {
 "id": 2353,
 "nota": 7,
