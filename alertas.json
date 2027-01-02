@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 21:36",
+"atualizado": "01/01 21:43",
 "alertas": [
 {
 "id": 2320,
@@ -10,7 +10,13 @@
 "sub": "Israel e Estados Unidos atacam instalações ligadas ao programa de armas químicas do Irã e indústrias que abastecem seu programa nuclear, segundo autoridades militares israelenses citadas pelo jornal israelense Jerusalem Post.",
 "hora": "01/01 21:34",
 "p": 1798850068,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "EUA têm como alvo instalações químicas e nucleares, além de instalações relacionadas a drones e mísseis no Irã",
+"l": "https://www.cnnbrasil.com.br/internacional/eua-tem-como-alvo-instalacoes-quimicas-e-nucleares-alem-de-instalacoes-relacionadas-a-drones-e-misseis-no-ira/"
+}
+]
 },
 {
 "id": 2319,
@@ -76,7 +82,18 @@
 "sub": "Manchete atualizada (antes: “EUA e Israel retomam ataques ao Irã”). A agência de notícias Axios informou na noite desta sexta-feira que lançaram novos ataques ao território do Irã, ao mesmo tempo em que a agência de notícias semioficial iraniana Fars relatou que pelo menos três grandes explosões for",
 "hora": "01/01 21:07",
 "p": 1798848435,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "EUA e Israel fazem novos ataques ao Irã após dez meses de guerra; vídeo",
+"l": "https://mais.uol.com.br/v/17436209"
+},
+{
+"f": "Folha",
+"t": "EUA e Israel retomam ataques contra Irã; explosões são ouvidas em várias cidades",
+"l": "https://www1.folha.uol.com.br/mundo/2027/01/eua-e-israel-lancam-ataques-contra-ira.shtml"
+}
+]
 },
 {
 "id": 2312,
@@ -211,6 +228,33 @@
 "outros": []
 },
 {
+"id": 2299,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "EUA e Israel lançam novos ataques contra o Irã",
+"link": "https://sbtnews.sbt.com.br/noticia/mundo/explosoes-sao-ouvidas-em-teera-diz-midia-estatal-iraniana",
+"sub": "Manchete atualizada (antes: “Explosões são ouvidas em Teerã, diz mídia estatal iraniana”). TV estatal iraniana, agência Fars e Guarda Revolucionária confirmaram os relatos; três explosões foram registradas em Mashhad",
+"hora": "01/01 20:26",
+"p": 1798845970,
+"outros": [
+{
+"f": "O Globo",
+"t": "EUA e Israel lançam novos ataques aéreos contra o Irã; explosões são ouvidas em três cidades, incluindo Teerã",
+"l": "https://oglobo.globo.com/mundo/noticia/2027/01/01/ira-relata-explosoes-na-segunda-maior-cidade-do-pais.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "EUA e Israel lançam novos ataques aéreos contra o Irã; veja o que sabemos até o momento",
+"l": "https://www.cnnbrasil.com.br/internacional/eua-e-israel-lancam-novos-ataques-aereos-contra-o-ira-dizem-fontes/"
+},
+{
+"f": "UOL",
+"t": "EUA e Israel lançam novos ataques aéreos contra o Irã após meses de pausa nos combates",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2027/01/01/eua-e-israel-lancam-novos-ataques-aereos-contra-o-ira-apos-meses-de-pausa-nos-combates.htm"
+}
+]
+},
+{
 "id": 2303,
 "nota": 7,
 "fonte": "UOL",
@@ -298,38 +342,6 @@
 "f": "UOL",
 "t": "Irã e Israel voltam a atacar o Irã",
 "l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2027/01/01/ira-e-israel-voltam-a-atacar-o-ira.htm"
-}
-]
-},
-{
-"id": 2299,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "EUA e Israel lançam ataques contra Irã",
-"link": "https://www1.folha.uol.com.br/mundo/2027/01/eua-e-israel-lancam-ataques-contra-ira.shtml",
-"sub": "Os Estados Unidos e Israel lançaram ataques contra o Irã nesta sexta-feira (1º), afirmaram autoridades americanas e israelenses. A ofensiva pode representar uma retomada da guerra em larga escala no Oriente Médio . Leia mais (01/01/2027 - 20h13)",
-"hora": "01/01 20:13",
-"p": 1798845180,
-"outros": [
-{
-"f": "SBT News",
-"t": "EUA e Israel lançam novos ataques contra o Irã",
-"l": "https://sbtnews.sbt.com.br/noticia/mundo/explosoes-sao-ouvidas-em-teera-diz-midia-estatal-iraniana"
-},
-{
-"f": "O Globo",
-"t": "EUA e Israel lançam novos ataques aéreos contra o Irã; explosões são ouvidas em três cidades, incluindo Teerã",
-"l": "https://oglobo.globo.com/mundo/noticia/2027/01/01/ira-relata-explosoes-na-segunda-maior-cidade-do-pais.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "EUA e Israel lançam novos ataques aéreos contra o Irã; veja o que sabemos até o momento",
-"l": "https://www.cnnbrasil.com.br/internacional/eua-e-israel-lancam-novos-ataques-aereos-contra-o-ira-dizem-fontes/"
-},
-{
-"f": "UOL",
-"t": "EUA e Israel lançam novos ataques aéreos contra o Irã após meses de pausa nos combates",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2027/01/01/eua-e-israel-lancam-novos-ataques-aereos-contra-o-ira-apos-meses-de-pausa-nos-combates.htm"
 }
 ]
 },
