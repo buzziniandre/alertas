@@ -1,5 +1,5 @@
 {
-"atualizado": "02/01 04:29",
+"atualizado": "02/01 04:34",
 "alertas": [
 {
 "id": 2362,
@@ -11,6 +11,23 @@
 "hora": "02/01 04:27",
 "p": 1798874846,
 "outros": []
+},
+{
+"id": 2363,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Guardiães da Revolução do Irã afirmam ter atacado Omã; fortes explosões também foram ouvidas em Dubai e no Bahrein",
+"link": "https://oglobo.globo.com/mundo/noticia/2027/01/02/guardiaes-da-revolucao-do-ira-afirmam-ter-atacado-oma-fortes-explosoes-tambem-foram-ouvidas-em-dubai-e-no-bahrein.ghtml",
+"sub": "O corpo dos Guardiães da Revolução do Irã afirmou, neste sábado, ter atacado \"diversas instalações militares dos Estados Unidos na região\" do Golfo, incluindo infraestrutura de comunicação via satélite em Omã. Ao longo do dia, também foram ouvidas fortes explosões em Dubai — logo após o envio de um",
+"hora": "02/01 04:25",
+"p": 1798874737,
+"outros": [
+{
+"f": "UOL",
+"t": "Trump acusa Irã de planejar ataque químico nos EUA; Teerã nega",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/trump-acusa-ira-de-planejar-ataque-quimico-nos-eua-teera-nega-busca-por-bomba.ghtm"
+}
+]
 },
 {
 "id": 2361,
