@@ -1,6 +1,28 @@
 {
-"atualizado": "01/01 22:13",
+"atualizado": "01/01 22:30",
 "alertas": [
+{
+"id": 2326,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "EUA lançam \"mãe de todas as bombas\" contra o Irã, dizem fontes",
+"link": "https://www.cnnbrasil.com.br/internacional/eua-lancam-mae-de-todas-as-bombas-contra-o-ira-dizem-fontes/",
+"sub": "EUA lançam bomba de grande porte contra o Irã, intensificando conflito e gerando choque no petróleo e dólar",
+"hora": "01/01 22:30",
+"p": 1798853419,
+"outros": []
+},
+{
+"id": 2325,
+"nota": 8,
+"fonte": "Veja",
+"titulo": "Irã responde a ataque lançando mísseis contra Jerusalém; Israel fecha espaço aéreo",
+"link": "https://veja.abril.com.br/mundo/ira-responde-a-ataque-lancando-misseis-contra-jerusalem-israel-fecha-espaco-aereo/",
+"sub": "País islâmico foi alvo de uma ofensiva militar israelense e americana nesta sexta-feira",
+"hora": "01/01 22:28",
+"p": 1798853322,
+"outros": []
+},
 {
 "id": 2324,
 "nota": 7,
@@ -15,6 +37,31 @@
 "f": "O Globo",
 "t": "EUA e Israel lançam novos ataques aéreos contra o Irã; Teerã promete resposta 'esmagadora e decisiva'",
 "l": "https://oglobo.globo.com/mundo/noticia/2027/01/01/ira-relata-explosoes-na-segunda-maior-cidade-do-pais.ghtml"
+},
+{
+"f": "UOL",
+"t": "Países da região registram ataques após ofensiva dos EUA e Israel ao Irã",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/paises-da-regiao-registram-ataques-apos-ofensiva-dos-eua-e-israel-ao-ira.ghtm"
+},
+{
+"f": "CNN Brasil",
+"t": "Iraque afirma que quatro locais, incluindo quartel-general das Forças de Mobilização Popular em Bagdá, foram alvo de ataques",
+"l": "https://www.cnnbrasil.com.br/internacional/iraque-afirma-que-quatro-locais-incluindo-quartel-general-das-forcas-de-mobilizacao-popular-em-bagda-foram-alvo-de-ataques/"
+},
+{
+"f": "CNN Brasil",
+"t": "Premiê de Israel diz que ataques ao Irã podem ser \"esforço prolongando, mas estamos determinados\"",
+"l": "https://www.cnnbrasil.com.br/internacional/premie-de-israel-diz-que-ataques-ao-ira-podem-ser-esforco-prolongando-mas-estamos-determinados/"
+},
+{
+"f": "CNN Brasil",
+"t": "Exército de Israel diz estar preparado para resposta em múltiplas frentes; país usa sistema de defesa de 3 níveis contra mísseis",
+"l": "https://www.cnnbrasil.com.br/internacional/exercito-de-israel-diz-estar-preparado-para-resposta-em-multiplas-frentes-pais-usa-sistema-de-defesa-de-3-niveis-contra-misseis/"
+},
+{
+"f": "CNN Brasil",
+"t": "Irã afirma estar realizando ataques \"pesados ​​e devastadores\" contra alvos americanos e israelenses",
+"l": "https://www.cnnbrasil.com.br/internacional/ira-afirma-estar-realizando-ataques-pesados-e-devastadores-contra-alvos-americanos-e-israelenses/"
 }
 ]
 },
@@ -202,6 +249,11 @@
 "f": "CNN Brasil",
 "t": "Espaço aéreo do Irã está fechado e hospitais operam em alerta máximo",
 "l": "https://www.cnnbrasil.com.br/internacional/espaco-aereo-do-ira-esta-fechado-e-hospitais-operam-em-alerta-maximo/"
+},
+{
+"f": "UOL",
+"t": "Trump diz que os EUA atacaram o Irã com mísseis e drones",
+"l": "https://mais.uol.com.br/v/17436215"
 }
 ]
 },
