@@ -1,5 +1,5 @@
 {
-"atualizado": "02/01 09:03",
+"atualizado": "02/01 09:18",
 "alertas": [
 {
 "id": 2377,
@@ -110,7 +110,13 @@
 "sub": "O cientista nuclear iraniano Kamran Daneshjoo foi morto em um ataque aéreo atribuído aos Estados Unidos e a Israel, segundo a mídia estatal do Irã. Mais cedo em outro ataque, o conselheiro do líder supremo do Irã e ex-negociador nuclear Saeed Jalili também morreu em um ataque conjunto das tropas de",
 "hora": "02/01 07:26",
 "p": 1798885618,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Irã confirma morte de 2º ex-negociador nuclear e três membros da Guarda",
+"l": "https://www.metropoles.com/mundo/ira-confirma-morte-de-2o-ex-negociador-nuclear-e-tres-membros-da-guarda"
+}
+]
 },
 {
 "id": 2368,
@@ -219,6 +225,11 @@
 "f": "UOL",
 "t": "Embaixada dos EUA em Riad é atingida por drones e pega fogo",
 "l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/embaixada-dos-eua-em-riad-e-atingida-por-drones-e-pega-fogo.ghtm"
+},
+{
+"f": "SBT News",
+"t": "Embaixadas dos EUA no Iraque, Catar e Arábia Saudita são alvos de ataques",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/embaixadas-dos-eua-no-iraque-catar-e-arabia-saudita-sao-atacadas-com-drones"
 }
 ]
 },
@@ -231,7 +242,13 @@
 "sub": "O secretário de imprensa da Casa Branca, Mike Waltz, afirmou que a inteligência dos Estados Unidos tinha planos do Irã para assassinar o presidente Donald Trump e outras autoridades norte-americanas.",
 "hora": "02/01 04:27",
 "p": 1798874846,
-"outros": []
+"outros": [
+{
+"f": "Poder360",
+"t": "Casa Branca diz que Irã tinha planos para matar Trump e JD Vance",
+"l": "https://www.poder360.com.br/poder-internacional/casa-branca-diz-que-ira-tinha-planos-para-matar-trump-e-jd-vance/"
+}
+]
 },
 {
 "id": 2363,
@@ -264,7 +281,13 @@
 "sub": "Os ataques aéreos realizados por Estados Unidos e Israel contra o Irã deste sábado (2) tiveram entre seus possíveis alvos Mojtaba Khamenei, líder supremo do país, que estaria na cidade de Mashhad. Segundo dois oficiais israelenses ouvidos pelo New York Times, ele teria sido um dos alvos da ofensiva",
 "hora": "02/01 04:00",
 "p": 1798873201,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Quem é Motjaba Khamenei, líder supremo do Irã alvo de ataques dos EUA",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/quem-e-motjaba-khamenei-lider-supremo-do-ira-alvo-de-ataques-eua-israel.htm"
+}
+]
 },
 {
 "id": 2360,
@@ -403,6 +426,16 @@
 "f": "UOL",
 "t": "Últimos acontecimentos da guerra no Oriente Médio",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/02/ultimos-acontecimentos-da-guerra-no-oriente-medio.htm"
+},
+{
+"f": "UOL",
+"t": "O que se sabe sobre os novos ataques de EUA e Israel contra o Irã",
+"l": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2027/01/02/o-que-se-sabe-sobre-os-novos-ataques-de-eua-e-israel-contra-o-ira.htm"
+},
+{
+"f": "Veja",
+"t": "Ataque ao Irã Parte 2: dessa vez resultado não pode ser inconclusivo",
+"l": "https://veja.abril.com.br/coluna/mundialista/ataque-ao-ira-parte-2-dessa-vez-resultado-nao-pode-ser-inconclusivo/"
 }
 ]
 },
@@ -1670,6 +1703,11 @@
 "f": "Veja",
 "t": "Petrobras reduz preço do querosene de aviação em 20,9% em janeiro",
 "l": "https://veja.abril.com.br/economia/petrobras-reduz-preco-do-querosene-de-aviacao-em-209-em-janeiro/"
+},
+{
+"f": "G1",
+"t": "Petrobras reduz preço do querosene de aviação em 20,9% para distribuidoras",
+"l": "https://g1.globo.com/economia/noticia/2027/01/02/petrobras-reduz-preco-do-querosene-de-aviacao-em-20percent-para-distribuidoras.ghtml"
 }
 ]
 },
@@ -2662,48 +2700,6 @@
 "f": "CBN",
 "t": "Entenda como fica a tributação de LCIs e LCAs a partir de 2027",
 "l": "https://cbn.globo.com/economia/noticia/2027/01/01/entenda-como-fica-a-tributacao-de-lcis-e-lcas-a-partir-de-2027.ghtml"
-}
-]
-},
-{
-"id": 2230,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Irã diz estar pronto para guerra diante de possíveis ataques dos EUA",
-"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/31/ira-diz-estar-pronto-para-guerra-diante-de-possiveis-ataques-dos-eua.ghtm",
-"sub": "O ministro das Relações Exteriores do Irã, Abbas Araghchi, disse hoje que o país está pronto para a guerra. As informações são do The New York Times.",
-"hora": "31/12 09:15",
-"p": 1798719339,
-"outros": [
-{
-"f": "UOL",
-"t": "Irã afirma que suas tropas estão \"prontas\" ante um eventual ataque dos EUA",
-"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/31/ira-afirma-que-suas-tropas-estao-prontas-ante-um-eventual-ataque-dos-eua.htm"
-},
-{
-"f": "Folha",
-"t": "Irã diz estar mais pronto do que nunca para voltar à guerra contra os EUA",
-"l": "https://www1.folha.uol.com.br/mundo/2026/12/ira-diz-estar-mais-pronto-do-que-nunca-para-voltar-a-guerra-contra-os-eua.shtml"
-},
-{
-"f": "Metrópoles",
-"t": "Irã ameaça resposta a novos ataques dos EUA: “Estamos prontos para agir”",
-"l": "https://www.metropoles.com/mundo/ira-ameaca-resposta-a-novos-ataques-dos-eua-estamos-prontos-para-agir"
-},
-{
-"f": "UOL",
-"t": "Irã diz estar pronto para nova guerra enquanto Trump avalia retomar ataques",
-"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/31/ira-diz-estar-pronto-para-nova-guerra-enquanto-trump-avalia-retomar-ataques.htm"
-},
-{
-"f": "Valor",
-"t": "Irã diz estar pronto para nova guerra enquanto Trump avalia retomar ataques",
-"l": "https://valor.globo.com/mundo/noticia/2026/12/31/ir-diz-estar-pronto-para-nova-guerra-enquanto-trump-avalia-retomar-ataques.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Irã ameaça guerra \"dolorosa\" no Oriente Médio caso EUA realizem um novo ataque",
-"l": "https://www.cnnbrasil.com.br/internacional/ira-ameaca-guerra-dolorosa-no-oriente-medio-caso-eua-realizem-um-novo-ataque/"
 }
 ]
 }
