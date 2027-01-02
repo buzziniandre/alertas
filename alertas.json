@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 22:44",
+"atualizado": "01/01 22:46",
 "alertas": [
 {
 "id": 2332,
@@ -10,6 +10,17 @@
 "sub": "EUA e Israel retomaram ofensiva militar contra o país islâmico nesta sexta-feira; New York Times aponta que Khamenei foi atingido",
 "hora": "01/01 22:42",
 "p": 1798854129,
+"outros": []
+},
+{
+"id": 2333,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Trump ataca de novo o Irã e abre um conflito político nos EUA",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/trump-ataca-de-novo-o-ira-e-abre-um-conflito-politico-nos-eua.htm",
+"sub": "Ao retomar, nesta sexta-feira (1º), a guerra extremamente impopular contra o Irã, que até então permanecia apenas de forma latente e esporádica, o presidente dos Estados Unidos, Donald Trump, abriu imediatamente uma frente de conflito com seus opositores democratas, que assumirão o controle do Congr",
+"hora": "01/01 22:40",
+"p": 1798854031,
 "outros": []
 },
 {
