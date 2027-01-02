@@ -1,5 +1,5 @@
 {
-"atualizado": "02/01 09:50",
+"atualizado": "02/01 09:52",
 "alertas": [
 {
 "id": 2378,
@@ -2710,17 +2710,6 @@
 "sub": "Novo ministro da Justiça define secretários e cria pasta de reforma do Judiciário na equipe.",
 "hora": "31/12 10:33",
 "p": 1798724001,
-"outros": []
-},
-{
-"id": 2234,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "EUA avaliam retomar ataques e Irã ameaça retaliar países do Oriente Médio",
-"link": "https://valor.globo.com/mundo/noticia/2026/12/31/eua-avaliam-retomar-ataques-e-ir-ameaa-retaliar-pases-do-oriente-mdio.ghtml",
-"sub": "As tensões entre EUA e Irã e os sinais de uma nova intensificação dos ataques voltaram a aumentar depois que o presidente americano, Donald Trump, se reuniu com altos funcionários de segurança para discutir os próximos passos no conflito. Uma das ideias na mesa é uma possível retomada das ações mili",
-"hora": "31/12 09:45",
-"p": 1798721104,
 "outros": []
 }
 ]
