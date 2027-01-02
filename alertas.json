@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 22:02",
+"atualizado": "01/01 22:13",
 "alertas": [
 {
 "id": 2324,
@@ -10,7 +10,13 @@
 "sub": "Forças Armadas iranianas classificaram a reação militar como “decisiva” e alertaram para graves consequências",
 "hora": "01/01 22:01",
 "p": 1798851675,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "EUA e Israel lançam novos ataques aéreos contra o Irã; Teerã promete resposta 'esmagadora e decisiva'",
+"l": "https://oglobo.globo.com/mundo/noticia/2027/01/01/ira-relata-explosoes-na-segunda-maior-cidade-do-pais.ghtml"
+}
+]
 },
 {
 "id": 2323,
@@ -160,9 +166,14 @@
 "l": "https://www1.folha.uol.com.br/mundo/2027/01/eua-e-israel-lancam-ataques-contra-ira.shtml"
 },
 {
-"f": "O Globo",
-"t": "EUA e Israel lançam novos ataques aéreos contra o Irã; Teerã promete resposta 'esmagadora e decisiva'",
-"l": "https://oglobo.globo.com/mundo/noticia/2027/01/01/ira-relata-explosoes-na-segunda-maior-cidade-do-pais.ghtml"
+"f": "UOL",
+"t": "Comando Central dos EUA diz que há \"operações de combate em grande escala\" contra a Guarda Revolucionária do Irã",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/comando-central-dos-eua-diz-que-ha-operacoes-de-combate-em-grande-escala-contra-a-guarda-revolucionaria-do-ira.htm"
+},
+{
+"f": "UOL",
+"t": "EUA e Israel lanc?am rodada de ataques ao Ira? apo?s dez meses de guerra",
+"l": "https://mais.uol.com.br/v/17436213"
 }
 ]
 },
@@ -371,6 +382,16 @@
 "f": "SBT News",
 "t": "Mísseis iranianos são lançados a Tel Aviv, em Israel, após ataques",
 "l": "https://sbtnews.sbt.com.br/noticia/mundo/israel-diz-ter-identificado-misseis-lancados-pelo-ira-e-alerta-populacao"
+},
+{
+"f": "UOL",
+"t": "Jordânia detecta mísseis em seu espaço aéreo (televisão local)",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/jordania-detecta-misseis-em-seu-espaco-aereo-televisao-local.htm"
+},
+{
+"f": "UOL",
+"t": "Sirenes alertam israelenses contra mísseis do Irã; Domo de Ferro é acionado",
+"l": "https://mais.uol.com.br/v/17436212"
 }
 ]
 },
@@ -398,6 +419,11 @@
 "f": "UOL",
 "t": "Emirados Árabes dizem ter detectado \"ameaça de mísseis\" contra seu território",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/emirados-arabes-dizem-ter-detectado-ameaca-de-misseis-contra-seu-territorio.htm"
+},
+{
+"f": "Poder360",
+"t": "Veja fotos e vídeos da ofensiva dos EUA contra o Irã",
+"l": "https://www.poder360.com.br/poder-internacional/veja-fotos-e-videos-da-ofensiva-dos-eua-contra-o-ira/"
 }
 ]
 },
@@ -2015,17 +2041,6 @@
 "l": "https://www1.folha.uol.com.br/mercado/2026/12/governo-quer-levar-a-estados-modelo-de-nucleo-que-unifica-area-administrativa-de-ministerios.shtml"
 }
 ]
-},
-{
-"id": 2216,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Companhias aéreas dos EUA pedem a Trump que não imponha tarifas de 10% sobre as importações de aeronaves brasileiras",
-"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/30/companhias-aereas-dos-eua-pedem-a-trump-que-nao-imponha-tarifas-de-10-sobre-as-importacoes-de-aeronaves-brasileiras.htm",
-"sub": "WASHINGTON, 30 Dez (Reuters) - O setor de ?aviação dos ?Estados Unidos fez um apelo nesta quarta-feira ?ao ?governo ?Trump para não ?impor tarifas ?de 10% sobre aeronaves brasileiras importadas, ?argumentando que isso ?acarretaria ?custos significativos para as companhias ?aéreas que aguardam a entr",
-"hora": "30/12 22:05",
-"p": 1798679103,
-"outros": []
 }
 ]
 }
