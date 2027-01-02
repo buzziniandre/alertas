@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 22:35",
+"atualizado": "01/01 22:37",
 "alertas": [
+{
+"id": 2331,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Premiê de Israel diz que ofensiva contra Irã pode se prolongar",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/apos-22-dias-no-cargo-premie-de-israel-anuncia-ofensiva-contra-ira.ghtm",
+"sub": "Manchete atualizada (antes: “Após 22 dias no cargo, premiê de Israel anuncia ofensiva contra Irã”). Após apenas 22 dias no cargo, o primeiro-ministro de Israel, Gadi Eisenkot, anunciou hoje o início de uma ofensiva militar conjunta com os Estados Unidos contra o Irã.",
+"hora": "01/01 22:37",
+"p": 1798853836,
+"outros": []
+},
 {
 "id": 2330,
 "nota": 7,
@@ -46,13 +57,13 @@
 "outros": [
 {
 "f": "UOL",
-"t": "Após 22 dias no cargo, premiê de Israel anuncia ofensiva contra Irã",
-"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/apos-22-dias-no-cargo-premie-de-israel-anuncia-ofensiva-contra-ira.ghtm"
-},
-{
-"f": "UOL",
 "t": "Ataque ao Irã buscou atingir capacidade nuclear do país, diz Eisenkot",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/ataque-ao-ira-buscou-atingir-capacidade-nuclear-do-pais-diz-eisenkot.htm"
+},
+{
+"f": "CNN Brasil",
+"t": "Secretário de Defesa anuncia ataque dos EUA e reitera alegações de Trump sobre planos terroristas iranianos",
+"l": "https://www.cnnbrasil.com.br/internacional/secretario-de-defesa-anuncia-ataque-dos-eua-e-reitera-alegacoes-de-trump-sobre-planos-terroristas-iranianos/"
 }
 ]
 },
