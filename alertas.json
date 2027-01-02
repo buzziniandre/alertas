@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 08:49",
+"atualizado": "02/01 09:03",
 "alertas": [
+{
+"id": 2377,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Netanyahu foi informado sobre ataques dos EUA e Israel ao Irã, diz autoridade israelense",
+"link": "https://www.cnnbrasil.com.br/internacional/netanyahu-foi-informado-sobre-ataques-dos-eua-e-israel-ao-ira/",
+"sub": "Netanyahu foi informado previamente sobre ataques conjuntos de EUA e Israel ao Irã.",
+"hora": "02/01 09:02",
+"p": 1798891379,
+"outros": []
+},
 {
 "id": 2376,
 "nota": 7,
@@ -10,7 +21,13 @@
 "sub": "Pelo menos cinco países na região interceptaram mísseis, dispararam sirenes e alertaram suas populações sobre perigos de novos ataques",
 "hora": "02/01 08:45",
 "p": 1798890349,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "EUA suspendem apoio a navios no estreito de Hormuz após novos ataques ao Irã, diz agência",
+"l": "https://www1.folha.uol.com.br/mercado/2027/01/eua-suspendem-apoio-a-navios-no-estreito-de-hormuz-apos-novos-ataques-ao-ira-diz-agencia.shtml"
+}
+]
 },
 {
 "id": 2375,
@@ -21,7 +38,18 @@
 "sub": "Governo iraniano reporta 97 mortos e centenas de feridos por ataques dos EUA e Israel",
 "hora": "02/01 08:33",
 "p": 1798889637,
-"outros": []
+"outros": [
+{
+"f": "Valor",
+"t": "Ataques de EUA e Israel ao Irã e reação de Teerã marcam escalada significativa da guerra",
+"l": "https://valor.globo.com/mundo/noticia/2027/01/02/ataques-de-eua-e-israel-ao-ir-e-reao-de-teer-marcam-escalada-significativa-da-guerra.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Ataque dos EUA e Israel deixaram 97 mortos e 389 feridos, diz Irã",
+"l": "https://www.cnnbrasil.com.br/internacional/ataque-dos-eua-e-israel-deixaram-97-mortos-e-389-feridos-diz-ira/"
+}
+]
 },
 {
 "id": 2374,
@@ -113,6 +141,11 @@
 "f": "CBN",
 "t": "Ministro iraniano diz que líder supremo do país está vivo; Mojtaba Khamenei foi alvo de ataque dos EUA e de Israel",
 "l": "https://cbn.globo.com/mundo/noticia/2027/01/02/ministro-iraniano-diz-que-lider-supremo-do-pais-esta-vivo-mojtaba-khamenei-foi-alvo-de-ataque-dos-eua-e-de-israel.ghtml"
+},
+{
+"f": "Folha",
+"t": "EUA e Israel cometeram erro de cálculo, e resposta será esmagadora, diz Irã",
+"l": "https://www1.folha.uol.com.br/mundo/2027/01/eua-e-israel-cometeram-erro-de-calculo-e-resposta-sera-esmagadora-diz-ira.shtml"
 }
 ]
 },
