@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 23:11",
+"atualizado": "01/01 23:13",
 "alertas": [
+{
+"id": 2339,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Arábia Saudita, Emirados Árabes Unidos e Kuwait respondem a ataques aéreos",
+"link": "https://www.cnnbrasil.com.br/noticias/arabia-saudita-emirados-arabes-unidos-e-kuwait-respondem-a-ataques-aereos/",
+"sub": "Ataques aéreos no Oriente Médio atingem produtores de petróleo, elevando prêmio de risco e pressionando câmbio.",
+"hora": "01/01 23:13",
+"p": 1798856012,
+"outros": []
+},
 {
 "id": 2338,
 "nota": 7,
