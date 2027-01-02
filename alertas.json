@@ -1,5 +1,5 @@
 {
-"atualizado": "02/01 10:36",
+"atualizado": "02/01 10:40",
 "alertas": [
 {
 "id": 2390,
@@ -10,6 +10,17 @@
 "sub": "Irã indica que líder supremo está bem após ataques, impactando prêmio de risco do petróleo e câmbio.",
 "hora": "02/01 10:33",
 "p": 1798896827,
+"outros": []
+},
+{
+"id": 2392,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Ministro das Relações Exteriores iraniano diz estar \"seguro\" de que seu líder supremo está vivo (entrevista à CNN)",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/02/ministro-das-relacoes-exteriores-iraniano-diz-estar-seguro-de-que-seu-lider-supremo-esta-vivo-entrevista-a-cnn.htm",
+"sub": "Ministro das Relações Exteriores iraniano diz estar \"seguro\" de que seu líder supremo está vivo (entrevista à CNN)",
+"hora": "02/01 10:33",
+"p": 1798896805,
 "outros": []
 },
 {
@@ -101,7 +112,7 @@
 "outros": [
 {
 "f": "UOL",
-"t": "Iraque tem 42 mortos e 165 feridos após novos ataques dos EUA contra o Irã",
+"t": "Em fogo cruzado de EUA, Israel e Irã, ataques matam mais de 40 pessoas no Iraque",
 "l": "https://www1.folha.uol.com.br/mundo/2027/01/iraque-tem-42-mortos-e-165-feridos-apos-novos-ataques-dos-eua-contra-o-ira.shtml"
 }
 ]
@@ -482,6 +493,11 @@
 "f": "UOL",
 "t": "Bombardeios no Oriente Médio geram caos aéreo internacional; Irã alerta para impacto no comércio",
 "l": "https://noticias.uol.com.br/ultimas-noticias/rfi/2027/01/02/bombardeios-no-oriente-medio-geram-caos-aereo-internacional-ira-alerta-para-impacto-no-comercio.htm"
+},
+{
+"f": "UOL",
+"t": "Ataques dos EUA e de Israel matam general da Guarda iraniana (televisão estatal)",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/02/ataques-dos-eua-e-de-israel-matam-general-da-guarda-iraniana-televisao-estatal.htm"
 }
 ]
 },
@@ -1555,6 +1571,11 @@
 "f": "Folha",
 "t": "Ataques dos EUA afetam transporte aéreo em países do Oriente Médio, com voos cancelados",
 "l": "https://www1.folha.uol.com.br/mercado/2027/01/ataques-dos-eua-afetam-transporte-aereo-em-paises-do-oriente-medio-com-voos-cancelados.shtml"
+},
+{
+"f": "UOL",
+"t": "Caos no transporte aéreo atinge Oriente Médio após retomada de ataques contra Irã",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2027/01/02/caos-no-transporte-aereo-atinge-oriente-medio-apos-retomada-de-ataques-contra-ira.htm"
 }
 ]
 },
