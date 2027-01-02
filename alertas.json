@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 03:26",
+"atualizado": "02/01 03:39",
 "alertas": [
+{
+"id": 2360,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Irã proíbe petroleiros no Golfo e ameaça destruir que descumprirem",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/ira-proibe-petroleiros-no-golfo-e-ameaca-destruir-terminais-que-descumprirem.ghtm",
+"sub": "O Irã proibiu a atracação de navios petroleiros no Golfo Pérsico e no Golfo de Omã e ameaçou destruir os terminais que descumprirem o veto. A medida foi adotada após os EUA e Israel lançam rodada de ataques ao Irã após dez meses de guerra.",
+"hora": "02/01 03:35",
+"p": 1798871743,
+"outros": []
+},
 {
 "id": 2359,
 "nota": 7,
@@ -709,6 +720,11 @@
 "f": "UOL",
 "t": "EUA e Israel lanc?am rodada de ataques ao Ira? apo?s dez meses de guerra",
 "l": "https://mais.uol.com.br/v/17436213"
+},
+{
+"f": "O Globo",
+"t": "Bombardeios deixaram ao menos 13 mortos e 20 feridos no sul do Irã",
+"l": "https://oglobo.globo.com/mundo/noticia/2027/01/02/bombardeios-deixaram-ao-menos-13-mortos-e-20-feridos-no-sul-do-ira.ghtml"
 }
 ]
 },
