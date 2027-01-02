@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 00:03",
+"atualizado": "02/01 00:05",
 "alertas": [
+{
+"id": 2350,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Trump diz ao NYT que os novos ataques dos EUA tiveram como alvo o líder supremo do Irã",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/trump-diz-ao-nyt-que-os-novos-ataques-dos-eua-tiveram-como-alvo-o-lider-supremo-do-ira.htm",
+"sub": "Trump diz ao NYT que os novos ataques dos EUA tiveram como alvo o líder supremo do Irã",
+"hora": "01/01 23:59",
+"p": 1798858785,
+"outros": []
+},
 {
 "id": 2349,
 "nota": 7,
@@ -127,6 +138,11 @@
 "l": "https://www1.folha.uol.com.br/mundo/2027/01/eua-usaram-mae-de-todas-as-bombas-pela-1a-vez-no-ira-dizem-militares.shtml"
 },
 {
+"f": "O Globo",
+"t": "Conheça a ‘mãe de todas as bombas’, usada pelos EUA em ataques contra o Irã",
+"l": "https://oglobo.globo.com/mundo/noticia/2027/01/01/conheca-a-mae-de-todas-as-bombas-usada-pelos-eua-em-ataques-contra-o-ira.ghtml"
+},
+{
 "f": "UOL",
 "t": "Estados Unidos lançam a 'mãe de todas as bombas' contra o Irã",
 "l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/eua-lancam-a-mae-de-todas-as-bombas-contra-o-ira.ghtm"
@@ -152,6 +168,16 @@
 "f": "Folha",
 "t": "Saeed Jalili, ex-negociador nuclear do Irã, é morto em ataque de EUA e Israel, diz TV estatal",
 "l": "https://www1.folha.uol.com.br/mundo/2027/01/saeed-jalili-ex-negociador-nuclear-do-ira-e-morto-em-ataque-de-eua-e-israel-diz-tv-estatal.shtml"
+},
+{
+"f": "SBT News",
+"t": "Ex-negociador nuclear do Irã foi morto em ataque, diz mídia estatal",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/ex-negociador-nuclear-do-ira-foi-morto-em-ataque-diz-midia-estatal"
+},
+{
+"f": "Metrópoles",
+"t": "Ex-negociador nuclear do Irã e família morrem em ataque de EUA e Israel",
+"l": "https://www.metropoles.com/mundo/ex-negociador-nuclear-do-ira-e-familia-morrem-em-ataque-de-eua-e-israel"
 }
 ]
 },
