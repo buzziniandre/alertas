@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 21:45",
+"atualizado": "01/01 21:57",
 "alertas": [
+{
+"id": 2322,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "Ataques no Irã atingem região onde líder supremo estaria abrigado",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/ataques-no-ira-atingem-regiao-onde-lider-supremo-estaria-abrigado.ghtm",
+"sub": "Uma nova rodada de ataques mirou uma área de Mashhad, no Irã, onde se acreditava que o líder supremo Mojtaba Khamenei estaria abrigado. A informação é de duas autoridades iranianas ouvidas pelo jornal The New York Times.",
+"hora": "01/01 21:52",
+"p": 1798851178,
+"outros": []
+},
 {
 "id": 2321,
 "nota": 7,
@@ -15,6 +26,11 @@
 "f": "CNN Brasil",
 "t": "Emirados Árabes detectam potenciais ameaças de mísseis",
 "l": "https://www.cnnbrasil.com.br/internacional/emirados-arabes-detectam-potenciais-ameacas-de-misseis/"
+},
+{
+"f": "SBT News",
+"t": "Criança de 2 anos morre em ataques ao Irã, diz agência estatal",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/crianca-de-2-anos-morre-em-ataques-ao-ira-diz-agencia-estatal"
 }
 ]
 },
@@ -30,7 +46,7 @@
 "outros": [
 {
 "f": "CNN Brasil",
-"t": "EUA têm como alvo instalações químicas e nucleares, além de instalações relacionadas a drones e mísseis no Irã",
+"t": "EUA têm como alvo instalações químicas e nucleares no Irã; drones e mísseis também são destruídos",
 "l": "https://www.cnnbrasil.com.br/internacional/eua-tem-como-alvo-instalacoes-quimicas-e-nucleares-alem-de-instalacoes-relacionadas-a-drones-e-misseis-no-ira/"
 }
 ]
@@ -88,7 +104,18 @@
 "sub": "Trump decidiu retomar ofensiva militar contra o Irã, elevando prêmio de risco no câmbio e petróleo.",
 "hora": "01/01 21:11",
 "p": 1798848706,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Bombardeiros dos EUA voam mais de 15 horas em segredo para atacar Irã",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/bombardeiros-dos-eua-voam-mais-de-15-horas-em-segredo-para-atacar-ira.ghtm"
+},
+{
+"f": "CNN Brasil",
+"t": "Rubio e diretor da CIA notificaram principais legisladores sobre os ataques dos EUA, afirmam fontes",
+"l": "https://www.cnnbrasil.com.br/internacional/rubio-e-diretor-da-cia-notificaram-principais-legisladores-sobre-os-ataques-dos-eua-afirmam-fontes/"
+}
+]
 },
 {
 "id": 2314,
@@ -220,7 +247,13 @@
 "sub": "Israel suspende voos comerciais e impõe restrições após ataques contra o Irã, elevando prêmio de risco.",
 "hora": "01/01 20:33",
 "p": 1798846385,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Israel fecha espaço aéreo após ataques ao Irã e suspende voos no país",
+"l": "https://www1.folha.uol.com.br/mundo/2027/01/israel-fecha-espaco-aereo-apos-ataques-ao-ira-e-suspende-voos-no-pais.shtml"
+}
+]
 },
 {
 "id": 2302,
@@ -332,6 +365,11 @@
 "f": "Valor",
 "t": "Trump confirma retomada de ataques dos EUA e Israel contra o Irã",
 "l": "https://valor.globo.com/mundo/noticia/2027/01/01/trump-confirma-retomada-de-ataques-dos-eua-e-israel-contra-o-ira.ghtml"
+},
+{
+"f": "UOL",
+"t": "Emirados Árabes dizem ter detectado \"ameaça de mísseis\" contra seu território",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/emirados-arabes-dizem-ter-detectado-ameaca-de-misseis-contra-seu-territorio.htm"
 }
 ]
 },
@@ -453,6 +491,11 @@
 "f": "UOL",
 "t": "Três explosões são ouvidas em Mashhad, a segunda maior cidade do Irã",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/tres-explosoes-sao-ouvidas-em-mashhad-a-segunda-maior-cidade-do-ira.htm"
+},
+{
+"f": "CNN Brasil",
+"t": "Pelo menos 2 mortos e 20 feridos em ataques a Mashhad, segundo a mídia iraniana",
+"l": "https://www.cnnbrasil.com.br/internacional/pelo-menos-2-mortos-e-20-feridos-em-ataques-a-mashhad-segundo-a-midia-iraniana/"
 }
 ]
 },
@@ -1954,17 +1997,6 @@
 "sub": "WASHINGTON, 30 Dez (Reuters) - O setor de ?aviação dos ?Estados Unidos fez um apelo nesta quarta-feira ?ao ?governo ?Trump para não ?impor tarifas ?de 10% sobre aeronaves brasileiras importadas, ?argumentando que isso ?acarretaria ?custos significativos para as companhias ?aéreas que aguardam a entr",
 "hora": "30/12 22:05",
 "p": 1798679103,
-"outros": []
-},
-{
-"id": 2215,
-"nota": 7,
-"fonte": "Veja",
-"titulo": "Aposentadoria sem IR: proposta cria descontos no Imposto de Renda a cada cinco anos de idade",
-"link": "https://veja.abril.com.br/economia/aposentadoria-sem-ir-proposta-cria-descontos-no-imposto-de-renda-a-cada-cinco-anos-de-idade/",
-"sub": "Texto em análise na Câmara estabelece faixas graduais que podem elevar o limite livre de cobrança para até 15,2 mil reais",
-"hora": "30/12 21:53",
-"p": 1798678439,
 "outros": []
 }
 ]
