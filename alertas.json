@@ -1,5 +1,5 @@
 {
-"atualizado": "02/01 10:13",
+"atualizado": "02/01 10:15",
 "alertas": [
 {
 "id": 2381,
@@ -11,6 +11,28 @@
 "hora": "02/01 10:10",
 "p": 1798895430,
 "outros": []
+},
+{
+"id": 2382,
+"nota": 7,
+"fonte": "CBN",
+"titulo": "EUA confirmam que usaram no Irã a 'mãe de todas as bombas', a mais forte do mundo depois da bomba atômica",
+"link": "https://cbn.globo.com/mundo/noticia/2027/01/02/eua-confirmam-que-usaram-no-ira-a-mae-de-todas-as-bombas-a-mais-forte-do-mundo-depois-da-bomba-atomica.ghtml",
+"sub": "Os Estados Unidos confirmaram que usaram uma das bombas convencionais mais potentes do mundo no ataque contra o Irã. É a chamada “mãe de todas as bombas”. O nome técnico dela é GBU-43/B. Para ter uma ideia do tamanho desse armamento, são quase dez toneladas de peso e cerca de nove metros de comprime",
+"hora": "02/01 10:05",
+"p": 1798895148,
+"outros": [
+{
+"f": "CBN",
+"t": "Petroleiro é atingido por projéteis no Golfo de Omã",
+"l": "https://cbn.globo.com/mundo/noticia/2027/01/02/petroleiro-e-atingido-por-projeteis-no-golfo-de-oma.ghtml"
+},
+{
+"f": "CNN Brasil",
+"t": "Autoridades iranianas estão entre os mortos em novos ataques dos EUA e de Israel, diz Irã",
+"l": "https://www.cnnbrasil.com.br/internacional/autoridades-iranianas-estao-entre-os-mortos-em-novos-ataques-dos-eua-e-de-israel-diz-ira/"
+}
+]
 },
 {
 "id": 2380,
