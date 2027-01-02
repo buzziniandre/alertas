@@ -1,15 +1,26 @@
 {
-"atualizado": "01/01 22:32",
+"atualizado": "01/01 22:35",
 "alertas": [
+{
+"id": 2330,
+"nota": 7,
+"fonte": "Poder360",
+"titulo": "Chegou a hora de uma nova realidade no Oriente Médio, diz Eisenkot",
+"link": "https://www.poder360.com.br/poder-internacional/chegou-a-hora-de-uma-nova-realidade-no-oriente-medio-diz-eisenkot/",
+"sub": "Primeiro-ministro israelense afirma que retomada das operações militares contra o Irã “pode ser um esforço prolongado”",
+"hora": "01/01 22:34",
+"p": 1798853667,
+"outros": []
+},
 {
 "id": 2328,
 "nota": 7,
 "fonte": "Metrópoles",
 "titulo": "EUA concluiu que via diplomática com o Irã se esgotou, diz premiê de Israel.",
 "link": "https://www.metropoles.com/mundo/eua-concluiu-que-via-diplomatica-com-o-ira-se-esgotou-diz-premie-de-israel",
-"sub": "Premiê de Israel indica esgotamento da via diplomática com o Irã, mantendo prêmio de risco no petróleo e câmbio.",
-"hora": "01/01 22:32",
-"p": 1798853564,
+"sub": "Novo primeiro-ministro de Israel, Gadi Eisenkot confirmou operação militar conjunta com os Estados Unidos em novos ataques contra o Irã",
+"hora": "01/01 22:31",
+"p": 1798853512,
 "outros": []
 },
 {
@@ -22,6 +33,28 @@
 "hora": "01/01 22:30",
 "p": 1798853419,
 "outros": []
+},
+{
+"id": 2329,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Novos ataques dos EUA ao Irã renovam incerteza sobre abastecimento global de petróleo e preços dos combustíveis",
+"link": "https://oglobo.globo.com/economia/noticia/2027/01/01/novos-ataques-dos-eua-ao-ira-renovam-incerteza-sobre-o-abastecimento-global-de-petroleo-e-os-precos-dos-combustiveis.ghtml",
+"sub": "Os Estados Unidos lançaram ataques com mísseis e drones contra vários objetivos no Irã, em uma ação “como poucas vezes se viu na era militar moderna”, disse o presidente americano, Donald Trump. Israel afirmou que também participou dos ataques, e a escalada ameaça trazer novas turbulências para a re",
+"hora": "01/01 22:29",
+"p": 1798853355,
+"outros": [
+{
+"f": "UOL",
+"t": "Após 22 dias no cargo, premiê de Israel anuncia ofensiva contra Irã",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/apos-22-dias-no-cargo-premie-de-israel-anuncia-ofensiva-contra-ira.ghtm"
+},
+{
+"f": "UOL",
+"t": "Ataque ao Irã buscou atingir capacidade nuclear do país, diz Eisenkot",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/ataque-ao-ira-buscou-atingir-capacidade-nuclear-do-pais-diz-eisenkot.htm"
+}
+]
 },
 {
 "id": 2325,
