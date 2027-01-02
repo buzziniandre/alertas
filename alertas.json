@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 22:46",
+"atualizado": "01/01 22:50",
 "alertas": [
+{
+"id": 2334,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Iraque relata ataques em quatro locais; Emirados emitem alerta",
+"link": "https://sbtnews.sbt.com.br/noticia/mundo/iraque-relata-ataques-em-quatro-locais-emirados-emitem-alerta",
+"sub": "Forças iraquianas relatam quatro locais atingidos neste sábado (2), enquanto Emirados Árabes detectam ameaça de mísseis e Teerã confirma reação",
+"hora": "01/01 22:49",
+"p": 1798854590,
+"outros": []
+},
 {
 "id": 2332,
 "nota": 7,
@@ -32,7 +43,13 @@
 "sub": "Manchete atualizada (antes: “Após 22 dias no cargo, premiê de Israel anuncia ofensiva contra Irã”). Após apenas 22 dias no cargo, o primeiro-ministro de Israel, Gadi Eisenkot, anunciou hoje o início de uma ofensiva militar conjunta com os Estados Unidos contra o Irã.",
 "hora": "01/01 22:37",
 "p": 1798853836,
-"outros": []
+"outros": [
+{
+"f": "Folha",
+"t": "Premiê de Israel afirma que ofensiva junto aos EUA mira programa nuclear do Irã",
+"l": "https://www1.folha.uol.com.br/mundo/2027/01/premie-de-israel-afirma-que-ofensiva-junto-aos-eua-mira-programa-nuclear-do-ira.shtml"
+}
+]
 },
 {
 "id": 2330,
