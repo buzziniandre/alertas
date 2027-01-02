@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 05:46",
+"atualizado": "02/01 05:57",
 "alertas": [
+{
+"id": 2366,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Embaixada dos EUA em Bagdá é alvo de ataques com drones, diz Iraque",
+"link": "https://www.cnnbrasil.com.br/internacional/embaixada-dos-eua-em-bagda-e-alvo-de-ataques-com-drones-diz-iraque/",
+"sub": "Ataque com drones à embaixada dos EUA em Bagdá eleva risco geopolítico e prêmio de risco.",
+"hora": "02/01 05:57",
+"p": 1798880268,
+"outros": []
+},
 {
 "id": 2365,
 "nota": 7,
