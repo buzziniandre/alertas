@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 07:55",
+"atualizado": "02/01 08:08",
 "alertas": [
+{
+"id": 2372,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Irã nega morte Mojtaba Khamenei, líder supremo alvo dos EUA",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/ira-nega-morte-motijaba-khamenei.ghtm",
+"sub": "O ministro das Relações Exteriores do Irã, Abbas Araghchi, afirmou que o líder supremo do país, Mojtaba Khamenei, está vivo. Ele era um dos principais alvos dos ataques dos Estados Unidos e do Irã contra o país hoje e, de acordo com o presidente Donald Trump, tinha \"até 70% de chances\" de estar mort",
+"hora": "02/01 08:06",
+"p": 1798887970,
+"outros": []
+},
 {
 "id": 2371,
 "nota": 7,
@@ -47,6 +58,11 @@
 "f": "CNN Brasil",
 "t": "Irã diz à CNN que ataques visam \"desviar a atenção\" de fracassos de Trump",
 "l": "https://www.cnnbrasil.com.br/internacional/ira-diz-a-cnn-que-ataques-visam-desviar-a-atencao-de-fracassos-de-trump/"
+},
+{
+"f": "CBN",
+"t": "Ministro iraniano diz que líder supremo do país está vivo; Mojtaba Khamenei foi alvo de ataque dos EUA e de Israel",
+"l": "https://cbn.globo.com/mundo/noticia/2027/01/02/ministro-iraniano-diz-que-lider-supremo-do-pais-esta-vivo-mojtaba-khamenei-foi-alvo-de-ataque-dos-eua-e-de-israel.ghtml"
 }
 ]
 },
@@ -267,6 +283,11 @@
 "f": "CNN Brasil",
 "t": "Trump diz ter atingido 159 locais no Irã; veja MAPA",
 "l": "https://www.cnnbrasil.com.br/internacional/trump-diz-ter-atingido-159-locais-no-ira-veja-mapa/"
+},
+{
+"f": "SBT News",
+"t": "Trump publica mapa e diz ter atingido 159 alvos no Irã",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/trump-publica-mapa-e-diz-ter-atingido-159-alvos-no-ira"
 }
 ]
 },
