@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 06:04",
+"atualizado": "02/01 06:31",
 "alertas": [
+{
+"id": 2368,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Presidente do Irã promete resposta 'arrasadora' a EUA e Israel após ataques",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/presidente-do-ira-promete-resposta-arrasadora-a-eua-e-israel.ghtm",
+"sub": "O presidente do Irã, Masud Pezeshkián, prometeu neste sábado (2) uma resposta \"arrasadora\" à nova onda de ataques dos Estados Unidos e de Israel, segundo a Al Jazeera.",
+"hora": "02/01 06:29",
+"p": 1798882154,
+"outros": []
+},
 {
 "id": 2367,
 "nota": 7,
