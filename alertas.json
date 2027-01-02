@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 23:47",
+"atualizado": "01/01 23:56",
 "alertas": [
+{
+"id": 2348,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Irã atacará interesses dos EUA e de Israel na região e além (chefe de segurança)",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/ira-atacara-interesses-dos-eua-e-de-israel-na-regiao-e-alem-chefe-de-seguranca.htm",
+"sub": "Irã atacará interesses dos EUA e de Israel na região e além (chefe de segurança)",
+"hora": "01/01 23:49",
+"p": 1798858151,
+"outros": []
+},
 {
 "id": 2347,
 "nota": 7,
@@ -92,6 +103,11 @@
 "f": "UOL",
 "t": "EUA está usando a \"mãe de todas as bombas\" contra o Irã, segundo a mídia americana",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/eua-esta-usando-a-mae-de-todas-as-bombas-contra-o-ira-segundo-a-midia-americana.htm"
+},
+{
+"f": "Folha",
+"t": "EUA usaram 'mãe de todas as bombas' pela 1ª vez no Irã, dizem militares",
+"l": "https://www1.folha.uol.com.br/mundo/2027/01/eua-usaram-mae-de-todas-as-bombas-pela-1a-vez-no-ira-dizem-militares.shtml"
 }
 ]
 },
@@ -109,6 +125,11 @@
 "f": "UOL",
 "t": "Ex-negociador nuclear iraniano Saeed Jalili morre em bombardeios (imprensa estatal)",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/ex-negociador-nuclear-iraniano-saeed-jalili-morre-em-bombardeios-imprensa-estatal.htm"
+},
+{
+"f": "Folha",
+"t": "Saeed Jalili, ex-negociador nuclear do Irã, é morto em ataque de EUA e Israel, diz TV estatal",
+"l": "https://www1.folha.uol.com.br/mundo/2027/01/saeed-jalili-ex-negociador-nuclear-do-ira-e-morto-em-ataque-de-eua-e-israel-diz-tv-estatal.shtml"
 }
 ]
 },
