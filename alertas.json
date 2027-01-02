@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 02:43",
+"atualizado": "02/01 02:50",
 "alertas": [
+{
+"id": 2358,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Irã atualiza lista de alvos após ataques de EUA e Israel, afirma alto funcionário de segurança",
+"link": "https://www.cnnbrasil.com.br/internacional/ira-atualiza-lista-de-alvos-apos-ataques-de-eua-e-israel-afirma-alto-funcionario-de-seguranca/",
+"sub": "Irã atualiza lista de alvos militares após ataques dos EUA e Israel, elevando risco geopolítico.",
+"hora": "02/01 02:50",
+"p": 1798869027,
+"outros": []
+},
 {
 "id": 2357,
 "nota": 7,
