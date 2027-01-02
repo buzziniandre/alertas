@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 23:13",
+"atualizado": "01/01 23:15",
 "alertas": [
+{
+"id": 2340,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Ex-negociador nuclear do Irã é morto em ataque, diz mídia iraniana",
+"link": "https://www.cnnbrasil.com.br/internacional/ex-negociador-nuclear-do-ira-e-morto-em-ataque-diz-midia-iraniana/",
+"sub": "Morte de ex-negociador nuclear do Irã em ataque intensifica crise geopolítica e volatilidade do petróleo.",
+"hora": "01/01 23:15",
+"p": 1798856147,
+"outros": []
+},
 {
 "id": 2339,
 "nota": 7,
@@ -872,6 +883,11 @@
 "f": "Veja",
 "t": "Cuba confirma fabricação de drones ‘defensivos’, mas nega ameaça aos Estados Unidos",
 "l": "https://veja.abril.com.br/mundo/cuba-confirma-fabricacao-de-drones-defensivos-mas-nega-ameaca-aos-estados-unidos/"
+},
+{
+"f": "O Globo",
+"t": "Cuba admite fabricar drones militares em instalações alvos dos EUA, mas nega ameaça",
+"l": "https://oglobo.globo.com/mundo/noticia/2027/01/01/cuba-admite-fabricar-drones-militares-em-instalacoes-alvos-dos-eua-mas-nega-ameaca.ghtml"
 }
 ]
 },
