@@ -1,6 +1,28 @@
 {
-"atualizado": "02/01 10:01",
+"atualizado": "02/01 10:13",
 "alertas": [
+{
+"id": 2381,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "EUA divulgam imagens de porta-aviões lançando ataques contra o Irã com a 'mãe de todas as bombas'",
+"link": "https://mais.uol.com.br/v/17436229",
+"sub": "s Estados Unidos lançaram a bomba GBU-43/B MOAB, conhecida como \"mãe de todas as bombas\", contra instalações no Irã nesta sexta-feira (1º). Trata-se da maior arma não nuclear do arsenal norte-america...",
+"hora": "02/01 10:10",
+"p": 1798895430,
+"outros": []
+},
+{
+"id": 2380,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "EXCLUSIVO-Grupo de autoridades de segurança deve assumir Irã se morte de Khamenei for confirmada, dizem fontes",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2027/01/02/exclusivo-grupo-de-autoridades-de-seguranca-deve-assumir-ira-se-morte-de-khamenei-for-confirmada-dizem-fontes.htm",
+"sub": "Por Parisa Hafezi e Angus McDowall",
+"hora": "02/01 10:05",
+"p": 1798895120,
+"outros": []
+},
 {
 "id": 2379,
 "nota": 7,
@@ -86,6 +108,11 @@
 "f": "Veja",
 "t": "O número de mortos nos ataques ao Irã, segundo o governo do país",
 "l": "https://veja.abril.com.br/mundo/o-numero-de-mortos-nos-ataques-ao-ira-segundo-o-governo-do-pais/"
+},
+{
+"f": "CBN",
+"t": "Ataques dos Estados Unidos e de Israel contra o Irã deixam 97 mortos e 389 feridos, informa governo iraniano",
+"l": "https://cbn.globo.com/mundo/noticia/2027/01/02/ataques-dos-estados-unidos-e-de-israel-contra-o-ira-deixam-97-mortos-e-389-feridos-informa-ministerio-da-saude.ghtml"
 }
 ]
 },
@@ -159,6 +186,11 @@
 "f": "Metrópoles",
 "t": "Irã confirma morte de 2º ex-negociador nuclear e três membros da Guarda",
 "l": "https://www.metropoles.com/mundo/ira-confirma-morte-de-2o-ex-negociador-nuclear-e-tres-membros-da-guarda"
+},
+{
+"f": "Poder360",
+"t": "Quem são os líderes iranianos mortos em ataque de Israel e EUA",
+"l": "https://www.poder360.com.br/poder-internacional/quem-sao-os-lideres-iranianos-mortos-em-ataque-de-israel-e-eua/"
 }
 ]
 },
@@ -246,6 +278,11 @@
 "f": "SBT News",
 "t": "Israel confirma líder supremo do Irã como alvo e \"aguarda resultados\"",
 "l": "https://sbtnews.sbt.com.br/noticia/mundo/israel-confirma-lider-supremo-do-ira-como-alvo-e-aguarda-resultados"
+},
+{
+"f": "UOL",
+"t": "Israel diz que é \"cedo demais\" para saber se líder iraniano morreu nos bombardeios",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/02/israel-diz-que-e-cedo-demais-para-saber-se-lider-iraniano-morreu-nos-bombardeios.htm"
 }
 ]
 },
