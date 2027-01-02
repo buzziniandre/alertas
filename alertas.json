@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 10:47",
+"atualizado": "02/01 10:49",
 "alertas": [
+{
+"id": 2395,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Irã ameaça atacar navios no Oriente Médio e petróleo pode voltar a US$ 100",
+"link": "https://economia.uol.com.br/noticias/redacao/2027/01/02/petroleo-pode-voltar-a-us-100-apos-ataques-ao-ira-e-ameaca-no-golfo.ghtm",
+"sub": "O preço do petróleo pode voltar a subir para perto de US$ 100 por barril após novos ataques dos Estados Unidos e de Israel contra o Irã e ameaças iranianas ao tráfego marítimo no Golfo Pérsico.",
+"hora": "02/01 10:45",
+"p": 1798897543,
+"outros": []
+},
 {
 "id": 2394,
 "nota": 7,
@@ -279,6 +290,11 @@
 "f": "CBN",
 "t": "Ataques dos Estados Unidos e de Israel contra o Irã deixam 97 mortos e 389 feridos, informa governo iraniano",
 "l": "https://cbn.globo.com/mundo/noticia/2027/01/02/ataques-dos-estados-unidos-e-de-israel-contra-o-ira-deixam-97-mortos-e-389-feridos-informa-ministerio-da-saude.ghtml"
+},
+{
+"f": "SBT News",
+"t": "Irã registra quase 100 mortos em ataque dos Estados Unidos e Israel",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/ira-mortos-ataque-dos-estados-unidos-e-israel"
 }
 ]
 },
