@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 08:45",
+"atualizado": "02/01 08:47",
 "alertas": [
+{
+"id": 2376,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Alvo de ataques, Irã bombardeia aliados dos EUA no Oriente Médio",
+"link": "https://www.metropoles.com/mundo/alvo-de-ataques-ira-bombardeia-aliados-dos-eua-no-oriente-medio",
+"sub": "Irã bombardeia aliados dos EUA no Oriente Médio, elevando risco geopolítico e de petróleo.",
+"hora": "02/01 08:47",
+"p": 1798890433,
+"outros": []
+},
 {
 "id": 2375,
 "nota": 7,
