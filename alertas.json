@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 23:04",
+"atualizado": "01/01 23:11",
 "alertas": [
+{
+"id": 2338,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Bombardeiros dos EUA voaram por mais de 15 horas em segredo para atacar Irã",
+"link": "https://mais.uol.com.br/v/17436216",
+"sub": "egundo uma autoridade de defesa americana ouvida pelo site Axios, bombardeiros B-1 partiram dos Estados Unidos e voaram por mais de 15 horas para integrar a operação militar conjunta com Israel de at...",
+"hora": "01/01 23:05",
+"p": 1798855523,
+"outros": []
+},
 {
 "id": 2337,
 "nota": 7,
@@ -415,6 +426,11 @@
 "f": "CNN Brasil",
 "t": "O que sabemos sobre Mojtaba Khamenei, líder iraniano que, segundo fontes, foi alvo de ataques",
 "l": "https://www.cnnbrasil.com.br/internacional/o-que-sabemos-sobre-mojtaba-khamenei-lider-iraniano-que-segundo-fontes-foi-alvo-de-ataques/"
+},
+{
+"f": "Valor",
+"t": "Ataques de EUA e Israel levantam dúvidas sobre líder supremo do Irã",
+"l": "https://valor.globo.com/mundo/noticia/2027/01/01/ataques-de-eua-e-israel-levantam-dvidas-sobre-lder-supremo-do-ir.ghtml"
 }
 ]
 },
