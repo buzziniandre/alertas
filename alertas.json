@@ -1,6 +1,28 @@
 {
-"atualizado": "01/01 21:09",
+"atualizado": "01/01 21:11",
 "alertas": [
+{
+"id": 2315,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Trump tomou decisão de retomar guerra com Irã na véspera do Ano Novo, dizem fontes",
+"link": "https://www.cnnbrasil.com.br/internacional/trump-decidiu-retomar-guerra-com-ira-na-vespera-do-ano-novo-dizem-fontes/",
+"sub": "Trump decidiu retomar ofensiva militar contra o Irã, elevando prêmio de risco no câmbio e petróleo.",
+"hora": "01/01 21:11",
+"p": 1798848706,
+"outros": []
+},
+{
+"id": 2316,
+"nota": 8,
+"fonte": "CNN Brasil",
+"titulo": "Espera-se que os ataques entre EUA e Israel sejam uma operação prolongada de vários dias",
+"link": "https://www.cnnbrasil.com.br/internacional/espera-se-que-os-ataques-entre-eua-e-israel-sejam-uma-operacao-prolongada-de-varios-dias/",
+"sub": "Operação conjunta entre EUA e Israel contra o Irã deve se estender por vários dias, pressionando ativos.",
+"hora": "01/01 21:11",
+"p": 1798848706,
+"outros": []
+},
 {
 "id": 2314,
 "nota": 7,
