@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 10:40",
+"atualizado": "02/01 10:43",
 "alertas": [
+{
+"id": 2393,
+"nota": 7,
+"fonte": "Metrópoles",
+"titulo": "Estreito de Ormuz tem tráfego paralisado após ataques ao Irã",
+"link": "https://www.metropoles.com/mundo/estreito-de-ormuz-tem-trafego-paralisado-apos-ataques-ao-ira",
+"sub": "Tráfego paralisado no Estreito de Ormuz após ataques ao Irã gera choque no petróleo e câmbio",
+"hora": "02/01 10:42",
+"p": 1798897378,
+"outros": []
+},
 {
 "id": 2390,
 "nota": 7,
@@ -43,7 +54,13 @@
 "sub": "2 Jan (Reuters) - A ?Agência Internacional ?de Energia Atômica (AIEA) afirmou neste ?sábado ?que ?havia ?sido ?informada pelo Irã de que ?o complexo nuclear ?de ?Isfahan ?havia sido alvo de ataques aéreos e com mísseis no ?início da manhã.",
 "hora": "02/01 10:30",
 "p": 1798896600,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "AIEA diz que complexo nuclear de Isfahan, no Irã, foi atingido em ataques",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/aiea-diz-que-complexo-nuclear-de-isfahan-no-ira-foi-atingido-em-ataques.ghtm"
+}
+]
 },
 {
 "id": 2388,
