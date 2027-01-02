@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 08:42",
+"atualizado": "02/01 08:45",
 "alertas": [
+{
+"id": 2375,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Governo iraniano reporta 97 mortos e centenas de feridos por ataques dos EUA e Israel",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/02/governo-iraniano-reporta-97-mortos-e-centenas-de-feridos-por-ataques-dos-eua-e-israel.htm",
+"sub": "Governo iraniano reporta 97 mortos e centenas de feridos por ataques dos EUA e Israel",
+"hora": "02/01 08:33",
+"p": 1798889637,
+"outros": []
+},
 {
 "id": 2374,
 "nota": 7,
