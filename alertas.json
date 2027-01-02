@@ -1,5 +1,5 @@
 {
-"atualizado": "02/01 08:33",
+"atualizado": "02/01 08:40",
 "alertas": [
 {
 "id": 2374,
@@ -186,6 +186,11 @@
 "f": "UOL",
 "t": "Trump acusa Irã de planejar ataque químico nos EUA; Teerã nega",
 "l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/trump-acusa-ira-de-planejar-ataque-quimico-nos-eua-teera-nega-busca-por-bomba.ghtm"
+},
+{
+"f": "UOL",
+"t": "Bombardeios no Oriente Médio geram caos aéreo internacional; Irã alerta para impacto no comércio",
+"l": "https://noticias.uol.com.br/ultimas-noticias/rfi/2027/01/02/bombardeios-no-oriente-medio-geram-caos-aereo-internacional-ira-alerta-para-impacto-no-comercio.htm"
 }
 ]
 },
@@ -327,6 +332,16 @@
 "f": "Folha",
 "t": "Trump diz que 159 locais foram atingidos no Irã e divulga mapa da ofensiva",
 "l": "https://www1.folha.uol.com.br/mundo/2027/01/trump-diz-que-159-locais-foram-atingidos-no-ira-e-divulga-mapa-da-ofensiva.shtml"
+},
+{
+"f": "UOL",
+"t": "EUA e Israel atacam o Irã; vídeo mostra destruição em territórios iranianos atingidos por bombardeio",
+"l": "https://mais.uol.com.br/v/17436224"
+},
+{
+"f": "UOL",
+"t": "Últimos acontecimentos da guerra no Oriente Médio",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/02/ultimos-acontecimentos-da-guerra-no-oriente-medio.htm"
 }
 ]
 },
@@ -550,6 +565,16 @@
 "f": "Poder360",
 "t": "EUA usam “mãe de todas as bombas” pela 1ª vez contra o Irã",
 "l": "https://www.poder360.com.br/poder-internacional/eua-usam-mae-de-todas-as-bombas-pela-1a-vez-contra-o-ira/"
+},
+{
+"f": "UOL",
+"t": "O que é a MOAB, a 'mãe de todas as bombas', usada pelos EUA contra o Irã",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/o-que-e-a-moab-a-mae-de-todas-as-bombas-usada-pelos-eua-contra-o-ira.ghtm"
+},
+{
+"f": "Veja",
+"t": "O que se sabe sobre os novos ataques de EUA e Israel ao Irã",
+"l": "https://veja.abril.com.br/mundo/o-que-se-sabe-sobre-os-novos-ataques-de-eua-e-israel-ao-ira/"
 }
 ]
 },
@@ -2683,23 +2708,6 @@
 "hora": "31/12 08:36",
 "p": 1798717019,
 "outros": []
-},
-{
-"id": 2227,
-"nota": 7,
-"fonte": "Estadão",
-"titulo": "Petróleo sobe mais de 5% diante de temor de novos ataques dos EUA ao Irã",
-"link": "https://www.estadao.com.br/economia/petroleo-sobe-mais-de-5-diante-de-temor-de-novos-ataques-dos-eua-ao-ira/",
-"sub": "Petróleo sobe mais de 5% devido a temor de ataques dos EUA ao Irã, impactando ativos globais e o câmbio.",
-"hora": "31/12 08:14",
-"p": 1798715699,
-"outros": [
-{
-"f": "Valor",
-"t": "Bolsas de NY caem com disparada do petróleo e temor de novos ataques dos EUA ao Irã",
-"l": "https://valor.globo.com/financas/noticia/2026/12/31/bolsas-de-ny-caem-com-disparada-do-petroleo-e-temor-de-novos-ataques-dos-eua-ao-ira.ghtml"
-}
-]
 }
 ]
 }
