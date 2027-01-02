@@ -1,5 +1,5 @@
 {
-"atualizado": "02/01 07:28",
+"atualizado": "02/01 07:37",
 "alertas": [
 {
 "id": 2369,
@@ -66,6 +66,17 @@
 "l": "https://cbn.globo.com/mundo/noticia/2027/01/02/embaixadas-dos-eua-no-iraque-e-na-arabia-saudita-sao-alvos-de-ataque-do-ira-em-retaliacao-a-bombadeios.ghtml"
 }
 ]
+},
+{
+"id": 2370,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Israel confirma que atacou líder iraniano e tenta confirmar se ele está morto",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/02/israel-confirma-que-atacou-lider-iraniano-e-tenta-confirmar-se-ele-esta-morto.htm",
+"sub": "Israel confirmou, neste sábado (2), que tentou matar o líder supremo iraniano, Mojtaba Khamenei, nos bombardeios lançados em conjunto com os Estados Unidos contra o Irã, e que está tentando verificar se ele morreu.",
+"hora": "02/01 05:38",
+"p": 1798879084,
+"outros": []
 },
 {
 "id": 2365,
@@ -794,6 +805,11 @@
 "f": "CNN Brasil",
 "t": "Israel afirma ter atingido centenas de alvos no Irã",
 "l": "https://www.cnnbrasil.com.br/internacional/israel-afirma-ter-atingido-centenas-de-alvos-no-ira/"
+},
+{
+"f": "UOL",
+"t": "Irã ameaça perturbar a economia no Oriente Médio \"por anos\"",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/02/ira-ameaca-perturbar-a-economia-no-oriente-medio-por-anos.htm"
 }
 ]
 },
