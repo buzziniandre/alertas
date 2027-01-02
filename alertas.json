@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 23:02",
+"atualizado": "01/01 23:04",
 "alertas": [
+{
+"id": 2337,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Casa Branca acusa Irã de planejar assassinato de 'autoridades dos EUA'",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/casa-branca-acusa-ira-de-planejar-assassinato-de-autoridades-dos-eua.ghtm",
+"sub": "A Casa Branca afirmou que informações de inteligência recentemente desclassificadas apontam que o Irã planejou assassinar autoridades públicas dos Estados Unidos. Em publicação na rede social X, o governo usou as alegações para reforçar a justificativa para a ofensiva militar conjunta dos Estados Un",
+"hora": "01/01 23:01",
+"p": 1798855303,
+"outros": []
+},
 {
 "id": 2335,
 "nota": 7,
