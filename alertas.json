@@ -1,5 +1,5 @@
 {
-"atualizado": "02/01 10:33",
+"atualizado": "02/01 10:36",
 "alertas": [
 {
 "id": 2390,
@@ -21,6 +21,17 @@
 "sub": "Presidente americano apresentou uma série de justificativas para atacar novamente o país dos aiatolás",
 "hora": "02/01 10:30",
 "p": 1798896643,
+"outros": []
+},
+{
+"id": 2391,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "AIEA diz que complexo nuclear de Isfahan, no Irã, foi atingido em ataques",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2027/01/02/aiea-diz-que-complexo-nuclear-de-isfahan-no-ira-foi-atingido-em-ataques.htm",
+"sub": "2 Jan (Reuters) - A ?Agência Internacional ?de Energia Atômica (AIEA) afirmou neste ?sábado ?que ?havia ?sido ?informada pelo Irã de que ?o complexo nuclear ?de ?Isfahan ?havia sido alvo de ataques aéreos e com mísseis no ?início da manhã.",
+"hora": "02/01 10:30",
+"p": 1798896600,
 "outros": []
 },
 {
