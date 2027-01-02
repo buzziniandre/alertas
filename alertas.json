@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 22:57",
+"atualizado": "01/01 23:02",
 "alertas": [
 {
 "id": 2335,
@@ -13,6 +13,17 @@
 "outros": []
 },
 {
+"id": 2336,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Arábia Saudita anuncia que interceptou cinco mísseis balísticos lançados pelo Irã",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/arabia-saudita-anuncia-que-interceptou-cinco-misseis-balisticos-lancados-pelo-ira.htm",
+"sub": "Arábia Saudita anuncia que interceptou cinco mísseis balísticos lançados pelo Irã",
+"hora": "01/01 22:53",
+"p": 1798854783,
+"outros": []
+},
+{
 "id": 2334,
 "nota": 7,
 "fonte": "SBT News",
@@ -21,7 +32,13 @@
 "sub": "Forças iraquianas relatam quatro locais atingidos neste sábado (2), enquanto Emirados Árabes detectam ameaça de mísseis e Teerã confirma reação",
 "hora": "01/01 22:49",
 "p": 1798854590,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Veja mapa dos locais em que foram reportados ataques dos EUA e de Israel no Irã, segundo mídia iraniana",
+"l": "https://www.cnnbrasil.com.br/internacional/veja-mapa-dos-locais-em-que-foram-reportados-ataques-dos-eua-e-de-israel-no-ira-segundo-midia-iraniana/"
+}
+]
 },
 {
 "id": 2332,
