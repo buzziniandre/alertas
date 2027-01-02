@@ -1,6 +1,23 @@
 {
-"atualizado": "01/01 23:56",
+"atualizado": "02/01 00:03",
 "alertas": [
+{
+"id": 2349,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Trump diz que ofensiva contra o Irã durará muito tempo",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/trump-diz-que-ofensiva-contra-o-ira-durara-muito-tempo.htm",
+"sub": "O presidente americano, Donald Trump, disse na noite desta sexta-feira (1º), após as forças americanas e israelenses retomarem a guerra contra o Irã, que os ataques não são um fato isolado, mas que continuarão por muito tempo, segundo um jornalista da Fox News.",
+"hora": "01/01 23:54",
+"p": 1798858461,
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "EUA lançam \"mãe de todas as bombas\" contra o Irã pela primeira vez",
+"l": "https://www.cnnbrasil.com.br/internacional/eua-lancam-mae-de-todas-as-bombas-contra-o-ira-dizem-fontes/"
+}
+]
+},
 {
 "id": 2348,
 "nota": 7,
@@ -108,6 +125,11 @@
 "f": "Folha",
 "t": "EUA usaram 'mãe de todas as bombas' pela 1ª vez no Irã, dizem militares",
 "l": "https://www1.folha.uol.com.br/mundo/2027/01/eua-usaram-mae-de-todas-as-bombas-pela-1a-vez-no-ira-dizem-militares.shtml"
+},
+{
+"f": "UOL",
+"t": "Estados Unidos lançam a 'mãe de todas as bombas' contra o Irã",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/eua-lancam-a-mae-de-todas-as-bombas-contra-o-ira.ghtm"
 }
 ]
 },
@@ -274,17 +296,6 @@
 "sub": "Novo primeiro-ministro de Israel, Gadi Eisenkot confirmou operação militar conjunta com os Estados Unidos em novos ataques contra o Irã",
 "hora": "01/01 22:31",
 "p": 1798853512,
-"outros": []
-},
-{
-"id": 2326,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "EUA lançam \"mãe de todas as bombas\" contra o Irã, dizem fontes",
-"link": "https://www.cnnbrasil.com.br/internacional/eua-lancam-mae-de-todas-as-bombas-contra-o-ira-dizem-fontes/",
-"sub": "EUA lançam bomba de grande porte contra o Irã, intensificando conflito e gerando choque no petróleo e dólar",
-"hora": "01/01 22:30",
-"p": 1798853419,
 "outros": []
 },
 {
