@@ -1,15 +1,26 @@
 {
-"atualizado": "02/01 10:43",
+"atualizado": "02/01 10:47",
 "alertas": [
+{
+"id": 2394,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Rússia diz que ataques dos EUA e de Israel ao Irã arruinaram esforços de paz",
+"link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2027/01/02/russia-diz-que-ataques-dos-eua-e-de-israel-ao-ira-arruinaram-esforcos-de-paz.htm",
+"sub": "2 Jan (Reuters) - O Ministério das Relações ?Exteriores da ?Rússia afirmou neste sábado que não havia base ?genuína ?para ?os ataques dos ?Estados Unidos ?e de Israel ao Irã e ?que eles haviam ?destruído ?os esforços internacionais para encontrar ?uma solução pacífica para a guerra.",
+"hora": "02/01 10:43",
+"p": 1798897390,
+"outros": []
+},
 {
 "id": 2393,
 "nota": 7,
 "fonte": "Metrópoles",
 "titulo": "Estreito de Ormuz tem tráfego paralisado após ataques ao Irã",
 "link": "https://www.metropoles.com/mundo/estreito-de-ormuz-tem-trafego-paralisado-apos-ataques-ao-ira",
-"sub": "Tráfego paralisado no Estreito de Ormuz após ataques ao Irã gera choque no petróleo e câmbio",
-"hora": "02/01 10:42",
-"p": 1798897378,
+"sub": "Após nova ofensiva dos EUA e Israel, governo do Irã ameaçou bombardear petroleiros que atracarem no Golfo Pérsico ou no Golfo de Omã",
+"hora": "02/01 10:41",
+"p": 1798897297,
 "outros": []
 },
 {
