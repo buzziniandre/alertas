@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 23:31",
+"atualizado": "01/01 23:38",
 "alertas": [
+{
+"id": 2344,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Premiê de Israel prevê \"dias desafiadores\" após novos ataques ao Irã",
+"link": "https://sbtnews.sbt.com.br/noticia/mundo/premie-de-israel-preve-dias-desafiadores-apos-novos-ataques-ao-ira",
+"sub": "Gadi Eisenkot afirmou neste sábado (2) que Operação Aliança Verdadeira busca frear programa nuclear iraniano; Teerã respondeu com disparos de mísseis",
+"hora": "01/01 23:35",
+"p": 1798857324,
+"outros": []
+},
 {
 "id": 2343,
 "nota": 7,
@@ -289,6 +300,11 @@
 "f": "CNN Brasil",
 "t": "Irã afirma estar realizando ataques \"pesados ​​e devastadores\" contra alvos americanos e israelenses",
 "l": "https://www.cnnbrasil.com.br/internacional/ira-afirma-estar-realizando-ataques-pesados-e-devastadores-contra-alvos-americanos-e-israelenses/"
+},
+{
+"f": "Folha",
+"t": "Irã diz ter começado 'resposta esmagadora' a ataques de EUA e Israel",
+"l": "https://www1.folha.uol.com.br/mundo/2027/01/ira-diz-ter-comecado-resposta-esmagadora-a-ataques-de-eua-e-israel.shtml"
 }
 ]
 },
