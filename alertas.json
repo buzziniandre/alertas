@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 23:24",
+"atualizado": "01/01 23:27",
 "alertas": [
 {
 "id": 2341,
@@ -11,6 +11,23 @@
 "hora": "01/01 23:24",
 "p": 1798856690,
 "outros": []
+},
+{
+"id": 2342,
+"nota": 8,
+"fonte": "UOL",
+"titulo": "EUA lançam \"mãe de todas as bombas\" no Irã",
+"link": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2027/01/01/eua-lancam-mae-de-todas-as-bombas-no-ira.htm",
+"sub": "UA lançam \"mãe de todas as bombas\" no Irã - Autoridade disse à rede CNN que forças americanas lançaram sobre o Irã a poderosa bomba GBU-43/B MOAB, uma das maiores armas não nucleares do arsenal ...",
+"hora": "01/01 23:16",
+"p": 1798856160,
+"outros": [
+{
+"f": "UOL",
+"t": "Novas explosões são ouvidas em Dubai (jornalistas da AFP)",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/novas-explosoes-sao-ouvidas-em-dubai-jornalistas-da-afp.htm"
+}
+]
 },
 {
 "id": 2340,
