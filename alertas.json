@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 21:18",
+"atualizado": "01/01 21:20",
 "alertas": [
+{
+"id": 2318,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Israel mirou altos dirigentes iranianos em ataque conjunto com os EUA",
+"link": "https://sbtnews.sbt.com.br/noticia/mundo/israel-mirou-altos-dirigentes-iranianos-em-ataque-conjunto-com-os-eua",
+"sub": "Fonte ligada ao plano da ofensiva confirmou à Reuters o foco da operação nesta sexta-feira (1º);",
+"hora": "01/01 21:18",
+"p": 1798849134,
+"outros": []
+},
 {
 "id": 2317,
 "nota": 7,
