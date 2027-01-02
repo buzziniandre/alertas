@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 08:13",
+"atualizado": "02/01 08:29",
 "alertas": [
+{
+"id": 2374,
+"nota": 7,
+"fonte": "G1",
+"titulo": "Nova ofensiva de EUA e Israel contra o Irã reacende temor de petróleo a US$ 100",
+"link": "https://g1.globo.com/economia/noticia/2027/01/02/nova-ofensiva-de-eua-e-israel-contra-o-ira-reacende-temor-de-petroleo-a-us-100.ghtml",
+"sub": "Vista de Teerã após os Estados Unidos e Israel lançarem novos ataques, em Teerã, Irã, 2 de janeiro de 2027 Majid Asgaripour/WANA (West Asia News Agency) via REUTERS Os novos ataques dos Estados Unidos e de Israel contra o Irã elevaram o risco de uma nova interrupção no fornecimento de petróleo no Or",
+"hora": "02/01 08:25",
+"p": 1798889123,
+"outros": []
+},
 {
 "id": 2373,
 "nota": 7,
@@ -114,7 +125,13 @@
 "sub": "Israel confirmou, neste sábado (2), que tentou matar o líder supremo iraniano, Mojtaba Khamenei, nos bombardeios lançados em conjunto com os Estados Unidos contra o Irã, e que está tentando verificar se ele morreu.",
 "hora": "02/01 05:38",
 "p": 1798879084,
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "Israel confirma líder supremo do Irã como alvo e \"aguarda resultados\"",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/israel-confirma-lider-supremo-do-ira-como-alvo-e-aguarda-resultados"
+}
+]
 },
 {
 "id": 2365,
@@ -231,7 +248,13 @@
 "sub": "O Irã lançou mísseis balísticos e drones contra alvos dos Estados Unidos e de Israel no Oriente Médio. A ação militar iraniana é uma resposta aos ataques liderados por Donald Trump e Gadi Eisenkot após dez meses de guerra.",
 "hora": "02/01 02:41",
 "p": 1798868494,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Irã lança mísseis e drones contra países do Golfo, em resposta a ataques dos EUA e de Israel; vídeo",
+"l": "https://mais.uol.com.br/v/17436223"
+}
+]
 },
 {
 "id": 2356,
@@ -299,6 +322,11 @@
 "f": "SBT News",
 "t": "Trump publica mapa e diz ter atingido 159 alvos no Irã",
 "l": "https://sbtnews.sbt.com.br/noticia/mundo/trump-publica-mapa-e-diz-ter-atingido-159-alvos-no-ira"
+},
+{
+"f": "Folha",
+"t": "Trump diz que 159 locais foram atingidos no Irã e divulga mapa da ofensiva",
+"l": "https://www1.folha.uol.com.br/mundo/2027/01/trump-diz-que-159-locais-foram-atingidos-no-ira-e-divulga-mapa-da-ofensiva.shtml"
 }
 ]
 },
@@ -507,6 +535,16 @@
 "f": "UOL",
 "t": "Estados Unidos lançam a 'mãe de todas as bombas' contra o Irã",
 "l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/eua-lancam-a-mae-de-todas-as-bombas-contra-o-ira.ghtm"
+},
+{
+"f": "UOL",
+"t": "EUA lançam, pela primeira vez, a 'mãe de todas as bombas' contra o Irã; vídeo mostra bombardeio",
+"l": "https://mais.uol.com.br/v/17436220"
+},
+{
+"f": "Poder360",
+"t": "EUA usam “mãe de todas as bombas” pela 1ª vez contra o Irã",
+"l": "https://www.poder360.com.br/poder-internacional/eua-usam-mae-de-todas-as-bombas-pela-1a-vez-contra-o-ira/"
 }
 ]
 },
