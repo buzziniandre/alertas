@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 21:20",
+"atualizado": "01/01 21:23",
 "alertas": [
+{
+"id": 2319,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Ataques dos EUA e Israel contra o Irã devem durar vários dias, dizem fontes",
+"link": "https://www.cnnbrasil.com.br/internacional/espera-se-que-os-ataques-entre-eua-e-israel-sejam-uma-operacao-prolongada-de-varios-dias/",
+"sub": "Manchete atualizada (antes: “Espera-se que os ataques entre EUA e Israel sejam uma operação prolongada de vários dias”).",
+"hora": "01/01 21:23",
+"p": 1798849391,
+"outros": []
+},
 {
 "id": 2318,
 "nota": 7,
@@ -30,17 +41,6 @@
 "titulo": "Trump tomou decisão de retomar guerra com Irã na véspera do Ano Novo, dizem fontes",
 "link": "https://www.cnnbrasil.com.br/internacional/trump-decidiu-retomar-guerra-com-ira-na-vespera-do-ano-novo-dizem-fontes/",
 "sub": "Trump decidiu retomar ofensiva militar contra o Irã, elevando prêmio de risco no câmbio e petróleo.",
-"hora": "01/01 21:11",
-"p": 1798848706,
-"outros": []
-},
-{
-"id": 2316,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "Espera-se que os ataques entre EUA e Israel sejam uma operação prolongada de vários dias",
-"link": "https://www.cnnbrasil.com.br/internacional/espera-se-que-os-ataques-entre-eua-e-israel-sejam-uma-operacao-prolongada-de-varios-dias/",
-"sub": "Operação conjunta entre EUA e Israel contra o Irã deve se estender por vários dias, pressionando ativos.",
 "hora": "01/01 21:11",
 "p": 1798848706,
 "outros": []
@@ -1964,17 +1964,6 @@
 "sub": "Anunciado para assumir o Ministério do Esporte no próximo governo do presidente Luiz Inácio Lula da Silva (PT), o deputado Claudio Cajado (PP-BA), de 63 anos, tem mais de três décadas de atuação na Câmara dos Deputados, está no nono mandato, e tem o histórico de assumir relatorias de matérias comple",
 "hora": "30/12 21:16",
 "p": 1798676187,
-"outros": []
-},
-{
-"id": 2211,
-"nota": 7,
-"fonte": "UOL",
-"titulo": "Lula: Na questão dos benefícios, vamos pagar a quem tem direito, mas não a quem não tem direito",
-"link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/lula-na-questao-dos-beneficios-vamos-pagar-a-quem-tem-direito-mas-nao-a-quem-nao-tem-direito.htm",
-"sub": "O presidente reeleito Luiz Inácio Lula da Silva afirmou que haverá \"seriedade econômica\" no próximo mandato e que o pagamento de benefícios sociais será mantido apenas para quem tem direito. As declarações ocorreram durante transmissão ao vivo com o deputado federal André Janones (Rede-MG), nesta qu",
-"hora": "30/12 21:08",
-"p": 1798675680,
 "outros": []
 }
 ]
