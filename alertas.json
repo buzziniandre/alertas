@@ -1,5 +1,5 @@
 {
-"atualizado": "02/01 00:23",
+"atualizado": "02/01 00:32",
 "alertas": [
 {
 "id": 2354,
@@ -304,6 +304,11 @@
 "f": "UOL",
 "t": "Novas explosões ouvidas em Dubai (jornalistas da AFP)",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/novas-explosoes-ouvidas-em-dubai-jornalistas-da-afp.htm"
+},
+{
+"f": "UOL",
+"t": "Cinco mortos em ataques no oeste do Iraque",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/02/cinco-mortos-em-ataques-no-oeste-do-iraque.htm"
 }
 ]
 },
@@ -505,6 +510,11 @@
 "f": "SBT News",
 "t": "Criança de 2 anos morre em ataques ao Irã, diz agência estatal",
 "l": "https://sbtnews.sbt.com.br/noticia/mundo/crianca-de-2-anos-morre-em-ataques-ao-ira-diz-agencia-estatal"
+},
+{
+"f": "CNN Brasil",
+"t": "Israel afirma ter atingido centenas de alvos no Irã",
+"l": "https://www.cnnbrasil.com.br/internacional/israel-afirma-ter-atingido-centenas-de-alvos-no-ira/"
 }
 ]
 },
@@ -2461,23 +2471,6 @@
 "f": "Veja",
 "t": "O novo tarifaço anunciado por Donald Trump na reta final de 2026",
 "l": "https://veja.abril.com.br/mundo/o-novo-tarifaco-anunciado-por-donald-trump-na-reta-final-de-2026/"
-}
-]
-},
-{
-"id": 2219,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Trump avalia novos ataques ao Irã, dizem fontes",
-"link": "https://www.cnnbrasil.com.br/internacional/trump-avalia-novos-ataques-ao-ira/",
-"sub": "Possível escalada militar no Irã aumenta prêmio de risco global e pressão sobre preços de petróleo.",
-"hora": "31/12 00:32",
-"p": 1798687957,
-"outros": [
-{
-"f": "UOL",
-"t": "Trump avalia atacar Irã para retomar negociações, diz site",
-"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/31/trump-avalia-atacar-ira-para-retomar-negociacoes-diz-autoridade.ghtm"
 }
 ]
 }
