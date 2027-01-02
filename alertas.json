@@ -1,5 +1,5 @@
 {
-"atualizado": "02/01 03:39",
+"atualizado": "02/01 04:06",
 "alertas": [
 {
 "id": 2360,
@@ -350,7 +350,13 @@
 "sub": "A Casa Branca afirmou que informações de inteligência recentemente desclassificadas apontam que o Irã planejou assassinar autoridades públicas dos Estados Unidos. Em publicação na rede social X, o governo usou as alegações para reforçar a justificativa para a ofensiva militar conjunta dos Estados Un",
 "hora": "01/01 23:01",
 "p": 1798855303,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Irã estava \"acelerando\" planos para matar Trump e outras autoridades, diz Casa Branca",
+"l": "https://www.cnnbrasil.com.br/internacional/ira-estava-acelerando-planos-para-matar-trump-e-outras-autoridades-diz-casa-branca/"
+}
+]
 },
 {
 "id": 2335,
@@ -1350,6 +1356,11 @@
 "f": "PlatôBR",
 "t": "Lula puxa Congresso e Judiciário para a conta do aperto fiscal",
 "l": "https://platobr.com.br/lula-puxa-congresso-e-judiciario-para-a-conta-do-aperto-fiscal"
+},
+{
+"f": "O Globo",
+"t": "Lula veta regra que poupava Congresso e Judiciário de cortes para cumprir meta fiscal; veja outras medidas",
+"l": "https://oglobo.globo.com/politica/noticia/2027/01/02/lula-veta-regra-que-poupava-congresso-e-judiciario-de-cortes-para-cumprir-meta-fiscal-veja-outras-medidas.ghtml"
 }
 ]
 },
@@ -2494,43 +2505,6 @@
 "hora": "31/12 04:39",
 "p": 1798702779,
 "outros": []
-},
-{
-"id": 2221,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Novo teto, perdão de dívidas e Pix estão entre as mudanças para o MEI em 2027; entenda o que muda",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/novo-teto-perdao-de-dividas-e-pix-estao-entre-as-mudancas-para-o-mei-em-2027-entenda-o-que-muda.shtml",
-"sub": "Microempreendedores individuais (MEIs) começam 2027 com novas regras. A partir desta sexta-feira (1º), o teto de faturamento anual sobe de R$ 81 mil para R$ 110 mil. Além disso, as dívidas com a União serão perdoadas e o governo prepara o Pix MEI: um auxílio de até R$ 5.000 para a categoria sem nece",
-"hora": "31/12 04:00",
-"p": 1798700400,
-"outros": [
-{
-"f": "G1",
-"t": "MEI terá contribuição mensal maior em 2027; veja os novos valores",
-"l": "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml"
-},
-{
-"f": "UOL",
-"t": "MEI ganha perdão automático de dívidas e teto de R$ 110 mil em 2027",
-"l": "https://tnonline.uol.com.br/noticias/cotidiano/mei-ganha-perdao-automatico-de-dividas-e-teto-de-r-110-mil-em-2027-1186526"
-},
-{
-"f": "Veja",
-"t": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
-"l": "https://veja.abril.com.br/economia/dividas-do-mei-serao-perdoadas-automaticamente-a-partir-desta-sexta/"
-},
-{
-"f": "G1",
-"t": "MEI 2027: entenda perdão de dívidas, aumento do teto, concessão de R$ 5 mil, tributos e contribuição maior",
-"l": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/mei-2027-dividas-teto-pix-contribuicao.ghtml"
-},
-{
-"f": "CNN Brasil",
-"t": "Novo teto, Pix e perdão de dívidas: saiba o que muda para MEIs a partir de hoje",
-"l": "https://www.cnnbrasil.com.br/economia/seu-bolso/empreendedorismo-e-trabalho/novo-teto-pix-e-perdao-de-dividas-saiba-o-que-muda-para-meis-a-partir-de-hoje/"
-}
-]
 }
 ]
 }
