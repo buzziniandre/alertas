@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 01:51",
+"atualizado": "02/01 02:43",
 "alertas": [
+{
+"id": 2357,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Irã lança mísseis e drones contra alvos dos EUA e de Israel",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/ira-lanca-misseis-e-drones-contra-alvos-dos-eua-e-de-israel.ghtm",
+"sub": "O Irã lançou mísseis balísticos e drones contra alvos dos Estados Unidos e de Israel no Oriente Médio. A ação militar iraniana é uma resposta aos ataques liderados por Donald Trump e Gadi Eisenkot após dez meses de guerra.",
+"hora": "02/01 02:41",
+"p": 1798868494,
+"outros": []
+},
 {
 "id": 2356,
 "nota": 7,
@@ -21,7 +32,13 @@
 "sub": "Manchete atualizada (antes: “EUA e Israel retomam ataques contra Irã; explosões são ouvidas em várias cidades”). Forças dos Estados Unidos e de Israel lançaram ataques contra o Irã nesta sexta-feira (1º), em uma ofensiva que pode marcar a retomada da guerra em larga escala no Oriente Médio . O presi",
 "hora": "02/01 00:57",
 "p": 1798862264,
-"outros": []
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Países do Golfo relatam interceptações enquanto Irã afirma ter atacado instalações militares dos EUA",
+"l": "https://www.cnnbrasil.com.br/internacional/paises-do-golfo-relatam-interceptacoes-enquanto-ira-afirma-ter-atacado-instalacoes-militares-dos-eua/"
+}
+]
 },
 {
 "id": 2354,
