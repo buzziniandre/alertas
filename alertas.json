@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 21:25",
+"atualizado": "01/01 21:27",
 "alertas": [
 {
 "id": 2319,
@@ -115,13 +115,7 @@
 "sub": "Detonações são ouvidas em Tel Aviv (AFP)",
 "hora": "01/01 20:41",
 "p": 1798846884,
-"outros": [
-{
-"f": "SBT News",
-"t": "Explosões são ouvidas em Tel Aviv, em Israel, após ataques",
-"l": "https://sbtnews.sbt.com.br/noticia/mundo/israel-diz-ter-identificado-misseis-lancados-pelo-ira-e-alerta-populacao"
-}
-]
+"outros": []
 },
 {
 "id": 2306,
@@ -228,6 +222,11 @@
 "f": "UOL",
 "t": "Israel aciona defesa aérea após lançamento de mísseis do Irã",
 "l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/israel-aciona-defesa-aerea-apos-lancamento-de-misseis-do-ira.ghtm"
+},
+{
+"f": "SBT News",
+"t": "Mísseis iranianos são lançados a Tel Aviv, em Israel, após ataques",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/israel-diz-ter-identificado-misseis-lancados-pelo-ira-e-alerta-populacao"
 }
 ]
 },
@@ -1927,33 +1926,6 @@
 "hora": "30/12 21:32",
 "p": 1798677161,
 "outros": []
-},
-{
-"id": 2213,
-"nota": 7,
-"fonte": "Valor",
-"titulo": "Após indicar ministros do Centrão, Lula diz que, se não votar com governo, aliança está 'rompida'",
-"link": "https://valor.globo.com/politica/noticia/2026/12/30/aps-indicar-ministros-do-centro-lula-diz-que-se-no-votar-com-governo-aliana-est-rompida.ghtml",
-"sub": "Presidente Lula durante live com o deputado federal André Janones Foto: Ricardo Stuckert / PR O presidente Luiz Inácio Lula da Silva (PT) afirmou que há um compromisso dos partidos indicados a ministérios para votarem junto ao governo durante o quarto mandato. O petista revelou o nome dos futuros mi",
-"hora": "30/12 21:22",
-"p": 1798676540,
-"outros": [
-{
-"f": "UOL",
-"t": "Lula: Queremos compromisso da bancada inteira de votar com o governo",
-"l": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/lula-queremos-compromisso-da-bancada-inteira-de-votar-com-o-governo.htm"
-},
-{
-"f": "Folha",
-"t": "Bancada do Republicanos no Senado diz que se manterá na oposição, apesar de ministros",
-"l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/bancada-do-republicanos-no-senado-diz-que-se-mantera-na-oposicao-apesar-de-ministros.shtml"
-},
-{
-"f": "O Globo",
-"t": "Da ameaça de rompimento à promessa de mais cargos: os recados e acenos de Lula ao Centrão e a aliados às vésperas da posse",
-"l": "https://oglobo.globo.com/politica/noticia/2026/12/31/da-ameaca-de-rompimento-a-promessa-de-mais-cargos-os-recados-e-acenos-de-lula-ao-centrao-e-a-aliados-as-vesperas-da-posse.ghtml"
-}
-]
 }
 ]
 }
