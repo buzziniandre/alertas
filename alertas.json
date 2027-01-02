@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 00:16",
+"atualizado": "02/01 00:19",
 "alertas": [
+{
+"id": 2353,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Relatório de inteligência dos EUA indica que Irã continua a aprimorar meios para promover guerra química e biológica",
+"link": "https://www.cnnbrasil.com.br/internacional/relatorio-de-inteligencia-dos-eua-indica-que-ira-continua-a-aprimorar-meios-para-promover-guerra-quimica-e-biologica/",
+"sub": "Relatório de inteligência dos EUA indica aprimoramento de meios para guerra química e biológica pelo Irã, impactando prêmio de risco.",
+"hora": "02/01 00:19",
+"p": 1798859951,
+"outros": []
+},
 {
 "id": 2352,
 "nota": 7,
