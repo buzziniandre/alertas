@@ -1,5 +1,5 @@
 {
-"atualizado": "02/01 03:17",
+"atualizado": "02/01 03:26",
 "alertas": [
 {
 "id": 2359,
@@ -2513,48 +2513,6 @@
 "f": "CNN Brasil",
 "t": "Novo teto, Pix e perdão de dívidas: saiba o que muda para MEIs a partir de hoje",
 "l": "https://www.cnnbrasil.com.br/economia/seu-bolso/empreendedorismo-e-trabalho/novo-teto-pix-e-perdao-de-dividas-saiba-o-que-muda-para-meis-a-partir-de-hoje/"
-}
-]
-},
-{
-"id": 2220,
-"nota": 8,
-"fonte": "CNN Brasil",
-"titulo": "Trump impõe tarifa de 15% sobre cobre refinado a partir de 1º de janeiro",
-"link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trump-impoe-tarifa-de-15-sobre-cobre-refinado-a-partir-de-1o-de-janeiro/",
-"sub": "Tarifa de 15% sobre cobre impacta balança comercial e câmbio, com efeito direto em preços de insumos industriais.",
-"hora": "31/12 03:25",
-"p": 1798698350,
-"outros": [
-{
-"f": "UOL",
-"t": "Trump impõe tarifa de 15% sobre a importação de cobre a partir de 2027",
-"l": "https://economia.uol.com.br/noticias/redacao/2026/12/31/trump-impoe-tarifa-de-15-sobre-a-importacao-de-cobre-a-partir-de-2027.ghtm"
-},
-{
-"f": "Valor",
-"t": "Trump anuncia tarifa de importação de 15% sobre cobre refinado",
-"l": "https://valor.globo.com/mundo/noticia/2026/12/31/trump-anuncia-tarifa-de-importao-de-15-pontos-percentuais-sobre-cobre-refinado.ghtml"
-},
-{
-"f": "O Globo",
-"t": "Trump anuncia tarifa de 15% sobre o cobre refinado",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/31/trump-anuncia-tarifa-de-15percent-sobre-o-cobre-refinado.ghtml"
-},
-{
-"f": "Metrópoles",
-"t": "2027: Trump impõe tarifa de 15% sobre importações de cobre refinado",
-"l": "https://www.metropoles.com/mundo/2027-trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado"
-},
-{
-"f": "SBT News",
-"t": "Trump anuncia tarifa de 15% sobre importações de cobre refinado",
-"l": "https://sbtnews.sbt.com.br/noticia/mundo/trump-anuncia-tarifa-de-15-sobre-importacoes-de-cobre-refinado"
-},
-{
-"f": "Veja",
-"t": "O novo tarifaço anunciado por Donald Trump na reta final de 2026",
-"l": "https://veja.abril.com.br/mundo/o-novo-tarifaco-anunciado-por-donald-trump-na-reta-final-de-2026/"
 }
 ]
 }
