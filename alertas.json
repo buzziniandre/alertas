@@ -1,6 +1,17 @@
 {
-"atualizado": "01/01 21:34",
+"atualizado": "01/01 21:36",
 "alertas": [
+{
+"id": 2320,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Israel e EUA miram armas químicas no Irã e avaliam novos alvos, diz jornal",
+"link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/israel-e-eua-miram-armas-quimicas-no-ira-e-avaliam-novos-alvos.ghtm",
+"sub": "Israel e Estados Unidos atacam instalações ligadas ao programa de armas químicas do Irã e indústrias que abastecem seu programa nuclear, segundo autoridades militares israelenses citadas pelo jornal israelense Jerusalem Post.",
+"hora": "01/01 21:34",
+"p": 1798850068,
+"outros": []
+},
 {
 "id": 2319,
 "nota": 7,
@@ -10,7 +21,18 @@
 "sub": "Manchete atualizada (antes: “Espera-se que os ataques entre EUA e Israel sejam uma operação prolongada de vários dias”).",
 "hora": "01/01 21:23",
 "p": 1798849391,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Grupos israelenses condenam ataque de EUA e Israel ao Irã",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/grupos-israelenses-condenam-ataque-de-eua-e-israel-ao-ira.ghtm"
+},
+{
+"f": "UOL",
+"t": "Democratas e ex-aliada de Trump condenam novos ataques ao Irã",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/democratas-e-ex-aliada-de-trump-condenam-novos-ataques-ao-ira.ghtm"
+}
+]
 },
 {
 "id": 2318,
