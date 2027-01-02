@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 00:14",
+"atualizado": "02/01 00:16",
 "alertas": [
+{
+"id": 2352,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Irã diz que EUA e Israel atacaram instalação nuclear de Fordo",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/02/ira-diz-que-eua-e-israel-atacaram-instalacao-nuclear-de-fordo.htm",
+"sub": "Irã diz que EUA e Israel atacaram instalação nuclear de Fordo",
+"hora": "02/01 00:12",
+"p": 1798859539,
+"outros": []
+},
 {
 "id": 2350,
 "nota": 7,
