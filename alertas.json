@@ -1,6 +1,39 @@
 {
-"atualizado": "01/01 23:38",
+"atualizado": "01/01 23:47",
 "alertas": [
+{
+"id": 2347,
+"nota": 7,
+"fonte": "CNN Brasil",
+"titulo": "Trump e primeiro-ministro israelense, Eisenkot discutiram ataque ao Irã por semanas, afirma autoridade israelense",
+"link": "https://www.cnnbrasil.com.br/internacional/trump-e-primeiro-ministro-israelense-eisenkot-discutiram-ataque-ao-ira-por-semanas-afirma-autoridade-israelense/",
+"sub": "EUA e Israel planejaram ataque ao Irã por semanas, afirma autoridade israelense, intensificando a crise geopolítica.",
+"hora": "01/01 23:47",
+"p": 1798858044,
+"outros": []
+},
+{
+"id": 2346,
+"nota": 7,
+"fonte": "Folha",
+"titulo": "Ataque ao Irã teve como alvo líder supremo Mojtaba Khamenei, diz jornal",
+"link": "https://www1.folha.uol.com.br/mundo/2027/01/ataque-ao-ira-teve-como-alvo-lider-supremo-mojtaba-khamenei-diz-jornal.shtml",
+"sub": "O ataque à cidade iraniana de Mashhad nesta sexta-feira (1º), como parte da ofensiva conjunta de Estados Unidos e Israel , teve como alvo o líder supremo do Irã, Mojtaba Khamenei , de acordo com o jornal israelense Haaretz. Leia mais (01/01/2027 - 23h42)",
+"hora": "01/01 23:42",
+"p": 1798857720,
+"outros": []
+},
+{
+"id": 2345,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Exército dos EUA confirma ter lançado uma bomba \"Massive Ordnance\" em ilha iraniana",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/exercito-dos-eua-confirma-ter-lancado-uma-bomba-massive-ordnance-em-ilha-iraniana.htm",
+"sub": "Exército dos EUA confirma ter lançado uma bomba \"Massive Ordnance\" em ilha iraniana",
+"hora": "01/01 23:41",
+"p": 1798857683,
+"outros": []
+},
 {
 "id": 2344,
 "nota": 7,
@@ -71,7 +104,13 @@
 "sub": "Morte de ex-negociador nuclear do Irã em ataque intensifica crise geopolítica e volatilidade do petróleo.",
 "hora": "01/01 23:15",
 "p": 1798856147,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Ex-negociador nuclear iraniano Saeed Jalili morre em bombardeios (imprensa estatal)",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/ex-negociador-nuclear-iraniano-saeed-jalili-morre-em-bombardeios-imprensa-estatal.htm"
+}
+]
 },
 {
 "id": 2339,
@@ -142,6 +181,11 @@
 "f": "CNN Brasil",
 "t": "Veja mapa dos locais em que foram reportados ataques dos EUA e de Israel no Irã, segundo mídia iraniana",
 "l": "https://www.cnnbrasil.com.br/internacional/veja-mapa-dos-locais-em-que-foram-reportados-ataques-dos-eua-e-de-israel-no-ira-segundo-midia-iraniana/"
+},
+{
+"f": "UOL",
+"t": "Novas explosões ouvidas em Dubai (jornalistas da AFP)",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/novas-explosoes-ouvidas-em-dubai-jornalistas-da-afp.htm"
 }
 ]
 },
@@ -181,6 +225,11 @@
 "f": "Folha",
 "t": "Premiê de Israel afirma que ofensiva junto aos EUA mira programa nuclear do Irã",
 "l": "https://www1.folha.uol.com.br/mundo/2027/01/premie-de-israel-afirma-que-ofensiva-junto-aos-eua-mira-programa-nuclear-do-ira.shtml"
+},
+{
+"f": "Valor",
+"t": "Premiê de Israel diz que operação contra o Irã levará tempo",
+"l": "https://valor.globo.com/mundo/noticia/2027/01/01/premi-de-israel-diz-que-operao-contra-o-ir-levar-tempo.ghtml"
 }
 ]
 },
