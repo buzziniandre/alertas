@@ -1,6 +1,28 @@
 {
-"atualizado": "02/01 10:29",
+"atualizado": "02/01 10:31",
 "alertas": [
+{
+"id": 2389,
+"nota": 7,
+"fonte": "Veja",
+"titulo": "Trump diz que Irã tem plano de ‘jogar fentanil em aerossol’ sobre cidades",
+"link": "https://veja.abril.com.br/mundo/trump-diz-que-ira-tem-plano-de-jogar-fentanil-em-aerossol-sobre-cidades/",
+"sub": "Presidente americano apresentou uma série de justificativas para atacar novamente o país dos aiatolás",
+"hora": "02/01 10:30",
+"p": 1798896643,
+"outros": []
+},
+{
+"id": 2388,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Preço do petróleo deve disparar para US$100 após ataques dos EUA ao Irã",
+"link": "https://sbtnews.sbt.com.br/noticia/economia/preco-do-petroleo-deve-disparar-para-us-100-apos-ataques-dos-eua-ao-ira",
+"sub": "Mercados serão reabertos na segunda-feira; Irã disse que vai atacar qualquer navio no Golfo Pérsico",
+"hora": "02/01 10:28",
+"p": 1798896530,
+"outros": []
+},
 {
 "id": 2387,
 "nota": 7,
