@@ -1,5 +1,5 @@
 {
-"atualizado": "02/01 08:47",
+"atualizado": "02/01 08:49",
 "alertas": [
 {
 "id": 2376,
@@ -7,9 +7,9 @@
 "fonte": "Metrópoles",
 "titulo": "Alvo de ataques, Irã bombardeia aliados dos EUA no Oriente Médio",
 "link": "https://www.metropoles.com/mundo/alvo-de-ataques-ira-bombardeia-aliados-dos-eua-no-oriente-medio",
-"sub": "Irã bombardeia aliados dos EUA no Oriente Médio, elevando risco geopolítico e de petróleo.",
-"hora": "02/01 08:47",
-"p": 1798890433,
+"sub": "Pelo menos cinco países na região interceptaram mísseis, dispararam sirenes e alertaram suas populações sobre perigos de novos ataques",
+"hora": "02/01 08:45",
+"p": 1798890349,
 "outros": []
 },
 {
@@ -32,7 +32,13 @@
 "sub": "Vista de Teerã após os Estados Unidos e Israel lançarem novos ataques, em Teerã, Irã, 2 de janeiro de 2027 Majid Asgaripour/WANA (West Asia News Agency) via REUTERS Os novos ataques dos Estados Unidos e de Israel contra o Irã elevaram o risco de uma nova interrupção no fornecimento de petróleo no Or",
 "hora": "02/01 08:25",
 "p": 1798889123,
-"outros": []
+"outros": [
+{
+"f": "SBT News",
+"t": "União Europeia alerta que conflito no Oriente Médio ameaça a paz mundial",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/uniao-europeia-alerta-que-conflito-no-oriente-medio-ameaca-a-paz-mundial"
+}
+]
 },
 {
 "id": 2373,
@@ -2665,58 +2671,6 @@
 "f": "CNN Brasil",
 "t": "Irã ameaça guerra \"dolorosa\" no Oriente Médio caso EUA realizem um novo ataque",
 "l": "https://www.cnnbrasil.com.br/internacional/ira-ameaca-guerra-dolorosa-no-oriente-medio-caso-eua-realizem-um-novo-ataque/"
-}
-]
-},
-{
-"id": 2229,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Aéreas dos EUA pedem a Trump que não imponha tarifa de 10% sobre aviões brasileiros",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/aereas-dos-eua-pedem-a-trump-que-nao-imponha-tarifa-de-10-sobre-avioes-brasileiros.shtml",
-"sub": "O setor de aviação dos Estados Unidos fez um apelo nesta quarta-feira (30) ao governo de Donald Trump para não impor tarifas de 10% sobre aeronaves brasileiras importadas , argumentando que isso acarretaria custos significativos para as companhias aéreas que aguardam a entrega de aeronaves Embraer E",
-"hora": "31/12 08:45",
-"p": 1798717500,
-"outros": [
-{
-"f": "UOL",
-"t": "Aéreas dos EUA pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
-"l": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/31/aereas-dos-eua-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras.htm"
-},
-{
-"f": "O Globo",
-"t": "Aéreas americanas pedem que Trump não aplique tarifas sobre aviões brasileiros, diz agência Reuters",
-"l": "https://oglobo.globo.com/economia/noticia/2026/12/31/aereas-americanas-pedem-que-trump-nao-aplique-tarifas-sobre-avioes-brasileiros-diz-agencia-reuters.ghtml"
-},
-{
-"f": "Estadão",
-"t": "Aéreas dos Estados Unidos pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
-"l": "https://www.estadao.com.br/economia/negocios/aereas-dos-estados-unidos-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras/"
-},
-{
-"f": "Veja",
-"t": "Aéreas dos EUA pedem a Trump que não imponha tarifa de 10% sobre aviões brasileiros",
-"l": "https://veja.abril.com.br/mundo/aereas-dos-eua-pedem-a-trump-que-nao-imponha-tarifa-de-10-sobre-avioes-brasileiros/"
-},
-{
-"f": "CNN Brasil",
-"t": "Companhias aéreas dos EUA pedem para Trump não impor tarifas de 10% sobre aeronaves da Embraer",
-"l": "https://www.cnnbrasil.com.br/economia/money/negocios/companhias-aereas-dos-eua-pedem-para-trump-nao-impor-tarifas-de-10-sobre-aeronaves-da-embraer/"
-},
-{
-"f": "Poder360",
-"t": "Aéreas dos EUA se manifestam contra tarifa para aviões brasileiros",
-"l": "https://www.poder360.com.br/poder-internacional/aereas-dos-eua-se-manifestam-contra-tarifa-para-avioes-brasileiros/"
-},
-{
-"f": "UOL",
-"t": "Aéreas dos EUA contestam tarifa sobre aviões brasileiros",
-"l": "https://aeromagazine.uol.com.br/artigo/aereas-eua-contestam-tarifa-embraer-e175.html"
-},
-{
-"f": "Metrópoles",
-"t": "Empresas aéreas dos EUA pedem a Trump que não taxe aviões brasileiros",
-"l": "https://www.metropoles.com/mundo/empresas-aereas-dos-eua-pedem-a-trump-que-nao-taxe-avioes-brasileiros"
 }
 ]
 }
