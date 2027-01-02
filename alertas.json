@@ -1,5 +1,5 @@
 {
-"atualizado": "01/01 21:27",
+"atualizado": "01/01 21:34",
 "alertas": [
 {
 "id": 2319,
@@ -1914,17 +1914,6 @@
 "sub": "Texto em análise na Câmara estabelece faixas graduais que podem elevar o limite livre de cobrança para até 15,2 mil reais",
 "hora": "30/12 21:53",
 "p": 1798678439,
-"outros": []
-},
-{
-"id": 2214,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Lula oficializa ministérios ligados à agropecuária com nomes ligados ao setor produtivo e aliados",
-"link": "https://www.cnnbrasil.com.br/agro/lula-oficializa-ministerios-ligados-a-agropecuaria-com-nomes-ligados-ao-setor-produtivo-e-aliados/",
-"sub": "Lula oficializa ministérios da área agropecuária com nomes ligados ao setor produtivo.",
-"hora": "30/12 21:32",
-"p": 1798677161,
 "outros": []
 }
 ]
