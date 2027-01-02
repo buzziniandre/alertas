@@ -1,6 +1,28 @@
 {
-"atualizado": "01/01 21:57",
+"atualizado": "01/01 22:02",
 "alertas": [
+{
+"id": 2324,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Irã diz que começou resposta \"esmagadora\" contra ataques dos EUA e Israel",
+"link": "https://sbtnews.sbt.com.br/noticia/mundo/ira-diz-que-comecou-resposta-esmagadora-contra-ataques-dos-eua-e-israel",
+"sub": "Forças Armadas iranianas classificaram a reação militar como “decisiva” e alertaram para graves consequências",
+"hora": "01/01 22:01",
+"p": 1798851675,
+"outros": []
+},
+{
+"id": 2323,
+"nota": 7,
+"fonte": "SBT News",
+"titulo": "Ataques ao Irã atingiram bunker do líder supremo, diz NYT",
+"link": "https://sbtnews.sbt.com.br/noticia/mundo/ataques-ao-ira-atingiram-bunker-do-lider-supremo-diz-nyt",
+"sub": "Segundo jornal americano, Mojtaba Khamenei estaria abrigado no local com outras autoridades, incluindo o comandante da Guarda Revolucionária Islâmica",
+"hora": "01/01 21:58",
+"p": 1798851515,
+"outros": []
+},
 {
 "id": 2322,
 "nota": 8,
@@ -136,6 +158,11 @@
 "f": "Folha",
 "t": "EUA e Israel retomam ataques contra Irã; explosões são ouvidas em várias cidades",
 "l": "https://www1.folha.uol.com.br/mundo/2027/01/eua-e-israel-lancam-ataques-contra-ira.shtml"
+},
+{
+"f": "O Globo",
+"t": "EUA e Israel lançam novos ataques aéreos contra o Irã; Teerã promete resposta 'esmagadora e decisiva'",
+"l": "https://oglobo.globo.com/mundo/noticia/2027/01/01/ira-relata-explosoes-na-segunda-maior-cidade-do-pais.ghtml"
 }
 ]
 },
@@ -236,7 +263,13 @@
 "sub": "Ataques tiveram como alvo \"comandantes militares\" e instalações de defesa antiaérea (Exército israelense)",
 "hora": "01/01 20:33",
 "p": 1798846392,
-"outros": []
+"outros": [
+{
+"f": "Metrópoles",
+"t": "Exército de Israel diz ter atacado comandantes militares do Irã",
+"l": "https://www.metropoles.com/mundo/exercito-de-israel-diz-ter-atacado-comandantes-militares-do-ira"
+}
+]
 },
 {
 "id": 2305,
@@ -287,11 +320,6 @@
 "hora": "01/01 20:26",
 "p": 1798845970,
 "outros": [
-{
-"f": "O Globo",
-"t": "EUA e Israel lançam novos ataques aéreos contra o Irã; explosões são ouvidas em três cidades, incluindo Teerã",
-"l": "https://oglobo.globo.com/mundo/noticia/2027/01/01/ira-relata-explosoes-na-segunda-maior-cidade-do-pais.ghtml"
-},
 {
 "f": "CNN Brasil",
 "t": "EUA e Israel lançam novos ataques aéreos contra o Irã; veja o que sabemos até o momento",
