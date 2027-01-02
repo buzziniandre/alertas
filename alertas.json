@@ -1,5 +1,5 @@
 {
-"atualizado": "02/01 00:05",
+"atualizado": "02/01 00:12",
 "alertas": [
 {
 "id": 2350,
@@ -28,6 +28,17 @@
 "l": "https://www.cnnbrasil.com.br/internacional/eua-lancam-mae-de-todas-as-bombas-contra-o-ira-dizem-fontes/"
 }
 ]
+},
+{
+"id": 2351,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Trump diz ao NYT que novos ataques dos EUA podem ter atingido o líder supremo do Irã",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/trump-diz-ao-nyt-que-novos-ataques-dos-eua-podem-ter-atingido-o-lider-supremo-do-ira.htm",
+"sub": "O presidente americano, Donald Trump, disse ao New York Times que os novos ataques dos Estados Unidos contra o Irã tiveram como alvo uma reunião que contava com a presença do líder supremo do país e do chefe da Guarda Revolucionária do Irã (IRGC).",
+"hora": "01/01 23:54",
+"p": 1798858454,
+"outros": []
 },
 {
 "id": 2348,
@@ -178,6 +189,11 @@
 "f": "Metrópoles",
 "t": "Ex-negociador nuclear do Irã e família morrem em ataque de EUA e Israel",
 "l": "https://www.metropoles.com/mundo/ex-negociador-nuclear-do-ira-e-familia-morrem-em-ataque-de-eua-e-israel"
+},
+{
+"f": "UOL",
+"t": "Ataque de EUA e Israel mata ex-negociador nuclear do Irã Saeed Jalili",
+"l": "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/02/ataque-de-eua-e-israel-mata-ex-negociador-nuclear-do-ira-saeed-jalili.ghtm"
 }
 ]
 },
