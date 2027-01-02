@@ -1,6 +1,17 @@
 {
-"atualizado": "02/01 05:57",
+"atualizado": "02/01 06:04",
 "alertas": [
+{
+"id": 2367,
+"nota": 7,
+"fonte": "O Globo",
+"titulo": "Centrão amplia placar para 12 gols na montagem do governo Lula 4",
+"link": "https://oglobo.globo.com/blogs/ancelmo-gois/post/2027/01/centrao-amplia-placar-para-12-gols-na-montagem-do-governo-lula-4.ghtml",
+"sub": "Não foram 11, e sim 12, os gols do Centrão na nova cúpula do governo Lula 4. Além de indicar onze ministros, a turma mais ligada ao senador Davi Alcolumbre, o amapaense presidente do Senado, participou da intentona para tirar Marina Silva do Ministério do Meio Ambiente. Matéria exclusiva para assina",
+"hora": "02/01 06:00",
+"p": 1798880400,
+"outros": []
+},
 {
 "id": 2366,
 "nota": 7,
@@ -1509,6 +1520,11 @@
 "f": "CNN Brasil",
 "t": "LDO de 2027 é sancionada com vetos a seguro rural, Funcafé e Embrapa",
 "l": "https://www.cnnbrasil.com.br/agro/ldo-de-2027-e-sancionada-com-vetos-a-seguro-rural-funcafe-e-embrapa/"
+},
+{
+"f": "Poder360",
+"t": "Governo mira superavit de R$ 73 bilhões em 2027",
+"l": "https://www.poder360.com.br/poder-economia/governo-mira-superavit-de-r-73-bilhoes-em-2027/"
 }
 ]
 },
@@ -2558,17 +2574,6 @@
 "sub": "O governo federal decidiu manter parte dos incentivos fiscais sobre os combustíveis, que terminaram hoje, mas iniciou uma redução gradual da desoneração da gasolina. A subvenção concedida pelo governo federal para enfrentar os efeitos da guerra entre EUA e Irã termina nesta quinta-feira, 31 de dezem",
 "hora": "31/12 07:31",
 "p": 1798713093,
-"outros": []
-},
-{
-"id": 2224,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Ministério da Segurança deve ter cinco secretarias e dividir espaço com Justiça",
-"link": "https://www1.folha.uol.com.br/cotidiano/2026/12/ministerio-da-seguranca-deve-ter-cinco-secretarias-e-dividir-espaco-com-justica.shtml",
-"sub": "O novo Ministério da Segurança Pública, que será comandado pelo vice-presidente Geraldo Alckmin ( PSB ), deve contar com cinco secretarias. Também fazem parte da estrutura a Polícia Federal e a Polícia Rodoviária Federal, essa última passará a atuar também em hidrovias e ferrovias. Leia mais (12/31/",
-"hora": "31/12 06:00",
-"p": 1798707600,
 "outros": []
 }
 ]
