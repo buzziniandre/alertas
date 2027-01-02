@@ -1,5 +1,5 @@
 {
-"atualizado": "02/01 09:30",
+"atualizado": "02/01 09:50",
 "alertas": [
 {
 "id": 2378,
@@ -10,7 +10,18 @@
 "sub": "Grandes portos no Oriente Médio ordenaram que embarcações deixem a região, após o Irã ameaçar atacar petroleiros e infraestruturas de energia no Golfo, na sequência de ataques dos Estados Unidos e de Israel que reacenderam um conflito que já dura 10 meses. A Guarda Revolucionária Islâmica do Irã anu",
 "hora": "02/01 09:25",
 "p": 1798892736,
-"outros": []
+"outros": [
+{
+"f": "O Globo",
+"t": "Tráfego no Estreito de Ormuz volta a parar após ataques dos EUA e Israel ao Irã; Teerã ameaça atingir portos petrolíferos do Golfo",
+"l": "https://oglobo.globo.com/mundo/noticia/2027/01/02/trafego-no-estreito-de-ormuz-volta-a-parar-apos-ataques-dos-eua-e-israel-ao-ira-teera-ameaca-atingir-portos-petroliferos-do-golfo.ghtml"
+},
+{
+"f": "Valor",
+"t": "Caos no transporte aéreo se espalha pelo Oriente Médio após retomada das hostilidades entre EUA e Irã",
+"l": "https://valor.globo.com/mundo/noticia/2027/01/02/caos-no-transporte-areo-se-espalha-pelo-oriente-mdio-aps-retomada-das-hostilidades-entre-eua-e-ir.ghtml"
+}
+]
 },
 {
 "id": 2377,
@@ -115,7 +126,13 @@
 "sub": "Rússia e Ucrânia trocaram acusações de violação da trégua de Ano-Novo recém-encerrada, depois que Kiev afirmou que ataques russos mataram 16 pessoas, incluindo uma criança.",
 "hora": "02/01 07:52",
 "p": 1798887149,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Rússia e Ucrânia retomam hostilidades após trégua de Ano-Novo",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/02/russia-e-ucrania-retomam-hostilidades-apos-tregua-de-ano-novo.htm"
+}
+]
 },
 {
 "id": 2369,
@@ -168,6 +185,11 @@
 "f": "Folha",
 "t": "EUA e Israel cometeram erro de cálculo, e resposta será esmagadora, diz Irã",
 "l": "https://www1.folha.uol.com.br/mundo/2027/01/eua-e-israel-cometeram-erro-de-calculo-e-resposta-sera-esmagadora-diz-ira.shtml"
+},
+{
+"f": "SBT News",
+"t": "Presidente do Irã diz que ataques serão respondidos de forma contundente",
+"l": "https://sbtnews.sbt.com.br/noticia/mundo/presidente-do-ira-diz-que-ataques-serao-respondidas-de-forma-contundente"
 }
 ]
 },
@@ -363,6 +385,11 @@
 "f": "UOL",
 "t": "Irã inicia contra-ataque após ofensiva conjunta de EUA e Israel",
 "l": "https://tnonline.uol.com.br/noticias/cotidiano/ira-inicia-contra-ataque-apos-ofensiva-conjunta-de-eua-e-israel-1186714"
+},
+{
+"f": "CNN Brasil",
+"t": "Restos de míssil iraniano caem na Cisjordânia em meio a ataques dos EUA-Israel; veja imagem",
+"l": "https://www.cnnbrasil.com.br/internacional/restos-de-missil-iraniano-caem-na-cisjordania-em-meio-a-ataques-dos-eua-israel-veja-imagem/"
 }
 ]
 },
@@ -380,6 +407,11 @@
 "f": "Metrópoles",
 "t": "Após Trump levantar hipótese de morte, Irã diz que líder supremo está vivo",
 "l": "https://www.metropoles.com/mundo/apos-trump-sugerir-chance-de-morte-ira-diz-que-lider-supremo-esta-vivo"
+},
+{
+"f": "UOL",
+"t": "Trump retoma guerra contra Irã e diz que líder supremo pode ter sido morto",
+"l": "https://noticias.uol.com.br/ultimas-noticias/reuters/2027/01/02/trump-retoma-guerra-contra-ira-e-diz-que-lider-supremo-pode-ter-sido-morto.htm"
 }
 ]
 },
@@ -457,6 +489,11 @@
 "f": "Veja",
 "t": "Ataque ao Irã Parte 2: dessa vez resultado não pode ser inconclusivo",
 "l": "https://veja.abril.com.br/coluna/mundialista/ataque-ao-ira-parte-2-dessa-vez-resultado-nao-pode-ser-inconclusivo/"
+},
+{
+"f": "CNN Brasil",
+"t": "Ataque dos EUA e Israel contra o Irã: o que se sabe sobre o conflito no Oriente Médio",
+"l": "https://www.cnnbrasil.com.br/internacional/ataque-dos-eua-e-israel-contra-o-ira-o-que-se-sabe-sobre-o-conflito-no-oriente-medio/"
 }
 ]
 },
@@ -511,6 +548,11 @@
 "f": "UOL",
 "t": "Exército israelense afirma que realiza um grande ataque contra a instalação nuclear iraniana de Natanz",
 "l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/02/exercito-israelense-afirma-que-realiza-um-grande-ataque-contra-a-instalacao-nuclear-iraniana-de-natanz.htm"
+},
+{
+"f": "O Globo",
+"t": "Exército israelense afirma que atacou Natanz, maior instalação nuclear do Irã; conheça",
+"l": "https://oglobo.globo.com/mundo/noticia/2027/01/02/exercito-israelense-afirma-que-realiza-um-grande-ataque-contra-a-instalacao-nuclear-iraniana-de-natanz.ghtml"
 }
 ]
 },
@@ -690,6 +732,11 @@
 "f": "Veja",
 "t": "O que se sabe sobre os novos ataques de EUA e Israel ao Irã",
 "l": "https://veja.abril.com.br/mundo/o-que-se-sabe-sobre-os-novos-ataques-de-eua-e-israel-ao-ira/"
+},
+{
+"f": "Veja",
+"t": "EUA lançam a ‘mãe de todas as bombas’ contra o Irã; conheça o armamento",
+"l": "https://veja.abril.com.br/mundo/eua-lancam-a-mae-de-todas-as-bombas-contra-o-ira-conheca-o-armamento/"
 }
 ]
 },
@@ -805,7 +852,13 @@
 "sub": "Arábia Saudita anuncia que interceptou cinco mísseis balísticos lançados pelo Irã",
 "hora": "01/01 22:53",
 "p": 1798854783,
-"outros": []
+"outros": [
+{
+"f": "UOL",
+"t": "Doze mortos na capital da Arábia Saudita em ataques iranianos (defesa civil)",
+"l": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/02/doze-mortos-na-capital-da-arabia-saudita-em-ataques-iranianos-defesa-civil.htm"
+}
+]
 },
 {
 "id": 2334,
@@ -1306,6 +1359,11 @@
 "f": "Folha",
 "t": "Israel fecha espaço aéreo após ataques ao Irã e suspende voos no país",
 "l": "https://www1.folha.uol.com.br/mundo/2027/01/israel-fecha-espaco-aereo-apos-ataques-ao-ira-e-suspende-voos-no-pais.shtml"
+},
+{
+"f": "Folha",
+"t": "Ataques dos EUA afetam transporte aéreo em países do Oriente Médio, com voos cancelados",
+"l": "https://www1.folha.uol.com.br/mercado/2027/01/ataques-dos-eua-afetam-transporte-aereo-em-paises-do-oriente-medio-com-voos-cancelados.shtml"
 }
 ]
 },
@@ -2653,23 +2711,6 @@
 "hora": "31/12 10:33",
 "p": 1798724001,
 "outros": []
-},
-{
-"id": 2233,
-"nota": 7,
-"fonte": "Folha",
-"titulo": "Petróleo dispara com notícia de que Trump avalia novos ataques ao Irã",
-"link": "https://www1.folha.uol.com.br/mercado/2026/12/petroleo-dispara-com-noticia-de-que-trump-avalia-novos-ataques-ao-ira.shtml",
-"sub": "O petróleo opera em forte alta na manhã desta quinta-feira (31), em meio a informações de que Donald Trump , presidente dos Estados Unidos , estaria considerando novos ataques ao Irã . Leia mais (12/31/2026 - 09h46)",
-"hora": "31/12 09:46",
-"p": 1798721160,
-"outros": [
-{
-"f": "Valor",
-"t": "Ouro sobe no último pregão do ano, mas caminha para pior desempenho anual desde 2013",
-"l": "https://valor.globo.com/financas/noticia/2026/12/31/ouro-sobe-no-ltimo-prego-do-ano-mas-caminha-para-pior-desempenho-anual-desde-2013.ghtml"
-}
-]
 },
 {
 "id": 2234,
