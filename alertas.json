@@ -1,6 +1,23 @@
 {
-"atualizado": "01/01 21:43",
+"atualizado": "01/01 21:45",
 "alertas": [
+{
+"id": 2321,
+"nota": 7,
+"fonte": "UOL",
+"titulo": "Estados Unidos e Israel atacam Irã, que alerta para uma \"crise econômica mundial\"",
+"link": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/estados-unidos-e-israel-atacam-ira-que-alerta-para-uma-crise-economica-mundial.htm",
+"sub": "Estados Unidos e Israel lançaram, na madrugada deste sábado (2), uma nova série de bombardeios contra o Irã, onde várias explosões foram ouvidas em Teerã e em outras cidades, constataram jornalistas da AFP presentes no local e veículos de comunicação oficiais.",
+"hora": "01/01 21:42",
+"p": 1798850528,
+"outros": [
+{
+"f": "CNN Brasil",
+"t": "Emirados Árabes detectam potenciais ameaças de mísseis",
+"l": "https://www.cnnbrasil.com.br/internacional/emirados-arabes-detectam-potenciais-ameacas-de-misseis/"
+}
+]
+},
 {
 "id": 2320,
 "nota": 7,
