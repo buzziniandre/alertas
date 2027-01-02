@@ -1,5 +1,5 @@
 {
-"atualizado": "02/01 04:34",
+"atualizado": "02/01 04:40",
 "alertas": [
 {
 "id": 2362,
@@ -2537,17 +2537,6 @@
 "sub": "Lula pretende prestigiar a posse de Trabuco no Ministério da Fazenda, sinalizando apoio à equipe econômica.",
 "hora": "31/12 05:30",
 "p": 1798705800,
-"outros": []
-},
-{
-"id": 2222,
-"nota": 7,
-"fonte": "CNN Brasil",
-"titulo": "Leilões de energia em 2026 custarão mais de R$ 600 bi a serem pagos sobretudo por consumidores",
-"link": "https://www.cnnbrasil.com.br/infra/leiloes-de-energia-em-2026-custarao-mais-de-r-600-bi-a-serem-pagos-sobretudo-por-consumidores/",
-"sub": "Leilões de energia com custo de R$ 600 bi impactam tarifas e inflação de longo prazo, pressionando juros.",
-"hora": "31/12 04:39",
-"p": 1798702779,
 "outros": []
 }
 ]
